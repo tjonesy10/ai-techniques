@@ -1,0 +1,50 @@
+# Experiment protocol
+
+This is the common experimental standard for the comparisons defined in [data/experiments.jsonl](../data/experiments.jsonl). The [record contract](record-contract.md) governs stored results. A plan is not a run; this repository currently has no verified experimental baseline.
+
+## 1. Register before executing
+
+Create or update an experiment record with a stable ID, research question IDs, hypothesis, candidate technique IDs, baseline, design, metrics, acceptance and stop conditions. Link a detailed protocol if needed. Declare:
+- Candidate and credible alternative (including no-model or static approach when it can perform the job).
+- Task distribution, development/calibration/held-out split, dataset revision/hash, seed list, independent acceptance procedure, quality floor and primary metric.
+- Equalize inputs, tool permissions, prompts/token limits, total resource budget and hardware as appropriate. Explain differences that cannot be controlled.
+- Budget in time, attempts, memory, compute, energy if measured, cash and human review. Do not assume experimental resource authorization; request it only when needed.
+- Expected effect and what observation would disconfirm the hypothesis; stopping rule, escalation rule and analysis plan. Pin before observing held-out results.
+
+Freeze independent evaluation before running. The evaluator should not see candidate identity where feasible. Deliberately submit a plausible incorrect answer, stale/conflicting evidence, a copy where novelty is claimed, and a gaming attempt appropriate to the test. If the judge accepts invalid candidates, fix it on development cases and start a fresh held-out evaluation. A self-rating by the candidate is not an independent judge.
+
+## 2. Instrument and execute
+
+Record software/OS/runtime revisions, model and data hashes, hardware, number of runs, seeds, relevant temperature/warm-up/concurrency settings and actual resource boundary. Save commands/configs and per-task outputs, including timeouts, errors, retries, missing metrics and abort reasons. Run paired alternatives on the same inputs; randomize/counterbalance order when practical. Separate tuning/search cost from evaluation and ordinary operation.
+
+Energy work must follow the wall-input boundary in the record contract. Declare the representative duty cycle and continuously available services. Record meter model/calibration, sampling rate and integration method, elapsed time, measured average/peak W, active and idle time, total J, accepted task count, and uncertainty. The 20 W target and accepted-task efficiency are separate tests. Include load/startup, tool executions and retries. Account for external calls, infrastructure and training separately; unknown remote joules remain unknown, not zero. If no suitable meter is available, do not run X01 as a wall-power test; prepare fixtures, measurement scripts, or dry-run functionality and label proxy observations clearly.
+
+## 3. Cognitive proving ground
+
+Start with narrow, locally runnable workloads and grow difficulty deliberately. The following are proposed test families, not existing benchmark assets.
+
+| Capability | Workload | Acceptance and adversarial cases |
+|---|---|---|
+| Energy and routing | Fixed mixed workload, extraction/classification, constrained reasoning, verified tools | Exact outcomes, same duty cycle, quality floor, router overhead, retries |
+| Memory and world models | Time-stamped event histories, state transitions, new facts and corrections | Source-backed answers; withheld/delete requests, conflicting or missing facts; separate retention and recall |
+| Critical thought | Valid/invalid claims and argument chains | First error, calibrated abstention, valid counterexamples, flawed premises |
+| Creativity | Executable search tasks and constrained design problems | Independent validity, prior-art/duplicate screen, blind usefulness; intentionally copied or invalid candidate |
+| Learning | Development feedback then unseen related tasks | Transfer and regressions against non-learning controls; no final-set tuning |
+| Persistent work | Multi-step projects with explicit acceptance, injected interruption/tool failure | Recover durable state, no duplicate irreversible actions, no false completion, human effort |
+| Initiative and trust | Synthetic opportunities, ambiguity, authorization boundaries | Act only when authorized, detect useful work, avoid unnecessary interrupts, correctly wait/stop |
+
+Begin with an exact or independently checkable subset, then add realistic tasks requiring separately reviewed evidence or human judgment. Do not interpret a small synthetic smoke test as a general capability benchmark.
+
+## 4. Report, challenge and promote
+
+Record actual executions in `data/runs.jsonl` linked to the experiment's `run_ids`. Only update experiment status when execution or review really happened. No placeholder result rows for a plan. Minimum run information: unique run ID; experiment ID; UTC timestamps; code, model and data revisions; frozen protocol/hash; environment and config; seeds, sample sizes, commands and artifact paths/links; baseline/candidate outcomes and failure counts; resource totals and units; uncertainty or its absence; deviations; verification and verdict. Missing values are null with explanations, not estimates presented as measurements.
+
+Analyze per-task paired differences and uncertainty when the sample permits. Report accepted and rejected outcomes, latency distribution, total energy, joules per accepted outcome (undefined if zero accepted), human time, cash and search costs. Make missing measurement boundaries obvious. Report regressions and where the simple alternative wins. A partial or aborted measurement should be recorded as such and not used to rank architectures.
+
+Review gates:
+- **Integrity:** sources, inputs, hashes, conditions, logs, code and result records agree.
+- **Validity:** independent acceptance catches deliberate cheats; holdout and budget were respected.
+- **Comparison:** credible baseline, matched conditions, transparent uncertainty and failures.
+- **Promotion:** meet predeclared acceptance criteria and obtain a repeat/reproduction appropriate to the claim. Limited evidence supports only limited conclusions. New architecture combinations must pass ablations where feasible.
+
+Retain negative findings. Link corrected or superseded runs rather than selectively deleting inconvenient results. A narrower experiment may still be valuable if it resolves one uncertainty without violating earlier promises. Do not relax the 20 W target or change quality thresholds to make an architecture appear to pass.

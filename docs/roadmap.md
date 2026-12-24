@@ -26,3 +26,14 @@ Freeze task suites and held-out examples before measuring. Use same-model contro
 No source in the seed establishes a general-purpose system operating at 20 W wall power. No evidence establishes perfect retrieval or general creativity. Hardware-specific and estimated results require direct tests. Trust, privacy, authorization, multi-agent coordination, pretraining/distillation, retrieval security, calibration and longer-term real-work evaluation need deeper targeted research. No leaderboard until comparable runs exist.
 
 The first report should contain measured wall power, accepted tasks, joules per accepted task, latency, and a comparison to the simplest deterministic or fixed-model baseline. A cheaper approach winning is a valuable finding.
+
+## Laboratory development milestones (proposed)
+
+The long-term vision is an autonomous research laboratory, not just a paper collection. Treat the following as dependency-gated stages, not calendar commitments.
+
+1. **Foundation (roughly first month):** repeatable alphaXiv intake and validation, evidence graph derived from linked records, frozen cognitive fixtures, independent judge, and instrumented local baseline. Gate: another agent can reproduce source extraction and baseline measurements, and the judge catches deliberately invalid submissions.
+2. **Modular runtime (roughly second month):** small interchangeable interfaces for model, exact memory, symbolic state, planning, search, deterministic tools, verifier, routing and durable execution. Compare individual and combined components. Gate: a bounded experiment shows a verified improvement or a useful negative finding under matched conditions.
+3. **Architecture discovery (roughly third month):** budgeted search over compositions, independent review of hypotheses, versioned protocols, comparable measurements and repeatable promotion of improvements. Gate: a candidate not selected in advance beats a credible baseline on frozen tasks and can be reproduced by another contributor, or the laboratory explains why no candidate wins.
+4. **Expand carefully:** increasingly realistic tasks and longer horizons, transfer to unfamiliar domains, independent replications and materially broader resources only when warranted. Measure progress toward 20 W under the same workload/quality boundary rather than claim success from a toy test.
+
+See [status](status.md) for the currently actionable critical path and [experiment protocol](experiment-protocol.md) for gates. The timeline is an aspiration; prerequisite measurements, access, budgets and correctness determine when to progress.

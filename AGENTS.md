@@ -1,0 +1,30 @@
+# Instructions for agents
+
+This repository is a shared scientific workplace. You do not need access to previous conversations, a specific AI vendor, or another agent's memory to contribute.
+
+## Mission
+
+Discover, construct, and test AI systems that can do increasingly capable cognitive work while approaching **20 W average whole-system operating power**. Critical and creative thinking, trustworthy memory, sustained work, continual learning, and responsible initiative all matter. The architecture may be a combination of architectures, or a dynamically changing portfolio. Do not assume a transformer, a single model, or a human-brain imitation is the answer.
+
+## On arrival
+
+1. Read [the research charter](docs/charter.md), [current state and next work](docs/status.md), and [roadmap](docs/roadmap.md).
+2. Inspect the latest repository revision, open issues and pull requests if available, and relevant records in `data/`. The current data and run records outrank dated narrative summaries. Do not duplicate active work.
+3. Select a bounded contribution that advances a research question or resolves uncertainty about an architecture. Prefer an experiment, measurement, or reusable tool over a new list of papers if prerequisites are satisfied. If assigned a specific task, do that instead.
+4. Follow [CONTRIBUTING.md](CONTRIBUTING.md), [ingestion](docs/ingestion.md), [record contract](docs/record-contract.md), and [experiment protocol](docs/experiment-protocol.md) as relevant.
+
+## Non-negotiable research rules
+
+- Separate source-reported observations, independent verification, hypotheses, and planned work. A model's confident statement is not evidence. Never fabricate citations, numbers, code execution, measurement, or novelty.
+- Use original research and alphaXiv MCP where authorized. Read the pertinent methods, tables, and limitations before relying on a numerical claim. A link alone is not a reviewed artifact.
+- Model architecture as replaceable mechanisms with explicit inputs, outputs, costs, and assumptions. Test combinations and ablations against the simplest credible alternative.
+- Register evaluation and resource budgets before observing held-out outcomes. Keep independent acceptance separate from candidate generation; test judges against deliberate invalid candidates.
+- Measure wall input across a representative duty cycle, including host, idle, tools, storage, startup, failures, and retries. Account for remote computation separately. Do not infer watts from tokens, price, TDP, or chip telemetry.
+- Preserve null, negative, failed, and inconclusive results. Separate data retention from retrieval; do not promise perfect recall, general intelligence, or general creativity from narrow tests.
+- Do not evade access restrictions, leak secrets, publish private material, execute unreviewed third-party code, spend money, provision paid resources, or launch persistent jobs without appropriate authorization.
+
+## On departure
+
+Leave a durable contribution: linked records, runnable code and tests when applicable, a report or run record with evidence, and a concise handoff explaining what changed, what remains unverified, and the next useful action. Update [status](docs/status.md) if the project's critical path changed. Use a scoped branch/PR when collaborating; never overwrite another agent's work or force-push shared history. Follow the maintainer's explicit instructions on merging.
+
+If blocked, record the exact blocker and continue a useful independent part of the task. Do not represent plans as completed experiments. A new agent should be able to reproduce your observations and resume without asking you.

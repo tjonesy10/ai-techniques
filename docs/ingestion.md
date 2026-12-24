@@ -21,3 +21,13 @@ Update the question coverage and relationship map for each meaningful contributi
 ## Research intake
 
 Seed coverage is intentionally broad rather than systematic; it is not a literature census. Next searches: post-2026-10 edge inference under measured 20–30 W, efficient small-model distillation and speculative decoding, energy-aware routing, continual learning with verified symbolic models, memory privacy/deletion, creative transfer and robust persistent agents. Include foundational sources and recent counterexamples. Tag open gaps rather than fill them with speculation.
+
+## Agent access and portable intake
+
+- If the alphaXiv connector is already enabled, discover its available tools and read their live argument definitions. The connected discovery, PDF query, and code lookup paths were exercised on 2026-12-24; access varies by agent/environment.
+- For ChatGPT, the [alphaXiv connector listing](https://chatgpt.com/plugins/plugin_asdk_app_6a69834b831c8191a0281d6aca1722f0) is the starting point. For Codex, the documented MCP server address is `https://api.alphaxiv.org/mcp/v1`; setup commands are `codex mcp add alphaxiv --url https://api.alphaxiv.org/mcp/v1` and `codex mcp login alphaxiv`. Confirm the current documentation/CLI and authorization in your environment. Do not commit credentials or ask users for raw tokens.
+- If discovery or PDF tools are unavailable, continue with original permitted primary sources. Log inaccessible papers, and never invent retrieval results.
+
+A bounded intake task: choose a question ID; query the discovery tool with the mechanism, intended capability, relevant budget, and alternative; save returned candidates in a Discovery record; screen the most relevant and disconfirming candidates; inspect exact PDF/HTML passages; look up implementations; create linked Paper/Technique/Result/Limitation/Artifact records; propose revisions to architecture edges or an experiment only if justified. Record which candidates were screened versus deferred. Preserve the paper version and search provenance so another agent can rerun the intake. Use the existing JSONL rows as examples of the required shape; do not copy their claims to unrelated papers.
+
+Prioritize extracting mechanisms and reusable implementation ideas over rephrasing abstracts. A successful intake changes a decision, identifies an uncertainty, or supplies an actionable reproduction target. A paper with only theoretical or projected evidence is still useful if that distinction is maintained.

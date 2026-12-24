@@ -10,6 +10,8 @@ The [research questions](data/questions.jsonl) cover energy, architecture, memor
 
 ## Start here
 
+**New contributor or agent?** Read [AGENTS.md](AGENTS.md) first. Then consult the [research charter](docs/charter.md), [current state and prioritized next work](docs/status.md), [contribution guide](CONTRIBUTING.md) and [experiment protocol](docs/experiment-protocol.md). These documents are designed to let any authorized contributor resume without chat history.
+
 - [Papers](data/papers.jsonl): 20 original research sources, including foundational and more recent work.
 - [Techniques](data/techniques.jsonl): 20 reusable mechanisms, with inputs and outputs.
 - [Results](data/results.jsonl): 20 source-reported observations, not independent reproductions.
