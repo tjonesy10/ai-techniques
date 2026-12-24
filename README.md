@@ -10,19 +10,20 @@ The [research questions](data/questions.jsonl) cover energy, architecture, memor
 
 ## Start here
 
-- [Papers](data/papers.jsonl): 18 original research sources, including foundational and more recent work.
-- [Techniques](data/techniques.jsonl): 18 reusable mechanisms, with inputs and outputs.
-- [Results](data/results.jsonl): 18 source-reported observations, not independent reproductions.
+- [Papers](data/papers.jsonl): 20 original research sources, including foundational and more recent work.
+- [Techniques](data/techniques.jsonl): 20 reusable mechanisms, with inputs and outputs.
+- [Results](data/results.jsonl): 20 source-reported observations, not independent reproductions.
 - [Limitations](data/limitations.jsonl) and [artifacts](data/artifacts.jsonl): scope, reproducibility leads and source links.
 - [Architectures](data/architectures.jsonl): components plus 3 untested system compositions.
-- [Relationships](data/relationships.jsonl): 12 explicitly labeled hypotheses about how techniques combine.
-- [Experiments](data/experiments.jsonl): 5 planned comparisons designed to falsify the hypotheses.
+- [Relationships](data/relationships.jsonl): 14 explicitly labeled hypotheses about how techniques combine.
+- [Experiments](data/experiments.jsonl): 6 planned comparisons designed to falsify the hypotheses.
+- [Discoveries](data/discoveries.jsonl): search history and screening decisions.
 - [Runs](data/runs.jsonl): empty until experiments actually execute.
 
 Read [the record contract](docs/record-contract.md), [the research ingestion workflow](docs/ingestion.md), and [the experiment roadmap](docs/roadmap.md).
 
 ## Status
 
-Seed collection, 2026-12-24. alphaXiv MCP access was unavailable in the collection environment, so original arXiv sources were used. A paper screened only at abstract level is marked accordingly. Exact paper version is null if not verified. Artifact links do not imply inspected code or reproduction. No independent experiments have run, no system has achieved the 20 W target, and no cross-paper leaderboard is warranted.
+Seed collection, 2026-12-24. The initial 18 sources were retrieved from original arXiv because alphaXiv access was unavailable. After account connection, alphaXiv MCP was tested successfully: 15 discovery hits, two PDFs inspected and added, and implementation lookup completed for both. A paper screened only at abstract level is marked accordingly. Exact paper version is null if not verified. Artifact links do not imply inspected code or reproduction. No independent experiments have run, no system has achieved the 20 W target, and no cross-paper leaderboard is warranted.
 
 The next step is to measure a reproducible local baseline, then test combinations on held-out tasks. Add full evidence and contrary results before drawing architectural conclusions.

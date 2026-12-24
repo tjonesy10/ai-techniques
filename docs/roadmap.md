@@ -17,6 +17,7 @@ These systems are hypotheses, not implementation or benchmark claims.
 - X03: independent verification of creative search and known-invalid candidates.
 - X04: durable work and safe handoffs under injected failure and restarts.
 - X05: compare neural architecture alternatives on matching local budgets. Defer expensive training and unsupported hardware.
+- X06: search compositions subject to energy, time, working memory, data and quality constraints; static smallest-adequate baseline must be competitive.
 
 Freeze task suites and held-out examples before measuring. Use same-model controls where possible and blind independent acceptance. Report per-task outcomes, failure modes, human review time, cost and all failed runs. Do not claim general intelligence from a narrow success.
 

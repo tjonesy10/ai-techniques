@@ -13,6 +13,7 @@ One UTF-8 JSON object per line; stable IDs and explicit references. Null means u
 | Architecture | Component or candidate composition, inputs/outputs or flow, technique IDs, claim status |
 | Relationship | Directional technique relationship, testable premise, hypothesis status |
 | Experiment | Baseline, design, metrics, acceptance and stop rules, runs |
+| Discovery | Search question, actual retrieval route, date, returned IDs, reviewed paper IDs, status |
 | Run | Actual test record: experiment ID, date, frozen dataset/hash, environment and versions, configuration, repetitions/seeds, measured values, uncertainty, logs, cost, failures, verdict |
 
 For quantitative comparisons add baseline identifier, normalization, sample count, uncertainty, model/checkpoint, prompt template, hardware, runtime, software revision, data split and settings as known. Keep predicted/estimated/simulated quantities separate from measured ones, and source-reported measurements separate from independently reproduced measurements. If a field cannot be sourced, leave it null and explain.
