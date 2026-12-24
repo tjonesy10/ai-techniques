@@ -1,0 +1,28 @@
+# Record contract
+
+One UTF-8 JSON object per line; stable IDs and explicit references. Null means unknown, never zero or false. Preserve paper revisions. Keep raw source, author observations, researcher interpretations and test results separate.
+
+| Record | What it stores |
+|---|---|
+| Question | Falsifiable question, acceptance metrics, priority |
+| Paper | arXiv ID, exact version when checked, canonical URL, retrieval date/method, screening depth, questions |
+| Technique | One mechanism, input/output, layer, source locator, implementation readiness |
+| Result | One reported finding and numerical measurements with units, scope, benchmark, evidence type, verification status, power boundary |
+| Limitation | Scope/confounds, source locator, assessment kind |
+| Artifact | Code/data/model/paper link, version, access status, license, revision |
+| Architecture | Component or candidate composition, inputs/outputs or flow, technique IDs, claim status |
+| Relationship | Directional technique relationship, testable premise, hypothesis status |
+| Experiment | Baseline, design, metrics, acceptance and stop rules, runs |
+| Run | Actual test record: experiment ID, date, frozen dataset/hash, environment and versions, configuration, repetitions/seeds, measured values, uncertainty, logs, cost, failures, verdict |
+
+For quantitative comparisons add baseline identifier, normalization, sample count, uncertainty, model/checkpoint, prompt template, hardware, runtime, software revision, data split and settings as known. Keep predicted/estimated/simulated quantities separate from measured ones, and source-reported measurements separate from independently reproduced measurements. If a field cannot be sourced, leave it null and explain.
+
+## Energy boundary
+
+The primary operating target is average **whole local system input power**, from calibrated wall meter or documented equivalent DC input, over a declared representative duty cycle. Include idle, startup, memory/storage, model loads, tools and retries. Record active mean and peak separately. For a fixed workload, energy in joules is the integral of input watts over elapsed seconds. Report total joules divided by independently accepted outcomes; if none pass, report zero successes and total energy, not finite joules/success. Include wall-input boundary, meter calibration, sampling rate, workload timing, concurrent tasks, ambient temperature and uncertainty. Report external compute separately; a cloud API must not silently count as zero energy. Training and embodied hardware energy are separate accounting categories.
+
+Only compare a Pareto frontier across identical workload, acceptance rubric, hardware/boundary and budgets, or clearly stratified comparable groups. Do not combine energy ratios from unrelated papers or convert price, token count, TDP or configured power limits to measured watts.
+
+## Revision and verification
+
+New paper versions append or supersede prior records with explicit provenance; new findings do not silently rewrite old claims. A failed replication is a result, not deletion. Validate every ID and reference before committing. Do not store private data, API tokens, or full copyrighted paper text.

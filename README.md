@@ -1,1 +1,28 @@
 # ai-techniques
+
+A research observatory and experiment backlog for building capable, dependable AI under tight resource constraints. The central target is a system approaching 20 W of average operating power **while doing useful work**, not merely a low-power language model.
+
+## Research charter
+
+Treat architectures as composable hypotheses: compare dense attention, state-space and recurrent models, sparse experts, native low-bit models, neuromorphic computation, symbolic planning, retrieval, deterministic tools, specialist routing and persistent workflows. No architecture is the presumed winner.
+
+The [research questions](data/questions.jsonl) cover energy, architecture, memory, critical and creative thinking, continual learning, long-running work, world models, initiative, trust, resilience and self-improvement. Perfect memory is a target with separate tests for record integrity, retrieval, temporal updates, abstention, access and deletion. Literal guaranteed perfect recall is not assumed.
+
+## Start here
+
+- [Papers](data/papers.jsonl): 18 original research sources, including foundational and more recent work.
+- [Techniques](data/techniques.jsonl): 18 reusable mechanisms, with inputs and outputs.
+- [Results](data/results.jsonl): 18 source-reported observations, not independent reproductions.
+- [Limitations](data/limitations.jsonl) and [artifacts](data/artifacts.jsonl): scope, reproducibility leads and source links.
+- [Architectures](data/architectures.jsonl): components plus 3 untested system compositions.
+- [Relationships](data/relationships.jsonl): 12 explicitly labeled hypotheses about how techniques combine.
+- [Experiments](data/experiments.jsonl): 5 planned comparisons designed to falsify the hypotheses.
+- [Runs](data/runs.jsonl): empty until experiments actually execute.
+
+Read [the record contract](docs/record-contract.md), [the research ingestion workflow](docs/ingestion.md), and [the experiment roadmap](docs/roadmap.md).
+
+## Status
+
+Seed collection, 2026-12-24. alphaXiv MCP access was unavailable in the collection environment, so original arXiv sources were used. A paper screened only at abstract level is marked accordingly. Exact paper version is null if not verified. Artifact links do not imply inspected code or reproduction. No independent experiments have run, no system has achieved the 20 W target, and no cross-paper leaderboard is warranted.
+
+The next step is to measure a reproducible local baseline, then test combinations on held-out tasks. Add full evidence and contrary results before drawing architectural conclusions.
