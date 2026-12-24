@@ -5,7 +5,7 @@ Checkpoint: 2026-12-24. This is a dated handoff, not a live execution dashboard.
 ## Verified today
 
 - The repository contains 12 questions, 20 papers, 20 technique records, 20 result records, 20 limitation records, 21 artifact records, 19 architecture records (16 components and three candidate compositions), 14 hypothesized relationships, six planned experiments and one discovery record.
-- No independent experiment has run; `data/runs.jsonl` is empty. There is no runtime, automated ingestion pipeline, benchmark harness, measured hardware baseline, trained model, or proven 20 W architecture in this seed.
+- No independent experiment has run; `data/runs.jsonl` is empty. There is no cognitive runtime, automated ingestion pipeline, benchmark harness, measured hardware baseline, trained model, or proven 20 W architecture in this seed. The offline ledger validator and 13 tests are implemented and passed against the 153-record corpus (including deliberate corruption cases).
 - Initial 18 papers came from original arXiv sources when MCP was unavailable. Authorized alphaXiv MCP discovery, PDF query and code lookup have since been tested, with two papers added. The recorded search returned 15 candidates; 13 remain unscreened. See [discovery log](../data/discoveries.jsonl).
 - No linked artifact is deemed runnable merely because it is recorded. Selected full-text reviews and abstract-only screens are distinguished. Recheck source claims before using them to justify implementation.
 
@@ -15,7 +15,7 @@ Pick the most valuable available item that is not claimed by another contributor
 
 | Priority | Work item | Ready when / done when |
 |---|---|---|
-| P0 | Validate corpus and build a reusable schema/reference checker | No new equipment required. Parse all JSONL files, check IDs/links/types, catch deliberate duplicates and dangling references, document a repeatable command. |
+| Done | Validate corpus and build a reusable schema/reference checker | `python3 tools/validate_corpus.py` and `python3 -m unittest discover -s tests -v` passed. Structural integrity only; source claims are not independently verified. |
 | P0 | Define frozen cognitive fixtures and an independent evaluator | No model or meter required for exact fixtures. Start with memory, contradictions, verifiable tasks and invalid/cheating cases; version development and held-out cases; prove judge rejects bad inputs. |
 | P0 | X01 measurement readiness and baseline | Identify actual available local hardware/runtime, meter and measurement boundary. Do not claim a measured result without calibrated input measurement. Freeze test suite and duty cycle; execute baseline if authorized and equipped. |
 | P1 | X02 memory/world-state pilot | Build exact event storage and replay verifier first. Compare chronological retrieval, typed state and reviewed rule learning with same-model controls; include stale updates and deletion. Record failures and held-out effects. |

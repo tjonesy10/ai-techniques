@@ -27,3 +27,7 @@ Only compare a Pareto frontier across identical workload, acceptance rubric, har
 ## Revision and verification
 
 New paper versions append or supersede prior records with explicit provenance; new findings do not silently rewrite old claims. A failed replication is a result, not deletion. Validate every ID and reference before committing. Do not store private data, API tokens, or full copyrighted paper text.
+
+## Automated integrity check
+
+Run `python3 tools/validate_corpus.py` and `python3 -m unittest discover -s tests -v`. This baseline checks required fields, strict JSON, unique IDs and arXiv revisions, typed references, internally consistent paper links, source locators, basic numeric constraints and reciprocal experiment/run references. New run rows must at minimum include `id`, `experiment_id`, and an actual-execution `status`; the experiment protocol still requires complete reproducibility evidence beyond these structural checks. Expand the checker and adversarial tests as the contract evolves. A passing checker does not establish source accuracy, valid measurements, or independent replication.

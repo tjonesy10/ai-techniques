@@ -24,6 +24,17 @@ The [research questions](data/questions.jsonl) cover energy, architecture, memor
 
 Read [the record contract](docs/record-contract.md), [the research ingestion workflow](docs/ingestion.md), and [the experiment roadmap](docs/roadmap.md).
 
+## Validate the ledger
+
+From the repository root with Python 3.10+ (no third-party dependencies):
+
+```sh
+python3 tools/validate_corpus.py
+python3 -m unittest discover -s tests -v
+```
+
+The validator checks structure, IDs, reference types, selected provenance fields and run/experiment consistency. It does not certify scientific accuracy or reproduce source claims.
+
 ## Status
 
 Seed collection, 2026-12-24. The initial 18 sources were retrieved from original arXiv because alphaXiv access was unavailable. After account connection, alphaXiv MCP was tested successfully: 15 discovery hits, two PDFs inspected and added, and implementation lookup completed for both. A paper screened only at abstract level is marked accordingly. Exact paper version is null if not verified. Artifact links do not imply inspected code or reproduction. No independent experiments have run, no system has achieved the 20 W target, and no cross-paper leaderboard is warranted.
