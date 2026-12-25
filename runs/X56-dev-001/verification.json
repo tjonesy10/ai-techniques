@@ -1,0 +1,64 @@
+{
+  "rows": 90,
+  "actual_crashes": 48,
+  "concurrent_rows": 36,
+  "corruptions_rejected": 7,
+  "totals": {
+    "post": {
+      "charged": 198,
+      "started": 214,
+      "published": 87,
+      "attempts": 99,
+      "starts": 95,
+      "duplicate_starts": 8,
+      "stranded": 0,
+      "root_violation": 20,
+      "team_violation": 12,
+      "recovered": 0
+    },
+    "reserve": {
+      "charged": 162,
+      "started": 154,
+      "published": 63,
+      "attempts": 75,
+      "starts": 71,
+      "duplicate_starts": 8,
+      "stranded": 8,
+      "root_violation": 0,
+      "team_violation": 0,
+      "recovered": 0
+    },
+    "reconcile": {
+      "charged": 162,
+      "started": 154,
+      "published": 67,
+      "attempts": 75,
+      "starts": 71,
+      "duplicate_starts": 4,
+      "stranded": 8,
+      "root_violation": 0,
+      "team_violation": 0,
+      "recovered": 4
+    }
+  },
+  "phase": {
+    "post": {
+      "seq_published": 63,
+      "seq_starts": 71,
+      "receipt_published": 14,
+      "receipt_starts": 18
+    },
+    "reserve": {
+      "seq_published": 51,
+      "seq_starts": 59,
+      "receipt_published": 10,
+      "receipt_starts": 14
+    },
+    "reconcile": {
+      "seq_published": 55,
+      "seq_starts": 59,
+      "receipt_published": 14,
+      "receipt_starts": 14
+    }
+  }
+}
