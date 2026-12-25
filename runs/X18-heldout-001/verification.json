@@ -1,0 +1,73 @@
+{
+  "indexed_rows": 5500,
+  "label_count": 151,
+  "model_policy_count": 6,
+  "all_integer_metrics_match": true,
+  "rounded_near_boundary_checks": 0,
+  "integer_counts": {
+    "word": {
+      "always": {
+        "known_n": 4500,
+        "oos_n": 1000,
+        "known_accepted": 4500,
+        "known_correct": 4101,
+        "known_wrong": 399,
+        "known_rejected": 0,
+        "oos_accepted": 1000,
+        "oos_rejected": 0
+      },
+      "score": {
+        "known_n": 4500,
+        "oos_n": 1000,
+        "known_accepted": 3521,
+        "known_correct": 3442,
+        "known_wrong": 79,
+        "known_rejected": 979,
+        "oos_accepted": 72,
+        "oos_rejected": 928
+      },
+      "score_gap": {
+        "known_n": 4500,
+        "oos_n": 1000,
+        "known_accepted": 3521,
+        "known_correct": 3442,
+        "known_wrong": 79,
+        "known_rejected": 979,
+        "oos_accepted": 72,
+        "oos_rejected": 928
+      }
+    },
+    "wordchar": {
+      "always": {
+        "known_n": 4500,
+        "oos_n": 1000,
+        "known_accepted": 4500,
+        "known_correct": 4171,
+        "known_wrong": 329,
+        "known_rejected": 0,
+        "oos_accepted": 1000,
+        "oos_rejected": 0
+      },
+      "score": {
+        "known_n": 4500,
+        "oos_n": 1000,
+        "known_accepted": 3744,
+        "known_correct": 3665,
+        "known_wrong": 79,
+        "known_rejected": 756,
+        "oos_accepted": 77,
+        "oos_rejected": 923
+      },
+      "score_gap": {
+        "known_n": 4500,
+        "oos_n": 1000,
+        "known_accepted": 3744,
+        "known_correct": 3665,
+        "known_wrong": 79,
+        "known_rejected": 756,
+        "oos_accepted": 77,
+        "oos_rejected": 923
+      }
+    }
+  }
+}
