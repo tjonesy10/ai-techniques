@@ -16,11 +16,11 @@ This is a structural summary of recorded experiments, not an independent scienti
 | `artifacts` | 64 |
 | `architectures` | 56 |
 | `relationships` | 27 |
-| `experiments` | 80 |
+| `experiments` | 81 |
 | `discoveries` | 11 |
-| `runs` | 72 |
+| `runs` | 73 |
 
-Experiments: 80 (9 planned, 49 development completed, 22 held-out completed). Runs: 72 (71 completed, 1 aborted).
+Experiments: 81 (9 planned, 49 development completed, 23 held-out completed). Runs: 73 (72 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -38,6 +38,7 @@ A negative result is retained; it is not a missing experiment.
 | X51 | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | All three source gates >=90%, test selective accuracy only 38–42%; forced 102/98/109 vs lexical 116; 67/52/108 wrong accepted. Do not transfer confidence gates without domain-specific independent evidence. | [run](../runs/X51-heldout-001/README.md) · [protocol](svamp-specialist-proving-ground.md) |
 | X70 | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q08 World… | Negative result: copy wrong on all 120 tasks; no candidate fits all demonstrations and supports all tests under the fixed grammar (zero candidates). All three search policies abstained on all 120; depth expansion buys n… | [run](../runs/X70-heldout-001/README.md) · [protocol](arc-program-induction-proving-ground.md) |
 | X73 | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q08 World… | Prior and full union exact 1/120, wrong 0, abstained 119; edit-only exact 0/120, no supported programs. The sole candidate is geometry on 60c09cac. Added banks gave no new exact coverage; hypothesis disconfirmed. Copy 0… | [run](../runs/X73-heldout-001/README.md) · [protocol](arc-portfolio-heldout-proving-ground.md) |
+| X81 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q11… | Negative result: adaptive training reward improves ~13.38/13.75 per 450 clean/mask at same 225 rich calls, but frozen adaptive ties fixed margin and full-feedback routes in all 4 cells (408/436 clean; 374/407 mask). Cle… | [run](../runs/X81-heldout-001/README.md) · [protocol](contextual-bandit-learning-proving-ground.md) |
 
 ## All experiments
 
@@ -123,3 +124,4 @@ A negative result is retained; it is not a missing experiment.
 | X78 | Q02 Architecture; Q13 Computational and operational efficiency; Q14 Cost-effect… | Greedy or standard sampling from the pinned target model alone. | Speculative decoding versus greedy decode on a pinned local pair | planned | — | planned; no run |
 | X79 | Q02 Architecture; Q13 Computational and operational efficiency; Q14 Cost-effect… | Same pinned checkpoint in the highest locally runnable precision. | Post-training 4-bit or 8-bit quantization versus FP16 on a pinned small model | planned | — | planned; no run |
 | X80 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Frozen X55 margin-25 and margin-50 full counterfactual values; direct model, exact IPS, self-normalized IPS and deliberately false .5 prope… | Contextual-bandit off-policy evaluation with overlap and propensity faults | For margin-50 uniform, IPS RMSE .009147, DR .004976, SNIPS .005087, DM .002220. Opposed IPS .028274, DR .017357, SNIPS .017255; mean ESS 495 despite 9812 rows. Wrong constant propensity IPS mean .07050 vs oracle .64737;… | Candidate 1.846s, audit 3.100s, cumulative child peak 24,192 KiB. No new model inference or training beyond simple reward table. No actual streaming/remote cost or measured power. | [run](../runs/X80-dev-001/README.md) · [protocol](contextual-bandit-ope-proving-ground.md) |
+| X81 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q11… | Fixed smallest-margin and random quotas, uniform exploratory logging, full feedback learned bin scores, cheap/rich standalone and hindsight… | Quota-limited contextual bandit feedback for specialist routing on digits | Negative result: adaptive training reward improves ~13.38/13.75 per 450 clean/mask at same 225 rich calls, but frozen adaptive ties fixed margin and full-feedback routes in all 4 cells (408/436 clean; 374/407 mask). Cle… | 1.424s candidate test, 1.492s audit, 1.548s refit, peak cumulative child RSS 143,328 KiB. Cheap/rich scoring clean .000687/.04830s, mask .000292/.05870s (one batch; cold overhead… | [run](../runs/X81-heldout-001/README.md) · [protocol](contextual-bandit-learning-proving-ground.md) |

@@ -1,0 +1,211 @@
+{
+  "aggregates": {
+    "clean": {
+      "0": {
+        "cheap": {
+          "max": 355,
+          "mean_correct": 355,
+          "min": 355,
+          "n": 1
+        }
+      },
+      "111": {
+        "adaptive": {
+          "max": 408,
+          "mean_correct": 408,
+          "min": 408,
+          "n": 8
+        },
+        "full": {
+          "max": 408,
+          "mean_correct": 408,
+          "min": 408,
+          "n": 1
+        },
+        "margin": {
+          "max": 408,
+          "mean_correct": 408,
+          "min": 408,
+          "n": 1
+        },
+        "oracle": {
+          "max": 444,
+          "mean_correct": 444,
+          "min": 444,
+          "n": 1
+        },
+        "random": {
+          "max": 383,
+          "mean_correct": 377.375,
+          "min": 370,
+          "n": 8
+        },
+        "uniform": {
+          "max": 408,
+          "mean_correct": 408,
+          "min": 408,
+          "n": 8
+        }
+      },
+      "223": {
+        "adaptive": {
+          "max": 436,
+          "mean_correct": 436,
+          "min": 436,
+          "n": 8
+        },
+        "full": {
+          "max": 436,
+          "mean_correct": 436,
+          "min": 436,
+          "n": 1
+        },
+        "margin": {
+          "max": 436,
+          "mean_correct": 436,
+          "min": 436,
+          "n": 1
+        },
+        "oracle": {
+          "max": 444,
+          "mean_correct": 444,
+          "min": 444,
+          "n": 1
+        },
+        "random": {
+          "max": 406,
+          "mean_correct": 399.25,
+          "min": 395,
+          "n": 8
+        },
+        "uniform": {
+          "max": 436,
+          "mean_correct": 436,
+          "min": 436,
+          "n": 8
+        }
+      },
+      "447": {
+        "rich": {
+          "max": 442,
+          "mean_correct": 442,
+          "min": 442,
+          "n": 1
+        }
+      }
+    },
+    "mask": {
+      "0": {
+        "cheap": {
+          "max": 323,
+          "mean_correct": 323,
+          "min": 323,
+          "n": 1
+        }
+      },
+      "111": {
+        "adaptive": {
+          "max": 374,
+          "mean_correct": 374,
+          "min": 374,
+          "n": 8
+        },
+        "full": {
+          "max": 374,
+          "mean_correct": 374,
+          "min": 374,
+          "n": 1
+        },
+        "margin": {
+          "max": 374,
+          "mean_correct": 374,
+          "min": 374,
+          "n": 1
+        },
+        "oracle": {
+          "max": 431,
+          "mean_correct": 431,
+          "min": 431,
+          "n": 1
+        },
+        "random": {
+          "max": 355,
+          "mean_correct": 347.875,
+          "min": 340,
+          "n": 8
+        },
+        "uniform": {
+          "max": 376,
+          "mean_correct": 371.875,
+          "min": 355,
+          "n": 8
+        }
+      },
+      "223": {
+        "adaptive": {
+          "max": 407,
+          "mean_correct": 407,
+          "min": 407,
+          "n": 8
+        },
+        "full": {
+          "max": 407,
+          "mean_correct": 407,
+          "min": 407,
+          "n": 1
+        },
+        "margin": {
+          "max": 407,
+          "mean_correct": 407,
+          "min": 407,
+          "n": 1
+        },
+        "oracle": {
+          "max": 431,
+          "mean_correct": 431,
+          "min": 431,
+          "n": 1
+        },
+        "random": {
+          "max": 384,
+          "mean_correct": 374.75,
+          "min": 371,
+          "n": 8
+        },
+        "uniform": {
+          "max": 407,
+          "mean_correct": 405.75,
+          "min": 397,
+          "n": 8
+        }
+      },
+      "447": {
+        "rich": {
+          "max": 425,
+          "mean_correct": 425,
+          "min": 425,
+          "n": 1
+        }
+      }
+    }
+  },
+  "controls": [
+    "source_identity",
+    "chosen_reward",
+    "propensity",
+    "quota",
+    "prediction",
+    "rank_budget",
+    "missing_row"
+  ],
+  "dataset_sha": "87ff0c9e40dc7e2c0e34e7257799c2e3f3aec1a016363bb11cad869ec428a826",
+  "feedback": 14400,
+  "full_feedback": 1800,
+  "policy_rows": 112,
+  "sizes": [
+    900,
+    450,
+    447
+  ],
+  "test_predictions": 894
+}
