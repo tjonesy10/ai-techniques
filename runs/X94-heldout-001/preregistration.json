@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X94",
+  "experiment_id": "X94",
+  "registered_at": "2026-12-25T22:00:14.573Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "A subject-local ridge residual adapter on a frozen global model improves on global and local-only supervised baselines with few labeled windows, without modifying global state.",
+  "primary_metric": "Mean per-subject accuracy at five labeled windows per activity, evaluated separately in two directional support/query constructions.",
+  "baseline": "Global ridge, global logistic regression, local-only ridge and local nearest centroid; bias-only residual and residual ridge adapters.",
+  "heldout_split": "Official UCI HAR train subjects vs official test subjects. Within each test subject/activity, take first or last 20 windows as support reservoir; skip next two windows; score only remaining query. Supports nested 1/5/20 per class. Exclude subject/activity cell with <=22 rows and report; exclude subject only if any activity missing. Same query per shot within direction; directions share subjects.",
+  "success_threshold": "Residual ridge at 5 shots improves macro subject accuracy by >=2 percentage points over every listed nonadapted or local-only arm and bias-only in both directions; >=6/9 subjects beat global logistic in both directions (or >=2/3 eligible subjects if exclusions); global weights unchanged; independent score/partition/adapter audit passes.",
+  "analysis_plan": "Train standardized global ridge lambda=1 and sklearn LogisticRegression C=1 max_iter=1000 on official training only (constant column for ridge; regularized bias). Local ridge lambda=1 using same train normalization; residual ridge solves support Gram system K+I using residual one-hot minus frozen scores; bias-only adds mean support residual; centroid nearest squared distance. Fixed hyperparameters, no tuning. Report class/subject denominators, 1/5/20 shots, paired per-subject effects, adapter bytes, fit/inference time, RAM, no energy. Test directions deliberately not independent datasets; windows overlap adjacent ranges; gap reduces direct overlap if ordered, not proof of session independence. Report support labels as supplied, not RL or autonomous adaptation.",
+  "protocol_path": "docs/subject-adaptation-proving-ground.md",
+  "frozen_hash": "b9be8495748d45e453012b5a0e8e72daff13b2629918df099c4a22e3dc147a39"
+}
