@@ -1,0 +1,248 @@
+{
+  "maps": [
+    {
+      "name": "empty-48-48",
+      "cells": 2304,
+      "trials": [
+        {
+          "horizon": 16,
+          "policy": "never",
+          "invest_at": null,
+          "setup": 0,
+          "total": 397,
+          "elapsed": 0.0017590669999947295,
+          "regret_vs_best_fixed": 0
+        },
+        {
+          "horizon": 16,
+          "policy": "always",
+          "invest_at": 0,
+          "setup": 9216,
+          "total": 9613,
+          "elapsed": 0.01630682999999067,
+          "regret_vs_best_fixed": 9216
+        },
+        {
+          "horizon": 16,
+          "policy": "online",
+          "invest_at": null,
+          "setup": 0,
+          "total": 397,
+          "elapsed": 0.0021433019999790304,
+          "regret_vs_best_fixed": 0
+        },
+        {
+          "horizon": 128,
+          "policy": "never",
+          "invest_at": null,
+          "setup": 0,
+          "total": 4104,
+          "elapsed": 0.018094363999978214,
+          "regret_vs_best_fixed": 0
+        },
+        {
+          "horizon": 128,
+          "policy": "always",
+          "invest_at": 0,
+          "setup": 9216,
+          "total": 13320,
+          "elapsed": 0.03755158600000641,
+          "regret_vs_best_fixed": 9216
+        },
+        {
+          "horizon": 128,
+          "policy": "online",
+          "invest_at": null,
+          "setup": 0,
+          "total": 4104,
+          "elapsed": 0.011783408000013651,
+          "regret_vs_best_fixed": 0
+        }
+      ]
+    },
+    {
+      "name": "room-64-64-8",
+      "cells": 3232,
+      "trials": [
+        {
+          "horizon": 16,
+          "policy": "never",
+          "invest_at": null,
+          "setup": 0,
+          "total": 5327,
+          "elapsed": 0.0131880909999893,
+          "regret_vs_best_fixed": 0
+        },
+        {
+          "horizon": 16,
+          "policy": "always",
+          "invest_at": 0,
+          "setup": 12928,
+          "total": 14903,
+          "elapsed": 0.02245689599999423,
+          "regret_vs_best_fixed": 9576
+        },
+        {
+          "horizon": 16,
+          "policy": "online",
+          "invest_at": null,
+          "setup": 0,
+          "total": 5327,
+          "elapsed": 0.012459713999987798,
+          "regret_vs_best_fixed": 0
+        },
+        {
+          "horizon": 128,
+          "policy": "never",
+          "invest_at": null,
+          "setup": 0,
+          "total": 47577,
+          "elapsed": 0.11090733900002192,
+          "regret_vs_best_fixed": 17407
+        },
+        {
+          "horizon": 128,
+          "policy": "always",
+          "invest_at": 0,
+          "setup": 12928,
+          "total": 30170,
+          "elapsed": 0.07525149500000339,
+          "regret_vs_best_fixed": 0
+        },
+        {
+          "horizon": 128,
+          "policy": "online",
+          "invest_at": 8,
+          "setup": 12928,
+          "total": 31757,
+          "elapsed": 0.07034068999999477,
+          "regret_vs_best_fixed": 1587
+        }
+      ]
+    },
+    {
+      "name": "random-64-64-10",
+      "cells": 3687,
+      "trials": [
+        {
+          "horizon": 16,
+          "policy": "never",
+          "invest_at": null,
+          "setup": 0,
+          "total": 1389,
+          "elapsed": 0.0072196370000199295,
+          "regret_vs_best_fixed": 0
+        },
+        {
+          "horizon": 16,
+          "policy": "always",
+          "invest_at": 0,
+          "setup": 14748,
+          "total": 15948,
+          "elapsed": 0.02162780099999395,
+          "regret_vs_best_fixed": 14559
+        },
+        {
+          "horizon": 16,
+          "policy": "online",
+          "invest_at": null,
+          "setup": 0,
+          "total": 1389,
+          "elapsed": 0.004322022999986075,
+          "regret_vs_best_fixed": 0
+        },
+        {
+          "horizon": 128,
+          "policy": "never",
+          "invest_at": null,
+          "setup": 0,
+          "total": 10485,
+          "elapsed": 0.02668623499999967,
+          "regret_vs_best_fixed": 0
+        },
+        {
+          "horizon": 128,
+          "policy": "always",
+          "invest_at": 0,
+          "setup": 14748,
+          "total": 24146,
+          "elapsed": 0.050804292000009355,
+          "regret_vs_best_fixed": 13661
+        },
+        {
+          "horizon": 128,
+          "policy": "online",
+          "invest_at": null,
+          "setup": 0,
+          "total": 10485,
+          "elapsed": 0.03120510200000126,
+          "regret_vs_best_fixed": 0
+        }
+      ]
+    },
+    {
+      "name": "maze-128-128-10",
+      "cells": 14818,
+      "trials": [
+        {
+          "horizon": 16,
+          "policy": "never",
+          "invest_at": null,
+          "setup": 0,
+          "total": 71896,
+          "elapsed": 0.15354427899998768,
+          "regret_vs_best_fixed": 2532
+        },
+        {
+          "horizon": 16,
+          "policy": "always",
+          "invest_at": 0,
+          "setup": 59272,
+          "total": 69364,
+          "elapsed": 0.11031855400000268,
+          "regret_vs_best_fixed": 0
+        },
+        {
+          "horizon": 16,
+          "policy": "online",
+          "invest_at": null,
+          "setup": 0,
+          "total": 71896,
+          "elapsed": 0.15770795500000645,
+          "regret_vs_best_fixed": 2532
+        },
+        {
+          "horizon": 128,
+          "policy": "never",
+          "invest_at": null,
+          "setup": 0,
+          "total": 573425,
+          "elapsed": 1.341054010999983,
+          "regret_vs_best_fixed": 428314
+        },
+        {
+          "horizon": 128,
+          "policy": "always",
+          "invest_at": 0,
+          "setup": 59272,
+          "total": 145111,
+          "elapsed": 0.41490252200000555,
+          "regret_vs_best_fixed": 0
+        },
+        {
+          "horizon": 128,
+          "policy": "online",
+          "invest_at": 8,
+          "setup": 59272,
+          "total": 179237,
+          "elapsed": 0.47620667500001446,
+          "regret_vs_best_fixed": 34126
+        }
+      ]
+    }
+  ],
+  "verified_paths": 1728,
+  "corruptions_rejected": 6,
+  "audit_pops": 1653200,
+  "audit_seconds": 1.145323024999982
+}
