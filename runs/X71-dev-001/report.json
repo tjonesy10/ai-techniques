@@ -1,0 +1,116 @@
+{
+  "policies": {
+    "copy": {
+      "correct": 0,
+      "wrong": 120,
+      "abstained": 0,
+      "grid_attempts": 0,
+      "object_attempts": 0,
+      "grid_calls": 0,
+      "object_calls": 0,
+      "parser_builds": 0
+    },
+    "grid_first": {
+      "correct": 3,
+      "wrong": 0,
+      "abstained": 117,
+      "grid_attempts": 35932,
+      "object_attempts": 0,
+      "grid_calls": 63048,
+      "object_calls": 0,
+      "parser_builds": 0
+    },
+    "object_first": {
+      "correct": 4,
+      "wrong": 0,
+      "abstained": 116,
+      "grid_attempts": 0,
+      "object_attempts": 25087,
+      "grid_calls": 0,
+      "object_calls": 25491,
+      "parser_builds": 1000
+    },
+    "grid_then_object": {
+      "correct": 5,
+      "wrong": 0,
+      "abstained": 115,
+      "grid_attempts": 35932,
+      "object_attempts": 24845,
+      "grid_calls": 63048,
+      "object_calls": 25242,
+      "parser_builds": 983
+    },
+    "object_then_grid": {
+      "correct": 5,
+      "wrong": 0,
+      "abstained": 115,
+      "grid_attempts": 35308,
+      "object_attempts": 25087,
+      "grid_calls": 61907,
+      "object_calls": 25491,
+      "parser_builds": 1000
+    },
+    "grid_consensus": {
+      "correct": 3,
+      "wrong": 0,
+      "abstained": 117,
+      "grid_attempts": 36840,
+      "object_attempts": 0,
+      "grid_calls": 64933,
+      "object_calls": 0,
+      "parser_builds": 0
+    },
+    "object_consensus": {
+      "correct": 4,
+      "wrong": 0,
+      "abstained": 116,
+      "grid_attempts": 0,
+      "object_attempts": 25920,
+      "grid_calls": 0,
+      "object_calls": 27134,
+      "parser_builds": 1106
+    },
+    "union_consensus": {
+      "correct": 5,
+      "wrong": 0,
+      "abstained": 115,
+      "grid_attempts": 36840,
+      "object_attempts": 25920,
+      "grid_calls": 64933,
+      "object_calls": 27134,
+      "parser_builds": 1106
+    }
+  },
+  "coverage": {
+    "grid": 3,
+    "object": 4,
+    "union": 5,
+    "object_only": 2,
+    "grid_only": 1,
+    "grid_gold_candidate": 3,
+    "grid_ambiguous": 0,
+    "object_gold_candidate": 4,
+    "object_ambiguous": 0,
+    "union_gold_candidate": 5,
+    "union_ambiguous": 0
+  },
+  "total_candidates": {
+    "grid": 34,
+    "object": 244,
+    "union": 278
+  },
+  "task_count": 120,
+  "test_grids": 126,
+  "verified_grid_trials": 36840,
+  "verified_object_trials": 25920,
+  "corruptions_rejected": 6,
+  "candidate_seconds": 1.209957248001274,
+  "audit_seconds": 2.4606162779998613,
+  "unit_tests_passed": 5,
+  "wall_candidate_process_s": 1.3730925669999579,
+  "wall_audit_process_s": 2.5215748030000213,
+  "children_peak_kib": 29128,
+  "receipt_archive_sha256": "c3d2feee41edcce1fb695ec3295eec9c6f634163622c8b9bccc8ba0fed9b9080",
+  "receipt_archive_bytes": 464076,
+  "receipt_archive_encoded_chars": 19360
+}
