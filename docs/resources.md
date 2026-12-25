@@ -60,3 +60,7 @@ The [machine-readable catalog](../resources/huggingface.jsonl) records OpenFront
 5. Creativity: IdeaTrail process supervision and LiveIdeaBench prompts, paired blind judgments for usefulness and novelty, executable checks where feasible. Never grade novelty by matching historical references alone.
 
 At registration pin specific configs, source versions, source rights and split manifests, verify label semantics independently, document contamination and license screen, pre-register maximum budget and matched baselines. Preserve failure cases and source grouping. No training or evaluation claim yet.
+
+## Architecture and implementation resources
+
+- [Hybrid CLS-v2 source review](hybrid-cls-v2-review.md): constant-size adaptive memory, selected verbatim spans and exact fallback. Pinned static review identifies discrepancies between raw receipts and spill claims, and higher measured peak VRAM despite smaller register. Custom license; research reference only pending review. Prioritize independently measured cost and admission checks.
