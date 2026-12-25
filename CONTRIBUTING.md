@@ -32,6 +32,7 @@ An agent may perform several roles on a small task, but it must not call its own
 - `data/papers.jsonl`, `techniques.jsonl`, `results.jsonl`, `limitations.jsonl`, `artifacts.jsonl` — evidence from primary sources.
 - `data/architectures.jsonl`, `relationships.jsonl` — proposed components and composition hypotheses.
 - `data/experiments.jsonl`, `runs.jsonl` — planned comparisons versus actual executions.
+- `data/preregistrations.jsonl`, `replications.jsonl`, `frontier_points.jsonl` — frozen protocols, replication verdicts and frontier points.
 - `data/discoveries.jsonl` — search and screening history.
 - `docs/` — methods, decisions and project context. New durable decisions should be recorded with rationale, alternatives, evidence, and conditions for revisiting.
 - `docs/findings.md` — generated experiment scoreboard; rebuild with `python3 tools/build_findings.py`.
@@ -46,7 +47,10 @@ Before submitting, run from the root:
 ```sh
 python3 tools/validate_corpus.py
 python3 tools/validate_resources.py
+python3 tools/validate_prereg.py
 python3 tools/build_findings.py --check
+python3 tools/build_frontier.py --check
+python3 tools/build_site.py --check
 python3 tools/check_markdown_links.py
 python3 -m pip install -r requirements.txt
 python3 -m unittest discover -s tests -v

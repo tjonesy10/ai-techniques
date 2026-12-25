@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X34: Checked paraphrase normalization and semantic refusal boundary</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X34: Checked paraphrase normalization and semantic refusal boundary</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade B — B held-out, independently recounted, single split</p>
+<div class='card'><h2>Hypothesis</h2><p>A reversible and independently replayable normalization increases supported paraphrase coverage without discarding unsupported semantic operators</p>
+<p><strong>Baseline.</strong> Strict controlled parser and intentionally lossy sanitizer vs checked normalization plus certificate gate</p>
+<p><strong>Acceptance.</strong> &gt;=95% correct supported per source, zero wrong or unsafe accepted, checked improves changed-paraphrase coverage, all accepted independent labels and three receipt mutations rejected per accepted</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X34-heldout-001</code></p><p>Checked 896/896 correct supported, 0/768 unsafe unsupported accepts, 739/739 changed supported; strict 415/896 correct, 481 abstentions, 258/739 changed correct, 256 unsafe unsupported quantifier accepts (some/most treated as adjective tokens). Lossy 896/896 supported but 768/768 unsafe accepts. All 896 accepted normalized formula labels and 2688 corrupt normalization receipts verified/rejected. Do not expose raw old controlled parser as general-language entrypoint; guarded normalization is limited to explicitly tested operators.</p><p class='muted'>Report: runs/X34-heldout-001/report.json</p><p class='muted'>Protocol: docs/paraphrase-boundary-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

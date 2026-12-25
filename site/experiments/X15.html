@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X15: Ambiguous outcome recovery with non-idempotent destination</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X15: Ambiguous outcome recovery with non-idempotent destination</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade D — D single development run or weak verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Persistent intent plus authoritative scoped reconciliation resolves recoverable ambiguity without duplicates or false completion; otherwise safe waiting is necessary</p>
+<p><strong>Baseline.</strong> Blind replay; assume completion; conservative hold</p>
+<p><strong>Acceptance.</strong> 352 exact outcomes and cardinalities, 320 intentional exits, no false completion or duplicates for hold/reconcile; reconcile completes authoritative positive/negative cases and waits on weak or mismatched receipts</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X15-dev-001</code></p><p>Blind retry duplicates 40/88; assume completed falsely in 40/88. Hold completes 8 and waits 80; authoritative reconciliation completes 24 and waits 64, with zero duplicates or false completion. Assume&#x27;s 48 correct completions include unverified lucky guesses.</p><p class='muted'>Report: runs/X15-dev-001/report.json</p><p class='muted'>Protocol: docs/ambiguous-outcome-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

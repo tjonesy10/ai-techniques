@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X01: Energy baseline and routing</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X01: Energy baseline and routing</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade — — ungraded planned work</p>
+<div class='card'><h2>Hypothesis</h2><p>Measure full system before changing architecture</p>
+<p><strong>Baseline.</strong> One fixed small dense model with standard runtime and greedy decoding; separate no-model exact rules baseline.</p>
+<p><strong>Acceptance.</strong> At least 30 held-out tasks spanning extraction, reasoning, code and memory; no candidate wins unless quality is non-inferior within predeclared 5 percentage points. 20 W average is a separate gate, never inferred from TDP.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q01: Can a useful continuously available system approach 20 W average wall power without outsourcing its work?</li><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li></ul></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

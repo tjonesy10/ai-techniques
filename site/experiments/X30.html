@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X30: Durable dependency-aware workflow reuse</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X30: Durable dependency-aware workflow reuse</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Transitive dependency revision receipts preserve exact current artifacts and avoid whole-workflow recomputation; goal epoch remains independently checked</p>
+<p><strong>Baseline.</strong> Receipt-only and global revision cache</p>
+<p><strong>Acceptance.</strong> 33 exact scenario rows, six actual crashes, scoped/global zero invalid effects, scoped strictly fewer recomputations, four verifier controls</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X30-dev-001</code></p><p>Scoped revision receipts recompute 29/66 post-change stages versus 60/66 global (51.7% fewer); both have zero obsolete releases and no wrong draft; receipt-only has five wrong drafts and seven obsolete old plus seven obsolete current releases. All six crashes recovered and release retry identified.</p><p class='muted'>Report: runs/X30-dev-001/report.json</p><p class='muted'>Protocol: docs/workflow-dag-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

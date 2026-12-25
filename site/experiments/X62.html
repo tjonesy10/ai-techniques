@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X62: Selective one-slot clarification under fixed review budgets</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X62: Selective one-slot clarification under fixed review budgets</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade B — B held-out, independently recounted, single split</p>
+<div class='card'><h2>Hypothesis</h2><p>Predicting whether a specific clarification repairs the entire query is more useful than generic uncertainty; one-slot feedback can improve exact outcomes without reviewing every request, but may not intercept multi-slot mistakes.</p>
+<p><strong>Baseline.</strong> Unreviewed X61 model; uniformly random task and slot; lowest raw slot margin; select-column-only uncertainty. Oracle one-slot ceiling reported separately.</p>
+<p><strong>Acceptance.</strong> Exactly one authorized simulated slot answer per selected task, equal budgets, no edits to other slots except registered rerank, independent audit and &gt;=6 controls; report whether calibrated beats simple baselines, no target guarantee.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X62-heldout-001</code></p><p>Unreviewed 3166/4000. At 1000 simulated asks, raw margin gains 369, calibrated cascade 373, random 56; at 2000 asks, raw +526, cascade +543, random +111. Cascade 3709/4000, 291 still wrong. Complex calibration marginally beats simple margin; no actual human reliability claim.</p><p class='muted'>Report: runs/X62-heldout-001/README.md</p><p class='muted'>Protocol: docs/slot-clarification-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

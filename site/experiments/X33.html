@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X33: Source-bound proof and countermodel certificates on fresh logic rows</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X33: Source-bound proof and countermodel certificates on fresh logic rows</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade B — B held-out, independently recounted, single split</p>
+<div class='card'><h2>Hypothesis</h2><p>A small exact verifier can independently check grounded proof traces and countermodels, rejecting forged evidence while preserving valid external answers</p>
+<p><strong>Baseline.</strong> Final verdict only vs context/polarity bound proof or witness checker; independent SymPy full and cited-subset oracle</p>
+<p><strong>Acceptance.</strong> &gt;=95% coverage and &gt;=98% label agreement per source; all accepted certificates and cited subsets independently valid; all mutants and six unsupported texts rejected</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X33-heldout-001</code></p><p>512/512 external labels and 1024/1024 source-bound certificates verified. All 392 UNSAT cited clause and sentence subsets verified and cited 2311/6746 total source sentences (~65.7% fewer than full context counting per proof); 632 checked countermodels. Mutations all rejected (2048 stale/polarity, 632 countermodel, 1176 citation/conflict/unit, 8 missing branch). All six explicit unsupported inputs rejected.</p><p class='muted'>Report: runs/X33-heldout-001/report.json</p><p class='muted'>Protocol: docs/source-certificate-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

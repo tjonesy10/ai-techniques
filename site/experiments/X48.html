@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X48: CPU masked diffusion commitment schedule vs exact reconstruction</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X48: CPU masked diffusion commitment schedule vs exact reconstruction</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade D — D single development run or weak verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Iterative confidence-ranked commitments may improve exact reconstruction while keeping elapsed below sequential commitment; parallel may be cheaper but lower quality</p>
+<p><strong>Baseline.</strong> All four masks simultaneously or leftmost one per forward</p>
+<p><strong>Acceptance.</strong> 48 trace-complete receipts, independently reconstruct gold and policy steps, six negative controls rejected; scoped quality/resource tradeoffs only</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q01: Can a useful continuously available system approach 20 W average wall power without outsourcing its work?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X48-dev-001</code></p><p>Parallel one-shot wins matched total exact token count (22 vs 21 each) and elapsed (0.85s vs 1.76–3.47s); all equal 1/12 exact sentences, low quality.</p><p class='muted'>Report: runs/X48-dev-001/README.md</p><p class='muted'>Protocol: docs/mdlm-completion-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

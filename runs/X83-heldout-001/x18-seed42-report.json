@@ -1,0 +1,110 @@
+{
+  "started_at": "2026-12-25T17:56:18.735253+00:00",
+  "dataset_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "calibration_sha256": "8fc4f80440ce6566392244009fccbd5b3946aac2f1d69d2f6cee788d7ffb68df",
+  "test_rows": 5500,
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "models": {
+    "word": {
+      "inference_seconds": 0.0808786550000491,
+      "serialized_bytes": 13650244,
+      "always": {
+        "known_n": 4500,
+        "oos_n": 1000,
+        "known_accepted": 4500,
+        "known_correct": 4101,
+        "known_wrong": 399,
+        "known_rejected": 0,
+        "oos_accepted": 1000,
+        "oos_rejected": 0,
+        "known_coverage": 1.0,
+        "known_selective_accuracy": 0.9113333333333333,
+        "known_accuracy_including_rejections": 0.9113333333333333,
+        "oos_recall": 0.0
+      },
+      "score": {
+        "known_n": 4500,
+        "oos_n": 1000,
+        "known_accepted": 3521,
+        "known_correct": 3442,
+        "known_wrong": 79,
+        "known_rejected": 979,
+        "oos_accepted": 72,
+        "oos_rejected": 928,
+        "known_coverage": 0.7824444444444445,
+        "known_selective_accuracy": 0.9775631922749219,
+        "known_accuracy_including_rejections": 0.7648888888888888,
+        "oos_recall": 0.928
+      },
+      "score_gap": {
+        "known_n": 4500,
+        "oos_n": 1000,
+        "known_accepted": 3521,
+        "known_correct": 3442,
+        "known_wrong": 79,
+        "known_rejected": 979,
+        "oos_accepted": 72,
+        "oos_rejected": 928,
+        "known_coverage": 0.7824444444444445,
+        "known_selective_accuracy": 0.9775631922749219,
+        "known_accuracy_including_rejections": 0.7648888888888888,
+        "oos_recall": 0.928
+      }
+    },
+    "wordchar": {
+      "inference_seconds": 0.27050004699998453,
+      "serialized_bytes": 8717700,
+      "always": {
+        "known_n": 4500,
+        "oos_n": 1000,
+        "known_accepted": 4500,
+        "known_correct": 4171,
+        "known_wrong": 329,
+        "known_rejected": 0,
+        "oos_accepted": 1000,
+        "oos_rejected": 0,
+        "known_coverage": 1.0,
+        "known_selective_accuracy": 0.9268888888888889,
+        "known_accuracy_including_rejections": 0.9268888888888889,
+        "oos_recall": 0.0
+      },
+      "score": {
+        "known_n": 4500,
+        "oos_n": 1000,
+        "known_accepted": 3744,
+        "known_correct": 3665,
+        "known_wrong": 79,
+        "known_rejected": 756,
+        "oos_accepted": 77,
+        "oos_rejected": 923,
+        "known_coverage": 0.832,
+        "known_selective_accuracy": 0.9788995726495726,
+        "known_accuracy_including_rejections": 0.8144444444444444,
+        "oos_recall": 0.923
+      },
+      "score_gap": {
+        "known_n": 4500,
+        "oos_n": 1000,
+        "known_accepted": 3744,
+        "known_correct": 3665,
+        "known_wrong": 79,
+        "known_rejected": 756,
+        "oos_accepted": 77,
+        "oos_rejected": 923,
+        "known_coverage": 0.832,
+        "known_selective_accuracy": 0.9788995726495726,
+        "known_accuracy_including_rejections": 0.8144444444444444,
+        "oos_recall": 0.923
+      }
+    }
+  },
+  "completed_at": "2026-12-25T17:56:19.628223+00:00",
+  "model": "trained sparse linear SVMs; see frozen calibration",
+  "wall_power_w": null,
+  "total_energy_j": null
+}

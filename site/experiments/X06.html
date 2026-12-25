@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X06: Resource-constrained composition search</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X06: Resource-constrained composition search</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade — — ungraded planned work</p>
+<div class='card'><h2>Hypothesis</h2><p>Joint optimization over modular architectures finds better quality-resource trade-offs than picking a model size alone</p>
+<p><strong>Baseline.</strong> Best fixed small model and static per-task smallest-adequate selection on calibration tasks.</p>
+<p><strong>Acceptance.</strong> Exclude quality below predeclared threshold or policy violations; compare only same workload and hardware measurements. Maintain Pareto frontier rather than conceal trade-offs in one weighted score; report if static baseline wins. 20 W average is a distinct gate.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q01: Can a useful continuously available system approach 20 W average wall power without outsourcing its work?</li><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q12: Can it identify and test improvements to its own components under controlled budgets?</li></ul></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

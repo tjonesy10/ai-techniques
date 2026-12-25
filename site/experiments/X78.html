@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X78: Speculative decoding versus greedy decode on a pinned local pair</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X78: Speculative decoding versus greedy decode on a pinned local pair</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade B — B held-out, independently recounted, single split</p>
+<div class='card'><h2>Hypothesis</h2><p>A cheaper draft model can reduce wall time without changing the target distribution, or draft/verify overhead may erase the gain on CPU.</p>
+<p><strong>Baseline.</strong> Greedy or standard sampling from the pinned target model alone.</p>
+<p><strong>Acceptance.</strong> Independent replay of accept/reject decisions; no speedup claim without matched outputs.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X78-heldout-001</code></p><p>Held-out greedy outputs matched on 8/8 prompts, but speculative median elapsed 5.602s exceeded baseline 4.072s. Quality gate passed; speed gate failed; speculative decoding is not accepted on this CPU pair.</p><p class='muted'>Report: runs/X78-heldout-001/report.json</p><p class='muted'>Protocol: docs/speculative-cpu-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

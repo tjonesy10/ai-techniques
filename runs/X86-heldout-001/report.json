@@ -1,0 +1,107 @@
+{
+  "eval_returncode": 0,
+  "verify_returncode": 0,
+  "integer_match": true,
+  "source_hashes_match": true,
+  "repeat_expansion_match": true,
+  "verification": {
+    "maps": [
+      {
+        "name": "maze-128-128-1",
+        "setup": 32764,
+        "queries": 128,
+        "entries": 65536,
+        "serialized_bytes": 262144,
+        "prefix": {
+          "1": {
+            "manhattan": 7815,
+            "landmark": 33707
+          },
+          "8": {
+            "manhattan": 23569,
+            "landmark": 37097
+          },
+          "32": {
+            "manhattan": 88151,
+            "landmark": 49962
+          },
+          "128": {
+            "manhattan": 410588,
+            "landmark": 111480
+          }
+        },
+        "first_breakeven": 15,
+        "elapsed": {
+          "manhattan": 0.9143378189998543,
+          "landmark": 0.30402231299996174
+        },
+        "audit_pops": 591937,
+        "sources": [
+          {
+            "url": "https://movingai.com/benchmarks/mapf/maze-128-128-1.map.zip",
+            "member": "maze-128-128-1.map",
+            "sha256": "9ef42dc6c43a2b07364c9678b7501a6a7ff1fc7e61215abae6d34000ba8e70c9",
+            "archive_sha256": "95796c495114b91b342dd09b05f6c3d7e3f21b3fd91c620e73c345f3be362c5c"
+          },
+          {
+            "url": "https://movingai.com/benchmarks/mapf/maze-128-128-1.map-scen-random.zip",
+            "member": "maze-128-128-1-random-1.scen",
+            "sha256": "fc9bdd0ab63ff0c4ba49a173912991f120adfec10791c64f6aedf3c53c865c97",
+            "archive_sha256": "b78d82c18d8d614b3bb85e652004ec365daa822271fa06a2d4375fec60682419"
+          }
+        ]
+      },
+      {
+        "name": "random-64-64-20",
+        "setup": 13080,
+        "queries": 128,
+        "entries": 16384,
+        "serialized_bytes": 65536,
+        "prefix": {
+          "1": {
+            "manhattan": 57,
+            "landmark": 13136
+          },
+          "8": {
+            "manhattan": 652,
+            "landmark": 13561
+          },
+          "32": {
+            "manhattan": 2907,
+            "landmark": 15447
+          },
+          "128": {
+            "manhattan": 13636,
+            "landmark": 23375
+          }
+        },
+        "first_breakeven": null,
+        "elapsed": {
+          "manhattan": 0.03529653800006827,
+          "landmark": 0.05494132000001173
+        },
+        "audit_pops": 202196,
+        "sources": [
+          {
+            "url": "https://movingai.com/benchmarks/mapf/random-64-64-20.map.zip",
+            "member": "random-64-64-20.map",
+            "sha256": "0702bcc7df0529a819845c5d70050464c0946ae234881f27b9f4202b81f40c83",
+            "archive_sha256": "c7f497db3995e33c50dc3e273f9dac08826fd5dcfd5999c3009720bcd96f3566"
+          },
+          {
+            "url": "https://movingai.com/benchmarks/mapf/random-64-64-20.map-scen-random.zip",
+            "member": "random-64-64-20-random-1.scen",
+            "sha256": "579c46ad3adb5421e8fb22b5827e17c4571ddbe15afa02f36ab99305c74feca5",
+            "archive_sha256": "c8d54354580801e6245b4f40fc0f4de6440e433cb06620505615701a595c0a35"
+          }
+        ]
+      }
+    ],
+    "verified_paths": 512,
+    "corruptions_rejected": 6,
+    "audit_seconds": 0.7450802669999916
+  },
+  "verdict": "replicated",
+  "eval_stderr": "",
+  "verify_stderr": ""
+}

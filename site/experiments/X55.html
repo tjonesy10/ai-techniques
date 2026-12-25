@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X55: Paired-evidence inference under fixed rich-call budgets</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X55: Paired-evidence inference under fixed rich-call budgets</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade B — B held-out, independently recounted, single split</p>
+<div class='card'><h2>Hypothesis</h2><p>Paired lexical interaction features improve evidence-conditioned classification; low-margin routing saves rich computation without sacrificing much quality.</p>
+<p><strong>Baseline.</strong> Hypothesis-only diagnostic, cheap paired, rich paired, fixed random 25%/50% matched budget.</p>
+<p><strong>Acceptance.</strong> Rich &gt;=1pt above cheap; cascade within 1pt rich and beats random at 25% or 50%; independent source/route/aggregate audit and &gt;=5 negative controls.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X55-heldout-001</code></p><p>Rich 6573/9812 vs paired cheap 5612, hypothesis-only 5929. 25/50% margin 6012/6352 beats matched random 5842/6080 but neither within 1 pt rich. In 36 mixed-label identical-hypothesis groups, hyp-only 0, cheap 2, rich 14, margin50 11 all-correct. Registered cascade acceptance fails.</p><p class='muted'>Report: runs/X55-heldout-001/README.md</p><p class='muted'>Protocol: docs/snli-evidence-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

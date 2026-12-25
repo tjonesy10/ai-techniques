@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X12: Continual learning with unresolved evidence development benchmark</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X12: Continual learning with unresolved evidence development benchmark</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade D — D single development run or weak verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Persisting partial constraints enables transfer beyond verified individual atoms; compact hypothesis set matches raw replay, detects contradictory audit and resets on version change</p>
+<p><strong>Baseline.</strong> Stateless, verified-only atoms, strong raw observation replay; unversioned hypothesis state deliberate stale negative control</p>
+<p><strong>Acceptance.</strong> Judge controls rejected, compact/raw agree with no wrong answers; compact exceeds verified-only atom baseline; all eight faulty audits quarantined for compact/raw; unversioned wrong at least once. Report all negative/null results.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X12-dev-001</code></p><p>Compact and raw 192 correct, 0 wrong, 64 abstain, 160 probes; 96/96 frozen transfer each; caught all eight corrupted audits. Atomic 80 correct, 16 wrong, 160 abstain; unversioned 20 wrong. Compact checkpoint bytes total 15,358 vs raw 19,792 (22.4% smaller), not total storage or energy. All preregistered predictions met, no general continual learning or X02 completion.</p><p class='muted'>Report: runs/X12-dev-001/report.json</p><p class='muted'>Protocol: docs/learning-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>
