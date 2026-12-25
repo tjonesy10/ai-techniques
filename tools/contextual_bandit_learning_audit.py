@@ -1,6 +1,7 @@
 """Independent X81 source, feedback and routing audit."""
 import hashlib,json,sys,random,copy,statistics
 from pathlib import Path
+from collections import defaultdict
 import numpy as np
 from sklearn.datasets import load_digits
 MIX=("clean","mask");SEEDS=range(410,418)
@@ -76,6 +77,7 @@ def validate_keys(rows,n):
             expected|={(m,k,0,b) for k in ("margin","oracle","full")}
             expected|={(m,k,s,b) for k in ("random","uniform","adaptive") for s in SEEDS}
     assert len(rows)==len(expected) and {key(r) for r in rows}==expected
+def check_route(actual,expected):assert all(actual[j]==v for j,v in expected.items())
 def compare_rows(rows,ref):
     assert len(rows)==len(ref)
     for a,b in zip(rows,ref):
@@ -105,7 +107,7 @@ def audit(frozen,report):
             k=r["method"];seed=r["seed"]
             gain=f[k][str(seed)]["gains"] if k in ("uniform","adaptive") else f["full"]["gains"] if k=="full" else None
             e=selected(test_rows,r["budget"],f["cuts"],gain,k,seed)
-            assert all(r[j]==v for j,v in e.items())
+            check_route(r,e)
             ag[m,k,r["budget"]].append(r["correct"])
     out={}
     for (m,k,b),v in ag.items():out.setdefault(m,{}).setdefault(str(b),{})[k]={"mean_correct":statistics.mean(v),"min":min(v),"max":max(v),"n":len(v)}
@@ -123,7 +125,8 @@ def audit(frozen,report):
     reject("quota",lambda:check_train(dict(e,rich=e["rich"]+1),e))
     rows=report["rows"]["mask"];bad=copy.deepcopy(rows);bad[0][2]=(bad[0][2]+1)%10
     reject("prediction",lambda:compare_rows(bad,rows))
-    r=report["results"][-1];reject("rank_budget",lambda:eq(r["rich"]+1,r["budget"]))
+    r=report["results"][-1];k=r["method"];p=frozen["fits"][r["mix"]];gain=p[k][str(r["seed"])]["gains"];expected=selected(report["rows"][r["mix"]],r["budget"],p["cuts"],gain,k,r["seed"])
+    reject("rank_budget",lambda:check_route(dict(r,rich=r["rich"]+1),expected))
     reject("missing_row",lambda:validate_keys(report["results"][:-1],len(test)))
     return dict(dataset_sha=digest,sizes=[len(g) for g in groups],feedback=feedback,full_feedback=4*len(train),policy_rows=len(report["results"]),test_predictions=2*len(test),controls=controls,aggregates=out)
 if __name__=="__main__":
