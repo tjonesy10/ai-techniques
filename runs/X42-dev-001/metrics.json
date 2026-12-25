@@ -1,0 +1,182 @@
+{
+  "cases": 16,
+  "calls": 192,
+  "exact_baseline_correct": 16,
+  "arms": {
+    "ARLoop-0.6B/raw/1": {
+      "correct": 5,
+      "total": 16,
+      "seconds": 2.406870009999807,
+      "seconds_per_correct": 0.4813740019999614,
+      "tokens": 247,
+      "global_digit_correct": 0,
+      "by_family": {
+        "s": 1,
+        "m": 1,
+        "d": 3
+      }
+    },
+    "ARLoop-0.6B/raw/2": {
+      "correct": 5,
+      "total": 16,
+      "seconds": 4.652610661999972,
+      "seconds_per_correct": 0.9305221323999945,
+      "tokens": 247,
+      "global_digit_correct": 0,
+      "by_family": {
+        "s": 1,
+        "m": 1,
+        "d": 3
+      }
+    },
+    "ARLoop-0.6B/raw/3": {
+      "correct": 1,
+      "total": 16,
+      "seconds": 6.852413835999926,
+      "seconds_per_correct": 6.852413835999926,
+      "tokens": 247,
+      "global_digit_correct": 1,
+      "by_family": {
+        "s": 0,
+        "m": 1,
+        "d": 0
+      }
+    },
+    "ARLoop-0.6B/structured/1": {
+      "correct": 5,
+      "total": 16,
+      "seconds": 2.5592777469999533,
+      "seconds_per_correct": 0.5118555493999907,
+      "tokens": 255,
+      "global_digit_correct": 0,
+      "by_family": {
+        "s": 1,
+        "m": 1,
+        "d": 3
+      }
+    },
+    "ARLoop-0.6B/structured/2": {
+      "correct": 5,
+      "total": 16,
+      "seconds": 4.744263423999939,
+      "seconds_per_correct": 0.9488526847999879,
+      "tokens": 255,
+      "global_digit_correct": 0,
+      "by_family": {
+        "s": 1,
+        "m": 1,
+        "d": 3
+      }
+    },
+    "ARLoop-0.6B/structured/3": {
+      "correct": 1,
+      "total": 16,
+      "seconds": 7.145084440000119,
+      "seconds_per_correct": 7.145084440000119,
+      "tokens": 255,
+      "global_digit_correct": 0,
+      "by_family": {
+        "s": 0,
+        "m": 1,
+        "d": 0
+      }
+    },
+    "PreNormLoop-0.6B/raw/1": {
+      "correct": 5,
+      "total": 16,
+      "seconds": 1.7900094599997942,
+      "seconds_per_correct": 0.35800189199995885,
+      "tokens": 247,
+      "global_digit_correct": 0,
+      "by_family": {
+        "s": 1,
+        "m": 1,
+        "d": 3
+      }
+    },
+    "PreNormLoop-0.6B/raw/2": {
+      "correct": 5,
+      "total": 16,
+      "seconds": 3.457612936999965,
+      "seconds_per_correct": 0.691522587399993,
+      "tokens": 247,
+      "global_digit_correct": 0,
+      "by_family": {
+        "s": 1,
+        "m": 1,
+        "d": 3
+      }
+    },
+    "PreNormLoop-0.6B/raw/3": {
+      "correct": 1,
+      "total": 16,
+      "seconds": 5.0824698990001025,
+      "seconds_per_correct": 5.0824698990001025,
+      "tokens": 247,
+      "global_digit_correct": 1,
+      "by_family": {
+        "s": 0,
+        "m": 1,
+        "d": 0
+      }
+    },
+    "PreNormLoop-0.6B/structured/1": {
+      "correct": 5,
+      "total": 16,
+      "seconds": 1.7951649400000065,
+      "seconds_per_correct": 0.3590329880000013,
+      "tokens": 255,
+      "global_digit_correct": 0,
+      "by_family": {
+        "s": 1,
+        "m": 1,
+        "d": 3
+      }
+    },
+    "PreNormLoop-0.6B/structured/2": {
+      "correct": 5,
+      "total": 16,
+      "seconds": 3.4355917350001732,
+      "seconds_per_correct": 0.6871183470000346,
+      "tokens": 255,
+      "global_digit_correct": 0,
+      "by_family": {
+        "s": 1,
+        "m": 1,
+        "d": 3
+      }
+    },
+    "PreNormLoop-0.6B/structured/3": {
+      "correct": 1,
+      "total": 16,
+      "seconds": 5.201941325000121,
+      "seconds_per_correct": 5.201941325000121,
+      "tokens": 255,
+      "global_digit_correct": 1,
+      "by_family": {
+        "s": 0,
+        "m": 1,
+        "d": 0
+      }
+    }
+  },
+  "paired": {
+    "ARLoop-0.6B/raw/1_to_3": {
+      "improved": 1,
+      "regressed": 5
+    },
+    "ARLoop-0.6B/structured/1_to_3": {
+      "improved": 1,
+      "regressed": 5
+    },
+    "PreNormLoop-0.6B/raw/1_to_3": {
+      "improved": 1,
+      "regressed": 5
+    },
+    "PreNormLoop-0.6B/structured/1_to_3": {
+      "improved": 1,
+      "regressed": 5
+    }
+  },
+  "corruptions_rejected": 5
+}
