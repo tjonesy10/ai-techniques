@@ -1,0 +1,132 @@
+{
+  "cases": 12,
+  "outcomes": 48,
+  "stats": {
+    "parallel4|facts": {
+      "cases": 6,
+      "correct_tokens": 9,
+      "exact": 0,
+      "forwards": 6,
+      "seconds": 0.41042882000056125,
+      "seconds_per_correct_token": 0.04560320222228458,
+      "seconds_per_exact": null
+    },
+    "parallel4|all": {
+      "cases": 12,
+      "correct_tokens": 22,
+      "exact": 1,
+      "forwards": 12,
+      "seconds": 0.8516356069999347,
+      "seconds_per_correct_token": 0.03871070940908794,
+      "seconds_per_exact": 0.8516356069999347
+    },
+    "confidence2|facts": {
+      "cases": 6,
+      "correct_tokens": 9,
+      "exact": 0,
+      "forwards": 12,
+      "seconds": 0.8003102240004409,
+      "seconds_per_correct_token": 0.08892335822227121,
+      "seconds_per_exact": null
+    },
+    "confidence2|all": {
+      "cases": 12,
+      "correct_tokens": 21,
+      "exact": 1,
+      "forwards": 24,
+      "seconds": 1.7550212970004395,
+      "seconds_per_correct_token": 0.08357244271430664,
+      "seconds_per_exact": 1.7550212970004395
+    },
+    "left1|facts": {
+      "cases": 6,
+      "correct_tokens": 9,
+      "exact": 0,
+      "forwards": 24,
+      "seconds": 1.6239364359994397,
+      "seconds_per_correct_token": 0.1804373817777155,
+      "seconds_per_exact": null
+    },
+    "left1|all": {
+      "cases": 12,
+      "correct_tokens": 21,
+      "exact": 1,
+      "forwards": 48,
+      "seconds": 3.4027028269993025,
+      "seconds_per_correct_token": 0.16203346795234774,
+      "seconds_per_exact": 3.4027028269993025
+    },
+    "confidence1|facts": {
+      "cases": 6,
+      "correct_tokens": 9,
+      "exact": 0,
+      "forwards": 24,
+      "seconds": 1.6658371270000316,
+      "seconds_per_correct_token": 0.18509301411111462,
+      "seconds_per_exact": null
+    },
+    "confidence1|all": {
+      "cases": 12,
+      "correct_tokens": 21,
+      "exact": 1,
+      "forwards": 48,
+      "seconds": 3.473969889000273,
+      "seconds_per_correct_token": 0.16542713757144156,
+      "seconds_per_exact": 3.473969889000273
+    },
+    "left1|ordinary": {
+      "cases": 6,
+      "correct_tokens": 12,
+      "exact": 1,
+      "forwards": 24,
+      "seconds": 1.7787663909998628,
+      "seconds_per_correct_token": 0.1482305325833219,
+      "seconds_per_exact": 1.7787663909998628
+    },
+    "confidence1|ordinary": {
+      "cases": 6,
+      "correct_tokens": 12,
+      "exact": 1,
+      "forwards": 24,
+      "seconds": 1.8081327620002412,
+      "seconds_per_correct_token": 0.15067773016668676,
+      "seconds_per_exact": 1.8081327620002412
+    },
+    "parallel4|ordinary": {
+      "cases": 6,
+      "correct_tokens": 13,
+      "exact": 1,
+      "forwards": 6,
+      "seconds": 0.44120678699937343,
+      "seconds_per_correct_token": 0.03393898361533642,
+      "seconds_per_exact": 0.44120678699937343
+    },
+    "confidence2|ordinary": {
+      "cases": 6,
+      "correct_tokens": 12,
+      "exact": 1,
+      "forwards": 12,
+      "seconds": 0.9547110729999986,
+      "seconds_per_correct_token": 0.07955925608333321,
+      "seconds_per_exact": 0.9547110729999986
+    }
+  },
+  "paired_vs_parallel": {
+    "confidence2": {
+      "wins": 1,
+      "losses": 2,
+      "ties": 9
+    },
+    "left1": {
+      "wins": 0,
+      "losses": 1,
+      "ties": 11
+    },
+    "confidence1": {
+      "wins": 2,
+      "losses": 3,
+      "ties": 7
+    }
+  },
+  "corruptions_rejected": 6
+}
