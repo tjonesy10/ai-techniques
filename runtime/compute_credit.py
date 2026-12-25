@@ -70,7 +70,7 @@ def publish(db,j,attempt,post):
         if db.in_transaction:db.execute("ROLLBACK")
         raise
 
-def submit(path,j,policy="reconcile",fault=None,barrier=None):
+def submit(path,j,policy="reconcile",fault=None,barrier=None,work_fn=work):
     if policy not in ("post","reserve","reconcile"):raise ValueError("policy")
     with closing(connect(path)) as db:
         registered(db,j)
@@ -101,7 +101,7 @@ def submit(path,j,policy="reconcile",fault=None,barrier=None):
                 raise
         crash("reserved",fault)
         db.execute("INSERT INTO worker(attempt,units) VALUES(?,?)",(attempt,j.units))
-        value=work(j.payload,j.units)
+        value=work_fn(j.payload,j.units)
         crash("computed",fault)
         db.execute("UPDATE worker SET result=? WHERE attempt=?",(value,attempt))
         crash("receipt",fault)
