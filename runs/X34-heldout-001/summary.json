@@ -1,0 +1,768 @@
+{
+  "ordinary": {
+    "totals": {
+      "strict": {
+        "rows": 832,
+        "changed": 739,
+        "supported": 448,
+        "correct": 223,
+        "wrong_answer": 0,
+        "abstain_supported": 225,
+        "elapsed_ns": 457172322,
+        "unsupported": 384,
+        "unsafe_accept": 128
+      },
+      "checked": {
+        "rows": 832,
+        "changed": 739,
+        "supported": 448,
+        "correct": 448,
+        "wrong_answer": 0,
+        "abstain_supported": 0,
+        "elapsed_ns": 653656250,
+        "unsupported": 384,
+        "unsafe_accept": 0
+      },
+      "lossy": {
+        "rows": 832,
+        "changed": 739,
+        "supported": 448,
+        "correct": 448,
+        "wrong_answer": 0,
+        "abstain_supported": 0,
+        "elapsed_ns": 1048072827,
+        "unsupported": 384,
+        "unsafe_accept": 384
+      }
+    },
+    "variants": {
+      "original": {
+        "strict": {
+          "rows": 64,
+          "changed": 0,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 82140371
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 0,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 87729796
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 0,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 83269955
+        }
+      },
+      "reordered": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 68777363
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 96319775
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 80686326
+        }
+      },
+      "postfix": {
+        "strict": {
+          "rows": 64,
+          "changed": 60,
+          "supported": 64,
+          "correct": 4,
+          "wrong_answer": 0,
+          "abstain_supported": 60,
+          "elapsed_ns": 4251117
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 60,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 91321839
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 60,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 83864739
+        }
+      },
+      "whenever": {
+        "strict": {
+          "rows": 64,
+          "changed": 60,
+          "supported": 64,
+          "correct": 4,
+          "wrong_answer": 0,
+          "abstain_supported": 60,
+          "elapsed_ns": 5023904
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 60,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 85709352
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 60,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 77175602
+        }
+      },
+      "contracted": {
+        "strict": {
+          "rows": 64,
+          "changed": 43,
+          "supported": 64,
+          "correct": 21,
+          "wrong_answer": 0,
+          "abstain_supported": 43,
+          "elapsed_ns": 34763483
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 43,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 90142282
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 43,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 79132441
+        }
+      },
+      "combined": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 2,
+          "wrong_answer": 0,
+          "abstain_supported": 62,
+          "elapsed_ns": 1531888
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 93246325
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 76249096
+        }
+      },
+      "negated_query": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 85577503
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 86562766
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 93333058
+        }
+      },
+      "probably_query": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 1241257
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 3334700
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 79808048
+        }
+      },
+      "unless_query": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 892101
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 2907469
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 83073347
+        }
+      },
+      "or_query": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 973919
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 4549720
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 78470503
+        }
+      },
+      "possibly_fact": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 1488129
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 2321335
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 76862179
+        }
+      },
+      "some_quantifier": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 84278465
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 3427677
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 75202855
+        }
+      },
+      "most_quantifier": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 86232822
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 6083214
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 80944678
+        }
+      }
+    }
+  },
+  "hard": {
+    "totals": {
+      "strict": {
+        "rows": 832,
+        "changed": 768,
+        "supported": 448,
+        "correct": 192,
+        "wrong_answer": 0,
+        "abstain_supported": 256,
+        "elapsed_ns": 229234601,
+        "unsupported": 384,
+        "unsafe_accept": 128
+      },
+      "checked": {
+        "rows": 832,
+        "changed": 768,
+        "supported": 448,
+        "correct": 448,
+        "wrong_answer": 0,
+        "abstain_supported": 0,
+        "elapsed_ns": 446849256,
+        "unsupported": 384,
+        "unsafe_accept": 0
+      },
+      "lossy": {
+        "rows": 832,
+        "changed": 768,
+        "supported": 448,
+        "correct": 448,
+        "wrong_answer": 0,
+        "abstain_supported": 0,
+        "elapsed_ns": 655484630,
+        "unsupported": 384,
+        "unsafe_accept": 384
+      }
+    },
+    "variants": {
+      "original": {
+        "strict": {
+          "rows": 64,
+          "changed": 0,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 40735148
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 0,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 57713134
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 0,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 48306592
+        }
+      },
+      "reordered": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 42274515
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 62632379
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 47205376
+        }
+      },
+      "postfix": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 0,
+          "wrong_answer": 0,
+          "abstain_supported": 64,
+          "elapsed_ns": 1379693
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 59018800
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 46651795
+        }
+      },
+      "whenever": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 0,
+          "wrong_answer": 0,
+          "abstain_supported": 64,
+          "elapsed_ns": 1281907
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 56834786
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 48479719
+        }
+      },
+      "contracted": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 0,
+          "wrong_answer": 0,
+          "abstain_supported": 64,
+          "elapsed_ns": 1923571
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 68714295
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 50557463
+        }
+      },
+      "combined": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 0,
+          "wrong_answer": 0,
+          "abstain_supported": 64,
+          "elapsed_ns": 1292045
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 59326710
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 54785855
+        }
+      },
+      "negated_query": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 45455273
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 57939765
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "supported": 64,
+          "correct": 64,
+          "wrong_answer": 0,
+          "abstain_supported": 0,
+          "elapsed_ns": 51132934
+        }
+      },
+      "probably_query": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 808699
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 4562852
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 49752551
+        }
+      },
+      "unless_query": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 828767
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 4000321
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 52471381
+        }
+      },
+      "or_query": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 679920
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 4473442
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 49139244
+        }
+      },
+      "possibly_fact": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 1368284
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 3498615
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 60821004
+        }
+      },
+      "some_quantifier": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 40296448
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 4140664
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 49445993
+        }
+      },
+      "most_quantifier": {
+        "strict": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 50910331
+        },
+        "checked": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 0,
+          "elapsed_ns": 3993493
+        },
+        "lossy": {
+          "rows": 64,
+          "changed": 64,
+          "unsupported": 64,
+          "unsafe_accept": 64,
+          "elapsed_ns": 46734723
+        }
+      }
+    }
+  },
+  "controls": {
+    "independent_accepted": 896,
+    "stale_source": 896,
+    "invented_fact": 896,
+    "missing_operation": 896
+  }
+}
