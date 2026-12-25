@@ -1,0 +1,53 @@
+{
+  "policies": {
+    "copy": {
+      "correct": 0,
+      "wrong": 120,
+      "abstained": 0,
+      "attempts": 0,
+      "calls": 0,
+      "exact_grids": 0
+    },
+    "shallow": {
+      "correct": 0,
+      "wrong": 0,
+      "abstained": 120,
+      "attempts": 2160,
+      "calls": 2168,
+      "exact_grids": 0
+    },
+    "shallow_first": {
+      "correct": 0,
+      "wrong": 0,
+      "abstained": 120,
+      "attempts": 36840,
+      "calls": 62006,
+      "exact_grids": 0
+    },
+    "consensus": {
+      "correct": 0,
+      "wrong": 0,
+      "abstained": 120,
+      "attempts": 36840,
+      "calls": 62006,
+      "exact_grids": 0
+    }
+  },
+  "task_count": 120,
+  "test_grid_count": 126,
+  "has_candidate": 0,
+  "ambiguous": 0,
+  "total_candidates": 0,
+  "corruptions_rejected": 6,
+  "verified_programs": 36840,
+  "candidate_elapsed": 0.31424511099979213,
+  "audit_seconds": 2.3215791370000147,
+  "manifest_verified": 120,
+  "unit_tests_passed": 3,
+  "wall_candidate_process_s": 0.44121907499999224,
+  "wall_audit_process_s": 2.3812790279999945,
+  "children_peak_kib": 24988,
+  "receipt_archive_sha256": "9cadb6fb7fb406b0453be40cf871ed6e65222203b9b5286e71df44a21f26ceda",
+  "receipt_archive_bytes": 176355,
+  "receipt_archive_encoded_chars": 7992
+}
