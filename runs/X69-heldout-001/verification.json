@@ -1,0 +1,814 @@
+{
+  "maps": [
+    {
+      "map": "empty-32-32",
+      "cells": 1024,
+      "trials": [
+        {
+          "policy": "never",
+          "prefix": {
+            "8": {
+              "total": 185,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.0005367659999819807,
+              "regret": 0
+            },
+            "16": {
+              "total": 382,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.0010417879999522484,
+              "regret": 0
+            },
+            "64": {
+              "total": 1359,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.0037042959992277247,
+              "regret": 0
+            },
+            "128": {
+              "total": 2868,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.010124917999632999,
+              "regret": 0
+            }
+          },
+          "investment": [],
+          "peak_table_bytes": 0
+        },
+        {
+          "policy": "one",
+          "prefix": {
+            "8": {
+              "total": 1209,
+              "setup": 1024,
+              "landmarks": 1,
+              "elapsed": 0.0015594350001038038,
+              "regret": 1024
+            },
+            "16": {
+              "total": 1406,
+              "setup": 1024,
+              "landmarks": 1,
+              "elapsed": 0.002117882999982612,
+              "regret": 1024
+            },
+            "64": {
+              "total": 2383,
+              "setup": 1024,
+              "landmarks": 1,
+              "elapsed": 0.010169070000301872,
+              "regret": 1024
+            },
+            "128": {
+              "total": 3892,
+              "setup": 1024,
+              "landmarks": 1,
+              "elapsed": 0.01681906999988314,
+              "regret": 1024
+            }
+          },
+          "investment": [
+            [
+              0,
+              1
+            ]
+          ],
+          "peak_table_bytes": 4096
+        },
+        {
+          "policy": "four",
+          "prefix": {
+            "8": {
+              "total": 4281,
+              "setup": 4096,
+              "landmarks": 4,
+              "elapsed": 0.011283766000019568,
+              "regret": 4096
+            },
+            "16": {
+              "total": 4478,
+              "setup": 4096,
+              "landmarks": 4,
+              "elapsed": 0.014022904999933417,
+              "regret": 4096
+            },
+            "64": {
+              "total": 5455,
+              "setup": 4096,
+              "landmarks": 4,
+              "elapsed": 0.021656154999504906,
+              "regret": 4096
+            },
+            "128": {
+              "total": 6964,
+              "setup": 4096,
+              "landmarks": 4,
+              "elapsed": 0.033099904999062346,
+              "regret": 4096
+            }
+          },
+          "investment": [
+            [
+              0,
+              4
+            ]
+          ],
+          "peak_table_bytes": 16384
+        },
+        {
+          "policy": "bulk",
+          "prefix": {
+            "8": {
+              "total": 185,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.0005741670000816157,
+              "regret": 0
+            },
+            "16": {
+              "total": 382,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.0011817640000799656,
+              "regret": 0
+            },
+            "64": {
+              "total": 1359,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.0056955650002237235,
+              "regret": 0
+            },
+            "128": {
+              "total": 2868,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.013966526999752205,
+              "regret": 0
+            }
+          },
+          "investment": [],
+          "peak_table_bytes": 0
+        },
+        {
+          "policy": "staged",
+          "prefix": {
+            "8": {
+              "total": 185,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.0004546569998638006,
+              "regret": 0
+            },
+            "16": {
+              "total": 382,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.003041719999941961,
+              "regret": 0
+            },
+            "64": {
+              "total": 1359,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.00750760999949307,
+              "regret": 0
+            },
+            "128": {
+              "total": 2868,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.01686639299930448,
+              "regret": 0
+            }
+          },
+          "investment": [],
+          "peak_table_bytes": 0
+        }
+      ]
+    },
+    {
+      "map": "room-64-64-16",
+      "cells": 3646,
+      "trials": [
+        {
+          "policy": "never",
+          "prefix": {
+            "8": {
+              "total": 3902,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.007741041000144833,
+              "regret": 0
+            },
+            "16": {
+              "total": 5977,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.011631739000335983,
+              "regret": 0
+            },
+            "64": {
+              "total": 39836,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.08243382799992105,
+              "regret": 18311
+            },
+            "128": {
+              "total": 82851,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.16592977399989195,
+              "regret": 54020
+            }
+          },
+          "investment": [],
+          "peak_table_bytes": 0
+        },
+        {
+          "policy": "one",
+          "prefix": {
+            "8": {
+              "total": 6109,
+              "setup": 3646,
+              "landmarks": 1,
+              "elapsed": 0.01339493000011771,
+              "regret": 2207
+            },
+            "16": {
+              "total": 7806,
+              "setup": 3646,
+              "landmarks": 1,
+              "elapsed": 0.020645345000161797,
+              "regret": 1829
+            },
+            "64": {
+              "total": 36014,
+              "setup": 3646,
+              "landmarks": 1,
+              "elapsed": 0.08614564400011204,
+              "regret": 14489
+            },
+            "128": {
+              "total": 71372,
+              "setup": 3646,
+              "landmarks": 1,
+              "elapsed": 0.1609683100004986,
+              "regret": 42541
+            }
+          },
+          "investment": [
+            [
+              0,
+              1
+            ]
+          ],
+          "peak_table_bytes": 16384
+        },
+        {
+          "policy": "four",
+          "prefix": {
+            "8": {
+              "total": 15245,
+              "setup": 14584,
+              "landmarks": 4,
+              "elapsed": 0.01945560900003329,
+              "regret": 11343
+            },
+            "16": {
+              "total": 15738,
+              "setup": 14584,
+              "landmarks": 4,
+              "elapsed": 0.021291263999842158,
+              "regret": 9761
+            },
+            "64": {
+              "total": 21525,
+              "setup": 14584,
+              "landmarks": 4,
+              "elapsed": 0.04521081099960611,
+              "regret": 0
+            },
+            "128": {
+              "total": 28831,
+              "setup": 14584,
+              "landmarks": 4,
+              "elapsed": 0.0707211220001227,
+              "regret": 0
+            }
+          },
+          "investment": [
+            [
+              0,
+              4
+            ]
+          ],
+          "peak_table_bytes": 65536
+        },
+        {
+          "policy": "bulk",
+          "prefix": {
+            "8": {
+              "total": 3902,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.007060518999992382,
+              "regret": 0
+            },
+            "16": {
+              "total": 5977,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.011065708999922208,
+              "regret": 0
+            },
+            "64": {
+              "total": 50103,
+              "setup": 14584,
+              "landmarks": 4,
+              "elapsed": 0.08497685200029537,
+              "regret": 28578
+            },
+            "128": {
+              "total": 57409,
+              "setup": 14584,
+              "landmarks": 4,
+              "elapsed": 0.10991684400028134,
+              "regret": 28578
+            }
+          },
+          "investment": [
+            [
+              50,
+              4
+            ]
+          ],
+          "peak_table_bytes": 65536
+        },
+        {
+          "policy": "staged",
+          "prefix": {
+            "8": {
+              "total": 3902,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.007494362999977966,
+              "regret": 0
+            },
+            "16": {
+              "total": 5977,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.011538702999928319,
+              "regret": 0
+            },
+            "64": {
+              "total": 32929,
+              "setup": 7292,
+              "landmarks": 2,
+              "elapsed": 0.0645068960000117,
+              "regret": 11404
+            },
+            "128": {
+              "total": 45073,
+              "setup": 10938,
+              "landmarks": 3,
+              "elapsed": 0.09730771200008803,
+              "regret": 16242
+            }
+          },
+          "investment": [
+            [
+              18,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              73,
+              1
+            ]
+          ],
+          "peak_table_bytes": 49152
+        }
+      ]
+    },
+    {
+      "map": "random-32-32-20",
+      "cells": 819,
+      "trials": [
+        {
+          "policy": "never",
+          "prefix": {
+            "8": {
+              "total": 395,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.000886228000013034,
+              "regret": 0
+            },
+            "16": {
+              "total": 742,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.001603794000175185,
+              "regret": 0
+            },
+            "64": {
+              "total": 2892,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.006315142000175911,
+              "regret": 0
+            },
+            "128": {
+              "total": 5844,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.013096222999706697,
+              "regret": 0
+            }
+          },
+          "investment": [],
+          "peak_table_bytes": 0
+        },
+        {
+          "policy": "one",
+          "prefix": {
+            "8": {
+              "total": 1203,
+              "setup": 819,
+              "landmarks": 1,
+              "elapsed": 0.0016028940001433511,
+              "regret": 808
+            },
+            "16": {
+              "total": 1523,
+              "setup": 819,
+              "landmarks": 1,
+              "elapsed": 0.002401640000016414,
+              "regret": 781
+            },
+            "64": {
+              "total": 3606,
+              "setup": 819,
+              "landmarks": 1,
+              "elapsed": 0.007574612000098568,
+              "regret": 714
+            },
+            "128": {
+              "total": 6306,
+              "setup": 819,
+              "landmarks": 1,
+              "elapsed": 0.014692853000042305,
+              "regret": 462
+            }
+          },
+          "investment": [
+            [
+              0,
+              1
+            ]
+          ],
+          "peak_table_bytes": 4096
+        },
+        {
+          "policy": "four",
+          "prefix": {
+            "8": {
+              "total": 3559,
+              "setup": 3276,
+              "landmarks": 4,
+              "elapsed": 0.0044333710001183135,
+              "regret": 3164
+            },
+            "16": {
+              "total": 3773,
+              "setup": 3276,
+              "landmarks": 4,
+              "elapsed": 0.005134761000363142,
+              "regret": 3031
+            },
+            "64": {
+              "total": 5561,
+              "setup": 3276,
+              "landmarks": 4,
+              "elapsed": 0.010787349000111135,
+              "regret": 2669
+            },
+            "128": {
+              "total": 7826,
+              "setup": 3276,
+              "landmarks": 4,
+              "elapsed": 0.019440469000301164,
+              "regret": 1982
+            }
+          },
+          "investment": [
+            [
+              0,
+              4
+            ]
+          ],
+          "peak_table_bytes": 16384
+        },
+        {
+          "policy": "bulk",
+          "prefix": {
+            "8": {
+              "total": 395,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.0007578739998734818,
+              "regret": 0
+            },
+            "16": {
+              "total": 742,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.0014636589997962801,
+              "regret": 0
+            },
+            "64": {
+              "total": 2892,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.00620018600000094,
+              "regret": 0
+            },
+            "128": {
+              "total": 5844,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.012506474999554484,
+              "regret": 0
+            }
+          },
+          "investment": [],
+          "peak_table_bytes": 0
+        },
+        {
+          "policy": "staged",
+          "prefix": {
+            "8": {
+              "total": 395,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.0011092370001506424,
+              "regret": 0
+            },
+            "16": {
+              "total": 742,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.0017602650001435904,
+              "regret": 0
+            },
+            "64": {
+              "total": 2892,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.0068016249998663625,
+              "regret": 0
+            },
+            "128": {
+              "total": 6411,
+              "setup": 819,
+              "landmarks": 1,
+              "elapsed": 0.014452899000502839,
+              "regret": 567
+            }
+          },
+          "investment": [
+            [
+              84,
+              1
+            ]
+          ],
+          "peak_table_bytes": 4096
+        }
+      ]
+    },
+    {
+      "map": "maze-128-128-2",
+      "cells": 10858,
+      "trials": [
+        {
+          "policy": "never",
+          "prefix": {
+            "8": {
+              "total": 36359,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.08981996000022718,
+              "regret": 5439
+            },
+            "16": {
+              "total": 64692,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.14114169000015409,
+              "regret": 20226
+            },
+            "64": {
+              "total": 312641,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.5772251140003846,
+              "regret": 207255
+            },
+            "128": {
+              "total": 590454,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 1.1368244460001051,
+              "regret": 433706
+            }
+          },
+          "investment": [],
+          "peak_table_bytes": 0
+        },
+        {
+          "policy": "one",
+          "prefix": {
+            "8": {
+              "total": 30920,
+              "setup": 10858,
+              "landmarks": 1,
+              "elapsed": 0.05532337099987217,
+              "regret": 0
+            },
+            "16": {
+              "total": 44466,
+              "setup": 10858,
+              "landmarks": 1,
+              "elapsed": 0.0871416989999716,
+              "regret": 0
+            },
+            "64": {
+              "total": 170719,
+              "setup": 10858,
+              "landmarks": 1,
+              "elapsed": 0.3724831870002845,
+              "regret": 65333
+            },
+            "128": {
+              "total": 300792,
+              "setup": 10858,
+              "landmarks": 1,
+              "elapsed": 0.6776167190010938,
+              "regret": 144044
+            }
+          },
+          "investment": [
+            [
+              0,
+              1
+            ]
+          ],
+          "peak_table_bytes": 65536
+        },
+        {
+          "policy": "four",
+          "prefix": {
+            "8": {
+              "total": 52363,
+              "setup": 43432,
+              "landmarks": 4,
+              "elapsed": 0.07743777400003182,
+              "regret": 21443
+            },
+            "16": {
+              "total": 56977,
+              "setup": 43432,
+              "landmarks": 4,
+              "elapsed": 0.09352042400018945,
+              "regret": 12511
+            },
+            "64": {
+              "total": 105386,
+              "setup": 43432,
+              "landmarks": 4,
+              "elapsed": 0.2645592840001427,
+              "regret": 0
+            },
+            "128": {
+              "total": 156748,
+              "setup": 43432,
+              "landmarks": 4,
+              "elapsed": 0.45620885400057887,
+              "regret": 0
+            }
+          },
+          "investment": [
+            [
+              0,
+              4
+            ]
+          ],
+          "peak_table_bytes": 262144
+        },
+        {
+          "policy": "bulk",
+          "prefix": {
+            "8": {
+              "total": 36359,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.06382728300002327,
+              "regret": 5439
+            },
+            "16": {
+              "total": 64692,
+              "setup": 0,
+              "landmarks": 0,
+              "elapsed": 0.11403884800006381,
+              "regret": 20226
+            },
+            "64": {
+              "total": 184577,
+              "setup": 43432,
+              "landmarks": 4,
+              "elapsed": 0.36765283400018234,
+              "regret": 79191
+            },
+            "128": {
+              "total": 235939,
+              "setup": 43432,
+              "landmarks": 4,
+              "elapsed": 0.5630519940001477,
+              "regret": 79191
+            }
+          },
+          "investment": [
+            [
+              22,
+              4
+            ]
+          ],
+          "peak_table_bytes": 262144
+        },
+        {
+          "policy": "staged",
+          "prefix": {
+            "8": {
+              "total": 44928,
+              "setup": 10858,
+              "landmarks": 1,
+              "elapsed": 0.0697620350000534,
+              "regret": 14008
+            },
+            "16": {
+              "total": 58474,
+              "setup": 10858,
+              "landmarks": 1,
+              "elapsed": 0.10044966000009481,
+              "regret": 14008
+            },
+            "64": {
+              "total": 147493,
+              "setup": 32574,
+              "landmarks": 3,
+              "elapsed": 0.30802834900043763,
+              "regret": 42107
+            },
+            "128": {
+              "total": 200620,
+              "setup": 32574,
+              "landmarks": 3,
+              "elapsed": 0.48917550400074106,
+              "regret": 43872
+            }
+          },
+          "investment": [
+            [
+              7,
+              1
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              59,
+              1
+            ]
+          ],
+          "peak_table_bytes": 196608
+        }
+      ]
+    }
+  ],
+  "verified_paths": 2560,
+  "corruptions_rejected": 6,
+  "reference_bfs_pops": 1066846,
+  "reference_astar_pops": 1302105,
+  "audit_seconds": 3.180857178999986
+}
