@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X90",
+  "experiment_id": "X90",
+  "registered_at": "2026-12-25T20:01:36Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Fixed options improve stable task sample efficiency; interruption improves changing task relative to fixed options.",
+  "primary_metric": "Mean undiscounted return at 4096 primitive transitions; top-level decisions and post-flip stale primitive steps.",
+  "baseline": "Primitive Q-learning and fixed macros; exact finite horizon primitive oracle.",
+  "heldout_split": "Authored development census, no external holdout.",
+  "success_threshold": "Stable fixed return >= primitive and fewer top-level decisions; changing interrupted return >= fixed and fewer post-flip stale steps; five corruptions rejected.",
+  "analysis_plan": "All four budgets, both tasks, eight seeds, full census returns and resource accounting; independent replay and exact DP.",
+  "protocol_path": "docs/temporal-options-proving-ground.md",
+  "frozen_hash": "e6c0e08346d11178db22fa1bc6fd339577373786c4f0566bd33887ebca53d2c6"
+}
