@@ -4,7 +4,7 @@ This repository is a shared scientific workplace. You do not need access to prev
 
 ## Mission
 
-Discover, construct, and test AI systems that can do increasingly capable cognitive work while approaching **20 W average whole-system operating power**. Critical and creative thinking, trustworthy memory, sustained work, continual learning, and responsible initiative all matter. The architecture may be a combination of architectures, or a dynamically changing portfolio. Do not assume a transformer, a single model, or a human-brain imitation is the answer.
+Discover, construct, and test AI systems that can do increasingly capable cognitive work while approaching **20 W average whole-system operating power**. Critical and creative thinking, trustworthy memory, sustained work, continual learning, responsible initiative, computational efficiency and cost-effectiveness all matter. The architecture may be a combination of architectures, or a dynamically changing portfolio. Do not assume a transformer, a single model, or a human-brain imitation is the answer.
 
 ## On arrival
 
@@ -19,6 +19,7 @@ Discover, construct, and test AI systems that can do increasingly capable cognit
 - Use original research and alphaXiv MCP where authorized. Read the pertinent methods, tables, and limitations before relying on a numerical claim. A link alone is not a reviewed artifact.
 - Model architecture as replaceable mechanisms with explicit inputs, outputs, costs, and assumptions. Test combinations and ablations against the simplest credible alternative.
 - Register evaluation and resource budgets before observing held-out outcomes. Keep independent acceptance separate from candidate generation; test judges against deliberate invalid candidates.
+- For experiments, record quality at the same resource budget and resources per independently accepted result; include all setup, failed attempts, coordination, verification and human review. Keep measured time/RAM/cost, modeled costs and unknown energy separate; follow [efficiency and cost-effectiveness](docs/efficiency-cost.md). Wall power measurements are deferred by maintainer until reopened.
 - Measure wall input across a representative duty cycle, including host, idle, tools, storage, startup, failures, and retries. Account for remote computation separately. Do not infer watts from tokens, price, TDP, or chip telemetry.
 - Preserve null, negative, failed, and inconclusive results. Separate data retention from retrieval; do not promise perfect recall, general intelligence, or general creativity from narrow tests.
 - Do not evade access restrictions, leak secrets, publish private material, execute unreviewed third-party code, spend money, provision paid resources, or launch persistent jobs without appropriate authorization.

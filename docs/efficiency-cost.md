@@ -1,0 +1,80 @@
+# Efficiency and cost-effectiveness
+
+Maintainer priority added 2026-12-24 CT. Q13 and Q14 are core objectives,
+alongside the 20 W long-range energy target. Wall-power measurement remains
+deferred; cost and computational efficiency work continues independently.
+
+## Questions
+
+1. Can a system avoid unnecessary computation rather than execute cheaply
+   (reuse verified results, exact routines, cache hit validation, selective
+   routing, adaptive depth, staged search, sparse retrieval, abstention)?
+2. At equal independent acceptance and safety, what is the Pareto frontier
+   of CPU/GPU time, latency, peak memory, storage, context and training data?
+3. What are the breakpoint workloads at which a sparse specialist, small
+   pretrained model, larger fallback, multi-agent team, diffusion, looped
+   model or hybrid becomes cost-effective? What changes with concurrency,
+   context length, batch size, correction rate, cache reuse and task horizon?
+4. Can training, distillation, skill acquisition and continual adaptation
+   pay back their upfront cost without degrading old behavior?
+5. What hidden overhead comes from model initialization, orchestration,
+   messages, repeated context, validation, failed attempts, cloud idle,
+   maintenance and human review? Do the savings survive shifts in workload?
+6. How can an AI allocate limited time, tokens, memory and money, including
+   when to stop or escalate, without gaming acceptance or moving costs?
+
+## Comparable accounting contract
+
+Per task record: attempted, accepted by independent evaluator, failed,
+abstained, timed out, escalated, wrong accepted; input/output tokens and
+model/tool calls by component, cumulative compute time and wall elapsed
+(where actually measured), peak RSS / memory boundary, bytes moved/stored,
+retry and verification costs, human review minutes, direct USD billed if
+known. Record runtime, concurrency, hardware and quality floor. Report
+cold initialization and steady-state separately. Avoid adding concurrent
+wall times as if serial; CPU-seconds and elapsed time differ.
+
+For workload totals, denominator is independently accepted outcomes,
+not generated tokens, predicted actions or attempts. When accepted count
+is zero, any resource-per-accepted ratio is **undefined**. Include all
+costs of failed, retried and abstained tasks in numerator. Keep coverage,
+quality, latency and safety metrics visible so low coverage cannot win
+by answering only the easiest cases. Compare matched workloads, safety
+and acceptance floors before ranking. Pareto dominance needs at least
+one improvement and no worsening on the specified axes; unknown axes
+prevent a full dominance claim.
+
+Separate accounting:
+- Direct measured cash: actual bills, attributable paid calls, fees.
+- Operational resources: measured CPU/GPU seconds, elapsed, memory,
+  storage, request volume; no inference of watts from proxies.
+- Setup/learning: asset preparation, training, adapter learning, tuning,
+  human setup, evaluation and maintenance (separate one-time vs recurring).
+- Scenario-only monetary model: explicit date/currency and published
+  price, utilization, depreciation horizon, workload, labor assumption.
+  Report marginal and fully loaded cost separately, include sensitivity.
+  Do not claim zero total cost just because local inference has no API bill.
+- Energy: only measured wall-input after X01 resumed; otherwise unknown.
+
+Illustrative break-even (not a measured result): if specialist setup
+costs S dollars and per-accepted-task total cost decreases from A to B
+with equal quality, break-even count is S/(A-B) when A>B. If quality and
+coverage differ, equalize the delivered workload and count fallback,
+review and rejection costs first. No break-even when savings are not positive.
+
+## First executable work
+
+1. Apply the contract to historical runs X18–X41 without fabricating
+   unavailable timing or dollars; produce a comparable subset and missing
+   metrics inventory.
+2. Measure cold and warm ARLoop/PreNormLoop matched checkpoint CPU readiness,
+   then frozen quality/effort comparison; include same prompt, token count,
+   loop depth, cache policy, latency/RSS, accepted results and failed calls.
+3. Compare modular route policies against cheapest exact/specialist baseline
+   and fixed large model, including wrong routing, retry and verification.
+4. For teams, compare single/flat/hierarchical/nested/competing groups on
+   equal end-to-end task budget, with all inter-team messages and coordination
+   costs, not only the successful worker.
+5. Build a constraint-aware budget controller and independent audit. Test
+   fixed effort vs adaptive stop/delegate/ask on new workloads. No paid
+   resources or new external services without authorization.

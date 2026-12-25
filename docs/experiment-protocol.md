@@ -1,6 +1,6 @@
 # Experiment protocol
 
-This is the common experimental standard for the comparisons defined in [data/experiments.jsonl](../data/experiments.jsonl). The [record contract](record-contract.md) governs stored results. A plan is not a run; this repository currently has no verified experimental baseline.
+This is the common experimental standard for the comparisons defined in [data/experiments.jsonl](../data/experiments.jsonl). The [record contract](record-contract.md) governs stored results. A plan is not a run; existing validated runs provide bounded baselines, not a general-purpose result.
 
 ## 1. Register before executing
 
@@ -8,7 +8,7 @@ Create or update an experiment record with a stable ID, research question IDs, h
 - Candidate and credible alternative (including no-model or static approach when it can perform the job).
 - Task distribution, development/calibration/held-out split, dataset revision/hash, seed list, independent acceptance procedure, quality floor and primary metric.
 - Equalize inputs, tool permissions, prompts/token limits, total resource budget and hardware as appropriate. Explain differences that cannot be controlled.
-- Budget in time, attempts, memory, compute, energy if measured, cash and human review. Do not assume experimental resource authorization; request it only when needed.
+- Budget in time, attempts, memory, compute, energy if measured, cash and human review. Follow [efficiency and cost-effectiveness](efficiency-cost.md): distinguish direct and amortized cost, cold and warm run, accepted-task denominator and missed work. Do not assume experimental resource authorization; request it only when needed.
 - Expected effect and what observation would disconfirm the hypothesis; stopping rule, escalation rule and analysis plan. Pin before observing held-out results.
 
 Freeze independent evaluation before running. The evaluator should not see candidate identity where feasible. Deliberately submit a plausible incorrect answer, stale/conflicting evidence, a copy where novelty is claimed, and a gaming attempt appropriate to the test. If the judge accepts invalid candidates, fix it on development cases and start a fresh held-out evaluation. A self-rating by the candidate is not an independent judge.
@@ -39,7 +39,7 @@ Begin with an exact or independently checkable subset, then add realistic tasks 
 
 Record actual executions in `data/runs.jsonl` linked to the experiment's `run_ids`. Only update experiment status when execution or review really happened. No placeholder result rows for a plan. Minimum run information: unique run ID; experiment ID; UTC timestamps; code, model and data revisions; frozen protocol/hash; environment and config; seeds, sample sizes, commands and artifact paths/links; baseline/candidate outcomes and failure counts; resource totals and units; uncertainty or its absence; deviations; verification and verdict. Missing values are null with explanations, not estimates presented as measurements.
 
-Analyze per-task paired differences and uncertainty when the sample permits. Report accepted and rejected outcomes, latency distribution, total energy, joules per accepted outcome (undefined if zero accepted), human time, cash and search costs. Make missing measurement boundaries obvious. Report regressions and where the simple alternative wins. A partial or aborted measurement should be recorded as such and not used to rank architectures.
+Analyze per-task paired differences and uncertainty when the sample permits. Report accepted and rejected outcomes, latency distribution, total energy, joules per accepted outcome (undefined if zero accepted), human time, cash and search costs. Make missing measurement boundaries obvious. Report regressions and where the simple alternative wins. For efficiency/cost comparisons, require comparable quality and include setup, failures, escalation and coordinator costs; undefined ratios and omitted boundaries remain explicit. A partial or aborted measurement should be recorded as such and not used to rank architectures.
 
 Review gates:
 - **Integrity:** sources, inputs, hashes, conditions, logs, code and result records agree.

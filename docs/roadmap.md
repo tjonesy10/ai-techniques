@@ -1,11 +1,11 @@
 # Experiment roadmap
 
-The most useful first question is not which model resembles the brain most. It is which workload can be completed acceptably under a measured system budget, and what changes reduce energy without hiding work or lowering reliability.
+The most useful first question is not which model resembles the brain most. It is which workload can be completed acceptably under a measured system budget, and what changes reduce compute, time, cost and energy without hiding work or lowering reliability. See [efficiency and cost-effectiveness](efficiency-cost.md), Q13 and Q14.
 
 ## Candidate portfolio
 
 1. **Small model plus exact memory and checked actions**: start with cheap deterministic decisions and lossless event storage; use a model for ambiguity and a validated planner for actions. Test if exact recall and rules make a small model adequate.
-2. **Dynamic specialist portfolio**: compare dense, recurrent/state-space, hybrid, sparse and low-bit models. Route by observed task quality and energy, not provider price. Include routing/retry costs and hardware support.
+2. **Dynamic specialist portfolio**: compare dense, recurrent/state-space, hybrid, sparse and low-bit models. Route by observed task quality and total resource/cost profile, not provider price alone. Include routing/retry costs and hardware support.
 3. **Looped transformers / recurrent-depth models**: share parameters across repeated latent refinement, test fixed versus adaptive depth against parameter- and compute-matched untied models, and explore integration with deterministic verification and memory. See [looped transformers research track](looped-transformers.md).
 4. **Decision-model hybrids**: fast explicit-choice scoring and learned policies select actions, tools, models, and deliberation budgets; independent state/evidence checks remain authoritative. See [decision models](decision-models.md).
 5. **Non-autoregressive and hybrid generation**: masked/diffusion, parallel structured prediction, recurrent refinement and hybrid generation with matched quality, compute, time and memory. See [non-autoregressive AI](non-autoregressive-ai.md).
@@ -29,7 +29,7 @@ Freeze task suites and held-out examples before measuring. Use same-model contro
 
 No source in the seed establishes a general-purpose system operating at 20 W wall power. No evidence establishes perfect retrieval or general creativity. Hardware-specific and estimated results require direct tests. Trust, privacy, authorization, multi-agent coordination, pretraining/distillation, retrieval security, calibration and longer-term real-work evaluation need deeper targeted research. No leaderboard until comparable runs exist.
 
-The first report should contain measured wall power, accepted tasks, joules per accepted task, latency, and a comparison to the simplest deterministic or fixed-model baseline. A cheaper approach winning is a valuable finding.
+While power measurement is deferred, report accepted tasks, compute/time/memory where measured, cost boundary and comparison to the simplest deterministic or fixed-model baseline. Add measured wall power and joules per accepted task only after the maintainer reopens X01. A cheaper approach winning is a valuable finding.
 
 ## Laboratory development milestones (proposed)
 

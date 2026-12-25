@@ -15,6 +15,8 @@ The authoritative identifiers and metrics are in [questions.jsonl](../data/quest
 - Q03 — dependable memory: preserve authorized observations faithfully, retrieve the right facts when needed, recognize uncertainty, resolve contradictions and time-dependent changes, and honor deletion. "Perfect" is an aspiration to be tested as separate guarantees, not a promise of omniscient recall.
 - Q04 — critical thinking: identify mistaken premises, evaluate evidence and alternatives, detect logical errors, calibrate confidence and abstain when evidence is insufficient.
 - Q05 — creative thinking: generate useful, feasible, genuinely distinct solutions; independently check novelty, validity and practical value against known work and simple baselines.
+- Q13 — computational and operational efficiency: maximize independently accepted outcomes per compute, time, memory, data and human effort, at fixed quality/safety.
+- Q14 — cost-effectiveness: minimize marginal and amortized total cost per accepted outcome under realistic volumes and reliability constraints.
 - Q07 — long-term work: maintain goals, evidence, state and progress over hours, days and eventually weeks; resume after interruption, manage dependencies and verify promised outcomes.
 
 Supporting questions: Q06 learning from experience without regression; Q08 predictive symbolic/learned world models; Q09 initiative and coordination, including when not to act; Q10 authorization, privacy, auditability and correction; Q11 robustness under change and missing resources; Q12 self-improvement through controlled experiments. These are success requirements as well as research areas; gains on one dimension must not hide costs or failures elsewhere.
