@@ -1,0 +1,17 @@
+{
+  "candidate": {
+    "elapsed_seconds": 0.5610437800000909,
+    "cumulative_child_peak_kib": 9216,
+    "output": "{\"training_process_seconds\": {\"safe\": 0.0001211110000000834, \"shortcut\": 0.00011015700000007941, \"oracle\": 0.0027780660000001865, \"offline_q\": 0.06503320100000004, \"offline_model\": 0.04580353900000017, \"online_q\": 0.05433320799999994, \"sarsa\": 0.05762970300000021, \"online_model\": 0.0855712089999999}}"
+  },
+  "audit": {
+    "elapsed_seconds": 0.38319272500007173,
+    "cumulative_child_peak_kib": 10240,
+    "output": "384 98304 ['probability', 'action', 'rollouts', 'budget', 'replans', 'missing_row']"
+  },
+  "repetition": {
+    "elapsed_seconds": 0.5388489489999984,
+    "cumulative_child_peak_kib": 10240,
+    "output": "{\"training_process_seconds\": {\"safe\": 0.00011683000000006771, \"shortcut\": 0.00010675100000004378, \"oracle\": 0.0026816860000001067, \"offline_q\": 0.056827958000000164, \"offline_model\": 0.04631799799999999, \"online_q\": 0.05374298199999981, \"sarsa\": 0.05148771899999998, \"online_model\": 0.07955344099999997}}"
+  }
+}

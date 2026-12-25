@@ -1,0 +1,462 @@
+{
+  "aggregates": {
+    "A": {
+      "128": {
+        "offline_model": {
+          "eval_steps": 11799,
+          "max_exact": 0.949685,
+          "mean_exact": 0.949245,
+          "min_exact": 0.946162,
+          "training_success": 127,
+          "training_transitions": 1024,
+          "wins": 1956
+        },
+        "offline_q": {
+          "eval_steps": 6511,
+          "max_exact": 0.657237,
+          "mean_exact": 0.414231,
+          "min_exact": 0.282081,
+          "training_success": 127,
+          "training_transitions": 1024,
+          "wins": 851
+        },
+        "online_model": {
+          "eval_steps": 8796,
+          "max_exact": 0.949685,
+          "mean_exact": 0.667388,
+          "min_exact": 0.302477,
+          "training_success": 156,
+          "training_transitions": 1024,
+          "wins": 1370
+        },
+        "online_q": {
+          "eval_steps": 10619,
+          "max_exact": 0.926235,
+          "mean_exact": 0.771493,
+          "min_exact": 0.519583,
+          "training_success": 152,
+          "training_transitions": 1024,
+          "wins": 1556
+        },
+        "oracle": {
+          "eval_steps": 11820,
+          "max_exact": 0.949685,
+          "mean_exact": 0.949685,
+          "min_exact": 0.949685,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 1957
+        },
+        "safe": {
+          "eval_steps": 11821,
+          "max_exact": 0.926235,
+          "mean_exact": 0.926235,
+          "min_exact": 0.926235,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 1902
+        },
+        "sarsa": {
+          "eval_steps": 10619,
+          "max_exact": 0.926235,
+          "mean_exact": 0.771493,
+          "min_exact": 0.519583,
+          "training_success": 152,
+          "training_transitions": 1024,
+          "wins": 1556
+        },
+        "shortcut": {
+          "eval_steps": 3797,
+          "max_exact": 0.166375,
+          "mean_exact": 0.166375,
+          "min_exact": 0.166375,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 349
+        }
+      },
+      "2048": {
+        "offline_model": {
+          "eval_steps": 11804,
+          "max_exact": 0.949685,
+          "mean_exact": 0.949685,
+          "min_exact": 0.949685,
+          "training_success": 1993,
+          "training_transitions": 16384,
+          "wins": 1958
+        },
+        "offline_q": {
+          "eval_steps": 8925,
+          "max_exact": 0.845893,
+          "mean_exact": 0.688524,
+          "min_exact": 0.481095,
+          "training_success": 1993,
+          "training_transitions": 16384,
+          "wins": 1426
+        },
+        "online_model": {
+          "eval_steps": 11800,
+          "max_exact": 0.949685,
+          "mean_exact": 0.949685,
+          "min_exact": 0.949685,
+          "training_success": 2495,
+          "training_transitions": 16384,
+          "wins": 1955
+        },
+        "online_q": {
+          "eval_steps": 11147,
+          "max_exact": 0.930795,
+          "mean_exact": 0.885892,
+          "min_exact": 0.811525,
+          "training_success": 2456,
+          "training_transitions": 16384,
+          "wins": 1839
+        },
+        "oracle": {
+          "eval_steps": 11820,
+          "max_exact": 0.949685,
+          "mean_exact": 0.949685,
+          "min_exact": 0.949685,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 1957
+        },
+        "safe": {
+          "eval_steps": 11821,
+          "max_exact": 0.926235,
+          "mean_exact": 0.926235,
+          "min_exact": 0.926235,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 1902
+        },
+        "sarsa": {
+          "eval_steps": 11201,
+          "max_exact": 0.927375,
+          "mean_exact": 0.888974,
+          "min_exact": 0.815761,
+          "training_success": 2441,
+          "training_transitions": 16384,
+          "wins": 1835
+        },
+        "shortcut": {
+          "eval_steps": 3797,
+          "max_exact": 0.166375,
+          "mean_exact": 0.166375,
+          "min_exact": 0.166375,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 349
+        }
+      },
+      "512": {
+        "offline_model": {
+          "eval_steps": 11803,
+          "max_exact": 0.949685,
+          "mean_exact": 0.949685,
+          "min_exact": 0.949685,
+          "training_success": 494,
+          "training_transitions": 4096,
+          "wins": 1959
+        },
+        "offline_q": {
+          "eval_steps": 7049,
+          "max_exact": 0.768865,
+          "mean_exact": 0.497944,
+          "min_exact": 0.299437,
+          "training_success": 494,
+          "training_transitions": 4096,
+          "wins": 998
+        },
+        "online_model": {
+          "eval_steps": 11778,
+          "max_exact": 0.949685,
+          "mean_exact": 0.948364,
+          "min_exact": 0.939114,
+          "training_success": 610,
+          "training_transitions": 4096,
+          "wins": 1955
+        },
+        "online_q": {
+          "eval_steps": 10451,
+          "max_exact": 0.926235,
+          "mean_exact": 0.809688,
+          "min_exact": 0.485538,
+          "training_success": 581,
+          "training_transitions": 4096,
+          "wins": 1665
+        },
+        "oracle": {
+          "eval_steps": 11820,
+          "max_exact": 0.949685,
+          "mean_exact": 0.949685,
+          "min_exact": 0.949685,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 1957
+        },
+        "safe": {
+          "eval_steps": 11821,
+          "max_exact": 0.926235,
+          "mean_exact": 0.926235,
+          "min_exact": 0.926235,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 1902
+        },
+        "sarsa": {
+          "eval_steps": 10313,
+          "max_exact": 0.926235,
+          "mean_exact": 0.794213,
+          "min_exact": 0.485538,
+          "training_success": 581,
+          "training_transitions": 4096,
+          "wins": 1620
+        },
+        "shortcut": {
+          "eval_steps": 3797,
+          "max_exact": 0.166375,
+          "mean_exact": 0.166375,
+          "min_exact": 0.166375,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 349
+        }
+      }
+    },
+    "B": {
+      "128": {
+        "offline_model": {
+          "eval_steps": 11118,
+          "max_exact": 0.83712,
+          "mean_exact": 0.78863,
+          "min_exact": 0.7104,
+          "training_success": 198,
+          "training_transitions": 1024,
+          "wins": 1617
+        },
+        "offline_q": {
+          "eval_steps": 6333,
+          "max_exact": 0.70516,
+          "mean_exact": 0.664249,
+          "min_exact": 0.57295,
+          "training_success": 198,
+          "training_transitions": 1024,
+          "wins": 1379
+        },
+        "online_model": {
+          "eval_steps": 9410,
+          "max_exact": 0.806752,
+          "mean_exact": 0.756218,
+          "min_exact": 0.715102,
+          "training_success": 154,
+          "training_transitions": 1024,
+          "wins": 1550
+        },
+        "online_q": {
+          "eval_steps": 10930,
+          "max_exact": 0.772752,
+          "mean_exact": 0.683272,
+          "min_exact": 0.592013,
+          "training_success": 126,
+          "training_transitions": 1024,
+          "wins": 1395
+        },
+        "oracle": {
+          "eval_steps": 13632,
+          "max_exact": 0.841744,
+          "mean_exact": 0.841744,
+          "min_exact": 0.841744,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 1719
+        },
+        "safe": {
+          "eval_steps": 13742,
+          "max_exact": 0.419904,
+          "mean_exact": 0.419904,
+          "min_exact": 0.419904,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 840
+        },
+        "sarsa": {
+          "eval_steps": 11034,
+          "max_exact": 0.772752,
+          "mean_exact": 0.678757,
+          "min_exact": 0.592013,
+          "training_success": 124,
+          "training_transitions": 1024,
+          "wins": 1388
+        },
+        "shortcut": {
+          "eval_steps": 5292,
+          "max_exact": 0.614125,
+          "mean_exact": 0.614125,
+          "min_exact": 0.614125,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 1286
+        }
+      },
+      "2048": {
+        "offline_model": {
+          "eval_steps": 12973,
+          "max_exact": 0.841744,
+          "mean_exact": 0.841744,
+          "min_exact": 0.841744,
+          "training_success": 3099,
+          "training_transitions": 16384,
+          "wins": 1713
+        },
+        "offline_q": {
+          "eval_steps": 7598,
+          "max_exact": 0.776152,
+          "mean_exact": 0.730803,
+          "min_exact": 0.67915,
+          "training_success": 3099,
+          "training_transitions": 16384,
+          "wins": 1520
+        },
+        "online_model": {
+          "eval_steps": 12819,
+          "max_exact": 0.841744,
+          "mean_exact": 0.839411,
+          "min_exact": 0.832413,
+          "training_success": 2438,
+          "training_transitions": 16384,
+          "wins": 1722
+        },
+        "online_q": {
+          "eval_steps": 10637,
+          "max_exact": 0.832413,
+          "mean_exact": 0.797619,
+          "min_exact": 0.770102,
+          "training_success": 2611,
+          "training_transitions": 16384,
+          "wins": 1632
+        },
+        "oracle": {
+          "eval_steps": 13632,
+          "max_exact": 0.841744,
+          "mean_exact": 0.841744,
+          "min_exact": 0.841744,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 1719
+        },
+        "safe": {
+          "eval_steps": 13742,
+          "max_exact": 0.419904,
+          "mean_exact": 0.419904,
+          "min_exact": 0.419904,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 840
+        },
+        "sarsa": {
+          "eval_steps": 10205,
+          "max_exact": 0.809862,
+          "mean_exact": 0.776023,
+          "min_exact": 0.734947,
+          "training_success": 2711,
+          "training_transitions": 16384,
+          "wins": 1618
+        },
+        "shortcut": {
+          "eval_steps": 5292,
+          "max_exact": 0.614125,
+          "mean_exact": 0.614125,
+          "min_exact": 0.614125,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 1286
+        }
+      },
+      "512": {
+        "offline_model": {
+          "eval_steps": 11982,
+          "max_exact": 0.841744,
+          "mean_exact": 0.824572,
+          "min_exact": 0.762688,
+          "training_success": 776,
+          "training_transitions": 4096,
+          "wins": 1692
+        },
+        "offline_q": {
+          "eval_steps": 6000,
+          "max_exact": 0.715564,
+          "mean_exact": 0.673948,
+          "min_exact": 0.614125,
+          "training_success": 776,
+          "training_transitions": 4096,
+          "wins": 1414
+        },
+        "online_model": {
+          "eval_steps": 11789,
+          "max_exact": 0.841744,
+          "mean_exact": 0.818957,
+          "min_exact": 0.784387,
+          "training_success": 631,
+          "training_transitions": 4096,
+          "wins": 1698
+        },
+        "online_q": {
+          "eval_steps": 9771,
+          "max_exact": 0.774221,
+          "mean_exact": 0.74487,
+          "min_exact": 0.703238,
+          "training_success": 603,
+          "training_transitions": 4096,
+          "wins": 1482
+        },
+        "oracle": {
+          "eval_steps": 13632,
+          "max_exact": 0.841744,
+          "mean_exact": 0.841744,
+          "min_exact": 0.841744,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 1719
+        },
+        "safe": {
+          "eval_steps": 13742,
+          "max_exact": 0.419904,
+          "mean_exact": 0.419904,
+          "min_exact": 0.419904,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 840
+        },
+        "sarsa": {
+          "eval_steps": 9216,
+          "max_exact": 0.774221,
+          "mean_exact": 0.73884,
+          "min_exact": 0.698618,
+          "training_success": 615,
+          "training_transitions": 4096,
+          "wins": 1467
+        },
+        "shortcut": {
+          "eval_steps": 5292,
+          "max_exact": 0.614125,
+          "mean_exact": 0.614125,
+          "min_exact": 0.614125,
+          "training_success": 0,
+          "training_transitions": 0,
+          "wins": 1286
+        }
+      }
+    }
+  },
+  "controls_rejected": [
+    "probability",
+    "action",
+    "rollouts",
+    "budget",
+    "replans",
+    "missing_row"
+  ],
+  "rollouts": 98304,
+  "rows": 384
+}

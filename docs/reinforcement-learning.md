@@ -26,3 +26,7 @@ The first useful experiments need not train a large model. On finite benign deci
 4. Preference, process and verifiable-reward learning; compare supervised and preference-only baselines.
 5. Multi-agent and multi-team coordination, separate credit assignment from actual team outcomes.
 6. Track emerging architectures, benchmarks and negative results; expand axes as needed. Exact citations and paper-specific results go in the ledger, not this taxonomy alone.
+
+## First local comparison
+
+[X75](../runs/X75-dev-001/README.md) compares tabular Q-learning, SARSA and empirical-model planning, online and offline, with known-dynamics oracle and fixed policies. Under a matched transition budget in two tiny stationary MDPs, pooled empirical models approach oracle more quickly. This comparison favors the supplied stationary structure and uses only one offline Q pass; it is not evidence that model-based RL generally wins. Next isolate prior and replay budget, then broaden to other algorithm families.
