@@ -1,0 +1,65 @@
+{
+  "train": 658,
+  "dev": 131,
+  "dev_exact_overlap_excluded": 48,
+  "train_sha": "0674253e6099813cefbb1d6eae3d2dc784ab6ebfdaf8755f6ebb4b99fc1f6ebe",
+  "dev_sha": "bad59cff796b01a87363ea970f1fa80c15f56ff5f4388143aadbdc3feaf5f990",
+  "sklearn": "1.8.0",
+  "python": "3.12.16",
+  "arms": {
+    "body_word": {
+      "threshold": 0.5,
+      "dev_correct": 107,
+      "dev_accepted": 88,
+      "dev_correct_accepted": 81,
+      "fit_seconds": 0.033129837999695155,
+      "dev_score_seconds": 0.0026256070000272302,
+      "weight_bytes": 160221,
+      "weight_sha256": "f4de0d2350cf324554b384a8f64d011dce2ae1e549844392bdefb37a151eb835",
+      "classes": [
+        "add",
+        "div01",
+        "div10",
+        "mul",
+        "sub01",
+        "sub10"
+      ]
+    },
+    "full_word": {
+      "threshold": 0.5,
+      "dev_correct": 104,
+      "dev_accepted": 90,
+      "dev_correct_accepted": 88,
+      "fit_seconds": 0.029808306000177254,
+      "dev_score_seconds": 0.0036855390003438515,
+      "weight_bytes": 199384,
+      "weight_sha256": "4596a2d02ca2f2b8774516e56e998ea8cb78207d193403b94c384853f7b9fd98",
+      "classes": [
+        "add",
+        "div01",
+        "div10",
+        "mul",
+        "sub01",
+        "sub10"
+      ]
+    },
+    "full_word_char": {
+      "threshold": 0.25,
+      "dev_correct": 105,
+      "dev_accepted": 108,
+      "dev_correct_accepted": 99,
+      "fit_seconds": 0.21807153700001436,
+      "dev_score_seconds": 0.018593151999994006,
+      "weight_bytes": 828484,
+      "weight_sha256": "804519bec4de505a189da441709e68738bb5c9ec95702499120dcfa43e3c94b4",
+      "classes": [
+        "add",
+        "div01",
+        "div10",
+        "mul",
+        "sub01",
+        "sub10"
+      ]
+    }
+  }
+}
