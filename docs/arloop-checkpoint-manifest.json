@@ -1,0 +1,145 @@
+{
+  "retrieved_on": "2026-12-25",
+  "source": "Hugging Face model API with blobs=true, pinned model revisions; configs/code/index separately fetched, Git blob hash verified",
+  "status": "metadata_only_not_inference_ready",
+  "models": {
+    "ARLoop-0.6B": {
+      "repo": "osunlp/ARLoop-0.6B",
+      "revision": "5cd28f3dbf0d46a7f82f9d34b62aca42ac0ab039",
+      "license": "apache-2.0",
+      "files": {
+        "config.json": {
+          "size": 870,
+          "digest": "66854aa14a1864cfaad933ebb2eba0901e06aba8",
+          "digest_type": "git_blob_sha1"
+        },
+        "configuration_arloop.py": {
+          "size": 2128,
+          "digest": "319064a15401762751068361b4770ff19f5acd05",
+          "digest_type": "git_blob_sha1"
+        },
+        "generation_config.json": {
+          "size": 145,
+          "digest": "c8b4d4c43aae0cf747c455909bf403848d12d6ba",
+          "digest_type": "git_blob_sha1"
+        },
+        "merges.txt": {
+          "size": 466391,
+          "digest": "69503b13f727ba3812b6803e97442a6de05ef5eb",
+          "digest_type": "git_blob_sha1"
+        },
+        "model-00001-of-00002.safetensors": {
+          "size": 1954382104,
+          "digest": "d13d6306112469b76198c10f867535e574dab450eb72654afadfc4e836cee67d",
+          "digest_type": "sha256"
+        },
+        "model-00002-of-00002.safetensors": {
+          "size": 378200104,
+          "digest": "3fbcad2bfd7957f7322afa540a028b631500fae0acc09c28fc63363309812b08",
+          "digest_type": "sha256"
+        },
+        "model.safetensors.index.json": {
+          "size": 19321,
+          "digest": "3e1a17d565001e0a67d5c2e5e1638ce27fe76223",
+          "digest_type": "git_blob_sha1"
+        },
+        "modeling_arloop.py": {
+          "size": 12327,
+          "digest": "dd9d0a9d7d1e6d6fc0f4700461baccb5e713bd9d",
+          "digest_type": "git_blob_sha1"
+        },
+        "special_tokens_map.json": {
+          "size": 977,
+          "digest": "22ac09ef81781222291a2ce54dc23b35c7c49e70",
+          "digest_type": "git_blob_sha1"
+        },
+        "tokenizer.json": {
+          "size": 2104556,
+          "digest": "f922b1797f0c88e71addc8393787831f2477a4bd",
+          "digest_type": "git_blob_sha1"
+        },
+        "tokenizer_config.json": {
+          "size": 3716,
+          "digest": "95bb09e688ff19cb8a2746264ff331a28a552ab1",
+          "digest_type": "git_blob_sha1"
+        },
+        "vocab.json": {
+          "size": 800662,
+          "digest": "0ad5ecc2035b7031b88afb544ee95e2d49baa484",
+          "digest_type": "git_blob_sha1"
+        }
+      },
+      "weights_verified": false,
+      "code_config_index_verified": true
+    },
+    "PreNormLoop-0.6B": {
+      "repo": "osunlp/PreNormLoop-0.6B",
+      "revision": "e4ad59d0d03ab78f83d9f52b0c7d7267f372a151",
+      "license": "apache-2.0",
+      "files": {
+        "config.json": {
+          "size": 861,
+          "digest": "8a6dfd82fba077e9d87617a5a14c7aca938ca6cc",
+          "digest_type": "git_blob_sha1"
+        },
+        "configuration_baseline.py": {
+          "size": 1909,
+          "digest": "be02855fd2bf126328176f6feaa837148b396f5d",
+          "digest_type": "git_blob_sha1"
+        },
+        "generation_config.json": {
+          "size": 145,
+          "digest": "c8b4d4c43aae0cf747c455909bf403848d12d6ba",
+          "digest_type": "git_blob_sha1"
+        },
+        "merges.txt": {
+          "size": 466391,
+          "digest": "69503b13f727ba3812b6803e97442a6de05ef5eb",
+          "digest_type": "git_blob_sha1"
+        },
+        "model-00001-of-00002.safetensors": {
+          "size": 1953712168,
+          "digest": "1645f32db9f4be657967cc213253bd30aab082bc93fc7b6f6be06c0824715331",
+          "digest_type": "sha256"
+        },
+        "model-00002-of-00002.safetensors": {
+          "size": 377520840,
+          "digest": "c3803a2100c4f73bd2545ade885018d7d9f36f622c9556e27a35badce8efd129",
+          "digest_type": "sha256"
+        },
+        "model.safetensors.index.json": {
+          "size": 11806,
+          "digest": "adfad545c94374cf1d5922a7542b014eba66e78c",
+          "digest_type": "git_blob_sha1"
+        },
+        "modeling_baseline.py": {
+          "size": 10004,
+          "digest": "10cab7ece16ccca1ad8dc9d5a67adef8f0331f2f",
+          "digest_type": "git_blob_sha1"
+        },
+        "special_tokens_map.json": {
+          "size": 977,
+          "digest": "22ac09ef81781222291a2ce54dc23b35c7c49e70",
+          "digest_type": "git_blob_sha1"
+        },
+        "tokenizer.json": {
+          "size": 2104556,
+          "digest": "f922b1797f0c88e71addc8393787831f2477a4bd",
+          "digest_type": "git_blob_sha1"
+        },
+        "tokenizer_config.json": {
+          "size": 3716,
+          "digest": "95bb09e688ff19cb8a2746264ff331a28a552ab1",
+          "digest_type": "git_blob_sha1"
+        },
+        "vocab.json": {
+          "size": 800662,
+          "digest": "0ad5ecc2035b7031b88afb544ee95e2d49baa484",
+          "digest_type": "git_blob_sha1"
+        }
+      },
+      "weights_verified": false,
+      "code_config_index_verified": true
+    }
+  }
+}

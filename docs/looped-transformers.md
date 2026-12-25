@@ -26,6 +26,10 @@ These are titles/IDs returned by discovery, not reviewed findings or claims of s
 | 2 | [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](https://arxiv.org/abs/2609.29812) | Implementation efficiency |
 | 2 | [Looped Transformers: Architecture, Training, and Inference](https://arxiv.org/abs/2611.35712) | Landscape and primary references |
 
+## Reviewed evidence
+
+[First evidence review](looped-transformers-first-review.md) covers ARLoop, SMELT, and Depth Is Not Enough, with source results, negative evidence and pinned candidate checkpoint metadata. Source code and configs verified; weights/inference pending.
+
 ## Candidate experiments (not yet registered or executed)
 
 1. Inventory open checkpoints and inference code; authenticate revision, license, local resource requirement and configurable loop depth. Prefer model/runtime already supported or a small fully open checkpoint within available CPU/RAM. No paid training or heavy model download without a useful bounded objective.
