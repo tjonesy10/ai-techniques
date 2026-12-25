@@ -1,0 +1,105 @@
+{
+  "source_revision": "a130bc6298412a468154910823a5adf918837b6a",
+  "status": "frozen_before_reading_source_labels",
+  "certification_note": "Prompt-only mathematical derivation by lab agent; numerical answers have exact executable checks; conceptual theorem proofs are agent-authored explicit arguments, not independently adjudicated by another human. Two unresolved rows retained.",
+  "answers": [
+    {
+      "id": "of10k_004676",
+      "status": "certified_candidate",
+      "answer": "9046",
+      "method": "Exact enumeration and independent bitset from decimal position weights (1001,101,11,2). Both count every reachable integer including zero.",
+      "prompt_sha256": "fbab88cbec9f6e74c9668022245d01701da56360d1a0a271b692b8e4f03a0a78"
+    },
+    {
+      "id": "of10k_004710",
+      "status": "certified_candidate",
+      "answer": "17",
+      "method": "Out of 128 equiprobable binary outcomes, first player wins 8. Binomial count is 2*1+1*(1+5)=8. Fraction 1/16 gives 17.",
+      "prompt_sha256": "e43cfc20c5e1062c8bc08d5a653a0907db55f0d443846ee972ca9b0a6e65b030"
+    },
+    {
+      "id": "of10k_004803",
+      "status": "unresolved",
+      "answer": null,
+      "method": "Referenced diagram not available in reviewed prompt view; no independent proof established. Do not substitute an answer guessed from the teacher.",
+      "prompt_sha256": "dac4944903b68c9561f224002216a305966bc79646647a6d2d44cbf5a6d6202a"
+    },
+    {
+      "id": "of10k_004727",
+      "status": "certified_candidate",
+      "answer": "29",
+      "method": "Write twice the increase as sum of weighted interval lengths squared, weights 1..n+1. For fixed T and n completed intervals with length >=1, residual nonnegative, convexity gives maximum at a simplex vertex, with all excess in one interval. If excess is assigned to an earlier completed interval, moving it to the latest completed interval weakly increases value; ending there is equivalent to the last interval of a schedule with n-1 completed intervals. Thus maximize n(n+1)/2+(n+1)(T-n)^2 over integer 0<=n<=T. For T=29 exact enumeration n=0..29 gives maximum 4045 at n=9 only, realized by nine unit intervals and final interval 20. For T<29, each feasible expression is strictly less than its T=29 counterpart, so cannot reach twice the target increase 4045.",
+      "prompt_sha256": "9fdaa04c33cb9e0aabe8cf9ed3c9ab756c4ad86be34121cb30859612e412b99e"
+    },
+    {
+      "id": "of10k_001818",
+      "status": "certified_candidate",
+      "answer": "1604",
+      "method": "Exhaustively enumerate all 9P8 distinct nonzero digit assignments and retain exact divisibility; minimum 1604, example 15295744/9536. Independent check enumerates legal denominators and quotients from 1012 (below theoretical minimum) through 1604; checks all digit constraints directly on product string.",
+      "prompt_sha256": "b2221b28a02f2bfaddf775a5d84e13b547993e13701e30df6749c33cfc4e91a6"
+    },
+    {
+      "id": "of10k_001729",
+      "status": "unresolved",
+      "answer": null,
+      "method": "Without an explicit orientation of the projection E, both acute and obtuse slants may be possible. Horizontal projection magnitude 72; if E on AD, first triangle area 4860 and plateau yields cuts 96,156 cm from A; opposite slant gives 24,84 cm. Record conditional answers, not an unconditional final label.",
+      "prompt_sha256": "09d70e052b1c6280c142b1c3e5bdc575a574ad51ba66d811c8152266572bb633"
+    },
+    {
+      "id": "of10k_006248",
+      "status": "certified_candidate",
+      "answer": "871",
+      "method": "Multinomial total 1260. Forbidden full-block counts 60,105,280, pair intersections 12,20,30, triple 6. Inclusion-exclusion 871. Independently enumerate x and y position subsets; absence iff each group span exceeds its length minus one.",
+      "prompt_sha256": "b97af303708d7ebda13b491d40ee4d8fcaf22a0725b7e45f27559eac887d764c"
+    },
+    {
+      "id": "of10k_006236",
+      "status": "certified_candidate",
+      "answer": "median",
+      "method": "After sorting 10 scores, median averages positions 5 and 6. Deleting one extreme at each end leaves the same two values in positions 4 and 5 of the 8 scores. Ties do not change this.",
+      "prompt_sha256": "b13a706d27947f8042ae7c46755a44893dca7cfdea553d082e97094f37c04259"
+    },
+    {
+      "id": "of10k_009861",
+      "status": "certified_candidate",
+      "answer": "1126",
+      "method": "Trim equal endpoints of any reversed interval until its endpoints differ or it is identity. Distinct nonidentity results have unique first/last changed positions, both unequal original digits. Count 1+C(50,2)-10*C(5,2)=1126. Independently enumerate all substrings and count distinct results.",
+      "prompt_sha256": "d532ace9f928869b7da5966352233a7d3f34a483d983d77d6f57c74ff873d288"
+    },
+    {
+      "id": "of10k_009814",
+      "status": "certified_candidate",
+      "answer": "36",
+      "method": "Enumerate all 210 four-subsets and three undirected cycles per sorted tuple; test four gap inequalities. Independent check all 24 permutations per tuple.",
+      "prompt_sha256": "72dce087e5453adb2bf84f929416145b25e3916e41e067ac745238b953cb5025"
+    },
+    {
+      "id": "of10k_000058",
+      "status": "certified_candidate",
+      "answer": "no",
+      "method": "Counterexample in regular real line: cover by the entire line and the intervals (1/n,2/n), n>=1. Every real point meets only finitely many containing intervals (for x>0, 1/x<n<2/x), but every neighborhood of zero intersects infinitely many intervals. Hence point-finite does not imply locally finite.",
+      "prompt_sha256": "17434143d6df80c72774b07fb1e53492c48deb3c498c41cda2c15c1fe7db6d68"
+    },
+    {
+      "id": "of10k_006080",
+      "status": "certified_candidate",
+      "answer": "0",
+      "method": "For real C2 harmonic u, Laplacian(u^2)=2|grad u|^2+2u Laplacian(u)=2|grad u|^2. Hence gradient vanishes, disk connected implies constant, value at origin gives identically zero. Converse immediate.",
+      "prompt_sha256": "f6bc17fe45119ad94278a7db6084a6f48de0d42f12b7bf3be649c0756a602f3a"
+    },
+    {
+      "id": "of10k_003841",
+      "status": "certified_candidate",
+      "answer": "true",
+      "method": "Coherence gives locally finite generation near x. Each of finitely many generator sections has zero stalk at x and vanishes on some neighborhood of x. Intersect those neighborhoods; the generators there still generate and all vanish, so the restriction is zero.",
+      "prompt_sha256": "1bace7d404627c6e03da7352e17edbe075c12c9e389aeec62e87e98382c8ab2a"
+    },
+    {
+      "id": "of10k_003868",
+      "status": "certified_candidate",
+      "answer": "4",
+      "method": "Under the customary smooth (or continuously differentiable) field convention, closed forms modulo exact forms on plane minus four points are first real de Rham cohomology, dimension four since punctured plane homotopy equivalent to wedge of four circles. Equivalently periods around the four punctures characterize path independence, and angle differentials for individual punctures produce independent period vectors.",
+      "prompt_sha256": "409154b4b0dc575967130c0830b07f89839cf98e6543452dd6bfe2c6b7a32a26"
+    }
+  ]
+}
