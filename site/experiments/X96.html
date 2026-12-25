@@ -19,11 +19,12 @@
   </nav>
 </header>
 <main>
-<p class='muted'>Grade — — ungraded planned work</p>
+<p class='muted'>Grade B — B held-out, independently recounted, single split</p>
 <div class='card'><h2>Hypothesis</h2><p>Distillation from a richer sparse classifier improves a smaller hashed word-only specialist over direct labels and smoothing on unseen normalized message groups.</p>
 <p><strong>Baseline.</strong> Same small student hard labels and smoothing; richer teacher; majority ham.</p>
 <p><strong>Acceptance.</strong> Distill clean balanced accuracy &gt;= hard+.01 and smoothing+.005, &gt;=.95*teacher; ham FPR &lt;= hard+.01; masked balanced accuracy &gt;=hard-.01.</p></div>
 <div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X96-heldout-001</code></p><p>Registered gate failed: clean balanced accuracy distilled 95.52% vs direct 95.17% (+0.35pp, &lt;1pp required), smoothing 94.46%, teacher 95.91%. Exactly one additional correct test message, zero paired losses; digit-masked decisions tie direct. Distill and direct same 16,392-byte weights and ~7.30 vs 7.13ms full-batch clean feature+inference; teacher 327,688 bytes and ~77.15ms. Distill confidence gate improves accepted accuracy (99.64 vs 99.44%) but lowers coverage (70.36 vs 75.11%) and worsens Brier (.02675 vs .02439); not matched coverage. Teacher+cache adds .546s before small fit, no meaningful demonstrated improvement. Prefer direct small specialist for this single task unless the teacher’s lower ham false positives or higher high-confidence coverage justify its cost. X77 broader pinned-LM comparison remains open.</p><p class='muted'>Report: runs/X96-heldout-001/README.md</p><p class='muted'>Protocol: docs/sparse-text-distillation-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
 </main>
 <footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
 </body>

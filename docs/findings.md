@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 27 |
 | `experiments` | 96 |
 | `discoveries` | 20 |
-| `runs` | 89 |
+| `runs` | 90 |
 | `preregistrations` | 96 |
 | `replications` | 5 |
-| `frontier_points` | 18 |
+| `frontier_points` | 26 |
 
-Experiments: 96 (8 planned, 56 development completed, 32 held-out completed). Runs: 89 (88 completed, 1 aborted).
+Experiments: 96 (7 planned, 56 development completed, 33 held-out completed). Runs: 90 (89 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -155,4 +155,4 @@ A negative result is retained; it is not a missing experiment.
 | X93 | C | — | Q02 Architecture; Q06 Continual learning; Q13 Computational and operational eff… | Hard-label and smoothed 32-hidden-unit students, linear softmax, nearest centroid, 128x128 teacher. | Soft-target distillation versus direct small classifiers on externally sourced letter recognition | Registered gate failed. Clean mean accuracy teacher 96.07%, hard 87.45%, smoothed 86.54%, distilled 85.52%; distilled loses 1.93pp to hard and 1.02pp to smoothing, retains 89.02% of teacher (95% required). Masked teache… | 19.934s candidate, 0.919s independent audit, 21.786s refit; cumulative peak child RSS 71752 KiB. Fit teacher ~2.64s plus cached targets ~0.028s and distilled ~0.764s vs direct ~0.… | [run](../runs/X93-heldout-001/README.md) · [protocol](soft-target-distillation-proving-ground.md) |
 | X94 | C | — | Q02 Architecture; Q06 Continual learning; Q13 Computational and operational eff… | Global ridge, global logistic regression, local-only ridge and local nearest centroid; bias-only residual and residual ridge adapters. | Few-shot scoped personalization on official unseen-subject UCI HAR split | Registered gate failed. At five labeled windows per activity, residual adaptation achieved 92.34%/97.24% mean subject accuracy (first/last), versus frozen ridge 94.14%/97.51%, frozen logistic 93.28%/97.12%, and bias-onl… | 3.314s candidate, 19.039s independent audit including six corruption controls, 3.725s repeat; cumulative child peak RSS 535040 KiB. Median five-shot update ~53.4 microseconds resi… | [run](../runs/X94-heldout-001/README.md) · [protocol](subject-adaptation-proving-ground.md) |
 | X95 | C | — | Q02 Architecture; Q06 Continual learning; Q13 Computational and operational eff… | Nearest source, best whole source, empirical replanning, random; privileged true oracle. | Successor-feature goal transfer versus shared empirical replanning | Registered gate failed: stable GPI regret 0.06163 vs empirical replanner 0.02425 (required <=0.04668), although GPI improved nearest source by 0.30633 mean return and all eight seed means. GPI exceeded best whole source… | Candidate 0.332s; independent audit 10.309s incl corruption controls; repeat 0.323s; cumulative child peak 35664 KiB. GPI 21.4µs / 36864 bytes plus source policies; replanning 45.… | [run](../runs/X95-dev-001/README.md) · [protocol](successor-feature-proving-ground.md) |
-| X96 | — | — | Q02 Architecture; Q13 Computational and operational efficiency; Q14 Cost-effect… | Same small student hard labels and smoothing; richer teacher; majority ham. | Distilled sparse word specialist versus direct supervised text learning | planned | — | planned; no run |
+| X96 | B | — | Q02 Architecture; Q13 Computational and operational efficiency; Q14 Cost-effect… | Same small student hard labels and smoothing; richer teacher; majority ham. | Distilled sparse word specialist versus direct supervised text learning | Registered gate failed: clean balanced accuracy distilled 95.52% vs direct 95.17% (+0.35pp, <1pp required), smoothing 94.46%, teacher 95.91%. Exactly one additional correct test message, zero paired losses; digit-masked… | 3.351s candidate; 4.285s audit including corrupted controls; 3.630s repeat; cumulative child peak RSS 189112 KiB; direct/soft student 16392 bytes vs teacher 327688; 1181-row media… | [run](../runs/X96-heldout-001/README.md) · [protocol](sparse-text-distillation-proving-ground.md) |

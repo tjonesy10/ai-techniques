@@ -73,6 +73,32 @@ Scope: X79 same pinned Qwen and eight WikiText-2 test chunks; PPL vs model file 
 | Q8_0 | [X79](../runs/) / RUN-X79-heldout-001 | 16.604 perplexity | 675710816 bytes | measured | yes | — |
 | Q4_K_M | [X79](../runs/) / RUN-X79-heldout-001 | 16.9996 perplexity | 491400032 bytes | measured | yes | — |
 
+## sms-specialist-latency
+
+![sms-specialist-latency frontier](frontier/sms-specialist-latency.svg)
+
+Scope: X96 same 1181 normalized-group clean test rows; balanced accuracy vs five-repeat median warm batch hashing and inference on same CPU; excludes training and deployment; registered distill improvement gate failed.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| teacher | [X96](../runs/) / RUN-X96-heldout-001 | 0.9590698308783415 balanced_accuracy | 0.07714670600000773 seconds | measured | yes | — |
+| hard | [X96](../runs/) / RUN-X96-heldout-001 | 0.9516775777414075 balanced_accuracy | 0.007134566999980052 seconds | measured | yes | — |
+| smooth | [X96](../runs/) / RUN-X96-heldout-001 | 0.9445853791598473 balanced_accuracy | 0.00882050400002754 seconds | measured | no | FP-X96-sms-specialist-latency-hard, FP-X96-sms-specialist-latency-distill |
+| distill | [X96](../runs/) / RUN-X96-heldout-001 | 0.9552236770321877 balanced_accuracy | 0.007299534000026142 seconds | measured | yes | — |
+
+## sms-specialist-payload
+
+![sms-specialist-payload frontier](frontier/sms-specialist-payload.svg)
+
+Scope: X96 same 1181 normalized-group clean test rows; balanced accuracy vs float64 weights+bias bytes only, excludes runtime; registered distill improvement gate failed.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| teacher | [X96](../runs/) / RUN-X96-heldout-001 | 0.9590698308783415 balanced_accuracy | 327688 bytes | measured | yes | — |
+| hard | [X96](../runs/) / RUN-X96-heldout-001 | 0.9516775777414075 balanced_accuracy | 16392 bytes | measured | no | FP-X96-sms-specialist-payload-distill |
+| smooth | [X96](../runs/) / RUN-X96-heldout-001 | 0.9445853791598473 balanced_accuracy | 16392 bytes | measured | no | FP-X96-sms-specialist-payload-hard, FP-X96-sms-specialist-payload-distill |
+| distill | [X96](../runs/) / RUN-X96-heldout-001 | 0.9552236770321877 balanced_accuracy | 16392 bytes | measured | yes | — |
+
 ## speculative-decoding
 
 ![speculative-decoding frontier](frontier/speculative-decoding.svg)
