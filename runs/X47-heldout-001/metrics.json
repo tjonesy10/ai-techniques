@@ -1,0 +1,51 @@
+{
+  "tasks": 12,
+  "calls": 72,
+  "arms": {
+    "shared": {
+      "correct": 4,
+      "calls": 24,
+      "tokens": 7666,
+      "seconds": 29.632271010999375,
+      "seconds_per_correct": 7.408067752749844,
+      "both_orders_correct": 2,
+      "semantic_order_flips": 1
+    },
+    "union": {
+      "correct": 2,
+      "calls": 24,
+      "tokens": 10378,
+      "seconds": 38.49922168700027,
+      "seconds_per_correct": 19.249610843500136,
+      "both_orders_correct": 1,
+      "semantic_order_flips": 2
+    },
+    "duplicate": {
+      "correct": 2,
+      "calls": 24,
+      "tokens": 16770,
+      "seconds": 67.05214973000079,
+      "seconds_per_correct": 33.526074865000396,
+      "both_orders_correct": 1,
+      "semantic_order_flips": 1
+    }
+  },
+  "paired": {
+    "union vs shared": {
+      "wins": 0,
+      "losses": 2,
+      "ties": 22
+    },
+    "union vs duplicate": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 24
+    },
+    "duplicate vs shared": {
+      "wins": 0,
+      "losses": 2,
+      "ties": 22
+    }
+  },
+  "corruptions_rejected": 5
+}
