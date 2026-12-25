@@ -1,0 +1,19 @@
+# X26: new source, fine-grained open-intent rejection
+
+X25 found that generic and proxy-domain score calibration can obscure weak domains. BANKING77 is a new source for this laboratory with closely related intents inside one domain. This is a harder test of unknown-intent detection, not a whole-domain shift. The question is whether cheap similarity to the predicted class adds useful evidence beyond the same sparse model's maximum score.
+
+## Frozen protocol
+- Casanueva et al., [Efficient Intent Detection with Dual Sentence Encoders](https://arxiv.org/abs/2003.04807v1), §3 and Table 3. Original data: [PolyAI-LDN/task-specific-datasets](https://github.com/PolyAI-LDN/task-specific-datasets/tree/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data), CC BY 4.0, 10,003 train and 3,080 test, 77 labels. Verified pinned Git blobs and SHA-256 in evaluator. Authors' closed-set results are not open-set benchmarks.
+- Sort 77 labels, shuffle with Python Random(42), split into five interleaved groups by index modulo five. For each group target, next cyclic group proxy; exclude both entire categories from fit. Deterministically shuffle each known class's original train indices with Random(42), reserve max(1, floor(20%)) for known validation. All proxy training examples are proxy validation only; no target examples fit or calibrate. All official test rows except proxy are evaluated; target rows count as unsupported intents by design. Each target label tested once as target, known labels repeat.
+- Same X18 word-only sparse TF-IDF/LinearSVC, identical prediction for all arms. For centroid support, calculate mean TF-IDF vector for each supported class, unit L2 normalize, and dot product input unit vector with centroid for predicted class. This is not a neural embedding and can be wrong for paraphrases.
+- Compare ungated, score-only, centroid-only, both conjunction. Fixed score grid -1e9, hundredths -1 to 1.5 in steps of 0.05, +1e9. Centroid grid -1, 0..1 in steps of .05, 2. For each gate choose maximum validation known coverage satisfying accepted known accuracy ≥95% and proxy rejection ≥90%; ties favor more correct accepted, more rejected proxy, then stricter score threshold and stricter similarity threshold. If no nonempty feasible gate, abstain all. Freeze model/centroid hashes, settings and counts in Git before test.
+- Primary: paired gain of combined gate compared to score-only in target rejection with ≤5 pp known coverage loss, while pooled known selective accuracy ≥95%, target rejection ≥90%. Report each fold, worst target, all four policies, accepted known correct/wrong, target false accepts, fit/score/centroid time and serialized model bytes. Passing pooled threshold does not mean all labels safe; overlapping folds preclude independent sample significance; no post-test optimization. Check normalized exact train/test overlap count per fold, without adjusting the declared split.
+- Independent deterministic recount from persisted label byte + acceptance bits and source gold/label partition. Deliberate invalid streams: missing row, prediction of a withheld label, invalid mask; changed aggregate rejected. Calibration hashes checked before test. No original text or trained model published. No general authorization, production, or measured power inference.
+- Five fits on local CPU, no remote inference, budget 300s calibration, stop on checksum, split or judge disagreement. Report negative or incomplete results.
+
+```
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 benchmarks/banking_open/evaluate.py calibrate --data /tmp/banking77 --cal /tmp/x26-cal
+# Freeze calibration.json in Git, then test
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 benchmarks/banking_open/evaluate.py test --data /tmp/banking77 --cal /tmp/x26-cal --out runs/X26-heldout-001
+python3 benchmarks/banking_open/verify.py --data /tmp/banking77 --run runs/X26-heldout-001
+```
