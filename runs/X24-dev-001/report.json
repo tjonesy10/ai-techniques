@@ -1,0 +1,242 @@
+{
+  "started_at": "2026-12-25T02:22:15.265523+00:00",
+  "completed_at": "2026-12-25T02:22:16.024861+00:00",
+  "metrics": {
+    "all": {
+      "greedy": {
+        "n": 48,
+        "optimal": 30,
+        "coverage_regret": 41,
+        "cost_regret_when_coverage_equal": 14,
+        "seconds": 0.010820113000036713,
+        "attempts": 2299
+      },
+      "repair": {
+        "n": 48,
+        "optimal": 40,
+        "coverage_regret": 21,
+        "cost_regret_when_coverage_equal": 5,
+        "seconds": 0.02739332800000227,
+        "attempts": 7680
+      },
+      "union_exact": {
+        "n": 48,
+        "optimal": 48,
+        "coverage_regret": 0,
+        "cost_regret_when_coverage_equal": 0,
+        "seconds": 0.021477517999926476,
+        "expanded_nodes": 2218,
+        "bound_evaluations": 4153,
+        "candidate_scores": 4153,
+        "greedy_calls": 2299,
+        "reasons": {
+          "exact": 48,
+          "coverage_gap": 0,
+          "budget": 0
+        },
+        "max_certified_coverage_gap": 0,
+        "no_expansion": 0
+      },
+      "fractional_exact": {
+        "n": 48,
+        "optimal": 48,
+        "coverage_regret": 0,
+        "cost_regret_when_coverage_equal": 0,
+        "seconds": 0.08002213599998242,
+        "expanded_nodes": 1964,
+        "bound_evaluations": 3705,
+        "candidate_scores": 3705,
+        "greedy_calls": 2299,
+        "reasons": {
+          "exact": 48,
+          "coverage_gap": 0,
+          "budget": 0
+        },
+        "max_certified_coverage_gap": 0,
+        "no_expansion": 0
+      },
+      "fractional_gap2": {
+        "n": 48,
+        "optimal": 33,
+        "coverage_regret": 9,
+        "cost_regret_when_coverage_equal": 14,
+        "seconds": 0.020188675999989414,
+        "expanded_nodes": 206,
+        "bound_evaluations": 443,
+        "candidate_scores": 443,
+        "greedy_calls": 2299,
+        "reasons": {
+          "exact": 2,
+          "coverage_gap": 46,
+          "budget": 0
+        },
+        "max_certified_coverage_gap": 2,
+        "no_expansion": 35
+      }
+    },
+    "prior": {
+      "greedy": {
+        "n": 24,
+        "optimal": 12,
+        "coverage_regret": 32,
+        "cost_regret_when_coverage_equal": 10,
+        "seconds": 0.005163874000018609,
+        "attempts": 1156
+      },
+      "repair": {
+        "n": 24,
+        "optimal": 17,
+        "coverage_regret": 20,
+        "cost_regret_when_coverage_equal": 5,
+        "seconds": 0.01324306699997635,
+        "attempts": 3840
+      },
+      "union_exact": {
+        "n": 24,
+        "optimal": 24,
+        "coverage_regret": 0,
+        "cost_regret_when_coverage_equal": 0,
+        "seconds": 0.01037862799995537,
+        "expanded_nodes": 1172,
+        "bound_evaluations": 2183,
+        "candidate_scores": 2183,
+        "greedy_calls": 1156,
+        "reasons": {
+          "exact": 24,
+          "coverage_gap": 0,
+          "budget": 0
+        },
+        "max_certified_coverage_gap": 0,
+        "no_expansion": 0
+      },
+      "fractional_exact": {
+        "n": 24,
+        "optimal": 24,
+        "coverage_regret": 0,
+        "cost_regret_when_coverage_equal": 0,
+        "seconds": 0.04341085600000838,
+        "expanded_nodes": 1047,
+        "bound_evaluations": 1965,
+        "candidate_scores": 1965,
+        "greedy_calls": 1156,
+        "reasons": {
+          "exact": 24,
+          "coverage_gap": 0,
+          "budget": 0
+        },
+        "max_certified_coverage_gap": 0,
+        "no_expansion": 0
+      },
+      "fractional_gap2": {
+        "n": 24,
+        "optimal": 15,
+        "coverage_regret": 4,
+        "cost_regret_when_coverage_equal": 10,
+        "seconds": 0.0116932929999507,
+        "expanded_nodes": 133,
+        "bound_evaluations": 280,
+        "candidate_scores": 280,
+        "greedy_calls": 1156,
+        "reasons": {
+          "exact": 2,
+          "coverage_gap": 22,
+          "budget": 0
+        },
+        "max_certified_coverage_gap": 2,
+        "no_expansion": 17
+      }
+    },
+    "new": {
+      "greedy": {
+        "n": 24,
+        "optimal": 18,
+        "coverage_regret": 9,
+        "cost_regret_when_coverage_equal": 4,
+        "seconds": 0.005656239000018104,
+        "attempts": 1143
+      },
+      "repair": {
+        "n": 24,
+        "optimal": 23,
+        "coverage_regret": 1,
+        "cost_regret_when_coverage_equal": 0,
+        "seconds": 0.014150261000025921,
+        "attempts": 3840
+      },
+      "union_exact": {
+        "n": 24,
+        "optimal": 24,
+        "coverage_regret": 0,
+        "cost_regret_when_coverage_equal": 0,
+        "seconds": 0.011098889999971107,
+        "expanded_nodes": 1046,
+        "bound_evaluations": 1970,
+        "candidate_scores": 1970,
+        "greedy_calls": 1143,
+        "reasons": {
+          "exact": 24,
+          "coverage_gap": 0,
+          "budget": 0
+        },
+        "max_certified_coverage_gap": 0,
+        "no_expansion": 0
+      },
+      "fractional_exact": {
+        "n": 24,
+        "optimal": 24,
+        "coverage_regret": 0,
+        "cost_regret_when_coverage_equal": 0,
+        "seconds": 0.036611279999974045,
+        "expanded_nodes": 917,
+        "bound_evaluations": 1740,
+        "candidate_scores": 1740,
+        "greedy_calls": 1143,
+        "reasons": {
+          "exact": 24,
+          "coverage_gap": 0,
+          "budget": 0
+        },
+        "max_certified_coverage_gap": 0,
+        "no_expansion": 0
+      },
+      "fractional_gap2": {
+        "n": 24,
+        "optimal": 18,
+        "coverage_regret": 5,
+        "cost_regret_when_coverage_equal": 4,
+        "seconds": 0.008495383000038714,
+        "expanded_nodes": 73,
+        "bound_evaluations": 163,
+        "candidate_scores": 163,
+        "greedy_calls": 1143,
+        "reasons": {
+          "exact": 0,
+          "coverage_gap": 24,
+          "budget": 0
+        },
+        "max_certified_coverage_gap": 2,
+        "no_expansion": 18
+      }
+    }
+  },
+  "controls": {
+    "tampered_upper": true,
+    "infeasible": true,
+    "false_optimum": true,
+    "false_gap": true
+  },
+  "oracle_subsets": 196608,
+  "wall_power_w": null,
+  "hashes": {
+    "src/adaptive_search.py": "225e02e2cb90b2a9fc571881709f571a8a075658eac74220352826e33f0d725f",
+    "src/composition.py": "f6ff7d05f788bdae8ec91707e5d0b99dbdb84220cbdc46dc64d33ee1dfcd2ea1",
+    "benchmarks/composition/fixtures.py": "f8168bb419bf99e09a300a5a2885a21aaf5eeb84c32d5d8677a0646a13b7b00c",
+    "benchmarks/adaptive_search/evaluate.py": "ddaa06fcd21be7574583cf31ecb53309635670bac2031ae86f36bc46cd275ca8"
+  },
+  "case_files": [
+    "cases-00.jsonl",
+    "cases-01.jsonl",
+    "cases-02.jsonl",
+    "cases-03.jsonl"
+  ]
+}
