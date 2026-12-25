@@ -21,6 +21,9 @@ REQUIRED = {
     "experiments": "id question_ids title hypothesis technique_ids baseline design metrics acceptance stop status run_ids",
     "discoveries": "id retrieved_on retrieval_method question candidate_arxiv_ids reviewed_paper_ids status",
     "runs": "id experiment_id status",
+    "preregistrations": "id experiment_id registered_at registration_kind hypothesis primary_metric baseline heldout_split success_threshold analysis_plan protocol_path frozen_hash",
+    "replications": "id experiment_id original_experiment_id original_run_id verdict audited_at checks evidence",
+    "frontier_points": "id family experiment_id run_id label quality_metric quality_value quality_direction cost_metric cost_value cost_unit cost_kind",
 }
 # Fields with specifically typed cross-record references. Additional keys are allowed.
 REFS = {
@@ -34,6 +37,13 @@ REFS = {
     "experiments": {"question_ids": ("questions", True), "technique_ids": ("techniques", True), "run_ids": ("runs", True)},
     "discoveries": {"reviewed_paper_ids": ("papers", True)},
     "runs": {"experiment_id": ("experiments", False)},
+    "preregistrations": {"experiment_id": ("experiments", False)},
+    "replications": {
+        "experiment_id": ("experiments", False),
+        "original_experiment_id": ("experiments", False),
+        "original_run_id": ("runs", False),
+    },
+    "frontier_points": {"experiment_id": ("experiments", False), "run_id": ("runs", False)},
 }
 POWER = ("average_wall_w", "peak_wall_w", "idle_wall_w", "joules_per_accepted_task")
 TECHNIQUE_LAYERS = frozenset({
@@ -267,6 +277,27 @@ def validate(root: Path):
             run_ids = linked.data.get("run_ids") if linked else None
             if linked and (not isinstance(run_ids, list) or d.get("id") not in run_ids):
                 error(rec, "run is not referenced by its experiment")
+        if rec.kind == "preregistrations":
+            if d.get("registration_kind") not in {"contemporaneous", "retrospective"}:
+                error(rec, "registration_kind must be contemporaneous or retrospective")
+        if rec.kind == "replications":
+            if d.get("verdict") not in {"replicated", "partially", "failed"}:
+                error(rec, "verdict must be replicated, partially, or failed")
+            if not isinstance(d.get("checks"), dict):
+                error(rec, "checks must be an object")
+            if not isinstance(d.get("evidence"), list) or not d.get("evidence"):
+                error(rec, "evidence must be a nonempty array")
+        if rec.kind == "frontier_points":
+            if d.get("quality_direction") not in {"higher", "lower"}:
+                error(rec, "quality_direction must be higher or lower")
+            if d.get("cost_kind") not in {"measured", "estimated", "unknown"}:
+                error(rec, "cost_kind must be measured, estimated, or unknown")
+            for key in ("quality_value", "cost_value"):
+                value = d.get(key)
+                if value is not None and not finite_number(value):
+                    error(rec, f"{key} must be finite numeric or null")
+            if d.get("cost_kind") != "unknown" and d.get("cost_value") is None:
+                error(rec, "known cost_kind requires cost_value")
 
     return records, errors
 
