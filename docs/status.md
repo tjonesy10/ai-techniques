@@ -7,7 +7,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 ## Current state
 
 - Ledger counts: run `python3 tools/build_findings.py --summary` or read [findings.md](findings.md). Do not copy older narrative counts forward.
-- Latest completed work on `main` before this documentation pass: X76 offline RL shared-log ablation and X75 bounded RL sample-efficiency comparison. Both are authored finite-horizon MDPs, not external RL benchmarks. See [X76](../runs/X76-dev-001/README.md) and [X75](../runs/X75-dev-001/README.md).
+- Latest completed work on `main`: X80 retrospective contextual-bandit off-policy evaluation on X55 receipts. Doubly robust estimation reduced RMSE versus IPS under positive support; a direct model was best for one target; zero overlap required abstention. Not a new holdout or authorization result. See [X80](../runs/X80-dev-001/README.md). X76 and X75 remain the latest authored RL MDP comparisons.
 - Negative results that currently constrain architecture choices: X70 0/120 ARC with zero supported candidates; X73 1/120 on a disjoint ARC slice after X72 training gains failed to transfer; X49 diffusion proposer 0/16 valid and 20.9x slower than exact scan. Details are in the scoreboard.
 - Efficiency intake added candidate paper and technique records for distillation, speculative decoding, quantization beyond BitNet, adaptive/test-time compute, RAG and DSPy. Those records have no local evidence. Planned follow-ups: X77, X78, X79.
 - No system has achieved the 20 W target. Wall-power measurement remains deferred. No secret or independently scored end-to-end agent benchmark has run.

@@ -9,18 +9,18 @@ This is a structural summary of recorded experiments, not an independent scienti
 | Ledger | Count |
 |---|---:|
 | `questions` | 14 |
-| `papers` | 64 |
-| `techniques` | 64 |
-| `results` | 64 |
-| `limitations` | 64 |
+| `papers` | 65 |
+| `techniques` | 65 |
+| `results` | 65 |
+| `limitations` | 65 |
 | `artifacts` | 64 |
-| `architectures` | 55 |
+| `architectures` | 56 |
 | `relationships` | 27 |
-| `experiments` | 79 |
-| `discoveries` | 10 |
-| `runs` | 71 |
+| `experiments` | 80 |
+| `discoveries` | 11 |
+| `runs` | 72 |
 
-Experiments: 79 (9 planned, 48 development completed, 22 held-out completed). Runs: 71 (70 completed, 1 aborted).
+Experiments: 80 (9 planned, 49 development completed, 22 held-out completed). Runs: 72 (71 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -122,3 +122,4 @@ A negative result is retained; it is not a missing experiment.
 | X77 | Q02 Architecture; Q13 Computational and operational efficiency; Q14 Cost-effect… | Existing sparse hashed linear specialist on a frozen public slice. | Distilled small student versus sparse specialist on a frozen local task | planned | — | planned; no run |
 | X78 | Q02 Architecture; Q13 Computational and operational efficiency; Q14 Cost-effect… | Greedy or standard sampling from the pinned target model alone. | Speculative decoding versus greedy decode on a pinned local pair | planned | — | planned; no run |
 | X79 | Q02 Architecture; Q13 Computational and operational efficiency; Q14 Cost-effect… | Same pinned checkpoint in the highest locally runnable precision. | Post-training 4-bit or 8-bit quantization versus FP16 on a pinned small model | planned | — | planned; no run |
+| X80 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Frozen X55 margin-25 and margin-50 full counterfactual values; direct model, exact IPS, self-normalized IPS and deliberately false .5 prope… | Contextual-bandit off-policy evaluation with overlap and propensity faults | For margin-50 uniform, IPS RMSE .009147, DR .004976, SNIPS .005087, DM .002220. Opposed IPS .028274, DR .017357, SNIPS .017255; mean ESS 495 despite 9812 rows. Wrong constant propensity IPS mean .07050 vs oracle .64737;… | Candidate 1.846s, audit 3.100s, cumulative child peak 24,192 KiB. No new model inference or training beyond simple reward table. No actual streaming/remote cost or measured power. | [run](../runs/X80-dev-001/README.md) · [protocol](contextual-bandit-ope-proving-ground.md) |

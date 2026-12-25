@@ -16,7 +16,7 @@ Current ledger counts are generated from the JSONL files. See [docs/findings.md]
 python3 tools/build_findings.py --summary
 ```
 
-At this revision the ledgers contain 14 questions, 64 papers, 64 techniques, 64 source-reported results, 55 architectures, 27 relationships, 79 experiments (9 planned, 48 development completed, 22 held-out completed), 10 discovery records and 71 runs (1 aborted). Those numbers will go stale if the ledgers change; the findings scoreboard is the checkable source.
+At this revision the ledgers contain 14 questions, 65 papers, 65 techniques, 65 source-reported results, 56 architectures, 27 relationships, 80 experiments (9 planned, 49 development completed, 22 held-out completed), 11 discovery records and 72 runs (1 aborted). Those numbers will go stale if the ledgers change; the findings scoreboard is the checkable source.
 
 ## What we have learned so far
 
@@ -28,6 +28,7 @@ The [findings scoreboard](docs/findings.md) lists every experiment with its base
 - Fixed ARC program banks remain far from useful coverage. X70: 0/120 on a public ARC evaluation slice, zero supported candidates. X73: 1/120 on a disjoint slice; X72 training gains did not transfer.
 - Some routing and cascade ideas do survive a frozen public test. X18 CLINC150 and X53 AG News cascades are recorded as bounded specialist results, not authorization or general-agent claims.
 - Durability and verification harnesses have local positive results on synthetic fixtures (X08, X11, X14, X21). Those are cooperating local systems, not production exactly-once or 20 W evidence.
+- X80 retrospective off-policy evaluation on X55 receipts: doubly robust estimates reduced RMSE versus IPS under positive support, but a direct model was best for one target, and zero overlap required abstention. This is not a new holdout or an authorization result.
 
 No system has achieved the 20 W target. Wall-power measurement remains deferred. Public held-out slices are not secret tests. Source-reported paper numbers are not independent reproductions.
 
