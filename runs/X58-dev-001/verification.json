@@ -1,0 +1,175 @@
+{
+  "controls": 7,
+  "runtime": {
+    "charged": {
+      "A": 29,
+      "B": 29,
+      "root": 58
+    },
+    "counts": {
+      "cheap": 24,
+      "exact": 2,
+      "invalid": 2,
+      "released": 18,
+      "revoked": 6
+    }
+  },
+  "summary": {
+    "5802/exact": {
+      "excess": 0,
+      "expanded": 1009,
+      "fallback": 0,
+      "greedy_steps": 0,
+      "mean_excess_valid": 0.0,
+      "median_seconds": 0.0026202330000160146,
+      "optimal": 120,
+      "path_steps": 778,
+      "predicted_rows": 0,
+      "valid": 120,
+      "within15": 120
+    },
+    "5802/greedy": {
+      "excess": 72,
+      "expanded": 0,
+      "fallback": 0,
+      "greedy_steps": 862,
+      "mean_excess_valid": 0.6728971962616822,
+      "median_seconds": 0.003401638999974921,
+      "optimal": 90,
+      "path_steps": 717,
+      "predicted_rows": 0,
+      "valid": 107,
+      "within15": 91
+    },
+    "5802/greedy-cascade": {
+      "excess": 0,
+      "expanded": 467,
+      "fallback": 38,
+      "greedy_steps": 862,
+      "mean_excess_valid": 0.0,
+      "median_seconds": 0.0066578280000157974,
+      "optimal": 120,
+      "path_steps": 778,
+      "predicted_rows": 0,
+      "valid": 120,
+      "within15": 120
+    },
+    "5802/learned-cascade": {
+      "excess": 0,
+      "expanded": 287,
+      "fallback": 22,
+      "greedy_steps": 780,
+      "mean_excess_valid": 0.0,
+      "median_seconds": 0.25015082800001665,
+      "optimal": 120,
+      "path_steps": 778,
+      "predicted_rows": 10566,
+      "valid": 120,
+      "within15": 120
+    },
+    "5802/learned-greedy": {
+      "excess": 10,
+      "expanded": 0,
+      "fallback": 0,
+      "greedy_steps": 780,
+      "mean_excess_valid": 0.08620689655172414,
+      "median_seconds": 0.24562539600000832,
+      "optimal": 111,
+      "path_steps": 741,
+      "predicted_rows": 10566,
+      "valid": 116,
+      "within15": 111
+    },
+    "5802/learned-tie": {
+      "excess": 0,
+      "expanded": 958,
+      "fallback": 0,
+      "greedy_steps": 0,
+      "mean_excess_valid": 0.0,
+      "median_seconds": 0.21324475500000517,
+      "optimal": 120,
+      "path_steps": 778,
+      "predicted_rows": 10566,
+      "valid": 120,
+      "within15": 120
+    },
+    "5803/exact": {
+      "excess": 0,
+      "expanded": 1430,
+      "fallback": 0,
+      "greedy_steps": 0,
+      "mean_excess_valid": 0.0,
+      "median_seconds": 0.003268257000001995,
+      "optimal": 120,
+      "path_steps": 958,
+      "predicted_rows": 0,
+      "valid": 120,
+      "within15": 120
+    },
+    "5803/greedy": {
+      "excess": 20,
+      "expanded": 0,
+      "fallback": 0,
+      "greedy_steps": 856,
+      "mean_excess_valid": 0.23255813953488372,
+      "median_seconds": 0.002755877999987888,
+      "optimal": 77,
+      "path_steps": 589,
+      "predicted_rows": 0,
+      "valid": 86,
+      "within15": 77
+    },
+    "5803/greedy-cascade": {
+      "excess": 0,
+      "expanded": 1081,
+      "fallback": 63,
+      "greedy_steps": 856,
+      "mean_excess_valid": 0.0,
+      "median_seconds": 0.004891920999995136,
+      "optimal": 120,
+      "path_steps": 958,
+      "predicted_rows": 0,
+      "valid": 120,
+      "within15": 120
+    },
+    "5803/learned-cascade": {
+      "excess": 0,
+      "expanded": 967,
+      "fallback": 53,
+      "greedy_steps": 803,
+      "mean_excess_valid": 0.0,
+      "median_seconds": 0.20988150799999516,
+      "optimal": 120,
+      "path_steps": 958,
+      "predicted_rows": 8354,
+      "valid": 120,
+      "within15": 120
+    },
+    "5803/learned-greedy": {
+      "excess": 20,
+      "expanded": 0,
+      "fallback": 0,
+      "greedy_steps": 803,
+      "mean_excess_valid": 0.21739130434782608,
+      "median_seconds": 0.20383681399999887,
+      "optimal": 84,
+      "path_steps": 611,
+      "predicted_rows": 8354,
+      "valid": 92,
+      "within15": 84
+    },
+    "5803/learned-tie": {
+      "excess": 0,
+      "expanded": 1412,
+      "fallback": 0,
+      "greedy_steps": 0,
+      "mean_excess_valid": 0.0,
+      "median_seconds": 0.2035752099999968,
+      "optimal": 120,
+      "path_steps": 958,
+      "predicted_rows": 8354,
+      "valid": 120,
+      "within15": 120
+    }
+  }
+}
