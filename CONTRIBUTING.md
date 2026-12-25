@@ -34,9 +34,25 @@ An agent may perform several roles on a small task, but it must not call its own
 - `data/experiments.jsonl`, `runs.jsonl` — planned comparisons versus actual executions.
 - `data/discoveries.jsonl` — search and screening history.
 - `docs/` — methods, decisions and project context. New durable decisions should be recorded with rationale, alternatives, evidence, and conditions for revisiting.
-- Future code may live under `src/`, tests/fixtures under `tests/`, reproducible experiment entry points under `experiments/`, and small non-sensitive run evidence under `runs/<run-id>/`. These are proposed conventions; do not imply directories or tooling already exist.
+- `docs/findings.md` — generated experiment scoreboard; rebuild with `python3 tools/build_findings.py`.
+- `src/` and `runtime/` — local implementations.
+- `tests/` — offline unit tests and fixtures imported by those tests.
+- `benchmarks/` — frozen evaluators, verifiers and task fixtures.
+- `runs/<run-id>/` — small non-sensitive run evidence.
+- `tools/` — validators, findings builder and asset helpers.
 
-Before submitting, run `python3 tools/validate_corpus.py` and `python3 -m unittest discover -s tests -v` from the root. These are offline integrity checks, not scientific validation. Parse all changed JSONL files, check unique IDs across the repository and ensure references resolve to the correct record types. Review paper revisions, source locators and exact metrics. Ensure links/paths and record status correspond to actual files and run results. No secrets, private data, copied full papers, large binaries or unlicensed artifacts. For large permitted artifacts use a stable link, digest and access instructions; verify the digest and explain if data cannot be shared. Do not modify benchmark thresholds after inspecting results. Run the relevant tests, or explicitly name the tests you could not run.
+Before submitting, run from the root:
+
+```sh
+python3 tools/validate_corpus.py
+python3 tools/validate_resources.py
+python3 tools/build_findings.py --check
+python3 tools/check_markdown_links.py
+python3 -m pip install -r requirements.txt
+python3 -m unittest discover -s tests -v
+```
+
+These are offline integrity checks, not scientific validation. Parse all changed JSONL files, check unique IDs across the repository and ensure references resolve to the correct record types. Technique `layer` values must use the controlled vocabulary enforced by the validator; tag datasets and evaluation suites as `kind=benchmark`. Review paper revisions, source locators and exact metrics. Ensure links/paths and record status correspond to actual files and run results. No secrets, private data, copied full papers, large binaries or unlicensed artifacts. For large permitted artifacts use a stable link, digest and access instructions; verify the digest and explain if data cannot be shared. Do not modify benchmark thresholds after inspecting results. Run the relevant tests, or explicitly name the tests you could not run.
 
 ## Completion and handoff
 

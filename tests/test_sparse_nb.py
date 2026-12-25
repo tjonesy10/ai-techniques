@@ -1,4 +1,7 @@
 import unittest
+from tests.optional_deps import require
+
+require("numpy", "scipy", "sklearn")
 import numpy as np
 from sklearn.naive_bayes import MultinomialNB
 from src.sparse_nb import SparseNB,vectorizer

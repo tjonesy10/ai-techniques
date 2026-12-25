@@ -1,4 +1,7 @@
 import unittest
+from tests.optional_deps import require
+
+require("numpy", "scipy", "sklearn", "joblib")
 import numpy as np
 from benchmarks.clinc.evaluate import metrics,calibrate_gate,gate
 

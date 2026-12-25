@@ -6,7 +6,7 @@ One UTF-8 JSON object per line; stable IDs and explicit references. Null means u
 |---|---|
 | Question | Falsifiable question, acceptance metrics, priority |
 | Paper | arXiv ID, exact version when checked, canonical URL, retrieval date/method, screening depth, questions |
-| Technique | One mechanism, input/output, layer, source locator, implementation readiness |
+| Technique | One mechanism or tagged benchmark, input/output, controlled `layer`, `kind`, source locator, implementation readiness, when_to_use, cost_latency, local_evidence, limits |
 | Result | One reported finding and numerical measurements with units, scope, benchmark, evidence type, verification status, power boundary |
 | Limitation | Scope/confounds, source locator, assessment kind |
 | Artifact | Code/data/model/paper link, version, access status, license, revision |
@@ -30,4 +30,4 @@ New paper versions append or supersede prior records with explicit provenance; n
 
 ## Automated integrity check
 
-Run `python3 tools/validate_corpus.py` and `python3 -m unittest discover -s tests -v`. This baseline checks required fields, strict JSON, unique IDs and arXiv revisions, typed references, internally consistent paper links, source locators, basic numeric constraints and reciprocal experiment/run references. New run rows must at minimum include `id`, `experiment_id`, and an actual-execution `status`; the experiment protocol still requires complete reproducibility evidence beyond these structural checks. Expand the checker and adversarial tests as the contract evolves. A passing checker does not establish source accuracy, valid measurements, or independent replication.
+Run `python3 tools/validate_corpus.py`, `python3 tools/validate_resources.py`, `python3 tools/build_findings.py --check`, `python3 tools/check_markdown_links.py` and `python3 -m unittest discover -s tests -v`. Technique layers use a controlled vocabulary; `kind` is `technique` or `benchmark`; `status` is `candidate` or `locally_tested`. This baseline checks required fields, strict JSON, unique IDs and arXiv revisions, typed references, internally consistent paper links, source locators, basic numeric constraints and reciprocal experiment/run references. New run rows must at minimum include `id`, `experiment_id`, and an actual-execution `status`; the experiment protocol still requires complete reproducibility evidence beyond these structural checks. Expand the checker and adversarial tests as the contract evolves. A passing checker does not establish source accuracy, valid measurements, or independent replication.

@@ -1,4 +1,7 @@
 import unittest
+from tests.optional_deps import require
+
+require("numpy", "scipy", "sklearn")
 import numpy as np
 from src.reversible_nb import ReversibleNB
 from src.sparse_nb import SparseNB
