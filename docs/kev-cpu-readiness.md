@@ -11,3 +11,7 @@ PYTHONPATH=/tmp/kev-runtime:/tmp/kev-src HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
 ```
 
 If timeout or runtime error, log exact failure; continue an independent research track rather than retrying blindly. A readiness pass does not establish routing, accuracy, calibration, speed advantage, or power. First evaluation must be separately frozen and compare simpler alternatives on fresh tasks unrelated to named training corpora.
+
+## Verified result
+
+Readiness passed on 2026-12-25 UTC. See [run](../runs/kev-readiness-001/README.md). Use [asset preparation](../tools/prepare_kev_assets.py) with a local disk root (base weights about 1.75 GB), followed by the smoke using root/base, root/adapter and root/source. This is a readiness result, not an evaluation.

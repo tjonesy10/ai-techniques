@@ -1,0 +1,54 @@
+{
+  "status": "readiness_pass",
+  "quality_claim": false,
+  "device": "cpu",
+  "threads": 4,
+  "load_seconds": 3.6435500710000497,
+  "peak_rss_kib": 5106420,
+  "rows": [
+    {
+      "record": {
+        "state": "The request is for a refund of a duplicate charge.",
+        "questions": [
+          {
+            "instr": "Which team handles this request?",
+            "options": [
+              "Billing: payments and refunds",
+              "Shipping: deliveries"
+            ],
+            "label": 0
+          }
+        ]
+      },
+      "probs": [
+        0.9361855387687683,
+        0.06381448358297348
+      ],
+      "tokens": 32,
+      "elapsed_seconds": 0.3918709000000149
+    },
+    {
+      "record": {
+        "state": "A square has four sides.",
+        "questions": [
+          {
+            "instr": "How many sides does a square have?",
+            "options": [
+              "Three",
+              "Four",
+              "Five"
+            ],
+            "label": 1
+          }
+        ]
+      },
+      "probs": [
+        0.031065909191966057,
+        0.9480957388877869,
+        0.020838411524891853
+      ],
+      "tokens": 26,
+      "elapsed_seconds": 0.3709915260000116
+    }
+  ]
+}
