@@ -1,0 +1,52 @@
+{
+  "ordinary": {
+    "rows": 512,
+    "label_unknown": 200,
+    "cheap_side_decided": 906,
+    "formula_sides": 906,
+    "dpll_nodes": 2281,
+    "cheap_ns": 61782112,
+    "dpll_ns": 85731483,
+    "cheap_full_decided": 453,
+    "any_search": 301,
+    "inconsistent": 0,
+    "determinate": 312,
+    "last_is_not_query_label_match": 453,
+    "last_is_query_label_match": 141,
+    "polarity_free_label_match": 453,
+    "label_true": 155,
+    "label_false": 157,
+    "source_error": 59
+  },
+  "hard": {
+    "rows": 512,
+    "label_false": 256,
+    "formula_sides": 1024,
+    "dpll_nodes": 1434,
+    "cheap_ns": 50782730,
+    "dpll_ns": 56950318,
+    "cheap_side_decided": 851,
+    "cheap_full_decided": 354,
+    "any_search": 232,
+    "inconsistent": 0,
+    "determinate": 512,
+    "last_is_not_query_label_match": 127,
+    "last_is_query_label_match": 385,
+    "polarity_free_label_match": 512,
+    "label_true": 256
+  },
+  "hard_text": {
+    "rows": 512,
+    "formula_sides": 1024,
+    "dpll_nodes": 1448,
+    "cheap_ns": 51861058,
+    "dpll_ns": 56576692,
+    "cheap_side_decided": 851,
+    "cheap_full_decided": 354,
+    "any_search": 232,
+    "label_match": 512,
+    "unordered_source_match": 512,
+    "ordered_source_match": 127,
+    "inconsistent": 0
+  }
+}
