@@ -1,0 +1,71 @@
+{
+  "started_at": "2026-12-25T03:27:20.700071+00:00",
+  "completed_at": "2026-12-25T03:27:34.201250+00:00",
+  "dataset_sha": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "fit_n": 390,
+  "gate_n": 385,
+  "thresholds": {
+    "svm": {
+      "0.5": -0.10931417808919686,
+      "0.9": -0.10931417808919686
+    },
+    "nearest": {
+      "0.5": 1000000000.0,
+      "0.9": 1000000000.0
+    },
+    "logistic": {
+      "0.5": 0.4121967086510672,
+      "0.9": 0.5002464658456445
+    }
+  },
+  "validation": {
+    "svm": {
+      "0.5": {
+        "known_correct": 114,
+        "known_abstain": 198,
+        "known_wrong": 28,
+        "oos_refused": 42,
+        "oos_false": 3
+      },
+      "0.9": {
+        "known_correct": 114,
+        "known_abstain": 198,
+        "known_wrong": 28,
+        "oos_refused": 42,
+        "oos_false": 3
+      }
+    },
+    "nearest": {
+      "0.5": {
+        "known_abstain": 340,
+        "oos_refused": 45
+      },
+      "0.9": {
+        "known_abstain": 340,
+        "oos_refused": 45
+      }
+    },
+    "logistic": {
+      "0.5": {
+        "known_correct": 222,
+        "known_abstain": 64,
+        "known_wrong": 54,
+        "oos_refused": 37,
+        "oos_false": 8
+      },
+      "0.9": {
+        "known_correct": 217,
+        "known_abstain": 78,
+        "known_wrong": 45,
+        "oos_refused": 42,
+        "oos_false": 3
+      }
+    }
+  },
+  "hashes": {
+    "word": "05bdd3e1aa43a95e8951bd609def957499ddf86c81d6626f413c7022244556c5",
+    "hybrid": "9f6bb3c2a8987d27a40c3541c117a88c4bedfec326f872591478004d87a35c7e",
+    "reranker": "03ae502f1291100a6531f50aa124c11a0bdfce696cbca50dbbe1089286687fea"
+  },
+  "sklearn": "1.8.0"
+}
