@@ -19,6 +19,10 @@ def adapt(source):
     replace("import einops\nimport flash_attn\nimport flash_attn.layers.rotary\nimport huggingface_hub\nimport omegaconf\n","")
     replace("torch._C._jit_set_profiling_mode(False)\ntorch._C._jit_set_profiling_executor(False)\ntorch._C._jit_override_can_fuse_on_cpu(True)\ntorch._C._jit_override_can_fuse_on_gpu(True)\n","")
     source=source.replace("@torch.jit.script\n","")
+    # TorchScript captured the original elementwise modulate function when
+    # compiled. Removing its decorator changes late binding: a second
+    # modulate definition later unsqueezes, producing an extra dimension.
+    replace("  return modulate(x, shift, scale)\n","  return x * (1 + scale) + shift\n")
     replace("  cos = cos[0,:,0,0,:cos.shape[-1]//2]\n  sin = sin[0,:,0,0,:sin.shape[-1]//2]\n  return flash_attn.layers.rotary.apply_rotary_emb_qkv_(qkv, cos, sin)","  return qkv * cos + rotate_half(qkv) * sin")
     replace("  return einops.rearrange(attention_output,\n                          'b s h d -> b s (h d)')","  return attention_output.reshape(batch_size, seq_len, num_heads * head_dim)")
     replace("    qkv = einops.rearrange(\n      qkv,\n      'b s (three h d) -> b s three h d',\n      three=3,\n      h=self.n_heads)","    qkv = qkv.reshape(batch_size, seq_len, 3, self.n_heads, -1)")
@@ -39,6 +43,10 @@ def main():
     patched=adapt((root/"modeling_mdlm_2.py").read_text());(pkg/"modeling_mdlm_2.py").write_text(patched)
     sys.path.insert(0,str(a.out.resolve()))
     mod=importlib.import_module("mdlm_cpu_package.modeling_mdlm_2")
+    # Explicitly check the original JIT-captured modulation broadcast.
+    x=torch.randn(2,5,8);shift=torch.randn(2,1,8);scale=torch.randn(2,1,8)
+    modulated=mod.modulate_fused(x,shift,scale)
+    assert modulated.shape==x.shape and torch.equal(modulated,x*(1+scale)+shift)
     # Independent complex-plane expression for the non-interleaved Q/K rotation.
     qkv=torch.randn(2,5,3,3,8);rot=mod.Rotary(8);cos,sin=rot(qkv)
     got=mod.apply_rotary_pos_emb(qkv,cos,sin)
