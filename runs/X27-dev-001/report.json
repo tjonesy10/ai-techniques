@@ -1,0 +1,39 @@
+{
+  "started_at": "2026-12-25T02:35:18.086778+00:00",
+  "completed_at": "2026-12-25T02:35:20.000513+00:00",
+  "seconds": 1.9137337759999582,
+  "environment": {
+    "python": "3.12.16"
+  },
+  "metrics": {
+    "truth": {
+      "n": 128,
+      "effect_count": 96,
+      "contract_violations": 56,
+      "crash_exits": 8,
+      "collision_rejections": 128,
+      "races": 6,
+      "race_old_epoch_effects_after_rotation": 3
+    },
+    "trace": {
+      "n": 128,
+      "effect_count": 48,
+      "contract_violations": 8,
+      "crash_exits": 8,
+      "collision_rejections": 128,
+      "races": 6,
+      "race_old_epoch_effects_after_rotation": 3
+    },
+    "epoch_trace": {
+      "n": 128,
+      "effect_count": 40,
+      "contract_violations": 0,
+      "crash_exits": 8,
+      "collision_rejections": 128,
+      "races": 6,
+      "race_old_epoch_effects_after_rotation": 0
+    }
+  },
+  "wall_power_w": null,
+  "total_energy_j": null
+}
