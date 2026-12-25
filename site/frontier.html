@@ -28,16 +28,15 @@
 <line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
 <text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (median_seconds, seconds)</text>
 <text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (correct)</text>
-<path d="M70.0,360.0 L365.1,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<path d="M70.0,360.0 L347.7,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
 <circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
 <text x="78.0" y="352.0" font-size="11" font-family="sans-serif">cheap clean</text>
 <circle cx="690.0" cy="40.0" r="6" fill="#b0aaa0"/>
 <text x="698.0" y="32.0" font-size="11" font-family="sans-serif">rich clean</text>
-<circle cx="365.1" cy="40.0" r="6" fill="#1f6f4a"/>
-<text x="373.1" y="32.0" font-size="11" font-family="sans-serif">secondary cascade clean</text>
+<circle cx="347.7" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="355.7" y="32.0" font-size="11" font-family="sans-serif">secondary cascade clean</text>
 </svg>
 
-<p>X53 same 7598 clean rows in secondary gate timing pass, recorded scoring median only, excludes fit and review</p>
 <h2>clinc-routing</h2>
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
 <rect width="100%" height="100%" fill="#fbfaf7"/>
@@ -53,15 +52,14 @@
 <text x="698.0" y="32.0" font-size="11" font-family="sans-serif">wordchar score</text>
 </svg>
 
-<p>X18 same 5500 CLINC rows, score gate only, recorded batch inference seconds excluding training/load; coverage is known acceptance, not correctness. Both arms accept 79 wrong known and respectively 72/77 out-of-scope rows</p>
 <h2>logic</h2>
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
 <rect width="100%" height="100%" fill="#fbfaf7"/>
 <text x="70" y="24" font-family="Georgia, serif" font-size="16">logic: quality vs cost</text>
 <line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
 <line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
-<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (solver_stage_ns, nanoseconds)</text>
-<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (decided_hard_rows)</text>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (cheap_ns, nanoseconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (cheap_full_decided)</text>
 <path d="M70.0,360.0 L690.0,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
 <circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
 <text x="78.0" y="352.0" font-size="11" font-family="sans-serif">hard cheap complete</text>
@@ -69,22 +67,6 @@
 <text x="698.0" y="32.0" font-size="11" font-family="sans-serif">hard complete solver</text>
 </svg>
 
-<p>X31 same 512 hard source pairs, independently decisive rows; summed solver-stage nanoseconds, not integrated route latency</p>
-<h2>map-memory-random</h2>
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
-<rect width="100%" height="100%" fill="#fbfaf7"/>
-<text x="70" y="24" font-family="Georgia, serif" font-size="16">map-memory-random: quality vs cost</text>
-<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
-<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
-<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (expansions, expansions)</text>
-<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (verified_paths)</text>
-<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
-<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">random manhattan</text>
-<circle cx="690.0" cy="360.0" r="6" fill="#b0aaa0"/>
-<text x="698.0" y="352.0" font-size="11" font-family="sans-serif">random landmark</text>
-</svg>
-
-<p>X67 random map only, 128 queries, shortest paths verified; expansions include landmark setup</p>
 <h2>map-memory</h2>
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
 <rect width="100%" height="100%" fill="#fbfaf7"/>
@@ -99,7 +81,6 @@
 <text x="78.0" y="352.0" font-size="11" font-family="sans-serif">maze landmark</text>
 </svg>
 
-<p>X67 maze map only, 128 queries, shortest paths verified; expansions include landmark setup</p>
 <h2>quantization</h2>
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
 <rect width="100%" height="100%" fill="#fbfaf7"/>
@@ -117,7 +98,6 @@
 <text x="78.0" y="352.0" font-size="11" font-family="sans-serif">Q4_K_M</text>
 </svg>
 
-<p>X79 same pinned Qwen and eight WikiText-2 test chunks; PPL vs model file bytes, not latency or energy</p>
 <h2>speculative-decoding</h2>
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
 <rect width="100%" height="100%" fill="#fbfaf7"/>
@@ -132,7 +112,6 @@
 <text x="698.0" y="352.0" font-size="11" font-family="sans-serif">Q4 draft speculative</text>
 </svg>
 
-<p>X78 same eight prompts and 48-token budget, stripped completion string identity; median per-prompt process wall time including startup</p>
 <h2>wikisql</h2>
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
 <rect width="100%" height="100%" fill="#fbfaf7"/>
@@ -148,7 +127,6 @@
 <text x="698.0" y="32.0" font-size="11" font-family="sans-serif">learned</text>
 </svg>
 
-<p>X61 same 4000 eligible public rows, logical form correctness, rounded scoring seconds only, excludes prep/fit/execution</p>
 </main>
 <footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
 </body>

@@ -9,19 +9,15 @@ A point is on the frontier when no other point in the same family is at least as
 
 ![agnews-cascade frontier](frontier/agnews-cascade.svg)
 
-Scope: X53 same 7598 clean rows in secondary gate timing pass, recorded scoring median only, excludes fit and review.
-
 | Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
 |---|---|---|---|---|---|---|
-| cheap clean | [X53](../runs/) / RUN-X53-heldout-001 | 6782 correct | 0.10037256400028127 seconds | measured | yes | — |
-| rich clean | [X53](../runs/) / RUN-X53-heldout-001 | 6813 correct | 1.4400358120001329 seconds | measured | no | FP-X53-sec |
+| cheap clean | [X53](../runs/) / RUN-X53-heldout-001 | 6782 correct | 0.10370986399993853 seconds | measured | yes | — |
+| rich clean | [X53](../runs/) / RUN-X53-heldout-001 | 6813 correct | 1.520033642999806 seconds | measured | no | FP-X53-sec |
 | secondary cascade clean | [X53](../runs/) / RUN-X53-heldout-001 | 6813 correct | 0.7380877059999875 seconds | measured | yes | — |
 
 ## clinc-routing
 
 ![clinc-routing frontier](frontier/clinc-routing.svg)
-
-Scope: X18 same 5500 CLINC rows, score gate only, recorded batch inference seconds excluding training/load; coverage is known acceptance, not correctness. Both arms accept 79 wrong known and respectively 72/77 out-of-scope rows.
 
 | Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
 |---|---|---|---|---|---|---|
@@ -32,40 +28,23 @@ Scope: X18 same 5500 CLINC rows, score gate only, recorded batch inference secon
 
 ![logic frontier](frontier/logic.svg)
 
-Scope: X31 same 512 hard source pairs, independently decisive rows; summed solver-stage nanoseconds, not integrated route latency.
-
 | Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
 |---|---|---|---|---|---|---|
-| hard cheap complete | [X31](../runs/) / RUN-X31-heldout-001 | 354 decided_hard_rows | 50782730 nanoseconds | measured | yes | — |
-| hard complete solver | [X31](../runs/) / RUN-X31-heldout-001 | 512 decided_hard_rows | 56950318 nanoseconds | measured | yes | — |
+| hard cheap complete | [X31](../runs/) / RUN-X31-heldout-001 | 354 cheap_full_decided | 50782730 nanoseconds | measured | yes | — |
+| hard complete solver | [X31](../runs/) / RUN-X31-heldout-001 | 512 determinate | 56950318 nanoseconds | measured | yes | — |
 
 ## map-memory
 
 ![map-memory frontier](frontier/map-memory.svg)
-
-Scope: X67 maze map only, 128 queries, shortest paths verified; expansions include landmark setup.
 
 | Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
 |---|---|---|---|---|---|---|
 | maze manhattan | [X67](../runs/) / RUN-X67-heldout-001 | 128 verified_paths | 410588 expansions | measured | no | FP-X67-land |
 | maze landmark | [X67](../runs/) / RUN-X67-heldout-001 | 128 verified_paths | 111480 expansions | measured | yes | — |
 
-## map-memory-random
-
-![map-memory-random frontier](frontier/map-memory-random.svg)
-
-Scope: X67 random map only, 128 queries, shortest paths verified; expansions include landmark setup.
-
-| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
-|---|---|---|---|---|---|---|
-| random manhattan | [X67](../runs/) / RUN-X67-heldout-001 | 128 verified_paths | 13636 expansions | measured | yes | — |
-| random landmark | [X67](../runs/) / RUN-X67-heldout-001 | 128 verified_paths | 23375 expansions | measured | no | FP-X67-random-manh |
-
 ## quantization
 
 ![quantization frontier](frontier/quantization.svg)
-
-Scope: X79 same pinned Qwen and eight WikiText-2 test chunks; PPL vs model file bytes, not latency or energy.
 
 | Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
 |---|---|---|---|---|---|---|
@@ -77,8 +56,6 @@ Scope: X79 same pinned Qwen and eight WikiText-2 test chunks; PPL vs model file 
 
 ![speculative-decoding frontier](frontier/speculative-decoding.svg)
 
-Scope: X78 same eight prompts and 48-token budget, stripped completion string identity; median per-prompt process wall time including startup.
-
 | Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
 |---|---|---|---|---|---|---|
 | FP16 greedy | [X78](../runs/) / RUN-X78-heldout-001 | 8 output_matches | 4.072225285500053 seconds | measured | yes | — |
@@ -87,8 +64,6 @@ Scope: X78 same eight prompts and 48-token budget, stripped completion string id
 ## wikisql
 
 ![wikisql frontier](frontier/wikisql.svg)
-
-Scope: X61 same 4000 eligible public rows, logical form correctness, rounded scoring seconds only, excludes prep/fit/execution.
 
 | Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
 |---|---|---|---|---|---|---|

@@ -11,7 +11,6 @@ class FrontierTests(unittest.TestCase):
     def test_dominance(self):
         better = {
             "id": "a",
-                "family": "demo", "quality_metric": "accuracy", "cost_metric": "elapsed", "cost_unit": "seconds", "boundary": "toy same workload",
             "quality_value": 0.9,
             "quality_direction": "higher",
             "cost_value": 1.0,
@@ -19,7 +18,6 @@ class FrontierTests(unittest.TestCase):
         }
         worse = {
             "id": "b",
-                "family": "demo", "quality_metric": "accuracy", "cost_metric": "elapsed", "cost_unit": "seconds", "boundary": "toy same workload",
             "quality_value": 0.8,
             "quality_direction": "higher",
             "cost_value": 2.0,
@@ -31,7 +29,6 @@ class FrontierTests(unittest.TestCase):
     def test_unknown_cost_cannot_dominate(self):
         a = {
             "id": "a",
-                "family": "demo", "quality_metric": "accuracy", "cost_metric": "elapsed", "cost_unit": "seconds", "boundary": "toy same workload",
             "quality_value": 0.9,
             "quality_direction": "higher",
             "cost_value": None,
@@ -39,7 +36,6 @@ class FrontierTests(unittest.TestCase):
         }
         b = {
             "id": "b",
-                "family": "demo", "quality_metric": "accuracy", "cost_metric": "elapsed", "cost_unit": "seconds", "boundary": "toy same workload",
             "quality_value": 0.8,
             "quality_direction": "higher",
             "cost_value": 2.0,
@@ -51,7 +47,6 @@ class FrontierTests(unittest.TestCase):
         points = [
             {
                 "id": "a",
-                "family": "demo", "quality_metric": "accuracy", "cost_metric": "elapsed", "cost_unit": "seconds", "boundary": "toy same workload",
                 "quality_value": 0.9,
                 "quality_direction": "higher",
                 "cost_value": 1.0,
@@ -59,7 +54,6 @@ class FrontierTests(unittest.TestCase):
             },
             {
                 "id": "b",
-                "family": "demo", "quality_metric": "accuracy", "cost_metric": "elapsed", "cost_unit": "seconds", "boundary": "toy same workload",
                 "quality_value": 0.8,
                 "quality_direction": "higher",
                 "cost_value": 2.0,

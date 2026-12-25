@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from tools.evidence import grade_finding, grade_label, linked_replication_run
+from tools.evidence import grade_finding, grade_label
 from tools.lab_io import load_jsonl
 
 CSS = """
@@ -85,13 +85,12 @@ def build(root: Path, dest: Path) -> dict[str, str]:
     frontier_md = (root / "docs" / "frontier.md").read_text(encoding="utf-8") if (root / "docs" / "frontier.md").exists() else ""
     repl_by_original = {row["original_experiment_id"]: row for row in replications}
 
-    experiments_by_id = {row["id"]: row for row in experiments}
     files = {"style.css": CSS}
 
     finding_rows = []
     for experiment in experiments:
         run = latest_run(experiment, runs)
-        grade = grade_finding(experiment, run, repl_by_original.get(experiment["id"]), linked_replication_run(repl_by_original.get(experiment["id"]), experiments_by_id, runs))
+        grade = grade_finding(experiment, run, repl_by_original.get(experiment["id"]))
         finding_rows.append((experiment, run, grade))
 
     home = [
@@ -117,14 +116,12 @@ def build(root: Path, dest: Path) -> dict[str, str]:
     files["findings.html"] = page("Findings and evidence grades", "\n".join(rows)).replace("{css}", "style.css").replace("{root}", "")
 
     frontier_body = ["<p>Quality versus cost charts are generated from <code>data/frontier_points.jsonl</code>. Dominated points are those with another point at least as good on both axes.</p>"]
-    point_scope = {p["family"]: p["boundary"] for p in load_jsonl(root / "data" / "frontier_points.jsonl")}
     chart_dir = root / "docs" / "frontier"
     if chart_dir.exists():
         for svg in sorted(chart_dir.glob("*.svg")):
             files[f"frontier/{svg.name}"] = svg.read_text(encoding="utf-8")
             frontier_body.append(f"<h2>{esc(svg.stem)}</h2>")
             frontier_body.append(svg.read_text(encoding="utf-8"))
-            frontier_body.append(f"<p>{esc(point_scope.get(svg.stem, ''))}</p>")
     files["frontier.html"] = page("Quality versus cost", "\n".join(frontier_body)).replace("{css}", "style.css").replace("{root}", "")
 
     repl_rows = ["<table><tr><th>Audit</th><th>Original</th><th>Verdict</th><th>Notes</th></tr>"]

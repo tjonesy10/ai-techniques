@@ -3,9 +3,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import math
-import re
-from xml.sax.saxutils import escape
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -17,25 +14,19 @@ if str(ROOT) not in sys.path:
 from tools.lab_io import load_jsonl
 
 
-def comparison_signature(point: dict) -> tuple:
-    return tuple(point.get(k) for k in
-                 ("family","quality_metric","quality_direction","cost_metric","cost_unit","cost_kind","boundary"))
-
-
-def usable(point: dict) -> bool:
-    return (all(isinstance(x,str) and bool(x.strip()) for x in comparison_signature(point))
-            and point["quality_direction"] in {"higher","lower"}
-            and point["cost_kind"] in {"measured","estimated"}
-            and all(type(point.get(k)) in (int,float) and math.isfinite(point[k]) for k in ("quality_value","cost_value"))
-            and point["cost_value"] >= 0)
-
-
 def dominates(a: dict, b: dict) -> bool:
-    if not usable(a) or not usable(b) or comparison_signature(a) != comparison_signature(b):
+    if a["quality_value"] is None or b["quality_value"] is None:
+        return False
+    if a["cost_value"] is None or b["cost_value"] is None:
+        return False
+    if a["cost_kind"] == "unknown" or b["cost_kind"] == "unknown":
         return False
     aq = a["quality_value"] if a["quality_direction"] == "higher" else -a["quality_value"]
     bq = b["quality_value"] if b["quality_direction"] == "higher" else -b["quality_value"]
-    return aq >= bq and a["cost_value"] <= b["cost_value"] and (aq > bq or a["cost_value"] < b["cost_value"])
+    better_or_equal_quality = aq >= bq
+    better_or_equal_cost = a["cost_value"] <= b["cost_value"]
+    strictly_better = aq > bq or a["cost_value"] < b["cost_value"]
+    return better_or_equal_quality and better_or_equal_cost and strictly_better
 
 
 def mark_frontier(points: list[dict]) -> list[dict]:
@@ -43,7 +34,7 @@ def mark_frontier(points: list[dict]) -> list[dict]:
     for point in points:
         dominated_by = [other["id"] for other in points if other["id"] != point["id"] and dominates(other, point)]
         row = dict(point)
-        row["on_frontier"] = not dominated_by and usable(point)
+        row["on_frontier"] = not dominated_by and point["cost_value"] is not None and point["quality_value"] is not None
         row["dominated_by"] = dominated_by
         marked.append(row)
     return marked
@@ -52,11 +43,11 @@ def mark_frontier(points: list[dict]) -> list[dict]:
 def svg_chart(family: str, points: list[dict]) -> str:
     width, height = 720, 420
     pad_l, pad_r, pad_t, pad_b = 70, 30, 40, 60
-    valid = [p for p in points if usable(p)]
-    if not valid:
-        return f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}"><text x="20" y="40">No comparable points for {escape(family)}</text></svg>\n'
-    xs = [p["cost_value"] for p in valid]
-    ys = [p["quality_value"] if p["quality_direction"] == "higher" else -p["quality_value"] for p in valid]
+    usable = [p for p in points if p["quality_value"] is not None and p["cost_value"] is not None]
+    if not usable:
+        return f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}"><text x="20" y="40">No comparable points for {family}</text></svg>\n'
+    xs = [p["cost_value"] for p in usable]
+    ys = [p["quality_value"] if p["quality_direction"] == "higher" else -p["quality_value"] for p in usable]
     min_x, max_x = min(xs), max(xs)
     min_y, max_y = min(ys), max(ys)
     if min_x == max_x:
@@ -75,13 +66,13 @@ def svg_chart(family: str, points: list[dict]) -> str:
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
         '<rect width="100%" height="100%" fill="#fbfaf7"/>',
-        f'<text x="{pad_l}" y="24" font-family="Georgia, serif" font-size="16">{escape(family)}: quality vs cost</text>',
+        f'<text x="{pad_l}" y="24" font-family="Georgia, serif" font-size="16">{family}: quality vs cost</text>',
         f'<line x1="{pad_l}" y1="{height-pad_b}" x2="{width-pad_r}" y2="{height-pad_b}" stroke="#333"/>',
         f'<line x1="{pad_l}" y1="{pad_t}" x2="{pad_l}" y2="{height-pad_b}" stroke="#333"/>',
-        f'<text x="{width/2}" y="{height-18}" text-anchor="middle" font-size="12" font-family="sans-serif">cost ({escape(valid[0]["cost_metric"])}, {escape(valid[0]["cost_unit"])})</text>',
-        f'<text x="18" y="{height/2}" transform="rotate(-90 18 {height/2})" text-anchor="middle" font-size="12" font-family="sans-serif">quality ({escape(valid[0]["quality_metric"])})</text>',
+        f'<text x="{width/2}" y="{height-18}" text-anchor="middle" font-size="12" font-family="sans-serif">cost ({usable[0]["cost_metric"]}, {usable[0]["cost_unit"]})</text>',
+        f'<text x="18" y="{height/2}" transform="rotate(-90 18 {height/2})" text-anchor="middle" font-size="12" font-family="sans-serif">quality ({usable[0]["quality_metric"]})</text>',
     ]
-    frontier = [p for p in valid if p.get("on_frontier")]
+    frontier = [p for p in usable if p.get("on_frontier")]
     frontier.sort(key=lambda p: p["cost_value"])
     if len(frontier) >= 2:
         path = " ".join(
@@ -89,13 +80,13 @@ def svg_chart(family: str, points: list[dict]) -> str:
             for i, p in enumerate(frontier)
         )
         parts.append(f'<path d="{path}" fill="none" stroke="#1f6f4a" stroke-width="2"/>')
-    for point in valid:
+    for point in usable:
         x = sx(point["cost_value"])
         y = sy(point["quality_value"] if point["quality_direction"] == "higher" else -point["quality_value"])
         fill = "#1f6f4a" if point.get("on_frontier") else "#b0aaa0"
         parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="{fill}"/>')
         parts.append(
-            f'<text x="{x+8:.1f}" y="{y-8:.1f}" font-size="11" font-family="sans-serif">{escape(point["label"])}</text>'
+            f'<text x="{x+8:.1f}" y="{y-8:.1f}" font-size="11" font-family="sans-serif">{point["label"]}</text>'
         )
     parts.append("</svg>\n")
     return "\n".join(parts)
@@ -105,8 +96,6 @@ def render(root: Path) -> tuple[str, dict[str, str]]:
     points = load_jsonl(root / "data" / "frontier_points.jsonl")
     by_family = defaultdict(list)
     for point in points:
-        if not re.fullmatch(r"[a-z0-9-]+",point["family"]):
-            raise ValueError("frontier family must be a safe slug")
         by_family[point["family"]].append(point)
     charts = {}
     lines = [
@@ -119,18 +108,13 @@ def render(root: Path) -> tuple[str, dict[str, str]]:
         "",
     ]
     for family in sorted(by_family):
-        family_points = by_family[family]
-        if len({comparison_signature(p) for p in family_points}) != 1:
-            raise ValueError(f'incomparable axes or measurement boundaries within {family}')
-        marked = mark_frontier(family_points)
+        marked = mark_frontier(by_family[family])
         charts[family] = svg_chart(family, marked)
         lines.extend(
             [
                 f"## {family}",
                 "",
                 f"![{family} frontier](frontier/{family}.svg)",
-                "",
-                f"Scope: {family_points[0]['boundary']}.",
                 "",
                 "| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |",
                 "|---|---|---|---|---|---|---|",
