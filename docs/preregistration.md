@@ -39,12 +39,12 @@ python3 tools/validate_prereg.py
 
 | Grade | Meaning |
 |---|---|
-| A | Replicated on held-out data with confidence intervals or at least three seeds |
+| A | Recorded independent outcome check on held-out data, a linked successful replication, and a structured numeric interval or at least three distinct seeds in the original or linked audit |
 | B | Held-out, independently recounted, single split |
 | C | Development run with independent verification |
 | D | Single development run or weak verification |
 | F | Failed replication |
 
-Grades are generated from ledger fields by `tools/evidence.py`. They summarize recorded process, not a claim of general capability.
+Grades are generated from ledger fields by `tools/evidence.py`. They summarize recorded process, not a claim of general capability. Same-data deterministic replay is valuable reproducibility evidence but does not itself justify grade A. For new runs, set `verification_status` to `independent_outcome_check` only after reviewing actual independent outcome receipts, or explicitly `not_verified`/`partial`; legacy free-text interpretations are provisional. Provide numeric `confidence_interval` (`low`, `high`, `level` in (0,1), `metric`) rather than a prose mention. Duplicate seed IDs do not count as repetition. A documented post-test threshold deviation caps grade at C.
 
 See also the [reporting checklist](reporting-checklist.md) and [experiment protocol](experiment-protocol.md).

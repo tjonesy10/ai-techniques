@@ -1,0 +1,320 @@
+{
+  "additional": {
+    "agnews_matched_secondary": {
+      "cascade": {
+        "correct": 6813,
+        "seconds": 0.7380877059999875,
+        "seconds_per_correct": 0.00010833519829737083
+      },
+      "cheap": {
+        "correct": 6782,
+        "seconds": 0.10037256400028127,
+        "seconds_per_correct": 1.4799847242742741e-05
+      },
+      "rich": {
+        "correct": 6813,
+        "seconds": 1.4400358120001329,
+        "seconds_per_correct": 0.0002113658905034688
+      }
+    },
+    "clinc": {
+      "word": {
+        "accepted_known": 3521,
+        "accepted_oos": 72,
+        "correct_known": 3442,
+        "oos_recall": 0.928,
+        "seconds": 0.06564800099999957,
+        "selective_accuracy": 0.9775631922749219,
+        "wrong_known": 79
+      },
+      "wordchar": {
+        "accepted_known": 3744,
+        "accepted_oos": 77,
+        "correct_known": 3665,
+        "oos_recall": 0.923,
+        "seconds": 0.24646942399999716,
+        "selective_accuracy": 0.9788995726495726,
+        "wrong_known": 79
+      }
+    },
+    "map_random_counterpart": {
+      "landmark": 23375,
+      "manhattan": 13636
+    },
+    "quant_generation": {
+      "fp16": {
+        "bytes": 1266425696,
+        "ppl": 16.4994,
+        "rss_kib": 2970444,
+        "tokens_per_s": 22.344608
+      },
+      "q4_k_m": {
+        "bytes": 491400032,
+        "ppl": 16.9996,
+        "rss_kib": 1605072,
+        "tokens_per_s": 47.332321
+      },
+      "q8_0": {
+        "bytes": 675710816,
+        "ppl": 16.604,
+        "rss_kib": 2126752,
+        "tokens_per_s": 68.768274
+      }
+    }
+  },
+  "frontier_controls": [
+    {
+      "actual": true,
+      "expected": true,
+      "name": "positive_same_axes",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": false,
+      "name": "different_cost_units",
+      "passed": false
+    },
+    {
+      "actual": true,
+      "expected": false,
+      "name": "different_quality_metric",
+      "passed": false
+    },
+    {
+      "actual": true,
+      "expected": false,
+      "name": "different_workload_family",
+      "passed": false
+    },
+    {
+      "actual": true,
+      "expected": false,
+      "name": "different_cost_boundary",
+      "passed": false
+    },
+    {
+      "actual": true,
+      "expected": false,
+      "name": "different_cost_kind",
+      "passed": false
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "negative_unknown_null",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": false,
+      "name": "unknown_numeric_should_not_be_frontier",
+      "passed": false
+    }
+  ],
+  "grade_a_details": [
+    {
+      "experiment": "X31",
+      "has_interval": false,
+      "replication": "replicated",
+      "run": "RUN-X31-heldout-001",
+      "seeds": [],
+      "uncertainty": "Public fixed slices, repeated IDs and correlated theory rows, no secret holdout. Source CNF last-clause orientation changes on hard sample, text compiler is restricted and shared with verifier (not independent language translator). Hard only 5\u20137 variables; no general NL reasoning, model, energy, or runtime speed inference. 59 strict invalid rows retained, not repaired."
+    },
+    {
+      "experiment": "X53",
+      "has_interval": false,
+      "replication": "replicated",
+      "run": "RUN-X53-heldout-001",
+      "seeds": [
+        53
+      ],
+      "uncertainty": null
+    },
+    {
+      "experiment": "X61",
+      "has_interval": false,
+      "replication": "replicated",
+      "run": "RUN-X61-heldout-001",
+      "seeds": [
+        61
+      ],
+      "uncertainty": null
+    },
+    {
+      "experiment": "X67",
+      "has_interval": false,
+      "replication": "replicated",
+      "run": "RUN-X67-heldout-001",
+      "seeds": [],
+      "uncertainty": null
+    },
+    {
+      "experiment": "X81",
+      "has_interval": true,
+      "replication": null,
+      "run": "RUN-X81-heldout-001",
+      "seeds": [
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417
+      ],
+      "uncertainty": null
+    },
+    {
+      "experiment": "X83",
+      "has_interval": true,
+      "replication": null,
+      "run": "RUN-X83-heldout-001",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "uncertainty": "Five LinearSVC seeds; coverage identical. Publisher split is public."
+    }
+  ],
+  "grade_controls": [
+    {
+      "actual": "B",
+      "expected": "B",
+      "name": "positive_single_verified",
+      "passed": true
+    },
+    {
+      "actual": "A",
+      "expected": "A",
+      "name": "positive_replicated_multiseed",
+      "passed": true
+    },
+    {
+      "actual": "F",
+      "expected": "F",
+      "name": "failed_replication",
+      "passed": true
+    },
+    {
+      "actual": "B",
+      "expected": "D",
+      "name": "negative_verification",
+      "passed": false
+    },
+    {
+      "actual": "A",
+      "expected": "B",
+      "name": "negative_interval",
+      "passed": false
+    },
+    {
+      "actual": "A",
+      "expected": "B",
+      "name": "duplicate_seeds",
+      "passed": false
+    },
+    {
+      "actual": "B",
+      "expected": "C",
+      "name": "negative_holdout",
+      "passed": false
+    },
+    {
+      "actual": "A",
+      "expected": "C",
+      "name": "threshold_deviation",
+      "passed": false
+    },
+    {
+      "actual": "A",
+      "expected": "B",
+      "name": "deterministic_recount_without_interval_or_seeds",
+      "passed": false
+    },
+    {
+      "actual": "B",
+      "expected": "B",
+      "name": "partial_replication",
+      "passed": true
+    }
+  ],
+  "grade_counts": {
+    "A": 6,
+    "B": 22,
+    "C": 40,
+    "D": 12,
+    "\u2014": 7
+  },
+  "point_checks": [
+    {
+      "id": "FP-X18-word",
+      "matches": true
+    },
+    {
+      "id": "FP-X18-wordchar",
+      "matches": true
+    },
+    {
+      "id": "FP-X53-cheap",
+      "matches": true
+    },
+    {
+      "id": "FP-X53-rich",
+      "matches": true
+    },
+    {
+      "id": "FP-X53-sec",
+      "matches": true
+    },
+    {
+      "id": "FP-X61-rule",
+      "matches": true
+    },
+    {
+      "id": "FP-X61-learned",
+      "matches": true
+    },
+    {
+      "id": "FP-X67-manh",
+      "matches": true
+    },
+    {
+      "id": "FP-X67-land",
+      "matches": true
+    },
+    {
+      "id": "FP-X31-cheap",
+      "matches": true
+    },
+    {
+      "id": "FP-X31-dpll",
+      "matches": true
+    },
+    {
+      "id": "FP-X79-fp16",
+      "matches": true
+    },
+    {
+      "id": "FP-X79-q8",
+      "matches": true
+    },
+    {
+      "id": "FP-X79-q4",
+      "matches": true
+    },
+    {
+      "id": "FP-X78-base",
+      "matches": true
+    },
+    {
+      "id": "FP-X78-spec",
+      "matches": true
+    }
+  ],
+  "snapshot": "PR2 ef8e9422d9fdcef73b02345e226de16f53111af6"
+}
