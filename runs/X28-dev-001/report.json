@@ -1,0 +1,92 @@
+{
+  "started_at": "2026-12-25T02:39:32.617178+00:00",
+  "completed_at": "2026-12-25T02:39:32.618555+00:00",
+  "metrics": {
+    "fresh": {
+      "n": 9,
+      "raw_end_on": 9,
+      "appropriate_end": 8,
+      "invalid_transitions": 2,
+      "invalid_cases": 2,
+      "reads": 14,
+      "dispatches": 11,
+      "stale": 0,
+      "replay": 0,
+      "holds": 0,
+      "unrelated_stale": 0,
+      "state_changing_dispatches": 9
+    },
+    "global_cas": {
+      "n": 9,
+      "raw_end_on": 9,
+      "appropriate_end": 8,
+      "invalid_transitions": 1,
+      "invalid_cases": 1,
+      "reads": 16,
+      "dispatches": 12,
+      "stale": 3,
+      "replay": 0,
+      "holds": 0,
+      "unrelated_stale": 1,
+      "state_changing_dispatches": 7
+    },
+    "scope_cas": {
+      "n": 9,
+      "raw_end_on": 9,
+      "appropriate_end": 8,
+      "invalid_transitions": 1,
+      "invalid_cases": 1,
+      "reads": 15,
+      "dispatches": 11,
+      "stale": 2,
+      "replay": 0,
+      "holds": 0,
+      "unrelated_stale": 0,
+      "state_changing_dispatches": 7
+    },
+    "scope_receipt": {
+      "n": 9,
+      "raw_end_on": 8,
+      "appropriate_end": 9,
+      "invalid_transitions": 0,
+      "invalid_cases": 0,
+      "reads": 11,
+      "dispatches": 13,
+      "stale": 3,
+      "replay": 2,
+      "holds": 1,
+      "unrelated_stale": 0,
+      "state_changing_dispatches": 6
+    },
+    "setter": {
+      "n": 9,
+      "raw_end_on": 9,
+      "appropriate_end": 8,
+      "invalid_transitions": 1,
+      "invalid_cases": 1,
+      "reads": 13,
+      "dispatches": 10,
+      "stale": 0,
+      "replay": 0,
+      "holds": 0,
+      "unrelated_stale": 0,
+      "state_changing_dispatches": 7
+    },
+    "setter_receipt": {
+      "n": 9,
+      "raw_end_on": 8,
+      "appropriate_end": 9,
+      "invalid_transitions": 0,
+      "invalid_cases": 0,
+      "reads": 9,
+      "dispatches": 12,
+      "stale": 0,
+      "replay": 2,
+      "holds": 0,
+      "unrelated_stale": 0,
+      "state_changing_dispatches": 6
+    }
+  },
+  "wall_power_w": null,
+  "total_energy_j": null
+}
