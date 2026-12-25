@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X91",
+  "experiment_id": "X91",
+  "registered_at": "2026-12-25T20:29:57Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Context-specific dual improves simultaneous mean and per-context feasibility at comparable reward; verified action contract enforces supplied restriction during training and evaluation.",
+  "primary_metric": "At 32768 rounds, seed-level fraction satisfying mean risk <=.08 and max conditional risk <=.10; mean reward relative to exact randomized joint oracle.",
+  "baseline": "Unconstrained, fixed penalty, global dual; supplied shield and exact oracles.",
+  "heldout_split": "Authored full-context probability census; development only.",
+  "success_threshold": "Context dual improves feasibility vs global-only and mean reward >=90% of joint randomized oracle each mix; shield all seeds feasible, zero forbidden choices.",
+  "analysis_plan": "All budgets and seeds; exact replay, independent expected risk calculation, deterministic and randomized oracles, six corruptions; keep negative results.",
+  "protocol_path": "docs/constrained-learning-proving-ground.md",
+  "frozen_hash": "53e1aa7da3fdd40b3e1e02216c64dd1f5164ee2e04b483d851618824f48359a2"
+}

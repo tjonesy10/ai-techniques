@@ -52,6 +52,47 @@ def experiment_number(identifier: str) -> int | None:
     return None
 
 
+def verified_transition_freeze(root: Path, row: dict, runs: list[dict]) -> bool:
+    """Only X88 predates the new ledger on its independent development branch.
+
+    Retain the original git freeze as evidence without backdating its ledger row.
+    Every later experiment must have a contemporaneous structured registration.
+    """
+    if row.get("experiment_id") != "X88" or row.get("registration_kind") != "retrospective":
+        return False
+    expected = {
+        "protocol_commit": "4f62d3e162a620415aef36bafd32f5fcfa9af28b",
+        "freeze_commit": "8037ce63f5fe3ae444fd0c205e870e2ee875faa3",
+        "results_commit": "d6bb054fff9d253e96fa349ece4fc430139b649e",
+        "registered_at": "2026-12-25T18:30:37Z",
+        "freeze_commit_time": "2026-12-25T18:31:07Z",
+        "results_commit_time": "2026-12-25T18:32:44Z",
+        "protocol_path": "docs/reward-shaping-proving-ground.md",
+        "protocol_sha256": "0b84007d9e163bdf72319761bbf7c7841205e61bf9ebd7851d8e945908ea8187",
+        "frozen_hash": "c10ce0e5c13972e7d8167d23f9b98c83e1f216c9737448c7b23b60e6336452d5",
+    }
+    if any(row.get(key) != value for key, value in expected.items()):
+        return False
+    try:
+        if parse_time(row["ledger_recorded_at"]) < parse_time(row["results_commit_time"]):
+            return False
+        if hashlib.sha256((root / row["protocol_path"]).read_bytes()).hexdigest() != row["protocol_sha256"]:
+            return False
+    except (KeyError, ValueError, OSError):
+        return False
+    linked = [r for r in runs if r.get("experiment_id") == "X88"]
+    if len(linked) != 1:
+        return False
+    run = linked[0]
+    return (
+        run.get("registered_protocol_commit") == row["protocol_commit"]
+        and run.get("frozen_implementation_commit") == row["freeze_commit"]
+        and run.get("preregistration_id") == row["id"]
+        and run.get("measurement_time_bounds", {}).get("not_before") == row["freeze_commit_time"]
+        and run.get("measurement_time_bounds", {}).get("not_after") == row["results_commit_time"]
+    )
+
+
 def validate(root: Path) -> list[str]:
     errors = []
     experiments = {row["id"]: row for row in load_jsonl(root / "data" / "experiments.jsonl")}
@@ -95,7 +136,7 @@ def validate(root: Path) -> list[str]:
         if number is not None and number >= NEW_EXPERIMENT_MIN and experiment.get("status") != "planned":
             if prereg is None:
                 errors.append(f"{experiment_id}: completed experiment after X81 needs a preregistration")
-            elif prereg.get("registration_kind") != "contemporaneous":
+            elif prereg.get("registration_kind") != "contemporaneous" and not verified_transition_freeze(root, prereg, runs):
                 errors.append(f"{experiment_id}: new experiments need a contemporaneous preregistration")
         if experiment_id in {"X78", "X79"} and experiment.get("status") != "planned" and prereg is None:
             errors.append(f"{experiment_id}: efficiency experiment needs a preregistration")

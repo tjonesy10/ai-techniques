@@ -1,0 +1,434 @@
+{
+  "aggregate": {
+    "cross/broadcast-global/128": {
+      "max_success": 0.6875,
+      "mean_group0": 0.640625,
+      "mean_group1": 0.65625,
+      "mean_success": 0.5234375,
+      "mean_train_success": 0.2666015625,
+      "min_success": 0.375
+    },
+    "cross/broadcast-global/2048": {
+      "max_success": 1,
+      "mean_group0": 0.984375,
+      "mean_group1": 0.96875,
+      "mean_success": 0.9609375,
+      "mean_train_success": 0.53594970703125,
+      "min_success": 0.8125
+    },
+    "cross/broadcast-global/512": {
+      "max_success": 1,
+      "mean_group0": 0.796875,
+      "mean_group1": 0.765625,
+      "mean_success": 0.7578125,
+      "mean_train_success": 0.388916015625,
+      "min_success": 0.625
+    },
+    "cross/broadcast-global/8192": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 1,
+      "mean_success": 1,
+      "mean_train_success": 0.6290283203125,
+      "min_success": 1
+    },
+    "cross/broadcast-local/128": {
+      "max_success": 0.875,
+      "mean_group0": 0.84375,
+      "mean_group1": 0.796875,
+      "mean_success": 0.6640625,
+      "mean_train_success": 0.3125,
+      "min_success": 0.4375
+    },
+    "cross/broadcast-local/2048": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 1,
+      "mean_success": 1,
+      "mean_train_success": 0.617919921875,
+      "min_success": 1
+    },
+    "cross/broadcast-local/512": {
+      "max_success": 1,
+      "mean_group0": 0.984375,
+      "mean_group1": 0.984375,
+      "mean_success": 0.96875,
+      "mean_train_success": 0.492431640625,
+      "min_success": 0.75
+    },
+    "cross/broadcast-local/8192": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 1,
+      "mean_success": 1,
+      "mean_train_success": 0.6500396728515625,
+      "min_success": 1
+    },
+    "cross/central-global/128": {
+      "max_success": 0.5,
+      "mean_group0": 0.5625,
+      "mean_group1": 0.5546875,
+      "mean_success": 0.3359375,
+      "mean_train_success": 0.2275390625,
+      "min_success": 0.25
+    },
+    "cross/central-global/2048": {
+      "max_success": 1,
+      "mean_group0": 0.9453125,
+      "mean_group1": 0.9453125,
+      "mean_success": 0.9296875,
+      "mean_train_success": 0.53436279296875,
+      "min_success": 0.875
+    },
+    "cross/central-global/512": {
+      "max_success": 0.6875,
+      "mean_group0": 0.6953125,
+      "mean_group1": 0.671875,
+      "mean_success": 0.5234375,
+      "mean_train_success": 0.322998046875,
+      "min_success": 0.4375
+    },
+    "cross/central-global/8192": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 1,
+      "mean_success": 1,
+      "mean_train_success": 0.7012481689453125,
+      "min_success": 1
+    },
+    "cross/group-global/128": {
+      "max_success": 0.375,
+      "mean_group0": 0.5,
+      "mean_group1": 0.5,
+      "mean_success": 0.2890625,
+      "mean_train_success": 0.2060546875,
+      "min_success": 0.25
+    },
+    "cross/group-global/2048": {
+      "max_success": 0.5,
+      "mean_group0": 0.5,
+      "mean_group1": 0.5,
+      "mean_success": 0.5,
+      "mean_train_success": 0.2884521484375,
+      "min_success": 0.5
+    },
+    "cross/group-global/512": {
+      "max_success": 0.5,
+      "mean_group0": 0.5,
+      "mean_group1": 0.5,
+      "mean_success": 0.3515625,
+      "mean_train_success": 0.216796875,
+      "min_success": 0.25
+    },
+    "cross/group-global/8192": {
+      "max_success": 0.5,
+      "mean_group0": 0.5,
+      "mean_group1": 0.5,
+      "mean_success": 0.5,
+      "mean_train_success": 0.3217926025390625,
+      "min_success": 0.5
+    },
+    "cross/group-local/128": {
+      "max_success": 0.3125,
+      "mean_group0": 0.5,
+      "mean_group1": 0.5,
+      "mean_success": 0.265625,
+      "mean_train_success": 0.1962890625,
+      "min_success": 0.25
+    },
+    "cross/group-local/2048": {
+      "max_success": 0.25,
+      "mean_group0": 0.5,
+      "mean_group1": 0.5,
+      "mean_success": 0.2421875,
+      "mean_train_success": 0.19317626953125,
+      "min_success": 0.1875
+    },
+    "cross/group-local/512": {
+      "max_success": 0.25,
+      "mean_group0": 0.5,
+      "mean_group1": 0.5,
+      "mean_success": 0.25,
+      "mean_train_success": 0.18701171875,
+      "min_success": 0.25
+    },
+    "cross/group-local/8192": {
+      "max_success": 0.3125,
+      "mean_group0": 0.5,
+      "mean_group1": 0.5,
+      "mean_success": 0.265625,
+      "mean_train_success": 0.1956939697265625,
+      "min_success": 0.25
+    },
+    "cross/individual-global/128": {
+      "max_success": 0.25,
+      "mean_group0": 0.4375,
+      "mean_group1": 0.4375,
+      "mean_success": 0.21875,
+      "mean_train_success": 0.1474609375,
+      "min_success": 0.125
+    },
+    "cross/individual-global/2048": {
+      "max_success": 0.25,
+      "mean_group0": 0.46875,
+      "mean_group1": 0.4375,
+      "mean_success": 0.25,
+      "mean_train_success": 0.14947509765625,
+      "min_success": 0.25
+    },
+    "cross/individual-global/512": {
+      "max_success": 0.25,
+      "mean_group0": 0.46875,
+      "mean_group1": 0.4375,
+      "mean_success": 0.25,
+      "mean_train_success": 0.14111328125,
+      "min_success": 0.25
+    },
+    "cross/individual-global/8192": {
+      "max_success": 0.25,
+      "mean_group0": 0.46875,
+      "mean_group1": 0.4375,
+      "mean_success": 0.25,
+      "mean_train_success": 0.150970458984375,
+      "min_success": 0.25
+    },
+    "local/broadcast-global/128": {
+      "max_success": 0.625,
+      "mean_group0": 0.671875,
+      "mean_group1": 0.578125,
+      "mean_success": 0.4765625,
+      "mean_train_success": 0.2724609375,
+      "min_success": 0.375
+    },
+    "local/broadcast-global/2048": {
+      "max_success": 1,
+      "mean_group0": 0.984375,
+      "mean_group1": 0.96875,
+      "mean_success": 0.9609375,
+      "mean_train_success": 0.53662109375,
+      "min_success": 0.8125
+    },
+    "local/broadcast-global/512": {
+      "max_success": 1,
+      "mean_group0": 0.78125,
+      "mean_group1": 0.78125,
+      "mean_success": 0.7578125,
+      "mean_train_success": 0.4033203125,
+      "min_success": 0.5
+    },
+    "local/broadcast-global/8192": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 1,
+      "mean_success": 1,
+      "mean_train_success": 0.629425048828125,
+      "min_success": 1
+    },
+    "local/broadcast-local/128": {
+      "max_success": 0.75,
+      "mean_group0": 0.859375,
+      "mean_group1": 0.765625,
+      "mean_success": 0.6484375,
+      "mean_train_success": 0.3173828125,
+      "min_success": 0.5
+    },
+    "local/broadcast-local/2048": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 1,
+      "mean_success": 1,
+      "mean_train_success": 0.6187744140625,
+      "min_success": 1
+    },
+    "local/broadcast-local/512": {
+      "max_success": 1,
+      "mean_group0": 0.96875,
+      "mean_group1": 1,
+      "mean_success": 0.96875,
+      "mean_train_success": 0.503173828125,
+      "min_success": 0.875
+    },
+    "local/broadcast-local/8192": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 1,
+      "mean_success": 1,
+      "mean_train_success": 0.650482177734375,
+      "min_success": 1
+    },
+    "local/central-global/128": {
+      "max_success": 0.4375,
+      "mean_group0": 0.53125,
+      "mean_group1": 0.5625,
+      "mean_success": 0.3125,
+      "mean_train_success": 0.2216796875,
+      "min_success": 0.25
+    },
+    "local/central-global/2048": {
+      "max_success": 1,
+      "mean_group0": 0.9140625,
+      "mean_group1": 0.9375,
+      "mean_success": 0.890625,
+      "mean_train_success": 0.50238037109375,
+      "min_success": 0.8125
+    },
+    "local/central-global/512": {
+      "max_success": 0.6875,
+      "mean_group0": 0.6640625,
+      "mean_group1": 0.7109375,
+      "mean_success": 0.53125,
+      "mean_train_success": 0.303955078125,
+      "min_success": 0.4375
+    },
+    "local/central-global/8192": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 1,
+      "mean_success": 1,
+      "mean_train_success": 0.693267822265625,
+      "min_success": 1
+    },
+    "local/group-global/128": {
+      "max_success": 1,
+      "mean_group0": 0.875,
+      "mean_group1": 0.75,
+      "mean_success": 0.6640625,
+      "mean_train_success": 0.318359375,
+      "min_success": 0.375
+    },
+    "local/group-global/2048": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 1,
+      "mean_success": 1,
+      "mean_train_success": 0.62164306640625,
+      "min_success": 1
+    },
+    "local/group-global/512": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 0.96875,
+      "mean_success": 0.96875,
+      "mean_train_success": 0.516845703125,
+      "min_success": 0.75
+    },
+    "local/group-global/8192": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 1,
+      "mean_success": 1,
+      "mean_train_success": 0.6511993408203125,
+      "min_success": 1
+    },
+    "local/group-local/128": {
+      "max_success": 1,
+      "mean_group0": 0.96875,
+      "mean_group1": 0.875,
+      "mean_success": 0.8515625,
+      "mean_train_success": 0.421875,
+      "min_success": 0.5625
+    },
+    "local/group-local/2048": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 1,
+      "mean_success": 1,
+      "mean_train_success": 0.6392822265625,
+      "min_success": 1
+    },
+    "local/group-local/512": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 1,
+      "mean_success": 1,
+      "mean_train_success": 0.576171875,
+      "min_success": 1
+    },
+    "local/group-local/8192": {
+      "max_success": 1,
+      "mean_group0": 1,
+      "mean_group1": 1,
+      "mean_success": 1,
+      "mean_train_success": 0.655609130859375,
+      "min_success": 1
+    },
+    "local/individual-global/128": {
+      "max_success": 0.25,
+      "mean_group0": 0.46875,
+      "mean_group1": 0.46875,
+      "mean_success": 0.21875,
+      "mean_train_success": 0.1455078125,
+      "min_success": 0.125
+    },
+    "local/individual-global/2048": {
+      "max_success": 0.25,
+      "mean_group0": 0.5,
+      "mean_group1": 0.5,
+      "mean_success": 0.25,
+      "mean_train_success": 0.147216796875,
+      "min_success": 0.25
+    },
+    "local/individual-global/512": {
+      "max_success": 0.25,
+      "mean_group0": 0.46875,
+      "mean_group1": 0.5,
+      "mean_success": 0.234375,
+      "mean_train_success": 0.1376953125,
+      "min_success": 0.125
+    },
+    "local/individual-global/8192": {
+      "max_success": 0.25,
+      "mean_group0": 0.5,
+      "mean_group1": 0.5,
+      "mean_success": 0.25,
+      "mean_train_success": 0.1516265869140625,
+      "min_success": 0.25
+    }
+  },
+  "checkpoints": 384,
+  "controls": [
+    "trace_hash",
+    "context_hash",
+    "updates",
+    "counts",
+    "wins",
+    "outcomes",
+    "train_team",
+    "payload_bits"
+  ],
+  "entity_updates": 1703936,
+  "eval_outcomes": 6144,
+  "oracles": {
+    "cross": {
+      "broadcast": 16,
+      "central": 16,
+      "group": 8,
+      "group_classes": 65536,
+      "individual": 4,
+      "individual_classes": 256
+    },
+    "local": {
+      "broadcast": 16,
+      "central": 16,
+      "group": 16,
+      "group_classes": 65536,
+      "individual": 4,
+      "individual_classes": 256
+    }
+  },
+  "training_episodes": 786432,
+  "arm_process_seconds": {
+    "cross/broadcast-global": 0.23861328299999984,
+    "cross/broadcast-local": 0.24187081399999988,
+    "cross/central-global": 0.21297374800000002,
+    "cross/group-global": 0.23245723600000012,
+    "cross/group-local": 0.25393175199999973,
+    "cross/individual-global": 0.33621302399999986,
+    "local/broadcast-global": 0.23873195700000005,
+    "local/broadcast-local": 0.24626021100000006,
+    "local/central-global": 0.21954032899999998,
+    "local/group-global": 0.23290993599999993,
+    "local/group-local": 0.23630127599999995,
+    "local/individual-global": 0.33184028200000004
+  }
+}

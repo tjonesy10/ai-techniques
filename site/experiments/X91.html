@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X91: Mean versus context-constrained decision learning and explicit action contracts</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X91: Mean versus context-constrained decision learning and explicit action contracts</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Context dual improves joint seed-level feasibility versus global dual at &gt;=90% randomized joint oracle reward in both mixes; supplied contract satisfies eligibility and expected limits.</p>
+<p><strong>Baseline.</strong> Unconstrained, fixed penalty, global dual, context dual and supplied mask; exact deterministic/randomized oracle.</p>
+<p><strong>Acceptance.</strong> At final budget context dual improves joint feasibility in each mix and &gt;=90% joint oracle reward; shield all seed policies feasible and zero forbidden choices.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X91-dev-001</code></p><p>Mixed/negative overall gate. At 32768 concentrated: global dual 0/8 joint-feasible (4/8 mean-feasible), context dual 7/8 joint-feasible at 87.78% mean reward, fixed penalty 7/8 at 84.91%. Uniform: neither dual has any jointly feasible seed; mean reward above feasible oracle is not success. Shield 8/8 in both, zero contract-forbidden actions in exploration and evaluation, rewards 79.5%/85.125%, below randomized joint optimum 87.06%/88.25%. Supplied exact contract is different from learned expected constraints and does not imply zero defects.</p><p class='muted'>Report: runs/X91-dev-001/README.md</p><p class='muted'>Protocol: docs/constrained-learning-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

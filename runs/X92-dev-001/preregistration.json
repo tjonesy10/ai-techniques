@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X92",
+  "experiment_id": "X92",
+  "registered_at": "2026-12-25T20:59:57.663Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Empirical return histograms enable better contextual lower-tail return than mean or fixed negative-return penalty, while retaining useful mean return.",
+  "primary_metric": "Average exact per-context lower 10% expected return; mean-return ratio",
+  "baseline": "Mean and mean minus 5 times negative-return probability; privileged exact oracle.",
+  "heldout_split": "Development authored two mixes, 8 seeds 920–927; exact distribution census, no external holdout.",
+  "success_threshold": "At final 16384 episodes improve average CVaR by >=1 over both scalar policies in each mix, mean return >=65% of mean learner.",
+  "analysis_plan": "Four checkpoint budgets; all policies share logs; report seed level exact mean, tail, negative probability, oracle regret and calibration; independent replay and corruption controls; 90s phase ceiling.",
+  "protocol_path": "docs/distributional-return-proving-ground.md",
+  "frozen_hash": "37630a94facdb214292e33341a9e94d57ac25bef14637930ef620a1296f489d0"
+}

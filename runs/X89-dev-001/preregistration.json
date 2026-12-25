@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X89",
+  "experiment_id": "X89",
+  "registered_at": "2026-12-25T19:32:12Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Group-local credit improves local task success at 512 episodes over group-global and central; minimal other-team parity broadcast improves cross task success at 2048 over group-only.",
+  "primary_metric": "Whole-team exact success over all 16 contexts, at matched episode budget; maximize.",
+  "baseline": "Individual global reward; group-global and group-local; broadcast-global and broadcast-local; central-global; exact restricted and unrestricted oracle.",
+  "heldout_split": "development_authored_full_context_census",
+  "success_threshold": "Local group-local > group-global and central at 512; cross broadcast-local > group-only arms at 2048; each policy within representational oracle; at least five corrupt receipts rejected.",
+  "analysis_plan": "Eight fixed seeds, four frozen checkpoints, evaluate all contexts independently. Count episodes, entity updates, table entries, logical payload and feedback, CPU and RSS; preserve null results and all Q snapshots.",
+  "protocol_path": "docs/multi-team-bandit-proving-ground.md",
+  "frozen_hash": "9c45bb82c7cc97c59b4916a79a464f60e796a6fae3d27c960f6e25ab537dffd7"
+}

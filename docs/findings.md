@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 14 |
-| `papers` | 67 |
-| `techniques` | 67 |
-| `results` | 66 |
-| `limitations` | 66 |
+| `papers` | 75 |
+| `techniques` | 75 |
+| `results` | 74 |
+| `limitations` | 74 |
 | `artifacts` | 64 |
-| `architectures` | 56 |
+| `architectures` | 63 |
 | `relationships` | 27 |
-| `experiments` | 87 |
-| `discoveries` | 12 |
-| `runs` | 81 |
-| `preregistrations` | 87 |
+| `experiments` | 95 |
+| `discoveries` | 20 |
+| `runs` | 89 |
+| `preregistrations` | 95 |
 | `replications` | 5 |
 | `frontier_points` | 18 |
 
-Experiments: 87 (7 planned, 50 development completed, 30 held-out completed). Runs: 81 (80 completed, 1 aborted).
+Experiments: 95 (7 planned, 56 development completed, 32 held-out completed). Runs: 89 (88 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -44,6 +44,7 @@ A negative result is retained; it is not a missing experiment.
 | X73 | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q08 World… | Prior and full union exact 1/120, wrong 0, abstained 119; edit-only exact 0/120, no supported programs. The sole candidate is geometry on 60c09cac. Added banks gave no new exact coverage; hypothesis disconfirmed. Copy 0… | [run](../runs/X73-heldout-001/README.md) · [protocol](arc-portfolio-heldout-proving-ground.md) |
 | X78 | Q02 Architecture; Q13 Computational and operational efficiency; Q14 Cost-effect… | Held-out greedy outputs matched on 8/8 prompts, but speculative median elapsed 5.602s exceeded baseline 4.072s. Quality gate passed; speed gate failed; speculative decoding is not accepted on this CPU pair. | [run](../runs/X78-heldout-001/report.json) · [protocol](speculative-cpu-proving-ground.md) |
 | X81 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q11… | Negative result: adaptive training reward improves ~13.38/13.75 per 450 clean/mask at same 225 rich calls, but frozen adaptive ties fixed margin and full-feedback routes in all 4 cells (408/436 clean; 374/407 mask). Cle… | [run](../runs/X81-heldout-001/README.md) · [protocol](contextual-bandit-learning-proving-ground.md) |
+| X90 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Negative result. Both registered return gates failed. Stable at 4096 fixed -17.10 versus primitive -14.40; changing interrupted -17.17 versus fixed -16.18. At 32768 all arms complete all tasks, options reduce high-level… | [run](../runs/X90-dev-001/README.md) · [protocol](temporal-options-proving-ground.md) |
 
 ## Replication audits
 
@@ -146,3 +147,11 @@ A negative result is retained; it is not a missing experiment.
 | X85 | B | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Original X61 logical counts; lexical rule baseline and frozen gate. | Adversarial replication of X61 WikiSQL typed slots | Replicated: learned 2846/4000 vs lexical 2561/4000; gate 1638/1854. Seeds 61-65 identical. | Local CPU only; energy unknown. | [run](../runs/X85-heldout-001/report.json) · [protocol](replication-x61-proving-ground.md) |
 | X86 | B | — | Q02 Architecture; Q03 Memory; Q08 World models; Q13 Computational and operation… | Original X67 expansion totals and Manhattan A-star including setup. | Adversarial replication of X67 amortized map memory | Replicated: maze expansions 410588 vs 111480, break-even query 15; random map 13636 vs 23375, no break-even. | Local CPU only; energy unknown. | [run](../runs/X86-heldout-001/report.json) · [protocol](replication-x67-proving-ground.md) |
 | X87 | B | — | Q02 Architecture; Q04 Critical thinking; Q11 Robustness; Q12 Self-improvement | Original X31 headline counts; complete DPLL versus cheap solver. | Adversarial replication of X31 RuleTaker grounded solver | Replicated: ordinary 453/512 parseable, 453 label matches, cheap completes 453; hard cheap completes 354/512; hard text labels 512/512. | Local CPU only; energy unknown. | [run](../runs/X87-heldout-001/report.json) · [protocol](replication-x31-proving-ground.md) |
+| X88 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Sparse Q with zero initialization, Q with potential initialization, naive progress-only bonus, BFS/DP reference | Potential-based versus naive reward shaping and exact Q initialization | At 1024 transitions open/wall base 14.84/13.02% vs shaped/init 100/52.43%; by 16384 base 100/100 vs shaped/init 100/84.90%; naive declines to 1.56/6.25%. Fixed potential equivalence reproduced; simplest equivalent init… | Candidate 1.725s wall, audit 1.395s, 19,712 KiB cumulative child RSS, per-arm process seconds recorded. No power, fees or external calls in workload. | [run](../runs/X88-dev-001/README.md) · [protocol](reward-shaping-proving-ground.md) |
+| X89 | C | — | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Individual-global, group-global, group-local, broadcast-global, broadcast-local, central-global; exact policy-class oracle. | Multi-team contextual-bandit credit and communication boundaries | Local at 512 group-local 100%, group-global 96.875%, central 53.125%; cross at 2048 broadcast-local 100%, group-global 50%, group-local 24.22%. At 8192 cross group global hits 50% class ceiling while group-local 26.56%;… | 3.068s candidate, 5.039s audit wall, cumulative child RSS 14308 KiB, per-arm CPU; logical table entries 16/32/64/256, payload 0/8/10/8 bits each, no measured network/energy. | [run](../runs/X89-dev-001/README.md) · [protocol](multi-team-bandit-proving-ground.md) |
+| X90 | C | — | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Primitive Q-learning, fixed and interruptible options, exact finite horizon primitive oracle. | Temporal options under matched primitive-step budgets and changing destinations | Negative result. Both registered return gates failed. Stable at 4096 fixed -17.10 versus primitive -14.40; changing interrupted -17.17 versus fixed -16.18. At 32768 all arms complete all tasks, options reduce high-level… | Candidate 2.019 s, independent replay 0.114 s, repeat 2.070 s wall, cumulative peak child RSS 11248 KiB. 1,572,864 primitive training transitions; supplied macros cost unmeasured… | [run](../runs/X90-dev-001/README.md) · [protocol](temporal-options-proving-ground.md) |
+| X91 | C | — | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Unconstrained, fixed penalty, global dual, context dual and supplied mask; exact deterministic/randomized oracle. | Mean versus context-constrained decision learning and explicit action contracts | Mixed/negative overall gate. At 32768 concentrated: global dual 0/8 joint-feasible (4/8 mean-feasible), context dual 7/8 joint-feasible at 87.78% mean reward, fixed penalty 7/8 at 84.91%. Uniform: neither dual has any j… | 8.791s candidate, 10.048s independent audit, 9.240s refit wall; cumulative child peak 14692 KiB. 2,621,440 chosen rewards and defects, matched budget; supplied contract developmen… | [run](../runs/X91-dev-001/README.md) · [protocol](constrained-learning-proving-ground.md) |
+| X92 | C | — | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Mean and mean minus 5 times negative-return probability; privileged exact oracle. | Distributional policy selection versus mean and negative-return penalty | Registered joint gate failed: at 16384 episodes, mild histogram mean 5.00 (65.04% of mean learner), lower-tail 5.00 vs -1.02 mean and -1.08 penalty; severe histogram mean 5.15 (61.55% of mean learner), lower-tail 4.82 v… | 0.315s candidate, 1.267s independent audit, 0.265s repeat; cumulative child peak 11928 KiB. 262144 shared episodes, each 2 actions; no energy measurement. Report selection overhea… | [run](../runs/X92-dev-001/README.md) · [protocol](distributional-return-proving-ground.md) |
+| X93 | C | — | Q02 Architecture; Q06 Continual learning; Q13 Computational and operational eff… | Hard-label and smoothed 32-hidden-unit students, linear softmax, nearest centroid, 128x128 teacher. | Soft-target distillation versus direct small classifiers on externally sourced letter recognition | Registered gate failed. Clean mean accuracy teacher 96.07%, hard 87.45%, smoothed 86.54%, distilled 85.52%; distilled loses 1.93pp to hard and 1.02pp to smoothing, retains 89.02% of teacher (95% required). Masked teache… | 19.934s candidate, 0.919s independent audit, 21.786s refit; cumulative peak child RSS 71752 KiB. Fit teacher ~2.64s plus cached targets ~0.028s and distilled ~0.764s vs direct ~0.… | [run](../runs/X93-heldout-001/README.md) · [protocol](soft-target-distillation-proving-ground.md) |
+| X94 | C | — | Q02 Architecture; Q06 Continual learning; Q13 Computational and operational eff… | Global ridge, global logistic regression, local-only ridge and local nearest centroid; bias-only residual and residual ridge adapters. | Few-shot scoped personalization on official unseen-subject UCI HAR split | Registered gate failed. At five labeled windows per activity, residual adaptation achieved 92.34%/97.24% mean subject accuracy (first/last), versus frozen ridge 94.14%/97.51%, frozen logistic 93.28%/97.12%, and bias-onl… | 3.314s candidate, 19.039s independent audit including six corruption controls, 3.725s repeat; cumulative child peak RSS 535040 KiB. Median five-shot update ~53.4 microseconds resi… | [run](../runs/X94-heldout-001/README.md) · [protocol](subject-adaptation-proving-ground.md) |
+| X95 | C | — | Q02 Architecture; Q06 Continual learning; Q13 Computational and operational eff… | Nearest source, best whole source, empirical replanning, random; privileged true oracle. | Successor-feature goal transfer versus shared empirical replanning | Registered gate failed: stable GPI regret 0.06163 vs empirical replanner 0.02425 (required <=0.04668), although GPI improved nearest source by 0.30633 mean return and all eight seed means. GPI exceeded best whole source… | Candidate 0.332s; independent audit 10.309s incl corruption controls; repeat 0.323s; cumulative child peak 35664 KiB. GPI 21.4µs / 36864 bytes plus source policies; replanning 45.… | [run](../runs/X95-dev-001/README.md) · [protocol](successor-feature-proving-ground.md) |

@@ -30,6 +30,7 @@ python3 tools/validate_prereg.py
 ## Rules
 
 1. New experiments after X82 must have a contemporaneous preregistration before any held-out or efficiency measurement. X78 and X79 were frozen contemporaneously in this lab even though their IDs are earlier.
+   **One migration exception:** X88 was frozen in git before the parallel structured-ledger change landed. Its retrospective row records the original protocol, implementation freeze, and result commit, with exact protocol hash and actual later ledger-entry time. The validator recognizes only that pinned historical freeze; no blanket exception for subsequent experiments. Exact execution timestamps were not recorded, so the run records commit-time bounds rather than invented timestamps.
 2. Results must not predate their preregistration. The validator flags a run whose `started_at` is earlier than `registered_at` for a contemporaneous row.
 3. Success thresholds must not change after results. If a later run uses a different threshold, the run must record an explicit deviation and the finding cannot be graded above C.
 4. Held-out labels stay unused for model or threshold selection.

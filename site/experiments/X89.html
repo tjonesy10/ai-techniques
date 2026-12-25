@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X89: Multi-team contextual-bandit credit and communication boundaries</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X89: Multi-team contextual-bandit credit and communication boundaries</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Group-local beats group-global and central on local task at 512; minimal parity broadcast-local beats group-only on cross task at 2048.</p>
+<p><strong>Baseline.</strong> Individual-global, group-global, group-local, broadcast-global, broadcast-local, central-global; exact policy-class oracle.</p>
+<p><strong>Acceptance.</strong> Both registered comparisons pass; no policy exceeds oracle; at least five corruptions rejected.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X89-dev-001</code></p><p>Local at 512 group-local 100%, group-global 96.875%, central 53.125%; cross at 2048 broadcast-local 100%, group-global 50%, group-local 24.22%. At 8192 cross group global hits 50% class ceiling while group-local 26.56%; broadcast and central 100%. Minimal information removes bottleneck but broadcast logical payload higher than central; exact known rule wins simplicity.</p><p class='muted'>Report: runs/X89-dev-001/README.md</p><p class='muted'>Protocol: docs/multi-team-bandit-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

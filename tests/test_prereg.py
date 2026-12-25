@@ -29,6 +29,24 @@ class PreregTests(unittest.TestCase):
         errors = validate(self.root)
         self.assertTrue(any("frozen_hash mismatch" in error for error in errors), errors)
 
+    def test_transition_freeze_is_narrow_and_tamper_evident(self):
+        path = self.root / "data" / "preregistrations.jsonl"
+        rows = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+        x88 = next(row for row in rows if row["experiment_id"] == "X88")
+        self.assertEqual(x88["registration_kind"], "retrospective")
+        x88["protocol_commit"] = "0" * 40
+        path.write_text("".join(json.dumps(row) + "\n" for row in rows))
+        self.assertTrue(any("X88: new experiments" in e for e in validate(self.root)))
+
+    def test_later_retrospective_row_is_not_exempt(self):
+        path = self.root / "data" / "preregistrations.jsonl"
+        rows = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+        row = next(row for row in rows if row["experiment_id"] == "X89")
+        row["registration_kind"] = "retrospective"
+        row["frozen_hash"] = payload_hash(row)
+        path.write_text("".join(json.dumps(r) + "\n" for r in rows))
+        self.assertTrue(any("X89: new experiments" in e for e in validate(self.root)))
+
     def test_results_predate_prereg(self):
         path = self.root / "data" / "preregistrations.jsonl"
         rows = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
