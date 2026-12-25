@@ -37,3 +37,7 @@ The long-term vision is an autonomous research laboratory, not just a paper coll
 4. **Expand carefully:** increasingly realistic tasks and longer horizons, transfer to unfamiliar domains, independent replications and materially broader resources only when warranted. Measure progress toward 20 W under the same workload/quality boundary rather than claim success from a toy test.
 
 See [status](status.md) for the currently actionable critical path and [experiment protocol](experiment-protocol.md) for gates. The timeline is an aspiration; prerequisite measurements, access, budgets and correctness determine when to progress.
+
+## Maintainer decision: defer power measurements (2026-12-24)
+
+Continue non-energy capability experiments, beginning with X07 memory development fixtures and then X02. Defer X01 wall-power measurement and energy-specific gates in X05/X06 until the maintainer resumes them. The 20 W objective and measurement boundary are unchanged; no estimated or proxy quantity may be described as measured wall power. Use verifiable task quality, errors, completion, elapsed time or memory where actually measured. Report energy as unknown. The deferred meter is not an active blocker for other research.

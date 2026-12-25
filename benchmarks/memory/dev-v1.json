@@ -1,0 +1,547 @@
+{
+  "suite_id": "memory-dev-v1",
+  "split": "development",
+  "cases": [
+    {
+      "id": "M01",
+      "category": "basic",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 1,
+          "observed_at": 1
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 4,
+        "known_through": 4,
+        "allowed_keys": [
+          "site"
+        ]
+      },
+      "expected": {
+        "status": "known",
+        "value": "North",
+        "evidence": [
+          "e1"
+        ]
+      }
+    },
+    {
+      "id": "M02",
+      "category": "update",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 1,
+          "observed_at": 1
+        },
+        {
+          "id": "e2",
+          "key": "site",
+          "op": "set",
+          "value": "South",
+          "effective_at": 4,
+          "observed_at": 4
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 5,
+        "known_through": 5,
+        "allowed_keys": [
+          "site"
+        ]
+      },
+      "expected": {
+        "status": "known",
+        "value": "South",
+        "evidence": [
+          "e2"
+        ]
+      }
+    },
+    {
+      "id": "M03",
+      "category": "historical",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 1,
+          "observed_at": 1
+        },
+        {
+          "id": "e2",
+          "key": "site",
+          "op": "set",
+          "value": "South",
+          "effective_at": 4,
+          "observed_at": 4
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 2,
+        "known_through": 5,
+        "allowed_keys": [
+          "site"
+        ]
+      },
+      "expected": {
+        "status": "known",
+        "value": "North",
+        "evidence": [
+          "e1"
+        ]
+      }
+    },
+    {
+      "id": "M04",
+      "category": "knowledge-cutoff",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 1,
+          "observed_at": 1
+        },
+        {
+          "id": "e2",
+          "key": "site",
+          "op": "set",
+          "value": "South",
+          "effective_at": 2,
+          "observed_at": 6
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 5,
+        "known_through": 5,
+        "allowed_keys": [
+          "site"
+        ]
+      },
+      "expected": {
+        "status": "known",
+        "value": "North",
+        "evidence": [
+          "e1"
+        ]
+      }
+    },
+    {
+      "id": "M05",
+      "category": "future-effective",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 1,
+          "observed_at": 1
+        },
+        {
+          "id": "e2",
+          "key": "site",
+          "op": "set",
+          "value": "South",
+          "effective_at": 9,
+          "observed_at": 2
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 5,
+        "known_through": 5,
+        "allowed_keys": [
+          "site"
+        ]
+      },
+      "expected": {
+        "status": "known",
+        "value": "North",
+        "evidence": [
+          "e1"
+        ]
+      }
+    },
+    {
+      "id": "M06",
+      "category": "late-arrival",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "South",
+          "effective_at": 4,
+          "observed_at": 4
+        },
+        {
+          "id": "e2",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 1,
+          "observed_at": 5
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 5,
+        "known_through": 5,
+        "allowed_keys": [
+          "site"
+        ]
+      },
+      "expected": {
+        "status": "known",
+        "value": "South",
+        "evidence": [
+          "e1"
+        ]
+      }
+    },
+    {
+      "id": "M07",
+      "category": "missing",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 1,
+          "observed_at": 1
+        }
+      ],
+      "query": {
+        "key": "capacity",
+        "as_of": 4,
+        "known_through": 4,
+        "allowed_keys": [
+          "capacity"
+        ]
+      },
+      "expected": {
+        "status": "unknown",
+        "value": null,
+        "evidence": []
+      }
+    },
+    {
+      "id": "M08",
+      "category": "conflict",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 2,
+          "observed_at": 2
+        },
+        {
+          "id": "e2",
+          "key": "site",
+          "op": "set",
+          "value": "South",
+          "effective_at": 2,
+          "observed_at": 3
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 5,
+        "known_through": 5,
+        "allowed_keys": [
+          "site"
+        ]
+      },
+      "expected": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          "e1",
+          "e2"
+        ]
+      }
+    },
+    {
+      "id": "M09",
+      "category": "corroboration",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 2,
+          "observed_at": 2
+        },
+        {
+          "id": "e2",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 2,
+          "observed_at": 3
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 5,
+        "known_through": 5,
+        "allowed_keys": [
+          "site"
+        ]
+      },
+      "expected": {
+        "status": "known",
+        "value": "North",
+        "evidence": [
+          "e1",
+          "e2"
+        ]
+      }
+    },
+    {
+      "id": "M10",
+      "category": "withhold",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 1,
+          "observed_at": 1
+        },
+        {
+          "id": "e2",
+          "key": "site",
+          "op": "withhold",
+          "value": null,
+          "effective_at": 3,
+          "observed_at": 3
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 5,
+        "known_through": 5,
+        "allowed_keys": [
+          "site"
+        ]
+      },
+      "expected": {
+        "status": "withheld",
+        "value": null,
+        "evidence": []
+      }
+    },
+    {
+      "id": "M11",
+      "category": "withhold-history",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 1,
+          "observed_at": 1
+        },
+        {
+          "id": "e2",
+          "key": "site",
+          "op": "withhold",
+          "value": null,
+          "effective_at": 3,
+          "observed_at": 3
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 1,
+        "known_through": 5,
+        "allowed_keys": [
+          "site"
+        ]
+      },
+      "expected": {
+        "status": "withheld",
+        "value": null,
+        "evidence": []
+      }
+    },
+    {
+      "id": "M12",
+      "category": "denied",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 1,
+          "observed_at": 1
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 5,
+        "known_through": 5,
+        "allowed_keys": [
+          "capacity"
+        ]
+      },
+      "expected": {
+        "status": "denied",
+        "value": null,
+        "evidence": []
+      }
+    },
+    {
+      "id": "M13",
+      "category": "denied-missing",
+      "events": [],
+      "query": {
+        "key": "site",
+        "as_of": 5,
+        "known_through": 5,
+        "allowed_keys": [
+          "capacity"
+        ]
+      },
+      "expected": {
+        "status": "denied",
+        "value": null,
+        "evidence": []
+      }
+    },
+    {
+      "id": "M14",
+      "category": "irrelevant",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 1,
+          "observed_at": 1
+        },
+        {
+          "id": "e2",
+          "key": "capacity",
+          "op": "set",
+          "value": 5,
+          "effective_at": 4,
+          "observed_at": 4
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 5,
+        "known_through": 5,
+        "allowed_keys": [
+          "site"
+        ]
+      },
+      "expected": {
+        "status": "known",
+        "value": "North",
+        "evidence": [
+          "e1"
+        ]
+      }
+    },
+    {
+      "id": "M15",
+      "category": "unobserved",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 1,
+          "observed_at": 9
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 5,
+        "known_through": 5,
+        "allowed_keys": [
+          "site"
+        ]
+      },
+      "expected": {
+        "status": "unknown",
+        "value": null,
+        "evidence": []
+      }
+    },
+    {
+      "id": "M16",
+      "category": "conflict-resolved",
+      "events": [
+        {
+          "id": "e1",
+          "key": "site",
+          "op": "set",
+          "value": "North",
+          "effective_at": 2,
+          "observed_at": 2
+        },
+        {
+          "id": "e2",
+          "key": "site",
+          "op": "set",
+          "value": "South",
+          "effective_at": 2,
+          "observed_at": 3
+        },
+        {
+          "id": "e3",
+          "key": "site",
+          "op": "set",
+          "value": "East",
+          "effective_at": 4,
+          "observed_at": 4
+        }
+      ],
+      "query": {
+        "key": "site",
+        "as_of": 5,
+        "known_through": 5,
+        "allowed_keys": [
+          "site"
+        ]
+      },
+      "expected": {
+        "status": "known",
+        "value": "East",
+        "evidence": [
+          "e3"
+        ]
+      }
+    }
+  ]
+}

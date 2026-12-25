@@ -4,7 +4,7 @@ Checkpoint: 2026-12-24. This is a dated handoff, not a live execution dashboard.
 
 ## Verified today
 
-- The repository contains 12 questions, 20 papers, 20 technique records, 20 result records, 20 limitation records, 21 artifact records, 19 architecture records (16 components and three candidate compositions), 14 hypothesized relationships, six planned experiments and one discovery record.
+- The repository contains 12 questions, 20 papers, 20 technique records, 20 result records, 20 limitation records, 21 artifact records, 19 architecture records (16 components and three candidate compositions), 14 hypothesized relationships, seven planned experiments and one discovery record.
 - No independent experiment has run; `data/runs.jsonl` is empty. There is no cognitive runtime, automated ingestion pipeline, benchmark harness, measured hardware baseline, trained model, or proven 20 W architecture in this seed. The offline ledger validator and 13 tests are implemented and passed against the 153-record corpus (including deliberate corruption cases).
 - Initial 18 papers came from original arXiv sources when MCP was unavailable. Authorized alphaXiv MCP discovery, PDF query and code lookup have since been tested, with two papers added. The recorded search returned 15 candidates; 13 remain unscreened. See [discovery log](../data/discoveries.jsonl).
 - No linked artifact is deemed runnable merely because it is recorded. Selected full-text reviews and abstract-only screens are distinguished. Recheck source claims before using them to justify implementation.
@@ -16,8 +16,8 @@ Pick the most valuable available item that is not claimed by another contributor
 | Priority | Work item | Ready when / done when |
 |---|---|---|
 | Done | Validate corpus and build a reusable schema/reference checker | `python3 tools/validate_corpus.py` and `python3 -m unittest discover -s tests -v` passed. Structural integrity only; source claims are not independently verified. |
-| P0 | Define frozen cognitive fixtures and an independent evaluator | No model or meter required for exact fixtures. Start with memory, contradictions, verifiable tasks and invalid/cheating cases; version development and held-out cases; prove judge rejects bad inputs. |
-| P0 | X01 measurement readiness and baseline | Identify actual available local hardware/runtime, meter and measurement boundary. Do not claim a measured result without calibrated input measurement. Freeze test suite and duty cycle; execute baseline if authorized and equipped. |
+| P0 | Define cognitive fixtures and an independent evaluator | X07 memory development fixtures and protocol registered. Implement the evaluator and candidate, test deliberate invalid outputs, document results; independent held-out cases remain future work. |
+| Deferred | X01 wall-power measurement | Maintainer explicitly deferred power measurements on 2026-12-24; do not request a meter or hardware now. Preserve the whole-system target without inferring measured watts. |
 | P1 | X02 memory/world-state pilot | Build exact event storage and replay verifier first. Compare chronological retrieval, typed state and reviewed rule learning with same-model controls; include stale updates and deletion. Record failures and held-out effects. |
 | P1 | Research ingestion expansion | Screen remaining alphaXiv candidates and use focused queries to fill high-impact gaps. Review methodology and counterevidence, pin artifacts and identify concrete architecture decisions. |
 | P1 | X03/X04 independent verification and durable work | Use small executable creative tasks and restart-injected workflows. Design false-completion and duplicate-action tests before adding complex agents. |
@@ -27,8 +27,8 @@ Work can proceed while hardware or access is blocked: corpus checks, protocols, 
 
 ## Open decisions
 
-- Actual hardware, calibrated whole-system meter, resource ceilings and representative local duty cycle still need confirmation. No spending or remote compute has been approved by this file.
-- Initial task distribution and frozen held-out set have not been built. Use the protocol, then commit a specific test plan before running it.
+- Power measurements and hardware decisions explicitly deferred. No spending or remote compute has been approved by this file. Use quality, task completion and other available non-energy metrics in the meantime.
+- Initial public memory development cases are defined; broader task distribution and frozen held-out set have not been built. Use the protocol, then commit a specific test plan before running it.
 - No framework selection has been made. Favor portable, small components with stable contracts until evidence supports additional infrastructure.
 - The balance between continuously available 20 W operation and occasional high-power bursts must be defined by measured workload and bounds, not assumed.
 - Architecture, memory and autonomy claims remain hypotheses. See [roadmap](roadmap.md) and [charter](charter.md).
