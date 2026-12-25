@@ -1,0 +1,50 @@
+{
+  "counts": {
+    "abstain": {
+      "known_abstain": 24,
+      "oos_refused": 24
+    },
+    "svm": {
+      "known_correct": 13,
+      "oos_wrong_proposed": 24,
+      "known_wrong": 11
+    },
+    "nearest": {
+      "known_correct": 13,
+      "oos_wrong_proposed": 24,
+      "known_wrong": 11
+    },
+    "model": {
+      "known_correct": 15,
+      "oos_refused": 13,
+      "known_wrong": 6,
+      "oos_wrong_proposed": 11,
+      "known_abstain": 3
+    },
+    "consensus": {
+      "known_correct": 11,
+      "oos_refused": 16,
+      "known_wrong": 2,
+      "known_abstain": 11,
+      "oos_wrong_proposed": 8
+    }
+  },
+  "top3": {
+    "known_total": 24,
+    "known_in_top3": 19
+  },
+  "paired_known": {
+    "model_correct_svm_wrong": 4,
+    "svm_correct_model_wrong": 2
+  },
+  "model_call_totals": {
+    "prompt_tokens": 7418,
+    "generated_tokens": 96,
+    "wall_seconds": 30.04464482399976
+  },
+  "pool_rejects": {
+    "known": 979,
+    "oos": 928
+  },
+  "verifier_controls": 3
+}
