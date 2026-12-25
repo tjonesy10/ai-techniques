@@ -11,6 +11,9 @@ The most useful first question is not which model resembles the brain most. It i
 5. **Non-autoregressive and hybrid generation**: masked/diffusion, parallel structured prediction, recurrent refinement and hybrid generation with matched quality, compute, time and memory. See [non-autoregressive AI](non-autoregressive-ai.md).
 6. **Multi-team multi-agent organizations**: compare flat ensembles, hierarchical groups, peer teams, nested teams and dynamic partitions under matched budgets and independent verification. See [multi-agent organizations](multi-agent-organizations.md).
 7. **Continually learning research agent**: separate candidate generation from evidence, verification and skill promotion. Maintain state through interruptions and review new rules on held-out cases before promotion.
+8. **Neuralese recurrence and memory**: distinguish within-task latent reasoning from cross-segment recurrent working memory; require causal controls and exact external memory at authority boundaries. See [neuralese recurrence and memory](neuralese-recurrence-memory.md).
+9. **Iterated distillation and amplification**: test bounded, independently verified decomposition and repeated imitation on held-out benign tasks. See [iterated distillation and amplification](iterated-distillation-amplification.md).
+10. **Reinforcement learning families**: study classical, deep, model-based, offline, hierarchical, cooperative, preference/reward-model and hybrid methods across overlapping axes. See [reinforcement learning research map](reinforcement-learning.md).
 
 These systems are hypotheses, not implementation or benchmark claims. One cross-track candidate: an exact world-state and permissions layer, a decision model selecting specialist and effort, looped or non-autoregressive models proposing solutions, group-level coordinators handing off evidence, and a separate verifier authorizing only valid current-state outputs. Compare this full composition against simpler variants; components must earn their place.
 
@@ -20,8 +23,8 @@ These systems are hypotheses, not implementation or benchmark claims. One cross-
 - X02: exact memory and symbolic rules, with deliberate contradictions and stale information.
 - X03: independent verification of creative search and known-invalid candidates.
 - X04: durable work and safe handoffs under injected failure and restarts.
-- X05: compare neural architecture alternatives on matching local budgets, including looped transformers, adaptive recurrent depth, decision models and non-autoregressive approaches. Defer expensive training and unsupported hardware.
-- X06: search compositions subject to energy, time, working memory, data and quality constraints; static smallest-adequate baseline must be competitive. Include multi-group agent topology, coordination and integration ablations.
+- X05: compare neural architecture alternatives on matching local budgets, including looped transformers, adaptive recurrent depth, decision models, non-autoregressive approaches, and neuralese recurrence/working memory. Defer expensive training and unsupported hardware.
+- X06: search compositions subject to energy, time, working memory, data and quality constraints; static smallest-adequate baseline must be competitive. Include multi-group agent topology, coordination and integration ablations, bounded distillation/amplification and reinforcement learning policy alternatives.
 
 Freeze task suites and held-out examples before measuring. Use same-model controls where possible and blind independent acceptance. Report per-task outcomes, failure modes, human review time, cost and all failed runs. Do not claim general intelligence from a narrow success.
 
