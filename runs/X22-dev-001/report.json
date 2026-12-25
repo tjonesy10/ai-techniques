@@ -1,0 +1,41 @@
+{
+  "started_at": "2026-12-25T02:04:09.177780+00:00",
+  "completed_at": "2026-12-25T02:04:09.190707+00:00",
+  "metrics": {
+    "traces": 96,
+    "steps": 176,
+    "invalid_gold_steps": 88,
+    "final_answer_only_accepts": 80,
+    "final_answer_only_false_trace_accepts": 64,
+    "trace_gate": {
+      "exact_verdict_traces": 96,
+      "exact_first_error": 96,
+      "exact_steps": 176,
+      "false_admissions": 0
+    },
+    "global_only": {
+      "exact_verdict_traces": 48,
+      "exact_first_error": 48,
+      "exact_steps": 120,
+      "false_admissions": 56
+    }
+  },
+  "controls": {
+    "fabricated_source": true,
+    "duplicate_id_audit": true,
+    "duplicate_id_oracle": true,
+    "tampered_verdict": true
+  },
+  "hashes": {
+    "src/trace_gate.py": "171bace561cea14bd458785ddc48a52b4a9fee7d9243913eb62da454e7f12564",
+    "src/reasoning.py": "5dddad4dcc2e46cb2fb37a271bf7a60bcfacca326d9a209f4d93f2876e16fd40",
+    "benchmarks/trace_audit/fixtures.py": "eef2a18ebf927ee4707dfb8bfae684cfddfbfee63de64e3172734ca16d9faba9",
+    "benchmarks/trace_audit/evaluate.py": "8f6e19cbf1b7599572c8040a6a2ff45b5904dda7a0e4ac876ab5b1c32599403e"
+  },
+  "wall_power_w": null,
+  "case_files": [
+    "cases-00.jsonl",
+    "cases-01.jsonl",
+    "cases-02.jsonl"
+  ]
+}
