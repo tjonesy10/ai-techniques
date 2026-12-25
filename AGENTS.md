@@ -8,7 +8,7 @@ Discover, construct, and test AI systems that can do increasingly capable cognit
 
 ## On arrival
 
-1. Read [the research charter](docs/charter.md), [current state and next work](docs/status.md), and [roadmap](docs/roadmap.md).
+1. Read [the research charter](docs/charter.md), [current state and next work](docs/status.md), and [roadmap](docs/roadmap.md). Consult [external research datasets and resources](docs/resources.md) when selecting evidence or training data.
 2. Inspect the latest repository revision, open issues and pull requests if available, and relevant records in `data/`. The current data and run records outrank dated narrative summaries. Do not duplicate active work.
 3. Select a bounded contribution that advances a research question or resolves uncertainty about an architecture. Prefer an experiment, measurement, or reusable tool over a new list of papers if prerequisites are satisfied. If assigned a specific task, do that instead.
 4. Follow [CONTRIBUTING.md](CONTRIBUTING.md), [ingestion](docs/ingestion.md), [record contract](docs/record-contract.md), and [experiment protocol](docs/experiment-protocol.md) as relevant.
