@@ -1,0 +1,421 @@
+{
+  "started_at": "2026-12-25T02:32:05.820274+00:00",
+  "dataset_sha256": {
+    "train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+    "test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+    "categories.json": "53261da888122daf2d120d925458631d9619e15d82e56052e7a42e535ce32b63"
+  },
+  "sklearn": "1.8.0",
+  "folds": [
+    {
+      "i": 0,
+      "target": [
+        "apple_pay_or_google_pay",
+        "balance_not_updated_after_cheque_or_cash_deposit",
+        "card_delivery_estimate",
+        "compromised_card",
+        "direct_debit_payment_not_recognised",
+        "exchange_rate",
+        "failed_transfer",
+        "get_disposable_virtual_card",
+        "getting_virtual_card",
+        "top_up_limits",
+        "transfer_fee_charged",
+        "transfer_timing",
+        "verify_source_of_funds",
+        "virtual_card_not_working",
+        "visa_or_mastercard",
+        "wrong_amount_of_cash_received"
+      ],
+      "proxy": [
+        "age_limit",
+        "atm_support",
+        "cancel_transfer",
+        "card_about_to_expire",
+        "card_linking",
+        "card_payment_not_recognised",
+        "card_swallowed",
+        "contactless_not_working",
+        "exchange_charge",
+        "passcode_forgotten",
+        "pending_cash_withdrawal",
+        "pending_transfer",
+        "top_up_by_bank_transfer_charge",
+        "top_up_by_card_charge",
+        "top_up_failed",
+        "topping_up_by_card"
+      ],
+      "fit_n": 4923,
+      "validation_known": 1207,
+      "validation_proxy": 1876,
+      "model_sha256": "c7a44978531ab173bd6e1c780c034b28e72072ce0c80fba51323cb52ce8f2804",
+      "bytes": 1219420,
+      "fit_seconds": 0.2506508980000035,
+      "centroid_fit_seconds": 0.06836042000009002,
+      "score_seconds": 0.03447311700006139,
+      "centroid_seconds": 0.009704569000064112,
+      "gates": {
+        "score": {
+          "score": 0.25,
+          "sim": -1,
+          "validation": {
+            "known_n": 1207,
+            "known_accepted": 816,
+            "known_correct": 803,
+            "unknown_n": 1876,
+            "unknown_rejected": 1714
+          }
+        },
+        "centroid": {
+          "score": -1000000000.0,
+          "sim": 0.35,
+          "validation": {
+            "known_n": 1207,
+            "known_accepted": 460,
+            "known_correct": 442,
+            "unknown_n": 1876,
+            "unknown_rejected": 1743
+          }
+        },
+        "combined": {
+          "score": 0.25,
+          "sim": 0.1,
+          "validation": {
+            "known_n": 1207,
+            "known_accepted": 816,
+            "known_correct": 803,
+            "unknown_n": 1876,
+            "unknown_rejected": 1715
+          }
+        }
+      }
+    },
+    {
+      "i": 1,
+      "target": [
+        "age_limit",
+        "atm_support",
+        "cancel_transfer",
+        "card_about_to_expire",
+        "card_linking",
+        "card_payment_not_recognised",
+        "card_swallowed",
+        "contactless_not_working",
+        "exchange_charge",
+        "passcode_forgotten",
+        "pending_cash_withdrawal",
+        "pending_transfer",
+        "top_up_by_bank_transfer_charge",
+        "top_up_by_card_charge",
+        "top_up_failed",
+        "topping_up_by_card"
+      ],
+      "proxy": [
+        "Refund_not_showing_up",
+        "automatic_top_up",
+        "beneficiary_not_allowed",
+        "card_arrival",
+        "card_not_working",
+        "card_payment_fee_charged",
+        "cash_withdrawal_charge",
+        "country_support",
+        "declined_card_payment",
+        "declined_transfer",
+        "pending_top_up",
+        "supported_cards_and_currencies",
+        "top_up_reverted",
+        "transfer_into_account",
+        "wrong_exchange_rate_for_cash_withdrawal"
+      ],
+      "fit_n": 4767,
+      "validation_known": 1171,
+      "validation_proxy": 2189,
+      "model_sha256": "557cd88db733f6e93aef7af6e32515b9c3a1c3fd25236a920eae6562df16fcc3",
+      "bytes": 1179399,
+      "fit_seconds": 0.19883339099999375,
+      "centroid_fit_seconds": 0.05705307999994602,
+      "score_seconds": 0.04369188700002269,
+      "centroid_seconds": 0.03422520800006623,
+      "gates": {
+        "score": {
+          "score": 0.45,
+          "sim": -1,
+          "validation": {
+            "known_n": 1171,
+            "known_accepted": 677,
+            "known_correct": 667,
+            "unknown_n": 2189,
+            "unknown_rejected": 1981
+          }
+        },
+        "centroid": {
+          "score": -1000000000.0,
+          "sim": 0.4,
+          "validation": {
+            "known_n": 1171,
+            "known_accepted": 374,
+            "known_correct": 360,
+            "unknown_n": 2189,
+            "unknown_rejected": 2039
+          }
+        },
+        "combined": {
+          "score": 0.45,
+          "sim": 0.1,
+          "validation": {
+            "known_n": 1171,
+            "known_accepted": 677,
+            "known_correct": 667,
+            "unknown_n": 2189,
+            "unknown_rejected": 1981
+          }
+        }
+      }
+    },
+    {
+      "i": 2,
+      "target": [
+        "Refund_not_showing_up",
+        "automatic_top_up",
+        "beneficiary_not_allowed",
+        "card_arrival",
+        "card_not_working",
+        "card_payment_fee_charged",
+        "cash_withdrawal_charge",
+        "country_support",
+        "declined_card_payment",
+        "declined_transfer",
+        "pending_top_up",
+        "supported_cards_and_currencies",
+        "top_up_reverted",
+        "transfer_into_account",
+        "wrong_exchange_rate_for_cash_withdrawal"
+      ],
+      "proxy": [
+        "balance_not_updated_after_bank_transfer",
+        "card_acceptance",
+        "cash_withdrawal_not_recognised",
+        "declined_cash_withdrawal",
+        "disposable_card_limits",
+        "edit_personal_details",
+        "exchange_via_app",
+        "getting_spare_card",
+        "lost_or_stolen_card",
+        "reverted_card_payment?",
+        "terminate_account",
+        "top_up_by_cash_or_cheque",
+        "transfer_not_received_by_recipient",
+        "verify_top_up",
+        "why_verify_identity"
+      ],
+      "fit_n": 4720,
+      "validation_known": 1159,
+      "validation_proxy": 1935,
+      "model_sha256": "c19acbe6541bed1ddfa2387392d846027b8453b0d9c07fdc76e88e26b044784d",
+      "bytes": 1205532,
+      "fit_seconds": 0.2054881630000409,
+      "centroid_fit_seconds": 0.06430001699993682,
+      "score_seconds": 0.03533331200003431,
+      "centroid_seconds": 0.012959855999952197,
+      "gates": {
+        "score": {
+          "score": 0.45,
+          "sim": -1,
+          "validation": {
+            "known_n": 1159,
+            "known_accepted": 686,
+            "known_correct": 679,
+            "unknown_n": 1935,
+            "unknown_rejected": 1746
+          }
+        },
+        "centroid": {
+          "score": -1000000000.0,
+          "sim": 0.4,
+          "validation": {
+            "known_n": 1159,
+            "known_accepted": 339,
+            "known_correct": 328,
+            "unknown_n": 1935,
+            "unknown_rejected": 1800
+          }
+        },
+        "combined": {
+          "score": 0.45,
+          "sim": 0.1,
+          "validation": {
+            "known_n": 1159,
+            "known_accepted": 686,
+            "known_correct": 679,
+            "unknown_n": 1935,
+            "unknown_rejected": 1746
+          }
+        }
+      }
+    },
+    {
+      "i": 3,
+      "target": [
+        "balance_not_updated_after_bank_transfer",
+        "card_acceptance",
+        "cash_withdrawal_not_recognised",
+        "declined_cash_withdrawal",
+        "disposable_card_limits",
+        "edit_personal_details",
+        "exchange_via_app",
+        "getting_spare_card",
+        "lost_or_stolen_card",
+        "reverted_card_payment?",
+        "terminate_account",
+        "top_up_by_cash_or_cheque",
+        "transfer_not_received_by_recipient",
+        "verify_top_up",
+        "why_verify_identity"
+      ],
+      "proxy": [
+        "activate_my_card",
+        "card_payment_wrong_exchange_rate",
+        "change_pin",
+        "extra_charge_on_statement",
+        "fiat_currency_support",
+        "get_physical_card",
+        "lost_or_stolen_phone",
+        "order_physical_card",
+        "pending_card_payment",
+        "pin_blocked",
+        "receiving_money",
+        "request_refund",
+        "transaction_charged_twice",
+        "unable_to_verify_identity",
+        "verify_my_identity"
+      ],
+      "fit_n": 4869,
+      "validation_known": 1193,
+      "validation_proxy": 2006,
+      "model_sha256": "f91e4417175c4e18e543b43194b6724466df74e37f2d8ad1f9c903d3d37e608e",
+      "bytes": 1277171,
+      "fit_seconds": 0.2336405679999416,
+      "centroid_fit_seconds": 0.08050908600000639,
+      "score_seconds": 0.0527593929999739,
+      "centroid_seconds": 0.015432001000021955,
+      "gates": {
+        "score": {
+          "score": 0.4,
+          "sim": -1,
+          "validation": {
+            "known_n": 1193,
+            "known_accepted": 684,
+            "known_correct": 675,
+            "unknown_n": 2006,
+            "unknown_rejected": 1817
+          }
+        },
+        "centroid": {
+          "score": -1000000000.0,
+          "sim": 0.35,
+          "validation": {
+            "known_n": 1193,
+            "known_accepted": 467,
+            "known_correct": 451,
+            "unknown_n": 2006,
+            "unknown_rejected": 1845
+          }
+        },
+        "combined": {
+          "score": 0.25,
+          "sim": 0.25,
+          "validation": {
+            "known_n": 1193,
+            "known_accepted": 693,
+            "known_correct": 679,
+            "unknown_n": 2006,
+            "unknown_rejected": 1807
+          }
+        }
+      }
+    },
+    {
+      "i": 4,
+      "target": [
+        "activate_my_card",
+        "card_payment_wrong_exchange_rate",
+        "change_pin",
+        "extra_charge_on_statement",
+        "fiat_currency_support",
+        "get_physical_card",
+        "lost_or_stolen_phone",
+        "order_physical_card",
+        "pending_card_payment",
+        "pin_blocked",
+        "receiving_money",
+        "request_refund",
+        "transaction_charged_twice",
+        "unable_to_verify_identity",
+        "verify_my_identity"
+      ],
+      "proxy": [
+        "apple_pay_or_google_pay",
+        "balance_not_updated_after_cheque_or_cash_deposit",
+        "card_delivery_estimate",
+        "compromised_card",
+        "direct_debit_payment_not_recognised",
+        "exchange_rate",
+        "failed_transfer",
+        "get_disposable_virtual_card",
+        "getting_virtual_card",
+        "top_up_limits",
+        "transfer_fee_charged",
+        "transfer_timing",
+        "verify_source_of_funds",
+        "virtual_card_not_working",
+        "visa_or_mastercard",
+        "wrong_amount_of_cash_received"
+      ],
+      "fit_n": 4820,
+      "validation_known": 1180,
+      "validation_proxy": 1997,
+      "model_sha256": "9ea99f59f4949c76f6d662569ac17ae5547a538c60e477f80eac6b6146d6dfdb",
+      "bytes": 1271043,
+      "fit_seconds": 0.26612574299997505,
+      "centroid_fit_seconds": 0.07247483499997998,
+      "score_seconds": 0.04071846600004392,
+      "centroid_seconds": 0.00877607600000374,
+      "gates": {
+        "score": {
+          "score": 0.55,
+          "sim": -1,
+          "validation": {
+            "known_n": 1180,
+            "known_accepted": 554,
+            "known_correct": 550,
+            "unknown_n": 1997,
+            "unknown_rejected": 1809
+          }
+        },
+        "centroid": {
+          "score": -1000000000.0,
+          "sim": 0.35,
+          "validation": {
+            "known_n": 1180,
+            "known_accepted": 431,
+            "known_correct": 411,
+            "unknown_n": 1997,
+            "unknown_rejected": 1807
+          }
+        },
+        "combined": {
+          "score": 0.4,
+          "sim": 0.25,
+          "validation": {
+            "known_n": 1180,
+            "known_accepted": 601,
+            "known_correct": 597,
+            "unknown_n": 1997,
+            "unknown_rejected": 1798
+          }
+        }
+      }
+    }
+  ],
+  "completed_at": "2026-12-25T02:32:08.570334+00:00"
+}
