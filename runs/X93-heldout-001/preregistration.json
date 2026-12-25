@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X93",
+  "experiment_id": "X93",
+  "registered_at": "2026-12-25T21:29:42.871Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Soft teacher targets improve a matched small student beyond hard labels and uniform smoothing while retaining most teacher accuracy.",
+  "primary_metric": "Mean paired clean accuracy differences and masked degradation, teacher retention.",
+  "baseline": "Hard-label and smoothed 32-hidden-unit students, linear softmax, nearest centroid, 128x128 teacher.",
+  "heldout_split": "UCI letter recognition pinned SHA256; feature-group hash modulo 5 test; clean and deterministic two-feature masked evaluation.",
+  "success_threshold": ">=1pp clean over hard, >=0.5pp over smoothing, <=1pp masked loss vs either, >=95% teacher clean accuracy ratio.",
+  "analysis_plan": "Four frozen seeds 930–933, equal 60 epochs, 256 batch, T=3 alpha=.5; all predictions independently verified; report fit/inference/payload bytes, no energy.",
+  "protocol_path": "docs/soft-target-distillation-proving-ground.md",
+  "frozen_hash": "5202c5d9ded553f301ea5d4fa7fe9bc26c8117b4703b7a3e75aabfad5dc7f712"
+}
