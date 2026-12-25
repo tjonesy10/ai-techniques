@@ -1,0 +1,174 @@
+{
+  "train": 658,
+  "dev": 131,
+  "dev_overlap": 48,
+  "test": 285,
+  "test_exact_overlap_excluded": 0,
+  "dev_stats": {
+    "body_word|all": {
+      "cases": 131,
+      "correct": 107,
+      "accepted": 88,
+      "correct_accepted": 81,
+      "wrong_accepted": 7,
+      "heuristic_correct": 0,
+      "majority_correct": 0
+    },
+    "full_word|all": {
+      "cases": 131,
+      "correct": 104,
+      "accepted": 90,
+      "correct_accepted": 88,
+      "wrong_accepted": 2,
+      "heuristic_correct": 0,
+      "majority_correct": 0
+    },
+    "full_word_char|all": {
+      "cases": 131,
+      "correct": 105,
+      "accepted": 108,
+      "correct_accepted": 99,
+      "wrong_accepted": 9,
+      "heuristic_correct": 0,
+      "majority_correct": 0
+    }
+  },
+  "test_stats": {
+    "body_word|all": {
+      "cases": 285,
+      "correct": 102,
+      "accepted": 108,
+      "correct_accepted": 41,
+      "wrong_accepted": 67,
+      "heuristic_correct": 116,
+      "majority_correct": 41
+    },
+    "body_word|Subtraction": {
+      "cases": 148,
+      "correct": 53,
+      "accepted": 71,
+      "correct_accepted": 29,
+      "wrong_accepted": 42,
+      "heuristic_correct": 41,
+      "majority_correct": 0
+    },
+    "body_word|Addition": {
+      "cases": 41,
+      "correct": 18,
+      "accepted": 13,
+      "correct_accepted": 7,
+      "wrong_accepted": 6,
+      "heuristic_correct": 23,
+      "majority_correct": 41
+    },
+    "body_word|Multiplication": {
+      "cases": 17,
+      "correct": 14,
+      "accepted": 4,
+      "correct_accepted": 3,
+      "wrong_accepted": 1,
+      "heuristic_correct": 14,
+      "majority_correct": 0
+    },
+    "body_word|Common-Division": {
+      "cases": 79,
+      "correct": 17,
+      "accepted": 20,
+      "correct_accepted": 2,
+      "wrong_accepted": 18,
+      "heuristic_correct": 38,
+      "majority_correct": 0
+    },
+    "full_word|all": {
+      "cases": 285,
+      "correct": 98,
+      "accepted": 90,
+      "correct_accepted": 38,
+      "wrong_accepted": 52,
+      "heuristic_correct": 116,
+      "majority_correct": 41
+    },
+    "full_word|Subtraction": {
+      "cases": 148,
+      "correct": 55,
+      "accepted": 55,
+      "correct_accepted": 28,
+      "wrong_accepted": 27,
+      "heuristic_correct": 41,
+      "majority_correct": 0
+    },
+    "full_word|Addition": {
+      "cases": 41,
+      "correct": 15,
+      "accepted": 10,
+      "correct_accepted": 4,
+      "wrong_accepted": 6,
+      "heuristic_correct": 23,
+      "majority_correct": 41
+    },
+    "full_word|Multiplication": {
+      "cases": 17,
+      "correct": 9,
+      "accepted": 2,
+      "correct_accepted": 1,
+      "wrong_accepted": 1,
+      "heuristic_correct": 14,
+      "majority_correct": 0
+    },
+    "full_word|Common-Division": {
+      "cases": 79,
+      "correct": 19,
+      "accepted": 23,
+      "correct_accepted": 5,
+      "wrong_accepted": 18,
+      "heuristic_correct": 38,
+      "majority_correct": 0
+    },
+    "full_word_char|all": {
+      "cases": 285,
+      "correct": 109,
+      "accepted": 184,
+      "correct_accepted": 76,
+      "wrong_accepted": 108,
+      "heuristic_correct": 116,
+      "majority_correct": 41
+    },
+    "full_word_char|Subtraction": {
+      "cases": 148,
+      "correct": 64,
+      "accepted": 99,
+      "correct_accepted": 46,
+      "wrong_accepted": 53,
+      "heuristic_correct": 41,
+      "majority_correct": 0
+    },
+    "full_word_char|Addition": {
+      "cases": 41,
+      "correct": 14,
+      "accepted": 29,
+      "correct_accepted": 10,
+      "wrong_accepted": 19,
+      "heuristic_correct": 23,
+      "majority_correct": 41
+    },
+    "full_word_char|Multiplication": {
+      "cases": 17,
+      "correct": 11,
+      "accepted": 8,
+      "correct_accepted": 5,
+      "wrong_accepted": 3,
+      "heuristic_correct": 14,
+      "majority_correct": 0
+    },
+    "full_word_char|Common-Division": {
+      "cases": 79,
+      "correct": 20,
+      "accepted": 48,
+      "correct_accepted": 15,
+      "wrong_accepted": 33,
+      "heuristic_correct": 38,
+      "majority_correct": 0
+    }
+  },
+  "corruptions_rejected": 5
+}
