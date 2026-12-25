@@ -89,6 +89,10 @@ class TestCorpus(unittest.TestCase):
         self.path("limitations").unlink()
         self.assert_error("limitations.jsonl")
 
+    def test_uncontrolled_technique_layer(self):
+        self.mutate("techniques", lambda rows: rows[0].update(layer="model architecture"))
+        self.assert_error("controlled vocabulary")
+
 
 if __name__ == "__main__":
     unittest.main()

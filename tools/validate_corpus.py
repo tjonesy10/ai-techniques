@@ -12,7 +12,7 @@ from pathlib import Path
 REQUIRED = {
     "questions": "id area question metrics priority",
     "papers": "id arxiv_id version title url retrieved_on retrieval_method review_depth question_ids",
-    "techniques": "id paper_id question_ids name layer input output source status",
+    "techniques": "id paper_id question_ids name layer input output source status kind implementation_readiness when_to_use cost_latency local_evidence limits",
     "results": "id paper_id technique_id benchmark finding metrics evidence_kind source verification power",
     "limitations": "id paper_id result_id limitation kind source",
     "artifacts": "id paper_id type url version availability license code_revision",
@@ -36,6 +36,28 @@ REFS = {
     "runs": {"experiment_id": ("experiments", False)},
 }
 POWER = ("average_wall_w", "peak_wall_w", "idle_wall_w", "joules_per_accepted_task")
+TECHNIQUE_LAYERS = frozenset({
+    "measurement",
+    "neural-backbone",
+    "runtime",
+    "orchestration",
+    "routing",
+    "memory",
+    "learning",
+    "search",
+    "verification",
+    "evaluation",
+    "reasoning",
+    "planning",
+    "inference",
+    "coordination",
+    "architecture-search",
+    "retrieval",
+    "compression",
+    "prompting",
+})
+TECHNIQUE_KINDS = frozenset({"technique", "benchmark"})
+TECHNIQUE_STATUSES = frozenset({"candidate", "locally_tested"})
 
 
 @dataclass(frozen=True)
@@ -142,6 +164,40 @@ def validate(root: Path):
             source = d.get("source")
             if not isinstance(source, dict) or not all(text(source.get(k)) for k in ("url", "locator")):
                 error(rec, "source requires URL and locator")
+
+        if rec.kind == "techniques":
+            if d.get("layer") not in TECHNIQUE_LAYERS:
+                error(rec, f"layer must be one of the controlled vocabulary, got {d.get('layer')!r}")
+            if d.get("kind") not in TECHNIQUE_KINDS:
+                error(rec, f"kind must be technique or benchmark, got {d.get('kind')!r}")
+            if d.get("status") not in TECHNIQUE_STATUSES:
+                error(rec, f"status must be candidate or locally_tested, got {d.get('status')!r}")
+            if not text(d.get("implementation_readiness")):
+                error(rec, "implementation_readiness must be a nonempty string")
+            for key in ("when_to_use", "cost_latency", "limits"):
+                if not text(d.get(key)):
+                    error(rec, f"{key} must be a nonempty string")
+            evidence = d.get("local_evidence")
+            if not isinstance(evidence, list):
+                error(rec, "local_evidence must be an array")
+            else:
+                seen = set()
+                for ref in evidence:
+                    if not text(ref):
+                        error(rec, "local_evidence must contain nonempty string IDs")
+                        continue
+                    if ref in seen:
+                        error(rec, f"local_evidence repeats {ref!r}")
+                    seen.add(ref)
+                    linked = target(ref)
+                    if linked is None:
+                        error(rec, f"local_evidence references missing id {ref!r}")
+                    elif linked.kind not in {"experiments", "runs"}:
+                        error(rec, f"local_evidence references {linked.kind}, expected experiments or runs: {ref!r}")
+            if d.get("status") == "locally_tested" and not evidence:
+                error(rec, "locally_tested technique needs local_evidence")
+            if d.get("status") == "candidate" and evidence:
+                error(rec, "candidate technique must not claim local_evidence")
 
         if rec.kind == "papers":
             arxiv = d.get("arxiv_id")

@@ -1,6 +1,9 @@
 import tempfile
 import unittest
 from pathlib import Path
+from tests.optional_deps import require
+
+require("numpy", "scipy", "sklearn")
 from src.durable_learning import initialize, read, apply, restore
 from src.reversible_nb import ReversibleNB
 

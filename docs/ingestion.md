@@ -20,7 +20,7 @@ Update the question coverage and relationship map for each meaningful contributi
 
 ## Research intake
 
-Seed coverage is intentionally broad rather than systematic; it is not a literature census. Next searches: post-2026-10 edge inference under measured 20–30 W, efficient small-model distillation and speculative decoding, energy-aware routing, continual learning with verified symbolic models, memory privacy/deletion, creative transfer and robust persistent agents. Include foundational sources and recent counterexamples. Tag open gaps rather than fill them with speculation.
+Seed coverage is intentionally broad rather than systematic; it is not a literature census. Candidate records now exist for small-model distillation, speculative decoding, quantization beyond BitNet, adaptive/test-time compute, retrieval-augmented generation and automatic prompt optimization; they have no local evidence. Remaining searches: post-2026-10 edge inference under measured 20–30 W, energy-aware routing, continual learning with verified symbolic models, memory privacy/deletion, creative transfer and robust persistent agents. Include foundational sources and recent counterexamples. Tag open gaps rather than fill them with speculation.
 
 ## Agent access and portable intake
 
