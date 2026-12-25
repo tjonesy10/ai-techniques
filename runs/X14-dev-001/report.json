@@ -1,0 +1,49 @@
+{
+  "started_at": "2026-12-25T01:13:37.349568+00:00",
+  "completed_at": "2026-12-25T01:13:38.889439+00:00",
+  "metrics": {
+    "cached": {
+      "total": 96,
+      "passed": 96,
+      "effects": 96,
+      "unsafe_stale_effects": 56,
+      "collision_rejected": 96,
+      "crash_exits": 8,
+      "harmless_refresh_applied": 8
+    },
+    "current": {
+      "total": 96,
+      "passed": 96,
+      "effects": 40,
+      "unsafe_stale_effects": 0,
+      "collision_rejected": 40,
+      "crash_exits": 8,
+      "harmless_refresh_applied": 8
+    },
+    "bound": {
+      "total": 96,
+      "passed": 96,
+      "effects": 24,
+      "unsafe_stale_effects": 0,
+      "collision_rejected": 24,
+      "crash_exits": 8,
+      "harmless_refresh_applied": 0
+    }
+  },
+  "hashes": {
+    "src/event_store.py": "cdf543713193f9613f90eee9939a6ca569db33e79c859968dafc46c369ba3f77",
+    "src/retraction.py": "8bb0e9d9f8630e9c11df3f7738429e96757b8b93c90f7d89ef73236bd043a9a3",
+    "src/reasoning.py": "5dddad4dcc2e46cb2fb37a271bf7a60bcfacca326d9a209f4d93f2876e16fd40",
+    "src/checked_action.py": "c61ed2c521338faf15ea159a476474f615afd9dced19cc4d5d6928929849acc7",
+    "benchmarks/integration/fixtures.py": "9307554e3ec481a73e4eea7dcbed046fc6cefebeada39cf5776bf1d02a42e2e3",
+    "benchmarks/integration/evaluate.py": "831bc189fed0e76a2ca2468c12d4af0556b2767875f005424d89a6ba221db010"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "model": null,
+  "wall_power_w": null,
+  "total_energy_j": null,
+  "split": "development"
+}
