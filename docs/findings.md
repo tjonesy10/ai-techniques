@@ -9,18 +9,18 @@ This is a structural summary of recorded experiments, not an independent scienti
 | Ledger | Count |
 |---|---:|
 | `questions` | 14 |
-| `papers` | 72 |
-| `techniques` | 72 |
-| `results` | 72 |
-| `limitations` | 72 |
+| `papers` | 73 |
+| `techniques` | 73 |
+| `results` | 73 |
+| `limitations` | 73 |
 | `artifacts` | 64 |
-| `architectures` | 61 |
+| `architectures` | 62 |
 | `relationships` | 27 |
-| `experiments` | 88 |
-| `discoveries` | 18 |
-| `runs` | 80 |
+| `experiments` | 89 |
+| `discoveries` | 19 |
+| `runs` | 81 |
 
-Experiments: 88 (9 planned, 55 development completed, 24 held-out completed). Runs: 80 (79 completed, 1 aborted).
+Experiments: 89 (9 planned, 55 development completed, 25 held-out completed). Runs: 81 (80 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -133,3 +133,4 @@ A negative result is retained; it is not a missing experiment.
 | X91 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Unconstrained, fixed penalty, global dual, context dual and supplied mask; exact deterministic/randomized oracle. | Mean versus context-constrained decision learning and explicit action contracts | Mixed/negative overall gate. At 32768 concentrated: global dual 0/8 joint-feasible (4/8 mean-feasible), context dual 7/8 joint-feasible at 87.78% mean reward, fixed penalty 7/8 at 84.91%. Uniform: neither dual has any j… | 8.791s candidate, 10.048s independent audit, 9.240s refit wall; cumulative child peak 14692 KiB. 2,621,440 chosen rewards and defects, matched budget; supplied contract developmen… | [run](../runs/X91-dev-001/README.md) · [protocol](constrained-learning-proving-ground.md) |
 | X92 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Mean and mean minus 5 times negative-return probability; privileged exact oracle. | Distributional policy selection versus mean and negative-return penalty | Registered joint gate failed: at 16384 episodes, mild histogram mean 5.00 (65.04% of mean learner), lower-tail 5.00 vs -1.02 mean and -1.08 penalty; severe histogram mean 5.15 (61.55% of mean learner), lower-tail 4.82 v… | 0.315s candidate, 1.267s independent audit, 0.265s repeat; cumulative child peak 11928 KiB. 262144 shared episodes, each 2 actions; no energy measurement. Report selection overhea… | [run](../runs/X92-dev-001/README.md) · [protocol](distributional-return-proving-ground.md) |
 | X93 | Q02 Architecture; Q06 Continual learning; Q13 Computational and operational eff… | Hard-label and smoothed 32-hidden-unit students, linear softmax, nearest centroid, 128x128 teacher. | Soft-target distillation versus direct small classifiers on externally sourced letter recognition | Registered gate failed. Clean mean accuracy teacher 96.07%, hard 87.45%, smoothed 86.54%, distilled 85.52%; distilled loses 1.93pp to hard and 1.02pp to smoothing, retains 89.02% of teacher (95% required). Masked teache… | 19.934s candidate, 0.919s independent audit, 21.786s refit; cumulative peak child RSS 71752 KiB. Fit teacher ~2.64s plus cached targets ~0.028s and distilled ~0.764s vs direct ~0.… | [run](../runs/X93-heldout-001/README.md) · [protocol](soft-target-distillation-proving-ground.md) |
+| X94 | Q02 Architecture; Q06 Continual learning; Q13 Computational and operational eff… | Global ridge, global logistic regression, local-only ridge and local nearest centroid; bias-only residual and residual ridge adapters. | Few-shot scoped personalization on official unseen-subject UCI HAR split | Registered gate failed. At five labeled windows per activity, residual adaptation achieved 92.34%/97.24% mean subject accuracy (first/last), versus frozen ridge 94.14%/97.51%, frozen logistic 93.28%/97.12%, and bias-onl… | 3.314s candidate, 19.039s independent audit including six corruption controls, 3.725s repeat; cumulative child peak RSS 535040 KiB. Median five-shot update ~53.4 microseconds resi… | [run](../runs/X94-heldout-001/README.md) · [protocol](subject-adaptation-proving-ground.md) |
