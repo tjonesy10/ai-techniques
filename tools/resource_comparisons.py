@@ -23,8 +23,8 @@ def build(runs):
     # Comparisons intentionally pin specific historical runs, not whichever
     # rerun happens to be appended last. Inventory may include later runs.
     pinned = {
-        f"X{i:02d}": f"RUN-X{i:02d}-{'heldout' if i in (39,40,46,47) else 'dev'}-001"
-        for i in (8,19,20,24,39,40,43,44,45,46,47)
+        f"X{i:02d}": f"RUN-X{i:02d}-{'heldout' if i in (39,40,46,47,50) else 'dev'}-001"
+        for i in (8,19,20,24,39,40,43,44,45,46,47,48,49,50)
     }
     indexed={r["id"]:r for r in runs if r["status"]=="completed"}
     by={k:indexed[v] for k,v in pinned.items() if v in indexed}
@@ -70,6 +70,20 @@ def build(runs):
         x=m("X47")["arms"];a=x["duplicate"];b=x["union"]
         for axis,unit,key in (("prompt tokens","tokens","tokens"),("model call elapsed","seconds","seconds")):
             emit("X47","HiddenBench model decision","repeated common evidence","unique union",a["correct"],b["correct"],a["calls"],axis,unit,a[key],b[key],"Exact choice accuracy; paired task/order coverage","One tiny checkpoint, no multi-agent discussion or full system cost")
+    if "X48" in by:
+        x=m("X48")["stats"];a=x["confidence1|all"];b=x["parallel4|all"]
+        for axis,unit,key in (("forward+scoring elapsed","seconds","seconds"),("model forwards","forwards","forwards")):
+            emit("X48","Masked diffusion commitment","confidence-one","parallel-four",a["correct_tokens"],b["correct_tokens"],48,axis,unit,a[key],b[key],"Exact reconstructed tokens, one exact sentence per arm","Authored ambiguous target reconstruction; elapsed excludes model load")
+    if "X49" in by:
+        x=m("X49")["groups"]["all"]
+        for axis,unit,ka,kb in (("candidate checks","checks","brute_checks","hybrid_checks"),("model+scan elapsed","seconds","brute_seconds","hybrid_seconds")):
+            emit("X49","Exact constraint witness","lexical exact","MDLM ranked then exact fallback",x["brute_found"],x["hybrid_found"],x["cases"],axis,unit,x[ka],x[kb],"Legal witnesses; both exhaust all infeasible cases","Small explicit constraints; setup and separate cardinality certificates excluded")
+    if "X50" in by:
+        x=m("X50")["stats"]
+        for model in ("qwen","mdlm"):
+            a=x[f"{model}|body|all"];b=x[f"{model}|full|all"]
+            for axis,unit,key in (("input tokens","tokens","tokens"),("decision elapsed","seconds","seconds")):
+                emit("X50",f"{model} question sensitivity","body-only forced choice","full question",a["correct"],b["correct"],a["calls"],axis,unit,a[key],b[key],"Exact expression execution; source question vs omitted","24 label-balanced public tasks and two orders; setup excluded")
     return out
 def inventory(runs):
     # Report presence of explicit numeric resource candidates, not inferred units

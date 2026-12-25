@@ -80,7 +80,7 @@ Pick the most valuable available item that is not claimed by another contributor
 
 Work can proceed while hardware or access is blocked: corpus checks, protocols, fixtures, exact baselines and reviewed implementation plans are useful. Record the precise missing prerequisite instead of inventing a measurement or escalating everything to the maintainer.
 
-The [resource comparison audit](resource-comparison-audit.md) now generates 30 pinned historical axis comparisons with accepted-count denominators and explicit unknown full cost. Its field inventory surfaces measurement gaps without asserting dollars or watts.
+The [resource comparison audit](resource-comparison-audit.md) now generates 38 pinned historical axis comparisons with accepted-count denominators and explicit unknown full cost. Its field inventory surfaces measurement gaps without asserting dollars or watts.
 
 ## Open decisions
 
