@@ -1,0 +1,54 @@
+{
+  "parameters": 169627218,
+  "strict_state_load": true,
+  "rotary_reference_max_abs_error": 2.384185791015625e-07,
+  "value_identity": true,
+  "cases": [
+    {
+      "input_tokens": 7,
+      "mask_positions": [
+        1,
+        3,
+        5
+      ],
+      "shape": [
+        1,
+        7,
+        50258
+      ],
+      "elapsed_seconds": 0.06438332799984892,
+      "sigma_invariance_max": 0.0,
+      "finite": true
+    },
+    {
+      "input_tokens": 10,
+      "mask_positions": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "shape": [
+        1,
+        10,
+        50258
+      ],
+      "elapsed_seconds": 0.09665784499998153,
+      "sigma_invariance_max": 0.0,
+      "finite": true
+    }
+  ],
+  "load_seconds": 1.854957325999976,
+  "peak_rss_kib": 1665060,
+  "device": "CPU",
+  "threads": 4,
+  "precision": "FP32",
+  "torch": "2.8.0+cpu",
+  "transformers": "5.22.0",
+  "safetensors": "0.8.0",
+  "tokenizers": "0.23.3",
+  "patched_source_sha256": "889a758e546b2ed96f777f6a218e5790d8b9b965256520fdcd2e0374221e72fa",
+  "wall_power_w": null,
+  "total_energy_j": null
+}
