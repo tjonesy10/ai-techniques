@@ -1,0 +1,36 @@
+# Looped transformers and recurrent-depth reasoning
+
+Maintainer requested this research topic on 2026-12-24 CT. It falls under Q01 (energy), Q02 (architecture), Q04 (critical thinking), Q06 (continual learning), Q07 (persistent work), Q08 (world models), Q11 (robustness) and Q12 (self-improvement). Prioritize in architecture discovery and X05; power measurement remains deferred.
+
+## Research questions
+
+- Can shared transformer blocks, repeatedly applied to latent states, improve reasoning at fixed parameter count? Does that advantage survive matched FLOPs, tokens, training data, inference time and memory?
+- Can a small model learn to allocate differing numbers of loops to easy and difficult inputs, stop on independently verified success, and abstain when the maximum budget is reached?
+- What is actually reused: weights, token representations, attention KV, or intermediate answers? Which resources remain proportional to loop count? What happens to convergence, accuracy and calibration outside the training loop range?
+- Compare plain weight sharing, loop-index conditioning, structured residuals, partial sharing, and selective/token-wise refinement. Include fixed-depth untied and tied controls, recurrent/state-space alternatives, and ordinary external test-time search.
+- Can latent recurrence work in combination with exact external memory, symbolic planners and independent certificates? Distinguish recurrent hidden state from durable or truthful memory. Looping does not by itself establish continual learning.
+- What hardware kernels/checkpoints and cache representations allow local practical inference? No measured watts until the maintainer reopens X01.
+
+## Initial alphaXiv discovery queue
+
+These are titles/IDs returned by discovery, not reviewed findings or claims of superiority. Screen methods, limitations and original code before adopting a mechanism. Record the rest of the twenty candidates in D-20261225-03.
+
+| First-pass priority | Paper | Review focus |
+|---|---|---|
+| 1 | [How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference](https://arxiv.org/abs/2610.40325) | Architecture and loop specialization |
+| 1 | [ARLoop: Fully-Open Pre-trained Looped Transformers with Attention Residuals](https://arxiv.org/abs/2611.05234) | Verify checkpoint, license, runtime, and matched baseline |
+| 1 | [SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers](https://arxiv.org/abs/2609.01343) | Compute-matched comparisons |
+| 1 | [Depth Is Not Enough: Compositional Generalization in Looped Transformers](https://arxiv.org/abs/2612.12889) | Negative evidence; transfer to novel compositions |
+| 2 | [SwiftLoop: Selective Refinement for Adaptive Implicit Reasoning in Looped Transformers](https://arxiv.org/abs/2611.31481) | Adaptive inference and stop policies |
+| 2 | [Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://arxiv.org/abs/2611.39694) | Memory/cache scaling |
+| 2 | [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](https://arxiv.org/abs/2609.29812) | Implementation efficiency |
+| 2 | [Looped Transformers: Architecture, Training, and Inference](https://arxiv.org/abs/2611.35712) | Landscape and primary references |
+
+## Candidate experiments (not yet registered or executed)
+
+1. Inventory open checkpoints and inference code; authenticate revision, license, local resource requirement and configurable loop depth. Prefer model/runtime already supported or a small fully open checkpoint within available CPU/RAM. No paid training or heavy model download without a useful bounded objective.
+2. Freeze resource budget, evaluate a single checkpoint at 1/2/4/8 loops or its documented supported depths, and a matched-size fixed-depth model where comparable. Record exact solver-graded reasoning, novel composition and planning tasks, pass-level confidence and errors, peak resident memory and wall time, generated tokens, attention/cache dimensions. Do not confuse fewer parameters with less work.
+3. Calibrate stop/continue/abstain rules on validation data, freeze thresholds, then test disjoint cases with a fixed maximum loop count, fixed-depth same-checkpoint baseline, and cheap deterministic tool baseline. Include cases where more loops degrade correctness; independent verifier must reject invalid conclusions and certificates.
+4. Only if this demonstrates utility, test integration with the project's exact memory, symbolic reasoning and durable action components. A neural candidate still cannot authorize an effect; reserve final acceptance for source-bound verification and current review.
+
+Falsification: looped architecture fails the efficiency hypothesis if better scores require more effective compute than the credible fixed-depth alternative, or if extra loops drive confidence without raising independently accepted quality. Keep negative results. No broad capability or 20 W claim from these tests.
