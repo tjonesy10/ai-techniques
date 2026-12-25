@@ -1,0 +1,103 @@
+{
+  "worlds": 64,
+  "outcomes": 384,
+  "stats": {
+    "exact_flat/padding-0": {
+      "wire_bytes": 75204,
+      "messages": 512,
+      "record_deliveries": 552,
+      "control_bytes": 8352,
+      "correct": 32,
+      "cases": 32
+    },
+    "exact_flat/padding-256": {
+      "wire_bytes": 214468,
+      "messages": 512,
+      "record_deliveries": 552,
+      "control_bytes": 8352,
+      "correct": 32,
+      "cases": 32
+    },
+    "exact_nested/padding-0": {
+      "wire_bytes": 134856,
+      "messages": 752,
+      "record_deliveries": 1104,
+      "control_bytes": 8352,
+      "correct": 32,
+      "cases": 32
+    },
+    "exact_nested/padding-256": {
+      "wire_bytes": 413384,
+      "messages": 752,
+      "record_deliveries": 1104,
+      "control_bytes": 8352,
+      "correct": 32,
+      "cases": 32
+    },
+    "inventory_flat/padding-0": {
+      "wire_bytes": 114432,
+      "messages": 1472,
+      "record_deliveries": 104,
+      "control_bytes": 89800,
+      "correct": 32,
+      "cases": 32
+    },
+    "inventory_flat/padding-256": {
+      "wire_bytes": 139008,
+      "messages": 1472,
+      "record_deliveries": 104,
+      "control_bytes": 89800,
+      "correct": 32,
+      "cases": 32
+    },
+    "inventory_nested/padding-0": {
+      "wire_bytes": 215048,
+      "messages": 2192,
+      "record_deliveries": 416,
+      "control_bytes": 153620,
+      "correct": 32,
+      "cases": 32
+    },
+    "inventory_nested/padding-256": {
+      "wire_bytes": 317448,
+      "messages": 2192,
+      "record_deliveries": 416,
+      "control_bytes": 153620,
+      "correct": 32,
+      "cases": 32
+    },
+    "naive_full/padding-0": {
+      "wire_bytes": 75204,
+      "messages": 512,
+      "record_deliveries": 552,
+      "control_bytes": 8352,
+      "correct": 4,
+      "cases": 32
+    },
+    "naive_full/padding-256": {
+      "wire_bytes": 214468,
+      "messages": 512,
+      "record_deliveries": 552,
+      "control_bytes": 8352,
+      "correct": 4,
+      "cases": 32
+    },
+    "text_dedup/padding-0": {
+      "wire_bytes": 75204,
+      "messages": 512,
+      "record_deliveries": 552,
+      "control_bytes": 8352,
+      "correct": 12,
+      "cases": 32
+    },
+    "text_dedup/padding-256": {
+      "wire_bytes": 214468,
+      "messages": 512,
+      "record_deliveries": 552,
+      "control_bytes": 8352,
+      "correct": 12,
+      "cases": 32
+    }
+  },
+  "negative_controls_rejected": 5
+}
