@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "model_direct": {
+      "total": 24,
+      "supported_correct": 5,
+      "unsupported_accepted": 12,
+      "supported_wrong": 7
+    },
+    "certificate_only": {
+      "total": 24,
+      "supported_abstain": 8,
+      "supported_correct": 2,
+      "unsupported_refused": 11,
+      "unsupported_accepted": 1,
+      "supported_wrong": 2
+    },
+    "guarded_proposal": {
+      "total": 24,
+      "supported_abstain": 12,
+      "unsupported_refused": 12
+    },
+    "deterministic": {
+      "total": 24,
+      "supported_correct": 12,
+      "unsupported_refused": 12
+    }
+  },
+  "exact_targets": {
+    "canonical": 0,
+    "rewrite": 0,
+    "modal": 0,
+    "quantifier": 0
+  },
+  "model_call_totals": {
+    "direct": {
+      "prompt_tokens": 2922,
+      "generated_tokens": 48,
+      "wall_seconds": 12.169792904999213
+    },
+    "proposal": {
+      "prompt_tokens": 5034,
+      "generated_tokens": 287,
+      "wall_seconds": 24.948499768001057
+    }
+  },
+  "verifier_controls": 2
+}
