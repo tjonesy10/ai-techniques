@@ -1,0 +1,82 @@
+{
+  "cases": 16,
+  "oracle_assignments": 160000,
+  "groups": {
+    "unique": {
+      "cases": 4,
+      "solvable": 4,
+      "unique": 4,
+      "raw_valid": 0,
+      "raw_invalid": 4,
+      "brute_found": 4,
+      "hybrid_found": 4,
+      "brute_checks": 20806,
+      "hybrid_checks": 20862,
+      "brute_seconds": 0.017342824000024848,
+      "hybrid_seconds": 0.379123945000174,
+      "model_seconds": 0.3605413140003293,
+      "certificate_seconds": 0.03233590899981209
+    },
+    "all": {
+      "cases": 16,
+      "solvable": 12,
+      "unique": 4,
+      "raw_valid": 0,
+      "raw_invalid": 16,
+      "brute_found": 12,
+      "hybrid_found": 12,
+      "brute_checks": 78193,
+      "hybrid_checks": 77210,
+      "brute_seconds": 0.06346887900053844,
+      "hybrid_seconds": 1.3247637969993775,
+      "model_seconds": 1.2564635469998393,
+      "certificate_seconds": 0.12756555199985087
+    },
+    "sparse": {
+      "cases": 4,
+      "solvable": 4,
+      "unique": 0,
+      "raw_valid": 0,
+      "raw_invalid": 4,
+      "brute_found": 4,
+      "hybrid_found": 4,
+      "brute_checks": 15457,
+      "hybrid_checks": 15497,
+      "brute_seconds": 0.012242833000073006,
+      "hybrid_seconds": 0.33667638099950636,
+      "model_seconds": 0.32332091899979787,
+      "certificate_seconds": 0.031280475999665214
+    },
+    "dense": {
+      "cases": 4,
+      "solvable": 4,
+      "unique": 0,
+      "raw_valid": 0,
+      "raw_invalid": 4,
+      "brute_found": 4,
+      "hybrid_found": 4,
+      "brute_checks": 1930,
+      "hybrid_checks": 851,
+      "brute_seconds": 0.0015490020000470395,
+      "hybrid_seconds": 0.2769107019994408,
+      "model_seconds": 0.2761152250000123,
+      "certificate_seconds": 0.031907994999528455
+    },
+    "none": {
+      "cases": 4,
+      "solvable": 0,
+      "unique": 0,
+      "raw_valid": 0,
+      "raw_invalid": 4,
+      "brute_found": 0,
+      "hybrid_found": 0,
+      "brute_checks": 40000,
+      "hybrid_checks": 40000,
+      "brute_seconds": 0.03233422000039354,
+      "hybrid_seconds": 0.3320527690002564,
+      "model_seconds": 0.29648608899969986,
+      "certificate_seconds": 0.03204117200084511
+    }
+  },
+  "corruptions_rejected": 5
+}
