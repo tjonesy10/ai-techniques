@@ -73,6 +73,32 @@ Scope: X79 same pinned Qwen and eight WikiText-2 test chunks; PPL vs model file 
 | Q8_0 | [X79](../runs/) / RUN-X79-heldout-001 | 16.604 perplexity | 675710816 bytes | measured | yes | — |
 | Q4_K_M | [X79](../runs/) / RUN-X79-heldout-001 | 16.9996 perplexity | 491400032 bytes | measured | yes | — |
 
+## register-stream-latency
+
+![register-stream-latency frontier](frontier/register-stream-latency.svg)
+
+Scope: X97 384 length256 sequences across three paired seeds, median seed median 128-row warm batch from supplied stream; excludes training and deployment; gate failed.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| exact | [X97](../runs/) / RUN-X97-dev-001 | 1.0 exact_final_vector_accuracy | 0.0009313299999575975 seconds | measured | yes | — |
+| window16 | [X97](../runs/) / RUN-X97-dev-001 | 0.5989583333333334 exact_final_vector_accuracy | 5.507300011231564e-05 seconds | measured | yes | — |
+| rnn8 | [X97](../runs/) / RUN-X97-dev-001 | 0.036458333333333336 exact_final_vector_accuracy | 0.002170442999840816 seconds | measured | no | FP-X97-register-stream-latency-exact, FP-X97-register-stream-latency-window16 |
+| rnn32 | [X97](../runs/) / RUN-X97-dev-001 | 0.75 exact_final_vector_accuracy | 0.005183929999930115 seconds | measured | no | FP-X97-register-stream-latency-exact |
+
+## register-stream-payload
+
+![register-stream-payload frontier](frontier/register-stream-payload.svg)
+
+Scope: X97 length256 final exact-vector accuracy vs per-sequence array bytes of persistent parameters plus state; window16 event byte storage, excludes pointer/runtime/input arrays; gate failed.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| exact | [X97](../runs/) / RUN-X97-dev-001 | 1.0 exact_final_vector_accuracy | 8 bytes | estimated | yes | — |
+| window16 | [X97](../runs/) / RUN-X97-dev-001 | 0.5989583333333334 exact_final_vector_accuracy | 16 bytes | estimated | no | FP-X97-register-stream-payload-exact |
+| rnn8 | [X97](../runs/) / RUN-X97-dev-001 | 0.036458333333333336 exact_final_vector_accuracy | 2240 bytes | estimated | no | FP-X97-register-stream-payload-exact, FP-X97-register-stream-payload-window16 |
+| rnn32 | [X97](../runs/) / RUN-X97-dev-001 | 0.75 exact_final_vector_accuracy | 14912 bytes | estimated | no | FP-X97-register-stream-payload-exact |
+
 ## sms-specialist-latency
 
 ![sms-specialist-latency frontier](frontier/sms-specialist-latency.svg)

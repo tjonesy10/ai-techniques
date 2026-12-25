@@ -19,11 +19,12 @@
   </nav>
 </header>
 <main>
-<p class='muted'>Grade — — ungraded planned work</p>
+<p class='muted'>Grade C — C development with independent verification</p>
 <div class='card'><h2>Hypothesis</h2><p>A small continuously carried learned recurrent state can preserve exact register values over streams longer than its training sequences.</p>
 <p><strong>Baseline.</strong> Exact full overwrite memory; exact last-16 replay; width 8 vs 32 tanh RNN and state-reset diagnostic.</p>
 <p><strong>Acceptance.</strong> Either width &gt;=99% exact final state for every seed and length and &gt;=10pp above last-16 average at length256.</p></div>
 <div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X97-dev-001</code></p><p>Gate failed. Width32 improved over last-16 replay at length256 (288/384 vs 230/384, +15.10pp), but exact full-state accuracy fell from 334/384 (86.98%) at training length16 to 288/384 (75.00%) at length256; width8 scored 14/384 (3.65%) at length256. Explicit overwrite achieved 384/384 at every length using eight bytes and no training. Width32 at length256 cost 14,656 weight bytes plus 256 hidden bytes vs eight state bytes and 5.184ms vs .931ms for 128 streams, median of seed medians. At length16 halfway reset dropped width32 to 144/384; at length256 reset had identical outcomes, consistent with frequent overwrite, not proof of long retention. Prefer exact registers for defined state, reserving learned latents for genuinely ambiguous inputs.</p><p class='muted'>Report: runs/X97-dev-001/README.md</p><p class='muted'>Protocol: docs/recurrent-register-memory-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
 </main>
 <footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
 </body>
