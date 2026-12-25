@@ -9,18 +9,18 @@ This is a structural summary of recorded experiments, not an independent scienti
 | Ledger | Count |
 |---|---:|
 | `questions` | 14 |
-| `papers` | 69 |
-| `techniques` | 69 |
-| `results` | 69 |
-| `limitations` | 69 |
+| `papers` | 70 |
+| `techniques` | 70 |
+| `results` | 70 |
+| `limitations` | 70 |
 | `artifacts` | 64 |
-| `architectures` | 58 |
+| `architectures` | 59 |
 | `relationships` | 27 |
-| `experiments` | 85 |
-| `discoveries` | 15 |
-| `runs` | 77 |
+| `experiments` | 86 |
+| `discoveries` | 16 |
+| `runs` | 78 |
 
-Experiments: 85 (9 planned, 53 development completed, 23 held-out completed). Runs: 77 (76 completed, 1 aborted).
+Experiments: 86 (9 planned, 54 development completed, 23 held-out completed). Runs: 78 (77 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -130,3 +130,4 @@ A negative result is retained; it is not a missing experiment.
 | X88 | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Sparse Q with zero initialization, Q with potential initialization, naive progress-only bonus, BFS/DP reference | Potential-based versus naive reward shaping and exact Q initialization | At 1024 transitions open/wall base 14.84/13.02% vs shaped/init 100/52.43%; by 16384 base 100/100 vs shaped/init 100/84.90%; naive declines to 1.56/6.25%. Fixed potential equivalence reproduced; simplest equivalent init… | Candidate 1.725s wall, audit 1.395s, 19,712 KiB cumulative child RSS, per-arm process seconds recorded. No power, fees or external calls in workload. | [run](../runs/X88-dev-001/README.md) · [protocol](reward-shaping-proving-ground.md) |
 | X89 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Individual-global, group-global, group-local, broadcast-global, broadcast-local, central-global; exact policy-class oracle. | Multi-team contextual-bandit credit and communication boundaries | Local at 512 group-local 100%, group-global 96.875%, central 53.125%; cross at 2048 broadcast-local 100%, group-global 50%, group-local 24.22%. At 8192 cross group global hits 50% class ceiling while group-local 26.56%;… | 3.068s candidate, 5.039s audit wall, cumulative child RSS 14308 KiB, per-arm CPU; logical table entries 16/32/64/256, payload 0/8/10/8 bits each, no measured network/energy. | [run](../runs/X89-dev-001/README.md) · [protocol](multi-team-bandit-proving-ground.md) |
 | X90 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Primitive Q-learning, fixed and interruptible options, exact finite horizon primitive oracle. | Temporal options under matched primitive-step budgets and changing destinations | Negative result. Both registered return gates failed. Stable at 4096 fixed -17.10 versus primitive -14.40; changing interrupted -17.17 versus fixed -16.18. At 32768 all arms complete all tasks, options reduce high-level… | Candidate 2.019 s, independent replay 0.114 s, repeat 2.070 s wall, cumulative peak child RSS 11248 KiB. 1,572,864 primitive training transitions; supplied macros cost unmeasured… | [run](../runs/X90-dev-001/README.md) · [protocol](temporal-options-proving-ground.md) |
+| X91 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Unconstrained, fixed penalty, global dual, context dual and supplied mask; exact deterministic/randomized oracle. | Mean versus context-constrained decision learning and explicit action contracts | Mixed/negative overall gate. At 32768 concentrated: global dual 0/8 joint-feasible (4/8 mean-feasible), context dual 7/8 joint-feasible at 87.78% mean reward, fixed penalty 7/8 at 84.91%. Uniform: neither dual has any j… | 8.791s candidate, 10.048s independent audit, 9.240s refit wall; cumulative child peak 14692 KiB. 2,621,440 chosen rewards and defects, matched budget; supplied contract developmen… | [run](../runs/X91-dev-001/README.md) · [protocol](constrained-learning-proving-ground.md) |
