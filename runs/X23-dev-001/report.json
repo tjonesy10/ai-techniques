@@ -1,0 +1,302 @@
+{
+  "started_at": "2026-12-25T02:12:03.239577+00:00",
+  "completed_at": "2026-12-25T02:12:03.495097+00:00",
+  "elapsed_seconds": 0.2555207139999993,
+  "metrics": {
+    "cases": 112,
+    "oracle_subsets_checked": 96896,
+    "reachable": 96,
+    "nominal_overstates_depth": 48,
+    "nominal_overstates_size": 32,
+    "first_proof_nonminimal": 0,
+    "zero_mandatory_nontrivial": 32,
+    "families": {
+      "chain": {
+        "n": 16,
+        "profiles": [
+          {
+            "nominal": 4,
+            "depth": 4,
+            "size": 4,
+            "mandatory_rule_count": 4,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 1
+          },
+          {
+            "nominal": 5,
+            "depth": 5,
+            "size": 5,
+            "mandatory_rule_count": 5,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 1
+          },
+          {
+            "nominal": 6,
+            "depth": 6,
+            "size": 6,
+            "mandatory_rule_count": 6,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 1
+          },
+          {
+            "nominal": 7,
+            "depth": 7,
+            "size": 7,
+            "mandatory_rule_count": 7,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 1
+          }
+        ],
+        "first_proof_nonminimal": 0
+      },
+      "fork_join": {
+        "n": 16,
+        "profiles": [
+          {
+            "nominal": 4,
+            "depth": 3,
+            "size": 4,
+            "mandatory_rule_count": 4,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 1
+          },
+          {
+            "nominal": 5,
+            "depth": 4,
+            "size": 5,
+            "mandatory_rule_count": 5,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 1
+          },
+          {
+            "nominal": 6,
+            "depth": 5,
+            "size": 6,
+            "mandatory_rule_count": 6,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 1
+          },
+          {
+            "nominal": 7,
+            "depth": 6,
+            "size": 7,
+            "mandatory_rule_count": 7,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 1
+          }
+        ],
+        "first_proof_nonminimal": 0
+      },
+      "given": {
+        "n": 16,
+        "profiles": [
+          {
+            "nominal": 4,
+            "depth": 0,
+            "size": 0,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 0,
+            "minimal_rule_sets": 1
+          },
+          {
+            "nominal": 5,
+            "depth": 0,
+            "size": 0,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 0,
+            "minimal_rule_sets": 1
+          },
+          {
+            "nominal": 6,
+            "depth": 0,
+            "size": 0,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 0,
+            "minimal_rule_sets": 1
+          },
+          {
+            "nominal": 7,
+            "depth": 0,
+            "size": 0,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 0,
+            "minimal_rule_sets": 1
+          }
+        ],
+        "first_proof_nonminimal": 0
+      },
+      "irrelevant_cycle": {
+        "n": 16,
+        "profiles": [
+          {
+            "nominal": 4,
+            "depth": 4,
+            "size": 4,
+            "mandatory_rule_count": 4,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 1
+          },
+          {
+            "nominal": 5,
+            "depth": 5,
+            "size": 5,
+            "mandatory_rule_count": 5,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 1
+          },
+          {
+            "nominal": 6,
+            "depth": 6,
+            "size": 6,
+            "mandatory_rule_count": 6,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 1
+          },
+          {
+            "nominal": 7,
+            "depth": 7,
+            "size": 7,
+            "mandatory_rule_count": 7,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 1
+          }
+        ],
+        "first_proof_nonminimal": 0
+      },
+      "parallel": {
+        "n": 16,
+        "profiles": [
+          {
+            "nominal": 4,
+            "depth": 4,
+            "size": 4,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 2
+          },
+          {
+            "nominal": 5,
+            "depth": 5,
+            "size": 5,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 2
+          },
+          {
+            "nominal": 6,
+            "depth": 6,
+            "size": 6,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 2
+          },
+          {
+            "nominal": 7,
+            "depth": 7,
+            "size": 7,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 2
+          }
+        ],
+        "first_proof_nonminimal": 0
+      },
+      "shortcut": {
+        "n": 16,
+        "profiles": [
+          {
+            "nominal": 4,
+            "depth": 1,
+            "size": 1,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 2
+          },
+          {
+            "nominal": 5,
+            "depth": 1,
+            "size": 1,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 2
+          },
+          {
+            "nominal": 6,
+            "depth": 1,
+            "size": 1,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 2
+          },
+          {
+            "nominal": 7,
+            "depth": 1,
+            "size": 1,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 1,
+            "minimal_rule_sets": 2
+          }
+        ],
+        "first_proof_nonminimal": 0
+      },
+      "unreachable": {
+        "n": 16,
+        "profiles": [
+          {
+            "nominal": 4,
+            "depth": null,
+            "size": null,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 0,
+            "minimal_rule_sets": 0
+          },
+          {
+            "nominal": 5,
+            "depth": null,
+            "size": null,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 0,
+            "minimal_rule_sets": 0
+          },
+          {
+            "nominal": 6,
+            "depth": null,
+            "size": null,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 0,
+            "minimal_rule_sets": 0
+          },
+          {
+            "nominal": 7,
+            "depth": null,
+            "size": null,
+            "mandatory_rule_count": 0,
+            "mandatory_fact_count": 0,
+            "minimal_rule_sets": 0
+          }
+        ],
+        "first_proof_nonminimal": 0
+      }
+    }
+  },
+  "controls": {
+    "tampered_depth": true,
+    "tampered_mandatory": true,
+    "unknown_as_zero": true,
+    "removed_required_fact": true
+  },
+  "wall_power_w": null,
+  "hashes": {
+    "src/proof_depth.py": "39bf4a4c555ab31ce7b2afdb5daa6dedd410d8826be34c8b3fab85e247a34b08",
+    "src/reasoning.py": "5dddad4dcc2e46cb2fb37a271bf7a60bcfacca326d9a209f4d93f2876e16fd40",
+    "benchmarks/proof_depth/fixtures.py": "8ed39b727bfe0feb8dd8be8ef8bb0e8fd9b822c2003e7826c9df2558310761b7",
+    "benchmarks/proof_depth/evaluate.py": "cb7696f96265c87ba882c31a453de1c8682d0d2332aa0e5f2510685c8c211ffa"
+  },
+  "case_files": [
+    "cases-00.jsonl",
+    "cases-01.jsonl",
+    "cases-02.jsonl",
+    "cases-03.jsonl",
+    "cases-04.jsonl"
+  ]
+}
