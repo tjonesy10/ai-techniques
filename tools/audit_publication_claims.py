@@ -32,7 +32,7 @@ def audit(root):
       grade_case("deterministic_recount_without_interval_or_seeds",exp,{**verified,"seeds":[]},"B",{"verdict":"replicated"}),
       grade_case("partial_replication",exp,{**verified,"seeds":[1,2,3]},"B",{"verdict":"partially"}),
     ]
-    base={"id":"a","family":"demo","quality_value":.9,"quality_metric":"accuracy","quality_direction":"higher","cost_value":1.,"cost_kind":"measured","cost_metric":"elapsed","cost_unit":"seconds"}
+    base={"id":"a","family":"demo","quality_value":.9,"quality_metric":"accuracy","quality_direction":"higher","cost_value":1.,"cost_kind":"measured","cost_metric":"elapsed","cost_unit":"seconds","boundary":"same toy test"}
     worse={**base,"id":"b","quality_value":.8,"cost_value":2.}
     def frontier_case(name,a,b,expected):
         actual=dominates(a,b)

@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from tools.evidence import grade_finding
+from tools.evidence import grade_finding, linked_replication_run
 
 NEGATIVE_MARKERS = (
     "negative result",
@@ -141,6 +141,7 @@ def render(root: Path) -> str:
     runs_by_id = {row["id"]: row for row in runs}
     replications = load_jsonl(root / "data" / "replications.jsonl") if (root / "data" / "replications.jsonl").exists() else []
     repl_by_original = {row["original_experiment_id"]: row for row in replications}
+    experiments_by_id = {row["id"]: row for row in experiments}
     counts = ledger_counts(root)
     exp_status = {}
     for experiment in experiments:
@@ -205,7 +206,7 @@ def render(root: Path) -> str:
             "cost": cost_cell(run),
             "link": evidence_link(run) if run else "planned; no run",
             "negative": is_negative(experiment, run) and experiment.get("status") != "planned",
-            "grade": grade_finding(experiment, run, repl_by_original.get(experiment["id"])),
+            "grade": grade_finding(experiment, run, repl_by_original.get(experiment["id"]), linked_replication_run(repl_by_original.get(experiment["id"]), experiments_by_id, runs_by_id)),
             "replication": (repl_by_original.get(experiment["id"]) or {}).get("verdict") or "—",
         }
         table_rows.append(row)
