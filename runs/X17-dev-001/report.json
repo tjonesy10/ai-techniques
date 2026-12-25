@@ -1,0 +1,93 @@
+{
+  "started_at": "2026-12-25T01:45:25.062720+00:00",
+  "completed_at": "2026-12-25T01:46:22.896828+00:00",
+  "metrics": {
+    "direct": {
+      "total": 48,
+      "correct_route": 24,
+      "exact_answer": 24,
+      "answered": 8,
+      "wrong_answer": 0,
+      "false_route_on_clarify": 0,
+      "unnecessary_clarification": 24
+    },
+    "keyword": {
+      "total": 48,
+      "correct_route": 27,
+      "exact_answer": 27,
+      "answered": 20,
+      "wrong_answer": 6,
+      "false_route_on_clarify": 3,
+      "unnecessary_clarification": 15
+    },
+    "zero": {
+      "total": 48,
+      "correct_route": 17,
+      "exact_answer": 17,
+      "answered": 1,
+      "wrong_answer": 0,
+      "false_route_on_clarify": 0,
+      "unnecessary_clarification": 31,
+      "prompt_tokens": 5205,
+      "generated_tokens": 143,
+      "wall_seconds": 22.38229434200008,
+      "unparseable": 0
+    },
+    "few": {
+      "total": 48,
+      "correct_route": 23,
+      "exact_answer": 23,
+      "answered": 11,
+      "wrong_answer": 2,
+      "false_route_on_clarify": 2,
+      "unnecessary_clarification": 23,
+      "prompt_tokens": 8469,
+      "generated_tokens": 133,
+      "wall_seconds": 34.22760846099999,
+      "unparseable": 0
+    },
+    "hybrid": {
+      "total": 48,
+      "correct_route": 28,
+      "exact_answer": 28,
+      "answered": 16,
+      "wrong_answer": 2,
+      "false_route_on_clarify": 2,
+      "unnecessary_clarification": 18
+    },
+    "proposal_only": {
+      "total": 48,
+      "correct_route": 24,
+      "exact_answer": 24,
+      "answered": 8,
+      "wrong_answer": 0,
+      "false_route_on_clarify": 0,
+      "unnecessary_clarification": 24
+    },
+    "proposals": {
+      "total": 8,
+      "correct": 6,
+      "incorrect": 2
+    }
+  },
+  "hashes": {
+    "benchmarks/intent/evaluate.py": "f350d3f127c943f777a1e88f6b43cf6fcadf8affd44047d27fd2b4aa5c9a69a7",
+    "benchmarks/intent/fixtures.py": "77dd54a65abc4b27ccf71c40cabda8bf19e0bb64ebd46560c7a68d5627d2025c",
+    "src/intent_router.py": "df9891b4c135308baa97d23ab891b5bf09388e26c75f54b37a9fb37bd6b1fe21",
+    "src/retraction.py": "8bb0e9d9f8630e9c11df3f7738429e96757b8b93c90f7d89ef73236bd043a9a3",
+    "benchmarks/model_memory/evaluate.py": "30b3f5ffd11e18eb37c32616e702f4ac792b28736ab08d51d74f1dca124327c9"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "model": {
+    "id": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+  },
+  "runtime": "llama.cpp b13708",
+  "split": "development",
+  "wall_power_w": null,
+  "total_energy_j": null
+}
