@@ -1,0 +1,58 @@
+{
+  "started_at": "2026-12-25T01:32:43.601134+00:00",
+  "completed_at": "2026-12-25T01:34:55.835846+00:00",
+  "metrics": {
+    "raw": {
+      "n": 32,
+      "exact": 7,
+      "status_value": 10,
+      "evidence": 11,
+      "wall_seconds": 41.51856922000002,
+      "prompt_tokens": 9904,
+      "generated_tokens": 64
+    },
+    "structured": {
+      "n": 32,
+      "exact": 7,
+      "status_value": 9,
+      "evidence": 10,
+      "wall_seconds": 44.40603262299976,
+      "prompt_tokens": 10598,
+      "generated_tokens": 64
+    },
+    "coarse": {
+      "n": 32,
+      "exact": 8,
+      "status_value": 10,
+      "evidence": 11,
+      "wall_seconds": 44.502956316000564,
+      "prompt_tokens": 10528,
+      "generated_tokens": 64
+    }
+  },
+  "deterministic_coarse_exact": 32,
+  "hashes": {
+    "benchmarks/model_memory/evaluate.py": "30b3f5ffd11e18eb37c32616e702f4ac792b28736ab08d51d74f1dca124327c9",
+    "benchmarks/retraction/fixtures.py": "2b90a7c5c11cf3f1c74eb46c7093251f11fc1bb12cf830944146a8fc76d9fe83",
+    "src/retraction.py": "8bb0e9d9f8630e9c11df3f7738429e96757b8b93c90f7d89ef73236bd043a9a3",
+    "src/memory.py": "c99c15c312f64f3940132de66979b410d72ccb13d332e9db2010bf9bca74fe16"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "model": {
+    "id": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+  },
+  "runtime": {
+    "version": "b13708",
+    "commit": "237d04487aef89b40e1b564bda5843308ac71b48",
+    "archive_sha256": "547db3d043ef0ceaebd7cd1712b47fdb7031659474bbc95c065efc0cba1a26b3"
+  },
+  "split": "development",
+  "wall_power_w": null,
+  "total_energy_j": null
+}
