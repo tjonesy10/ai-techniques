@@ -1,0 +1,79 @@
+{
+  "rows": 4599,
+  "decisions": 22995,
+  "source_labels": {
+    "supported": 2522,
+    "multi": 1905,
+    "inequality": 162,
+    "ungrounded": 10
+  },
+  "summary": {
+    "always": {
+      "known": 2522,
+      "accepted_known": 2522,
+      "exact": 1987,
+      "unknown": 2077,
+      "accepted_unknown": 2077,
+      "wrong_admitted": 2612,
+      "unsupported_admitted_by_reason": {
+        "multi": 1905,
+        "inequality": 162,
+        "ungrounded": 10
+      }
+    },
+    "rule": {
+      "known": 2522,
+      "accepted_known": 2336,
+      "exact": 1879,
+      "unknown": 2077,
+      "wrong_admitted": 565,
+      "accepted_unknown": 108,
+      "unsupported_admitted_by_reason": {
+        "inequality": 65,
+        "multi": 33,
+        "ungrounded": 10
+      }
+    },
+    "text": {
+      "known": 2522,
+      "accepted_known": 1790,
+      "exact": 1388,
+      "unknown": 2077,
+      "wrong_admitted": 696,
+      "accepted_unknown": 294,
+      "unsupported_admitted_by_reason": {
+        "multi": 258,
+        "inequality": 27,
+        "ungrounded": 9
+      }
+    },
+    "hybrid": {
+      "known": 2522,
+      "accepted_known": 2401,
+      "exact": 1905,
+      "unknown": 2077,
+      "wrong_admitted": 689,
+      "accepted_unknown": 193,
+      "unsupported_admitted_by_reason": {
+        "inequality": 128,
+        "multi": 56,
+        "ungrounded": 9
+      }
+    },
+    "margin": {
+      "known": 2522,
+      "accepted_known": 1717,
+      "exact": 1547,
+      "unknown": 2077,
+      "accepted_unknown": 347,
+      "wrong_admitted": 517,
+      "unsupported_admitted_by_reason": {
+        "multi": 277,
+        "inequality": 68,
+        "ungrounded": 2
+      }
+    }
+  },
+  "rejected_controls": 8,
+  "audit_seconds": 8.531676854999887
+}
