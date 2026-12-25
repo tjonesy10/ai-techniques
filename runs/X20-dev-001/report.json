@@ -1,0 +1,97 @@
+{
+  "started_at": "2026-12-25T01:57:32.572622+00:00",
+  "completed_at": "2026-12-25T01:57:40.435563+00:00",
+  "dataset_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "stages": [
+    {
+      "stage": "corrupted_initial",
+      "active_rows": 15000,
+      "applied_total": 0,
+      "max_score_error": 4.547473508864641e-13,
+      "prediction_disagreements": 0,
+      "correct": 3836,
+      "stale_correct": 3836,
+      "candidate_checkpoint_bytes": 583828,
+      "raw_active_gzip_bytes": 188342,
+      "candidate_seconds": 0.44415409100008674,
+      "replay_fit_seconds": 0.24768242599998302,
+      "prediction_sha256": "d2dd0219c6c96fa5b68a89943d995c2956b7337a7b4fe84052e24181b5076704"
+    },
+    {
+      "stage": "restored_labels",
+      "active_rows": 15000,
+      "applied_total": 150,
+      "max_score_error": 5.115907697472721e-13,
+      "prediction_disagreements": 0,
+      "correct": 3831,
+      "stale_correct": 3836,
+      "candidate_checkpoint_bytes": 582683,
+      "raw_active_gzip_bytes": 187176,
+      "candidate_seconds": 0.18912217299998701,
+      "replay_fit_seconds": 0.2601941049999823,
+      "prediction_sha256": "c30ce5f2443dc712767e504a44ee63dfd16b9fd8a8a4437a4bd2897e4c88858f"
+    },
+    {
+      "stage": "withdrawn",
+      "active_rows": 14845,
+      "applied_total": 305,
+      "max_score_error": 5.115907697472721e-13,
+      "prediction_disagreements": 0,
+      "correct": 3832,
+      "stale_correct": 3836,
+      "candidate_checkpoint_bytes": 583074,
+      "raw_active_gzip_bytes": 185535,
+      "candidate_seconds": 0.1491817840000067,
+      "replay_fit_seconds": 0.21162481900000785,
+      "prediction_sha256": "7c8eb0473e8089c5a41823a786bca8b28927dc1b5d43507e3aa8f3925ae08feb"
+    },
+    {
+      "stage": "artificial_revision",
+      "active_rows": 14845,
+      "applied_total": 436,
+      "max_score_error": 4.547473508864641e-13,
+      "prediction_disagreements": 0,
+      "correct": 3838,
+      "stale_correct": 3836,
+      "candidate_checkpoint_bytes": 587669,
+      "raw_active_gzip_bytes": 186473,
+      "candidate_seconds": 0.1296560819999968,
+      "replay_fit_seconds": 0.17319171799999822,
+      "prediction_sha256": "4331db844121a95c84c98e5c5d28f511238d5a21266858f461e1e54be143d7c6"
+    },
+    {
+      "stage": "after_controls",
+      "active_rows": 14845,
+      "applied_total": 436,
+      "max_score_error": 4.547473508864641e-13,
+      "prediction_disagreements": 0,
+      "correct": 3838,
+      "stale_correct": 3836,
+      "candidate_checkpoint_bytes": 587669,
+      "raw_active_gzip_bytes": 186473,
+      "candidate_seconds": 0.6934068220000427,
+      "replay_fit_seconds": 0.18536899699995502,
+      "prediction_sha256": "4331db844121a95c84c98e5c5d28f511238d5a21266858f461e1e54be143d7c6"
+    }
+  ],
+  "controls": {
+    "retries": 436,
+    "restore-0": "rejected",
+    "new-stale": "rejected",
+    "new-scope": "rejected",
+    "new-unknown": "rejected",
+    "new-retracted": "rejected"
+  },
+  "initial_vectorized_rows": 15000,
+  "total_applied_edits": 436,
+  "replay_rows": 74535,
+  "power_w": null,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "implementation_sha256": "881d3abb6a01024405b4c3dc1105185e1770bb9bce1f9b13c65aef820265563d",
+  "evaluator_sha256": "f4f76e910f6976de2f92453629653039ef949ebd5ac310e94bd1979e3b6d8704"
+}
