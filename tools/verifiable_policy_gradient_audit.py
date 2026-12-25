@@ -60,7 +60,8 @@ def keys(rows):
 def verify_row(actual,expected):assert actual[5:]==expected
 def gradient_check():
     # Candidate analytic gradients, independent central differences of weighted log likelihood.
-    import candidate
+    try:import verifiable_policy_gradient as candidate
+    except ModuleNotFoundError:import candidate
     rng=np.random.default_rng(6);x=rng.normal(size=(5,15))*.2;w,z=candidate.init(831);a=np.array([0,1,2,1,0]);adv=np.array([1.,-.3,.2,0.,.8])
     h,p=candidate.forward(x,w,z);dw,dz=candidate.grads(x,h,p,a,adv,w,z)
     def loss(w,z):

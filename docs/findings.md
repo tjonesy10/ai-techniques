@@ -9,18 +9,18 @@ This is a structural summary of recorded experiments, not an independent scienti
 | Ledger | Count |
 |---|---:|
 | `questions` | 14 |
-| `papers` | 65 |
-| `techniques` | 65 |
-| `results` | 65 |
-| `limitations` | 65 |
+| `papers` | 66 |
+| `techniques` | 66 |
+| `results` | 66 |
+| `limitations` | 66 |
 | `artifacts` | 64 |
 | `architectures` | 56 |
 | `relationships` | 27 |
-| `experiments` | 81 |
-| `discoveries` | 11 |
-| `runs` | 73 |
+| `experiments` | 82 |
+| `discoveries` | 12 |
+| `runs` | 74 |
 
-Experiments: 81 (9 planned, 49 development completed, 23 held-out completed). Runs: 73 (72 completed, 1 aborted).
+Experiments: 82 (9 planned, 50 development completed, 23 held-out completed). Runs: 74 (73 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -125,3 +125,4 @@ A negative result is retained; it is not a missing experiment.
 | X79 | Q02 Architecture; Q13 Computational and operational efficiency; Q14 Cost-effect… | Same pinned checkpoint in the highest locally runnable precision. | Post-training 4-bit or 8-bit quantization versus FP16 on a pinned small model | planned | — | planned; no run |
 | X80 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Frozen X55 margin-25 and margin-50 full counterfactual values; direct model, exact IPS, self-normalized IPS and deliberately false .5 prope… | Contextual-bandit off-policy evaluation with overlap and propensity faults | For margin-50 uniform, IPS RMSE .009147, DR .004976, SNIPS .005087, DM .002220. Opposed IPS .028274, DR .017357, SNIPS .017255; mean ESS 495 despite 9812 rows. Wrong constant propensity IPS mean .07050 vs oracle .64737;… | Candidate 1.846s, audit 3.100s, cumulative child peak 24,192 KiB. No new model inference or training beyond simple reward table. No actual streaming/remote cost or measured power. | [run](../runs/X80-dev-001/README.md) · [protocol](contextual-bandit-ope-proving-ground.md) |
 | X81 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q11… | Fixed smallest-margin and random quotas, uniform exploratory logging, full feedback learned bin scores, cheap/rich standalone and hindsight… | Quota-limited contextual bandit feedback for specialist routing on digits | Negative result: adaptive training reward improves ~13.38/13.75 per 450 clean/mask at same 225 rich calls, but frozen adaptive ties fixed margin and full-feedback routes in all 4 cells (408/436 clean; 374/407 mask). Cle… | 1.424s candidate test, 1.492s audit, 1.548s refit, peak cumulative child RSS 143,328 KiB. Cheap/rich scoring clean .000687/.04830s, mask .000292/.05870s (one batch; cold overhead… | [run](../runs/X81-heldout-001/README.md) · [protocol](contextual-bandit-learning-proving-ground.md) |
+| X82 | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Exact enumeration, fixed lex truncated scan, unique random candidates, supervised exact-teacher imitation, policy gradient with and without… | Multi-step verified arithmetic: policy gradient versus exact-teacher supervision | Under eight terminal candidates, supervised 52.93%/46.09% on U/M vs plain RL 19.73%/32.42%, critic RL 18.75%/34.38%, random 14.06%/10.94%, lex 17.97%/10.94%. Learned baseline inconsistent across mixes. Exact scan 100%,… | All 24 fits 2.124s wall; candidate 2.525s, audit 1.476s; 33,152 KiB peak cumulative child RSS. Posthoc 3-repeat illustrative timing exact scan median .00836/.00781s on U/M 128 tas… | [run](../runs/X82-dev-001/README.md) · [protocol](verifiable-policy-gradient-proving-ground.md) |

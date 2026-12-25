@@ -1,0 +1,264 @@
+{
+  "aggregates": {
+    "M": {
+      "1": {
+        "critic": {
+          "mean_forward_states": 4,
+          "mean_success": 0.10546875,
+          "mean_terminal_checks": 1,
+          "rows": 512,
+          "successes": 54
+        },
+        "lex": {
+          "mean_forward_states": 0,
+          "mean_success": 0,
+          "mean_terminal_checks": 1,
+          "rows": 128,
+          "successes": 0
+        },
+        "random": {
+          "mean_forward_states": 0,
+          "mean_success": 0.0078125,
+          "mean_terminal_checks": 1,
+          "rows": 128,
+          "successes": 1
+        },
+        "reinforce": {
+          "mean_forward_states": 4,
+          "mean_success": 0.099609375,
+          "mean_terminal_checks": 1,
+          "rows": 512,
+          "successes": 51
+        },
+        "supervised": {
+          "mean_forward_states": 4,
+          "mean_success": 0.1640625,
+          "mean_terminal_checks": 1,
+          "rows": 512,
+          "successes": 84
+        }
+      },
+      "4": {
+        "critic": {
+          "mean_forward_states": 12,
+          "mean_success": 0.203125,
+          "mean_terminal_checks": 3.591796875,
+          "rows": 512,
+          "successes": 104
+        },
+        "lex": {
+          "mean_forward_states": 0,
+          "mean_success": 0.0546875,
+          "mean_terminal_checks": 3.921875,
+          "rows": 128,
+          "successes": 7
+        },
+        "random": {
+          "mean_forward_states": 0,
+          "mean_success": 0.0546875,
+          "mean_terminal_checks": 3.9140625,
+          "rows": 128,
+          "successes": 7
+        },
+        "reinforce": {
+          "mean_forward_states": 12,
+          "mean_success": 0.1953125,
+          "mean_terminal_checks": 3.591796875,
+          "rows": 512,
+          "successes": 100
+        },
+        "supervised": {
+          "mean_forward_states": 12,
+          "mean_success": 0.283203125,
+          "mean_terminal_checks": 3.416015625,
+          "rows": 512,
+          "successes": 145
+        }
+      },
+      "8": {
+        "critic": {
+          "mean_forward_states": 20,
+          "mean_success": 0.34375,
+          "mean_terminal_checks": 6.564453125,
+          "rows": 512,
+          "successes": 176
+        },
+        "lex": {
+          "mean_forward_states": 0,
+          "mean_success": 0.109375,
+          "mean_terminal_checks": 7.625,
+          "rows": 128,
+          "successes": 14
+        },
+        "random": {
+          "mean_forward_states": 0,
+          "mean_success": 0.109375,
+          "mean_terminal_checks": 7.6171875,
+          "rows": 128,
+          "successes": 14
+        },
+        "reinforce": {
+          "mean_forward_states": 20,
+          "mean_success": 0.32421875,
+          "mean_terminal_checks": 6.609375,
+          "rows": 512,
+          "successes": 166
+        },
+        "supervised": {
+          "mean_forward_states": 20,
+          "mean_success": 0.4609375,
+          "mean_terminal_checks": 5.994140625,
+          "rows": 512,
+          "successes": 236
+        }
+      },
+      "81": {
+        "exact": {
+          "mean_forward_states": 0,
+          "mean_success": 1,
+          "mean_terminal_checks": 48.8359375,
+          "rows": 128,
+          "successes": 128
+        }
+      }
+    },
+    "U": {
+      "1": {
+        "critic": {
+          "mean_forward_states": 4,
+          "mean_success": 0.029296875,
+          "mean_terminal_checks": 1,
+          "rows": 512,
+          "successes": 15
+        },
+        "lex": {
+          "mean_forward_states": 0,
+          "mean_success": 0.0078125,
+          "mean_terminal_checks": 1,
+          "rows": 128,
+          "successes": 1
+        },
+        "random": {
+          "mean_forward_states": 0,
+          "mean_success": 0.0078125,
+          "mean_terminal_checks": 1,
+          "rows": 128,
+          "successes": 1
+        },
+        "reinforce": {
+          "mean_forward_states": 4,
+          "mean_success": 0.03125,
+          "mean_terminal_checks": 1,
+          "rows": 512,
+          "successes": 16
+        },
+        "supervised": {
+          "mean_forward_states": 4,
+          "mean_success": 0.064453125,
+          "mean_terminal_checks": 1,
+          "rows": 512,
+          "successes": 33
+        }
+      },
+      "4": {
+        "critic": {
+          "mean_forward_states": 12,
+          "mean_success": 0.109375,
+          "mean_terminal_checks": 3.828125,
+          "rows": 512,
+          "successes": 56
+        },
+        "lex": {
+          "mean_forward_states": 0,
+          "mean_success": 0.078125,
+          "mean_terminal_checks": 3.8828125,
+          "rows": 128,
+          "successes": 10
+        },
+        "random": {
+          "mean_forward_states": 0,
+          "mean_success": 0.0546875,
+          "mean_terminal_checks": 3.9296875,
+          "rows": 128,
+          "successes": 7
+        },
+        "reinforce": {
+          "mean_forward_states": 12,
+          "mean_success": 0.10546875,
+          "mean_terminal_checks": 3.82421875,
+          "rows": 512,
+          "successes": 54
+        },
+        "supervised": {
+          "mean_forward_states": 12,
+          "mean_success": 0.306640625,
+          "mean_terminal_checks": 3.44921875,
+          "rows": 512,
+          "successes": 157
+        }
+      },
+      "8": {
+        "critic": {
+          "mean_forward_states": 20,
+          "mean_success": 0.1875,
+          "mean_terminal_checks": 7.27734375,
+          "rows": 512,
+          "successes": 96
+        },
+        "lex": {
+          "mean_forward_states": 0,
+          "mean_success": 0.1796875,
+          "mean_terminal_checks": 7.390625,
+          "rows": 128,
+          "successes": 23
+        },
+        "random": {
+          "mean_forward_states": 0,
+          "mean_success": 0.140625,
+          "mean_terminal_checks": 7.546875,
+          "rows": 128,
+          "successes": 18
+        },
+        "reinforce": {
+          "mean_forward_states": 20,
+          "mean_success": 0.197265625,
+          "mean_terminal_checks": 7.27734375,
+          "rows": 512,
+          "successes": 101
+        },
+        "supervised": {
+          "mean_forward_states": 20,
+          "mean_success": 0.529296875,
+          "mean_terminal_checks": 5.97265625,
+          "rows": 512,
+          "successes": 271
+        }
+      },
+      "81": {
+        "exact": {
+          "mean_forward_states": 0,
+          "mean_success": 1,
+          "mean_terminal_checks": 31.5234375,
+          "rows": 128,
+          "successes": 128
+        }
+      }
+    }
+  },
+  "controls": [
+    "witness",
+    "check_count",
+    "path_digest",
+    "forward_states",
+    "train_hash",
+    "teacher_count",
+    "missing_condition"
+  ],
+  "gradient_max_abs_error": 6.9084430016908005e-12,
+  "rows": 11008,
+  "teacher_checks": {
+    "M": 25656,
+    "U": 17678
+  },
+  "test_tasks": 256
+}
