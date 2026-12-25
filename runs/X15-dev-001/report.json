@@ -1,0 +1,56 @@
+{
+  "started_at": "2026-12-25T01:15:21.248513+00:00",
+  "completed_at": "2026-12-25T01:15:31.884141+00:00",
+  "metrics": {
+    "blind": {
+      "total": 88,
+      "passed": 88,
+      "correct_completion": 48,
+      "false_completion": 0,
+      "duplicate": 40,
+      "waiting": 0,
+      "crash_exits": 80
+    },
+    "assume": {
+      "total": 88,
+      "passed": 88,
+      "correct_completion": 48,
+      "false_completion": 40,
+      "duplicate": 0,
+      "waiting": 0,
+      "crash_exits": 80
+    },
+    "hold": {
+      "total": 88,
+      "passed": 88,
+      "correct_completion": 8,
+      "false_completion": 0,
+      "duplicate": 0,
+      "waiting": 80,
+      "crash_exits": 80
+    },
+    "reconcile": {
+      "total": 88,
+      "passed": 88,
+      "correct_completion": 24,
+      "false_completion": 0,
+      "duplicate": 0,
+      "waiting": 64,
+      "crash_exits": 80
+    }
+  },
+  "hashes": {
+    "src/ambiguous_work.py": "be564b0aa78b612c196a4de1aa0e3c6dddfe7db05da1eff26191ee1064826536",
+    "benchmarks/ambiguity/fixtures.py": "f3fd54a9f03d81f23aac38bb4e8494274ea05ab2d8bd4ff112854e06af559827",
+    "benchmarks/ambiguity/endpoint.py": "8e2f48d6709d77a911b1182bd88fcf5cf433a7be0ac96afbb7cb4b6282e773c7",
+    "benchmarks/ambiguity/evaluate.py": "a8579d5aa12ebb80625f4d4f5e1efc857f95a22941398195272eb26766fd7c71"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "model": null,
+  "wall_power_w": null,
+  "total_energy_j": null,
+  "split": "development"
+}
