@@ -1,0 +1,181 @@
+{
+  "counts": {
+    "blind_match": 11,
+    "unresolved": 2,
+    "blind_mismatch": 1
+  },
+  "all_verified_flags_true": true,
+  "distinct_prompt_hashes": 14,
+  "negative_controls": 6,
+  "receipts": [
+    {
+      "id": "of10k_004676",
+      "prompt_sha256": "fbab88cbec9f6e74c9668022245d01701da56360d1a0a271b692b8e4f03a0a78",
+      "solution_sha256": "dbe31a58313f5a98eb7fe26c46932b18cb3aefd675657b80b4330c94fdbbfdad",
+      "verified_flag": true,
+      "source_output_tokens": 2212,
+      "source_box": "9046",
+      "frozen_answer": "9046",
+      "disposition": "blind_match",
+      "post_reveal": null
+    },
+    {
+      "id": "of10k_004710",
+      "prompt_sha256": "e43cfc20c5e1062c8bc08d5a653a0907db55f0d443846ee972ca9b0a6e65b030",
+      "solution_sha256": "90808709eea94a17e180c2ce8eb68db5b55c681ad57cb2583020d3e56ef2f813",
+      "verified_flag": true,
+      "source_output_tokens": 579,
+      "source_box": "17",
+      "frozen_answer": "17",
+      "disposition": "blind_match",
+      "post_reveal": null
+    },
+    {
+      "id": "of10k_004803",
+      "prompt_sha256": "dac4944903b68c9561f224002216a305966bc79646647a6d2d44cbf5a6d6202a",
+      "solution_sha256": "af2c6d1391f255949e0bf21a207a4da8cd3a2c5fe2cfa58be0af3d3fdf504f93",
+      "verified_flag": true,
+      "source_output_tokens": 2943,
+      "source_box": "60^\\circ",
+      "frozen_answer": null,
+      "disposition": "unresolved",
+      "post_reveal": null
+    },
+    {
+      "id": "of10k_004727",
+      "prompt_sha256": "9fdaa04c33cb9e0aabe8cf9ed3c9ab756c4ad86be34121cb30859612e412b99e",
+      "solution_sha256": "e4b3f2fbcd8919e934bc6a01be6a8aa995b7bcbbd0a1dae8a694e8b2e0a7d491",
+      "verified_flag": true,
+      "source_output_tokens": 3025,
+      "source_box": "29",
+      "frozen_answer": "29",
+      "disposition": "blind_match",
+      "post_reveal": null
+    },
+    {
+      "id": "of10k_001818",
+      "prompt_sha256": "b2221b28a02f2bfaddf775a5d84e13b547993e13701e30df6749c33cfc4e91a6",
+      "solution_sha256": "acc555460ac3b58d93fe97f1be2637d3f7ec04cd3a528204f3b13a13e2d17286",
+      "verified_flag": true,
+      "source_output_tokens": 2191,
+      "source_box": "2",
+      "frozen_answer": "1604",
+      "disposition": "blind_mismatch",
+      "post_reveal": {
+        "minimum": 2,
+        "integer_assignments": 127584,
+        "witness": {
+          "k": 2,
+          "a": 3,
+          "n": 4,
+          "g": 5,
+          "r": 6,
+          "o": 1,
+          "m": 8,
+          "e": 9
+        },
+        "source_label_matches_literal_product": true,
+        "note": "Frozen solution assumed concatenation. Dots in the prompt support multiplication. Post-reveal arithmetic verifies the source under literal multiplication; not a blind success or demonstrated label defect."
+      }
+    },
+    {
+      "id": "of10k_001729",
+      "prompt_sha256": "09d70e052b1c6280c142b1c3e5bdc575a574ad51ba66d811c8152266572bb633",
+      "solution_sha256": "8a8cfac5a03f92ce5dc860a13b29ff57207f9ad4d03bf3ea5f38905c4df1ebbe",
+      "verified_flag": true,
+      "source_output_tokens": 1253,
+      "source_box": "96\\text{ cm and }156\\text{ cm}",
+      "frozen_answer": null,
+      "disposition": "unresolved",
+      "post_reveal": null
+    },
+    {
+      "id": "of10k_006248",
+      "prompt_sha256": "b97af303708d7ebda13b491d40ee4d8fcaf22a0725b7e45f27559eac887d764c",
+      "solution_sha256": "c49daf413058d885c177ecf061a2da88abfd9027c3f9e55db7fb8ae19e65c676",
+      "verified_flag": true,
+      "source_output_tokens": 1270,
+      "source_box": "871",
+      "frozen_answer": "871",
+      "disposition": "blind_match",
+      "post_reveal": null
+    },
+    {
+      "id": "of10k_006236",
+      "prompt_sha256": "b13a706d27947f8042ae7c46755a44893dca7cfdea553d082e97094f37c04259",
+      "solution_sha256": "d4db08c8cd5700a0a17e6edba93d79a181d5686515d807ead28b71b29a115d49",
+      "verified_flag": true,
+      "source_output_tokens": 752,
+      "source_box": "\\text{Median}",
+      "frozen_answer": "median",
+      "disposition": "blind_match",
+      "post_reveal": null
+    },
+    {
+      "id": "of10k_009861",
+      "prompt_sha256": "d532ace9f928869b7da5966352233a7d3f34a483d983d77d6f57c74ff873d288",
+      "solution_sha256": "7dc4f87fde2bc47232110a2e1fe6f1dbf14ca3ac4baf36d6be414c00089049b8",
+      "verified_flag": true,
+      "source_output_tokens": 1094,
+      "source_box": "1126",
+      "frozen_answer": "1126",
+      "disposition": "blind_match",
+      "post_reveal": null
+    },
+    {
+      "id": "of10k_009814",
+      "prompt_sha256": "72dce087e5453adb2bf84f929416145b25e3916e41e067ac745238b953cb5025",
+      "solution_sha256": "691960af5922fb5ce77dbd7c025786d703873928ad10b6d8f2180ba1524e9437",
+      "verified_flag": true,
+      "source_output_tokens": 1258,
+      "source_box": "36",
+      "frozen_answer": "36",
+      "disposition": "blind_match",
+      "post_reveal": null
+    },
+    {
+      "id": "of10k_000058",
+      "prompt_sha256": "17434143d6df80c72774b07fb1e53492c48deb3c498c41cda2c15c1fe7db6d68",
+      "solution_sha256": "1868abad2e7579dd055ddcae412da4ef42181b7faa7a7ff061c34ec77afa8664",
+      "verified_flag": true,
+      "source_output_tokens": 1171,
+      "source_box": "\\text{No}",
+      "frozen_answer": "no",
+      "disposition": "blind_match",
+      "post_reveal": null
+    },
+    {
+      "id": "of10k_006080",
+      "prompt_sha256": "f6bc17fe45119ad94278a7db6084a6f48de0d42f12b7bf3be649c0756a602f3a",
+      "solution_sha256": "47ff890c8dd7975ea03e0f2f2fa75b587c5cc68a98b8c3e60cc0994efa199b1a",
+      "verified_flag": true,
+      "source_output_tokens": 647,
+      "source_box": "u\\equiv 0",
+      "frozen_answer": "0",
+      "disposition": "blind_match",
+      "post_reveal": null
+    },
+    {
+      "id": "of10k_003841",
+      "prompt_sha256": "1bace7d404627c6e03da7352e17edbe075c12c9e389aeec62e87e98382c8ab2a",
+      "solution_sha256": "7abe7b2751b8898de8c5026e111fda629082b4eab119207982607e67b3f2ed10",
+      "verified_flag": true,
+      "source_output_tokens": 908,
+      "source_box": "\\text{True}",
+      "frozen_answer": "true",
+      "disposition": "blind_match",
+      "post_reveal": null
+    },
+    {
+      "id": "of10k_003868",
+      "prompt_sha256": "409154b4b0dc575967130c0830b07f89839cf98e6543452dd6bfe2c6b7a32a26",
+      "solution_sha256": "e5b5f1cba0e5e99e70aebaa634757ddfdf158ef438f0a446ee48dac615b7e12f",
+      "verified_flag": true,
+      "source_output_tokens": 1031,
+      "source_box": "4",
+      "frozen_answer": "4",
+      "disposition": "blind_match",
+      "post_reveal": null
+    }
+  ]
+}
