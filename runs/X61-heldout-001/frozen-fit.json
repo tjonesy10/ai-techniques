@@ -1,0 +1,63 @@
+{
+  "fit_seconds": 0.8730935820000241,
+  "grid": [
+    {
+      "threshold": 0,
+      "accepted": 1500,
+      "correct": 1118
+    },
+    {
+      "threshold": 0.25,
+      "accepted": 1262,
+      "correct": 1050
+    },
+    {
+      "threshold": 0.5,
+      "accepted": 1168,
+      "correct": 1000
+    },
+    {
+      "threshold": 1,
+      "accepted": 938,
+      "correct": 840
+    },
+    {
+      "threshold": 1.5,
+      "accepted": 699,
+      "correct": 638
+    },
+    {
+      "threshold": 2,
+      "accepted": 410,
+      "correct": 387
+    },
+    {
+      "threshold": 3,
+      "accepted": 32,
+      "correct": 31
+    },
+    {
+      "threshold": 4,
+      "accepted": 1,
+      "correct": 1
+    }
+  ],
+  "gate": 1.5,
+  "train_count": 9000,
+  "dev_count": 1500,
+  "train": {
+    "scanned": 9624,
+    "eligible": 9000,
+    "tables": 2649
+  },
+  "dev": {
+    "scanned": 1615,
+    "eligible": 1500,
+    "tables": 447
+  },
+  "preparation_seconds": 3.7155605949999995,
+  "model_bytes": 861076,
+  "model_sha": "1ca10b8e8d24aa3abf13140a58f5255b697ca0a7d11fc25af4a9d397e4d77f62",
+  "train_sha": "f63bcb4475a01edc50c74f043adcb6e50e87bf07fcbeacd3f5d896e10fcae19b",
+  "dev_sha": "5570a066e243654b43f1d3725840cef69a9951a8c0ed6aedae8929df4a4110c4"
+}
