@@ -1,0 +1,17 @@
+# X02: separate memory, presentation and learning
+
+Three source-reviewed preprints materially change the comparison. These are research inputs, not our measured outcomes.
+
+- [Presentation, Not Mechanism](https://arxiv.org/abs/2607.16019v1), Table 2: same structured rendering without deprecation explains +0.159 of apparent benefit; adding fine typing yields +0.025 (CI crosses zero). Coarse invalidation yields +0.087 over render-only. Use retained coarse state before adding an elaborate symbolic ledger.
+- [Harness the Memory](https://arxiv.org/abs/2608.15008v1), Tables 1 and 7: on Qwen3-8B LoCoMo, graph memory vs flat improves judge score (0.648 vs 0.540) but reduces exact match (0.196 vs 0.273) and raises reported query latency (27.84 vs 0.77 s). Do not optimize solely for a judge or benchmark average; measure exact evidence and task-specific cost.
+- [EBM](https://arxiv.org/abs/2612.06712v1), Table 2: across five 40-task Database streams, full belief retention reached 73.0% accuracy vs 55.5% validated proposition list and 60.5% without persistent hypotheses. The frozen-checkpoint replay gain was not monotonic; label exposure alone did not clearly help. Preserve unresolved hypotheses as research state, never as established facts or permissions.
+
+## Build sequence
+
+1. Share an immutable canonical atom log: event ID, key, typed value, effective/observed time, authority, source, and correction target (where supplied). Maintain access/deletion separately from relevance. Exact source retention and retrieval are separate measures.
+2. On identical atoms compare A chronological key/time-filtered retrieval, B identical data in canonical structured format, C retained coarse live/dead status, D fine typed relation state. Compare B/C/D with the same layout, context budget and solver; distinguish semantic information from presentation. Test current state, prior state, conflict, facets, ambiguity, revocation and known invalid cases. Coarse may win on simple queries; fine structure must justify itself on relation-specific queries.
+3. Add shared latent domain tasks (small synthetic database with hidden schema, units, join semantics and drift). Record propositions as tentative, supported or contradicted, with evidence IDs. Compare fixed policy, verified-only proposition store and revisable belief state while keeping the solver, tools, budgets and evidence constant. Hypothesis proposing may direct a read-only probe, not authorize an effect.
+4. Freeze checkpoints before later tasks; run a fresh solver from each checkpoint with no raw experience history and no further updates. Separate forward transfer from memorization, rule validity from downstream utility, and adaptation from forgetting. Regression cases include superseded rules and conflicting/new conditions. Include stale hypothesis and tempting incorrect unit conversion as negative controls.
+5. Report paired exact outcomes, task-stratified evidence coverage, false acceptance, unnecessary retrieval, read/write tokens/calls and latency; no inferred watts. Use an independent fixture author or approved externally sourced benchmark for a later held-out result; self-authored cases remain development. Do not call X07's 16/16 perfect memory.
+
+Next executable contribution: create typed synthetic event histories and canonical renders for A–D, commit fixtures and protocol before execution, and establish the strongest deterministic coarse baseline. Then add same-model comparisons when a permitted model runtime is available. No model execution is claimed here.
