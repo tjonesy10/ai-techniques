@@ -1,0 +1,413 @@
+{
+  "started_at": "2026-12-25T01:59:51.717334+00:00",
+  "completed_at": "2026-12-25T02:00:49.554646+00:00",
+  "elapsed_seconds": 57.83730887699994,
+  "crash_cases": [
+    {
+      "fixture": 0,
+      "mode": "atomic",
+      "boundary": "before_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 247
+    },
+    {
+      "fixture": 0,
+      "mode": "atomic",
+      "boundary": "after_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 247
+    },
+    {
+      "fixture": 0,
+      "mode": "atomic",
+      "boundary": "after_commit",
+      "exit_code": 73,
+      "retry": "retry",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 247
+    },
+    {
+      "fixture": 0,
+      "mode": "split",
+      "boundary": "before_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 247
+    },
+    {
+      "fixture": 0,
+      "mode": "split",
+      "boundary": "after_write",
+      "exit_code": 73,
+      "retry": "rejected:inactive or stale revision",
+      "receipt": false,
+      "exact_model": true,
+      "snapshot_bytes": 236
+    },
+    {
+      "fixture": 0,
+      "mode": "split",
+      "boundary": "after_commit",
+      "exit_code": 73,
+      "retry": "retry",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 247
+    },
+    {
+      "fixture": 1,
+      "mode": "atomic",
+      "boundary": "before_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 247
+    },
+    {
+      "fixture": 1,
+      "mode": "atomic",
+      "boundary": "after_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 247
+    },
+    {
+      "fixture": 1,
+      "mode": "atomic",
+      "boundary": "after_commit",
+      "exit_code": 73,
+      "retry": "retry",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 247
+    },
+    {
+      "fixture": 1,
+      "mode": "split",
+      "boundary": "before_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 247
+    },
+    {
+      "fixture": 1,
+      "mode": "split",
+      "boundary": "after_write",
+      "exit_code": 73,
+      "retry": "rejected:inactive or stale revision",
+      "receipt": false,
+      "exact_model": true,
+      "snapshot_bytes": 236
+    },
+    {
+      "fixture": 1,
+      "mode": "split",
+      "boundary": "after_commit",
+      "exit_code": 73,
+      "retry": "retry",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 247
+    },
+    {
+      "fixture": 2,
+      "mode": "atomic",
+      "boundary": "before_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 2,
+      "mode": "atomic",
+      "boundary": "after_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 2,
+      "mode": "atomic",
+      "boundary": "after_commit",
+      "exit_code": 73,
+      "retry": "retry",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 2,
+      "mode": "split",
+      "boundary": "before_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 2,
+      "mode": "split",
+      "boundary": "after_write",
+      "exit_code": 73,
+      "retry": "rejected:inactive or stale revision",
+      "receipt": false,
+      "exact_model": true,
+      "snapshot_bytes": 235
+    },
+    {
+      "fixture": 2,
+      "mode": "split",
+      "boundary": "after_commit",
+      "exit_code": 73,
+      "retry": "retry",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 3,
+      "mode": "atomic",
+      "boundary": "before_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 3,
+      "mode": "atomic",
+      "boundary": "after_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 3,
+      "mode": "atomic",
+      "boundary": "after_commit",
+      "exit_code": 73,
+      "retry": "retry",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 3,
+      "mode": "split",
+      "boundary": "before_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 3,
+      "mode": "split",
+      "boundary": "after_write",
+      "exit_code": 73,
+      "retry": "rejected:inactive or stale revision",
+      "receipt": false,
+      "exact_model": true,
+      "snapshot_bytes": 234
+    },
+    {
+      "fixture": 3,
+      "mode": "split",
+      "boundary": "after_commit",
+      "exit_code": 73,
+      "retry": "retry",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 4,
+      "mode": "atomic",
+      "boundary": "before_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 4,
+      "mode": "atomic",
+      "boundary": "after_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 4,
+      "mode": "atomic",
+      "boundary": "after_commit",
+      "exit_code": 73,
+      "retry": "retry",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 4,
+      "mode": "split",
+      "boundary": "before_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 4,
+      "mode": "split",
+      "boundary": "after_write",
+      "exit_code": 73,
+      "retry": "rejected:inactive or stale revision",
+      "receipt": false,
+      "exact_model": true,
+      "snapshot_bytes": 234
+    },
+    {
+      "fixture": 4,
+      "mode": "split",
+      "boundary": "after_commit",
+      "exit_code": 73,
+      "retry": "retry",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 246
+    },
+    {
+      "fixture": 5,
+      "mode": "atomic",
+      "boundary": "before_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 248
+    },
+    {
+      "fixture": 5,
+      "mode": "atomic",
+      "boundary": "after_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 248
+    },
+    {
+      "fixture": 5,
+      "mode": "atomic",
+      "boundary": "after_commit",
+      "exit_code": 73,
+      "retry": "retry",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 248
+    },
+    {
+      "fixture": 5,
+      "mode": "split",
+      "boundary": "before_write",
+      "exit_code": 73,
+      "retry": "applied",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 248
+    },
+    {
+      "fixture": 5,
+      "mode": "split",
+      "boundary": "after_write",
+      "exit_code": 73,
+      "retry": "rejected:inactive or stale revision",
+      "receipt": false,
+      "exact_model": true,
+      "snapshot_bytes": 237
+    },
+    {
+      "fixture": 5,
+      "mode": "split",
+      "boundary": "after_commit",
+      "exit_code": 73,
+      "retry": "retry",
+      "receipt": true,
+      "exact_model": true,
+      "snapshot_bytes": 248
+    }
+  ],
+  "races": [
+    {
+      "fixture": 0,
+      "same_target": true,
+      "outcomes": [
+        "applied",
+        "rejected:inactive or stale revision"
+      ],
+      "exact_model": true
+    },
+    {
+      "fixture": 1,
+      "same_target": true,
+      "outcomes": [
+        "rejected:inactive or stale revision",
+        "applied"
+      ],
+      "exact_model": true
+    },
+    {
+      "fixture": 2,
+      "same_target": false,
+      "outcomes": [
+        "applied",
+        "applied"
+      ],
+      "exact_model": true
+    },
+    {
+      "fixture": 3,
+      "same_target": false,
+      "outcomes": [
+        "applied",
+        "applied"
+      ],
+      "exact_model": true
+    }
+  ],
+  "invalid_snapshots_rejected": [
+    "count",
+    "index",
+    "docs"
+  ],
+  "implementation_sha256": "5649419832ecc44cdfe104911a40d5d4aacd8040f02334a7d0e4af758cfc2391",
+  "evaluator_sha256": "bc48e52fc4d165f7a724da898ca669e96d56e3cd0c0d6fd8136d5d0a698ce8b0",
+  "wall_power_w": null
+}
