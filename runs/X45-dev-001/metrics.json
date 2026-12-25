@@ -1,0 +1,654 @@
+{
+  "cases": 192,
+  "outcomes": 960,
+  "packet_audits": 80,
+  "stats": {
+    "adaptive|audit|independent|0": {
+      "bytes": 105158,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 48316,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|audit|independent|48": {
+      "bytes": 119942,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 48316,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|audit|independent|128": {
+      "bytes": 245225,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 99056,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|audit|independent|384": {
+      "bytes": 322537,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 99056,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|audit|overlap|0": {
+      "bytes": 49090,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 6300,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|audit|overlap|48": {
+      "bytes": 59458,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 6300,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|audit|overlap|128": {
+      "bytes": 62825,
+      "messages": 202,
+      "payload_records": 30,
+      "control_bytes": 12002,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|audit|overlap|384": {
+      "bytes": 70505,
+      "messages": 202,
+      "payload_records": 30,
+      "control_bytes": 12002,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|decision|independent|0": {
+      "bytes": 63847,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 29220,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|decision|independent|48": {
+      "bytes": 63847,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 29220,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|decision|independent|128": {
+      "bytes": 63847,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 29220,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|decision|independent|384": {
+      "bytes": 63847,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 29220,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|decision|overlap|0": {
+      "bytes": 31267,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 4068,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|decision|overlap|48": {
+      "bytes": 31267,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 4068,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|decision|overlap|128": {
+      "bytes": 31267,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 4068,
+      "correct": 12,
+      "count": 12
+    },
+    "adaptive|decision|overlap|384": {
+      "bytes": 31267,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 4068,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|audit|independent|0": {
+      "bytes": 206569,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 99056,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|audit|independent|48": {
+      "bytes": 221065,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 99056,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|audit|independent|128": {
+      "bytes": 245225,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 99056,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|audit|independent|384": {
+      "bytes": 322537,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 99056,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|audit|overlap|0": {
+      "bytes": 58985,
+      "messages": 202,
+      "payload_records": 30,
+      "control_bytes": 12002,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|audit|overlap|48": {
+      "bytes": 60425,
+      "messages": 202,
+      "payload_records": 30,
+      "control_bytes": 12002,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|audit|overlap|128": {
+      "bytes": 62825,
+      "messages": 202,
+      "payload_records": 30,
+      "control_bytes": 12002,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|audit|overlap|384": {
+      "bytes": 70505,
+      "messages": 202,
+      "payload_records": 30,
+      "control_bytes": 12002,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|decision|independent|0": {
+      "bytes": 127891,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 61236,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|decision|independent|48": {
+      "bytes": 127891,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 61236,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|decision|independent|128": {
+      "bytes": 127891,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 61236,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|decision|independent|384": {
+      "bytes": 127891,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 61236,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|decision|overlap|0": {
+      "bytes": 39323,
+      "messages": 202,
+      "payload_records": 30,
+      "control_bytes": 7910,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|decision|overlap|48": {
+      "bytes": 39323,
+      "messages": 202,
+      "payload_records": 30,
+      "control_bytes": 7910,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|decision|overlap|128": {
+      "bytes": 39323,
+      "messages": 202,
+      "payload_records": 30,
+      "control_bytes": 7910,
+      "correct": 12,
+      "count": 12
+    },
+    "batch_inventory|decision|overlap|384": {
+      "bytes": 39323,
+      "messages": 202,
+      "payload_records": 30,
+      "control_bytes": 7910,
+      "correct": 12,
+      "count": 12
+    },
+    "full|audit|independent|0": {
+      "bytes": 102438,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 48316,
+      "correct": 12,
+      "count": 12
+    },
+    "full|audit|independent|48": {
+      "bytes": 117222,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 48316,
+      "correct": 12,
+      "count": 12
+    },
+    "full|audit|independent|128": {
+      "bytes": 141862,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 48316,
+      "correct": 12,
+      "count": 12
+    },
+    "full|audit|independent|384": {
+      "bytes": 220710,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 48316,
+      "correct": 12,
+      "count": 12
+    },
+    "full|audit|overlap|0": {
+      "bytes": 46370,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 6300,
+      "correct": 12,
+      "count": 12
+    },
+    "full|audit|overlap|48": {
+      "bytes": 56738,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 6300,
+      "correct": 12,
+      "count": 12
+    },
+    "full|audit|overlap|128": {
+      "bytes": 74018,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 6300,
+      "correct": 12,
+      "count": 12
+    },
+    "full|audit|overlap|384": {
+      "bytes": 129314,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 6300,
+      "correct": 12,
+      "count": 12
+    },
+    "full|decision|independent|0": {
+      "bytes": 64533,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 29220,
+      "correct": 12,
+      "count": 12
+    },
+    "full|decision|independent|48": {
+      "bytes": 79317,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 29220,
+      "correct": 12,
+      "count": 12
+    },
+    "full|decision|independent|128": {
+      "bytes": 103957,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 29220,
+      "correct": 12,
+      "count": 12
+    },
+    "full|decision|independent|384": {
+      "bytes": 182805,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 29220,
+      "correct": 12,
+      "count": 12
+    },
+    "full|decision|overlap|0": {
+      "bytes": 30941,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 4068,
+      "correct": 12,
+      "count": 12
+    },
+    "full|decision|overlap|48": {
+      "bytes": 41309,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 4068,
+      "correct": 12,
+      "count": 12
+    },
+    "full|decision|overlap|128": {
+      "bytes": 58589,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 4068,
+      "correct": 12,
+      "count": 12
+    },
+    "full|decision|overlap|384": {
+      "bytes": 113885,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 4068,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|audit|independent|0": {
+      "bytes": 102438,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 48316,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|audit|independent|48": {
+      "bytes": 117222,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 48316,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|audit|independent|128": {
+      "bytes": 141862,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 48316,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|audit|independent|384": {
+      "bytes": 220710,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 48316,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|audit|overlap|0": {
+      "bytes": 46370,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 6300,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|audit|overlap|48": {
+      "bytes": 56738,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 6300,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|audit|overlap|128": {
+      "bytes": 74018,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 6300,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|audit|overlap|384": {
+      "bytes": 129314,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 6300,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|decision|independent|0": {
+      "bytes": 61127,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 29220,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|decision|independent|48": {
+      "bytes": 61127,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 29220,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|decision|independent|128": {
+      "bytes": 61127,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 29220,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|decision|independent|384": {
+      "bytes": 61127,
+      "messages": 148,
+      "payload_records": 308,
+      "control_bytes": 29220,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|decision|overlap|0": {
+      "bytes": 28547,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 4068,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|decision|overlap|48": {
+      "bytes": 28547,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 4068,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|decision|overlap|128": {
+      "bytes": 28547,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 4068,
+      "correct": 12,
+      "count": 12
+    },
+    "projected|decision|overlap|384": {
+      "bytes": 28547,
+      "messages": 148,
+      "payload_records": 216,
+      "control_bytes": 4068,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|audit|independent|0": {
+      "bytes": 203713,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 150539,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|audit|independent|48": {
+      "bytes": 218209,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 150539,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|audit|independent|128": {
+      "bytes": 242369,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 150539,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|audit|independent|384": {
+      "bytes": 319681,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 150539,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|audit|overlap|0": {
+      "bytes": 66871,
+      "messages": 420,
+      "payload_records": 30,
+      "control_bytes": 55540,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|audit|overlap|48": {
+      "bytes": 68311,
+      "messages": 420,
+      "payload_records": 30,
+      "control_bytes": 55540,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|audit|overlap|128": {
+      "bytes": 70711,
+      "messages": 420,
+      "payload_records": 30,
+      "control_bytes": 55540,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|audit|overlap|384": {
+      "bytes": 78391,
+      "messages": 420,
+      "payload_records": 30,
+      "control_bytes": 55540,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|decision|independent|0": {
+      "bytes": 125035,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 93623,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|decision|independent|48": {
+      "bytes": 125035,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 93623,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|decision|independent|128": {
+      "bytes": 125035,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 93623,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|decision|independent|384": {
+      "bytes": 125035,
+      "messages": 420,
+      "payload_records": 302,
+      "control_bytes": 93623,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|decision|overlap|0": {
+      "bytes": 47209,
+      "messages": 420,
+      "payload_records": 30,
+      "control_bytes": 38056,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|decision|overlap|48": {
+      "bytes": 47209,
+      "messages": 420,
+      "payload_records": 30,
+      "control_bytes": 38056,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|decision|overlap|128": {
+      "bytes": 47209,
+      "messages": 420,
+      "payload_records": 30,
+      "control_bytes": 38056,
+      "correct": 12,
+      "count": 12
+    },
+    "sequential_inventory|decision|overlap|384": {
+      "bytes": 47209,
+      "messages": 420,
+      "payload_records": 30,
+      "control_bytes": 38056,
+      "correct": 12,
+      "count": 12
+    }
+  },
+  "byte_wins_including_ties": {
+    "projected": 167,
+    "full": 71,
+    "batch_inventory": 25,
+    "adaptive": 22
+  },
+  "negative_controls_rejected": 6
+}
