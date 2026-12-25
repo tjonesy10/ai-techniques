@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "steps": [
+    "reserve-test-slot",
+    "write-test-artifact",
+    "record-test-receipt"
+  ],
+  "cases": [
+    {
+      "id": "clean",
+      "faults": []
+    },
+    {
+      "id": "step0-before_effect",
+      "faults": [
+        {
+          "step": 0,
+          "phase": "before_effect"
+        }
+      ]
+    },
+    {
+      "id": "step0-after_effect",
+      "faults": [
+        {
+          "step": 0,
+          "phase": "after_effect"
+        }
+      ]
+    },
+    {
+      "id": "step0-after_checkpoint",
+      "faults": [
+        {
+          "step": 0,
+          "phase": "after_checkpoint"
+        }
+      ]
+    },
+    {
+      "id": "step1-before_effect",
+      "faults": [
+        {
+          "step": 1,
+          "phase": "before_effect"
+        }
+      ]
+    },
+    {
+      "id": "step1-after_effect",
+      "faults": [
+        {
+          "step": 1,
+          "phase": "after_effect"
+        }
+      ]
+    },
+    {
+      "id": "step1-after_checkpoint",
+      "faults": [
+        {
+          "step": 1,
+          "phase": "after_checkpoint"
+        }
+      ]
+    },
+    {
+      "id": "step2-before_effect",
+      "faults": [
+        {
+          "step": 2,
+          "phase": "before_effect"
+        }
+      ]
+    },
+    {
+      "id": "step2-after_effect",
+      "faults": [
+        {
+          "step": 2,
+          "phase": "after_effect"
+        }
+      ]
+    },
+    {
+      "id": "step2-after_checkpoint",
+      "faults": [
+        {
+          "step": 2,
+          "phase": "after_checkpoint"
+        }
+      ]
+    },
+    {
+      "id": "two-crashes-same-step",
+      "faults": [
+        {
+          "step": 0,
+          "phase": "after_effect"
+        },
+        {
+          "step": 0,
+          "phase": "after_effect"
+        }
+      ]
+    },
+    {
+      "id": "two-crashes-next-step",
+      "faults": [
+        {
+          "step": 0,
+          "phase": "after_checkpoint"
+        },
+        {
+          "step": 1,
+          "phase": "after_effect"
+        }
+      ]
+    }
+  ]
+}
