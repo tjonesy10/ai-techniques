@@ -31,3 +31,15 @@ python3 tools/arloop_cpu_smoke.py --manifest docs/arloop-checkpoint-manifest.jso
 
 Readiness is a prerequisite for the future separately registered comparison
 under Q02, Q04, Q13, Q14. No source-published benchmark replicated.
+
+## Runtime installation
+
+Install the CPU torch wheel separately, then the resolved hash-pinned requirements (Python 3.12 Linux x86_64). No source distributions.
+
+```sh
+python3 -m pip install --only-binary=:all: --target /tmp/arloop-runtime --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple 'torch==2.8.0+cpu'
+python3 -m pip install --no-deps --only-binary=:all: --require-hashes --target /tmp/arloop-extra -r tools/arloop_extra_requirements.txt
+export PYTHONPATH=/tmp/arloop-extra:/tmp/arloop-runtime
+```
+
+[Readiness outcome](../runs/arloop-readiness-001/README.md): ARLoop passed, PreNorm cache threshold failed; both uncached execution paths ready for bounded quality tests.

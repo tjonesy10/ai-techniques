@@ -1,0 +1,41 @@
+{
+  "model": "PreNormLoop-0.6B",
+  "quality_claim": false,
+  "device": "cpu",
+  "dtype": "bfloat16",
+  "threads": 4,
+  "tokens": 5,
+  "load_seconds": 0.7022106919999942,
+  "rows": [
+    {
+      "depth": 3,
+      "mode": "uncached",
+      "seconds": 0.3448227860000088,
+      "top_token": 7042,
+      "top_text": " Paris"
+    },
+    {
+      "depth": 1,
+      "mode": "uncached",
+      "seconds": 0.11828896899999108,
+      "top_token": 3575,
+      "top_text": " capital"
+    },
+    {
+      "depth": 2,
+      "mode": "uncached",
+      "seconds": 0.205026504999978,
+      "top_token": 597,
+      "top_text": " also"
+    }
+  ],
+  "cache_comparison": {
+    "max_abs": 0.1875,
+    "mean_abs": 0.03012150712311268,
+    "top1_match": true,
+    "elapsed_seconds": 0.5508031850000634,
+    "accept": false
+  },
+  "peak_rss_kib": 3791256,
+  "status": "cache_mismatch"
+}

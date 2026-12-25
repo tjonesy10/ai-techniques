@@ -1,7 +1,7 @@
 {
   "retrieved_on": "2026-12-25",
   "source": "Hugging Face model API with blobs=true, pinned model revisions; configs/code/index separately fetched, Git blob hash verified",
-  "status": "metadata_only_not_inference_ready",
+  "status": "weights_and_source_verified_cpu_smoke_executed",
   "models": {
     "ARLoop-0.6B": {
       "repo": "osunlp/ARLoop-0.6B",
@@ -69,8 +69,10 @@
           "digest_type": "git_blob_sha1"
         }
       },
-      "weights_verified": false,
-      "code_config_index_verified": true
+      "weights_verified": true,
+      "code_config_index_verified": true,
+      "all_manifest_files_verified": true,
+      "cpu_smoke": "pass"
     },
     "PreNormLoop-0.6B": {
       "repo": "osunlp/PreNormLoop-0.6B",
@@ -138,8 +140,10 @@
           "digest_type": "git_blob_sha1"
         }
       },
-      "weights_verified": false,
-      "code_config_index_verified": true
+      "weights_verified": true,
+      "code_config_index_verified": true,
+      "all_manifest_files_verified": true,
+      "cpu_smoke": "uncached_pass_cache_tolerance_failed"
     }
   }
 }
