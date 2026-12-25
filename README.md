@@ -18,9 +18,9 @@ The [research questions](data/questions.jsonl) cover energy, architecture, memor
 - [Limitations](data/limitations.jsonl) and [artifacts](data/artifacts.jsonl): scope, reproducibility leads and source links.
 - [Architectures](data/architectures.jsonl): components plus 3 untested system compositions.
 - [Relationships](data/relationships.jsonl): 14 explicitly labeled hypotheses about how techniques combine.
-- [Experiments](data/experiments.jsonl): 7 planned comparisons designed to falsify the hypotheses.
+- [Experiments](data/experiments.jsonl): 7 comparisons: 6 planned, 1 completed development smoke test.
 - [Discoveries](data/discoveries.jsonl): search history and screening decisions.
-- [Runs](data/runs.jsonl): empty until experiments actually execute.
+- [Runs](data/runs.jsonl): one recorded X07 development smoke test, not an independent replication.
 
 Read [the record contract](docs/record-contract.md), [the research ingestion workflow](docs/ingestion.md), and [the experiment roadmap](docs/roadmap.md).
 
@@ -37,6 +37,6 @@ The validator checks structure, IDs, reference types, selected provenance fields
 
 ## Status
 
-Seed collection, 2026-12-24. The initial 18 sources were retrieved from original arXiv because alphaXiv access was unavailable. After account connection, alphaXiv MCP was tested successfully: 15 discovery hits, two PDFs inspected and added, and implementation lookup completed for both. A paper screened only at abstract level is marked accordingly. Exact paper version is null if not verified. Artifact links do not imply inspected code or reproduction. No independent experiments have run, no system has achieved the 20 W target, and no cross-paper leaderboard is warranted.
+Seed collection, 2026-12-24. The initial 18 sources were retrieved from original arXiv because alphaXiv access was unavailable. After account connection, alphaXiv MCP was tested successfully: 15 discovery hits, two PDFs inspected and added, and implementation lookup completed for both. A paper screened only at abstract level is marked accordingly. Exact paper version is null if not verified. Artifact links do not imply inspected code or reproduction. No independent held-out experiments have run; X07's development smoke test is recorded, no system has achieved the 20 W target, and no cross-paper leaderboard is warranted.
 
 Power measurements are deferred at the maintainer's direction (2026-12-24); the near-term focus is capability and independently checkable experiments, while the 20 W target remains open. The next step is the [memory proving ground](docs/memory-proving-ground.md), then stronger comparisons on held-out tasks. Add full evidence and contrary results before drawing architectural conclusions.

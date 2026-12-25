@@ -4,8 +4,8 @@ Checkpoint: 2026-12-24. This is a dated handoff, not a live execution dashboard.
 
 ## Verified today
 
-- The repository contains 12 questions, 20 papers, 20 technique records, 20 result records, 20 limitation records, 21 artifact records, 19 architecture records (16 components and three candidate compositions), 14 hypothesized relationships, seven planned experiments and one discovery record.
-- No independent experiment has run; `data/runs.jsonl` is empty. There is no cognitive runtime, automated ingestion pipeline, benchmark harness, measured hardware baseline, trained model, or proven 20 W architecture in this seed. The offline ledger validator and 13 tests are implemented and passed against the 153-record corpus (including deliberate corruption cases).
+- The repository contains 12 questions, 20 papers, 20 technique records, 20 result records, 20 limitation records, 21 artifact records, 19 architecture records (16 components and three candidate compositions), 14 hypothesized relationships, seven experiment records (six planned, one development completed), one discovery record and one development run.
+- No independent held-out experiment has run. X07 has a runnable memory development harness and one recorded smoke-test run: 16/16 candidate vs 5/16 naïve baseline, 11/11 judge negative controls rejected. No broad cognitive runtime, automated ingestion, measured hardware baseline, trained model, or proven 20 W architecture exists. The offline ledger validator and memory harness tests passed (17 total); exact run evidence is in runs/X07-dev-001/report.json.
 - Initial 18 papers came from original arXiv sources when MCP was unavailable. Authorized alphaXiv MCP discovery, PDF query and code lookup have since been tested, with two papers added. The recorded search returned 15 candidates; 13 remain unscreened. See [discovery log](../data/discoveries.jsonl).
 - No linked artifact is deemed runnable merely because it is recorded. Selected full-text reviews and abstract-only screens are distinguished. Recheck source claims before using them to justify implementation.
 
@@ -16,7 +16,7 @@ Pick the most valuable available item that is not claimed by another contributor
 | Priority | Work item | Ready when / done when |
 |---|---|---|
 | Done | Validate corpus and build a reusable schema/reference checker | `python3 tools/validate_corpus.py` and `python3 -m unittest discover -s tests -v` passed. Structural integrity only; source claims are not independently verified. |
-| P0 | Define cognitive fixtures and an independent evaluator | X07 memory development fixtures and protocol registered. Implement the evaluator and candidate, test deliberate invalid outputs, document results; independent held-out cases remain future work. |
+| P0 | Define cognitive fixtures and an independent evaluator | X07 memory development suite implemented and passed. Next: independently authored held-out fixtures, a stronger retrieval baseline, and X02 same-model comparisons. |
 | Deferred | X01 wall-power measurement | Maintainer explicitly deferred power measurements on 2026-12-24; do not request a meter or hardware now. Preserve the whole-system target without inferring measured watts. |
 | P1 | X02 memory/world-state pilot | Build exact event storage and replay verifier first. Compare chronological retrieval, typed state and reviewed rule learning with same-model controls; include stale updates and deletion. Record failures and held-out effects. |
 | P1 | Research ingestion expansion | Screen remaining alphaXiv candidates and use focused queries to fill high-impact gaps. Review methodology and counterevidence, pin artifacts and identify concrete architecture decisions. |

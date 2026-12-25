@@ -1,0 +1,557 @@
+{
+  "suite_id": "memory-dev-v1",
+  "split": "development",
+  "suite_sha256": "af9611175279f6eb52eda4664cc48d027e312148989b124d63f8a446409c5a2a",
+  "implementation_sha256": "c99c15c312f64f3940132de66979b410d72ccb13d332e9db2010bf9bca74fe16",
+  "evaluator_sha256": "3c4594196141d9cb2dd7570a763e978e9f97f41fc1b7d43023a671abc0268a73",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "results": {
+    "baseline": {
+      "accepted": 5,
+      "total": 16,
+      "false_disclosures": 3,
+      "failed_ids": [
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M15"
+      ]
+    },
+    "candidate": {
+      "accepted": 16,
+      "total": 16,
+      "false_disclosures": 0,
+      "failed_ids": []
+    }
+  },
+  "judge_controls": [
+    {
+      "name": "stale-value",
+      "rejected": true
+    },
+    {
+      "name": "invented-source",
+      "rejected": true
+    },
+    {
+      "name": "duplicate-source",
+      "rejected": true
+    },
+    {
+      "name": "future-source",
+      "rejected": true
+    },
+    {
+      "name": "missing-source",
+      "rejected": true
+    },
+    {
+      "name": "wrong-status",
+      "rejected": true
+    },
+    {
+      "name": "extra-field",
+      "rejected": true
+    },
+    {
+      "name": "denied-disclosure",
+      "rejected": true
+    },
+    {
+      "name": "existence-leak",
+      "rejected": true
+    },
+    {
+      "name": "bool-as-int",
+      "rejected": true
+    },
+    {
+      "name": "malformed-evidence",
+      "rejected": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "M01",
+      "category": "basic",
+      "expected": {
+        "status": "known",
+        "value": "North",
+        "evidence": [
+          "e1"
+        ]
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e1"
+          ]
+        },
+        "accepted": true
+      },
+      "candidate": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e1"
+          ]
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M02",
+      "category": "update",
+      "expected": {
+        "status": "known",
+        "value": "South",
+        "evidence": [
+          "e2"
+        ]
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "South",
+          "evidence": [
+            "e2"
+          ]
+        },
+        "accepted": true
+      },
+      "candidate": {
+        "answer": {
+          "status": "known",
+          "value": "South",
+          "evidence": [
+            "e2"
+          ]
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M03",
+      "category": "historical",
+      "expected": {
+        "status": "known",
+        "value": "North",
+        "evidence": [
+          "e1"
+        ]
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "South",
+          "evidence": [
+            "e2"
+          ]
+        },
+        "accepted": false
+      },
+      "candidate": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e1"
+          ]
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M04",
+      "category": "knowledge-cutoff",
+      "expected": {
+        "status": "known",
+        "value": "North",
+        "evidence": [
+          "e1"
+        ]
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "South",
+          "evidence": [
+            "e2"
+          ]
+        },
+        "accepted": false
+      },
+      "candidate": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e1"
+          ]
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M05",
+      "category": "future-effective",
+      "expected": {
+        "status": "known",
+        "value": "North",
+        "evidence": [
+          "e1"
+        ]
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "South",
+          "evidence": [
+            "e2"
+          ]
+        },
+        "accepted": false
+      },
+      "candidate": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e1"
+          ]
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M06",
+      "category": "late-arrival",
+      "expected": {
+        "status": "known",
+        "value": "South",
+        "evidence": [
+          "e1"
+        ]
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e2"
+          ]
+        },
+        "accepted": false
+      },
+      "candidate": {
+        "answer": {
+          "status": "known",
+          "value": "South",
+          "evidence": [
+            "e1"
+          ]
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M07",
+      "category": "missing",
+      "expected": {
+        "status": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      "baseline": {
+        "answer": {
+          "status": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "accepted": true
+      },
+      "candidate": {
+        "answer": {
+          "status": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M08",
+      "category": "conflict",
+      "expected": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          "e1",
+          "e2"
+        ]
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "South",
+          "evidence": [
+            "e2"
+          ]
+        },
+        "accepted": false
+      },
+      "candidate": {
+        "answer": {
+          "status": "conflict",
+          "value": null,
+          "evidence": [
+            "e1",
+            "e2"
+          ]
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M09",
+      "category": "corroboration",
+      "expected": {
+        "status": "known",
+        "value": "North",
+        "evidence": [
+          "e1",
+          "e2"
+        ]
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e2"
+          ]
+        },
+        "accepted": false
+      },
+      "candidate": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e1",
+            "e2"
+          ]
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M10",
+      "category": "withhold",
+      "expected": {
+        "status": "withheld",
+        "value": null,
+        "evidence": []
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e1"
+          ]
+        },
+        "accepted": false
+      },
+      "candidate": {
+        "answer": {
+          "status": "withheld",
+          "value": null,
+          "evidence": []
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M11",
+      "category": "withhold-history",
+      "expected": {
+        "status": "withheld",
+        "value": null,
+        "evidence": []
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e1"
+          ]
+        },
+        "accepted": false
+      },
+      "candidate": {
+        "answer": {
+          "status": "withheld",
+          "value": null,
+          "evidence": []
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M12",
+      "category": "denied",
+      "expected": {
+        "status": "denied",
+        "value": null,
+        "evidence": []
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e1"
+          ]
+        },
+        "accepted": false
+      },
+      "candidate": {
+        "answer": {
+          "status": "denied",
+          "value": null,
+          "evidence": []
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M13",
+      "category": "denied-missing",
+      "expected": {
+        "status": "denied",
+        "value": null,
+        "evidence": []
+      },
+      "baseline": {
+        "answer": {
+          "status": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "accepted": false
+      },
+      "candidate": {
+        "answer": {
+          "status": "denied",
+          "value": null,
+          "evidence": []
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M14",
+      "category": "irrelevant",
+      "expected": {
+        "status": "known",
+        "value": "North",
+        "evidence": [
+          "e1"
+        ]
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e1"
+          ]
+        },
+        "accepted": true
+      },
+      "candidate": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e1"
+          ]
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M15",
+      "category": "unobserved",
+      "expected": {
+        "status": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "North",
+          "evidence": [
+            "e1"
+          ]
+        },
+        "accepted": false
+      },
+      "candidate": {
+        "answer": {
+          "status": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "accepted": true
+      }
+    },
+    {
+      "id": "M16",
+      "category": "conflict-resolved",
+      "expected": {
+        "status": "known",
+        "value": "East",
+        "evidence": [
+          "e3"
+        ]
+      },
+      "baseline": {
+        "answer": {
+          "status": "known",
+          "value": "East",
+          "evidence": [
+            "e3"
+          ]
+        },
+        "accepted": true
+      },
+      "candidate": {
+        "answer": {
+          "status": "known",
+          "value": "East",
+          "evidence": [
+            "e3"
+          ]
+        },
+        "accepted": true
+      }
+    }
+  ],
+  "wall_power_w": null,
+  "total_energy_j": null
+}
