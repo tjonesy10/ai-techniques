@@ -70,11 +70,11 @@ def audit(report):
                     exp_releases.append([tid,job,1,ans])
                     assert c["replay"]=={"state":"historical" if rot else "replay","answer":ans}
                 else:
-                    assert "replay" not in c
                     counts[state]+=1
                 if policy=="cascade" and stage=="cheap" and state=="invalid":
                     stage="exact";continue
                 break
+            assert ("replay" in c)==(c["stages"][-1].get("decision",{}).get("state")=="released")
             assert idx==len(c["stages"]) and c["rotated"]==rot
             epochs.append([tid,2 if rot else 1])
         assert s["attempts"]==exp_attempts and s["workers"]==exp_workers
