@@ -1,0 +1,137 @@
+{
+  "started_at": "2026-12-25T01:49:36.178702+00:00",
+  "dataset_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "training_rows": 15000,
+  "validation_rows": 3100,
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "models": {
+    "word": {
+      "model_sha256": "05bdd3e1aa43a95e8951bd609def957499ddf86c81d6626f413c7022244556c5",
+      "serialized_bytes": 13650244,
+      "training_seconds": 1.8988834460000135,
+      "validation_inference_seconds": 0.03960622199997488,
+      "dimension": 11860,
+      "always": {
+        "known_n": 3000,
+        "oos_n": 100,
+        "known_accepted": 3000,
+        "known_correct": 2717,
+        "known_wrong": 283,
+        "known_rejected": 0,
+        "oos_accepted": 100,
+        "oos_rejected": 0,
+        "known_coverage": 1.0,
+        "known_selective_accuracy": 0.9056666666666666,
+        "known_accuracy_including_rejections": 0.9056666666666666,
+        "oos_recall": 0.0
+      },
+      "score": {
+        "threshold": {
+          "score": 0.15279597322712674,
+          "gap": -1000000000.0
+        },
+        "validation": {
+          "known_n": 3000,
+          "oos_n": 100,
+          "known_accepted": 2315,
+          "known_correct": 2259,
+          "known_wrong": 56,
+          "known_rejected": 685,
+          "oos_accepted": 10,
+          "oos_rejected": 90,
+          "known_coverage": 0.7716666666666666,
+          "known_selective_accuracy": 0.9758099352051836,
+          "known_accuracy_including_rejections": 0.753,
+          "oos_recall": 0.9
+        }
+      },
+      "score_gap": {
+        "threshold": {
+          "score": 0.15279597322712674,
+          "gap": 0.0001847198578216469
+        },
+        "validation": {
+          "known_n": 3000,
+          "oos_n": 100,
+          "known_accepted": 2315,
+          "known_correct": 2259,
+          "known_wrong": 56,
+          "known_rejected": 685,
+          "oos_accepted": 10,
+          "oos_rejected": 90,
+          "known_coverage": 0.7716666666666666,
+          "known_selective_accuracy": 0.9758099352051836,
+          "known_accuracy_including_rejections": 0.753,
+          "oos_recall": 0.9
+        }
+      }
+    },
+    "wordchar": {
+      "model_sha256": "9f6bb3c2a8987d27a40c3541c117a88c4bedfec326f872591478004d87a35c7e",
+      "serialized_bytes": 8717700,
+      "training_seconds": 7.648268524000059,
+      "validation_inference_seconds": 0.12883567199992285,
+      "dimension": 32381,
+      "always": {
+        "known_n": 3000,
+        "oos_n": 100,
+        "known_accepted": 3000,
+        "known_correct": 2795,
+        "known_wrong": 205,
+        "known_rejected": 0,
+        "oos_accepted": 100,
+        "oos_rejected": 0,
+        "known_coverage": 1.0,
+        "known_selective_accuracy": 0.9316666666666666,
+        "known_accuracy_including_rejections": 0.9316666666666666,
+        "oos_recall": 0.0
+      },
+      "score": {
+        "threshold": {
+          "score": 0.12842972734513383,
+          "gap": -1000000000.0
+        },
+        "validation": {
+          "known_n": 3000,
+          "oos_n": 100,
+          "known_accepted": 2471,
+          "known_correct": 2427,
+          "known_wrong": 44,
+          "known_rejected": 529,
+          "oos_accepted": 9,
+          "oos_rejected": 91,
+          "known_coverage": 0.8236666666666667,
+          "known_selective_accuracy": 0.9821934439498179,
+          "known_accuracy_including_rejections": 0.809,
+          "oos_recall": 0.91
+        }
+      },
+      "score_gap": {
+        "threshold": {
+          "score": 0.12842972734513383,
+          "gap": 1.4171891429493044e-05
+        },
+        "validation": {
+          "known_n": 3000,
+          "oos_n": 100,
+          "known_accepted": 2471,
+          "known_correct": 2427,
+          "known_wrong": 44,
+          "known_rejected": 529,
+          "oos_accepted": 9,
+          "oos_rejected": 91,
+          "known_coverage": 0.8236666666666667,
+          "known_selective_accuracy": 0.9821934439498179,
+          "known_accuracy_including_rejections": 0.809,
+          "oos_recall": 0.91
+        }
+      }
+    }
+  },
+  "completed_at": "2026-12-25T01:49:47.392957+00:00"
+}
