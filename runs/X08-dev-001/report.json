@@ -1,0 +1,1344 @@
+{
+  "started_at": "2026-12-25T00:42:14.767462+00:00",
+  "completed_at": "2026-12-25T00:42:18.711277+00:00",
+  "split": "development",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "sqlite": "3.55.0"
+  },
+  "dataset_sha256": "ca26e0950a2cf0814136c809994a893d0d1b77204ad5fbc6281d8bd510309551",
+  "implementation_sha256": "4f49d69adef67bd6b1555a81a8b3ec031b38857d06de0976f2582920795fe5c8",
+  "evaluator_sha256": "cfdb036f01d7ffccfed39fff67035ee6d4a58098868a40b412454e70a7727b59",
+  "judge_controls": {
+    "false_completion": true,
+    "missing_effect": true,
+    "duplicate_effect": true,
+    "wrong_payload": true,
+    "wrong_order": true,
+    "unfired_fault": true
+  },
+  "metrics": {
+    "volatile": {
+      "accepted": 2,
+      "total": 12,
+      "duplicates": 20,
+      "calls": 56,
+      "launches": 25,
+      "failed_ids": [
+        "step0-after_effect",
+        "step0-after_checkpoint",
+        "step1-before_effect",
+        "step1-after_effect",
+        "step1-after_checkpoint",
+        "step2-before_effect",
+        "step2-after_effect",
+        "step2-after_checkpoint",
+        "two-crashes-same-step",
+        "two-crashes-next-step"
+      ]
+    },
+    "checkpoint": {
+      "accepted": 7,
+      "total": 12,
+      "duplicates": 6,
+      "calls": 42,
+      "launches": 25,
+      "failed_ids": [
+        "step0-after_effect",
+        "step1-after_effect",
+        "step2-after_effect",
+        "two-crashes-same-step",
+        "two-crashes-next-step"
+      ]
+    },
+    "keyed_replay": {
+      "accepted": 12,
+      "total": 12,
+      "duplicates": 0,
+      "calls": 56,
+      "launches": 25,
+      "failed_ids": []
+    },
+    "keyed_checkpoint": {
+      "accepted": 12,
+      "total": 12,
+      "duplicates": 0,
+      "calls": 42,
+      "launches": 25,
+      "failed_ids": []
+    }
+  },
+  "cases": {
+    "volatile": [
+      {
+        "id": "clean",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step0-before_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step0-after_effect",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 1
+      },
+      {
+        "id": "step0-after_checkpoint",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 1
+      },
+      {
+        "id": "step1-before_effect",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 1
+      },
+      {
+        "id": "step1-after_effect",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 5,
+        "duplicates": 2
+      },
+      {
+        "id": "step1-after_checkpoint",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 5,
+        "duplicates": 2
+      },
+      {
+        "id": "step2-before_effect",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 5,
+        "duplicates": 2
+      },
+      {
+        "id": "step2-after_effect",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 6,
+        "duplicates": 3
+      },
+      {
+        "id": "step2-after_checkpoint",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 6,
+        "duplicates": 3
+      },
+      {
+        "id": "two-crashes-same-step",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          97,
+          0
+        ],
+        "calls": 5,
+        "duplicates": 2
+      },
+      {
+        "id": "two-crashes-next-step",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          97,
+          0
+        ],
+        "calls": 6,
+        "duplicates": 3
+      }
+    ],
+    "checkpoint": [
+      {
+        "id": "clean",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step0-before_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step0-after_effect",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 1
+      },
+      {
+        "id": "step0-after_checkpoint",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step1-before_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step1-after_effect",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 1
+      },
+      {
+        "id": "step1-after_checkpoint",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step2-before_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step2-after_effect",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 1
+      },
+      {
+        "id": "step2-after_checkpoint",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "two-crashes-same-step",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          97,
+          0
+        ],
+        "calls": 5,
+        "duplicates": 2
+      },
+      {
+        "id": "two-crashes-next-step",
+        "accepted": false,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 1
+      }
+    ],
+    "keyed_replay": [
+      {
+        "id": "clean",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step0-before_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step0-after_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 0
+      },
+      {
+        "id": "step0-after_checkpoint",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 0
+      },
+      {
+        "id": "step1-before_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 0
+      },
+      {
+        "id": "step1-after_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 5,
+        "duplicates": 0
+      },
+      {
+        "id": "step1-after_checkpoint",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 5,
+        "duplicates": 0
+      },
+      {
+        "id": "step2-before_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 5,
+        "duplicates": 0
+      },
+      {
+        "id": "step2-after_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 6,
+        "duplicates": 0
+      },
+      {
+        "id": "step2-after_checkpoint",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 6,
+        "duplicates": 0
+      },
+      {
+        "id": "two-crashes-same-step",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          97,
+          0
+        ],
+        "calls": 5,
+        "duplicates": 0
+      },
+      {
+        "id": "two-crashes-next-step",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          97,
+          0
+        ],
+        "calls": 6,
+        "duplicates": 0
+      }
+    ],
+    "keyed_checkpoint": [
+      {
+        "id": "clean",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step0-before_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step0-after_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 0
+      },
+      {
+        "id": "step0-after_checkpoint",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step1-before_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step1-after_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 0
+      },
+      {
+        "id": "step1-after_checkpoint",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step2-before_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "step2-after_effect",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 0
+      },
+      {
+        "id": "step2-after_checkpoint",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          0
+        ],
+        "calls": 3,
+        "duplicates": 0
+      },
+      {
+        "id": "two-crashes-same-step",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          97,
+          0
+        ],
+        "calls": 5,
+        "duplicates": 0
+      },
+      {
+        "id": "two-crashes-next-step",
+        "accepted": true,
+        "effects": [
+          [
+            0,
+            "reserve-test-slot"
+          ],
+          [
+            1,
+            "write-test-artifact"
+          ],
+          [
+            2,
+            "record-test-receipt"
+          ]
+        ],
+        "exits": [
+          97,
+          97,
+          0
+        ],
+        "calls": 4,
+        "duplicates": 0
+      }
+    ]
+  },
+  "wall_power_w": null,
+  "total_energy_j": null
+}
