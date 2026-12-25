@@ -7,9 +7,12 @@ The most useful first question is not which model resembles the brain most. It i
 1. **Small model plus exact memory and checked actions**: start with cheap deterministic decisions and lossless event storage; use a model for ambiguity and a validated planner for actions. Test if exact recall and rules make a small model adequate.
 2. **Dynamic specialist portfolio**: compare dense, recurrent/state-space, hybrid, sparse and low-bit models. Route by observed task quality and energy, not provider price. Include routing/retry costs and hardware support.
 3. **Looped transformers / recurrent-depth models**: share parameters across repeated latent refinement, test fixed versus adaptive depth against parameter- and compute-matched untied models, and explore integration with deterministic verification and memory. See [looped transformers research track](looped-transformers.md).
-4. **Continually learning research agent**: separate candidate generation from evidence, verification and skill promotion. Maintain state through interruptions and review new rules on held-out cases before promotion.
+4. **Decision-model hybrids**: fast explicit-choice scoring and learned policies select actions, tools, models, and deliberation budgets; independent state/evidence checks remain authoritative. See [decision models](decision-models.md).
+5. **Non-autoregressive and hybrid generation**: masked/diffusion, parallel structured prediction, recurrent refinement and hybrid generation with matched quality, compute, time and memory. See [non-autoregressive AI](non-autoregressive-ai.md).
+6. **Multi-team multi-agent organizations**: compare flat ensembles, hierarchical groups, peer teams, nested teams and dynamic partitions under matched budgets and independent verification. See [multi-agent organizations](multi-agent-organizations.md).
+7. **Continually learning research agent**: separate candidate generation from evidence, verification and skill promotion. Maintain state through interruptions and review new rules on held-out cases before promotion.
 
-These systems are hypotheses, not implementation or benchmark claims.
+These systems are hypotheses, not implementation or benchmark claims. One cross-track candidate: an exact world-state and permissions layer, a decision model selecting specialist and effort, looped or non-autoregressive models proposing solutions, group-level coordinators handing off evidence, and a separate verifier authorizing only valid current-state outputs. Compare this full composition against simpler variants; components must earn their place.
 
 ## Run order
 
@@ -17,8 +20,8 @@ These systems are hypotheses, not implementation or benchmark claims.
 - X02: exact memory and symbolic rules, with deliberate contradictions and stale information.
 - X03: independent verification of creative search and known-invalid candidates.
 - X04: durable work and safe handoffs under injected failure and restarts.
-- X05: compare neural architecture alternatives on matching local budgets, including looped transformers and adaptive recurrent depth. Defer expensive training and unsupported hardware.
-- X06: search compositions subject to energy, time, working memory, data and quality constraints; static smallest-adequate baseline must be competitive.
+- X05: compare neural architecture alternatives on matching local budgets, including looped transformers, adaptive recurrent depth, decision models and non-autoregressive approaches. Defer expensive training and unsupported hardware.
+- X06: search compositions subject to energy, time, working memory, data and quality constraints; static smallest-adequate baseline must be competitive. Include multi-group agent topology, coordination and integration ablations.
 
 Freeze task suites and held-out examples before measuring. Use same-model controls where possible and blind independent acceptance. Report per-task outcomes, failure modes, human review time, cost and all failed runs. Do not claim general intelligence from a narrow success.
 
