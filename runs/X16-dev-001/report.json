@@ -1,0 +1,26 @@
+{
+  "status": "aborted",
+  "completed_at": "2026-12-25T01:32:08.957008+00:00",
+  "started_at": null,
+  "model_outputs_completed": 11,
+  "planned": 96,
+  "failure": "http.client.RemoteDisconnected: Remote end closed connection without response",
+  "suspected_cause": "Runtime archive was re-extracted into active server directory in a concurrent setup-script check; may have truncated mapped runtime files. Not independently proven. Rerun with no concurrent extraction.",
+  "metrics": {
+    "raw": {
+      "n": 3,
+      "exact": 2
+    },
+    "structured": {
+      "n": 4,
+      "exact": 2
+    },
+    "coarse": {
+      "n": 4,
+      "exact": 2
+    }
+  },
+  "verification": "Partial outputs preserved; not a complete paired comparison.",
+  "wall_power_w": null,
+  "total_energy_j": null
+}
