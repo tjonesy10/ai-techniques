@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X82: Multi-step verified arithmetic: policy gradient versus exact-teacher supervision</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X82: Multi-step verified arithmetic: policy gradient versus exact-teacher supervision</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Sparse terminal reward can train a compact sequential proposer to outperform random/lex search under matched candidate budgets; learned baseline may improve sample efficiency relative to raw policy gradient.</p>
+<p><strong>Baseline.</strong> Exact enumeration, fixed lex truncated scan, unique random candidates, supervised exact-teacher imitation, policy gradient with and without learned value baseline.</p>
+<p><strong>Acceptance.</strong> 256 new task instances, 11008 policy/task outcomes independently reproduced, 7 controls rejected, actor gradient finite differences &lt;1e-7. Compare quality and actual computation; no inferred watts.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X82-dev-001</code></p><p>Under eight terminal candidates, supervised 52.93%/46.09% on U/M vs plain RL 19.73%/32.42%, critic RL 18.75%/34.38%, random 14.06%/10.94%, lex 17.97%/10.94%. Learned baseline inconsistent across mixes. Exact scan 100%, faster in posthoc timing. Choose exact for tiny known search; teacher imitation is stronger bounded proposer than RL here, not evidence of general RL superiority.</p><p class='muted'>Report: runs/X82-dev-001/README.md</p><p class='muted'>Protocol: docs/verifiable-policy-gradient-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

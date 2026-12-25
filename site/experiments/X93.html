@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X93: Soft-target distillation versus direct small classifiers on externally sourced letter recognition</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X93: Soft-target distillation versus direct small classifiers on externally sourced letter recognition</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Soft teacher targets improve a matched small student beyond hard labels and uniform smoothing while retaining most teacher accuracy.</p>
+<p><strong>Baseline.</strong> Hard-label and smoothed 32-hidden-unit students, linear softmax, nearest centroid, 128x128 teacher.</p>
+<p><strong>Acceptance.</strong> &gt;=1pp clean over hard, &gt;=0.5pp over smoothing, &lt;=1pp masked loss vs either, &gt;=95% teacher clean accuracy ratio.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X93-heldout-001</code></p><p>Registered gate failed. Clean mean accuracy teacher 96.07%, hard 87.45%, smoothed 86.54%, distilled 85.52%; distilled loses 1.93pp to hard and 1.02pp to smoothing, retains 89.02% of teacher (95% required). Masked teacher 62.90%, hard 55.37%, smoothing 54.37%, distilled 55.46%; masked guard passed but no strong gain over hard. Across same test cases and four fits, distillation turns 341 hard misses into hits and 651 hits into misses (clean); masked wins 844 and loses 829. Prefer direct student at this budget. Smaller parameter payload and faster warm batched inference than teacher do not establish matched quality.</p><p class='muted'>Report: runs/X93-heldout-001/README.md</p><p class='muted'>Protocol: docs/soft-target-distillation-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

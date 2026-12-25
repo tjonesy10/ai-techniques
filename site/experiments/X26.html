@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X26: Open-intent support gate on fresh fine-grained dataset</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X26: Open-intent support gate on fresh fine-grained dataset</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade B — B held-out, independently recounted, single split</p>
+<div class='card'><h2>Hypothesis</h2><p>Predicted-class centroid support adds evidence beyond score alone on unseen fine-grained intents</p>
+<p><strong>Baseline.</strong> Same sparse word SVM score-only gate, plus ungated and centroid-only controls</p>
+<p><strong>Acceptance.</strong> Combined improves target rejection with &lt;=5 pp coverage loss, &gt;=95% selective accuracy and &gt;=90% target rejection; four negative controls</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X26-heldout-001</code></p><p>Combined failed predeclared quality/improvement gate: 87.44% unknown rejection vs 88.44% score, known coverage 60.06% vs 59.02%, selective accuracy 98.61% vs 98.73%. Centroid alone 91.36% unknown rejection, 39.45% coverage, 96.16% accepted accuracy. Two folds loosen score when adding centroid, with more false unknown accepts. No dominant gate.</p><p class='muted'>Report: runs/X26-heldout-001/report.json</p><p class='muted'>Protocol: docs/banking-open-set-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

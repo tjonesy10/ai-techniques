@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X20: Provenance-bound reversible learning</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X20: Provenance-bound reversible learning</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade D — D single development run or weak verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Fixed sufficient statistics with scoped per-observation contributions can correct and retract learned observations exactly without re-vectorizing the corpus, at a provenance storage cost</p>
+<p><strong>Baseline.</strong> Fresh independent sklearn NB replay; stale initial model negative control</p>
+<p><strong>Acceptance.</strong> All five snapshots agree with replay; retries and invalid controls leave state unchanged</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q12: Can it identify and test improvements to its own components under controlled budgets?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X20-dev-001</code></p><p>436 scoped revisions/withdrawals and 436 retries, five invalid operations rejected, exact replay-equivalent counts and predictions at all five snapshots. Vectorized 15000 rows once versus 74535 replay rows (79.9% fewer re-vectorized rows; delta edits still cost compute). Full candidate compressed state 587669 bytes vs raw active rows 186473 bytes (~3.15x); baseline excludes audit metadata. Restoring labels reduced descriptive fixed-test accuracy by five; no accuracy gain claimed.</p><p class='muted'>Report: runs/X20-dev-001/report.json</p><p class='muted'>Protocol: docs/reversible-learning-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

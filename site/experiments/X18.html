@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X18: Externally authored CLINC150 compact specialist held-out routing comparison</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X18: Externally authored CLINC150 compact specialist held-out routing comparison</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade B — B held-out, independently recounted, single split</p>
+<div class='card'><h2>Hypothesis</h2><p>Sparse character+word intent specialist and frozen selective gates may outperform word-only on intent recognition and rejection at matched validation safety targets</p>
+<p><strong>Baseline.</strong> Word TF-IDF linear SVM, no reject and score-only gate; word+char matched solver</p>
+<p><strong>Acceptance.</strong> Freeze calibration and model hashes before test; each test index once; independently rescore predictions; report test threshold failures and lower-cost winners</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X18-heldout-001</code></p><p>Word-only score gate: known selective accuracy 97.76% at 78.24% coverage, 92.8% OOS recall. Word+char: 97.89% at 83.2%, 92.3% OOS recall; 223 additional correct, same 79 wrong accepted known, 5 additional accepted OOS. Combined score+gap gates identical to score-only for both models; no incremental value. Word+char compressed model 8.72 MB vs word 13.65 MB, but slower batch (0.246 s vs 0.066 s). Both hit frozen test safety thresholds, still 156 wrong accepted mixed-population examples for word+char; no autonomous execution. Source authors use a different threshold objective, not a directly comparable baseline.</p><p class='muted'>Report: runs/X18-heldout-001/report.json</p><p class='muted'>Protocol: docs/clinc-routing-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

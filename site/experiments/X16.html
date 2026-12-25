@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X16: Same-model render-matched coarse memory development comparison</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X16: Same-model render-matched coarse memory development comparison</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Explicit coarse live/retracted markings may improve exact evidence selection beyond structured rendering alone; deterministic policy is the strongest baseline for these formal queries</p>
+<p><strong>Baseline.</strong> Same Qwen2.5-0.5B Instruct Q4_K_M raw chronological prose and structured unclassified rows; exact deterministic coarse policy</p>
+<p><strong>Acceptance.</strong> Log all 96 model outputs, gold appears in each option set, deterministic baseline agrees with gold; compare exact and component results without promotion claim</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X16-dev-002</code></p><p>Raw 7/32, structured 7/32, coarse marks 8/32; exact deterministic coarse 32/32. No persuasive practical model benefit from structure or coarse annotation on these formal tasks. All arms only one of four denied/withheld statuses correct even though access guard prevented disclosure. Prefer deterministic gate and answer for formal memory; test model only on genuinely ambiguous natural language extraction/routing.</p><p class='muted'>Report: runs/X16-dev-002/report.json</p><p class='muted'>Protocol: docs/model-memory-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X21: Crash-consistent correction and withdrawal receipts</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X21: Crash-consistent correction and withdrawal receipts</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Atomic local state plus receipt persistence avoids lost acknowledgements and stale concurrent learning updates</p>
+<p><strong>Baseline.</strong> Otherwise identical split state/receipt commit</p>
+<p><strong>Acceptance.</strong> 18 atomic crash cases recover model and receipt; four races consistent; invalid controls unchanged</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q12: Can it identify and test improvements to its own components under controlled budgets?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X21-dev-001</code></p><p>All 36 model states correct; atomic recovered exact receipt in 18/18 versus split 12/18 (six commits with lost acknowledgement). All four writer pairs behaved consistently. Three corrupt snapshots rejected. Atomic checkpoint/receipt transaction improves acknowledged recovery, not necessarily evidence quality.</p><p class='muted'>Report: runs/X21-dev-001/report.json</p><p class='muted'>Protocol: docs/durable-learning-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

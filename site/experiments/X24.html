@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X24: Adaptive stopping with admissible composition bounds</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X24: Adaptive stopping with admissible composition bounds</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>A cheap valid upper bound can decide when further search is unnecessary and support calibrated approximate stopping</p>
+<p><strong>Baseline.</strong> X10 fixed greedy, 160-call repair and independent exhaustive subset oracle</p>
+<p><strong>Acceptance.</strong> All bounds independently admissible, exact modes 48/48, approximate claims honest, four negative controls</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q05: Can AI discover genuinely new useful solutions across domains, rather than paraphrase known ones?</li><li>Q12: Can it identify and test improvements to its own components under controlled budgets?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X24-dev-001</code></p><p>Greedy optimal 30/48; repair 40/48; both exact 48/48. Fractional exact expanded 1964 vs union 2218 but took .080 vs .021s (3.7x slower); simple bound wins on elapsed. Gap2 mode 33/48 optima, coverage regret 9 vs greedy 41, repair 21; all 48 gap&lt;=2 (2 exact, 46 approximate), 35/48 no expansion; time .020s versus union exact .021s, minimal apparent time saving. Do not prefer complex bound solely on nodes.</p><p class='muted'>Report: runs/X24-dev-001/report.json</p><p class='muted'>Protocol: docs/adaptive-search-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

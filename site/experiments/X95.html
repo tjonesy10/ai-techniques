@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X95: Successor-feature goal transfer versus shared empirical replanning</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X95: Successor-feature goal transfer versus shared empirical replanning</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Successor feature GPI transfers to new reward weights nearly as well as empirical replanning under stable dynamics.</p>
+<p><strong>Baseline.</strong> Nearest source, best whole source, empirical replanning, random; privileged true oracle.</p>
+<p><strong>Acceptance.</strong> Stable GPI regret &lt;= 1.10*planner regret+.02 and improves nearest by &gt;=.05 mean return and 6/8 seeds.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X95-dev-001</code></p><p>Registered gate failed: stable GPI regret 0.06163 vs empirical replanner 0.02425 (required &lt;=0.04668), although GPI improved nearest source by 0.30633 mean return and all eight seed means. GPI exceeded best whole source on average by 0.23904 but lost on some individual true-model starts. Under action-row drift GPI regret rose to 0.66629, planner 0.68323; neither stale model is reliable. Fast per-goal GPI (~21.4µs vs ~45.7µs) costs 36,864 bytes plus source policies vs 3,456-byte model and ~529µs precomputation. Nominal timing crossover ~22 goals, not quality matched; prefer model replanning on this tiny problem, and invalidate transfer state when dynamics change.</p><p class='muted'>Report: runs/X95-dev-001/README.md</p><p class='muted'>Protocol: docs/successor-feature-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

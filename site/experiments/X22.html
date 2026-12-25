@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X22: Audit truth and cited support independently</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X22: Audit truth and cited support independently</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Separating truth from stated support rejects correct-but-unjustified reasoning, and disallowing rejected citations prevents error propagation</p>
+<p><strong>Baseline.</strong> Final answer only and global truth only</p>
+<p><strong>Acceptance.</strong> Match all gold and independent entailment oracle; reject fabricated sources, duplicate IDs and tampered output</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li><li>Q12: Can it identify and test improvements to its own components under controlled budgets?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X22-dev-001</code></p><p>Scoped gate correct 96/96 traces, 176/176 steps, 0 false admissions; global truth only 48/96 exact trace and first error, 120/176 steps, 56 false admissions. Answer-only accepts 80 final queries, including 64 traces with invalid steps. This supports auditing inference provenance beyond final answer correctness in the declared formal domain.</p><p class='muted'>Report: runs/X22-dev-001/report.json</p><p class='muted'>Protocol: docs/trace-audit-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

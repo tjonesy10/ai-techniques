@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X11: Persistent retry-safe evidence log development benchmark</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X11: Persistent retry-safe evidence log development benchmark</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade D — D single development run or weak verification</p>
+<div class='card'><h2>Hypothesis</h2><p>A transactional immutable ID ledger preserves exact stored events and X09 outputs across process restart, lost acknowledgement, retry and collision</p>
+<p><strong>Baseline.</strong> Existing in-memory coarse X09 reference and exact original log as integrity oracle</p>
+<p><strong>Acceptance.</strong> All 128 per-case invariants hold, all 16 injected exits observed, eight malformed inputs and eleven judge controls rejected; no independent holdout or production security claims.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X11-dev-001</code></p><p>128/128 retention, exact answers, retry no-ops and collision rollbacks; 16/16 exits; eight malformed inputs and eleven judge controls rejected. Disk-backed reference preserves X09 on this suite, not an X02 completion or unrestricted memory guarantee.</p><p class='muted'>Report: runs/X11-dev-001/report.json</p><p class='muted'>Protocol: docs/persistent-memory-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

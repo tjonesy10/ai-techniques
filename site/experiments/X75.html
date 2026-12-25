@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X75: Finite-horizon reinforcement learning under matched transition budgets</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X75: Finite-horizon reinforcement learning under matched transition budgets</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>A small empirical model and explicit planning improve success per interaction versus one-pass model-free learning on stationary finite navigation tasks; online exploration is not necessarily more efficient than shared offline logs.</p>
+<p><strong>Baseline.</strong> Fixed safe, fixed shortcut, exact known-dynamics DP; random logged offline Q and online epsilon-greedy Q/SARSA.</p>
+<p><strong>Acceptance.</strong> All 384 policy rows and 98,304 rollouts independently replay; no policy exceeds exact optimum; six corrupt controls rejected.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X75-dev-001</code></p><p>Offline model reached mean exact 94.92% and 78.86% at 128 transitions on A/B, vs offline Q 41.42% and 66.42%. At 2048 both exact oracle values (94.97%,84.17%); online model close or equal. Online Q/SARSA lower. Fixed safe 92.62% in A, so model gain small; fixed shortcut 61.41% in B. Stationary structural prior, not generic superiority.</p><p class='muted'>Report: runs/X75-dev-001/README.md</p><p class='muted'>Protocol: docs/rl-sample-efficiency-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

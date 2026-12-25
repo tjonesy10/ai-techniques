@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X31: External NLSat grounded reasoning and restricted language</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X31: External NLSat grounded reasoning and restricted language</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade B — B held-out, independently recounted, single split</p>
+<div class='card'><h2>Hypothesis</h2><p>Exact SAT agrees with independent oracle; verified cheap gate has lower coverage on hard sample; restricted hard unary compiler meets coverage/accuracy thresholds</p>
+<p><strong>Baseline.</strong> Unit propagation plus verified default assignments vs complete DPLL; independent SymPy oracle</p>
+<p><strong>Acceptance.</strong> Zero wrong decided cheap/complete answers vs independent oracle; cheap pair coverage lower on hard; hard text &gt;=90% coverage and &gt;=95% exact label on parsed rows; four negative controls; record all failures</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li><li>Q12: Can it identify and test improvements to its own components under controlled budgets?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X31-heldout-001</code></p><p>Ordinary 453/512 parseable; all 453 label matches and cheap fully resolves all 453. Hard 512/512 source pairs determinate and verified; cheap fully decides 354/512 (69.14%), with 173 formula sides needing fallback. Hard text 512/512 parsed and correct. Hard source last-clause negated-query interpretation only 127/512 correct (reverse 385/512); no fixed orientation valid. Source errors all 59 unknowns: final unit variable out of range. Gate+fallback summed timing higher than unconditional DPLL on hard, lower on ordinary; no measured integrated route latency.</p><p class='muted'>Report: runs/X31-heldout-001/report.json</p><p class='muted'>Protocol: docs/external-logic-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

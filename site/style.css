@@ -1,0 +1,15 @@
+
+:root { --ink:#1c1915; --muted:#5c564c; --paper:#f7f3ea; --card:#fffdf8; --line:#ddd4c4; --accent:#1f6f4a; }
+* { box-sizing:border-box; }
+body { margin:0; font:16px/1.5 Georgia, serif; color:var(--ink); background:var(--paper); }
+header, main, footer { max-width:980px; margin:0 auto; padding:1.2rem; }
+header { border-bottom:1px solid var(--line); }
+nav a { margin-right:1rem; color:var(--accent); }
+h1,h2,h3 { font-weight:normal; }
+.muted { color:var(--muted); }
+.card { background:var(--card); border:1px solid var(--line); padding:1rem; margin:1rem 0; }
+table { width:100%; border-collapse:collapse; font-family:ui-sans-serif, sans-serif; font-size:14px; }
+th, td { border-bottom:1px solid var(--line); text-align:left; padding:.4rem; vertical-align:top; }
+.grade { font-family:ui-sans-serif, sans-serif; font-weight:700; }
+svg { max-width:100%; height:auto; background:white; border:1px solid var(--line); }
+code { font-family:ui-monospace, monospace; font-size:.9em; }

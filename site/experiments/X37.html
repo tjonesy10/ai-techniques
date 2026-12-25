@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X37: Review-only small-model reranking of rejected external intents</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X37: Review-only small-model reranking of rejected external intents</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>A tiny model using top-three intent labels and retrieved training examples improves suggestions on score-rejected CLINC requests without authorizing effects</p>
+<p><strong>Baseline.</strong> Abstain all, forced word SVM top1, nearest example, model choice and agreement</p>
+<p><strong>Acceptance.</strong> Model exceeds both forced baselines on correct known suggestions and lowers wrong known or false OOS proposals against each; 48-row audit and 3 tampering controls</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X37-dev-001</code></p><p>Exploratory registered criterion passes: 15 known correct vs 13 each forced baseline, 6 known wrong vs 11, 3 abstain, 13/24 OOS refused vs zero. Model vs SVM 4 gains 2 losses. 11/24 false OOS suggestions remain. Consensus 11 correct 2 wrong 11 known abstain and 8/24 false OOS. Shortlist gold 19/24. No autonomous routing. Next matched refusal calibration and independent test.</p><p class='muted'>Report: runs/X37-dev-001/README.md</p><p class='muted'>Protocol: docs/model-reranking-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

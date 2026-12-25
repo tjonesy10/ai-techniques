@@ -19,8 +19,14 @@ jobs:
         run: python tools/validate_corpus.py
       - name: Validate resource registry
         run: python tools/validate_resources.py
+      - name: Validate preregistrations
+        run: python tools/validate_prereg.py
       - name: Check findings scoreboard freshness
         run: python tools/build_findings.py --check
+      - name: Check frontier freshness
+        run: python tools/build_frontier.py --check
+      - name: Check lab site freshness
+        run: python tools/build_site.py --check
       - name: Check internal markdown links
         run: python tools/check_markdown_links.py
       - name: Unit tests

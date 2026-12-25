@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X88: Potential-based versus naive reward shaping and exact Q initialization</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X88: Potential-based versus naive reward shaping and exact Q initialization</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Potential shaping improves early task success over sparse reward in both maps at 1024 transitions; equivalent Q init matches shaping; nonpotential bonus may change optimal action sets.</p>
+<p><strong>Baseline.</strong> Sparse Q with zero initialization, Q with potential initialization, naive progress-only bonus, BFS/DP reference</p>
+<p><strong>Acceptance.</strong> Shape beats base in both maps at 1024; shaped/init trajectories and tables match within 1e-8; base/shaped optimal action sets match all state-horizons; reject five corrupt controls.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X88-dev-001</code></p><p>At 1024 transitions open/wall base 14.84/13.02% vs shaped/init 100/52.43%; by 16384 base 100/100 vs shaped/init 100/84.90%; naive declines to 1.56/6.25%. Fixed potential equivalence reproduced; simplest equivalent init wins on complexity, not established speed. Naive disagrees with base in 2837/9728 state-horizon comparisons.</p><p class='muted'>Report: runs/X88-dev-001/README.md</p><p class='muted'>Protocol: docs/reward-shaping-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>
