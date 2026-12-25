@@ -1,0 +1,17 @@
+# X09: retain history, retract claims, compare simple state mechanisms
+
+The X07 schema did not model a correction that invalidates a particular assertion. Add one operation, not a graph database: `retract(target)`. A qualifying retraction removes only its target assertion from the live set, not the stored log. Retractions and assertions qualify if their observed time <= knowledge cutoff and effective time <= query time. A retraction scoped to one key cannot invalidate another key. Retractions cannot themselves be retracted in this contract. `withhold` is the existing monotonic synthetic suppression, not physical deletion. Input IDs unique, scalar typed values, known earlier target is an expected producer contract; dangling targets are harmless to current state.
+
+Snapshot picks the highest remaining effective time. Prior picks the next distinct effective time (or unknown). All evidence at the selected time is retained; disagreeing typed values at that time cause conflict. A prior query is not a causal explanation of supersession; it is the previous currently valid effective-time group as known at the query cutoff. No fine relations or inference about authority are implemented. Authorization denied and withhold precede any answer.
+
+## Frozen test
+
+The 16 public constructive templates in `benchmarks/retraction/fixtures.py` are authored before execution. Eight variants each rename all identifiers, shift times, permute source ordering, and introduce five unrelated-key events; the expected answer is transformed directly from template gold, not inferred by any candidate. Thus 128 cases are correlated development tests, not 128 independently authored held-out observations. Seeds 0 through 7; preserve every result. Three alternatives see identical structured events and queries:
+
+- Strong chronological retrieval: key, observed/effective cutoff, authorization, suppression, prior grouping, type-exact conflicts; does not interpret explicit retractions.
+- Coarse state: same contract with qualifying target invalidation. All source records retained.
+- SQL reference: independently expressed same coarse rules with anti-join, selected timestamp group and original typed JSON values. Same contributor wrote both; this is implementation cross-check, not independent authorship. SQLite in memory for each case, no durability/scale claim.
+
+All policies use the same exact output contract and existing judge. No LLM, rendering comparison or model claims. Gold via fixtures; test candidates receive no expected data. Sixteen templates cover ordinary current/prior, explicit rollback, conflict resolution, delayed and future-effective corrections, type-exact conflict, withheld/denied, prior conflict, corroboration, irrelevant-key targeting and restoration. Include negative controls from X07. No resources beyond local CPU.
+
+Predictions: coarse and SQL pass 128/128, have no disclosures, agree exactly; chronological retrieval fails only where qualifying retractions matter and ties otherwise. Coarse state should not require fine-grained relations for these particular queries. If any prediction fails, preserve the result before changes. Report acceptance, failures by template, disclosure and exact cross-check disagreement, not significance or performance/energy. A same-model, render-matched experiment and independently authored holdout remain future X02 work. Execute `python3 benchmarks/retraction/evaluate.py --out runs/X09-dev-001/report.json`.
