@@ -1,0 +1,46 @@
+{
+  "models": {
+    "mdlm": {
+      "repo": "kuleshov-group/mdlm-no_flashattn-fp32-owt",
+      "revision": "60054720485e8aa080d5d2f3eaebafe1b829afb9",
+      "files": {
+        "README.md": {
+          "size": 2589,
+          "digest_type": "sha256",
+          "digest": "01140004f880c832e05bbc0677b48e8ab5d427458e9ea1465a5184610d476f41"
+        },
+        "config.json": {
+          "size": 509,
+          "digest_type": "sha256",
+          "digest": "98fc783ea75c3c13987599d137ca98b7a67b80499633598608f6d122395bf208"
+        },
+        "configuration_mdlm.py": {
+          "size": 740,
+          "digest_type": "sha256",
+          "digest": "0b1fe1d01c0ca375e1b24e06926a78e436b465b12448749cfbaa76318499cec2"
+        },
+        "modeling_mdlm_2.py": {
+          "size": 14490,
+          "digest_type": "sha256",
+          "digest": "6601120af980cae8c90e4c92367ee8b419c0b7a963d1c8f5a568a192226d36fc"
+        },
+        "model.safetensors": {
+          "size": 678522728,
+          "digest_type": "sha256",
+          "digest": "47149e73f7552f39ea9776dbe74d925d25237bcf2ed2e2ec03cdff9d51c82aa4"
+        }
+      }
+    },
+    "gpt2": {
+      "repo": "openai-community/gpt2",
+      "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "files": {
+        "tokenizer.json": {
+          "size": 1355256,
+          "digest_type": "sha256",
+          "digest": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+        }
+      }
+    }
+  }
+}
