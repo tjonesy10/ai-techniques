@@ -9,18 +9,18 @@ This is a structural summary of recorded experiments, not an independent scienti
 | Ledger | Count |
 |---|---:|
 | `questions` | 14 |
-| `papers` | 67 |
-| `techniques` | 67 |
-| `results` | 67 |
-| `limitations` | 67 |
+| `papers` | 68 |
+| `techniques` | 68 |
+| `results` | 68 |
+| `limitations` | 68 |
 | `artifacts` | 64 |
-| `architectures` | 56 |
+| `architectures` | 57 |
 | `relationships` | 27 |
-| `experiments` | 83 |
-| `discoveries` | 13 |
-| `runs` | 75 |
+| `experiments` | 84 |
+| `discoveries` | 14 |
+| `runs` | 76 |
 
-Experiments: 83 (9 planned, 51 development completed, 23 held-out completed). Runs: 75 (74 completed, 1 aborted).
+Experiments: 84 (9 planned, 52 development completed, 23 held-out completed). Runs: 76 (75 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -127,3 +127,4 @@ A negative result is retained; it is not a missing experiment.
 | X81 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q11… | Fixed smallest-margin and random quotas, uniform exploratory logging, full feedback learned bin scores, cheap/rich standalone and hindsight… | Quota-limited contextual bandit feedback for specialist routing on digits | Negative result: adaptive training reward improves ~13.38/13.75 per 450 clean/mask at same 225 rich calls, but frozen adaptive ties fixed margin and full-feedback routes in all 4 cells (408/436 clean; 374/407 mask). Cle… | 1.424s candidate test, 1.492s audit, 1.548s refit, peak cumulative child RSS 143,328 KiB. Cheap/rich scoring clean .000687/.04830s, mask .000292/.05870s (one batch; cold overhead… | [run](../runs/X81-heldout-001/README.md) · [protocol](contextual-bandit-learning-proving-ground.md) |
 | X82 | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Exact enumeration, fixed lex truncated scan, unique random candidates, supervised exact-teacher imitation, policy gradient with and without… | Multi-step verified arithmetic: policy gradient versus exact-teacher supervision | Under eight terminal candidates, supervised 52.93%/46.09% on U/M vs plain RL 19.73%/32.42%, critic RL 18.75%/34.38%, random 14.06%/10.94%, lex 17.97%/10.94%. Learned baseline inconsistent across mixes. Exact scan 100%,… | All 24 fits 2.124s wall; candidate 2.525s, audit 1.476s; 33,152 KiB peak cumulative child RSS. Posthoc 3-repeat illustrative timing exact scan median .00836/.00781s on U/M 128 tas… | [run](../runs/X82-dev-001/README.md) · [protocol](verifiable-policy-gradient-proving-ground.md) |
 | X88 | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Sparse Q with zero initialization, Q with potential initialization, naive progress-only bonus, BFS/DP reference | Potential-based versus naive reward shaping and exact Q initialization | At 1024 transitions open/wall base 14.84/13.02% vs shaped/init 100/52.43%; by 16384 base 100/100 vs shaped/init 100/84.90%; naive declines to 1.56/6.25%. Fixed potential equivalence reproduced; simplest equivalent init… | Candidate 1.725s wall, audit 1.395s, 19,712 KiB cumulative child RSS, per-arm process seconds recorded. No power, fees or external calls in workload. | [run](../runs/X88-dev-001/README.md) · [protocol](reward-shaping-proving-ground.md) |
+| X89 | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Individual-global, group-global, group-local, broadcast-global, broadcast-local, central-global; exact policy-class oracle. | Multi-team contextual-bandit credit and communication boundaries | Local at 512 group-local 100%, group-global 96.875%, central 53.125%; cross at 2048 broadcast-local 100%, group-global 50%, group-local 24.22%. At 8192 cross group global hits 50% class ceiling while group-local 26.56%;… | 3.068s candidate, 5.039s audit wall, cumulative child RSS 14308 KiB, per-arm CPU; logical table entries 16/32/64/256, payload 0/8/10/8 bits each, no measured network/energy. | [run](../runs/X89-dev-001/README.md) · [protocol](multi-team-bandit-proving-ground.md) |
