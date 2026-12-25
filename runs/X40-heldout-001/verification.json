@@ -1,0 +1,44 @@
+{
+  "instances": 16,
+  "checkpoints": 30,
+  "events": 189,
+  "methods": {
+    "fresh": {
+      "valid": 189,
+      "optimal": 189,
+      "excess": 0,
+      "reused": 0,
+      "expanded": 17222,
+      "tested": 0,
+      "ns": 78194365
+    },
+    "whole": {
+      "valid": 189,
+      "optimal": 189,
+      "excess": 0,
+      "reused": 6,
+      "expanded": 17052,
+      "tested": 189,
+      "ns": 76182461
+    },
+    "tail": {
+      "valid": 189,
+      "optimal": 189,
+      "excess": 0,
+      "reused": 37,
+      "expanded": 15297,
+      "tested": 1283,
+      "ns": 69266650
+    },
+    "bridge": {
+      "valid": 189,
+      "optimal": 178,
+      "excess": 22,
+      "reused": 189,
+      "expanded": 701,
+      "tested": 12449,
+      "ns": 6310927
+    }
+  },
+  "corruptions_rejected": 2
+}
