@@ -1,0 +1,107 @@
+{
+  "pool": {
+    "svm-0.5": {
+      "known_abstain": 542,
+      "known_correct": 343,
+      "known_wrong": 70,
+      "oos_refused": 824,
+      "oos_false": 80
+    },
+    "svm-0.9": {
+      "known_abstain": 542,
+      "known_correct": 343,
+      "known_wrong": 70,
+      "oos_refused": 824,
+      "oos_false": 80
+    },
+    "nearest-0.5": {
+      "known_abstain": 955,
+      "oos_refused": 904
+    },
+    "nearest-0.9": {
+      "known_abstain": 955,
+      "oos_refused": 904
+    },
+    "logistic-0.5": {
+      "known_correct": 633,
+      "known_abstain": 176,
+      "known_wrong": 146,
+      "oos_refused": 651,
+      "oos_false": 253
+    },
+    "logistic-0.9": {
+      "known_correct": 595,
+      "known_abstain": 241,
+      "known_wrong": 119,
+      "oos_refused": 723,
+      "oos_false": 181
+    }
+  },
+  "sample": {
+    "svm-0.5": {
+      "known_correct": 9,
+      "known_abstain": 13,
+      "known_wrong": 2,
+      "oos_refused": 22,
+      "oos_false": 2
+    },
+    "svm-0.9": {
+      "known_correct": 9,
+      "known_abstain": 13,
+      "known_wrong": 2,
+      "oos_refused": 22,
+      "oos_false": 2
+    },
+    "nearest-0.5": {
+      "known_abstain": 24,
+      "oos_refused": 24
+    },
+    "nearest-0.9": {
+      "known_abstain": 24,
+      "oos_refused": 24
+    },
+    "logistic-0.5": {
+      "known_correct": 15,
+      "known_abstain": 6,
+      "known_wrong": 3,
+      "oos_refused": 16,
+      "oos_false": 8
+    },
+    "logistic-0.9": {
+      "known_correct": 15,
+      "known_abstain": 7,
+      "known_wrong": 2,
+      "oos_refused": 18,
+      "oos_false": 6
+    },
+    "qwen": {
+      "known_correct": 9,
+      "oos_refused": 9,
+      "known_abstain": 6,
+      "known_wrong": 9,
+      "oos_false": 15
+    },
+    "svm-forced": {
+      "known_correct": 17,
+      "known_wrong": 7,
+      "oos_false": 24
+    },
+    "nearest-forced": {
+      "known_wrong": 12,
+      "known_correct": 12,
+      "oos_false": 24
+    },
+    "logistic-forced": {
+      "known_correct": 17,
+      "known_wrong": 7,
+      "oos_false": 24
+    }
+  },
+  "pool_n": 1859,
+  "model_calls": 48,
+  "shortlist_known": 20,
+  "tokens": 7294,
+  "generated": 96,
+  "model_call_seconds": 32.640095362001375,
+  "controls": 2
+}
