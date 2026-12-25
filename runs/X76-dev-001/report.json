@@ -1,0 +1,1013 @@
+{
+  "aggregates": {
+    "S": {
+      "biased": {
+        "128": {
+          "batch_q": {
+            "max": 0.872154,
+            "mean": 0.73859,
+            "min": 0.534362,
+            "sample_reads": 2048,
+            "unsupported_episodes": 144,
+            "wins": 760
+          },
+          "indexed": {
+            "max": 0.872154,
+            "mean": 0.73859,
+            "min": 0.534362,
+            "sample_reads": 1024,
+            "unsupported_episodes": 144,
+            "wins": 760
+          },
+          "indexed3": {
+            "max": 0.851968,
+            "mean": 0.831309,
+            "min": 0.686694,
+            "sample_reads": 1024,
+            "unsupported_episodes": 91,
+            "wins": 845
+          },
+          "oracle": {
+            "max": 0.90792,
+            "mean": 0.90792,
+            "min": 0.90792,
+            "sample_reads": 0,
+            "unsupported_episodes": 124,
+            "wins": 925
+          },
+          "phase": {
+            "max": 0.872154,
+            "mean": 0.656979,
+            "min": 0.422263,
+            "sample_reads": 1024,
+            "unsupported_episodes": 268,
+            "wins": 656
+          },
+          "pooled": {
+            "max": 0.815104,
+            "mean": 0.606985,
+            "min": 0.422365,
+            "sample_reads": 1024,
+            "unsupported_episodes": 626,
+            "wins": 610
+          },
+          "q1": {
+            "max": 0.905216,
+            "mean": 0.828606,
+            "min": 0.686694,
+            "sample_reads": 1024,
+            "unsupported_episodes": 83,
+            "wins": 855
+          },
+          "q8": {
+            "max": 0.872154,
+            "mean": 0.799641,
+            "min": 0.619725,
+            "sample_reads": 8192,
+            "unsupported_episodes": 89,
+            "wins": 820
+          },
+          "safe": {
+            "max": 0.851968,
+            "mean": 0.851968,
+            "min": 0.851968,
+            "sample_reads": 0,
+            "unsupported_episodes": 91,
+            "wins": 868
+          },
+          "shortcut": {
+            "max": 0.274625,
+            "mean": 0.274625,
+            "min": 0.274625,
+            "sample_reads": 0,
+            "unsupported_episodes": 755,
+            "wins": 291
+          }
+        },
+        "2048": {
+          "batch_q": {
+            "max": 0.891594,
+            "mean": 0.824293,
+            "min": 0.687373,
+            "sample_reads": 32768,
+            "unsupported_episodes": 0,
+            "wins": 848
+          },
+          "indexed": {
+            "max": 0.891594,
+            "mean": 0.824293,
+            "min": 0.687373,
+            "sample_reads": 16384,
+            "unsupported_episodes": 0,
+            "wins": 848
+          },
+          "indexed3": {
+            "max": 0.905216,
+            "mean": 0.850694,
+            "min": 0.765133,
+            "sample_reads": 16384,
+            "unsupported_episodes": 2,
+            "wins": 868
+          },
+          "oracle": {
+            "max": 0.90792,
+            "mean": 0.90792,
+            "min": 0.90792,
+            "sample_reads": 0,
+            "unsupported_episodes": 25,
+            "wins": 925
+          },
+          "phase": {
+            "max": 0.906298,
+            "mean": 0.877797,
+            "min": 0.738362,
+            "sample_reads": 16384,
+            "unsupported_episodes": 24,
+            "wins": 888
+          },
+          "pooled": {
+            "max": 0.90792,
+            "mean": 0.906384,
+            "min": 0.900547,
+            "sample_reads": 16384,
+            "unsupported_episodes": 38,
+            "wins": 920
+          },
+          "q1": {
+            "max": 0.907379,
+            "mean": 0.879506,
+            "min": 0.751206,
+            "sample_reads": 16384,
+            "unsupported_episodes": 1,
+            "wins": 886
+          },
+          "q8": {
+            "max": 0.891594,
+            "mean": 0.830365,
+            "min": 0.687373,
+            "sample_reads": 131072,
+            "unsupported_episodes": 0,
+            "wins": 845
+          },
+          "safe": {
+            "max": 0.851968,
+            "mean": 0.851968,
+            "min": 0.851968,
+            "sample_reads": 0,
+            "unsupported_episodes": 2,
+            "wins": 868
+          },
+          "shortcut": {
+            "max": 0.274625,
+            "mean": 0.274625,
+            "min": 0.274625,
+            "sample_reads": 0,
+            "unsupported_episodes": 580,
+            "wins": 291
+          }
+        },
+        "512": {
+          "batch_q": {
+            "max": 0.844582,
+            "mean": 0.722735,
+            "min": 0.566717,
+            "sample_reads": 8192,
+            "unsupported_episodes": 4,
+            "wins": 776
+          },
+          "indexed": {
+            "max": 0.844582,
+            "mean": 0.722735,
+            "min": 0.566717,
+            "sample_reads": 4096,
+            "unsupported_episodes": 4,
+            "wins": 776
+          },
+          "indexed3": {
+            "max": 0.851968,
+            "mean": 0.781922,
+            "min": 0.61727,
+            "sample_reads": 4096,
+            "unsupported_episodes": 8,
+            "wins": 801
+          },
+          "oracle": {
+            "max": 0.90792,
+            "mean": 0.90792,
+            "min": 0.90792,
+            "sample_reads": 0,
+            "unsupported_episodes": 53,
+            "wins": 925
+          },
+          "phase": {
+            "max": 0.906298,
+            "mean": 0.73912,
+            "min": 0.572957,
+            "sample_reads": 4096,
+            "unsupported_episodes": 144,
+            "wins": 757
+          },
+          "pooled": {
+            "max": 0.906298,
+            "mean": 0.74209,
+            "min": 0.422365,
+            "sample_reads": 4096,
+            "unsupported_episodes": 238,
+            "wins": 773
+          },
+          "q1": {
+            "max": 0.905216,
+            "mean": 0.876044,
+            "min": 0.848896,
+            "sample_reads": 4096,
+            "unsupported_episodes": 8,
+            "wins": 893
+          },
+          "q8": {
+            "max": 0.881264,
+            "mean": 0.821591,
+            "min": 0.623626,
+            "sample_reads": 32768,
+            "unsupported_episodes": 4,
+            "wins": 856
+          },
+          "safe": {
+            "max": 0.851968,
+            "mean": 0.851968,
+            "min": 0.851968,
+            "sample_reads": 0,
+            "unsupported_episodes": 8,
+            "wins": 868
+          },
+          "shortcut": {
+            "max": 0.274625,
+            "mean": 0.274625,
+            "min": 0.274625,
+            "sample_reads": 0,
+            "unsupported_episodes": 632,
+            "wins": 291
+          }
+        }
+      },
+      "random": {
+        "128": {
+          "batch_q": {
+            "max": 0.868557,
+            "mean": 0.780922,
+            "min": 0.567299,
+            "sample_reads": 2048,
+            "unsupported_episodes": 224,
+            "wins": 816
+          },
+          "indexed": {
+            "max": 0.868557,
+            "mean": 0.780922,
+            "min": 0.567299,
+            "sample_reads": 1024,
+            "unsupported_episodes": 224,
+            "wins": 816
+          },
+          "indexed3": {
+            "max": 0.614006,
+            "mean": 0.545425,
+            "min": 0.421782,
+            "sample_reads": 1024,
+            "unsupported_episodes": 87,
+            "wins": 566
+          },
+          "oracle": {
+            "max": 0.90792,
+            "mean": 0.90792,
+            "min": 0.90792,
+            "sample_reads": 0,
+            "unsupported_episodes": 472,
+            "wins": 925
+          },
+          "phase": {
+            "max": 0.899466,
+            "mean": 0.785092,
+            "min": 0.583123,
+            "sample_reads": 1024,
+            "unsupported_episodes": 340,
+            "wins": 793
+          },
+          "pooled": {
+            "max": 0.90792,
+            "mean": 0.862774,
+            "min": 0.639683,
+            "sample_reads": 1024,
+            "unsupported_episodes": 480,
+            "wins": 889
+          },
+          "q1": {
+            "max": 0.56385,
+            "mean": 0.443732,
+            "min": 0.392925,
+            "sample_reads": 1024,
+            "unsupported_episodes": 13,
+            "wins": 460
+          },
+          "q8": {
+            "max": 0.618096,
+            "mean": 0.516699,
+            "min": 0.422365,
+            "sample_reads": 8192,
+            "unsupported_episodes": 24,
+            "wins": 532
+          },
+          "safe": {
+            "max": 0.851968,
+            "mean": 0.851968,
+            "min": 0.851968,
+            "sample_reads": 0,
+            "unsupported_episodes": 472,
+            "wins": 868
+          },
+          "shortcut": {
+            "max": 0.274625,
+            "mean": 0.274625,
+            "min": 0.274625,
+            "sample_reads": 0,
+            "unsupported_episodes": 0,
+            "wins": 291
+          }
+        },
+        "2048": {
+          "batch_q": {
+            "max": 0.905216,
+            "mean": 0.858186,
+            "min": 0.76425,
+            "sample_reads": 32768,
+            "unsupported_episodes": 14,
+            "wins": 878
+          },
+          "indexed": {
+            "max": 0.905216,
+            "mean": 0.858186,
+            "min": 0.76425,
+            "sample_reads": 16384,
+            "unsupported_episodes": 14,
+            "wins": 878
+          },
+          "indexed3": {
+            "max": 0.869171,
+            "mean": 0.799757,
+            "min": 0.716965,
+            "sample_reads": 16384,
+            "unsupported_episodes": 9,
+            "wins": 817
+          },
+          "oracle": {
+            "max": 0.90792,
+            "mean": 0.90792,
+            "min": 0.90792,
+            "sample_reads": 0,
+            "unsupported_episodes": 70,
+            "wins": 925
+          },
+          "phase": {
+            "max": 0.90792,
+            "mean": 0.885745,
+            "min": 0.86434,
+            "sample_reads": 16384,
+            "unsupported_episodes": 29,
+            "wins": 891
+          },
+          "pooled": {
+            "max": 0.90792,
+            "mean": 0.90792,
+            "min": 0.90792,
+            "sample_reads": 16384,
+            "unsupported_episodes": 78,
+            "wins": 927
+          },
+          "q1": {
+            "max": 0.763709,
+            "mean": 0.654396,
+            "min": 0.584389,
+            "sample_reads": 16384,
+            "unsupported_episodes": 0,
+            "wins": 665
+          },
+          "q8": {
+            "max": 0.892093,
+            "mean": 0.859825,
+            "min": 0.809075,
+            "sample_reads": 131072,
+            "unsupported_episodes": 10,
+            "wins": 877
+          },
+          "safe": {
+            "max": 0.851968,
+            "mean": 0.851968,
+            "min": 0.851968,
+            "sample_reads": 0,
+            "unsupported_episodes": 62,
+            "wins": 868
+          },
+          "shortcut": {
+            "max": 0.274625,
+            "mean": 0.274625,
+            "min": 0.274625,
+            "sample_reads": 0,
+            "unsupported_episodes": 0,
+            "wins": 291
+          }
+        },
+        "512": {
+          "batch_q": {
+            "max": 0.877158,
+            "mean": 0.817412,
+            "min": 0.764291,
+            "sample_reads": 8192,
+            "unsupported_episodes": 100,
+            "wins": 857
+          },
+          "indexed": {
+            "max": 0.877158,
+            "mean": 0.817412,
+            "min": 0.764291,
+            "sample_reads": 4096,
+            "unsupported_episodes": 100,
+            "wins": 857
+          },
+          "indexed3": {
+            "max": 0.843366,
+            "mean": 0.704308,
+            "min": 0.563642,
+            "sample_reads": 4096,
+            "unsupported_episodes": 73,
+            "wins": 749
+          },
+          "oracle": {
+            "max": 0.90792,
+            "mean": 0.90792,
+            "min": 0.90792,
+            "sample_reads": 0,
+            "unsupported_episodes": 228,
+            "wins": 925
+          },
+          "phase": {
+            "max": 0.906298,
+            "mean": 0.847587,
+            "min": 0.761834,
+            "sample_reads": 4096,
+            "unsupported_episodes": 149,
+            "wins": 864
+          },
+          "pooled": {
+            "max": 0.90792,
+            "mean": 0.900547,
+            "min": 0.871056,
+            "sample_reads": 4096,
+            "unsupported_episodes": 224,
+            "wins": 924
+          },
+          "q1": {
+            "max": 0.595754,
+            "mean": 0.541367,
+            "min": 0.421317,
+            "sample_reads": 4096,
+            "unsupported_episodes": 4,
+            "wins": 571
+          },
+          "q8": {
+            "max": 0.877158,
+            "mean": 0.74293,
+            "min": 0.60087,
+            "sample_reads": 32768,
+            "unsupported_episodes": 76,
+            "wins": 762
+          },
+          "safe": {
+            "max": 0.851968,
+            "mean": 0.851968,
+            "min": 0.851968,
+            "sample_reads": 0,
+            "unsupported_episodes": 233,
+            "wins": 868
+          },
+          "shortcut": {
+            "max": 0.274625,
+            "mean": 0.274625,
+            "min": 0.274625,
+            "sample_reads": 0,
+            "unsupported_episodes": 0,
+            "wins": 291
+          }
+        }
+      }
+    },
+    "V": {
+      "biased": {
+        "128": {
+          "batch_q": {
+            "max": 0.909165,
+            "mean": 0.662306,
+            "min": 0.327715,
+            "sample_reads": 2048,
+            "unsupported_episodes": 59,
+            "wins": 664
+          },
+          "indexed": {
+            "max": 0.909165,
+            "mean": 0.662306,
+            "min": 0.327715,
+            "sample_reads": 1024,
+            "unsupported_episodes": 59,
+            "wins": 664
+          },
+          "indexed3": {
+            "max": 0.695643,
+            "mean": 0.45899,
+            "min": 0.425182,
+            "sample_reads": 1024,
+            "unsupported_episodes": 104,
+            "wins": 483
+          },
+          "oracle": {
+            "max": 0.961134,
+            "mean": 0.961134,
+            "min": 0.961134,
+            "sample_reads": 0,
+            "unsupported_episodes": 530,
+            "wins": 988
+          },
+          "phase": {
+            "max": 0.909165,
+            "mean": 0.700506,
+            "min": 0.292867,
+            "sample_reads": 1024,
+            "unsupported_episodes": 345,
+            "wins": 713
+          },
+          "pooled": {
+            "max": 0.916551,
+            "mean": 0.713425,
+            "min": 0.296305,
+            "sample_reads": 1024,
+            "unsupported_episodes": 297,
+            "wins": 717
+          },
+          "q1": {
+            "max": 0.909165,
+            "mean": 0.592425,
+            "min": 0.246564,
+            "sample_reads": 1024,
+            "unsupported_episodes": 59,
+            "wins": 604
+          },
+          "q8": {
+            "max": 0.909165,
+            "mean": 0.706896,
+            "min": 0.425182,
+            "sample_reads": 8192,
+            "unsupported_episodes": 59,
+            "wins": 711
+          },
+          "safe": {
+            "max": 0.425182,
+            "mean": 0.425182,
+            "min": 0.425182,
+            "sample_reads": 0,
+            "unsupported_episodes": 104,
+            "wins": 445
+          },
+          "shortcut": {
+            "max": 0.027,
+            "mean": 0.027,
+            "min": 0.027,
+            "sample_reads": 0,
+            "unsupported_episodes": 662,
+            "wins": 13
+          }
+        },
+        "2048": {
+          "batch_q": {
+            "max": 0.960837,
+            "mean": 0.907745,
+            "min": 0.764737,
+            "sample_reads": 32768,
+            "unsupported_episodes": 6,
+            "wins": 934
+          },
+          "indexed": {
+            "max": 0.960837,
+            "mean": 0.907745,
+            "min": 0.764737,
+            "sample_reads": 16384,
+            "unsupported_episodes": 6,
+            "wins": 934
+          },
+          "indexed3": {
+            "max": 0.909165,
+            "mean": 0.859064,
+            "min": 0.631234,
+            "sample_reads": 16384,
+            "unsupported_episodes": 8,
+            "wins": 881
+          },
+          "oracle": {
+            "max": 0.961134,
+            "mean": 0.961134,
+            "min": 0.961134,
+            "sample_reads": 0,
+            "unsupported_episodes": 40,
+            "wins": 988
+          },
+          "phase": {
+            "max": 0.960837,
+            "mean": 0.949282,
+            "min": 0.90941,
+            "sample_reads": 16384,
+            "unsupported_episodes": 51,
+            "wins": 975
+          },
+          "pooled": {
+            "max": 0.961134,
+            "mean": 0.921911,
+            "min": 0.914847,
+            "sample_reads": 16384,
+            "unsupported_episodes": 19,
+            "wins": 945
+          },
+          "q1": {
+            "max": 0.953698,
+            "mean": 0.89589,
+            "min": 0.741247,
+            "sample_reads": 16384,
+            "unsupported_episodes": 6,
+            "wins": 906
+          },
+          "q8": {
+            "max": 0.959042,
+            "mean": 0.909205,
+            "min": 0.787533,
+            "sample_reads": 131072,
+            "unsupported_episodes": 6,
+            "wins": 925
+          },
+          "safe": {
+            "max": 0.425182,
+            "mean": 0.425182,
+            "min": 0.425182,
+            "sample_reads": 0,
+            "unsupported_episodes": 8,
+            "wins": 445
+          },
+          "shortcut": {
+            "max": 0.027,
+            "mean": 0.027,
+            "min": 0.027,
+            "sample_reads": 0,
+            "unsupported_episodes": 251,
+            "wins": 13
+          }
+        },
+        "512": {
+          "batch_q": {
+            "max": 0.951325,
+            "mean": 0.770618,
+            "min": 0.292314,
+            "sample_reads": 8192,
+            "unsupported_episodes": 13,
+            "wins": 807
+          },
+          "indexed": {
+            "max": 0.951325,
+            "mean": 0.770618,
+            "min": 0.292314,
+            "sample_reads": 4096,
+            "unsupported_episodes": 13,
+            "wins": 807
+          },
+          "indexed3": {
+            "max": 0.867608,
+            "mean": 0.627979,
+            "min": 0.425182,
+            "sample_reads": 4096,
+            "unsupported_episodes": 13,
+            "wins": 646
+          },
+          "oracle": {
+            "max": 0.961134,
+            "mean": 0.961134,
+            "min": 0.961134,
+            "sample_reads": 0,
+            "unsupported_episodes": 119,
+            "wins": 988
+          },
+          "phase": {
+            "max": 0.953602,
+            "mean": 0.827033,
+            "min": 0.296305,
+            "sample_reads": 4096,
+            "unsupported_episodes": 135,
+            "wins": 844
+          },
+          "pooled": {
+            "max": 0.953885,
+            "mean": 0.764191,
+            "min": 0.296305,
+            "sample_reads": 4096,
+            "unsupported_episodes": 83,
+            "wins": 784
+          },
+          "q1": {
+            "max": 0.951325,
+            "mean": 0.816589,
+            "min": 0.636606,
+            "sample_reads": 4096,
+            "unsupported_episodes": 13,
+            "wins": 849
+          },
+          "q8": {
+            "max": 0.949667,
+            "mean": 0.872745,
+            "min": 0.636606,
+            "sample_reads": 32768,
+            "unsupported_episodes": 13,
+            "wins": 897
+          },
+          "safe": {
+            "max": 0.425182,
+            "mean": 0.425182,
+            "min": 0.425182,
+            "sample_reads": 0,
+            "unsupported_episodes": 13,
+            "wins": 445
+          },
+          "shortcut": {
+            "max": 0.027,
+            "mean": 0.027,
+            "min": 0.027,
+            "sample_reads": 0,
+            "unsupported_episodes": 280,
+            "wins": 13
+          }
+        }
+      },
+      "random": {
+        "128": {
+          "batch_q": {
+            "max": 0.881585,
+            "mean": 0.64492,
+            "min": 0.428831,
+            "sample_reads": 2048,
+            "unsupported_episodes": 298,
+            "wins": 669
+          },
+          "indexed": {
+            "max": 0.881585,
+            "mean": 0.64492,
+            "min": 0.428831,
+            "sample_reads": 1024,
+            "unsupported_episodes": 298,
+            "wins": 669
+          },
+          "indexed3": {
+            "max": 0.57813,
+            "mean": 0.284086,
+            "min": 0.229815,
+            "sample_reads": 1024,
+            "unsupported_episodes": 265,
+            "wins": 273
+          },
+          "oracle": {
+            "max": 0.961134,
+            "mean": 0.961134,
+            "min": 0.961134,
+            "sample_reads": 0,
+            "unsupported_episodes": 687,
+            "wins": 988
+          },
+          "phase": {
+            "max": 0.901475,
+            "mean": 0.741409,
+            "min": 0.429146,
+            "sample_reads": 1024,
+            "unsupported_episodes": 573,
+            "wins": 775
+          },
+          "pooled": {
+            "max": 0.961134,
+            "mean": 0.749872,
+            "min": 0.628774,
+            "sample_reads": 1024,
+            "unsupported_episodes": 654,
+            "wins": 759
+          },
+          "q1": {
+            "max": 0.474574,
+            "mean": 0.301523,
+            "min": 0.089929,
+            "sample_reads": 1024,
+            "unsupported_episodes": 107,
+            "wins": 317
+          },
+          "q8": {
+            "max": 0.873755,
+            "mean": 0.596732,
+            "min": 0.416231,
+            "sample_reads": 8192,
+            "unsupported_episodes": 169,
+            "wins": 602
+          },
+          "safe": {
+            "max": 0.425182,
+            "mean": 0.425182,
+            "min": 0.425182,
+            "sample_reads": 0,
+            "unsupported_episodes": 661,
+            "wins": 445
+          },
+          "shortcut": {
+            "max": 0.027,
+            "mean": 0.027,
+            "min": 0.027,
+            "sample_reads": 0,
+            "unsupported_episodes": 43,
+            "wins": 13
+          }
+        },
+        "2048": {
+          "batch_q": {
+            "max": 0.953451,
+            "mean": 0.944934,
+            "min": 0.888725,
+            "sample_reads": 32768,
+            "unsupported_episodes": 17,
+            "wins": 969
+          },
+          "indexed": {
+            "max": 0.953451,
+            "mean": 0.944934,
+            "min": 0.888725,
+            "sample_reads": 16384,
+            "unsupported_episodes": 17,
+            "wins": 969
+          },
+          "indexed3": {
+            "max": 0.951325,
+            "mean": 0.937414,
+            "min": 0.909165,
+            "sample_reads": 16384,
+            "unsupported_episodes": 12,
+            "wins": 969
+          },
+          "oracle": {
+            "max": 0.961134,
+            "mean": 0.961134,
+            "min": 0.961134,
+            "sample_reads": 0,
+            "unsupported_episodes": 55,
+            "wins": 988
+          },
+          "phase": {
+            "max": 0.960837,
+            "mean": 0.954073,
+            "min": 0.951944,
+            "sample_reads": 16384,
+            "unsupported_episodes": 49,
+            "wins": 979
+          },
+          "pooled": {
+            "max": 0.916551,
+            "mean": 0.746202,
+            "min": 0.643992,
+            "sample_reads": 16384,
+            "unsupported_episodes": 66,
+            "wins": 757
+          },
+          "q1": {
+            "max": 0.937092,
+            "mean": 0.91231,
+            "min": 0.835939,
+            "sample_reads": 16384,
+            "unsupported_episodes": 4,
+            "wins": 946
+          },
+          "q8": {
+            "max": 0.941815,
+            "mean": 0.93398,
+            "min": 0.91493,
+            "sample_reads": 131072,
+            "unsupported_episodes": 6,
+            "wins": 954
+          },
+          "safe": {
+            "max": 0.425182,
+            "mean": 0.425182,
+            "min": 0.425182,
+            "sample_reads": 0,
+            "unsupported_episodes": 53,
+            "wins": 445
+          },
+          "shortcut": {
+            "max": 0.027,
+            "mean": 0.027,
+            "min": 0.027,
+            "sample_reads": 0,
+            "unsupported_episodes": 0,
+            "wins": 13
+          }
+        },
+        "512": {
+          "batch_q": {
+            "max": 0.951325,
+            "mean": 0.922539,
+            "min": 0.881585,
+            "sample_reads": 8192,
+            "unsupported_episodes": 51,
+            "wins": 955
+          },
+          "indexed": {
+            "max": 0.951325,
+            "mean": 0.922539,
+            "min": 0.881585,
+            "sample_reads": 4096,
+            "unsupported_episodes": 51,
+            "wins": 955
+          },
+          "indexed3": {
+            "max": 0.867608,
+            "mean": 0.765431,
+            "min": 0.631234,
+            "sample_reads": 4096,
+            "unsupported_episodes": 85,
+            "wins": 808
+          },
+          "oracle": {
+            "max": 0.961134,
+            "mean": 0.961134,
+            "min": 0.961134,
+            "sample_reads": 0,
+            "unsupported_episodes": 267,
+            "wins": 988
+          },
+          "phase": {
+            "max": 0.953602,
+            "mean": 0.928592,
+            "min": 0.899494,
+            "sample_reads": 4096,
+            "unsupported_episodes": 197,
+            "wins": 958
+          },
+          "pooled": {
+            "max": 0.916551,
+            "mean": 0.814341,
+            "min": 0.643992,
+            "sample_reads": 4096,
+            "unsupported_episodes": 254,
+            "wins": 837
+          },
+          "q1": {
+            "max": 0.886183,
+            "mean": 0.602065,
+            "min": 0.293741,
+            "sample_reads": 4096,
+            "unsupported_episodes": 15,
+            "wins": 617
+          },
+          "q8": {
+            "max": 0.949667,
+            "mean": 0.893203,
+            "min": 0.76848,
+            "sample_reads": 32768,
+            "unsupported_episodes": 50,
+            "wins": 926
+          },
+          "safe": {
+            "max": 0.425182,
+            "mean": 0.425182,
+            "min": 0.425182,
+            "sample_reads": 0,
+            "unsupported_episodes": 291,
+            "wins": 445
+          },
+          "shortcut": {
+            "max": 0.027,
+            "mean": 0.027,
+            "min": 0.027,
+            "sample_reads": 0,
+            "unsupported_episodes": 0,
+            "wins": 13
+          }
+        }
+      }
+    }
+  },
+  "controls": [
+    "log_sha",
+    "pi",
+    "exact",
+    "wins",
+    "sample_reads",
+    "missing_row",
+    "parity"
+  ],
+  "parity_pairs": 96,
+  "rollouts": 122880,
+  "rows": 960,
+  "unique_logs": 96
+}

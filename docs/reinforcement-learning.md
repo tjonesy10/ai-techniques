@@ -30,3 +30,5 @@ The first useful experiments need not train a large model. On finite benign deci
 ## First local comparison
 
 [X75](../runs/X75-dev-001/README.md) compares tabular Q-learning, SARSA and empirical-model planning, online and offline, with known-dynamics oracle and fixed policies. Under a matched transition budget in two tiny stationary MDPs, pooled empirical models approach oracle more quickly. This comparison favors the supplied stationary structure and uses only one offline Q pass; it is not evidence that model-based RL generally wins. Next isolate prior and replay budget, then broaden to other algorithm families.
+
+[X76](../runs/X76-dev-001/README.md) isolates prior and replay: pooled dynamics won on stationary tasks but failed to improve as evidence accumulated under time-varying transitions; a supplied early/late phase model recovered much of the gap. Exact time-indexed empirical model and direct batch fitted Q agreed on 96 shared logs by equivalent Bellman backups, so architectural label alone explains no quality difference. Next study discovery of state abstraction and other RL categories on new workloads.
