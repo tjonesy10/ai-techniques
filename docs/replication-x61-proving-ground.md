@@ -1,4 +1,4 @@
-# X84: adversarial replication of X61 WikiSQL typed slots
+# X85: adversarial replication of X61 WikiSQL typed slots
 
 Frozen before rerunning X61.
 

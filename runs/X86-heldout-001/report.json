@@ -1,88 +1,107 @@
 {
-  "slice_hashes": {
-    "ordinary-101.jsonl": "85070a265d1ab1eb2f0b20010bbd9118379b676492d794188b912cff0c421452",
-    "ordinary-701.jsonl": "10ab0af525e398542d53bfea2a6f37fbb32afb2eeb96421dcd2e2f3bf9446e0e",
-    "ordinary-1301.jsonl": "cd688aa45e0d55536f0c9f0438ca200bde0798bae90f2bbb8e648bfe9ba2da01",
-    "ordinary-1901.jsonl": "948816d04668afd3cbd06880e0ba7576d41fa63f894a407e77f14ac77b2b7e0c",
-    "hard-101.jsonl": "ed4a0ab6479ebe76008c7f80cc3e675d67c532709740a8919fb6b01e395a48e3",
-    "hard-701.jsonl": "67981e4906a19632f4af78742038c9831911e7085703c2711a9aa68d06c86403",
-    "hard-1301.jsonl": "7e05e843cca32f67396c4d5e3abe5a5648a1535fa7734f495665736f44ac2a72",
-    "hard-1901.jsonl": "295629257e8e5e13bed5a04a7cedfc21c13d88da874419a2e03e00f74c87bd55"
-  },
-  "hashes_ok": true,
-  "counts": {
-    "ordinary_parseable": 453,
-    "ordinary_label_match": 453,
-    "ordinary_cheap_full": 453,
-    "hard_determinate": 512,
-    "hard_cheap_full": 354,
-    "hard_text_label_match": 512
-  },
-  "original_counts": {
-    "ordinary_parseable": 453,
-    "ordinary_label_match": 453,
-    "ordinary_cheap_full": 453,
-    "hard_determinate": 512,
-    "hard_cheap_full": 354,
-    "hard_text_label_match": 512
-  },
-  "integer_match": true,
   "eval_returncode": 0,
   "verify_returncode": 0,
-  "repeat_returncode": 0,
+  "integer_match": true,
+  "source_hashes_match": true,
+  "repeat_expansion_match": true,
+  "verification": {
+    "maps": [
+      {
+        "name": "maze-128-128-1",
+        "setup": 32764,
+        "queries": 128,
+        "entries": 65536,
+        "serialized_bytes": 262144,
+        "prefix": {
+          "1": {
+            "manhattan": 7815,
+            "landmark": 33707
+          },
+          "8": {
+            "manhattan": 23569,
+            "landmark": 37097
+          },
+          "32": {
+            "manhattan": 88151,
+            "landmark": 49962
+          },
+          "128": {
+            "manhattan": 410588,
+            "landmark": 111480
+          }
+        },
+        "first_breakeven": 15,
+        "elapsed": {
+          "manhattan": 0.9143378189998543,
+          "landmark": 0.30402231299996174
+        },
+        "audit_pops": 591937,
+        "sources": [
+          {
+            "url": "https://movingai.com/benchmarks/mapf/maze-128-128-1.map.zip",
+            "member": "maze-128-128-1.map",
+            "sha256": "9ef42dc6c43a2b07364c9678b7501a6a7ff1fc7e61215abae6d34000ba8e70c9",
+            "archive_sha256": "95796c495114b91b342dd09b05f6c3d7e3f21b3fd91c620e73c345f3be362c5c"
+          },
+          {
+            "url": "https://movingai.com/benchmarks/mapf/maze-128-128-1.map-scen-random.zip",
+            "member": "maze-128-128-1-random-1.scen",
+            "sha256": "fc9bdd0ab63ff0c4ba49a173912991f120adfec10791c64f6aedf3c53c865c97",
+            "archive_sha256": "b78d82c18d8d614b3bb85e652004ec365daa822271fa06a2d4375fec60682419"
+          }
+        ]
+      },
+      {
+        "name": "random-64-64-20",
+        "setup": 13080,
+        "queries": 128,
+        "entries": 16384,
+        "serialized_bytes": 65536,
+        "prefix": {
+          "1": {
+            "manhattan": 57,
+            "landmark": 13136
+          },
+          "8": {
+            "manhattan": 652,
+            "landmark": 13561
+          },
+          "32": {
+            "manhattan": 2907,
+            "landmark": 15447
+          },
+          "128": {
+            "manhattan": 13636,
+            "landmark": 23375
+          }
+        },
+        "first_breakeven": null,
+        "elapsed": {
+          "manhattan": 0.03529653800006827,
+          "landmark": 0.05494132000001173
+        },
+        "audit_pops": 202196,
+        "sources": [
+          {
+            "url": "https://movingai.com/benchmarks/mapf/random-64-64-20.map.zip",
+            "member": "random-64-64-20.map",
+            "sha256": "0702bcc7df0529a819845c5d70050464c0946ae234881f27b9f4202b81f40c83",
+            "archive_sha256": "c7f497db3995e33c50dc3e273f9dac08826fd5dcfd5999c3009720bcd96f3566"
+          },
+          {
+            "url": "https://movingai.com/benchmarks/mapf/random-64-64-20.map-scen-random.zip",
+            "member": "random-64-64-20-random-1.scen",
+            "sha256": "579c46ad3adb5421e8fb22b5827e17c4571ddbe15afa02f36ab99305c74feca5",
+            "archive_sha256": "c8d54354580801e6245b4f40fc0f4de6440e433cb06620505615701a595c0a35"
+          }
+        ]
+      }
+    ],
+    "verified_paths": 512,
+    "corruptions_rejected": 6,
+    "audit_seconds": 0.7450802669999916
+  },
   "verdict": "replicated",
   "eval_stderr": "",
-  "verify_stderr": "",
-  "summary": {
-    "ordinary": {
-      "rows": 512,
-      "label_unknown": 200,
-      "cheap_side_decided": 906,
-      "formula_sides": 906,
-      "dpll_nodes": 2281,
-      "cheap_ns": 53292262,
-      "dpll_ns": 79419045,
-      "cheap_full_decided": 453,
-      "any_search": 301,
-      "inconsistent": 0,
-      "determinate": 312,
-      "last_is_not_query_label_match": 453,
-      "last_is_query_label_match": 141,
-      "polarity_free_label_match": 453,
-      "label_true": 155,
-      "label_false": 157,
-      "source_error": 59
-    },
-    "hard": {
-      "rows": 512,
-      "label_false": 256,
-      "formula_sides": 1024,
-      "dpll_nodes": 1434,
-      "cheap_ns": 54324931,
-      "dpll_ns": 64072783,
-      "cheap_side_decided": 851,
-      "cheap_full_decided": 354,
-      "any_search": 232,
-      "inconsistent": 0,
-      "determinate": 512,
-      "last_is_not_query_label_match": 127,
-      "last_is_query_label_match": 385,
-      "polarity_free_label_match": 512,
-      "label_true": 256
-    },
-    "hard_text": {
-      "rows": 512,
-      "formula_sides": 1024,
-      "dpll_nodes": 1448,
-      "cheap_ns": 64775266,
-      "dpll_ns": 63912475,
-      "cheap_side_decided": 851,
-      "cheap_full_decided": 354,
-      "any_search": 232,
-      "label_match": 512,
-      "unordered_source_match": 512,
-      "ordered_source_match": 127,
-      "inconsistent": 0
-    }
-  }
+  "verify_stderr": ""
 }

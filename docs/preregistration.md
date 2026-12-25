@@ -29,7 +29,7 @@ python3 tools/validate_prereg.py
 
 ## Rules
 
-1. New experiments after X81 must have a contemporaneous preregistration before any held-out or efficiency measurement.
+1. New experiments after X82 must have a contemporaneous preregistration before any held-out or efficiency measurement. X78 and X79 were frozen contemporaneously in this lab even though their IDs are earlier.
 2. Results must not predate their preregistration. The validator flags a run whose `started_at` is earlier than `registered_at` for a contemporaneous row.
 3. Success thresholds must not change after results. If a later run uses a different threshold, the run must record an explicit deviation and the finding cannot be graded above C.
 4. Held-out labels stay unused for model or threshold selection.

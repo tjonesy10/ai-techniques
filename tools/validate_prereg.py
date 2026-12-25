@@ -29,7 +29,7 @@ REQUIRED = (
     "frozen_hash",
 )
 KINDS = frozenset({"contemporaneous", "retrospective"})
-NEW_EXPERIMENT_MIN = 82
+NEW_EXPERIMENT_MIN = 83
 
 
 def parse_time(value: str) -> datetime:

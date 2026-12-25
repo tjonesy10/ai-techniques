@@ -1,4 +1,4 @@
-# X86: adversarial replication of X31 RuleTaker grounded solver
+# X87: adversarial replication of X31 RuleTaker grounded solver
 
 Frozen before rerunning X31.
 

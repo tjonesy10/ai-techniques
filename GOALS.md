@@ -12,7 +12,7 @@ These gates are measurable against named baselines in the ledgers. They are not 
 ## Gates
 
 1. **Frontier.** A new technique may be described as a local efficiency improvement only if it is on the quality-cost frontier for its task family against B-frontier, at recorded quality, with cost labeled measured or estimated.
-2. **Replication rate.** At least 4 of the 5 audits X82–X86 must remain `replicated` or `partially` after any later rerun. A drop to `failed` is reported, not patched by changing the original verdict.
+2. **Replication rate.** At least 4 of the 5 audits X83–X87 must remain `replicated` or `partially` after any later rerun. A drop to `failed` is reported, not patched by changing the original verdict.
 3. **Regression floor.** Held-out integer counts for X18, X53, X61, X67 and X31 must stay equal to the replication reports unless a new preregistered experiment supersedes them.
 4. **Preregistration.** Every new experiment after X81 has a contemporaneous preregistration whose timestamp precedes the run. `python3 tools/validate_prereg.py` must pass.
 5. **Evidence grade.** No finding is promoted above grade C without held-out evaluation and an independent recount. Grade A requires replication plus intervals or at least three seeds.

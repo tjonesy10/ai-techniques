@@ -2,18 +2,18 @@
 
 Checkpoint: 2026-12-25 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
-Lab process additions: contemporaneous preregistration, evidence grades, a quality-cost frontier, replication audits X82–X86, local X78/X79 CPU measurements, and a generated static site. See [GOALS.md](../GOALS.md), [findings](findings.md) and [frontier](frontier.md).
+Lab process additions: contemporaneous preregistration, evidence grades, a quality-cost frontier, replication audits X83–X87, local X78/X79 CPU measurements, and a generated static site. See [GOALS.md](../GOALS.md), [findings](findings.md) and [frontier](frontier.md).
 
 Historical reverse-chronological notes were moved verbatim to [status-log.md](status-log.md). Current counts come from the ledgers and the generated [findings scoreboard](findings.md).
 
 ## Current state
 
 - Ledger counts: run `python3 tools/build_findings.py --summary` or read [findings.md](findings.md). Do not copy older narrative counts forward.
-- Latest completed work on this revision: replication audits X82–X86, local CPU X78 speculative decoding and X79 GGUF quantization. Previous RL checkpoint remains [X81](../runs/X81-heldout-001/README.md): adaptive training reward increased at matched quota, but held-out routes tied simple margin; prefer margin.
+- Latest completed work on this revision: replication audits X83–X87, local CPU X78 speculative decoding and X79 GGUF quantization. Main also recorded [X82](../runs/X82-dev-001/README.md): sequential arithmetic policy gradient versus supervised exact teacher and enumeration. Supervised beam8 52.93%/46.09% versus REINFORCE 19.73%/32.42% and learned baseline 18.75%/34.38%; exact scan 100% and faster on small retrospective timing. Previous RL checkpoint [X81](../runs/X81-heldout-001/README.md) remains: adaptive training reward increased at matched quota, but held-out routes tied simple margin; prefer margin.
 - X80 retrospective contextual-bandit off-policy evaluation on X55 receipts. Doubly robust estimation reduced RMSE versus IPS under positive support; a direct model was best for one target; zero overlap required abstention. Not a new holdout or authorization result. See [X80](../runs/X80-dev-001/README.md). X76 and X75 remain the latest authored RL MDP comparisons.
 - Negative results that currently constrain architecture choices: X70 0/120 ARC with zero supported candidates; X73 1/120 on a disjoint ARC slice after X72 training gains failed to transfer; X49 diffusion proposer 0/16 valid and 20.9x slower than exact scan. Details are in the scoreboard.
 - Efficiency intake added candidate paper and technique records for distillation, speculative decoding, quantization beyond BitNet, adaptive/test-time compute, RAG and DSPy. X78 speculative decoding matched greedy outputs on 8/8 held-out WikiText prompts but was slower (5.602 s vs 4.072 s median) and is not accepted. X79 GGUF Q8_0 and Q4_K_M stayed within 1.05× FP16 perplexity and reduced bytes; Q8_0 was fastest on this CPU. GPTQ/AWQ/LLM.int8 remain unreproduced. X77 distillation is still planned.
-- Replication audits: X83/X53, X84/X61, X85/X67 and X86/X31 replicated. X82/X18 integer counts matched, but CLINC150 publisher splits contain normalized utterance overlaps, so that audit is partial.
+- Replication audits: X84/X53, X85/X61, X86/X67 and X87/X31 replicated. X83/X18 integer counts matched, but CLINC150 publisher splits contain normalized utterance overlaps, so that audit is partial.
 - No system has achieved the 20 W target. Wall-power measurement remains deferred. No secret or independently scored end-to-end agent benchmark has run.
 - Offline checks: `python3 tools/validate_corpus.py`, `python3 tools/validate_resources.py`, `python3 tools/validate_prereg.py`, `python3 tools/build_findings.py --check`, `python3 tools/build_frontier.py --check`, `python3 tools/build_site.py --check`, `python3 tools/check_markdown_links.py`, and `python3 -m unittest discover -s tests -v` after `python3 -m pip install -r requirements.txt`.
 

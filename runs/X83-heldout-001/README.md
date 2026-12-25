@@ -1,3 +1,3 @@
 # X83-heldout-001
 
-Adversarial replication of X53. Verdict: **replicated**. Seed 53 primary and secondary integer counts matched the original reports. Seeds 54–57 produced the same counts. See [report.json](report.json).
+Adversarial replication of X18. Seed-42 integer counts matched. Seeds 42–46 kept word+char score coverage at 0.832. Verdict: **partially**, because the publisher CLINC150 file has two train–test and three train–validation normalized utterance overlaps, some with conflicting labels. See [report.json](report.json).

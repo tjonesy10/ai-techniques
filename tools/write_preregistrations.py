@@ -92,7 +92,7 @@ def main() -> int:
         if experiment["id"] in by_exp and by_exp[experiment["id"]].get("registration_kind") == "contemporaneous":
             rows.append(by_exp[experiment["id"]])
             continue
-        if number >= 82 or experiment["id"] in {"X78", "X79"}:
+        if number >= 83 or experiment["id"] in {"X78", "X79"}:
             if experiment["id"] in by_exp:
                 rows.append(by_exp[experiment["id"]])
             continue

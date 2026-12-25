@@ -8,11 +8,11 @@ Audit the positive local results that current conclusions lean on most:
 
 | Audit | Original | Why it matters |
 |---|---|---|
-| X82 | X18 CLINC150 held-out routing | Cited as a frozen public specialist result |
-| X83 | X53 AG News cascade | Cited as a cascade that survived a public test |
-| X84 | X61 WikiSQL typed slots | Held-out learned vs lexical gain |
-| X85 | X67 amortized map memory | Held-out expansion reduction on a maze |
-| X86 | X31 RuleTaker grounded solver | Held-out exact agreement with an independent SAT oracle |
+| X83 | X18 CLINC150 held-out routing | Cited as a frozen public specialist result |
+| X84 | X53 AG News cascade | Cited as a cascade that survived a public test |
+| X85 | X61 WikiSQL typed slots | Held-out learned vs lexical gain |
+| X86 | X67 amortized map memory | Held-out expansion reduction on a maze |
+| X87 | X31 RuleTaker grounded solver | Held-out exact agreement with an independent SAT oracle |
 
 ## Attack plan
 

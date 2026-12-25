@@ -1,4 +1,4 @@
-# X85: adversarial replication of X67 amortized map memory
+# X86: adversarial replication of X67 amortized map memory
 
 Frozen before rerunning X67.
 

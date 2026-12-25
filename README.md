@@ -16,7 +16,7 @@ Current ledger counts are generated from the JSONL files. See [docs/findings.md]
 python3 tools/build_findings.py --summary
 ```
 
-Ledger counts are generated. At the current findings rebuild the lab records 14 questions, 66 papers, 66 techniques, 86 experiments, 80 runs, 86 preregistrations, 5 replication audits and 16 frontier points. Those numbers go stale if the ledgers change; [docs/findings.md](docs/findings.md) is the checkable source.
+Ledger counts are generated. After merging current `main`, the lab records 14 questions, 67 papers, 67 techniques, 87 experiments, 81 runs, 87 preregistrations, 5 replication audits and 16 frontier points. Those numbers go stale if the ledgers change; [docs/findings.md](docs/findings.md) is the checkable source.
 
 ## What we have learned so far
 
@@ -26,7 +26,7 @@ The [findings scoreboard](docs/findings.md) lists every experiment with its base
 - Cheap specialists can look strong in-domain and fail under transfer. X51: MAWPS-trained SVAMP specialists fell to 38–42% accepted accuracy; a lexical baseline beat the forced models.
 - Extra search or a learned proposer is not automatically cheaper. X49: masked-diffusion proposals were 0/16 valid and the hybrid path was 20.9x slower than exact lexical scan. X58: exact A-star was about 70x faster than the learned grid heuristic.
 - Fixed ARC program banks remain far from useful coverage. X70: 0/120 on a public ARC evaluation slice, zero supported candidates. X73: 1/120 on a disjoint slice; X72 training gains did not transfer.
-- Some routing and cascade ideas do survive a frozen public test. X18 CLINC150 and X53 AG News cascades are recorded as bounded specialist results, not authorization or general-agent claims. Replication audits X83–X86 reproduced the X53, X61, X67 and X31 integer results. X82 matched X18 counts but found publisher-split utterance overlaps, so that replication is partial.
+- Some routing and cascade ideas do survive a frozen public test. X18 CLINC150 and X53 AG News cascades are recorded as bounded specialist results, not authorization or general-agent claims. Replication audits X84–X87 reproduced the X53, X61, X67 and X31 integer results. X83 matched X18 counts but found publisher-split utterance overlaps, so that replication is partial.
 - Local CPU efficiency: X79 GGUF Q8_0 and Q4_K_M stayed within 1.05× FP16 WikiText perplexity and reduced model bytes; Q8_0 was fastest on this VM. X78 speculative decoding matched greedy outputs and was slower. Wall energy remains unknown.
 - Durability and verification harnesses have local positive results on synthetic fixtures (X08, X11, X14, X21). Those are cooperating local systems, not production exactly-once or 20 W evidence.
 - X80 retrospective off-policy evaluation on X55 receipts: doubly robust estimates reduced RMSE versus IPS under positive support, but a direct model was best for one target, and zero overlap required abstention. This is not a new holdout or an authorization result.

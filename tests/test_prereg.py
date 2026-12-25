@@ -32,16 +32,16 @@ class PreregTests(unittest.TestCase):
     def test_results_predate_prereg(self):
         path = self.root / "data" / "preregistrations.jsonl"
         rows = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
-        target = next(row for row in rows if row["experiment_id"] == "X82")
+        target = next(row for row in rows if row["experiment_id"] == "X83")
         target["registered_at"] = "2099-01-01T00:00:00Z"
         target["frozen_hash"] = payload_hash(target)
         path.write_text("".join(json.dumps(row) + "\n" for row in rows))
         # Only fires if a run exists; if X82 is still planned, add a fake started run via experiments.
         experiments = [json.loads(line) for line in (self.root / "data" / "experiments.jsonl").read_text().splitlines()]
         runs = [json.loads(line) for line in (self.root / "data" / "runs.jsonl").read_text().splitlines()]
-        x82 = next(row for row in experiments if row["id"] == "X82")
-        if not x82.get("run_ids"):
-            self.skipTest("X82 run not yet recorded")
+        x83 = next(row for row in experiments if row["id"] == "X83")
+        if not x83.get("run_ids"):
+            self.skipTest("X83 run not yet recorded")
         errors = validate(self.root)
         self.assertTrue(any("predate preregistration" in error for error in errors), errors)
 

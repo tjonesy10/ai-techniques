@@ -1,71 +1,268 @@
 {
   "hashes": {
-    "train": "f63bcb4475a01edc50c74f043adcb6e50e87bf07fcbeacd3f5d896e10fcae19b",
-    "validation": "5570a066e243654b43f1d3725840cef69a9951a8c0ed6aedae8929df4a4110c4",
-    "test": "a42db7189c6923d3c423051845df54502bb85f2af82c14c95cdbc18c80969a7e"
+    "train": "fc508d6d9868594e3da960a8cfeb63ab5a4746598b93428c224397080c1f52ee",
+    "test": "71de87ec66bc5737752a2502204dfa6d7fe9856ade3ea444dc6317789a4f13fb"
   },
   "hash_ok": true,
-  "seed61_integer_match": true,
+  "seed53_integer_match": true,
   "seeds": {
-    "61": {
-      "learned": 2846,
-      "rule": 2561,
-      "gate_accepted": 1854,
-      "gate_logical": 1638
+    "53": {
+      "primary": {
+        "clean": {
+          "rich_calls": 0,
+          "correct": {
+            "cheap": 6782,
+            "rich": 6813,
+            "cascade": 6782,
+            "random": 6782
+          }
+        },
+        "typo": {
+          "rich_calls": 0,
+          "correct": {
+            "cheap": 6723,
+            "rich": 6770,
+            "cascade": 6723,
+            "random": 6723
+          }
+        },
+        "excluded_ids": [
+          5171,
+          6530
+        ]
+      },
+      "secondary": {
+        "clean": {
+          "rich_calls": 3603,
+          "correct": {
+            "cheap": 6782,
+            "rich": 6813,
+            "cascade": 6813,
+            "random": 6780
+          }
+        },
+        "typo": {
+          "rich_calls": 4331,
+          "correct": {
+            "cheap": 6723,
+            "rich": 6770,
+            "cascade": 6769,
+            "random": 6748
+          }
+        },
+        "excluded_ids": [
+          5171,
+          6530
+        ]
+      },
+      "threshold": 0
     },
-    "62": {
-      "learned": 2846,
-      "rule": 2561,
-      "gate_accepted": 1854,
-      "gate_logical": 1638
+    "54": {
+      "primary": {
+        "clean": {
+          "rich_calls": 0,
+          "correct": {
+            "cheap": 6782,
+            "rich": 6813,
+            "cascade": 6782,
+            "random": 6782
+          }
+        },
+        "typo": {
+          "rich_calls": 0,
+          "correct": {
+            "cheap": 6723,
+            "rich": 6770,
+            "cascade": 6723,
+            "random": 6723
+          }
+        },
+        "excluded_ids": [
+          5171,
+          6530
+        ]
+      },
+      "secondary": {
+        "clean": {
+          "rich_calls": 3603,
+          "correct": {
+            "cheap": 6782,
+            "rich": 6813,
+            "cascade": 6813,
+            "random": 6780
+          }
+        },
+        "typo": {
+          "rich_calls": 4331,
+          "correct": {
+            "cheap": 6723,
+            "rich": 6770,
+            "cascade": 6769,
+            "random": 6748
+          }
+        },
+        "excluded_ids": [
+          5171,
+          6530
+        ]
+      },
+      "threshold": 0
     },
-    "63": {
-      "learned": 2846,
-      "rule": 2561,
-      "gate_accepted": 1854,
-      "gate_logical": 1638
+    "55": {
+      "primary": {
+        "clean": {
+          "rich_calls": 0,
+          "correct": {
+            "cheap": 6782,
+            "rich": 6813,
+            "cascade": 6782,
+            "random": 6782
+          }
+        },
+        "typo": {
+          "rich_calls": 0,
+          "correct": {
+            "cheap": 6723,
+            "rich": 6770,
+            "cascade": 6723,
+            "random": 6723
+          }
+        },
+        "excluded_ids": [
+          5171,
+          6530
+        ]
+      },
+      "secondary": {
+        "clean": {
+          "rich_calls": 3603,
+          "correct": {
+            "cheap": 6782,
+            "rich": 6813,
+            "cascade": 6813,
+            "random": 6780
+          }
+        },
+        "typo": {
+          "rich_calls": 4331,
+          "correct": {
+            "cheap": 6723,
+            "rich": 6770,
+            "cascade": 6769,
+            "random": 6748
+          }
+        },
+        "excluded_ids": [
+          5171,
+          6530
+        ]
+      },
+      "threshold": 0
     },
-    "64": {
-      "learned": 2846,
-      "rule": 2561,
-      "gate_accepted": 1854,
-      "gate_logical": 1638
+    "56": {
+      "primary": {
+        "clean": {
+          "rich_calls": 0,
+          "correct": {
+            "cheap": 6782,
+            "rich": 6813,
+            "cascade": 6782,
+            "random": 6782
+          }
+        },
+        "typo": {
+          "rich_calls": 0,
+          "correct": {
+            "cheap": 6723,
+            "rich": 6770,
+            "cascade": 6723,
+            "random": 6723
+          }
+        },
+        "excluded_ids": [
+          5171,
+          6530
+        ]
+      },
+      "secondary": {
+        "clean": {
+          "rich_calls": 3603,
+          "correct": {
+            "cheap": 6782,
+            "rich": 6813,
+            "cascade": 6813,
+            "random": 6780
+          }
+        },
+        "typo": {
+          "rich_calls": 4331,
+          "correct": {
+            "cheap": 6723,
+            "rich": 6770,
+            "cascade": 6769,
+            "random": 6748
+          }
+        },
+        "excluded_ids": [
+          5171,
+          6530
+        ]
+      },
+      "threshold": 0
     },
-    "65": {
-      "learned": 2846,
-      "rule": 2561,
-      "gate_accepted": 1854,
-      "gate_logical": 1638
+    "57": {
+      "primary": {
+        "clean": {
+          "rich_calls": 0,
+          "correct": {
+            "cheap": 6782,
+            "rich": 6813,
+            "cascade": 6782,
+            "random": 6782
+          }
+        },
+        "typo": {
+          "rich_calls": 0,
+          "correct": {
+            "cheap": 6723,
+            "rich": 6770,
+            "cascade": 6723,
+            "random": 6723
+          }
+        },
+        "excluded_ids": [
+          5171,
+          6530
+        ]
+      },
+      "secondary": {
+        "clean": {
+          "rich_calls": 3603,
+          "correct": {
+            "cheap": 6782,
+            "rich": 6813,
+            "cascade": 6813,
+            "random": 6780
+          }
+        },
+        "typo": {
+          "rich_calls": 4331,
+          "correct": {
+            "cheap": 6723,
+            "rich": 6770,
+            "cascade": 6769,
+            "random": 6748
+          }
+        },
+        "excluded_ids": [
+          5171,
+          6530
+        ]
+      },
+      "threshold": 0
     }
   },
-  "seed_ok": {
-    "61": true,
-    "62": true,
-    "63": true,
-    "64": true,
-    "65": true
-  },
-  "verdict": "replicated",
-  "debug": {
-    "61": {
-      "fit_stderr": "",
-      "test_stderr": ""
-    },
-    "62": {
-      "fit_stderr": "",
-      "test_stderr": ""
-    },
-    "63": {
-      "fit_stderr": "",
-      "test_stderr": ""
-    },
-    "64": {
-      "fit_stderr": "",
-      "test_stderr": ""
-    },
-    "65": {
-      "fit_stderr": "",
-      "test_stderr": ""
-    }
-  }
+  "verify_primary": 0,
+  "verify_secondary": 0,
+  "verdict": "replicated"
 }

@@ -1,4 +1,4 @@
-# X83: adversarial replication of X53 AG News cascade
+# X84: adversarial replication of X53 AG News cascade
 
 Frozen before rerunning X53.
 

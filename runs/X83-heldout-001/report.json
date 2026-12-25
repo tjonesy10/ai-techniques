@@ -1,268 +1,29 @@
 {
-  "hashes": {
-    "train": "fc508d6d9868594e3da960a8cfeb63ab5a4746598b93428c224397080c1f52ee",
-    "test": "71de87ec66bc5737752a2502204dfa6d7fe9856ade3ea444dc6317789a4f13fb"
+  "dataset_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "dataset_hash_ok": true,
+  "leakage": {
+    "train_test_overlap": 2,
+    "val_test_overlap": 0,
+    "train_val_overlap": 3
   },
-  "hash_ok": true,
-  "seed53_integer_match": true,
-  "seeds": {
-    "53": {
-      "primary": {
-        "clean": {
-          "rich_calls": 0,
-          "correct": {
-            "cheap": 6782,
-            "rich": 6813,
-            "cascade": 6782,
-            "random": 6782
-          }
-        },
-        "typo": {
-          "rich_calls": 0,
-          "correct": {
-            "cheap": 6723,
-            "rich": 6770,
-            "cascade": 6723,
-            "random": 6723
-          }
-        },
-        "excluded_ids": [
-          5171,
-          6530
-        ]
-      },
-      "secondary": {
-        "clean": {
-          "rich_calls": 3603,
-          "correct": {
-            "cheap": 6782,
-            "rich": 6813,
-            "cascade": 6813,
-            "random": 6780
-          }
-        },
-        "typo": {
-          "rich_calls": 4331,
-          "correct": {
-            "cheap": 6723,
-            "rich": 6770,
-            "cascade": 6769,
-            "random": 6748
-          }
-        },
-        "excluded_ids": [
-          5171,
-          6530
-        ]
-      },
-      "threshold": 0
-    },
-    "54": {
-      "primary": {
-        "clean": {
-          "rich_calls": 0,
-          "correct": {
-            "cheap": 6782,
-            "rich": 6813,
-            "cascade": 6782,
-            "random": 6782
-          }
-        },
-        "typo": {
-          "rich_calls": 0,
-          "correct": {
-            "cheap": 6723,
-            "rich": 6770,
-            "cascade": 6723,
-            "random": 6723
-          }
-        },
-        "excluded_ids": [
-          5171,
-          6530
-        ]
-      },
-      "secondary": {
-        "clean": {
-          "rich_calls": 3603,
-          "correct": {
-            "cheap": 6782,
-            "rich": 6813,
-            "cascade": 6813,
-            "random": 6780
-          }
-        },
-        "typo": {
-          "rich_calls": 4331,
-          "correct": {
-            "cheap": 6723,
-            "rich": 6770,
-            "cascade": 6769,
-            "random": 6748
-          }
-        },
-        "excluded_ids": [
-          5171,
-          6530
-        ]
-      },
-      "threshold": 0
-    },
-    "55": {
-      "primary": {
-        "clean": {
-          "rich_calls": 0,
-          "correct": {
-            "cheap": 6782,
-            "rich": 6813,
-            "cascade": 6782,
-            "random": 6782
-          }
-        },
-        "typo": {
-          "rich_calls": 0,
-          "correct": {
-            "cheap": 6723,
-            "rich": 6770,
-            "cascade": 6723,
-            "random": 6723
-          }
-        },
-        "excluded_ids": [
-          5171,
-          6530
-        ]
-      },
-      "secondary": {
-        "clean": {
-          "rich_calls": 3603,
-          "correct": {
-            "cheap": 6782,
-            "rich": 6813,
-            "cascade": 6813,
-            "random": 6780
-          }
-        },
-        "typo": {
-          "rich_calls": 4331,
-          "correct": {
-            "cheap": 6723,
-            "rich": 6770,
-            "cascade": 6769,
-            "random": 6748
-          }
-        },
-        "excluded_ids": [
-          5171,
-          6530
-        ]
-      },
-      "threshold": 0
-    },
-    "56": {
-      "primary": {
-        "clean": {
-          "rich_calls": 0,
-          "correct": {
-            "cheap": 6782,
-            "rich": 6813,
-            "cascade": 6782,
-            "random": 6782
-          }
-        },
-        "typo": {
-          "rich_calls": 0,
-          "correct": {
-            "cheap": 6723,
-            "rich": 6770,
-            "cascade": 6723,
-            "random": 6723
-          }
-        },
-        "excluded_ids": [
-          5171,
-          6530
-        ]
-      },
-      "secondary": {
-        "clean": {
-          "rich_calls": 3603,
-          "correct": {
-            "cheap": 6782,
-            "rich": 6813,
-            "cascade": 6813,
-            "random": 6780
-          }
-        },
-        "typo": {
-          "rich_calls": 4331,
-          "correct": {
-            "cheap": 6723,
-            "rich": 6770,
-            "cascade": 6769,
-            "random": 6748
-          }
-        },
-        "excluded_ids": [
-          5171,
-          6530
-        ]
-      },
-      "threshold": 0
-    },
-    "57": {
-      "primary": {
-        "clean": {
-          "rich_calls": 0,
-          "correct": {
-            "cheap": 6782,
-            "rich": 6813,
-            "cascade": 6782,
-            "random": 6782
-          }
-        },
-        "typo": {
-          "rich_calls": 0,
-          "correct": {
-            "cheap": 6723,
-            "rich": 6770,
-            "cascade": 6723,
-            "random": 6723
-          }
-        },
-        "excluded_ids": [
-          5171,
-          6530
-        ]
-      },
-      "secondary": {
-        "clean": {
-          "rich_calls": 3603,
-          "correct": {
-            "cheap": 6782,
-            "rich": 6813,
-            "cascade": 6813,
-            "random": 6780
-          }
-        },
-        "typo": {
-          "rich_calls": 4331,
-          "correct": {
-            "cheap": 6723,
-            "rich": 6770,
-            "cascade": 6769,
-            "random": 6748
-          }
-        },
-        "excluded_ids": [
-          5171,
-          6530
-        ]
-      },
-      "threshold": 0
-    }
+  "seed42_integer_match": true,
+  "wordchar_score_coverage_by_seed": {
+    "42": 0.832,
+    "43": 0.832,
+    "44": 0.832,
+    "45": 0.832,
+    "46": 0.832
   },
-  "verify_primary": 0,
-  "verify_secondary": 0,
-  "verdict": "replicated"
+  "coverage_min": 0.832,
+  "coverage_max": 0.832,
+  "verify_returncode": 0,
+  "verdict": "partially",
+  "seed_reports_ok": {
+    "42": true,
+    "43": true,
+    "44": true,
+    "45": true,
+    "46": true
+  },
+  "notes": "Seed-42 integer counts matched the original X18 report and seeds 42-46 kept wordchar score coverage at 0.832. Publisher CLINC150 contains 2 train-test and 3 train-val normalized utterance overlaps, some with conflicting labels. The original selective-routing conclusion survives; the split is not perfectly disjoint."
 }

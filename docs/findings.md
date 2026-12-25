@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 14 |
-| `papers` | 66 |
-| `techniques` | 66 |
-| `results` | 65 |
-| `limitations` | 65 |
+| `papers` | 67 |
+| `techniques` | 67 |
+| `results` | 66 |
+| `limitations` | 66 |
 | `artifacts` | 64 |
 | `architectures` | 56 |
 | `relationships` | 27 |
-| `experiments` | 86 |
-| `discoveries` | 11 |
-| `runs` | 80 |
-| `preregistrations` | 86 |
+| `experiments` | 87 |
+| `discoveries` | 12 |
+| `runs` | 81 |
+| `preregistrations` | 87 |
 | `replications` | 5 |
 | `frontier_points` | 16 |
 
-Experiments: 86 (7 planned, 49 development completed, 30 held-out completed). Runs: 80 (79 completed, 1 aborted).
+Experiments: 87 (7 planned, 50 development completed, 30 held-out completed). Runs: 81 (80 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -49,11 +49,11 @@ A negative result is retained; it is not a missing experiment.
 
 | Audit | Original | Verdict | Notes |
 |---|---|---|---|
-| X82 | X18 | partially | Seed-42 integer counts matched the original X18 report and seeds 42-46 kept wordchar score coverage at 0.832. Publisher CLINC150 contains 2 train-test and 3 train-val normalized utterance overlaps, some with conflicting… |
-| X83 | X53 | replicated | Primary and secondary integer counts matched; seeds 53-57 identical. |
-| X84 | X61 | replicated | Learned 2846 vs lexical 2561; gate 1638/1854; seeds 61-65 identical. |
-| X85 | X67 | replicated | Expansion totals and break-even matched; elapsed times differed and were not the threshold. |
-| X86 | X31 | replicated | Slice hashes and headline solver counts matched. |
+| X83 | X18 | partially | Seed-42 integer counts matched the original X18 report and seeds 42-46 kept wordchar score coverage at 0.832. Publisher CLINC150 contains 2 train-test and 3 train-val normalized utterance overlaps, some with conflicting… |
+| X84 | X53 | replicated | Primary and secondary integer counts matched; seeds 53-57 identical. |
+| X85 | X61 | replicated | Learned 2846 vs lexical 2561; gate 1638/1854; seeds 61-65 identical. |
+| X86 | X67 | replicated | Expansion totals and break-even matched; elapsed times differed and were not the threshold. |
+| X87 | X31 | replicated | Slice hashes and headline solver counts matched. |
 
 ## All experiments
 
@@ -140,8 +140,9 @@ A negative result is retained; it is not a missing experiment.
 | X79 | B | — | Q02 Architecture; Q13 Computational and operational efficiency; Q14 Cost-effect… | Same pinned checkpoint in the highest locally runnable precision. | Post-training 4-bit or 8-bit quantization versus FP16 on a pinned small model | Q8_0 PPL 16.604 and Q4_K_M PPL 16.9996 versus FP16 16.4994; both within 1.05x and smaller on disk. Q8_0 was fastest at 68.77 tok/s generation versus Q4_K_M 47.33 and FP16 22.34. This is GGUF CPU quantization, not GPTQ/A… | Local CPU only. Wall power and wall joules unknown. RAPL unreadable. Peak RSS remeasured in fresh processes after the evaluator RSS field accumulated across children. | [run](../runs/X79-heldout-001/report.json) · [protocol](quantization-cpu-proving-ground.md) |
 | X80 | C | — | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q10… | Frozen X55 margin-25 and margin-50 full counterfactual values; direct model, exact IPS, self-normalized IPS and deliberately false .5 prope… | Contextual-bandit off-policy evaluation with overlap and propensity faults | For margin-50 uniform, IPS RMSE .009147, DR .004976, SNIPS .005087, DM .002220. Opposed IPS .028274, DR .017357, SNIPS .017255; mean ESS 495 despite 9812 rows. Wrong constant propensity IPS mean .07050 vs oracle .64737;… | Candidate 1.846s, audit 3.100s, cumulative child peak 24,192 KiB. No new model inference or training beyond simple reward table. No actual streaming/remote cost or measured power. | [run](../runs/X80-dev-001/README.md) · [protocol](contextual-bandit-ope-proving-ground.md) |
 | X81 | A | — | Q02 Architecture; Q06 Continual learning; Q09 Initiative and coordination; Q11… | Fixed smallest-margin and random quotas, uniform exploratory logging, full feedback learned bin scores, cheap/rich standalone and hindsight… | Quota-limited contextual bandit feedback for specialist routing on digits | Negative result: adaptive training reward improves ~13.38/13.75 per 450 clean/mask at same 225 rich calls, but frozen adaptive ties fixed margin and full-feedback routes in all 4 cells (408/436 clean; 374/407 mask). Cle… | 1.424s candidate test, 1.492s audit, 1.548s refit, peak cumulative child RSS 143,328 KiB. Cheap/rich scoring clean .000687/.04830s, mask .000292/.05870s (one batch; cold overhead… | [run](../runs/X81-heldout-001/README.md) · [protocol](contextual-bandit-learning-proving-ground.md) |
-| X82 | A | — | Q02 Architecture; Q04 Critical thinking; Q09 Initiative and coordination; Q10 T… | Original X18 seed-42 integer counts; ungated always-classify and reject-all controls. | Adversarial replication of X18 CLINC150 routing | Seed-42 integer counts matched the original X18 report and seeds 42-46 kept wordchar score coverage at 0.832. Publisher CLINC150 contains 2 train-test and 3 train-val normalized utterance overlaps, some with conflicting… | Local CPU only; energy unknown. | [run](../runs/X82-heldout-001/report.json) · [protocol](replication-x18-proving-ground.md) |
-| X83 | D | — | Q02 Architecture; Q04 Critical thinking; Q09 Initiative and coordination; Q13 C… | Original X53 integer correct and rich-call counts; cheap, rich and matched random controls. | Adversarial replication of X53 AG News cascade | Replicated: seed 53 primary and secondary integer counts matched X53, and seeds 54-57 produced the same counts. | Local CPU only; energy unknown. | [run](../runs/X83-heldout-001/report.json) · [protocol](replication-x53-proving-ground.md) |
-| X84 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Original X61 logical counts; lexical rule baseline and frozen gate. | Adversarial replication of X61 WikiSQL typed slots | Replicated: learned 2846/4000 vs lexical 2561/4000; gate 1638/1854. Seeds 61-65 identical. | Local CPU only; energy unknown. | [run](../runs/X84-heldout-001/report.json) · [protocol](replication-x61-proving-ground.md) |
-| X85 | B | — | Q02 Architecture; Q03 Memory; Q08 World models; Q13 Computational and operation… | Original X67 expansion totals and Manhattan A-star including setup. | Adversarial replication of X67 amortized map memory | Replicated: maze expansions 410588 vs 111480, break-even query 15; random map 13636 vs 23375, no break-even. | Local CPU only; energy unknown. | [run](../runs/X85-heldout-001/report.json) · [protocol](replication-x67-proving-ground.md) |
-| X86 | B | — | Q02 Architecture; Q04 Critical thinking; Q11 Robustness; Q12 Self-improvement | Original X31 headline counts; complete DPLL versus cheap solver. | Adversarial replication of X31 RuleTaker grounded solver | Replicated: ordinary 453/512 parseable, 453 label matches, cheap completes 453; hard cheap completes 354/512; hard text labels 512/512. | Local CPU only; energy unknown. | [run](../runs/X86-heldout-001/report.json) · [protocol](replication-x31-proving-ground.md) |
+| X82 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Exact enumeration, fixed lex truncated scan, unique random candidates, supervised exact-teacher imitation, policy gradient with and without… | Multi-step verified arithmetic: policy gradient versus exact-teacher supervision | Under eight terminal candidates, supervised 52.93%/46.09% on U/M vs plain RL 19.73%/32.42%, critic RL 18.75%/34.38%, random 14.06%/10.94%, lex 17.97%/10.94%. Learned baseline inconsistent across mixes. Exact scan 100%,… | All 24 fits 2.124s wall; candidate 2.525s, audit 1.476s; 33,152 KiB peak cumulative child RSS. Posthoc 3-repeat illustrative timing exact scan median .00836/.00781s on U/M 128 tas… | [run](../runs/X82-dev-001/README.md) · [protocol](verifiable-policy-gradient-proving-ground.md) |
+| X83 | A | — | Q02 Architecture; Q04 Critical thinking; Q09 Initiative and coordination; Q10 T… | Original X18 seed-42 integer counts; ungated always-classify and reject-all controls. | Adversarial replication of X18 CLINC150 routing | Seed-42 integer counts matched the original X18 report and seeds 42-46 kept wordchar score coverage at 0.832. Publisher CLINC150 contains 2 train-test and 3 train-val normalized utterance overlaps, some with conflicting… | Local CPU only; energy unknown. | [run](../runs/X83-heldout-001/report.json) · [protocol](replication-x18-proving-ground.md) |
+| X84 | D | — | Q02 Architecture; Q04 Critical thinking; Q09 Initiative and coordination; Q13 C… | Original X53 integer correct and rich-call counts; cheap, rich and matched random controls. | Adversarial replication of X53 AG News cascade | Replicated: seed 53 primary and secondary integer counts matched X53, and seeds 54-57 produced the same counts. | Local CPU only; energy unknown. | [run](../runs/X84-heldout-001/report.json) · [protocol](replication-x53-proving-ground.md) |
+| X85 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Original X61 logical counts; lexical rule baseline and frozen gate. | Adversarial replication of X61 WikiSQL typed slots | Replicated: learned 2846/4000 vs lexical 2561/4000; gate 1638/1854. Seeds 61-65 identical. | Local CPU only; energy unknown. | [run](../runs/X85-heldout-001/report.json) · [protocol](replication-x61-proving-ground.md) |
+| X86 | B | — | Q02 Architecture; Q03 Memory; Q08 World models; Q13 Computational and operation… | Original X67 expansion totals and Manhattan A-star including setup. | Adversarial replication of X67 amortized map memory | Replicated: maze expansions 410588 vs 111480, break-even query 15; random map 13636 vs 23375, no break-even. | Local CPU only; energy unknown. | [run](../runs/X86-heldout-001/report.json) · [protocol](replication-x67-proving-ground.md) |
+| X87 | B | — | Q02 Architecture; Q04 Critical thinking; Q11 Robustness; Q12 Self-improvement | Original X31 headline counts; complete DPLL versus cheap solver. | Adversarial replication of X31 RuleTaker grounded solver | Replicated: ordinary 453/512 parseable, 453 label matches, cheap completes 453; hard cheap completes 354/512; hard text labels 512/512. | Local CPU only; energy unknown. | [run](../runs/X87-heldout-001/report.json) · [protocol](replication-x31-proving-ground.md) |

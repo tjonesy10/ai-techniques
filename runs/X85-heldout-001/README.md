@@ -1,3 +1,3 @@
 # X85-heldout-001
 
-Adversarial replication of X67. Verdict: **replicated**. Maze expansions 410588 vs 111480, break-even query 15; random map 13636 vs 23375. Elapsed times differed and were not the frozen threshold. See [report.json](report.json).
+Adversarial replication of X61. Verdict: **replicated**. Learned 2846/4000 versus lexical 2561/4000; gate 1638/1854. Seeds 61–65 identical. See [report.json](report.json).
