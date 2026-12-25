@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X60: Durable multi-team scheduling of real A-star search with epoch-gated release</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X60: Durable multi-team scheduling of real A-star search with epoch-gated release</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Ordering work by cheap difficulty evidence increases checked completions relative to FIFO, while round robin improves breadth but may spend budget on unfinished tasks. Durable bound checkpoints and goal-epoch gates prevent stale releases.</p>
+<p><strong>Baseline.</strong> FIFO and round-robin fixed 16-expansion tranches; compare Manhattan shortest-first and adaptive remaining-distance ordering, same exact A-star search.</p>
+<p><strong>Acceptance.</strong> No actual expansions above charge/caps, no stale/invalid semantic releases, independent audit every permit and six corrupt controls; report tradeoffs, no required advantage.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X60-dev-001</code></p><p>Shortest-first improves hard-heavy completions 14 to 18 clean and 12 to 15 faulted versus FIFO. Round-robin wins easy-heavy faulted (19 vs 18 shortest); adaptive duplicates shortest exactly. All 279 releases independently optimal; no stale release or budget overrun.</p><p class='muted'>Report: runs/X60-dev-001/README.md</p><p class='muted'>Protocol: docs/graph-scheduling-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

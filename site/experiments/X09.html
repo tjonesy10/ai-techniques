@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X09: Retraction and retained history development benchmark</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X09: Retraction and retained history development benchmark</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade D — D single development run or weak verification</p>
+<div class='card'><h2>Hypothesis</h2><p>A small target-invalidation primitive improves exact current and prior answers beyond authorized temporal retrieval; SQL and coarse implementations agree</p>
+<p><strong>Baseline.</strong> Key/time-filtered chronological retrieval with authorization, withheld, conflict and prior handling but no retraction semantics; same output format</p>
+<p><strong>Acceptance.</strong> Both coarse implementations 128/128, no disclosure, zero disagreement; negative controls rejected; baseline loses only when retractions matter. Development only.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q12: Can it identify and test improvements to its own components under controlled budgets?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X09-dev-001</code></p><p>Predictions met: chronological 96/128, both coarse policies 128/128, zero false disclosures and disagreements. Failures confined to rollback, rollback-prior, conflict-resolved and retained-prior. No fine-typing, render or general memory claim.</p><p class='muted'>Report: runs/X09-dev-001/report.json</p><p class='muted'>Protocol: docs/retraction-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

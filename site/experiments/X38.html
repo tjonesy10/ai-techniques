@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X38: Calibrated cheap reranker versus tiny-model reviewer</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X38: Calibrated cheap reranker versus tiny-model reviewer</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>A cheap validation-trained reranker may dominate the tiny model when both can abstain</p>
+<p><strong>Baseline.</strong> Frozen SVM score and nearest similarity thresholds, logistic reranker, Qwen top-three+none</p>
+<p><strong>Acceptance.</strong> Report whether any predeclared calibrated cheap policy dominates Qwen on matched sample; audit threshold selection and 2 controls</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X38-dev-001</code></p><p>Registered dominance: logistic90 15 correct, 2 wrong, 7 abstain and 6 false OOS versus Qwen 9 correct 9 wrong 6 abstain 15 false OOS on second 48 sample. SVM90 9 correct 2 wrong 13 abstain 2 false OOS. Full pool logistic90 595 correct 119 wrong 181 false OOS vs SVM90 343 correct 70 wrong 80 false OOS; logistic OOS refusal only 79.98% versus validation &gt;=90%. X37 positive direction not repeated, skip model here; no auto routing.</p><p class='muted'>Report: runs/X38-dev-001/README.md</p><p class='muted'>Protocol: docs/calibrated-reranking-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

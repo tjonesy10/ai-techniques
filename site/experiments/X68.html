@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X68: Online decision to invest in reusable planning memory</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X68: Online decision to invest in reusable planning memory</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade B — B held-out, independently recounted, single split</p>
+<div class='card'><h2>Hypothesis</h2><p>A fixed conservative online investment rule uses observed search overhead and announced task horizon to avoid unneeded preprocessing, while paying for reusable memory in hard repeated tasks.</p>
+<p><strong>Baseline.</strong> Never precompute; always precompute four landmarks; online investment using only completed queries.</p>
+<p><strong>Acceptance.</strong> All paths exact; online decisions match frozen rule; report gains and losses including setup and simple baseline. No guaranteed optimality of decision policy.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X68-heldout-001</code></p><p>Online invested after eight only for long room/maze; aggregate 304592 expansions vs never 714600 (-57.4%) and always 322575 (-5.57%). Matched best fixed in five of eight cases; short maze missed 2532 savings; long room/maze delayed costs 1587/34126 additional expansions vs always. All 1728 exact paths.</p><p class='muted'>Report: runs/X68-heldout-001/README.md</p><p class='muted'>Protocol: docs/adaptive-map-memory-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

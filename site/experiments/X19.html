@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X19: Class-incremental specialist learning from sparse sufficient statistics</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X19: Class-incremental specialist learning from sparse sufficient statistics</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade B — B held-out, independently recounted, single split</p>
+<div class='card'><h2>Hypothesis</h2><p>Additive portable sparse statistics can match full retraining across growing intent classes without reprocessing source examples; checkpoint storage and accuracy tradeoffs matter</p>
+<p><strong>Baseline.</strong> Independent batch sklearn multinomial NB replay; recent-only negative control; ten-example-per-class rehearsal</p>
+<p><strong>Acceptance.</strong> All 20 count/score comparisons within tolerance; checkpoint round-trip and final order invariance; preserve all metrics and predictions</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q12: Can it identify and test improvements to its own components under controlled budgets?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X19-dev-001</code></p><p>Exact replay-equivalent statistics process 15,000 versus 82,500 training rows per order (81.8% fewer), final 3831/4500 (85.13%) in both orders. Recent-only 412/420; limited rehearsal 1205/1233. Checkpoint 159,658 bytes versus raw replay compressed 150,735/150,789 bytes (about 6% larger); no size advantage. Statistics update .155/.160s vs replay fit 1.239/1.130s, not total lifecycle. Ordinarily retain raw source separately for provenance/deletion; sufficient statistics alone do not reconstruct history.</p><p class='muted'>Report: runs/X19-dev-001/report.json</p><p class='muted'>Protocol: docs/continual-clinc-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

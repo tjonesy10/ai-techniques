@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X08: Crash-consistent durable work development proving ground</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X08: Crash-consistent durable work development proving ground</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade D — D single development run or weak verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Destination idempotency closes the effect-commit/checkpoint gap; checkpointing reduces redundant calls versus keyed replay</p>
+<p><strong>Baseline.</strong> Volatile replay, checkpoint-only, keyed replay (strong correctness baseline)</p>
+<p><strong>Acceptance.</strong> Both keyed variants pass 12/12, judge rejects all six invalid outcomes, clean cases pass all policies; record whether checkpoint reduces calls and checkpoint-only fails. No general X04 claim.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X08-dev-001</code></p><p>All preregistered predictions met: keyed replay and keyed checkpoint both 12/12 with no duplicate effects; checkpoint-only 7/12 with 6 duplicates; keyed checkpoint 42 vs 56 destination calls (25% fewer) than keyed replay. No general exactly-once or X04 claim.</p><p class='muted'>Report: runs/X08-dev-001/report.json</p><p class='muted'>Protocol: docs/durable-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

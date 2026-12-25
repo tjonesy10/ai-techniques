@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Replication audits</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>Replication audits</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="findings.html">Findings</a>
+    <a href="frontier.html">Frontier</a>
+    <a href="replications.html">Replications</a>
+    <a href="experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<table><tr><th>Audit</th><th>Original</th><th>Verdict</th><th>Notes</th></tr>
+<tr><td>X82</td><td>X18</td><td>partially</td><td>Seed-42 integer counts matched the original X18 report and seeds 42-46 kept wordchar score coverage at 0.832. Publisher CLINC150 contains 2 train-test and 3 train-val normalized utterance overlaps, some with conflicting labels. The original selective-routing conclusion survives; the split is not perfectly disjoint.</td></tr>
+<tr><td>X83</td><td>X53</td><td>replicated</td><td>Primary and secondary integer counts matched; seeds 53-57 identical.</td></tr>
+<tr><td>X84</td><td>X61</td><td>replicated</td><td>Learned 2846 vs lexical 2561; gate 1638/1854; seeds 61-65 identical.</td></tr>
+<tr><td>X85</td><td>X67</td><td>replicated</td><td>Expansion totals and break-even matched; elapsed times differed and were not the threshold.</td></tr>
+<tr><td>X86</td><td>X31</td><td>replicated</td><td>Slice hashes and headline solver counts matched.</td></tr>
+</table>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

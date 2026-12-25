@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X80: Contextual-bandit off-policy evaluation with overlap and propensity faults</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X80: Contextual-bandit off-policy evaluation with overlap and propensity faults</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Correct propensity DR and self-normalized IPS can reduce finite-table estimation variability; low overlap undermines effective sample size and zero overlap requires explicit point-estimate abstention.</p>
+<p><strong>Baseline.</strong> Frozen X55 margin-25 and margin-50 full counterfactual values; direct model, exact IPS, self-normalized IPS and deliberately false .5 propensity controls.</p>
+<p><strong>Acceptance.</strong> 192 estimates, 96 logs, 941952 logged decisions, 1883904 target-policy row evaluations independently replay; seven corruptions rejected, zero-support gated and rerun identical.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X80-dev-001</code></p><p>For margin-50 uniform, IPS RMSE .009147, DR .004976, SNIPS .005087, DM .002220. Opposed IPS .028274, DR .017357, SNIPS .017255; mean ESS 495 despite 9812 rows. Wrong constant propensity IPS mean .07050 vs oracle .64737; DR near oracle accidentally aided by strong DM, not robust if both nuisance models wrong. Zero support 9765/9812, interval [.00306,.99827]; all point estimates except explicitly model-only DM abstain. DR improves IPS but simple DM wins for margin-50 on this fixed table.</p><p class='muted'>Report: runs/X80-dev-001/README.md</p><p class='muted'>Protocol: docs/contextual-bandit-ope-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

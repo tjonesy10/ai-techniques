@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Quality versus cost</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>Quality versus cost</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="findings.html">Findings</a>
+    <a href="frontier.html">Frontier</a>
+    <a href="replications.html">Replications</a>
+    <a href="experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p>Quality versus cost charts are generated from <code>data/frontier_points.jsonl</code>. Dominated points are those with another point at least as good on both axes.</p>
+<h2>agnews-cascade</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">agnews-cascade: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (median_seconds, seconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (correct)</text>
+<path d="M70.0,360.0 L347.7,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">cheap clean</text>
+<circle cx="690.0" cy="40.0" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="32.0" font-size="11" font-family="sans-serif">rich clean</text>
+<circle cx="347.7" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="355.7" y="32.0" font-size="11" font-family="sans-serif">secondary cascade clean</text>
+</svg>
+
+<h2>clinc-routing</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">clinc-routing: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (inference_seconds, seconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (known_coverage)</text>
+<path d="M70.0,360.0 L690.0,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">word score</text>
+<circle cx="690.0" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="698.0" y="32.0" font-size="11" font-family="sans-serif">wordchar score</text>
+</svg>
+
+<h2>logic</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">logic: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (cheap_ns, nanoseconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (cheap_full_decided)</text>
+<path d="M70.0,360.0 L690.0,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">hard cheap complete</text>
+<circle cx="690.0" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="698.0" y="32.0" font-size="11" font-family="sans-serif">hard complete solver</text>
+</svg>
+
+<h2>map-memory</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">map-memory: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (expansions, expansions)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (verified_paths)</text>
+<circle cx="690.0" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="352.0" font-size="11" font-family="sans-serif">maze manhattan</text>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">maze landmark</text>
+</svg>
+
+<h2>quantization</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">quantization: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (model_bytes, bytes)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (perplexity)</text>
+<path d="M70.0,360.0 L217.4,106.9 L690.0,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="690.0" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="698.0" y="32.0" font-size="11" font-family="sans-serif">FP16</text>
+<circle cx="217.4" cy="106.9" r="6" fill="#1f6f4a"/>
+<text x="225.4" y="98.9" font-size="11" font-family="sans-serif">Q8_0</text>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">Q4_K_M</text>
+</svg>
+
+<h2>speculative-decoding</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">speculative-decoding: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (median_seconds, seconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (output_matches)</text>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">FP16 greedy</text>
+<circle cx="690.0" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="352.0" font-size="11" font-family="sans-serif">Q4 draft speculative</text>
+</svg>
+
+<h2>wikisql</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">wikisql: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (scoring_seconds, seconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (logical_correct)</text>
+<path d="M70.0,360.0 L690.0,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">lexical</text>
+<circle cx="690.0" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="698.0" y="32.0" font-size="11" font-family="sans-serif">learned</text>
+</svg>
+
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

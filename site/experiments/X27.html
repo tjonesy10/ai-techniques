@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X27: Versioned trace-scoped action review with atomic execution</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X27: Versioned trace-scoped action review with atomic execution</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Checking cited current evidence and the trusted review epoch inside the effect transaction prevents unsupported or old reviewed actions that fresh truth alone admits</p>
+<p><strong>Baseline.</strong> Fresh truth and destination, then current trace without epoch; shared immutable proposal binding and local receipt</p>
+<p><strong>Acceptance.</strong> All 384 outcomes, 18 serialized races, four negative controls, no epoch-trace invalid effect</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X27-dev-001</code></p><p>Truth 96 effects/56 contract violations, cited trace 48/8, epoch trace 40/0. Truth and trace each applied after rotation in 3/6 races; epoch trace 0/6 but all candidate races were effect-first. Same-source retention tolerates unrelated/equivalent added evidence; source replacement requires re-review. No general autonomy claim.</p><p class='muted'>Report: runs/X27-dev-001/report.json</p><p class='muted'>Protocol: docs/versioned-action-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

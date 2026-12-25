@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X43: Looped base-model natural completion and few-shot diagnostic</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X43: Looped base-model natural completion and few-shot diagnostic</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>More appropriate base-model continuation format can reduce copying and constant shortcuts observed in X42</p>
+<p><strong>Baseline.</strong> Exact AST, majority-digit and first-operand copy; bare versus fixed demonstration continuation, paired depths and checkpoint residual types</p>
+<p><strong>Acceptance.</strong> 144 complete checked receipts and five corruptions, exact gold; compare accuracy/gains and cost; no broad model conclusion</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X43-dev-001</code></p><p>Trained-depth few-shot ARLoop 10/12 vs PreNorm 6/12; bare 3/12 vs 1/12. ARLoop 0.862s/correct vs PreNorm 1.228s, despite higher total time. Exact 12/12 remains strongest. More loops beneficial in this specific format; not universal. Move to distinct work and test resource-allocation policy under frozen quality floor.</p><p class='muted'>Report: runs/X43-dev-001/README.md</p><p class='muted'>Protocol: docs/arloop-natural-completion-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

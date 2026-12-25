@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X25: Out-of-domain confidence gate transfer</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X25: Out-of-domain confidence gate transfer</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Calibration with a separate excluded semantic domain improves abstention on unfamiliar domains without excessive known coverage loss</p>
+<p><strong>Baseline.</strong> Same X18 word sparse SVM, calibrated on known and generic OOS only; ungated control</p>
+<p><strong>Acceptance.</strong> Target rejection &gt;=90%, known accepted accuracy &gt;=95%, generic rejection &gt;=90%, known coverage loss &lt;=10 pp; four verifier controls</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X25-dev-001</code></p><p>Both standard and proxy clear pooled floor. Proxy target rejection 92.02% vs 91.31%, generic 93.31% vs 92.53%, accepted known coverage 76.06% vs 79.09%, accuracy 97.91% vs 97.79%. Only two fold thresholds change. 32 more target and 78 more generic rejects cost 1031 correct accepted routes; both gates miss 90% target rejection on three domains and worst meta 80.89%. No clear dominant gate.</p><p class='muted'>Report: runs/X25-dev-001/report.json</p><p class='muted'>Protocol: docs/domain-shift-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

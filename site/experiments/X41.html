@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X41: Kev team dispatch versus verification</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X41: Kev team dispatch versus verification</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Single-pass decision scorer may support proposal routing but requires independent eligibility verification</p>
+<p><strong>Baseline.</strong> First worker and exact structured eligibility</p>
+<p><strong>Acceptance.</strong> Exact baseline 24/24; standalone model only if both selection arms 24/24 and 30 invalid rejected, 18 valid accepted; five audit corruptions rejected</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X41-dev-001</code></p><p>Standalone criterion fails. Forward 21/24 and reverse 16/24, seven order flips, 16/30 invalid binary proposals accepted. Exact 24/24. Prefer deterministic eligibility, investigate ambiguous language or ranking within independently eligible set.</p><p class='muted'>Report: runs/X41-dev-001/README.md</p><p class='muted'>Protocol: docs/kev-team-decision-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

@@ -8,7 +8,7 @@ Discover, construct, and test AI systems that can do increasingly capable cognit
 
 ## On arrival
 
-1. Read [the research charter](docs/charter.md), [current state and next work](docs/status.md), and [roadmap](docs/roadmap.md). Consult [external research datasets and resources](docs/resources.md) when selecting evidence or training data.
+1. Read [the research charter](docs/charter.md), [current state and next work](docs/status.md), [roadmap](docs/roadmap.md), and [GOALS.md](GOALS.md). Consult [external research datasets and resources](docs/resources.md) when selecting evidence or training data. Merge `origin/main` into the working branch often; other agents push straight to main.
 2. Inspect the latest repository revision, open issues and pull requests if available, and relevant records in `data/`. The current data and run records outrank dated narrative summaries. Do not duplicate active work.
 3. Select a bounded contribution that advances a research question or resolves uncertainty about an architecture. Prefer an experiment, measurement, or reusable tool over a new list of papers if prerequisites are satisfied. If assigned a specific task, do that instead.
 4. Follow [CONTRIBUTING.md](CONTRIBUTING.md), [ingestion](docs/ingestion.md), [record contract](docs/record-contract.md), and [experiment protocol](docs/experiment-protocol.md) as relevant.
@@ -18,7 +18,8 @@ Discover, construct, and test AI systems that can do increasingly capable cognit
 - Separate source-reported observations, independent verification, hypotheses, and planned work. A model's confident statement is not evidence. Never fabricate citations, numbers, code execution, measurement, or novelty.
 - Use original research and alphaXiv MCP where authorized. Read the pertinent methods, tables, and limitations before relying on a numerical claim. A link alone is not a reviewed artifact.
 - Model architecture as replaceable mechanisms with explicit inputs, outputs, costs, and assumptions. Test combinations and ablations against the simplest credible alternative.
-- Register evaluation and resource budgets before observing held-out outcomes. Keep independent acceptance separate from candidate generation; test judges against deliberate invalid candidates.
+- Register evaluation and resource budgets before observing held-out outcomes. Write a contemporaneous row in `data/preregistrations.jsonl` before new measurements; see [preregistration](docs/preregistration.md). Keep independent acceptance separate from candidate generation; test judges against deliberate invalid candidates.
+- Never benchmark-hack. Do not change thresholds, prompts, exclusions, metrics or success rules after seeing held-out results. Do not drop inconvenient seeds or failed replications.
 - For experiments, record quality at the same resource budget and resources per independently accepted result; include all setup, failed attempts, coordination, verification and human review. Keep measured time/RAM/cost, modeled costs and unknown energy separate; follow [efficiency and cost-effectiveness](docs/efficiency-cost.md). Wall power measurements are deferred by maintainer until reopened.
 - Measure wall input across a representative duty cycle, including host, idle, tools, storage, startup, failures, and retries. Account for remote computation separately. Do not infer watts from tokens, price, TDP, or chip telemetry.
 - Preserve null, negative, failed, and inconclusive results. Separate data retention from retrieval; do not promise perfect recall, general intelligence, or general creativity from narrow tests.
