@@ -1,0 +1,46 @@
+{
+  "train_census": {
+    "eligible": 3978,
+    "ineligible": 3353,
+    "overlap": 86
+  },
+  "train_candidates": 486730,
+  "dev_eligible": 944,
+  "target_total": 515,
+  "train_total_s": 18.957642075998592,
+  "component_s": {
+    "axis_lr_fit_s": 0.21881231800034584,
+    "rich_lr_fit_s": 1.1504541319991404,
+    "feature_s": 4.48365630497392,
+    "axis_lr_score_s": 0.5252565559731011,
+    "rich_lr_score_s": 0.386433884021244
+  },
+  "total_s": 25.962776954998844,
+  "peak_rss_kib": 646188,
+  "model_bytes": {
+    "axis_lr": 1199,
+    "rich_lr": 1871
+  },
+  "model_parameter_sha256": "9b6a8f0e5618575fd6032a2eed7e35588cc41d6d77df5a262cc72fc39b5a5e68",
+  "receipt_sha256": "e0d2b5c46bd85b418e924fd9d8186dde0641d084175602fd43550f1a9b16e630",
+  "calibration": {
+    "axis_lr": {
+      "gate": [
+        0.9,
+        0.1
+      ],
+      "correct": 90,
+      "accepted": 99,
+      "qualified": 4
+    },
+    "rich_lr": {
+      "gate": [
+        0.6,
+        0.2
+      ],
+      "correct": 47,
+      "accepted": 52,
+      "qualified": 2
+    }
+  }
+}

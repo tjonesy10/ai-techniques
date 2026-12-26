@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X194](../runs/X194-heldout-001/README.md): source-disjoint HiTab 3,978 labels/486,730 cells, 944 dev, reused AIT-QA. Rich LR248/440 vs axis243, +1.14pp fails +5pp, bytes −3.55%; source-dev calibrated target115/145 (79.31% vs90% target), 26.14% exact coverage. 3/5 gates, 17,508 outcomes and manual logits/audit, six controls/exact repeat. Next table-group-disjoint target adaptation.
+
 - [X193](../runs/X193-heldout-001/README.md): fresh 515 AIT-QA lookup questions, 440 uniquely answer-mapped cells. Adaptive232 vs leaf216/440 (+3.64pp) and 2.12x bytes fail both primary gates, @3 answer +6.41pp passes. Separate axes243/440, 274/515 matching answer strings (53.20%) without trained model; 1.58x bytes, total ranking .276s. 7,725 outcomes audited, six controls/exact repeat. 12 malformed-table holds. Next grouped/source-disjoint trained header-aware pointer.
 
 - [X192](../runs/X192-heldout-001/README.md): reused FinQA simulated perfect confirmation, marginal29 vs ranked28/63 at cap6, +1.59pp fails +5pp, 4.62 vs4.75 modeled units/exact; three of four gates. 37,851 policy receipts, 5,984 responses independently audited; six corruptions, exact clarification repeat. Original X191 rank digest differs on rebuilt runtime, headline counts match. No human or real verification claim. Next fresh AIT-QA hierarchical source evidence.

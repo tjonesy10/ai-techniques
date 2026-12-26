@@ -1,0 +1,307 @@
+{
+  "audit_s": 10.669348056000672,
+  "calibration": {
+    "axis_lr": {
+      "accepted": 99,
+      "correct": 90,
+      "gate": [
+        0.9,
+        0.1
+      ],
+      "qualified": 4
+    },
+    "rich_lr": {
+      "accepted": 52,
+      "correct": 47,
+      "gate": [
+        0.6,
+        0.2
+      ],
+      "qualified": 2
+    }
+  },
+  "checks": 17508,
+  "corruptions_rejected": 6,
+  "gate_pass": false,
+  "gates": {
+    "audit": true,
+    "bytes": true,
+    "coverage": true,
+    "gain": false,
+    "precision": false
+  },
+  "metrics": {
+    "dev": {
+      "axis": {
+        "1": {
+          "answer": 424,
+          "answer_rate": 0.4491525423728814,
+          "bytes": 65345,
+          "coord_rate": 0.4449152542372881,
+          "correct": 420,
+          "eligible": 944,
+          "n": 944
+        },
+        "3": {
+          "answer": 693,
+          "answer_rate": 0.7341101694915254,
+          "bytes": 200176,
+          "coord_rate": 0.7309322033898306,
+          "correct": 690,
+          "eligible": 944,
+          "n": 944
+        },
+        "5": {
+          "answer": 749,
+          "answer_rate": 0.7934322033898306,
+          "bytes": 333310,
+          "coord_rate": 0.7902542372881356,
+          "correct": 746,
+          "eligible": 944,
+          "n": 944
+        }
+      },
+      "axis_lr": {
+        "1": {
+          "answer": 437,
+          "answer_rate": 0.4629237288135593,
+          "bytes": 63257,
+          "coord_rate": 0.4586864406779661,
+          "correct": 433,
+          "eligible": 944,
+          "n": 944
+        },
+        "3": {
+          "answer": 721,
+          "answer_rate": 0.763771186440678,
+          "bytes": 195306,
+          "coord_rate": 0.760593220338983,
+          "correct": 718,
+          "eligible": 944,
+          "n": 944
+        },
+        "5": {
+          "answer": 781,
+          "answer_rate": 0.8273305084745762,
+          "bytes": 325938,
+          "coord_rate": 0.823093220338983,
+          "correct": 777,
+          "eligible": 944,
+          "n": 944
+        }
+      },
+      "full": {
+        "1": {
+          "answer": 393,
+          "answer_rate": 0.4163135593220339,
+          "bytes": 63010,
+          "coord_rate": 0.413135593220339,
+          "correct": 390,
+          "eligible": 944,
+          "n": 944
+        },
+        "3": {
+          "answer": 695,
+          "answer_rate": 0.736228813559322,
+          "bytes": 193502,
+          "coord_rate": 0.7330508474576272,
+          "correct": 692,
+          "eligible": 944,
+          "n": 944
+        },
+        "5": {
+          "answer": 768,
+          "answer_rate": 0.8135593220338984,
+          "bytes": 324915,
+          "coord_rate": 0.8072033898305084,
+          "correct": 762,
+          "eligible": 944,
+          "n": 944
+        }
+      },
+      "rich_lr": {
+        "1": {
+          "answer": 441,
+          "answer_rate": 0.4671610169491525,
+          "bytes": 62354,
+          "coord_rate": 0.4576271186440678,
+          "correct": 432,
+          "eligible": 944,
+          "n": 944
+        },
+        "3": {
+          "answer": 738,
+          "answer_rate": 0.7817796610169492,
+          "bytes": 192149,
+          "coord_rate": 0.7796610169491526,
+          "correct": 736,
+          "eligible": 944,
+          "n": 944
+        },
+        "5": {
+          "answer": 802,
+          "answer_rate": 0.8495762711864406,
+          "bytes": 320884,
+          "coord_rate": 0.8463983050847458,
+          "correct": 799,
+          "eligible": 944,
+          "n": 944
+        }
+      }
+    },
+    "target": {
+      "axis": {
+        "1": {
+          "answer": 274,
+          "answer_rate": 0.5320388349514563,
+          "bytes": 32650,
+          "coord_rate": 0.5522727272727272,
+          "correct": 243,
+          "eligible": 440,
+          "n": 515
+        },
+        "3": {
+          "answer": 375,
+          "answer_rate": 0.7281553398058253,
+          "bytes": 100753,
+          "coord_rate": 0.7454545454545455,
+          "correct": 328,
+          "eligible": 440,
+          "n": 515
+        },
+        "5": {
+          "answer": 404,
+          "answer_rate": 0.7844660194174757,
+          "bytes": 168450,
+          "coord_rate": 0.8090909090909091,
+          "correct": 356,
+          "eligible": 440,
+          "n": 515
+        }
+      },
+      "axis_lr": {
+        "1": {
+          "answer": 273,
+          "answer_rate": 0.5300970873786408,
+          "bytes": 32127,
+          "coord_rate": 0.5477272727272727,
+          "correct": 241,
+          "eligible": 440,
+          "n": 515
+        },
+        "3": {
+          "answer": 364,
+          "answer_rate": 0.7067961165048544,
+          "bytes": 97606,
+          "coord_rate": 0.7227272727272728,
+          "correct": 318,
+          "eligible": 440,
+          "n": 515
+        },
+        "5": {
+          "answer": 404,
+          "answer_rate": 0.7844660194174757,
+          "bytes": 163429,
+          "coord_rate": 0.8068181818181818,
+          "correct": 355,
+          "eligible": 440,
+          "n": 515
+        }
+      },
+      "full": {
+        "1": {
+          "answer": 268,
+          "answer_rate": 0.5203883495145631,
+          "bytes": 31991,
+          "coord_rate": 0.5386363636363637,
+          "correct": 237,
+          "eligible": 440,
+          "n": 515
+        },
+        "3": {
+          "answer": 357,
+          "answer_rate": 0.6932038834951456,
+          "bytes": 97696,
+          "coord_rate": 0.7136363636363636,
+          "correct": 314,
+          "eligible": 440,
+          "n": 515
+        },
+        "5": {
+          "answer": 395,
+          "answer_rate": 0.7669902912621359,
+          "bytes": 164365,
+          "coord_rate": 0.7931818181818182,
+          "correct": 349,
+          "eligible": 440,
+          "n": 515
+        }
+      },
+      "rich_lr": {
+        "1": {
+          "answer": 283,
+          "answer_rate": 0.5495145631067961,
+          "bytes": 31492,
+          "coord_rate": 0.5636363636363636,
+          "correct": 248,
+          "eligible": 440,
+          "n": 515
+        },
+        "3": {
+          "answer": 380,
+          "answer_rate": 0.7378640776699029,
+          "bytes": 96383,
+          "coord_rate": 0.7568181818181818,
+          "correct": 333,
+          "eligible": 440,
+          "n": 515
+        },
+        "5": {
+          "answer": 401,
+          "answer_rate": 0.7786407766990291,
+          "bytes": 161687,
+          "coord_rate": 0.8022727272727272,
+          "correct": 353,
+          "eligible": 440,
+          "n": 515
+        }
+      }
+    }
+  },
+  "model_parameter_sha256": "9b6a8f0e5618575fd6032a2eed7e35588cc41d6d77df5a262cc72fc39b5a5e68",
+  "peak_rss_kib": 267624,
+  "receipt_sha256": "e0d2b5c46bd85b418e924fd9d8186dde0641d084175602fd43550f1a9b16e630",
+  "repeat_exact": true,
+  "selective": {
+    "axis_lr": {
+      "accepted": 204,
+      "answer": 180,
+      "answer_precision": 0.8823529411764706,
+      "coverage": 0.3704545454545455,
+      "eligible": 440,
+      "exact": 163,
+      "n": 515,
+      "precision": 0.7990196078431373
+    },
+    "rich_lr": {
+      "accepted": 145,
+      "answer": 122,
+      "answer_precision": 0.8413793103448276,
+      "coverage": 0.26136363636363635,
+      "eligible": 440,
+      "exact": 115,
+      "n": 515,
+      "precision": 0.7931034482758621
+    }
+  },
+  "source_train_candidates": 486730,
+  "source_train_census": {
+    "eligible": 3978,
+    "ineligible": 3353,
+    "overlap": 86
+  },
+  "target_census": {
+    "other": 75,
+    "unique": 440
+  }
+}
