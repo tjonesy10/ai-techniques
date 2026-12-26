@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X124](../runs/X124-heldout-001/README.md) Actual public rule churn (2,077 added, 1,080 removed); complete potential dependencies 192,810 exact answers, 78.52% fewer reevaluations. Winner-only invalidation stale 16,116 including proof. 771,240 decisions independently audited; exact repeat. Next apply dependency discipline to natural-language propositions.
+
 - Latest completed work: [X123](../runs/X123-heldout-001/README.md) Real seven-release SPDX metadata: 23,870/23,870 current and historical exact answers; field/predicate cache 83.71% fewer answer/predicate evaluations; projected raw delta archive 83.18% smaller. Independent SQL and all six corruptions, exact repeat. Mostly additive history; next test actual churn/deletion or natural text interpretation.
 
 - Latest completed work: [X122](../runs/X122-dev-001/README.md) Scoped identity alone allowed 200 forbidden effects per available-source cohort; durable version/idempotence guard preserved all 150 valid effects, 4,986/4,986 exact end states, zero forbidden. 12/12 atomic actual process exit cases vs 6/12 split; 149,580 independently audited event decisions, full repeat. Next real document revision work.

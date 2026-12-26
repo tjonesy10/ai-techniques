@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 14 |
-| `papers` | 121 |
+| `papers` | 122 |
 | `techniques` | 125 |
 | `results` | 105 |
 | `limitations` | 94 |
-| `artifacts` | 78 |
+| `artifacts` | 79 |
 | `architectures` | 65 |
 | `relationships` | 32 |
 | `experiments` | 124 |
 | `discoveries` | 25 |
-| `runs` | 117 |
+| `runs` | 118 |
 | `preregistrations` | 124 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 124 (8 planned, 60 development completed, 39 held-out completed). Runs: 117 (116 completed, 1 aborted).
+Experiments: 124 (7 planned, 60 development completed, 39 held-out completed). Runs: 118 (117 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -183,4 +183,4 @@ A negative result is retained; it is not a missing experiment.
 | X121 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Literal raw ID match, cross-artifact scope-aware hold, provided canonical table only, canonical with source-digest recovery and one request. | Artifact-scoped identity and targeted source authority recovery | Literal IDs 15 correct / 627 wrong, 10 missed DI targets. Verified artifact scope 25 correct / 0 wrong; all five recovery gates passed. Three simulated requests across three missing/corrupt artifacts, no releases. | Candidate 0.264s, peak 36212 KiB; audit 1.435s, full repeat 0.244s. | [run](../runs/X121-heldout-001/README.md) · [protocol](namespace-authority-proving-ground.md) |
 | X122 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Literal raw ID blind edits; verified canonical ID blind edits; verified canonical durable revision/goal/idempotence guard; split vs atomic… | Authority-bound annotation revision and crash recovery | With correct canonical bindings, blind edits still produced 200 forbidden effects per clean/recoverable cohort. Durable guard preserved all 150 valid effects, zero forbidden, 4,986/4,986 exact end states and 12/12 atomi… | Candidate 3.562s / 67808 KiB; audit 5.034s / 152580 KiB; repeat 2.556s; all receipts include synthetic failed attempts. | [run](../runs/X122-dev-001/README.md) · [protocol](identity-durable-work-protocol.md) |
 | X123 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Stale first cache, full recompute, projected row-version invalidation, field/predicate-aware cache; full snapshots and latest-only versus d… | Versioned real-text registry and predicate-aware memory invalidation | 23,870 exact current and historical answers; predicate-aware cache reduced evaluations 83.71% versus full recompute and projected delta archive 83.18% raw / 82.68% compressed; first-cache 2,952 stale answers, latest-onl… | Candidate 0.186s / 28892 KiB; audit 1.368s / 75052 KiB; repeat 0.130s; parsing, delta/replay, query timings and comparators separated. | [run](../runs/X123-heldout-001/README.md) · [protocol](versioned-text-registry-protocol.md) |
-| X124 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Full reevaluation, stale first, winner-only removal invalidation, complete potential dependency keys with additions and deletions | Real rule churn and dependencies on previously absent rules | planned | — | planned; no run |
+| X124 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Full reevaluation, stale first, winner-only removal invalidation, complete potential dependency keys with additions and deletions | Real rule churn and dependencies on previously absent rules | Dependency-complete cache 192,810/192,810 exact answers incl proof, 78.52% fewer reevaluations. Winner-removal-only 16,116 stale proof-bearing answers; actual 2,077 additions and 1,080 removals. | Candidate 2.912s / 121896 KiB; audit 2.255s / 326076 KiB; repeat 2.288s; index and parse separately measured. | [run](../runs/X124-heldout-001/README.md) · [protocol](versioned-rule-dependencies-protocol.md) |

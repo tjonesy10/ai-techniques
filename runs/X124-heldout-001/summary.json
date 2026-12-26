@@ -1,0 +1,188 @@
+{
+  "queries": 32135,
+  "decisions": 771240,
+  "rule_counts": [
+    8644,
+    8741,
+    9000,
+    9105,
+    9236,
+    9641
+  ],
+  "skipped": [
+    461,
+    462,
+    466,
+    460,
+    457,
+    457
+  ],
+  "changes": [
+    [
+      8644,
+      0
+    ],
+    [
+      203,
+      106
+    ],
+    [
+      294,
+      35
+    ],
+    [
+      682,
+      577
+    ],
+    [
+      449,
+      318
+    ],
+    [
+      449,
+      44
+    ]
+  ],
+  "errors_with_proof": {
+    "full": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "stale": [
+      0,
+      918,
+      1891,
+      5649,
+      7773,
+      9064
+    ],
+    "winner": [
+      0,
+      583,
+      1454,
+      3481,
+      4716,
+      5882
+    ],
+    "complete": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "suffix_domain_errors": {
+    "full": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "stale": [
+      0,
+      842,
+      1800,
+      5471,
+      7562,
+      8786
+    ],
+    "winner": [
+      0,
+      576,
+      1447,
+      3471,
+      4703,
+      5865
+    ],
+    "complete": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "costs": {
+    "full": [
+      192810,
+      1711806,
+      0,
+      0
+    ],
+    "stale": [
+      32135,
+      285301,
+      0,
+      0
+    ],
+    "winner": [
+      35319,
+      310836,
+      0,
+      160675
+    ],
+    "complete": [
+      41422,
+      377936,
+      9752,
+      0
+    ]
+  },
+  "index": [
+    86941,
+    285301
+  ],
+  "evaluation_reduction": 0.7851667444634615,
+  "gates": {
+    "outputs": true,
+    "reevaluation": true,
+    "history": true,
+    "removed_rules": true,
+    "winner_error": true
+  },
+  "controls": {
+    "wrong-winner": true,
+    "removed-rule": true,
+    "missed-addition": true,
+    "wrong-cost": true,
+    "wrong-suffix": true,
+    "index-count": true
+  },
+  "audit_s": 2.255389339999965,
+  "audit_peak_kib": 326076,
+  "receipt_sha256": "b911a5fd91b02c271fdad25914df8a001bfcf213d4990eb837838c783d035b19",
+  "candidate": {
+    "parse_s": 0.13980154700038838,
+    "index_s": 0.21434000299996114,
+    "arm_s": {
+      "full": 0.8341300270003558,
+      "stale": 0.13785769900005107,
+      "winner": 0.14923177099990426,
+      "complete": 0.22378311200009193
+    },
+    "elapsed_s": 2.912170728000092,
+    "peak_kib": 121896
+  },
+  "repeat": {
+    "parse_s": 0.11371154100015701,
+    "index_s": 0.13664224000058312,
+    "arm_s": {
+      "full": 0.6197349180001765,
+      "stale": 0.09448803000032058,
+      "winner": 0.11299509499986016,
+      "complete": 0.17305889799990837
+    },
+    "elapsed_s": 2.28792427999997,
+    "peak_kib": 121892,
+    "receipt_equal": true
+  }
+}
