@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X138: 135M purpose-trained tool generator vs general instruction model</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X138: 135M purpose-trained tool generator vs general instruction model</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade — — ungraded planned work</p>
+<div class='card'><h2>Hypothesis</h2><p>A purpose-trained compact generator may ground typed tool arguments beyond an extractive reader; format is not semantic correctness.</p>
+<p><strong>Baseline.</strong> Same-size SmolLM2-135M-Instruct, shared publisher prompt vs trained specialist.</p>
+<p><strong>Acceptance.</strong> Specialist +5/24 exact vs general, &gt;=12/24 exact, &lt;=1 wrong schema-valid draft across cohorts.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q15: Which Bayesian and non-Bayesian uncertainty methods yield calibrated, shift-robust belief and better decisions about acting, asking, searching or abstaining under realistic budgets?</li><li>Q16: Which generative architectures and combinations best produce diverse valid hypotheses, structured plans and counterfactual state trajectories conditioned on evidence and goals?</li></ul></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

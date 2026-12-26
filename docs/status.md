@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Maintainer added Q18 [hierarchical memory](hierarchical-memory.md), with five paradigm families and proposed text-first retrieval, revision, timescale, procedural and controller experiments.
+
 - Maintainer added Q15–Q17: [Bayesian deep learning and uncertainty, generative and energy-based modeling](probabilistic-generative-energy-models.md). Five proposed experiment families, text-first, including uncertainty-aware tool planning and probabilistic world-state revision.
 
 - Latest completed work: [X137](../runs/X137-heldout-001/README.md), held-out tool argument grounding even with gold tool and explicit slots: 13/96 full calls correct with DistilBERT, 7/96 literal; all improvement/coverage gates failed. Agreement only 3/96, none wrong complete. Next investigate purpose-trained compact generators and explicit clarification.

@@ -2,6 +2,8 @@
 
 This is an implementation direction informed by the local experiments, not a claim that all parts work end-to-end or that the system runs at 20 W. Design the simplest working substrate first. Treat additional architectures as interchangeable, measured components.
 
+See [hierarchical memory](hierarchical-memory.md) (Q18) for external paging, episodic, semantic tree/graph, procedural, and neural multi-timescale subsystems as replaceable mechanisms.
+
 ## One unit of useful work
 
 A durable task may ingest a statement, identify what entity/event it refers to, decide what changed, derive an answer or plan, and act only if the cited facts and authorization are still current. A fact can be retained losslessly yet be hard to retrieve, incorrectly interpreted or stale. A model can read something correctly but still apply it to the wrong entity.

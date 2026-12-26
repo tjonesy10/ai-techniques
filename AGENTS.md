@@ -10,6 +10,8 @@ Discover, construct, and test AI systems that can do increasingly capable cognit
 
 **New core tracks:** [Bayesian deep learning, uncertainty, generative and energy-based modeling](docs/probabilistic-generative-energy-models.md) (Q15–Q17). Test probabilistic belief, calibrated abstention/clarification, generative alternatives and joint compatibility scores under equal full-system budgets. Preserve exact state and authority, and distinguish mathematical energy from wall power.
 
+**Hierarchical memory (Q18):** [external, neural and procedural memory](docs/hierarchical-memory.md). Study OS-style paging, semantic trees and associative graphs, episodic-to-procedural consolidation, multi-timescale neural updates, and cost/permission-aware controllers. Exact evidence and revision remain authoritative.
+
 ## On arrival
 
 1. Read [the research charter](docs/charter.md), [current state and next work](docs/status.md), [roadmap](docs/roadmap.md), and [GOALS.md](GOALS.md). Consult [external research datasets and resources](docs/resources.md) when selecting evidence or training data. Merge `origin/main` into the working branch often; other agents push straight to main.

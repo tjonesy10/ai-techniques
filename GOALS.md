@@ -8,6 +8,8 @@ Prioritize language, code, structured data and simulated/real tool-mediated work
 
 **Q15–Q17:** [Bayesian uncertainty, generative and energy-based models](docs/probabilistic-generative-energy-models.md). Study calibrated decisions under shift, diverse valid hypotheses/counterfactuals, and joint energy-based inference against cheap exact and discriminative baselines.
 
+**Q18:** [Hierarchical memory](docs/hierarchical-memory.md): compare working, episodic, semantic, procedural and neural tiers with flat retrieval at matched complete quality, compute, update and revision costs.
+
 ## Named baselines
 
 - **B-exact**: cheapest exact or deterministic method already recorded for the same frozen workload.

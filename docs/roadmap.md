@@ -22,6 +22,8 @@ The most useful first question is not which model resembles the brain most. It i
 14. **Bayesian deep learning and uncertainty:** calibrated predictive and belief-state models, uncertainty under shift, active clarification and Bayesian decision-making (Q15).
 15. **Generative modeling and energy-based inference:** compare probabilistic/autoregressive/diffusion/flow/latent generation and joint compatibility energies for text/structured reasoning, planning and world models (Q16–Q17). See [probabilistic, generative and energy models](probabilistic-generative-energy-models.md).
 
+16. **Hierarchical memory:** OS-style working context and paging, episodic and semantic graph/tree memory, neural continuum and procedural experience across multiple timescales (Q18). Test [hierarchical memory](hierarchical-memory.md) against flat retrieval, exact state and long context while counting maintenance, permission, and correction costs.
+
 See [evidence-led text memory stack](evidence-led-memory-stack.md) for the current integration direction and experiment-linked boundary contracts. These systems are hypotheses, not implementation or benchmark claims. One cross-track candidate: an exact world-state and permissions layer, a decision model selecting specialist and effort, looped or non-autoregressive models proposing solutions, group-level coordinators handing off evidence, and a separate verifier authorizing only valid current-state outputs. Compare this full composition against simpler variants; components must earn their place.
 
 ## Run order
