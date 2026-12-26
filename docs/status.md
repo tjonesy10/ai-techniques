@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X275 Dory selective depth](../runs/X275-heldout-001/README.md): 60 actual forwards, 12 calibration/24 disjoint trial. Fixed shallow/deep18/24, gap cascade19/24 with four reruns and no regression; CPU/correct4.72/12.38/6.57. Matched-control mean18.09; 3/6 gates, no adoption. Next text memory and verified tool use. No power.
+
 - [X274 explicit Inkling final channel](../runs/X274-heldout-001/README.md): 24 real forwards on eight fresh test IDs; direct restricted5/8 vs forced final5/8 (all valid, one gain/one loss, higher CPU/correct). Native 0/8 final, all64-token caps in thinking. Three adoption gates fail; restore pinned model runtime after workspace reset. Next selective recurrent depth on Dory. No power.
 
 - [X273 native chat and bounded decoding](../runs/X273-heldout-001/README.md): 72 real prompt forwards on 12 disjoint questions. Dory direct10/12 vs chat7, chat all EOG. Inkling direct constrained9/12 vs chat0 final; all12 native chat emitted thinking despite explicit effort0, exhausted eight-token cap. Both gates fail. Next forced final-response channel vs bounded native thinking on fresh IDs. No power.

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 108 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 274 |
+| `experiments` | 275 |
 | `discoveries` | 29 |
-| `runs` | 268 |
-| `preregistrations` | 274 |
+| `runs` | 269 |
+| `preregistrations` | 275 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 274 (7 planned, 60 development completed, 39 held-out completed). Runs: 268 (263 completed, 5 aborted).
+Experiments: 275 (7 planned, 60 development completed, 39 held-out completed). Runs: 269 (264 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -334,3 +334,4 @@ A negative result is retained; it is not a missing experiment.
 | X272 | C | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q14… | Direct no evidence; length-matched nonidentical fact control | OpenBookQA evidence context with Dory and Inkling | Dory direct17 BM2521 oracle22 control18/24; Inkling constrained9/17/19/18, direct raw3 with19 invalid. BM25 full gate fails both. Inkling control gain confounds evidence-specific effect. No general ranking. | not recorded | [run](../runs/X272-heldout-001/README.md) · [protocol](openbook-evidence-models.md) |
 | X273 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Direct raw constrained label; instruction-only bounded greedy | Native chat formatting and bounded generation on disjoint OpenBookQA | Dory direct constrained 10/12 vs native chat 7/12; Inkling direct constrained 9/12, chat 0 final with all 12 thinking at 8-token cap despite effort 0. Both adoption gates failed; output interface and budget confound. | not recorded | [run](../runs/X273-heldout-001/README.md) · [protocol](chat-template-small-models.md) |
 | X274 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Direct raw question/options and restricted first A-D | Inkling explicit final channel versus longer native thinking | Direct restricted 5/8 (raw 1/8); prefilled final 5/8 and all 8 valid, 1 gain and 1 regression, higher cost. Native 0/8 final; all eight exhausted 64 tokens in thinking. All adoption gates fail. | not recorded | [run](../runs/X274-heldout-001/README.md) · [protocol](inkling-final-channel.md) |
+| X275 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Fixed one loop; fixed four loops; 32 matched route-count hash controls | Selective Dory recurrent depth with calibration-only logit-gap routing | Fixed one/four loops both18/24; gap cascade19/24 with four reruns. CPU/correct6.57 vs4.72 shallow,12.38 deep; random mean18.09; fails gain, cost and control gates. | not recorded | [run](../runs/X275-heldout-001/README.md) · [protocol](dory-selective-depth.md) |

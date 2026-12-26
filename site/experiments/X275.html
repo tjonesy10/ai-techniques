@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X275: Selective Dory recurrent depth with calibration-only logit-gap routing</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X275: Selective Dory recurrent depth with calibration-only logit-gap routing</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>A shallow label-gap gate selectively escalates to four loops and improves exact answers per CPU time versus fixed depth.</p>
+<p><strong>Baseline.</strong> Fixed one loop; fixed four loops; 32 matched route-count hash controls</p>
+<p><strong>Acceptance.</strong> All60 complete, &gt;=2 net additional correct vs shallow, &lt;=1 regression, nonincreasing CPU/correct vs shallow, &gt;=deep-1 with lower CPU, &gt;=matched-control mean+1.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q19: How can AI systems deliver greater verified capability and continual improvement without changing the base model weights, across context, benign activation steering, inference search/decoding and agentic tool/skill evolution?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X275-heldout-001</code></p><p>Fixed one/four loops both18/24; gap cascade19/24 with four reruns. CPU/correct6.57 vs4.72 shallow,12.38 deep; random mean18.09; fails gain, cost and control gates.</p><p class='muted'>Report: runs/X275-heldout-001/README.md</p><p class='muted'>Protocol: docs/dory-selective-depth.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>
