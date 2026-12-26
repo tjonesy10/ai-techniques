@@ -12,6 +12,8 @@ Prioritize language, code, structured data and simulated/real tool-mediated work
 
 **Q19:** [Frozen-weight model and system improvement](docs/frozen-weight-adaptation.md): maximize verified improvement with immutable base checkpoints, label external training and count complete adaptation/search/verification cost.
 
+**Q20:** [Capability versus inference RAM](docs/inference-ram-frontier.md). Measure true peak resident resources and verified outcomes across lengths and concurrency; compare native low-bit, hybrid and mutable approaches.
+
 ## Named baselines
 
 - **B-exact**: cheapest exact or deterministic method already recorded for the same frozen workload.

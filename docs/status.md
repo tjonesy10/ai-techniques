@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Maintainer supplied architecture/RAM overview; added Q20 [inference RAM frontier](inference-ram-frontier.md), five architectural pillars and four reviewed primary source mechanisms. Test actual resident memory, not active parameters or theoretical model size.
+
 - Latest completed: [X141](../runs/X141-heldout-001/README.md), actual 23MB semantic embedding groupings on 36 fresh LongMemEval questions. Semantic centroid .667 recall@5 vs chrono .577 but flat dense shortlist .900 and BM25 .897; equal leaf budget. Exact bound all top10, search work gate fails. No reason to add this hierarchy on this workload.
 
 - Latest completed: [X140](../runs/X140-heldout-001/README.md) source-backed hierarchical retrieval vs flat exact BM25 on 36 fresh LongMemEval questions. Exact hierarchy preserves all top10 but incurs 11.8% more term lookups than scan; sparse postings uses 53.9% fewer. Gist loses most gold evidence; prefix fallback recovers much but misses quality/cost gates. Next semantic grouping or procedural context optimization.

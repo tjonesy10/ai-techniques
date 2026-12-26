@@ -14,6 +14,8 @@ Discover, construct, and test AI systems that can do increasingly capable cognit
 
 **Frozen-weight improvement (Q19):** [inference and system adaptation](docs/frozen-weight-adaptation.md). Study input/context, benign activation steering, search/decoding and agentic skill evolution; preserve checkpoint hashes, safety boundaries and independent evaluation.
 
+**Inference RAM frontier (Q20):** [whole-inference memory and capability](docs/inference-ram-frontier.md). Compare native low bit, recurrent/attention, recurrent depth, offload and fast weights; distinguish weights, state, actual peak RAM and shifted costs.
+
 ## On arrival
 
 1. Read [the research charter](docs/charter.md), [current state and next work](docs/status.md), [roadmap](docs/roadmap.md), and [GOALS.md](GOALS.md). Consult [external research datasets and resources](docs/resources.md) when selecting evidence or training data. Merge `origin/main` into the working branch often; other agents push straight to main.

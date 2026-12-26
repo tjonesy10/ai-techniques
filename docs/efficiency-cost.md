@@ -78,3 +78,7 @@ review and rejection costs first. No break-even when savings are not positive.
 5. Build a constraint-aware budget controller and independent audit. Test
    fixed effort vs adaptive stop/delegate/ask on new workloads. No paid
    resources or new external services without authorization.
+
+## Explicit inference memory frontier
+
+See [Q20](inference-ram-frontier.md) for the five architecture pillars and whole-system memory metrics. Compare task-specific Pareto sets at matched coverage, context and concurrency rather than parameter count or advertised bit width.
