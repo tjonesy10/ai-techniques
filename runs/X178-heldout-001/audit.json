@@ -1,0 +1,321 @@
+{
+  "candidate_cost": {
+    "numeric_candidates": 186664,
+    "question_count": 1584,
+    "valid_pair_candidates": 142899
+  },
+  "census": {
+    "eligible": 104,
+    "not_single_formula": 76,
+    "unsupported_formula": 1404
+  },
+  "corruptions_rejected": 6,
+  "metrics": {
+    "actual": {
+      "roles": {
+        "all": {
+          "accepted": 72,
+          "arithmetic_equal": 6,
+          "coverage": 0.045454545454545456,
+          "exact": 6,
+          "exact_precision": 0.08333333333333333,
+          "exact_rate": 0.003787878787878788,
+          "n": 1584,
+          "op_correct": 56,
+          "operand_set": 14,
+          "selected_bytes": 9437,
+          "wrong_accepted": 66
+        },
+        "eligible": {
+          "accepted": 56,
+          "arithmetic_equal": 6,
+          "coverage": 0.5384615384615384,
+          "exact": 6,
+          "exact_precision": 0.10714285714285714,
+          "exact_rate": 0.057692307692307696,
+          "n": 104,
+          "op_correct": 56,
+          "operand_set": 14,
+          "selected_bytes": 7229,
+          "wrong_accepted": 50
+        },
+        "other": {
+          "accepted": 16,
+          "arithmetic_equal": 0,
+          "coverage": 0.010810810810810811,
+          "exact": 0,
+          "exact_precision": 0.0,
+          "exact_rate": 0.0,
+          "n": 1480,
+          "op_correct": 0,
+          "operand_set": 0,
+          "selected_bytes": 2208,
+          "wrong_accepted": 16
+        }
+      },
+      "selective": {
+        "all": {
+          "accepted": 0,
+          "arithmetic_equal": 0,
+          "coverage": 0.0,
+          "exact": 0,
+          "exact_precision": null,
+          "exact_rate": 0.0,
+          "n": 1584,
+          "op_correct": 0,
+          "operand_set": 0,
+          "selected_bytes": 0,
+          "wrong_accepted": 0
+        },
+        "eligible": {
+          "accepted": 0,
+          "arithmetic_equal": 0,
+          "coverage": 0.0,
+          "exact": 0,
+          "exact_precision": null,
+          "exact_rate": 0.0,
+          "n": 104,
+          "op_correct": 0,
+          "operand_set": 0,
+          "selected_bytes": 0,
+          "wrong_accepted": 0
+        },
+        "other": {
+          "accepted": 0,
+          "arithmetic_equal": 0,
+          "coverage": 0.0,
+          "exact": 0,
+          "exact_precision": null,
+          "exact_rate": 0.0,
+          "n": 1480,
+          "op_correct": 0,
+          "operand_set": 0,
+          "selected_bytes": 0,
+          "wrong_accepted": 0
+        }
+      },
+      "tree_numeric": {
+        "all": {
+          "accepted": 71,
+          "arithmetic_equal": 10,
+          "coverage": 0.04482323232323232,
+          "exact": 10,
+          "exact_precision": 0.14084507042253522,
+          "exact_rate": 0.006313131313131313,
+          "n": 1584,
+          "op_correct": 55,
+          "operand_set": 10,
+          "selected_bytes": 9866,
+          "wrong_accepted": 61
+        },
+        "eligible": {
+          "accepted": 55,
+          "arithmetic_equal": 10,
+          "coverage": 0.5288461538461539,
+          "exact": 10,
+          "exact_precision": 0.18181818181818182,
+          "exact_rate": 0.09615384615384616,
+          "n": 104,
+          "op_correct": 55,
+          "operand_set": 10,
+          "selected_bytes": 7272,
+          "wrong_accepted": 45
+        },
+        "other": {
+          "accepted": 16,
+          "arithmetic_equal": 0,
+          "coverage": 0.010810810810810811,
+          "exact": 0,
+          "exact_precision": 0.0,
+          "exact_rate": 0.0,
+          "n": 1480,
+          "op_correct": 0,
+          "operand_set": 0,
+          "selected_bytes": 2594,
+          "wrong_accepted": 16
+        }
+      },
+      "tree_orientation": {
+        "all": {
+          "accepted": 72,
+          "arithmetic_equal": 9,
+          "coverage": 0.045454545454545456,
+          "exact": 9,
+          "exact_precision": 0.125,
+          "exact_rate": 0.005681818181818182,
+          "n": 1584,
+          "op_correct": 56,
+          "operand_set": 10,
+          "selected_bytes": 9960,
+          "wrong_accepted": 63
+        },
+        "eligible": {
+          "accepted": 56,
+          "arithmetic_equal": 9,
+          "coverage": 0.5384615384615384,
+          "exact": 9,
+          "exact_precision": 0.16071428571428573,
+          "exact_rate": 0.08653846153846154,
+          "n": 104,
+          "op_correct": 56,
+          "operand_set": 10,
+          "selected_bytes": 7366,
+          "wrong_accepted": 47
+        },
+        "other": {
+          "accepted": 16,
+          "arithmetic_equal": 0,
+          "coverage": 0.010810810810810811,
+          "exact": 0,
+          "exact_precision": 0.0,
+          "exact_rate": 0.0,
+          "n": 1480,
+          "op_correct": 0,
+          "operand_set": 0,
+          "selected_bytes": 2594,
+          "wrong_accepted": 16
+        }
+      }
+    },
+    "forced": {
+      "roles": {
+        "all": {
+          "accepted": 1581,
+          "arithmetic_equal": 7,
+          "coverage": 0.9981060606060606,
+          "exact": 7,
+          "exact_precision": 0.004427577482605946,
+          "exact_rate": 0.004419191919191919,
+          "n": 1584,
+          "op_correct": 99,
+          "operand_set": 24,
+          "selected_bytes": 202349,
+          "wrong_accepted": 1574
+        },
+        "eligible": {
+          "accepted": 104,
+          "arithmetic_equal": 7,
+          "coverage": 1.0,
+          "exact": 7,
+          "exact_precision": 0.0673076923076923,
+          "exact_rate": 0.0673076923076923,
+          "n": 104,
+          "op_correct": 99,
+          "operand_set": 24,
+          "selected_bytes": 13273,
+          "wrong_accepted": 97
+        },
+        "other": {
+          "accepted": 1477,
+          "arithmetic_equal": 0,
+          "coverage": 0.9979729729729729,
+          "exact": 0,
+          "exact_precision": 0.0,
+          "exact_rate": 0.0,
+          "n": 1480,
+          "op_correct": 0,
+          "operand_set": 0,
+          "selected_bytes": 189076,
+          "wrong_accepted": 1477
+        }
+      },
+      "tree_numeric": {
+        "all": {
+          "accepted": 1532,
+          "arithmetic_equal": 18,
+          "coverage": 0.9671717171717171,
+          "exact": 18,
+          "exact_precision": 0.01174934725848564,
+          "exact_rate": 0.011363636363636364,
+          "n": 1584,
+          "op_correct": 98,
+          "operand_set": 19,
+          "selected_bytes": 211561,
+          "wrong_accepted": 1514
+        },
+        "eligible": {
+          "accepted": 103,
+          "arithmetic_equal": 18,
+          "coverage": 0.9903846153846154,
+          "exact": 18,
+          "exact_precision": 0.17475728155339806,
+          "exact_rate": 0.17307692307692307,
+          "n": 104,
+          "op_correct": 98,
+          "operand_set": 19,
+          "selected_bytes": 13851,
+          "wrong_accepted": 85
+        },
+        "other": {
+          "accepted": 1429,
+          "arithmetic_equal": 0,
+          "coverage": 0.9655405405405405,
+          "exact": 0,
+          "exact_precision": 0.0,
+          "exact_rate": 0.0,
+          "n": 1480,
+          "op_correct": 0,
+          "operand_set": 0,
+          "selected_bytes": 197710,
+          "wrong_accepted": 1429
+        }
+      },
+      "tree_orientation": {
+        "all": {
+          "accepted": 1536,
+          "arithmetic_equal": 14,
+          "coverage": 0.9696969696969697,
+          "exact": 14,
+          "exact_precision": 0.009114583333333334,
+          "exact_rate": 0.008838383838383838,
+          "n": 1584,
+          "op_correct": 99,
+          "operand_set": 19,
+          "selected_bytes": 211890,
+          "wrong_accepted": 1522
+        },
+        "eligible": {
+          "accepted": 104,
+          "arithmetic_equal": 14,
+          "coverage": 1.0,
+          "exact": 14,
+          "exact_precision": 0.1346153846153846,
+          "exact_rate": 0.1346153846153846,
+          "n": 104,
+          "op_correct": 99,
+          "operand_set": 19,
+          "selected_bytes": 13945,
+          "wrong_accepted": 90
+        },
+        "other": {
+          "accepted": 1432,
+          "arithmetic_equal": 0,
+          "coverage": 0.9675675675675676,
+          "exact": 0,
+          "exact_precision": 0.0,
+          "exact_rate": 0.0,
+          "n": 1480,
+          "op_correct": 0,
+          "operand_set": 0,
+          "selected_bytes": 197945,
+          "wrong_accepted": 1432
+        }
+      }
+    }
+  },
+  "operator": {
+    "eligible": 104,
+    "eligible_gate": 56,
+    "eligible_op_correct": 99,
+    "other": 1480,
+    "other_gate": 16
+  },
+  "receipt_sha256": "5f562323d34a427b9650cd8fbdecda006bf1b6e9956339d6c29ae12c6affa0a5",
+  "repeat_exact": true,
+  "source_formula_checks": 9001,
+  "train_classes": {
+    "-": 141,
+    "/": 277,
+    "OTHER": 6999
+  }
+}

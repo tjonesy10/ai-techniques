@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 86 |
 | `architectures` | 66 |
 | `relationships` | 48 |
-| `experiments` | 177 |
+| `experiments` | 178 |
 | `discoveries` | 26 |
-| `runs` | 171 |
-| `preregistrations` | 177 |
+| `runs` | 172 |
+| `preregistrations` | 178 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 177 (7 planned, 60 development completed, 39 held-out completed). Runs: 171 (168 completed, 3 aborted).
+Experiments: 178 (7 planned, 60 development completed, 39 held-out completed). Runs: 172 (169 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -237,3 +237,4 @@ A negative result is retained; it is not a missing experiment.
 | X175 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X174 flat/header/fill BM25; primary comparison against fill | Weak-supervised compact exact cell coordinate ranker | completed | not recorded | [run](../runs/X175-heldout-001/README.md) · [protocol](tatqa-learned-cell-candidates-protocol.md) |
 | X176 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X175 flat/header/fill BM25, primary fill; independent raw hierarchy BM25 exploratory | Independent hierarchical-table cell candidate transfer | completed | not recorded | [run](../runs/X176-heldout-001/README.md) · [protocol](hitab-transfer-protocol.md) |
 | X177 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Canonical row-major, descending numeric, earliest exclusive path mention | HiTab noncommutative ordered source operand binding | completed | not recorded | [run](../runs/X177-heldout-001/README.md) · [protocol](hitab-ordered-binding-protocol.md) |
+| X178 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | TFIDF intent + native hierarchy BM25 top2 descending numeric or X177 orientation; same candidate set | End-to-end two-cell ordered formula proposal | completed | not recorded | [run](../runs/X178-heldout-001/README.md) · [protocol](hitab-end-to-end-binding-protocol.md) |
