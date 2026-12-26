@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 221 |
+| `experiments` | 222 |
 | `discoveries` | 27 |
-| `runs` | 215 |
-| `preregistrations` | 221 |
+| `runs` | 216 |
+| `preregistrations` | 222 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 221 (7 planned, 60 development completed, 39 held-out completed). Runs: 215 (210 completed, 5 aborted).
+Experiments: 222 (7 planned, 60 development completed, 39 held-out completed). Runs: 216 (211 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -281,3 +281,4 @@ A negative result is retained; it is not a missing experiment.
 | X219 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X218 full NLI fallback then structural guard vs identical guard-first worker | Guard-first scheduling for selective real model inference | 4/4 gates; actual model pairs 896→256 (−71.43%), median wall −69.13%, all672 decisions exact; 89/112 para, zero invalid accepted unchanged. | not recorded | [run](../runs/X219-dev-001/README.md) · [protocol](vendor-observation-guard-scheduling-protocol.md) |
 | X220 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X218 strict/normalize/NLI/guarded NLI vs frozen generic assertion-scope gate | Current assertion vs quoted, hypothetical or superseded observations | 4/5 gates, failed framed valid coverage (0/336); all896 nonassertions rejected. Exploratory one-way accepts all896 invalid. | not recorded | [run](../runs/X220-dev-001/README.md) · [protocol](vendor-observation-scope-protocol.md) |
 | X221 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Strict X214 parse, claimed typed metadata, MAC/body binding only, complete scoped typed event gate | Typed asserted event origin, scope and freshness | 4/4 gates; strict 112/224 and784 invalid accepts; MAC+body224/224 and560 invalid; scoped 224/224, zero896 invalid. | not recorded | [run](../runs/X221-dev-001/README.md) · [protocol](vendor-typed-event-authority-protocol.md) |
+| X222 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | SQLite split commits vs single atomic commit with identical synthetic signed checks | Atomic persistent signed-event acceptance and nonce recovery | 4/4 gates; atomic64/64 vs split32/64; split intermediate cuts lose first acknowledgement, 16 old-parent alternative accepts at log-only cut. | not recorded | [run](../runs/X222-dev-001/README.md) · [protocol](vendor-signed-event-atomic-recovery-protocol.md) |

@@ -1,0 +1,81 @@
+{
+  "gates": {
+    "atomic_all": true,
+    "controls": true,
+    "actual_exits": true,
+    "split_difference": true
+  },
+  "gate_pass": true,
+  "scenarios": 128,
+  "actual_exits": 128,
+  "atomic_exact": 64,
+  "split_exact": 32,
+  "controls_rejected": 6,
+  "strata": {
+    "atomic/0": {
+      "rows": 16,
+      "exact": 16,
+      "log_rows": 32,
+      "receipt_rows": 32,
+      "first_ack": 16,
+      "second_ack": 16
+    },
+    "atomic/1": {
+      "rows": 16,
+      "exact": 16,
+      "log_rows": 32,
+      "receipt_rows": 32,
+      "first_ack": 16,
+      "second_ack": 16
+    },
+    "atomic/2": {
+      "rows": 16,
+      "exact": 16,
+      "log_rows": 32,
+      "receipt_rows": 32,
+      "first_ack": 16,
+      "second_ack": 16
+    },
+    "atomic/3": {
+      "rows": 16,
+      "exact": 16,
+      "log_rows": 32,
+      "receipt_rows": 32,
+      "first_ack": 16,
+      "second_ack": 16
+    },
+    "split/0": {
+      "rows": 16,
+      "exact": 16,
+      "log_rows": 32,
+      "receipt_rows": 32,
+      "first_ack": 16,
+      "second_ack": 16
+    },
+    "split/1": {
+      "rows": 16,
+      "exact": 0,
+      "log_rows": 32,
+      "receipt_rows": 16,
+      "first_ack": 0,
+      "second_ack": 0
+    },
+    "split/2": {
+      "rows": 16,
+      "exact": 0,
+      "log_rows": 32,
+      "receipt_rows": 16,
+      "first_ack": 0,
+      "second_ack": 16
+    },
+    "split/3": {
+      "rows": 16,
+      "exact": 16,
+      "log_rows": 32,
+      "receipt_rows": 32,
+      "first_ack": 16,
+      "second_ack": 16
+    }
+  },
+  "receipt_sha256": "a7c4ebbd108dee2ab9fee68fc8d1eec138b788d0211cc2b622b58bfdddc8e4bd"
+}
