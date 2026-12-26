@@ -1,0 +1,210 @@
+{
+  "groups": {
+    "cal": 200,
+    "test": 400
+  },
+  "overlap": {
+    "cal": {
+      "page": 1458,
+      "claim": 502,
+      "evidence": 1033,
+      "uid": 500,
+      "available": 290,
+      "before": 1748
+    },
+    "test": {
+      "page": 6706,
+      "claim": 1010,
+      "evidence": 2782,
+      "uid": 1000,
+      "available": 3095,
+      "before": 9801
+    }
+  },
+  "metrics": {
+    "lexical": {
+      "thresholds": {
+        "rank": null
+      },
+      "gated": {
+        "rank": {
+          "accepted": 0,
+          "correct": 0
+        }
+      },
+      "test_exact": 241
+    },
+    "individual": {
+      "thresholds": {
+        "rank": null
+      },
+      "gated": {
+        "rank": {
+          "accepted": 0,
+          "correct": 0
+        }
+      },
+      "test_exact": 265
+    },
+    "pair": {
+      "thresholds": {
+        "rank": 0.8
+      },
+      "gated": {
+        "rank": {
+          "accepted": 183,
+          "correct": 174
+        }
+      },
+      "test_exact": 277
+    },
+    "fp32": {
+      "thresholds": {
+        "rank": 0.85,
+        "comp": null
+      },
+      "gated": {
+        "rank": {
+          "accepted": 238,
+          "correct": 223
+        },
+        "comp": {
+          "accepted": 0,
+          "correct": 0
+        }
+      },
+      "test_exact": 320,
+      "independent": {
+        "cal": {
+          "both_correct": 45,
+          "labels_correct": 191,
+          "neutral": 134
+        },
+        "test": {
+          "both_correct": 98,
+          "labels_correct": 398,
+          "neutral": 252
+        }
+      },
+      "matched_forward_max_delta": 0.0,
+      "single_forward_max_delta": 0.0,
+      "single_forward_label_flips": 0,
+      "original_tokens": 62654,
+      "used_tokens": 62654,
+      "padded_tokens": 90792,
+      "truncated": 0,
+      "model_bytes": 328649957,
+      "repeat_max_delta": 0.0,
+      "repeat_predictions_equal": true,
+      "repeat_exact": true
+    },
+    "int8": {
+      "thresholds": {
+        "rank": 0.9,
+        "comp": null
+      },
+      "gated": {
+        "rank": {
+          "accepted": 216,
+          "correct": 203
+        },
+        "comp": {
+          "accepted": 0,
+          "correct": 0
+        }
+      },
+      "test_exact": 310,
+      "independent": {
+        "cal": {
+          "both_correct": 49,
+          "labels_correct": 191,
+          "neutral": 135
+        },
+        "test": {
+          "both_correct": 94,
+          "labels_correct": 393,
+          "neutral": 265
+        }
+      },
+      "matched_forward_max_delta": 0.0,
+      "single_forward_max_delta": 1.3008199036121368,
+      "single_forward_label_flips": 1,
+      "original_tokens": 62654,
+      "used_tokens": 62654,
+      "padded_tokens": 90792,
+      "truncated": 0,
+      "model_bytes": 82823063,
+      "repeat_max_delta": 0.0,
+      "repeat_predictions_equal": true,
+      "repeat_exact": true
+    }
+  },
+  "timing": {
+    "fp32": {
+      "pin_s": 1.3158597689998714,
+      "load_s": 1.3324163630004477,
+      "token_s": 0.4050708160011709,
+      "forward_s": 52.09141295599511,
+      "scoring_s": 52.49648377199628,
+      "seconds": 55.26523433700004,
+      "peak_kib": 671040
+    },
+    "int8": {
+      "pin_s": 0.22708270800012542,
+      "load_s": 0.2921075459998974,
+      "token_s": 0.2696610920002058,
+      "forward_s": 11.983098607999636,
+      "scoring_s": 12.252759699999842,
+      "seconds": 12.835495315000117,
+      "peak_kib": 393616
+    }
+  },
+  "gates": {
+    "fp32_accuracy": true,
+    "fp32_gain": false,
+    "release": false,
+    "int8_accuracy": false,
+    "int8_time": true
+  },
+  "controls": {
+    "source-binding": true,
+    "score": true,
+    "logit": true,
+    "variant-hash": true,
+    "token-receipt": true,
+    "threshold": true
+  },
+  "audit_s": 10.294228880999981,
+  "audit_peak_kib": 660372,
+  "prepare": {
+    "seconds": 1.795912087999568,
+    "peak_kib": 316264
+  },
+  "repeat_timing": {
+    "fp32": {
+      "pin_s": 1.3783286510006292,
+      "load_s": 1.202808787000322,
+      "token_s": 0.3236641020021125,
+      "forward_s": 29.05375687000469,
+      "scoring_s": 29.377420972006803,
+      "seconds": 32.04500469100003,
+      "peak_kib": 671036
+    },
+    "int8": {
+      "pin_s": 0.35585348999939015,
+      "load_s": 0.3556455910002114,
+      "token_s": 0.2713700120029898,
+      "forward_s": 12.714680175998183,
+      "scoring_s": 12.986050188001173,
+      "seconds": 13.754222576000757,
+      "peak_kib": 399732
+    }
+  },
+  "receipt_hashes": {
+    "prepared": "eff5ee74ae4ac74e666443881ee99bf8ae18155224fb2e83004762b8330a47fd",
+    "fp32": "fd15f26f2d355a71decf958c58b8315c5395a6edab51e15637bca2556755e9bc",
+    "int8": "1761ba76444f24d0f26fcbdfcfcc328e01b6e673dfdf63add60962a97e1595d0",
+    "scores": "2cfea6e9c820d55ba562bb2fdc8315ca7ccd515fe48c38fc2abfbf451bb5a1b6"
+  },
+  "repeat_equal": true
+}

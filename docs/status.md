@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X126](../runs/X126-heldout-001/README.md) FP32 NLI 320/400 pair correct vs cheap 277, INT8 310; only 398/800 independent labels FP32. NLI release gates failed. INT8 score 12.25 vs 52.50s (repeat 12.99 vs 29.38); 2.5pp accuracy drop, one inspected label flip on switching batch size. Next open-set insufficient evidence.
+
 - Latest completed work: [X125](../runs/X125-heldout-001/README.md) Actual VitaminC revision contrasts: pair-aware 567/1,000, individual-relative 530, lexical 439; gated 376/423 correct (47 wrong), all gates fail. Independent source/feature/score audit, exact repeat. Next pinned small NLI model with distinct training corpus on separate preregistered sample.
 
 - Latest completed work: [X124](../runs/X124-heldout-001/README.md) Actual public rule churn (2,077 added, 1,080 removed); complete potential dependencies 192,810 exact answers, 78.52% fewer reevaluations. Winner-only invalidation stale 16,116 including proof. 771,240 decisions independently audited; exact repeat. Next apply dependency discipline to natural-language propositions.
