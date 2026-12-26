@@ -20,6 +20,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 - [X148](../runs/X148-heldout-001/README.md) completed: fresh balanced native Bonsai comparison, exact repeated outcomes. Binary 3/12 relevant vs ternary 12/12, 10/12 irrelevant vs 8/12. Timing reverses with arm order; ternary lower time per correct both times. Gate fails; no autonomous authority.
 - [X149](../runs/X149-heldout-001/README.md) completed: exact world-state gate removes illegal releases; filtering ineligible options harms ternary (12/12 raw+gate to 4/12 projected), helps binary (8 to 10, matches lexical). Next preserve intent candidates and check authority after proposal.
 - [X150](../runs/X150-heldout-001/README.md) completed: both factorial projected-all gates fail; filtering harms both models in both evidence forms; binary raw-all 11/12 vs ternary 6/12 reverses X149. Next separate pure intent identification from feasibility entirely.
+- [X151](../runs/X151-heldout-001/README.md) complete: intent-only cuts prompt tokens 57.9% but both fail final and intent floors; raw ternary final 14/16 masks wrong intent 10/16. Lexical abstains safely but serves only 1/4 eligible. Next calibrate explicit intent verifier and clarification.
 
 - Maintainer supplied architecture/RAM overview; added Q20 [inference RAM frontier](inference-ram-frontier.md), five architectural pillars and four reviewed primary source mechanisms. Test actual resident memory, not active parameters or theoretical model size.
 

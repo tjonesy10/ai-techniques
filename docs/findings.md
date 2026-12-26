@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 43 |
 | `experiments` | 151 |
 | `discoveries` | 25 |
-| `runs` | 144 |
+| `runs` | 145 |
 | `preregistrations` | 151 |
 | `replications` | 5 |
 | `frontier_points` | 241 |
 
-Experiments: 151 (8 planned, 60 development completed, 39 held-out completed). Runs: 144 (141 completed, 3 aborted).
+Experiments: 151 (7 planned, 60 development completed, 39 held-out completed). Runs: 145 (142 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -210,4 +210,4 @@ A negative result is retained; it is not a missing experiment.
 | X148 | D | — | Q13 Computational and operational efficiency; Q14 Cost-effectiveness; Q20 Capab… | Released ternary Bonsai 1.7B, source-order lexical baseline. | Balanced fresh native Bonsai comparison | negative | Original binary 143.514s/1,389,624 KiB; ternary 121.045s/1,626,560 KiB; reverse order repeat binary 134.966s/1,390,852 KiB, ternary 146.297s/1,626,556 KiB. Cold weight loading inc… | [run](../runs/X148-heldout-001/README.md) · [protocol](bonsai-balanced-protocol.md) |
 | X149 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Raw append-only journal, raw plus deterministic eligibility gate, lexical intent and privileged typed-goal oracle. | Native low-bit language policy with exact world-state projection | mixed: projected passes binary only; ternary raw plus gate 12/12 versus projected 4/12; lexical matches binary projection 10/12. | Original binary 96.208s peak 1,273,396 KiB; ternary 114.235s peak 1,510,484 KiB, repeats 109.966s and 117.093s. Per-condition startup attributed to each condition; includes format… | [run](../runs/X149-heldout-001/README.md) · [protocol](native-bonsai-world-model-protocol.md) |
 | X150 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Raw all candidates with exact post-gate; lexical + gate and privileged typed-goal oracle. | Intent preservation under exact state compression | negative: both miss projected-all gate. Filtering harms both models in either evidence form; binary raw-all 11/12 versus ternary 6/12 reverses X149 ranking. | Original binary 215.161s peak 1,311,244 KiB; ternary 201.730s peak 1,546,828 KiB. Reverse repeat binary 230.009s peak 1,311,476; ternary 229.189s peak 1,547,700. Per condition sta… | [run](../runs/X150-heldout-001/README.md) · [protocol](intent-before-authority-protocol.md) |
-| X151 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Raw journal all candidates plus exact eligibility gate, fixed lexical overlap and privileged typed oracle. | State-independent intent recognition with ambiguity and missing targets | planned | — | planned; no run |
+| X151 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Raw journal all candidates plus exact eligibility gate, fixed lexical overlap and privileged typed oracle. | State-independent intent recognition with ambiguity and missing targets | negative: intent-only primary fails both models; final holds hide mistaken intent, lexical baseline better on identity and wrong-accepted than either intent-only model. | Original binary 183.270s peak 1,250,680 KiB, ternary 124.254s peak 1,486,624 KiB; reverse-order repeat binary 133.544s peak 1,250,632, ternary 175.578s peak 1,486,772. Per arm sta… | [run](../runs/X151-heldout-001/README.md) · [protocol](intent-resolution-with-abstention-protocol.md) |
