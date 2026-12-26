@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 214 |
+| `experiments` | 215 |
 | `discoveries` | 27 |
-| `runs` | 208 |
-| `preregistrations` | 214 |
+| `runs` | 209 |
+| `preregistrations` | 215 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 214 (7 planned, 60 development completed, 39 held-out completed). Runs: 208 (203 completed, 5 aborted).
+Experiments: 215 (7 planned, 60 development completed, 39 held-out completed). Runs: 209 (204 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -274,3 +274,4 @@ A negative result is retained; it is not a missing experiment.
 | X212 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Silence-only and silence with pause/closure guard | Proactive policy-derived vendor follow-up | 3/3 gates, policy exact 16/16 with zero extra vs 8 unnecessary silence-only. No model or email. | not recorded | [run](../runs/X212-dev-001/README.md) · [protocol](vendor-proactive-followup-protocol.md) |
 | X213 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Blind and strict global revision with same atomic idempotence | Durable proactive follow-up intent release | 4/4 gates; scoped 96/96 valid and zero invalid vs blind 192 invalid and global 48 held valid. | not recorded | [run](../runs/X213-dev-001/README.md) · [protocol](vendor-proactive-release-protocol.md) |
 | X214 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Typed history, family unknown until distinguishing subject | Text-first business observation extraction | 4/4 gates; 1500/1500 fresh fields, 276/276 opening families; 444 fresh formerly unknown case-cutoffs recovered. | not recorded | [run](../runs/X214-heldout-001/README.md) · [protocol](vendor-text-reconstruction-protocol.md) |
+| X215 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Empty actions/reports, first-item report projection, X212 typed timing | Full independent text-first business policy world model | 4/4 gates; all 1543 required nonnull actions,181 silence,25 followups,2356 reports exact; zero extra; no closure events. | not recorded | [run](../runs/X215-heldout-001/README.md) · [protocol](vendor-full-world-model-protocol.md) |
