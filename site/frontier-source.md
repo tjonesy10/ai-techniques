@@ -486,6 +486,38 @@ Scope: Same 192 plausible2 target codes, budget48, matching error bound with exp
 | expanded2-cost | [X112](../runs/) / RUN-X112-dev-001 | 1.0 correct_release_fraction | 1715 units | estimated | no | FP-X112-plausible2-lazy2-guard-query_cost |
 | lazy2-guard | [X112](../runs/) / RUN-X112-dev-001 | 1.0 correct_release_fraction | 1660 units | estimated | yes | — |
 
+## x113-evidence-recall-10
+
+![x113-evidence-recall-10 frontier](frontier/x113-evidence-recall-10.svg)
+
+Scope: Same 18 public questions and all source histories; cold attributed common source load/prepare + required index/query/encode/fusion/setup, excludes fetch, audit and external model training..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| bm25-all | [X113](../runs/) / RUN-X113-heldout-001 | 0.9722222222222222 mean_recall_at_10 | 4.936777840001469 seconds | measured | no | FP-X113-bm25-user-10 |
+| bm25-user | [X113](../runs/) / RUN-X113-heldout-001 | 0.9722222222222222 mean_recall_at_10 | 4.462700385999597 seconds | measured | yes | — |
+| bm25-key | [X113](../runs/) / RUN-X113-heldout-001 | 0.9444444444444444 mean_recall_at_10 | 4.477183806000539 seconds | measured | no | FP-X113-bm25-user-10 |
+| mini-prefix | [X113](../runs/) / RUN-X113-heldout-001 | 0.9166666666666666 mean_recall_at_10 | 8.786978489000376 seconds | measured | no | FP-X113-bm25-all-10, FP-X113-bm25-user-10, FP-X113-bm25-key-10 |
+| mini-key | [X113](../runs/) / RUN-X113-heldout-001 | 1.0 mean_recall_at_10 | 25.84736496400319 seconds | measured | yes | — |
+| rrf-full | [X113](../runs/) / RUN-X113-heldout-001 | 0.9722222222222222 mean_recall_at_10 | 26.47063701100342 seconds | measured | no | FP-X113-bm25-all-10, FP-X113-bm25-user-10, FP-X113-mini-key-10, FP-X113-cascade12-10 |
+| cascade12 | [X113](../runs/) / RUN-X113-heldout-001 | 0.9722222222222222 mean_recall_at_10 | 11.256313831002899 seconds | measured | no | FP-X113-bm25-all-10, FP-X113-bm25-user-10 |
+
+## x113-evidence-recall-5
+
+![x113-evidence-recall-5 frontier](frontier/x113-evidence-recall-5.svg)
+
+Scope: Same 18 public questions and all source histories; cold attributed common source load/prepare + required index/query/encode/fusion/setup, excludes fetch, audit and external model training..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| bm25-all | [X113](../runs/) / RUN-X113-heldout-001 | 0.9722222222222222 mean_recall_at_5 | 4.936777840001469 seconds | measured | yes | — |
+| bm25-user | [X113](../runs/) / RUN-X113-heldout-001 | 0.9444444444444444 mean_recall_at_5 | 4.462700385999597 seconds | measured | yes | — |
+| bm25-key | [X113](../runs/) / RUN-X113-heldout-001 | 0.9166666666666666 mean_recall_at_5 | 4.477183806000539 seconds | measured | no | FP-X113-bm25-user-5 |
+| mini-prefix | [X113](../runs/) / RUN-X113-heldout-001 | 0.8472222222222222 mean_recall_at_5 | 8.786978489000376 seconds | measured | no | FP-X113-bm25-all-5, FP-X113-bm25-user-5, FP-X113-bm25-key-5 |
+| mini-key | [X113](../runs/) / RUN-X113-heldout-001 | 0.9722222222222222 mean_recall_at_5 | 25.84736496400319 seconds | measured | no | FP-X113-bm25-all-5, FP-X113-cascade12-5 |
+| rrf-full | [X113](../runs/) / RUN-X113-heldout-001 | 0.9722222222222222 mean_recall_at_5 | 26.47063701100342 seconds | measured | no | FP-X113-bm25-all-5, FP-X113-mini-key-5, FP-X113-cascade12-5 |
+| cascade12 | [X113](../runs/) / RUN-X113-heldout-001 | 0.9722222222222222 mean_recall_at_5 | 11.256313831002899 seconds | measured | no | FP-X113-bm25-all-5 |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

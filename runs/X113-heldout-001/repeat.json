@@ -1,0 +1,74 @@
+{
+  "question_count": 2,
+  "ranks_and_metrics_exact": true,
+  "full_receipt_rows_exact": true,
+  "vectors": {
+    "0:query": {
+      "shape": [
+        1,
+        384
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "0:mini-prefix": {
+      "shape": [
+        48,
+        384
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "0:mini-key": {
+      "shape": [
+        269,
+        384
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "0:cascade12": {
+      "shape": [
+        86,
+        384
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "1:query": {
+      "shape": [
+        1,
+        384
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "1:mini-prefix": {
+      "shape": [
+        44,
+        384
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "1:mini-key": {
+      "shape": [
+        248,
+        384
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "1:cascade12": {
+      "shape": [
+        86,
+        384
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    }
+  },
+  "elapsed_s": 9.181577629000003,
+  "peak_kib": 2478232,
+  "shell_s": 9.494
+}

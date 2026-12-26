@@ -8,6 +8,9 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X113](../runs/X113-heldout-001/README.md) actual public LongMemEval cleaned small evidence retrieval. Full RRF ties BM25-all recall@5 .9722, all17/18; primary fails. Cascade12 71.3% less actual key encoding vs full RRF, same scores; choose lexical at this operating point. Mini-key top10 all18/18 but cost larger. 14,757 score positions, 126 rankings, six controls; two-question repeat exact. Next temporal/current-state validation and hard memory negatives, real downstream answer acceptance distinct from retrieval.
+
+
 - Latest completed work: [X112](../runs/X112-dev-001/README.md) plausible corrupt observations and guarded expansion. Both matching-bound expanded/lazy solved 192/192 with zero wrong; primary +2.08pp vs uniform and lazy query-evaluation reductions .9%/4.5% fail registered gates. Supplemental bitset intersections -51.5%/-56.5%, actual CPU faster; wrong releases under wrong grammar/error cap. 10,752 audit outcomes, nine corruption controls, byte-identical full repeat. X113 LongMemEval retrieval preregistered.
 
 
