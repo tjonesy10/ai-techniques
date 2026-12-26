@@ -24,23 +24,23 @@ def fit(source,out):
     receipt={"sha":hashlib.sha256(b).hexdigest(),"bytes":len(b),"meta":meta,"train":tm,"validation":dm,"cpu_s":time.process_time()-start}
     (out/"fit.json").write_text(json.dumps(receipt,indent=2)+"\n")
 
-def select(source):
+def select(source,limit=300,minimum=200,salt="x279-candidate-census-v1:"):
     strata={0:[],1:[]};counts={"total":0,"outside_scope":0,"eligible":0};idx=-1
     for batch in pq.ParquetFile(source/"test.parquet").iter_batches(batch_size=512):
         for row in batch.to_pylist():
             idx+=1;counts["total"]+=1
             try:x=m.parse(row)
             except (ValueError,TypeError,IndexError,OverflowError):counts["outside_scope"]+=1;continue
-            counts["eligible"]+=1;strata[int(x["gold"][2]!=0)].append((hashlib.sha256(("x279-candidate-census-v1:"+str(idx)).encode()).hexdigest(),idx,x["table"]))
+            counts["eligible"]+=1;strata[int(x["gold"][2]!=0)].append((hashlib.sha256((salt+str(idx)).encode()).hexdigest(),idx,x["table"]))
     selected=[];used=set();balance=[]
     for st in (0,1):
         n=0
         for _,idx,table in sorted(strata[st]):
             if table in used:continue
             used.add(table);selected.append(idx);n+=1
-            if n==300:break
+            if n==limit:break
         balance.append(n)
-    assert min(balance)>=200
+    assert min(balance)>=minimum
     for name in ("train","validation"):
         for b in pq.ParquetFile(source/(name+".parquet")).iter_batches(batch_size=512,columns=["table.id"]):
             assert not used&{r["table"]["id"] for r in b.to_pylist()}
@@ -82,9 +82,11 @@ def hybrid(a,b):
             if i<len(pool) and pool[i] not in result:result.append(pool[i])
     return result[:10]
 
-def evaluate(source,out):
-    check(source);receipt=json.loads((out/"fit.json").read_text());b=(out/"model.pkl").read_bytes();assert hashlib.sha256(b).hexdigest()==receipt["sha"];model=pickle.loads(b)
-    ts=time.process_time();ids,counts,balance=select(source);wanted=set(ids);idx=-1;allrows={}
+def evaluate(source,out,limit=300,minimum=200,salt="x279-candidate-census-v1:",expected_model_sha=None):
+    check(source);receipt=json.loads((out/"fit.json").read_text());b=(out/"model.pkl").read_bytes();assert hashlib.sha256(b).hexdigest()==receipt["sha"]
+    if expected_model_sha is not None:assert receipt["sha"]==expected_model_sha
+    model=pickle.loads(b) # self-generated artifact checked above
+    ts=time.process_time();ids,counts,balance=select(source,limit,minimum,salt);wanted=set(ids);idx=-1;allrows={}
     for batch in pq.ParquetFile(source/"test.parquet").iter_batches(batch_size=512):
         for raw in batch.to_pylist():
             idx+=1
@@ -107,15 +109,16 @@ def evaluate(source,out):
     for name in timings:
         totals[name]={str(k):sum(summary[name+"/"+str(st)+"/"+str(k)]["covered"] for st in (0,1)) for k in KS}
     n=len(rows);gate={name:totals[name]["3"]>=.8*n and totals[name]["3"]-totals["lexical"]["3"]>=.1*n for name in ("learned","hybrid")}
-    report={"fit":receipt,"selection":ids,"source_counts":counts,"balance":balance,"summary":summary,"totals":totals,"gate":gate,
+    report={"fit":receipt,"selection_config":{"limit":limit,"minimum":minimum,"salt":salt},"selection":ids,"source_counts":counts,"balance":balance,"summary":summary,"totals":totals,"gate":gate,
             "setup_cpu_s":prep,"ranking_cpu_s":timings,"rows":rows}
     (out/"report.json").write_text(json.dumps(report,separators=(",",":"))+"\n")
     print(json.dumps({k:v for k,v in report.items() if k not in ("rows","selection")},indent=2),flush=True)
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument("phase",choices=["fit","evaluate"]);p.add_argument("--source",type=Path,required=True);p.add_argument("--output",type=Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("phase",choices=["fit","evaluate"]);p.add_argument("--source",type=Path,required=True);p.add_argument("--output",type=Path,required=True);p.add_argument("--limit",type=int,default=300);p.add_argument("--minimum",type=int,default=200);p.add_argument("--salt",default="x279-candidate-census-v1:");p.add_argument("--expected-model-sha");a=p.parse_args()
+    assert 0<a.minimum<=a.limit
     a.output.mkdir(parents=True,exist_ok=True)
     if a.phase=="fit":fit(a.source,a.output)
-    else:evaluate(a.source,a.output)
+    else:evaluate(a.source,a.output,a.limit,a.minimum,a.salt,a.expected_model_sha)
 
 if __name__=="__main__":main()

@@ -42,12 +42,14 @@ def mixed(lrn,lex):
             if j<len(pool) and pool[j] not in result:result.append(pool[j])
     return result[:10]
 
-def audit(source,out):
+def audit(source,out,limit=300,minimum=200,salt="x279-candidate-census-v1:",expected_model_sha=None):
     for name,sha in PINS.items():
         with (source/(name+".parquet")).open("rb") as f:assert hashlib.file_digest(f,"sha256").hexdigest()==sha
     r=json.loads((out/"report.json").read_text());b=(out/"model.pkl").read_bytes()
     assert hashlib.sha256(b).hexdigest()==r["fit"]["sha"] and len(b)==r["fit"]["bytes"]
-    model=pickle.loads(b) # only self-generated frozen artifact
+    assert r["selection_config"]=={"limit":limit,"minimum":minimum,"salt":salt}
+    if expected_model_sha is not None:assert r["fit"]["sha"]==expected_model_sha
+    model=pickle.loads(b) # self-generated frozen artifact checked above
     manifest={row["idx"]:row for row in r["rows"]};assert len(manifest)==len(r["rows"])
     counts={"total":0,"outside_scope":0,"eligible":0};pool={0:[],1:[]};selected_data={};i=-1
     for batch in pq.ParquetFile(source/"test.parquet").iter_batches(batch_size=512):
@@ -56,7 +58,7 @@ def audit(source,out):
             try:x=m.parse(raw)
             except (ValueError,IndexError,OverflowError,TypeError):counts["outside_scope"]+=1;continue
             counts["eligible"]+=1
-            pool[int(x["gold"][2]!=0)].append((hashlib.sha256(("x279-candidate-census-v1:"+str(i)).encode()).hexdigest(),i,x["table"]))
+            pool[int(x["gold"][2]!=0)].append((hashlib.sha256((salt+str(i)).encode()).hexdigest(),i,x["table"]))
             if i in manifest:selected_data[i]=x
     ids=[];used=set();balance=[]
     for st in (0,1):
@@ -64,9 +66,9 @@ def audit(source,out):
         for _,i,tab in sorted(pool[st]):
             if tab in used:continue
             used.add(tab);ids.append(i);n+=1
-            if n==300:break
+            if n==limit:break
         balance.append(n)
-    assert ids==r["selection"] and set(ids)==set(manifest)==set(selected_data) and counts==r["source_counts"] and balance==r["balance"]
+    assert min(balance)>=minimum and ids==r["selection"] and set(ids)==set(manifest)==set(selected_data) and counts==r["source_counts"] and balance==r["balance"]
     for name in ("train","validation"):
         for batch in pq.ParquetFile(source/(name+".parquet")).iter_batches(batch_size=512,columns=["table.id"]):
             assert not used&{raw["table"]["id"] for raw in batch.to_pylist()}
@@ -96,5 +98,5 @@ def audit(source,out):
             "gates":gates,"controls":4,"distinct_tables":len(used)}
 
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("--source",type=Path,required=True);p.add_argument("--output",type=Path,required=True);a=p.parse_args()
-    r=audit(a.source,a.output);print(json.dumps(r,indent=2));(a.output/"audit.json").write_text(json.dumps(r,indent=2)+"\n")
+    p=argparse.ArgumentParser();p.add_argument("--source",type=Path,required=True);p.add_argument("--output",type=Path,required=True);p.add_argument("--limit",type=int,default=300);p.add_argument("--minimum",type=int,default=200);p.add_argument("--salt",default="x279-candidate-census-v1:");p.add_argument("--expected-model-sha");a=p.parse_args()
+    r=audit(a.source,a.output,a.limit,a.minimum,a.salt,a.expected_model_sha);print(json.dumps(r,indent=2));(a.output/"audit.json").write_text(json.dumps(r,indent=2)+"\n")
