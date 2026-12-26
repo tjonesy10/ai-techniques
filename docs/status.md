@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X315 matched Inkling source generation](../runs/X315-dev-002/README.md): agreement 16/24 top8, 162.19 case CPU s/correct; dory 20/24 top8, 32.80 case CPU s/correct; dory_if_valid_else_inkling 21/24 top8, 36.08 case CPU s/correct; inkling 19/24 top8, 102.05 case CPU s/correct; union 22/24 top8, 117.95 case CPU s/correct. 0/4 alternatives met all adoption gates; actual Inkling 24 forwards, 700 candidate checks. Matched development, no actual tools or power.
+
 - [X314 fresh abstention/evidence](../runs/X314-heldout-001/README.md): 8 callable/14 no-call/2 unscorable across24 cases; 48 actual Dory forwards. direct 7 correct/13 no-call proposals; direct_literal 6 correct/2 no-call proposals; evidence 8 correct/11 no-call proposals; evidence_literal 7 correct/3 no-call proposals. 2/3 alternatives met all gates; 96 decisions audited. No actual calls or power.
 
 - [X313 reference-format repair](../runs/X313-retrospective-001/README.md): recovered11/12 calls; exact model10/11, baseline top8 6→combined11/11; 12 no-call annotations unchanged, valid proposals11/12, zero explicit hold. All24 model receipts unchanged, 168 calls rechecked, two parsers agree; retrospective only. Fresh source abstention test next.

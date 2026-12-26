@@ -1,0 +1,83 @@
+{
+  "gates": {
+    "agreement": {
+      "cpu_limit": false,
+      "increase": false,
+      "no_live_loss": false
+    },
+    "dory_if_valid_else_inkling": {
+      "cpu_limit": true,
+      "increase": false,
+      "no_live_loss": true
+    },
+    "inkling": {
+      "cpu_limit": false,
+      "increase": false,
+      "no_live_loss": false
+    },
+    "union": {
+      "cpu_limit": false,
+      "increase": true,
+      "no_live_loss": true
+    }
+  },
+  "policies": {
+    "agreement": {
+      "cpu_per_correct": 162.18530194956247,
+      "cpu_s": 2594.9648311929996,
+      "totals": {
+        "live_simple_top8": 7,
+        "n": 24,
+        "simple_top8": 9,
+        "top1": 16,
+        "top8": 16
+      }
+    },
+    "dory": {
+      "cpu_per_correct": 32.80021655965,
+      "cpu_s": 656.0043311930001,
+      "totals": {
+        "live_simple_top8": 9,
+        "n": 24,
+        "simple_top8": 11,
+        "top1": 20,
+        "top8": 20
+      }
+    },
+    "dory_if_valid_else_inkling": {
+      "cpu_per_correct": 36.08430148538095,
+      "cpu_s": 757.770331193,
+      "totals": {
+        "live_simple_top8": 10,
+        "n": 24,
+        "simple_top8": 11,
+        "top1": 21,
+        "top8": 21
+      }
+    },
+    "inkling": {
+      "cpu_per_correct": 102.0519542733158,
+      "cpu_s": 1938.987131193,
+      "totals": {
+        "live_simple_top8": 8,
+        "n": 24,
+        "simple_top8": 11,
+        "top1": 19,
+        "top8": 19
+      }
+    },
+    "union": {
+      "cpu_per_correct": 117.95294687240907,
+      "cpu_s": 2594.9648311929996,
+      "totals": {
+        "live_simple_top8": 10,
+        "n": 24,
+        "simple_top8": 12,
+        "top1": 21,
+        "top8": 22
+      }
+    }
+  },
+  "verified_call_checks": 700,
+  "verified_rows": 24
+}
