@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 231 |
+| `experiments` | 232 |
 | `discoveries` | 27 |
-| `runs` | 225 |
-| `preregistrations` | 231 |
+| `runs` | 226 |
+| `preregistrations` | 232 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 231 (7 planned, 60 development completed, 39 held-out completed). Runs: 225 (220 completed, 5 aborted).
+Experiments: 232 (7 planned, 60 development completed, 39 held-out completed). Runs: 226 (221 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -291,3 +291,4 @@ A negative result is retained; it is not a missing experiment.
 | X229 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Unchanged X215 text baseline; X227 indexed K1 and K8 clean; K8 crash | Frozen durable workflow transfer to fresh 84-day schedules | 4/4 gates; fresh 17457 canonical outputs,14401 actions,133 followups,22274 report rows,863 closures; all exact. K8 clean4.761 vs K1 5.319s, crash6.041s,83 rows replayed. | not recorded | [run](../runs/X229-heldout-001/README.md) · [protocol](vendor-fresh-durable-transfer-protocol.md) |
 | X230 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Independent full chronological prefixes, latest-only comparator, typed indexed state clean/crash | Transfer source-bound durable contact memory to public agent transcripts | 4/4 gates; 584/584 full contact ledger exact vs latest-only 70/584 (latest direction 584/584). 103218 raw prefix visits vs584 projected inputs; snapshot storage 2.42MB. | not recorded | [run](../runs/X230-heldout-001/README.md) · [protocol](cooperation-trace-recovery-protocol.md) |
 | X231 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X230 full snapshot; delta-only and every-16 anchors, clean and same crash cuts | Compact source-bound delta receipts and periodic memory anchors | 4/4 gates; delta-only receipt bytes −83.87%, anchored −77.60% vs full, DB −76.44%/−70.51%; anchor max replay15 vs84, random read bytes −46.12% vs delta-only but 1.94× full. | not recorded | [run](../runs/X231-dev-001/README.md) · [protocol](cooperation-delta-receipt-protocol.md) |
+| X232 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Observer-all, subsequent text-only, strict brute-force and indexed strict | Agent-observable evidence boundary on fresh cooperation transcripts | 3/3 gates;131 inbound markers;49 strict source exposures,55 text-only,82 unconfirmed (not proof unseen). 1117/2314 result calls not parseable required schema; index overhead exceeds direct query cost in this small test. | not recorded | [run](../runs/X232-heldout-001/README.md) · [protocol](cooperation-observability-protocol.md) |

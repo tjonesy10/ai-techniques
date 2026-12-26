@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X232](../runs/X232-heldout-001/README.md): sixteen new Cooperation Bench traces/eight new tasks. 131 eligible inbound Slack markers;49 confirmed subsequent exact sender/time/text result,55 text-only,82 unconfirmed;1117/2314 read calls incomplete required JSON shape. 131 index/direct exact, zero pre-event matches, six controls,3/3 gates. Index build18.9ms vs direct queries0.642ms; direct cheaper here. Unconfirmed is not unseen or a model failure. Next source evidence completeness and explicit obligations, not retrospective arrival-as-knowledge.
+
 - [X231](../runs/X231-dev-001/README.md): X230 delta receipt chain with/without anchors,4 policies all584 exact each;48 real exits,8 controls,4/4 gates. Receipt bytes1.82MB→293KB(−83.9%)/407KB(−77.6%), DB2.42→0.569/0.713MB. Period16 max random delta replay15 vs84, read3.53MB vs6.56MB no anchor but1.94× full receipt scan. Same-source development; verified source-bound chain, not semantic completion.
 
 - [X230](../runs/X230-heldout-001/README.md): cross-source 16 real released Cooperation Bench model transcripts/eight tasks,584 publisher send/msg boundaries all exact against raw prefix after24 actual exits and six controls. Latest-only history70/584 but direction584/584. 103,218 raw prefix visits vs584 projected inputs; full snapshots2.42MB DB vs126KB projected data. 145 unknown counterpart markers retained. 4/4 gates; retrospective metadata, no semantic reply or official task success. Next compact hash-chained delta receipts.
