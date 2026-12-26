@@ -8,6 +8,7 @@ def read(p):return json.loads(p.read_text())
 def words(s):return PATS.findall(s.lower())
 def pick(data,old,older,newer):
     assert sha(data)==SHA
+    assert [sha(p) for p in (old,older,newer)]==['73b019488edb9e2407096a158e29564652b8160f6b296d886213121cc212a31c','03ede04a01db140a45ac59f3c802e2626081540bf168f728894d2cc4a2c60b4c','b193a9f4ec1f59aa591f44e321ec769f3895afe3c0b70a44488df111ba939ddc']
     excluded={r['question_id'] for r in read(old)}
     for p in (older,newer):excluded.update(json.loads(x)['qid'] for x in p.read_text().splitlines() if x)
     rows=read(data);out=[];count={}
@@ -64,8 +65,8 @@ def one(r):
         visited.append(g)
         for i in groups[g]:v[i]=score(i)
     res['bounded']=measures(gold,ids,v,v,(len(groups)+len(v))*len(q),len(v),len(visited),0);tim['bounded_s']=time.perf_counter()-t
-    t=time.perf_counter();prefix=[set(words(' '.join(s.split()[:96]))) for s in texts];tim['prefix_build_s']=time.perf_counter()-t
-    t=time.perf_counter();p=[sum(w[i].get(k,0.) if k in prefix[i] else 0. for k in q) for i in range(n)];leaf=sorted(range(n),key=lambda i:(-p[i],i))[:4];union=candidates|set(leaf);v={i:score(i) for i in sorted(union)}
+    t=time.perf_counter();prefix=[{term:w[i][term] for term in set(words(' '.join(s.split()[:96])))} for i,s in enumerate(texts)];tim['prefix_build_s']=time.perf_counter()-t
+    t=time.perf_counter();p=[sum(prefix[i].get(k,0.) for k in q) for i in range(n)];leaf=sorted(range(n),key=lambda i:(-p[i],i))[:4];union=candidates|set(leaf);v={i:score(i) for i in sorted(union)}
     res['fallback']=measures(gold,ids,v,union,(len(groups)+n+len(union))*len(q),len(union),len(chosen),0);tim['fallback_s']=time.perf_counter()-t
     assert res['scan']['rank']==res['postings']['rank']==res['bounded']['rank']
     return dict(id=r['question_id'],type=r['question_type'],n=n,query_terms=len(q),index=dict(leaf=sum(map(len,w)),postings=sum(map(len,post.values())),bound=sum(map(len,maxima)),gist=sum(map(len,summaries)),prefix=sum(map(len,prefix))),methods=res,group_order=group_order,bounds=bounds,visited=visited,leaf_prefix=leaf),tim
