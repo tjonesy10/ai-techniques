@@ -1,0 +1,74 @@
+{
+  "cases": 440,
+  "census": {
+    "valid": 64,
+    "value": 64,
+    "unit": 64,
+    "source": 64,
+    "scope": 64,
+    "missing": 64,
+    "cross": 48,
+    "zero_denominator": 8
+  },
+  "metrics": {
+    "valid": {
+      "n": 64,
+      "compiler_accept": 64,
+      "numeric_accept": 64,
+      "rendered": 64
+    },
+    "value": {
+      "n": 64,
+      "compiler_accept": 0,
+      "numeric_accept": 0,
+      "rendered": 0
+    },
+    "unit": {
+      "n": 64,
+      "compiler_accept": 0,
+      "numeric_accept": 64,
+      "rendered": 0
+    },
+    "source": {
+      "n": 64,
+      "compiler_accept": 0,
+      "numeric_accept": 64,
+      "rendered": 0
+    },
+    "scope": {
+      "n": 64,
+      "compiler_accept": 0,
+      "numeric_accept": 64,
+      "rendered": 0
+    },
+    "missing": {
+      "n": 64,
+      "compiler_accept": 0,
+      "numeric_accept": 0,
+      "rendered": 0
+    },
+    "cross": {
+      "n": 48,
+      "compiler_accept": 0,
+      "numeric_accept": 48,
+      "rendered": 0
+    },
+    "zero_denominator": {
+      "n": 8,
+      "compiler_accept": 0,
+      "numeric_accept": 0,
+      "rendered": 0
+    }
+  },
+  "invalid_compiler": 0,
+  "invalid_numeric": 240,
+  "gates": {
+    "valid_all": true,
+    "invalid_zero": true,
+    "render_zero": true,
+    "naive_bad": true,
+    "repeat": true
+  },
+  "passed": true,
+  "corruptions_rejected": 6
+}

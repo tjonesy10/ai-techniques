@@ -1,0 +1,46 @@
+[
+  {
+    "op": "value",
+    "axis": "quality",
+    "a": "FP-X110-modern768-macro_f1",
+    "b": null,
+    "a_digest": "f8514e2eeb787510c809747b29cd7fc1b130b92ef1a3c4112df68d2e17d93173",
+    "b_digest": null,
+    "scope_digest": "0bdfd41a211b24e9a7b11ad84b0f57c39f687b8ce7033dcd6535c056c4e0914a",
+    "unit": "macro_f1_136_labels",
+    "expected": 0.8894408363538453
+  },
+  {
+    "op": "delta",
+    "axis": "quality",
+    "a": "FP-X99-x99-retrieval-query-latency-tfidf",
+    "b": "FP-X99-x99-retrieval-query-latency-hybrid_modern",
+    "a_digest": "e51722d3a98251c43849f2d68e5b4fb2c50a992a57ae9b5950b469e159cd6936",
+    "b_digest": "e01559d93bcd4d061f5f1912e3d502b89225dfdf5d0fe6c9b044e43a235b9807",
+    "scope_digest": "6c9425f9708534211796703f48f686b111b24e3f002d607b0c70a723fde20d60",
+    "unit": "ndcg_at_10",
+    "expected": -0.019150591010681284
+  },
+  {
+    "op": "percent_cost_change",
+    "axis": "cost",
+    "a": "FP-X102-soft-4",
+    "b": "FP-X102-hard-8",
+    "a_digest": "8c3fc8ac3b7bb92db9f7147f62801f262855abc62b339d846f1e793d62b7fb32",
+    "b_digest": "a821bebe7e42588ce3130f39e48a123c161254da2fc1d019176ba705733e73ec",
+    "scope_digest": "b9d4c8d7212603a2fd933a947612a1760a9f82af6ee66df1202cf8c329aab86e",
+    "unit": "percent",
+    "expected": -50.0
+  },
+  {
+    "op": "dominates",
+    "axis": "both",
+    "a": "FP-X102-hard-4",
+    "b": "FP-X102-soft-4",
+    "a_digest": "56286e9aa7b7afbc5df114f6065b4e6e7149b3d4e49beccb1973a090670f0daf",
+    "b_digest": "8c3fc8ac3b7bb92db9f7147f62801f262855abc62b339d846f1e793d62b7fb32",
+    "scope_digest": "b9d4c8d7212603a2fd933a947612a1760a9f82af6ee66df1202cf8c329aab86e",
+    "unit": "boolean",
+    "expected": false
+  }
+]

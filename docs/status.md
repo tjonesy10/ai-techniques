@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X162](../runs/X162-dev-001/README.md): reusable structured claim compiler accepts 64/64 valid, rejects 376/376 hard negatives; arithmetic-only accepts 240 invalid mostly scope/source/unit. Verified claim book generated from actual pinned ledger, Decimal audit, exact repeat, 6 corruptions, 8 new unit tests. No arbitrary prose interpretation. Next narrow text query adapter with explicit ambiguity.
+
 - [X161](../runs/X161-dev-001/README.md): actual 277 frontier rows, 810 queries × five source snapshots; dependency-aware persistent board 4050/4050 correct, zero stale vs point-only cache 843 stale releases (309 wrong). 47.75% fewer evaluations, 23.26% fewer comparisons but slightly slower elapsed vs exact recompute. 19,440 policy/late receipts checked, six corruptions, exact repeat. Real ledger typed proving ground, simulated revisions; next reusable claim expression/source binding and text bridge.
 
 - [X160](../runs/X160-heldout-001/README.md): 1024-token BPE, two identical train-only derivations; primary reserved768 passes subword transfer, −.03488 NLL vs shared; −.02030 vs separate, 50% less table, 10.6% fewer model+dictionary bytes, fit+prep +7.4%, unchanged RSS. All seeds improve, 14 audited receipts, 10 corruptions, exact repeat. Same corpus not independent corpus; next external text/code.
