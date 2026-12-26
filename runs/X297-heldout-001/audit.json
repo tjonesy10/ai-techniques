@@ -1,0 +1,119 @@
+{
+  "controls": 6,
+  "gate": false,
+  "gates": {
+    "fewer_stale": true,
+    "positive_gain": true,
+    "positive_recall": false,
+    "zero_wrong": false
+  },
+  "report": {
+    "cpu_s": 22.282852593999998,
+    "inputs": {
+      "after_states": 4816,
+      "available": 3767,
+      "correct_candidates": 495,
+      "dialogues": 384,
+      "multi_frame_observations": 755,
+      "one_reviews": 131,
+      "reviews": 1196,
+      "streams": 1079,
+      "unchanged_reviews": 537,
+      "unresolved_reviews": 528,
+      "unsupported_changing": 1961
+    },
+    "peak_rss_kib": 318512,
+    "setup": {
+      "cpu_s": 9.241513965,
+      "wall_s": 9.251783655000054
+    },
+    "totals": {
+      "blind": {
+        "absent": 22666,
+        "complete_exact": 374,
+        "exact_fields": 28018,
+        "fields": 41502,
+        "invalidations": 0,
+        "known": 41502,
+        "positive": 18836,
+        "unknown": 0,
+        "valid_absent": 22046,
+        "valid_positive": 6260,
+        "wrong_absence": 6276,
+        "wrong_value": 6920
+      },
+      "candidate": {
+        "absent": 22666,
+        "complete_exact": 126,
+        "exact_fields": 23181,
+        "fields": 41502,
+        "invalidations": 5118,
+        "known": 27481,
+        "positive": 18836,
+        "unknown": 14021,
+        "valid_absent": 19629,
+        "valid_positive": 3594,
+        "wrong_absence": 4125,
+        "wrong_value": 133
+      },
+      "global": {
+        "absent": 22666,
+        "complete_exact": 125,
+        "exact_fields": 1155,
+        "fields": 41502,
+        "invalidations": 9131,
+        "known": 1156,
+        "positive": 18836,
+        "unknown": 40346,
+        "valid_absent": 806,
+        "valid_positive": 350,
+        "wrong_absence": 0,
+        "wrong_value": 0
+      },
+      "oracle_mask": {
+        "absent": 22666,
+        "complete_exact": 447,
+        "exact_fields": 29048,
+        "fields": 41502,
+        "invalidations": 2931,
+        "known": 29051,
+        "positive": 18836,
+        "unknown": 12451,
+        "valid_absent": 22666,
+        "valid_positive": 6385,
+        "wrong_absence": 0,
+        "wrong_value": 0
+      },
+      "schema": {
+        "absent": 22666,
+        "complete_exact": 125,
+        "exact_fields": 16352,
+        "fields": 41502,
+        "invalidations": 6336,
+        "known": 16961,
+        "positive": 18836,
+        "unknown": 24541,
+        "valid_absent": 15878,
+        "valid_positive": 475,
+        "wrong_absence": 608,
+        "wrong_value": 0
+      },
+      "verified_retain": {
+        "absent": 22666,
+        "complete_exact": 447,
+        "exact_fields": 29048,
+        "fields": 41502,
+        "invalidations": 0,
+        "known": 41502,
+        "positive": 18836,
+        "unknown": 0,
+        "valid_absent": 22666,
+        "valid_positive": 6715,
+        "wrong_absence": 11831,
+        "wrong_value": 290
+      }
+    },
+    "wall_s": 22.327839178999966
+  },
+  "verified_states": 28896
+}

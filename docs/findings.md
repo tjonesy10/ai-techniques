@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 60 |
 | `experiments` | 297 |
 | `discoveries` | 33 |
-| `runs` | 289 |
+| `runs` | 290 |
 | `preregistrations` | 297 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 297 (9 planned, 60 development completed, 47 held-out completed). Runs: 289 (281 completed, 8 aborted).
+Experiments: 297 (8 planned, 60 development completed, 47 held-out completed). Runs: 290 (282 completed, 8 aborted).
 
 ## Negative and cautionary results
 
@@ -356,4 +356,4 @@ A negative result is retained; it is not a missing experiment.
 | X294 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same X292 factorized proposals with confidence, same-prior-value rejection, supportedness head, all hold and hash-ranked review. | Out-of-fold correctness admission and budgeted review of memory proposals | aborted | not recorded | [run](../runs/X294-heldout-001/README.md) · [protocol](sgd-mutation-admission.md) |
 | X295 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Blind apply, verified updates with stale retention, global invalidation, candidate-only invalidation and privileged oracle changed-slot mas… | Rolling source-grounded memory projection under partial review | aborted | not recorded | [run](../runs/X295-heldout-001/README.md) · [protocol](sgd-long-horizon-state.md) |
 | X296 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same X292 factorized proposals with confidence, same-prior-value rejection, supportedness head, all hold and hash-ranked review. | Fresh-source out-of-fold memory proposal admission and review | planned | — | planned; no run |
-| X297 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Blind apply, verified updates with stale retention, global invalidation, candidate-only invalidation and privileged oracle changed-slot mas… | Service-scoped rolling memory under partial review | planned | — | planned; no run |
+| X297 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Blind apply, verified updates with stale retention, global invalidation, candidate-only invalidation and privileged oracle changed-slot mas… | Service-scoped rolling memory under partial review | completed | not recorded | [run](../runs/X297-heldout-001/README.md) · [protocol](sgd-service-stream-state.md) |
