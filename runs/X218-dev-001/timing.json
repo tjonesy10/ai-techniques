@@ -1,0 +1,35 @@
+{
+  "prepare": {
+    "wall_s": 0.2780656099994303,
+    "peak_rss_kib": 59484,
+    "inputs": 672
+  },
+  "first": {
+    "wall_s": 19.01554725599999,
+    "deterministic_s": 0.023216434999994817,
+    "load_token_s": 0.9348238270004003,
+    "inference_s": 16.43145500799983,
+    "model_pairs": 896,
+    "model_rows": 448,
+    "padded_tokens": 31280,
+    "effective_tokens": 31172,
+    "peak_rss_kib": 591596,
+    "model_bytes": 328649957,
+    "receipt_sha256": "4c044289a99c9799cddf0ba8c1ebabe4bfd2bab33fd6dad038e323b188ddad68",
+    "onnxruntime": "1.21.0"
+  },
+  "repeat": {
+    "wall_s": 10.000195249000171,
+    "deterministic_s": 0.018152725000618375,
+    "load_token_s": 0.700210901999526,
+    "inference_s": 8.79570128100022,
+    "model_pairs": 896,
+    "model_rows": 448,
+    "padded_tokens": 31280,
+    "effective_tokens": 31172,
+    "peak_rss_kib": 594484,
+    "model_bytes": 328649957,
+    "receipt_sha256": "4c044289a99c9799cddf0ba8c1ebabe4bfd2bab33fd6dad038e323b188ddad68",
+    "onnxruntime": "1.21.0"
+  }
+}

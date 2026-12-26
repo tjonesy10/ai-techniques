@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X218](../runs/X218-dev-001/README.md): 112 reused source emails ×6 synthetic variants, 672 rows/3,360 outcomes. Normalization recovers all224 canonical/format, actual FP32 bidirectional NLI adds89/112 paraphrases, all336 invalid rejected; header-only accepts336 invalid. Model-only/guarded same quality,4/4 gates,896 pairs/repeat and six controls. Whole worker19.016/10s; guard-first replay would skip640/896 pairs, next actual schedule/quality test. No external authority or general text claim.
+
 - [X217](../runs/X217-dev-001/README.md): reused X216, four policies all10,433 receipts exact, SQL root/774 records/455 tombstones, six controls. 4/4 gates; compact logical checkpoint bytes −28.76% vs bulk, −17.43% vs full delta; WAL12.02MB, DB peak311KB vs199KB, wall2.676/2.842s vs bulk2.612s. Prefer bulk small workload, no physical I/O win demonstrated. Next text drift/verified fallback.
 
 - [X216](../runs/X216-heldout-001/README.md): two fresh56-day schedules, all10,321 inbound receipts/8,705 actions,99 follow-ups,13,487 reports,455 closures and8,095 later closed cutoffs zero leakage. All policies byte-exact,12 controls; 4/4 gates. Checkpoint vs cumulative replay source reads −95.76%, including snapshot traffic −55.64%, wall −62.39% (2.306s vs6.132s); sequential0.468s fastest. Next case-scoped checkpoint writes and text drift.
