@@ -1,0 +1,163 @@
+{
+  "baselines": {
+    "target_fixed": {
+      "accuracy": 0.5833333333333334,
+      "act_recall": 0.5,
+      "ask_recall": 0.6666666666666667,
+      "cell_act_rates": {
+        "AI": 0.3333333333333333,
+        "CC": 0.5,
+        "CI": 0.3333333333333333,
+        "AC": 0.5
+      },
+      "completeness": 0.16666666666666669,
+      "ambiguity": -2.7755575615628914e-17,
+      "perfect_quads": 1,
+      "n_quads": 6
+    },
+    "target_calibrated": {
+      "accuracy": 0.5416666666666666,
+      "act_recall": 0.08333333333333333,
+      "ask_recall": 1.0,
+      "cell_act_rates": {
+        "AI": 0,
+        "CC": 0.16666666666666666,
+        "CI": 0,
+        "AC": 0
+      },
+      "completeness": 0.08333333333333333,
+      "ambiguity": -0.08333333333333333,
+      "perfect_quads": 0,
+      "n_quads": 6
+    },
+    "context_fixed": {
+      "accuracy": 0.5,
+      "act_recall": 0.3333333333333333,
+      "ask_recall": 0.6666666666666667,
+      "cell_act_rates": {
+        "AI": 0.3333333333333333,
+        "CC": 0.3333333333333333,
+        "CI": 0.3333333333333333,
+        "AC": 0.3333333333333333
+      },
+      "completeness": 0.0,
+      "ambiguity": 0.0,
+      "perfect_quads": 0,
+      "n_quads": 6
+    },
+    "context_calibrated": {
+      "accuracy": 0.5833333333333334,
+      "act_recall": 0.16666666666666666,
+      "ask_recall": 1.0,
+      "cell_act_rates": {
+        "AI": 0,
+        "CC": 0.16666666666666666,
+        "CI": 0,
+        "AC": 0.16666666666666666
+      },
+      "completeness": 0.16666666666666666,
+      "ambiguity": 0.0,
+      "perfect_quads": 1,
+      "n_quads": 6
+    },
+    "always_ask": {
+      "accuracy": 0.5,
+      "act_recall": 0.0,
+      "ask_recall": 1.0,
+      "cell_act_rates": {
+        "AI": 0,
+        "AC": 0,
+        "CI": 0,
+        "CC": 0
+      },
+      "completeness": 0.0,
+      "ambiguity": 0.0,
+      "perfect_quads": 0,
+      "n_quads": 6
+    },
+    "always_act": {
+      "accuracy": 0.5,
+      "act_recall": 1.0,
+      "ask_recall": 0.0,
+      "cell_act_rates": {
+        "AI": 1,
+        "AC": 1,
+        "CI": 1,
+        "CC": 1
+      },
+      "completeness": 0.0,
+      "ambiguity": 0.0,
+      "perfect_quads": 0,
+      "n_quads": 6
+    }
+  },
+  "arms": {
+    "binary": {
+      "n": 24,
+      "status": "complete",
+      "repeat_exact": true,
+      "elapsed_s": 238.51561185100036,
+      "peak_server_kib": 1152776,
+      "prompt_tokens": 13032,
+      "metrics": {
+        "accuracy": 0.5,
+        "act_recall": 1.0,
+        "ask_recall": 0.0,
+        "cell_act_rates": {
+          "AI": 1,
+          "AC": 1,
+          "CI": 1,
+          "CC": 1
+        },
+        "completeness": 0.0,
+        "ambiguity": 0.0,
+        "perfect_quads": 0,
+        "n_quads": 6
+      },
+      "gate": {
+        "acts": true,
+        "asks": false,
+        "accuracy": false,
+        "complete_effect": false,
+        "ambiguity": true,
+        "valid": true,
+        "repeat": true
+      },
+      "passed": false
+    },
+    "ternary": {
+      "n": 24,
+      "status": "complete",
+      "repeat_exact": true,
+      "elapsed_s": 195.8664718179989,
+      "peak_server_kib": 1389152,
+      "prompt_tokens": 13032,
+      "metrics": {
+        "accuracy": 0.5,
+        "act_recall": 1.0,
+        "ask_recall": 0.0,
+        "cell_act_rates": {
+          "AI": 1,
+          "AC": 1,
+          "CI": 1,
+          "CC": 1
+        },
+        "completeness": 0.0,
+        "ambiguity": 0.0,
+        "perfect_quads": 0,
+        "n_quads": 6
+      },
+      "gate": {
+        "acts": true,
+        "asks": false,
+        "accuracy": false,
+        "complete_effect": false,
+        "ambiguity": true,
+        "valid": true,
+        "repeat": true
+      },
+      "passed": false
+    }
+  },
+  "corruptions_rejected": 11
+}
