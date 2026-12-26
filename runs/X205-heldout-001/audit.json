@@ -1,0 +1,840 @@
+{
+  "audit_s": 10.965999178999482,
+  "controls": 6,
+  "deltas": [
+    {
+      "argmax_flips": 0,
+      "changed_logits": 0,
+      "decision_flips": 0,
+      "gate_flips": 0,
+      "max_abs_logit": 0.0,
+      "median_abs_logit": 0.0
+    },
+    {
+      "argmax_flips": 0,
+      "changed_logits": 0,
+      "decision_flips": 0,
+      "gate_flips": 0,
+      "max_abs_logit": 0.0,
+      "median_abs_logit": 0.0
+    }
+  ],
+  "gates": {
+    "audit": true,
+    "padding": true,
+    "quality": true,
+    "transparent": true,
+    "wall": true
+  },
+  "historical_quant": {
+    "global": {
+      "fp32_delta": {
+        "argmax_flips": 136,
+        "changed_logits": 1873,
+        "decision_flips": 189,
+        "gate_flips": 53,
+        "max_abs_logit": 2.5107316374778748,
+        "median_abs_logit": 0.2388361692428589
+      },
+      "quality": {
+        "modes": {
+          "empty": {
+            "accepted": 4,
+            "accepted_signed": 3,
+            "accepted_strict": 0,
+            "accuracy": 0.39233038348082594,
+            "complete": 0,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 6,
+              "CONTRADICT->NEI": 65,
+              "NEI->CONTRADICT": 3,
+              "NEI->NEI": 125,
+              "NEI->SUPPORT": 2,
+              "SUPPORT->CONTRADICT": 4,
+              "SUPPORT->NEI": 132,
+              "SUPPORT->SUPPORT": 2
+            },
+            "correct": 133,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.0
+          },
+          "full": {
+            "accepted": 13,
+            "accepted_signed": 7,
+            "accepted_strict": 3,
+            "accuracy": 0.41297935103244837,
+            "complete": 33,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 16,
+              "CONTRADICT->NEI": 53,
+              "CONTRADICT->SUPPORT": 2,
+              "NEI->CONTRADICT": 19,
+              "NEI->NEI": 109,
+              "NEI->SUPPORT": 2,
+              "SUPPORT->CONTRADICT": 19,
+              "SUPPORT->NEI": 104,
+              "SUPPORT->SUPPORT": 15
+            },
+            "correct": 140,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.23076923076923078
+          },
+          "oracle": {
+            "accepted": 40,
+            "accepted_signed": 37,
+            "accepted_strict": 37,
+            "accuracy": 0.40669856459330145,
+            "complete": 208,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 36,
+              "CONTRADICT->NEI": 29,
+              "CONTRADICT->SUPPORT": 6,
+              "SUPPORT->CONTRADICT": 9,
+              "SUPPORT->NEI": 80,
+              "SUPPORT->SUPPORT": 49
+            },
+            "correct": 85,
+            "pairs": 209,
+            "positive": 209,
+            "strict_precision": 0.925
+          },
+          "top3": {
+            "accepted": 38,
+            "accepted_signed": 26,
+            "accepted_strict": 24,
+            "accuracy": 0.5722713864306784,
+            "complete": 163,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 36,
+              "CONTRADICT->NEI": 29,
+              "CONTRADICT->SUPPORT": 6,
+              "NEI->CONTRADICT": 18,
+              "NEI->NEI": 109,
+              "NEI->SUPPORT": 3,
+              "SUPPORT->CONTRADICT": 16,
+              "SUPPORT->NEI": 73,
+              "SUPPORT->SUPPORT": 49
+            },
+            "correct": 194,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.631578947368421
+          }
+        },
+        "retrieval": {
+          "correct_stance_complete_claims": 56,
+          "evidence_complete_untruncated": 132,
+          "gated": 58,
+          "gated_complete_claims": 21,
+          "pairs": 900,
+          "uncited": {
+            "gated": 24,
+            "nonneutral": 127,
+            "pairs": 686
+          }
+        }
+      },
+      "timing": {
+        "batches": 235,
+        "dispatch_sha256": "d0aa7bacd2cc6576762057145c778cf7198d3c449832b45a67edf3d33a5d7c8c",
+        "effective_tokens": 281216,
+        "inference_s": 41.138137853018634,
+        "load_s": 0.3589379109998845,
+        "model_bytes": 82823063,
+        "packing_s": 0.024465571987093426,
+        "padded_tokens": 282032,
+        "peak_rss_kib": 458608,
+        "policy": "global",
+        "prepare_s": 0.131512167999972,
+        "receipt_sha256": "6c31a15d831f157f1cf1da7edfac6c0c08470b4165d8e71361f791afeaea34ac",
+        "runtime": {
+          "numpy": "2.2.6",
+          "onnxruntime": "1.21.0",
+          "tokenizers": "0.21.1"
+        },
+        "sort_s": 0.004237361001287354,
+        "steps": 1873,
+        "token_s": 1.0690398550013924,
+        "total_s": 42.95669162500053
+      }
+    },
+    "lexical": {
+      "fp32_delta": {
+        "argmax_flips": 153,
+        "changed_logits": 1873,
+        "decision_flips": 204,
+        "gate_flips": 51,
+        "max_abs_logit": 2.432645261287689,
+        "median_abs_logit": 0.26020288467407227
+      },
+      "quality": {
+        "modes": {
+          "empty": {
+            "accepted": 2,
+            "accepted_signed": 2,
+            "accepted_strict": 0,
+            "accuracy": 0.39823008849557523,
+            "complete": 0,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 7,
+              "CONTRADICT->NEI": 64,
+              "NEI->CONTRADICT": 3,
+              "NEI->NEI": 126,
+              "NEI->SUPPORT": 1,
+              "SUPPORT->CONTRADICT": 4,
+              "SUPPORT->NEI": 132,
+              "SUPPORT->SUPPORT": 2
+            },
+            "correct": 135,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.0
+          },
+          "full": {
+            "accepted": 13,
+            "accepted_signed": 7,
+            "accepted_strict": 4,
+            "accuracy": 0.415929203539823,
+            "complete": 33,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 12,
+              "CONTRADICT->NEI": 57,
+              "CONTRADICT->SUPPORT": 2,
+              "NEI->CONTRADICT": 13,
+              "NEI->NEI": 113,
+              "NEI->SUPPORT": 4,
+              "SUPPORT->CONTRADICT": 17,
+              "SUPPORT->NEI": 105,
+              "SUPPORT->SUPPORT": 16
+            },
+            "correct": 141,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.3076923076923077
+          },
+          "oracle": {
+            "accepted": 38,
+            "accepted_signed": 35,
+            "accepted_strict": 35,
+            "accuracy": 0.4019138755980861,
+            "complete": 208,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 35,
+              "CONTRADICT->NEI": 33,
+              "CONTRADICT->SUPPORT": 3,
+              "SUPPORT->CONTRADICT": 12,
+              "SUPPORT->NEI": 77,
+              "SUPPORT->SUPPORT": 49
+            },
+            "correct": 84,
+            "pairs": 209,
+            "positive": 209,
+            "strict_precision": 0.9210526315789473
+          },
+          "top3": {
+            "accepted": 34,
+            "accepted_signed": 22,
+            "accepted_strict": 21,
+            "accuracy": 0.5575221238938053,
+            "complete": 163,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 37,
+              "CONTRADICT->NEI": 29,
+              "CONTRADICT->SUPPORT": 5,
+              "NEI->CONTRADICT": 21,
+              "NEI->NEI": 106,
+              "NEI->SUPPORT": 3,
+              "SUPPORT->CONTRADICT": 15,
+              "SUPPORT->NEI": 77,
+              "SUPPORT->SUPPORT": 46
+            },
+            "correct": 189,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.6176470588235294
+          }
+        },
+        "retrieval": {
+          "correct_stance_complete_claims": 59,
+          "evidence_complete_untruncated": 132,
+          "gated": 57,
+          "gated_complete_claims": 19,
+          "pairs": 900,
+          "uncited": {
+            "gated": 28,
+            "nonneutral": 137,
+            "pairs": 686
+          }
+        }
+      },
+      "timing": {
+        "batches": 235,
+        "dispatch_sha256": "81938d7e5bb5ce61342e5381ace2ced98937634e586a3e4b87c327f14a9f125f",
+        "effective_tokens": 281216,
+        "inference_s": 74.58096510397809,
+        "load_s": 0.4417991490008717,
+        "model_bytes": 82823063,
+        "packing_s": 0.030611839014454745,
+        "padded_tokens": 472411,
+        "peak_rss_kib": 530884,
+        "policy": "lexical",
+        "prepare_s": 0.12962875999983225,
+        "receipt_sha256": "289822fbb5dad667009ed2269afe4a5aa527abc0b3f6515f1c1cfb5e154e66b4",
+        "runtime": {
+          "numpy": "2.2.6",
+          "onnxruntime": "1.21.0",
+          "tokenizers": "0.21.1"
+        },
+        "sort_s": 1.2848000551457517e-05,
+        "steps": 1873,
+        "token_s": 1.0874451939998835,
+        "total_s": 76.7975339679997
+      }
+    }
+  },
+  "policies": {
+    "global": [
+      {
+        "batches": 235,
+        "dispatch_sha256": "d0aa7bacd2cc6576762057145c778cf7198d3c449832b45a67edf3d33a5d7c8c",
+        "effective_tokens": 281216,
+        "inference_s": 143.24440554897228,
+        "load_s": 1.4716464779994567,
+        "model_bytes": 328649957,
+        "model_sha256": "807d33fffefd95ad60e2a91f54eed50a92aa53c077945a6842bb587a49a3fdf3",
+        "packing_s": 0.036573870995198376,
+        "padded_tokens": 282032,
+        "peak_rss_kib": 814160,
+        "policy": "global",
+        "precision": "fp32",
+        "prepare_s": 0.07614697099779733,
+        "receipt_sha256": "31549a27b8036be8fc4a50381e99fd8edea6ed006dab8a559fcbd2a7e217b6ee",
+        "runtime": {
+          "numpy": "2.2.6",
+          "onnxruntime": "1.21.0",
+          "tokenizers": "0.21.1"
+        },
+        "sort_s": 0.0036178629998175893,
+        "steps": 1873,
+        "token_s": 0.710987213999033,
+        "total_s": 145.89957199999844
+      },
+      {
+        "batches": 235,
+        "dispatch_sha256": "d0aa7bacd2cc6576762057145c778cf7198d3c449832b45a67edf3d33a5d7c8c",
+        "effective_tokens": 281216,
+        "inference_s": 90.6585796449981,
+        "load_s": 1.7478956889972324,
+        "model_bytes": 328649957,
+        "model_sha256": "807d33fffefd95ad60e2a91f54eed50a92aa53c077945a6842bb587a49a3fdf3",
+        "packing_s": 0.030072194978856714,
+        "padded_tokens": 282032,
+        "peak_rss_kib": 733208,
+        "policy": "global",
+        "precision": "fp32",
+        "prepare_s": 0.1028733610000927,
+        "receipt_sha256": "31549a27b8036be8fc4a50381e99fd8edea6ed006dab8a559fcbd2a7e217b6ee",
+        "runtime": {
+          "numpy": "2.2.6",
+          "onnxruntime": "1.21.0",
+          "tokenizers": "0.21.1"
+        },
+        "sort_s": 0.006071190000511706,
+        "steps": 1873,
+        "token_s": 1.0932651200018881,
+        "total_s": 93.90795763200003
+      }
+    ],
+    "lexical": [
+      {
+        "batches": 235,
+        "dispatch_sha256": "81938d7e5bb5ce61342e5381ace2ced98937634e586a3e4b87c327f14a9f125f",
+        "effective_tokens": 281216,
+        "inference_s": 197.21971468501215,
+        "load_s": 1.3810993039987807,
+        "model_bytes": 328649957,
+        "model_sha256": "807d33fffefd95ad60e2a91f54eed50a92aa53c077945a6842bb587a49a3fdf3",
+        "packing_s": 0.055320486055279616,
+        "padded_tokens": 472411,
+        "peak_rss_kib": 740216,
+        "policy": "lexical",
+        "precision": "fp32",
+        "prepare_s": 0.08564087199920323,
+        "receipt_sha256": "31549a27b8036be8fc4a50381e99fd8edea6ed006dab8a559fcbd2a7e217b6ee",
+        "runtime": {
+          "numpy": "2.2.6",
+          "onnxruntime": "1.21.0",
+          "tokenizers": "0.21.1"
+        },
+        "sort_s": 1.0370997188147157e-05,
+        "steps": 1873,
+        "token_s": 0.6869077019982797,
+        "total_s": 199.95783449599912
+      },
+      {
+        "batches": 235,
+        "dispatch_sha256": "81938d7e5bb5ce61342e5381ace2ced98937634e586a3e4b87c327f14a9f125f",
+        "effective_tokens": 281216,
+        "inference_s": 174.87127967800552,
+        "load_s": 1.5396383549996244,
+        "model_bytes": 328649957,
+        "model_sha256": "807d33fffefd95ad60e2a91f54eed50a92aa53c077945a6842bb587a49a3fdf3",
+        "packing_s": 0.04963266498816665,
+        "padded_tokens": 472411,
+        "peak_rss_kib": 878796,
+        "policy": "lexical",
+        "precision": "fp32",
+        "prepare_s": 0.08797133900225163,
+        "receipt_sha256": "31549a27b8036be8fc4a50381e99fd8edea6ed006dab8a559fcbd2a7e217b6ee",
+        "runtime": {
+          "numpy": "2.2.6",
+          "onnxruntime": "1.21.0",
+          "tokenizers": "0.21.1"
+        },
+        "sort_s": 1.2042000889778137e-05,
+        "steps": 1873,
+        "token_s": 0.8281681850021414,
+        "total_s": 177.7137430490002
+      }
+    ]
+  },
+  "quality": {
+    "global": [
+      {
+        "modes": {
+          "empty": {
+            "accepted": 2,
+            "accepted_signed": 1,
+            "accepted_strict": 0,
+            "accuracy": 0.3834808259587021,
+            "complete": 0,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 6,
+              "CONTRADICT->NEI": 65,
+              "NEI->CONTRADICT": 4,
+              "NEI->NEI": 120,
+              "NEI->SUPPORT": 6,
+              "SUPPORT->CONTRADICT": 3,
+              "SUPPORT->NEI": 131,
+              "SUPPORT->SUPPORT": 4
+            },
+            "correct": 130,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.0
+          },
+          "full": {
+            "accepted": 14,
+            "accepted_signed": 7,
+            "accepted_strict": 3,
+            "accuracy": 0.4336283185840708,
+            "complete": 33,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 21,
+              "CONTRADICT->NEI": 49,
+              "CONTRADICT->SUPPORT": 1,
+              "NEI->CONTRADICT": 18,
+              "NEI->NEI": 110,
+              "NEI->SUPPORT": 2,
+              "SUPPORT->CONTRADICT": 20,
+              "SUPPORT->NEI": 102,
+              "SUPPORT->SUPPORT": 16
+            },
+            "correct": 147,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.21428571428571427
+          },
+          "oracle": {
+            "accepted": 41,
+            "accepted_signed": 36,
+            "accepted_strict": 36,
+            "accuracy": 0.3827751196172249,
+            "complete": 208,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 34,
+              "CONTRADICT->NEI": 32,
+              "CONTRADICT->SUPPORT": 5,
+              "SUPPORT->CONTRADICT": 8,
+              "SUPPORT->NEI": 84,
+              "SUPPORT->SUPPORT": 46
+            },
+            "correct": 80,
+            "pairs": 209,
+            "positive": 209,
+            "strict_precision": 0.8780487804878049
+          },
+          "top3": {
+            "accepted": 39,
+            "accepted_signed": 27,
+            "accepted_strict": 25,
+            "accuracy": 0.5545722713864307,
+            "complete": 163,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 35,
+              "CONTRADICT->NEI": 30,
+              "CONTRADICT->SUPPORT": 6,
+              "NEI->CONTRADICT": 19,
+              "NEI->NEI": 108,
+              "NEI->SUPPORT": 3,
+              "SUPPORT->CONTRADICT": 13,
+              "SUPPORT->NEI": 80,
+              "SUPPORT->SUPPORT": 45
+            },
+            "correct": 188,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.6410256410256411
+          }
+        },
+        "retrieval": {
+          "correct_stance_complete_claims": 56,
+          "evidence_complete_untruncated": 132,
+          "gated": 62,
+          "gated_complete_claims": 22,
+          "pairs": 900,
+          "uncited": {
+            "gated": 28,
+            "nonneutral": 120,
+            "pairs": 686
+          }
+        }
+      },
+      {
+        "modes": {
+          "empty": {
+            "accepted": 2,
+            "accepted_signed": 1,
+            "accepted_strict": 0,
+            "accuracy": 0.3834808259587021,
+            "complete": 0,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 6,
+              "CONTRADICT->NEI": 65,
+              "NEI->CONTRADICT": 4,
+              "NEI->NEI": 120,
+              "NEI->SUPPORT": 6,
+              "SUPPORT->CONTRADICT": 3,
+              "SUPPORT->NEI": 131,
+              "SUPPORT->SUPPORT": 4
+            },
+            "correct": 130,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.0
+          },
+          "full": {
+            "accepted": 14,
+            "accepted_signed": 7,
+            "accepted_strict": 3,
+            "accuracy": 0.4336283185840708,
+            "complete": 33,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 21,
+              "CONTRADICT->NEI": 49,
+              "CONTRADICT->SUPPORT": 1,
+              "NEI->CONTRADICT": 18,
+              "NEI->NEI": 110,
+              "NEI->SUPPORT": 2,
+              "SUPPORT->CONTRADICT": 20,
+              "SUPPORT->NEI": 102,
+              "SUPPORT->SUPPORT": 16
+            },
+            "correct": 147,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.21428571428571427
+          },
+          "oracle": {
+            "accepted": 41,
+            "accepted_signed": 36,
+            "accepted_strict": 36,
+            "accuracy": 0.3827751196172249,
+            "complete": 208,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 34,
+              "CONTRADICT->NEI": 32,
+              "CONTRADICT->SUPPORT": 5,
+              "SUPPORT->CONTRADICT": 8,
+              "SUPPORT->NEI": 84,
+              "SUPPORT->SUPPORT": 46
+            },
+            "correct": 80,
+            "pairs": 209,
+            "positive": 209,
+            "strict_precision": 0.8780487804878049
+          },
+          "top3": {
+            "accepted": 39,
+            "accepted_signed": 27,
+            "accepted_strict": 25,
+            "accuracy": 0.5545722713864307,
+            "complete": 163,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 35,
+              "CONTRADICT->NEI": 30,
+              "CONTRADICT->SUPPORT": 6,
+              "NEI->CONTRADICT": 19,
+              "NEI->NEI": 108,
+              "NEI->SUPPORT": 3,
+              "SUPPORT->CONTRADICT": 13,
+              "SUPPORT->NEI": 80,
+              "SUPPORT->SUPPORT": 45
+            },
+            "correct": 188,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.6410256410256411
+          }
+        },
+        "retrieval": {
+          "correct_stance_complete_claims": 56,
+          "evidence_complete_untruncated": 132,
+          "gated": 62,
+          "gated_complete_claims": 22,
+          "pairs": 900,
+          "uncited": {
+            "gated": 28,
+            "nonneutral": 120,
+            "pairs": 686
+          }
+        }
+      }
+    ],
+    "lexical": [
+      {
+        "modes": {
+          "empty": {
+            "accepted": 2,
+            "accepted_signed": 1,
+            "accepted_strict": 0,
+            "accuracy": 0.3834808259587021,
+            "complete": 0,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 6,
+              "CONTRADICT->NEI": 65,
+              "NEI->CONTRADICT": 4,
+              "NEI->NEI": 120,
+              "NEI->SUPPORT": 6,
+              "SUPPORT->CONTRADICT": 3,
+              "SUPPORT->NEI": 131,
+              "SUPPORT->SUPPORT": 4
+            },
+            "correct": 130,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.0
+          },
+          "full": {
+            "accepted": 14,
+            "accepted_signed": 7,
+            "accepted_strict": 3,
+            "accuracy": 0.4336283185840708,
+            "complete": 33,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 21,
+              "CONTRADICT->NEI": 49,
+              "CONTRADICT->SUPPORT": 1,
+              "NEI->CONTRADICT": 18,
+              "NEI->NEI": 110,
+              "NEI->SUPPORT": 2,
+              "SUPPORT->CONTRADICT": 20,
+              "SUPPORT->NEI": 102,
+              "SUPPORT->SUPPORT": 16
+            },
+            "correct": 147,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.21428571428571427
+          },
+          "oracle": {
+            "accepted": 41,
+            "accepted_signed": 36,
+            "accepted_strict": 36,
+            "accuracy": 0.3827751196172249,
+            "complete": 208,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 34,
+              "CONTRADICT->NEI": 32,
+              "CONTRADICT->SUPPORT": 5,
+              "SUPPORT->CONTRADICT": 8,
+              "SUPPORT->NEI": 84,
+              "SUPPORT->SUPPORT": 46
+            },
+            "correct": 80,
+            "pairs": 209,
+            "positive": 209,
+            "strict_precision": 0.8780487804878049
+          },
+          "top3": {
+            "accepted": 39,
+            "accepted_signed": 27,
+            "accepted_strict": 25,
+            "accuracy": 0.5545722713864307,
+            "complete": 163,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 35,
+              "CONTRADICT->NEI": 30,
+              "CONTRADICT->SUPPORT": 6,
+              "NEI->CONTRADICT": 19,
+              "NEI->NEI": 108,
+              "NEI->SUPPORT": 3,
+              "SUPPORT->CONTRADICT": 13,
+              "SUPPORT->NEI": 80,
+              "SUPPORT->SUPPORT": 45
+            },
+            "correct": 188,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.6410256410256411
+          }
+        },
+        "retrieval": {
+          "correct_stance_complete_claims": 56,
+          "evidence_complete_untruncated": 132,
+          "gated": 62,
+          "gated_complete_claims": 22,
+          "pairs": 900,
+          "uncited": {
+            "gated": 28,
+            "nonneutral": 120,
+            "pairs": 686
+          }
+        }
+      },
+      {
+        "modes": {
+          "empty": {
+            "accepted": 2,
+            "accepted_signed": 1,
+            "accepted_strict": 0,
+            "accuracy": 0.3834808259587021,
+            "complete": 0,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 6,
+              "CONTRADICT->NEI": 65,
+              "NEI->CONTRADICT": 4,
+              "NEI->NEI": 120,
+              "NEI->SUPPORT": 6,
+              "SUPPORT->CONTRADICT": 3,
+              "SUPPORT->NEI": 131,
+              "SUPPORT->SUPPORT": 4
+            },
+            "correct": 130,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.0
+          },
+          "full": {
+            "accepted": 14,
+            "accepted_signed": 7,
+            "accepted_strict": 3,
+            "accuracy": 0.4336283185840708,
+            "complete": 33,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 21,
+              "CONTRADICT->NEI": 49,
+              "CONTRADICT->SUPPORT": 1,
+              "NEI->CONTRADICT": 18,
+              "NEI->NEI": 110,
+              "NEI->SUPPORT": 2,
+              "SUPPORT->CONTRADICT": 20,
+              "SUPPORT->NEI": 102,
+              "SUPPORT->SUPPORT": 16
+            },
+            "correct": 147,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.21428571428571427
+          },
+          "oracle": {
+            "accepted": 41,
+            "accepted_signed": 36,
+            "accepted_strict": 36,
+            "accuracy": 0.3827751196172249,
+            "complete": 208,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 34,
+              "CONTRADICT->NEI": 32,
+              "CONTRADICT->SUPPORT": 5,
+              "SUPPORT->CONTRADICT": 8,
+              "SUPPORT->NEI": 84,
+              "SUPPORT->SUPPORT": 46
+            },
+            "correct": 80,
+            "pairs": 209,
+            "positive": 209,
+            "strict_precision": 0.8780487804878049
+          },
+          "top3": {
+            "accepted": 39,
+            "accepted_signed": 27,
+            "accepted_strict": 25,
+            "accuracy": 0.5545722713864307,
+            "complete": 163,
+            "confusion": {
+              "CONTRADICT->CONTRADICT": 35,
+              "CONTRADICT->NEI": 30,
+              "CONTRADICT->SUPPORT": 6,
+              "NEI->CONTRADICT": 19,
+              "NEI->NEI": 108,
+              "NEI->SUPPORT": 3,
+              "SUPPORT->CONTRADICT": 13,
+              "SUPPORT->NEI": 80,
+              "SUPPORT->SUPPORT": 45
+            },
+            "correct": 188,
+            "pairs": 339,
+            "positive": 209,
+            "strict_precision": 0.6410256410256411
+          }
+        },
+        "retrieval": {
+          "correct_stance_complete_claims": 56,
+          "evidence_complete_untruncated": 132,
+          "gated": 62,
+          "gated_complete_claims": 22,
+          "pairs": 900,
+          "uncited": {
+            "gated": 28,
+            "nonneutral": 120,
+            "pairs": 686
+          }
+        }
+      }
+    ]
+  },
+  "replays": {
+    "global": {
+      "decision_repeat": {
+        "argmax_flips": 0,
+        "changed_logits": 0,
+        "decision_flips": 0,
+        "gate_flips": 0,
+        "max_abs_logit": 0.0,
+        "median_abs_logit": 0.0
+      },
+      "dispatch_exact": true,
+      "receipt_exact": true
+    },
+    "lexical": {
+      "decision_repeat": {
+        "argmax_flips": 0,
+        "changed_logits": 0,
+        "decision_flips": 0,
+        "gate_flips": 0,
+        "max_abs_logit": 0.0,
+        "median_abs_logit": 0.0
+      },
+      "dispatch_exact": true,
+      "receipt_exact": true
+    }
+  },
+  "source_pairs": 1873,
+  "verified_fp32_batches": 940,
+  "verified_fp32_receipts": 7492,
+  "verified_historical_batches": 470,
+  "verified_historical_receipts": 3746
+}

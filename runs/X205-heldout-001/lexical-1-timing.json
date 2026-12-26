@@ -1,0 +1,25 @@
+{
+  "policy": "lexical",
+  "total_s": 199.95783449599912,
+  "prepare_s": 0.08564087199920323,
+  "load_s": 1.3810993039987807,
+  "token_s": 0.6869077019982797,
+  "sort_s": 1.0370997188147157e-05,
+  "packing_s": 0.055320486055279616,
+  "inference_s": 197.21971468501215,
+  "steps": 1873,
+  "batches": 235,
+  "effective_tokens": 281216,
+  "padded_tokens": 472411,
+  "peak_rss_kib": 740216,
+  "model_bytes": 328649957,
+  "model_sha256": "807d33fffefd95ad60e2a91f54eed50a92aa53c077945a6842bb587a49a3fdf3",
+  "precision": "fp32",
+  "receipt_sha256": "31549a27b8036be8fc4a50381e99fd8edea6ed006dab8a559fcbd2a7e217b6ee",
+  "dispatch_sha256": "81938d7e5bb5ce61342e5381ace2ced98937634e586a3e4b87c327f14a9f125f",
+  "runtime": {
+    "onnxruntime": "1.21.0",
+    "tokenizers": "0.21.1",
+    "numpy": "2.2.6"
+  }
+}
