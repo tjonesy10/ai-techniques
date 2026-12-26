@@ -35,7 +35,7 @@ def select(assets,pre,pre2):
             if len(tools_by_name)!=len(tools):continue
             expected=None;reference={}
             if label=='irrelevant':
-                if not all(isinstance(s,dict) and s.get('type')=='object' and isinstance(s.get('properties',{}),dict) and isinstance(s.get('required',[]),list) for s in tools_by_name.values()):continue
+                if not all(isinstance(s,dict) and s.get('type') in ('object','dict') and isinstance(s.get('properties',{}),dict) and isinstance(s.get('required',[]),list) for s in tools_by_name.values()):continue
             else:
                 g=answers.get(raw['id'],[])
                 if len(g)!=1 or len(g[0])!=1:continue

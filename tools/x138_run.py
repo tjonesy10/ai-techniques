@@ -18,7 +18,7 @@ def cases(assets,prior1,prior2):
             q=r['question'];fs=r['function']
             if len(q)!=1 or len(q[0])!=1 or q[0][0].get('role')!='user' or type(q[0][0].get('content'))!=str:continue
             if not fs or any(type(f.get('name'))!=str for f in fs) or len({f['name'] for f in fs})!=len(fs):continue
-            if cohort=='irrelevant' and any(type(f.get('parameters'))!=dict or f['parameters'].get('type')!='object' or type(f['parameters'].get('properties',{}))!=dict or type(f['parameters'].get('required',[]))!=list for f in fs):continue
+            if cohort=='irrelevant' and any(type(f.get('parameters'))!=dict or f['parameters'].get('type') not in ('object','dict') or type(f['parameters'].get('properties',{}))!=dict or type(f['parameters'].get('required',[]))!=list for f in fs):continue
             target=None;args={}
             if cohort=='relevant':
                 g=answers.get(r['id'],[])
