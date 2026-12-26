@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X210](../runs/X210-heldout-001/README.md): full 1,873 pairs, 1,716/1,873 FP32 decision agreement; W4 schedule/repeats bit exact, padding −40.3%, W4 global wall −40.1/−44.8% vs W4 lexical; 178 vs188/339 stance, strict18 vs25, e2e17 vs22; 3/5 gates (quality and matched time fail). 11,238 rows/1,410 batches, six controls. Prefer FP32 global. Next [external vendor source replay](vendor-case-source-replay-protocol.md).
+
 - [X209](../runs/X209-heldout-001/README.md): weight-only W4 MatMul with FP32 activation accuracy, 36 conversions/181.35MB (55.18% FP32), 22/24 FP32 agreement, all intervention/repeat outputs exact; 4/4 gates. But historical serving slower (105.24/84.51s). 240 batches/1,248 rows audited, six controls. Next full-census qualification on exact same source-bound tasks, no presumption of speed.
 
 - [X208](../runs/X208-heldout-001/README.md): static QDQ repeat build exact, 82.87MB (25.22% FP32), 249 constant Q/DQ; all24 anchor vectors bit-exact across interventions and 624 repeat outputs. But FP32 agreement16/24 fails >=22 gate; no historical speed win, 3/4 gates. 240 batches/1,248 independent row receipts, six controls. Next weight-only (FP activation).
