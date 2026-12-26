@@ -550,6 +550,17 @@ Scope: Same six 3072-token histories and continuation; uint16 stored token IDs +
 | adapter | [X115](../runs/) / RUN-X115-heldout-001 | 2.1190427037534567 mean_continuation_nll | 3072 bytes | estimated | no | FP-X115-selected512-payload |
 | hybrid | [X115](../runs/) / RUN-X115-heldout-001 | 2.097339083417308 mean_continuation_nll | 4096 bytes | estimated | no | FP-X115-recent2048-payload, FP-X115-selected2048-payload |
 
+## x148-bonsai-cold-routing
+
+![x148-bonsai-cold-routing frontier](frontier/x148-bonsai-cold-routing.svg)
+
+Scope: Same 24 interleaved cases, both orders; process startup through completion, all failures included; no download, audit, or human review; repeat tracked separately..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| binary | [X148](../runs/) / RUN-X148-heldout-001 | 13 both_order_correct_cases | 143.5141704230009 seconds | measured | no | FP-X148-ternary |
+| ternary | [X148](../runs/) / RUN-X148-heldout-001 | 20 both_order_correct_cases | 121.04547260400068 seconds | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

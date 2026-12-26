@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 43 |
 | `experiments` | 148 |
 | `discoveries` | 25 |
-| `runs` | 141 |
+| `runs` | 142 |
 | `preregistrations` | 148 |
 | `replications` | 5 |
-| `frontier_points` | 239 |
+| `frontier_points` | 241 |
 
-Experiments: 148 (8 planned, 60 development completed, 39 held-out completed). Runs: 141 (138 completed, 3 aborted).
+Experiments: 148 (7 planned, 60 development completed, 39 held-out completed). Runs: 142 (139 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -207,4 +207,4 @@ A negative result is retained; it is not a missing experiment.
 | X145 | D | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Native exact attention, fixed 2/3/4-bit rotated scalar estimators, dense QJL residual. | Residual key sketches on frozen language-model attention traces | negative | Capture 18.458s peak 1,270,724 KiB; scoring 23.424s peak 43,592 KiB; repeat 21.390s peak 43,620 KiB. Audit time included in timestamp but not separately instrumented. | [run](../runs/X145-heldout-001/README.md) · [protocol](residual-key-sketch-protocol.md) |
 | X146 | D | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | No cache, global byte LRU, static warmup hotness, unlimited host oracle; FIFO vs EDF. | Deadline-aware placement under grouped N-gram record layouts | negative | Candidate 11.169s peak 35,800 KiB; audit 12.716s peak 36,564 KiB; repeat 10.722s peak 35,448 KiB. Simulated per-step delays/traffic are separate from observed CPU runtime. | [run](../runs/X146-heldout-001/README.md) · [protocol](deadline-tiering-protocol.md) |
 | X147 | D | — | Q13 Computational and operational efficiency; Q14 Cost-effectiveness; Q20 Capab… | Released ternary Bonsai 1.7B and X142 lexical baseline. | Actual binary versus ternary Bonsai tool selection | Aborted full gate. Binary clearly fails relevant floor on complete relevant cohort: 6/24 versus ternary 19/24; smaller binary is slower on matched CPU prompts. | 444.61s through both arms; peak server 1,886,660 vs 2,286,688 KiB; 74 matched prompts, binary 215.84s vs ternary 191.95s request elapsed. Asset download and independent audit sepa… | [run](../runs/X147-heldout-001/README.md) · [protocol](native-bonsai-protocol.md) |
-| X148 | — | — | Q13 Computational and operational efficiency; Q14 Cost-effectiveness; Q20 Capab… | Released ternary Bonsai 1.7B, source-order lexical baseline. | Balanced fresh native Bonsai comparison | planned | — | planned; no run |
+| X148 | D | — | Q13 Computational and operational efficiency; Q14 Cost-effectiveness; Q20 Capab… | Released ternary Bonsai 1.7B, source-order lexical baseline. | Balanced fresh native Bonsai comparison | negative | Original binary 143.514s/1,389,624 KiB; ternary 121.045s/1,626,560 KiB; reverse order repeat binary 134.966s/1,390,852 KiB, ternary 146.297s/1,626,556 KiB. Cold weight loading inc… | [run](../runs/X148-heldout-001/README.md) · [protocol](bonsai-balanced-protocol.md) |
