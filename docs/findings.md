@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 325 |
+| `experiments` | 326 |
 | `discoveries` | 34 |
-| `runs` | 318 |
-| `preregistrations` | 325 |
+| `runs` | 319 |
+| `preregistrations` | 326 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 325 (9 planned, 60 development completed, 47 held-out completed). Runs: 318 (309 completed, 9 aborted).
+Experiments: 326 (9 planned, 60 development completed, 47 held-out completed). Runs: 319 (310 completed, 9 aborted).
 
 ## Negative and cautionary results
 
@@ -384,4 +384,5 @@ A negative result is retained; it is not a missing experiment.
 | X322 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Generic lexical overlap ranker over identical bounded source-only candidate pool. | Source-only structured read-tool candidates on disjoint public dialogues | completed | not recorded | [run](../runs/X322-heldout-001/README.md) · [protocol](bfcl-structured-read-candidates-protocol.md) |
 | X323 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X322 cheap cue top1, fixed candidate pool. | Actual Dory and Inkling ranking with selective escalation over fixed read candidates | planned | — | planned; no run |
 | X324 | C | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Full snapshot digest equality before and after change. | Operation-scoped read certificates under counterfactual mock world changes | completed | not recorded | [run](../runs/X324-dev-001/README.md) · [protocol](bfcl-scoped-invalidation-protocol.md) |
-| X325 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Blind, strict event revision and full mock state digest checks. | Scope-aware delayed agent read publication on subsequent public source states | planned | — | planned; no run |
+| X325 | D | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Blind, strict event revision and full mock state digest checks. | Scope-aware delayed agent read publication on subsequent public source states | completed | not recorded | [run](../runs/X325-dev-001/README.md) · [protocol](bfcl-delayed-read-publication-protocol.md) |
+| X326 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Cached eligibility decision before source update, and static current-at-publication status after later update. | Transactional mock agent-board publications and live revalidation | planned | — | planned; no run |

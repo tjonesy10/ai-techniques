@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "blind": {
+      "safe_current": 71,
+      "stale_current": 50,
+      "historical_safe": 0,
+      "historical_stale": 0
+    },
+    "event_revision": {
+      "safe_current": 0,
+      "stale_current": 0,
+      "historical_safe": 71,
+      "historical_stale": 50
+    },
+    "full_state": {
+      "safe_current": 48,
+      "stale_current": 0,
+      "historical_safe": 23,
+      "historical_stale": 50
+    },
+    "scoped": {
+      "safe_current": 71,
+      "stale_current": 0,
+      "historical_safe": 0,
+      "historical_stale": 50
+    }
+  },
+  "by_delay": {
+    "1": 59,
+    "2": 39,
+    "3": 23
+  },
+  "gates": {
+    "all_delays": true,
+    "unsafe_cases": true,
+    "no_stale_publication": true,
+    "ten_more_current": true,
+    "half_needless_holds": true,
+    "cpu_limit": true
+  },
+  "timing": {
+    "full_state_cpu_s": 0.003728471999999955,
+    "scoped_cpu_s": 0.0021362670000001083
+  }
+}
