@@ -39,6 +39,8 @@ Neural representations are proposals, not the authoritative store. They may help
 
 - [X128](../runs/X128-dev-001/README.md): reusable local evidence board integrates model proposals, source recovery, scoped review and current publication. 142 vs 116 correct annotation-reviewed publications at 156 reviews, zero wrong by perfect oracle; 622 stale attempts blocked per policy and all 12 process exits recovered. Prior text outcomes, synthetic workflow, not actual human review.
 
+- [X129](../runs/X129-dev-001/README.md): count asynchronous review work at dispatch, not accepted return. Independent dual-review reduced wrong fraction 8.73% to1.20% in synthetic timely noise but retained just42.83% of correct yield at equal budget; correlated dual6.93% vs single8.44%. All stale completions held; agreement is not truth.
+
 ## Integration order and transfer gates
 
 1. Start with a real-text entity catalog and unresolved identities. Accept only authoritative or reviewed binding. Use a fixed synthetic typed world state paired to each real entity for initial tests; never claim correctness on real product facts. Compare forced top-1, review selectivity, and authority-bound update logging.

@@ -1,0 +1,3613 @@
+{
+  "strata": {
+    "independent-timely-1": {
+      "tickets": 1248,
+      "errors": 188,
+      "delayed": 0,
+      "stale": 0,
+      "correct": 962,
+      "wrong": 92,
+      "false_nei": 14,
+      "events": 19984,
+      "disagreement": 0,
+      "awaiting-agreement": 0,
+      "insufficient": 194
+    },
+    "independent-timely-2": {
+      "tickets": 1248,
+      "errors": 205,
+      "delayed": 0,
+      "stale": 0,
+      "correct": 412,
+      "wrong": 5,
+      "false_nei": 0,
+      "events": 19984,
+      "disagreement": 177,
+      "awaiting-agreement": 632,
+      "insufficient": 22
+    },
+    "independent-delayed-1": {
+      "tickets": 1248,
+      "errors": 188,
+      "delayed": 151,
+      "stale": 151,
+      "correct": 845,
+      "wrong": 80,
+      "false_nei": 13,
+      "events": 19984,
+      "disagreement": 0,
+      "awaiting-agreement": 0,
+      "insufficient": 172
+    },
+    "independent-delayed-2": {
+      "tickets": 1248,
+      "errors": 205,
+      "delayed": 138,
+      "stale": 138,
+      "correct": 339,
+      "wrong": 2,
+      "false_nei": 0,
+      "events": 19984,
+      "disagreement": 136,
+      "awaiting-agreement": 611,
+      "insufficient": 22
+    },
+    "correlated-timely-1": {
+      "tickets": 1248,
+      "errors": 176,
+      "delayed": 0,
+      "stale": 0,
+      "correct": 976,
+      "wrong": 90,
+      "false_nei": 16,
+      "events": 19984,
+      "disagreement": 0,
+      "awaiting-agreement": 0,
+      "insufficient": 182
+    },
+    "correlated-timely-2": {
+      "tickets": 1248,
+      "errors": 192,
+      "delayed": 0,
+      "stale": 0,
+      "correct": 470,
+      "wrong": 35,
+      "false_nei": 0,
+      "events": 19984,
+      "disagreement": 63,
+      "awaiting-agreement": 632,
+      "insufficient": 48
+    },
+    "correlated-delayed-1": {
+      "tickets": 1248,
+      "errors": 176,
+      "delayed": 151,
+      "stale": 151,
+      "correct": 859,
+      "wrong": 80,
+      "false_nei": 14,
+      "events": 19984,
+      "disagreement": 0,
+      "awaiting-agreement": 0,
+      "insufficient": 158
+    },
+    "correlated-delayed-2": {
+      "tickets": 1248,
+      "errors": 192,
+      "delayed": 138,
+      "stale": 138,
+      "correct": 382,
+      "wrong": 33,
+      "false_nei": 0,
+      "events": 19984,
+      "disagreement": 45,
+      "awaiting-agreement": 611,
+      "insufficient": 39
+    }
+  },
+  "arms": {
+    "0-independent-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 30,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "published": 68,
+          "correct": 59,
+          "wrong": 9,
+          "false_nei": 1,
+          "insufficient": 11
+        },
+        "2": {
+          "published": 65,
+          "correct": 57,
+          "wrong": 8,
+          "false_nei": 3,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 12
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 133,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 23
+      },
+      "correct": 116,
+      "wrong": 17,
+      "false_nei": 4
+    },
+    "0-independent-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 32,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 217,
+          "unavailable": 72,
+          "published": 22,
+          "correct": 22,
+          "wrong": 0,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 206,
+          "unavailable": 79,
+          "insufficient": 3,
+          "published": 23,
+          "correct": 23,
+          "wrong": 0,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 45,
+        "disagreement": 29,
+        "insufficient": 3
+      },
+      "correct": 45,
+      "wrong": 0,
+      "false_nei": 0
+    },
+    "0-independent-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 30,
+      "delayed": 14,
+      "stale": 14,
+      "stages": {
+        "1": {
+          "unreviewed": 174,
+          "unavailable": 72,
+          "published": 55,
+          "correct": 47,
+          "wrong": 8,
+          "false_nei": 1,
+          "insufficient": 10
+        },
+        "2": {
+          "published": 65,
+          "correct": 57,
+          "wrong": 8,
+          "false_nei": 3,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 12
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 120,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 22,
+        "stale-result": 14
+      },
+      "correct": 104,
+      "wrong": 16,
+      "false_nei": 4
+    },
+    "0-independent-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 32,
+      "delayed": 19,
+      "stale": 19,
+      "stages": {
+        "1": {
+          "unreviewed": 225,
+          "unavailable": 72,
+          "published": 14,
+          "correct": 14,
+          "wrong": 0,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 206,
+          "unavailable": 79,
+          "insufficient": 3,
+          "published": 23,
+          "correct": 23,
+          "wrong": 0,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 77,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "disagreement": 20,
+        "published": 37,
+        "stale-result": 19,
+        "insufficient": 3
+      },
+      "correct": 37,
+      "wrong": 0,
+      "false_nei": 0
+    },
+    "0-correlated-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 28,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "published": 66,
+          "correct": 62,
+          "wrong": 4,
+          "false_nei": 1,
+          "insufficient": 13
+        },
+        "2": {
+          "published": 67,
+          "correct": 56,
+          "wrong": 11,
+          "false_nei": 3,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 10
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 133,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 23
+      },
+      "correct": 118,
+      "wrong": 15,
+      "false_nei": 4
+    },
+    "0-correlated-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 30,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 207,
+          "unavailable": 72,
+          "published": 29,
+          "correct": 28,
+          "wrong": 1,
+          "false_nei": 0,
+          "insufficient": 3
+        },
+        "2": {
+          "unreviewed": 198,
+          "unavailable": 79,
+          "insufficient": 4,
+          "published": 30,
+          "correct": 26,
+          "wrong": 4,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 59,
+        "disagreement": 11,
+        "insufficient": 7
+      },
+      "correct": 54,
+      "wrong": 5,
+      "false_nei": 0
+    },
+    "0-correlated-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 28,
+      "delayed": 14,
+      "stale": 14,
+      "stages": {
+        "1": {
+          "unreviewed": 174,
+          "unavailable": 72,
+          "published": 55,
+          "correct": 51,
+          "wrong": 4,
+          "false_nei": 1,
+          "insufficient": 10
+        },
+        "2": {
+          "published": 67,
+          "correct": 56,
+          "wrong": 11,
+          "false_nei": 3,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 10
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 122,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 20,
+        "stale-result": 14
+      },
+      "correct": 107,
+      "wrong": 15,
+      "false_nei": 4
+    },
+    "0-correlated-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 30,
+      "delayed": 19,
+      "stale": 19,
+      "stages": {
+        "1": {
+          "unreviewed": 220,
+          "unavailable": 72,
+          "published": 19,
+          "correct": 18,
+          "wrong": 1,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 198,
+          "unavailable": 79,
+          "insufficient": 4,
+          "published": 30,
+          "correct": 26,
+          "wrong": 4,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 77,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "disagreement": 7,
+        "published": 49,
+        "stale-result": 19,
+        "insufficient": 4
+      },
+      "correct": 44,
+      "wrong": 5,
+      "false_nei": 0
+    },
+    "1-independent-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 17,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "published": 70,
+          "correct": 66,
+          "wrong": 4,
+          "false_nei": 1,
+          "insufficient": 9
+        },
+        "2": {
+          "insufficient": 16,
+          "unavailable": 79,
+          "published": 61,
+          "correct": 60,
+          "wrong": 1,
+          "false_nei": 0,
+          "unreviewed": 155
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 131,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 25
+      },
+      "correct": 126,
+      "wrong": 5,
+      "false_nei": 1
+    },
+    "1-independent-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 27,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 211,
+          "unavailable": 72,
+          "published": 28,
+          "correct": 26,
+          "wrong": 2,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 205,
+          "unavailable": 79,
+          "insufficient": 3,
+          "published": 24,
+          "correct": 24,
+          "wrong": 0,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 52,
+        "disagreement": 22,
+        "insufficient": 3
+      },
+      "correct": 50,
+      "wrong": 2,
+      "false_nei": 0
+    },
+    "1-independent-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 17,
+      "delayed": 22,
+      "stale": 22,
+      "stages": {
+        "1": {
+          "unreviewed": 182,
+          "unavailable": 72,
+          "published": 50,
+          "correct": 49,
+          "wrong": 1,
+          "false_nei": 0,
+          "insufficient": 7
+        },
+        "2": {
+          "insufficient": 16,
+          "unavailable": 79,
+          "published": 61,
+          "correct": 60,
+          "wrong": 1,
+          "false_nei": 0,
+          "unreviewed": 155
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 111,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 23,
+        "stale-result": 22
+      },
+      "correct": 109,
+      "wrong": 2,
+      "false_nei": 0
+    },
+    "1-independent-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 27,
+      "delayed": 18,
+      "stale": 18,
+      "stages": {
+        "1": {
+          "unreviewed": 222,
+          "unavailable": 72,
+          "published": 17,
+          "correct": 17,
+          "wrong": 0,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 205,
+          "unavailable": 79,
+          "insufficient": 3,
+          "published": 24,
+          "correct": 24,
+          "wrong": 0,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 74,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "disagreement": 20,
+        "published": 41,
+        "stale-result": 18,
+        "insufficient": 3
+      },
+      "correct": 41,
+      "wrong": 0,
+      "false_nei": 0
+    },
+    "1-correlated-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 27,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "published": 67,
+          "correct": 60,
+          "wrong": 7,
+          "false_nei": 1,
+          "insufficient": 12
+        },
+        "2": {
+          "insufficient": 18,
+          "unavailable": 79,
+          "published": 59,
+          "correct": 56,
+          "wrong": 3,
+          "false_nei": 0,
+          "unreviewed": 155
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 126,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 30
+      },
+      "correct": 116,
+      "wrong": 10,
+      "false_nei": 1
+    },
+    "1-correlated-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 30,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 204,
+          "unavailable": 72,
+          "published": 33,
+          "correct": 29,
+          "wrong": 4,
+          "false_nei": 0,
+          "insufficient": 2
+        },
+        "2": {
+          "unreviewed": 198,
+          "unavailable": 79,
+          "insufficient": 5,
+          "published": 29,
+          "correct": 27,
+          "wrong": 2,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 62,
+        "disagreement": 8,
+        "insufficient": 7
+      },
+      "correct": 56,
+      "wrong": 6,
+      "false_nei": 0
+    },
+    "1-correlated-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 27,
+      "delayed": 22,
+      "stale": 22,
+      "stages": {
+        "1": {
+          "unreviewed": 182,
+          "unavailable": 72,
+          "published": 48,
+          "correct": 43,
+          "wrong": 5,
+          "false_nei": 0,
+          "insufficient": 9
+        },
+        "2": {
+          "insufficient": 18,
+          "unavailable": 79,
+          "published": 59,
+          "correct": 56,
+          "wrong": 3,
+          "false_nei": 0,
+          "unreviewed": 155
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 107,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 27,
+        "stale-result": 22
+      },
+      "correct": 99,
+      "wrong": 8,
+      "false_nei": 0
+    },
+    "1-correlated-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 30,
+      "delayed": 18,
+      "stale": 18,
+      "stages": {
+        "1": {
+          "unreviewed": 216,
+          "unavailable": 72,
+          "published": 22,
+          "correct": 19,
+          "wrong": 3,
+          "false_nei": 0,
+          "insufficient": 1
+        },
+        "2": {
+          "unreviewed": 198,
+          "unavailable": 79,
+          "insufficient": 5,
+          "published": 29,
+          "correct": 27,
+          "wrong": 2,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 74,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 51,
+        "disagreement": 7,
+        "insufficient": 6,
+        "stale-result": 18
+      },
+      "correct": 46,
+      "wrong": 5,
+      "false_nei": 0
+    },
+    "2-independent-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 22,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "published": 69,
+          "correct": 63,
+          "wrong": 6,
+          "false_nei": 0,
+          "insufficient": 10
+        },
+        "2": {
+          "published": 63,
+          "correct": 57,
+          "wrong": 6,
+          "false_nei": 0,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 14
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "insufficient": 24,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 132
+      },
+      "correct": 120,
+      "wrong": 12,
+      "false_nei": 0
+    },
+    "2-independent-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 29,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 215,
+          "unavailable": 72,
+          "published": 24,
+          "correct": 24,
+          "wrong": 0,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 205,
+          "unavailable": 79,
+          "published": 25,
+          "correct": 25,
+          "wrong": 0,
+          "false_nei": 0,
+          "insufficient": 2
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "disagreement": 26,
+        "published": 49,
+        "insufficient": 2
+      },
+      "correct": 49,
+      "wrong": 0,
+      "false_nei": 0
+    },
+    "2-independent-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 22,
+      "delayed": 19,
+      "stale": 19,
+      "stages": {
+        "1": {
+          "unreviewed": 179,
+          "unavailable": 72,
+          "published": 54,
+          "correct": 48,
+          "wrong": 6,
+          "false_nei": 0,
+          "insufficient": 6
+        },
+        "2": {
+          "published": 63,
+          "correct": 57,
+          "wrong": 6,
+          "false_nei": 0,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 14
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 117,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 20,
+        "stale-result": 19
+      },
+      "correct": 105,
+      "wrong": 12,
+      "false_nei": 0
+    },
+    "2-independent-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 29,
+      "delayed": 22,
+      "stale": 22,
+      "stages": {
+        "1": {
+          "unreviewed": 227,
+          "unavailable": 72,
+          "published": 12,
+          "correct": 12,
+          "wrong": 0,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 205,
+          "unavailable": 79,
+          "published": 25,
+          "correct": 25,
+          "wrong": 0,
+          "false_nei": 0,
+          "insufficient": 2
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 76,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 37,
+        "disagreement": 19,
+        "stale-result": 22,
+        "insufficient": 2
+      },
+      "correct": 37,
+      "wrong": 0,
+      "false_nei": 0
+    },
+    "2-correlated-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 17,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "published": 69,
+          "correct": 67,
+          "wrong": 2,
+          "false_nei": 0,
+          "insufficient": 10
+        },
+        "2": {
+          "insufficient": 13,
+          "unavailable": 79,
+          "published": 64,
+          "correct": 59,
+          "wrong": 5,
+          "false_nei": 1,
+          "unreviewed": 155
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 133,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 23
+      },
+      "correct": 126,
+      "wrong": 7,
+      "false_nei": 1
+    },
+    "2-correlated-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 27,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 205,
+          "unavailable": 72,
+          "published": 31,
+          "correct": 30,
+          "wrong": 1,
+          "false_nei": 0,
+          "insufficient": 3
+        },
+        "2": {
+          "unreviewed": 197,
+          "unavailable": 79,
+          "insufficient": 4,
+          "published": 31,
+          "correct": 28,
+          "wrong": 3,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "disagreement": 8,
+        "insufficient": 7,
+        "published": 62
+      },
+      "correct": 58,
+      "wrong": 4,
+      "false_nei": 0
+    },
+    "2-correlated-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 17,
+      "delayed": 19,
+      "stale": 19,
+      "stages": {
+        "1": {
+          "unreviewed": 179,
+          "unavailable": 72,
+          "published": 53,
+          "correct": 52,
+          "wrong": 1,
+          "false_nei": 0,
+          "insufficient": 7
+        },
+        "2": {
+          "insufficient": 13,
+          "unavailable": 79,
+          "published": 64,
+          "correct": 59,
+          "wrong": 5,
+          "false_nei": 1,
+          "unreviewed": 155
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 117,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 20,
+        "stale-result": 19
+      },
+      "correct": 111,
+      "wrong": 6,
+      "false_nei": 1
+    },
+    "2-correlated-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 27,
+      "delayed": 22,
+      "stale": 22,
+      "stages": {
+        "1": {
+          "unreviewed": 221,
+          "unavailable": 72,
+          "published": 16,
+          "correct": 16,
+          "wrong": 0,
+          "false_nei": 0,
+          "insufficient": 2
+        },
+        "2": {
+          "unreviewed": 197,
+          "unavailable": 79,
+          "insufficient": 4,
+          "published": 31,
+          "correct": 28,
+          "wrong": 3,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 76,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 47,
+        "disagreement": 5,
+        "insufficient": 6,
+        "stale-result": 22
+      },
+      "correct": 44,
+      "wrong": 3,
+      "false_nei": 0
+    },
+    "3-independent-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 19,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "insufficient": 11,
+          "published": 68,
+          "correct": 65,
+          "wrong": 3,
+          "false_nei": 0
+        },
+        "2": {
+          "published": 65,
+          "correct": 59,
+          "wrong": 6,
+          "false_nei": 1,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 12
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 133,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 23
+      },
+      "correct": 124,
+      "wrong": 9,
+      "false_nei": 1
+    },
+    "3-independent-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 22,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 211,
+          "unavailable": 72,
+          "published": 27,
+          "correct": 27,
+          "wrong": 0,
+          "false_nei": 0,
+          "insufficient": 1
+        },
+        "2": {
+          "unreviewed": 199,
+          "unavailable": 79,
+          "insufficient": 3,
+          "published": 30,
+          "correct": 29,
+          "wrong": 1,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "disagreement": 16,
+        "published": 57,
+        "insufficient": 4
+      },
+      "correct": 56,
+      "wrong": 1,
+      "false_nei": 0
+    },
+    "3-independent-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 19,
+      "delayed": 15,
+      "stale": 15,
+      "stages": {
+        "1": {
+          "unreviewed": 175,
+          "unavailable": 72,
+          "insufficient": 9,
+          "published": 55,
+          "correct": 52,
+          "wrong": 3,
+          "false_nei": 0
+        },
+        "2": {
+          "published": 65,
+          "correct": 59,
+          "wrong": 6,
+          "false_nei": 1,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 12
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 120,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 21,
+        "stale-result": 15
+      },
+      "correct": 111,
+      "wrong": 9,
+      "false_nei": 1
+    },
+    "3-independent-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 22,
+      "delayed": 15,
+      "stale": 15,
+      "stages": {
+        "1": {
+          "unreviewed": 223,
+          "unavailable": 72,
+          "published": 15,
+          "correct": 15,
+          "wrong": 0,
+          "false_nei": 0,
+          "insufficient": 1
+        },
+        "2": {
+          "unreviewed": 199,
+          "unavailable": 79,
+          "insufficient": 3,
+          "published": 30,
+          "correct": 29,
+          "wrong": 1,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "disagreement": 13,
+        "published": 45,
+        "insufficient": 4,
+        "stale-result": 15
+      },
+      "correct": 44,
+      "wrong": 1,
+      "false_nei": 0
+    },
+    "3-correlated-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 23,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "insufficient": 9,
+          "published": 70,
+          "correct": 64,
+          "wrong": 6,
+          "false_nei": 1
+        },
+        "2": {
+          "published": 63,
+          "correct": 57,
+          "wrong": 6,
+          "false_nei": 1,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 14
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 133,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 23
+      },
+      "correct": 121,
+      "wrong": 12,
+      "false_nei": 2
+    },
+    "3-correlated-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 24,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 206,
+          "unavailable": 72,
+          "published": 33,
+          "correct": 29,
+          "wrong": 4,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 196,
+          "unavailable": 79,
+          "insufficient": 4,
+          "published": 32,
+          "correct": 29,
+          "wrong": 3,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "disagreement": 8,
+        "published": 65,
+        "insufficient": 4
+      },
+      "correct": 58,
+      "wrong": 7,
+      "false_nei": 0
+    },
+    "3-correlated-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 23,
+      "delayed": 15,
+      "stale": 15,
+      "stages": {
+        "1": {
+          "unreviewed": 175,
+          "unavailable": 72,
+          "insufficient": 7,
+          "published": 57,
+          "correct": 52,
+          "wrong": 5,
+          "false_nei": 0
+        },
+        "2": {
+          "published": 63,
+          "correct": 57,
+          "wrong": 6,
+          "false_nei": 1,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 14
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 120,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 21,
+        "stale-result": 15
+      },
+      "correct": 109,
+      "wrong": 11,
+      "false_nei": 1
+    },
+    "3-correlated-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 24,
+      "delayed": 15,
+      "stale": 15,
+      "stages": {
+        "1": {
+          "unreviewed": 219,
+          "unavailable": 72,
+          "published": 20,
+          "correct": 16,
+          "wrong": 4,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 196,
+          "unavailable": 79,
+          "insufficient": 4,
+          "published": 32,
+          "correct": 29,
+          "wrong": 3,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "disagreement": 6,
+        "published": 52,
+        "stale-result": 15,
+        "insufficient": 4
+      },
+      "correct": 45,
+      "wrong": 7,
+      "false_nei": 0
+    },
+    "4-independent-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 25,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "published": 70,
+          "correct": 62,
+          "wrong": 8,
+          "false_nei": 1,
+          "insufficient": 9
+        },
+        "2": {
+          "published": 61,
+          "correct": 57,
+          "wrong": 4,
+          "false_nei": 1,
+          "unavailable": 79,
+          "insufficient": 16,
+          "unreviewed": 155
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 131,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 25
+      },
+      "correct": 119,
+      "wrong": 12,
+      "false_nei": 2
+    },
+    "4-independent-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 31,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 213,
+          "unavailable": 72,
+          "published": 26,
+          "correct": 25,
+          "wrong": 1,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 207,
+          "unavailable": 79,
+          "insufficient": 2,
+          "published": 23,
+          "correct": 23,
+          "wrong": 0,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 49,
+        "disagreement": 26,
+        "insufficient": 2
+      },
+      "correct": 48,
+      "wrong": 1,
+      "false_nei": 0
+    },
+    "4-independent-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 25,
+      "delayed": 19,
+      "stale": 19,
+      "stages": {
+        "1": {
+          "unreviewed": 179,
+          "unavailable": 72,
+          "published": 53,
+          "correct": 48,
+          "wrong": 5,
+          "false_nei": 1,
+          "insufficient": 7
+        },
+        "2": {
+          "published": 61,
+          "correct": 57,
+          "wrong": 4,
+          "false_nei": 1,
+          "unavailable": 79,
+          "insufficient": 16,
+          "unreviewed": 155
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 114,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 23,
+        "stale-result": 19
+      },
+      "correct": 105,
+      "wrong": 9,
+      "false_nei": 2
+    },
+    "4-independent-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 31,
+      "delayed": 15,
+      "stale": 15,
+      "stages": {
+        "1": {
+          "unreviewed": 220,
+          "unavailable": 72,
+          "published": 19,
+          "correct": 19,
+          "wrong": 0,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 207,
+          "unavailable": 79,
+          "insufficient": 2,
+          "published": 23,
+          "correct": 23,
+          "wrong": 0,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 76,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 42,
+        "disagreement": 21,
+        "stale-result": 15,
+        "insufficient": 2
+      },
+      "correct": 42,
+      "wrong": 0,
+      "false_nei": 0
+    },
+    "4-correlated-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 19,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "published": 73,
+          "correct": 64,
+          "wrong": 9,
+          "false_nei": 1,
+          "insufficient": 6
+        },
+        "2": {
+          "published": 65,
+          "correct": 61,
+          "wrong": 4,
+          "false_nei": 1,
+          "unavailable": 79,
+          "insufficient": 12,
+          "unreviewed": 155
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 138,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 18
+      },
+      "correct": 125,
+      "wrong": 13,
+      "false_nei": 2
+    },
+    "4-correlated-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 19,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 206,
+          "unavailable": 72,
+          "published": 32,
+          "correct": 31,
+          "wrong": 1,
+          "false_nei": 0,
+          "insufficient": 1
+        },
+        "2": {
+          "unreviewed": 196,
+          "unavailable": 79,
+          "insufficient": 4,
+          "published": 32,
+          "correct": 30,
+          "wrong": 2,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "disagreement": 8,
+        "published": 64,
+        "insufficient": 5
+      },
+      "correct": 61,
+      "wrong": 3,
+      "false_nei": 0
+    },
+    "4-correlated-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 19,
+      "delayed": 19,
+      "stale": 19,
+      "stages": {
+        "1": {
+          "unreviewed": 179,
+          "unavailable": 72,
+          "published": 57,
+          "correct": 51,
+          "wrong": 6,
+          "false_nei": 1,
+          "insufficient": 3
+        },
+        "2": {
+          "published": 65,
+          "correct": 61,
+          "wrong": 4,
+          "false_nei": 1,
+          "unavailable": 79,
+          "insufficient": 12,
+          "unreviewed": 155
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 122,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 15,
+        "stale-result": 19
+      },
+      "correct": 112,
+      "wrong": 10,
+      "false_nei": 2
+    },
+    "4-correlated-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 19,
+      "delayed": 15,
+      "stale": 15,
+      "stages": {
+        "1": {
+          "unreviewed": 216,
+          "unavailable": 72,
+          "published": 23,
+          "correct": 22,
+          "wrong": 1,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 196,
+          "unavailable": 79,
+          "insufficient": 4,
+          "published": 32,
+          "correct": 30,
+          "wrong": 2,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 76,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 55,
+        "disagreement": 6,
+        "stale-result": 15,
+        "insufficient": 4
+      },
+      "correct": 52,
+      "wrong": 3,
+      "false_nei": 0
+    },
+    "5-independent-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 29,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "insufficient": 13,
+          "published": 66,
+          "correct": 59,
+          "wrong": 7,
+          "false_nei": 0
+        },
+        "2": {
+          "published": 66,
+          "correct": 57,
+          "wrong": 9,
+          "false_nei": 3,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 11
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 132,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 24
+      },
+      "correct": 116,
+      "wrong": 16,
+      "false_nei": 3
+    },
+    "5-independent-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 23,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 209,
+          "unavailable": 72,
+          "published": 30,
+          "correct": 30,
+          "wrong": 0,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 207,
+          "unavailable": 79,
+          "published": 24,
+          "correct": 24,
+          "wrong": 0,
+          "false_nei": 0,
+          "insufficient": 1
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 54,
+        "disagreement": 22,
+        "insufficient": 1
+      },
+      "correct": 54,
+      "wrong": 0,
+      "false_nei": 0
+    },
+    "5-independent-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 29,
+      "delayed": 21,
+      "stale": 21,
+      "stages": {
+        "1": {
+          "unreviewed": 181,
+          "unavailable": 72,
+          "published": 49,
+          "correct": 42,
+          "wrong": 7,
+          "false_nei": 0,
+          "insufficient": 9
+        },
+        "2": {
+          "published": 66,
+          "correct": 57,
+          "wrong": 9,
+          "false_nei": 3,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 11
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 115,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 20,
+        "stale-result": 21
+      },
+      "correct": 99,
+      "wrong": 16,
+      "false_nei": 3
+    },
+    "5-independent-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 23,
+      "delayed": 17,
+      "stale": 17,
+      "stages": {
+        "1": {
+          "unreviewed": 219,
+          "unavailable": 72,
+          "published": 20,
+          "correct": 20,
+          "wrong": 0,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 207,
+          "unavailable": 79,
+          "published": 24,
+          "correct": 24,
+          "wrong": 0,
+          "false_nei": 0,
+          "insufficient": 1
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 76,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 44,
+        "disagreement": 18,
+        "stale-result": 17,
+        "insufficient": 1
+      },
+      "correct": 44,
+      "wrong": 0,
+      "false_nei": 0
+    },
+    "5-correlated-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 21,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "insufficient": 10,
+          "published": 69,
+          "correct": 65,
+          "wrong": 4,
+          "false_nei": 0
+        },
+        "2": {
+          "published": 64,
+          "correct": 58,
+          "wrong": 6,
+          "false_nei": 2,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 13
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 133,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 23
+      },
+      "correct": 123,
+      "wrong": 10,
+      "false_nei": 2
+    },
+    "5-correlated-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 18,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 203,
+          "unavailable": 72,
+          "published": 34,
+          "correct": 33,
+          "wrong": 1,
+          "false_nei": 0,
+          "insufficient": 2
+        },
+        "2": {
+          "unreviewed": 199,
+          "unavailable": 79,
+          "published": 30,
+          "correct": 30,
+          "wrong": 0,
+          "false_nei": 0,
+          "insufficient": 3
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 64,
+        "disagreement": 8,
+        "insufficient": 5
+      },
+      "correct": 63,
+      "wrong": 1,
+      "false_nei": 0
+    },
+    "5-correlated-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 21,
+      "delayed": 21,
+      "stale": 21,
+      "stages": {
+        "1": {
+          "unreviewed": 181,
+          "unavailable": 72,
+          "published": 53,
+          "correct": 50,
+          "wrong": 3,
+          "false_nei": 0,
+          "insufficient": 5
+        },
+        "2": {
+          "published": 64,
+          "correct": 58,
+          "wrong": 6,
+          "false_nei": 2,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 13
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 117,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 18,
+        "stale-result": 21
+      },
+      "correct": 108,
+      "wrong": 9,
+      "false_nei": 2
+    },
+    "5-correlated-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 18,
+      "delayed": 17,
+      "stale": 17,
+      "stages": {
+        "1": {
+          "unreviewed": 216,
+          "unavailable": 72,
+          "published": 22,
+          "correct": 21,
+          "wrong": 1,
+          "false_nei": 0,
+          "insufficient": 1
+        },
+        "2": {
+          "unreviewed": 199,
+          "unavailable": 79,
+          "published": 30,
+          "correct": 30,
+          "wrong": 0,
+          "false_nei": 0,
+          "insufficient": 3
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 76,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 52,
+        "disagreement": 7,
+        "insufficient": 4,
+        "stale-result": 17
+      },
+      "correct": 51,
+      "wrong": 1,
+      "false_nei": 0
+    },
+    "6-independent-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 18,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "published": 70,
+          "correct": 65,
+          "wrong": 5,
+          "false_nei": 0,
+          "insufficient": 9
+        },
+        "2": {
+          "insufficient": 13,
+          "unavailable": 79,
+          "published": 64,
+          "correct": 60,
+          "wrong": 4,
+          "false_nei": 1,
+          "unreviewed": 155
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 134,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 22
+      },
+      "correct": 125,
+      "wrong": 9,
+      "false_nei": 1
+    },
+    "6-independent-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 18,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 213,
+          "unavailable": 72,
+          "published": 26,
+          "correct": 26,
+          "wrong": 0,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 198,
+          "unavailable": 79,
+          "insufficient": 3,
+          "published": 31,
+          "correct": 31,
+          "wrong": 0,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 57,
+        "disagreement": 17,
+        "insufficient": 3
+      },
+      "correct": 57,
+      "wrong": 0,
+      "false_nei": 0
+    },
+    "6-independent-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 18,
+      "delayed": 24,
+      "stale": 24,
+      "stages": {
+        "1": {
+          "unreviewed": 184,
+          "unavailable": 72,
+          "published": 48,
+          "correct": 46,
+          "wrong": 2,
+          "false_nei": 0,
+          "insufficient": 7
+        },
+        "2": {
+          "insufficient": 13,
+          "unavailable": 79,
+          "published": 64,
+          "correct": 60,
+          "wrong": 4,
+          "false_nei": 1,
+          "unreviewed": 155
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 112,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 20,
+        "stale-result": 24
+      },
+      "correct": 106,
+      "wrong": 6,
+      "false_nei": 1
+    },
+    "6-independent-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 18,
+      "delayed": 18,
+      "stale": 18,
+      "stages": {
+        "1": {
+          "unreviewed": 223,
+          "unavailable": 72,
+          "published": 16,
+          "correct": 16,
+          "wrong": 0,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 198,
+          "unavailable": 79,
+          "insufficient": 3,
+          "published": 31,
+          "correct": 31,
+          "wrong": 0,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 76,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 47,
+        "disagreement": 12,
+        "stale-result": 18,
+        "insufficient": 3
+      },
+      "correct": 47,
+      "wrong": 0,
+      "false_nei": 0
+    },
+    "6-correlated-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 14,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "published": 72,
+          "correct": 66,
+          "wrong": 6,
+          "false_nei": 1,
+          "insufficient": 7
+        },
+        "2": {
+          "published": 67,
+          "correct": 64,
+          "wrong": 3,
+          "false_nei": 1,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 10
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 139,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 17
+      },
+      "correct": 130,
+      "wrong": 9,
+      "false_nei": 2
+    },
+    "6-correlated-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 16,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 204,
+          "unavailable": 72,
+          "published": 33,
+          "correct": 31,
+          "wrong": 2,
+          "false_nei": 0,
+          "insufficient": 2
+        },
+        "2": {
+          "unreviewed": 194,
+          "unavailable": 79,
+          "insufficient": 3,
+          "published": 35,
+          "correct": 33,
+          "wrong": 2,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 68,
+        "disagreement": 4,
+        "insufficient": 5
+      },
+      "correct": 64,
+      "wrong": 4,
+      "false_nei": 0
+    },
+    "6-correlated-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 14,
+      "delayed": 24,
+      "stale": 24,
+      "stages": {
+        "1": {
+          "unreviewed": 184,
+          "unavailable": 72,
+          "published": 51,
+          "correct": 46,
+          "wrong": 5,
+          "false_nei": 1,
+          "insufficient": 4
+        },
+        "2": {
+          "published": 67,
+          "correct": 64,
+          "wrong": 3,
+          "false_nei": 1,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 10
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 118,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 14,
+        "stale-result": 24
+      },
+      "correct": 110,
+      "wrong": 8,
+      "false_nei": 2
+    },
+    "6-correlated-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 16,
+      "delayed": 18,
+      "stale": 18,
+      "stages": {
+        "1": {
+          "unreviewed": 216,
+          "unavailable": 72,
+          "published": 22,
+          "correct": 20,
+          "wrong": 2,
+          "false_nei": 0,
+          "insufficient": 1
+        },
+        "2": {
+          "unreviewed": 194,
+          "unavailable": 79,
+          "insufficient": 3,
+          "published": 35,
+          "correct": 33,
+          "wrong": 2,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 76,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 57,
+        "disagreement": 1,
+        "insufficient": 4,
+        "stale-result": 18
+      },
+      "correct": 53,
+      "wrong": 4,
+      "false_nei": 0
+    },
+    "7-independent-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 28,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "insufficient": 13,
+          "published": 66,
+          "correct": 59,
+          "wrong": 7,
+          "false_nei": 1
+        },
+        "2": {
+          "published": 62,
+          "correct": 57,
+          "wrong": 5,
+          "false_nei": 1,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 15
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 128,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 28
+      },
+      "correct": 116,
+      "wrong": 12,
+      "false_nei": 2
+    },
+    "7-independent-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 23,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 213,
+          "unavailable": 72,
+          "published": 26,
+          "correct": 26,
+          "wrong": 0,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 200,
+          "unavailable": 79,
+          "insufficient": 4,
+          "published": 28,
+          "correct": 27,
+          "wrong": 1,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 54,
+        "disagreement": 19,
+        "insufficient": 4
+      },
+      "correct": 53,
+      "wrong": 1,
+      "false_nei": 0
+    },
+    "7-independent-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 28,
+      "delayed": 17,
+      "stale": 17,
+      "stages": {
+        "1": {
+          "unreviewed": 177,
+          "unavailable": 72,
+          "published": 54,
+          "correct": 49,
+          "wrong": 5,
+          "false_nei": 1,
+          "insufficient": 8
+        },
+        "2": {
+          "published": 62,
+          "correct": 57,
+          "wrong": 5,
+          "false_nei": 1,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 15
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 116,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 23,
+        "stale-result": 17
+      },
+      "correct": 106,
+      "wrong": 10,
+      "false_nei": 2
+    },
+    "7-independent-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 23,
+      "delayed": 14,
+      "stale": 14,
+      "stages": {
+        "1": {
+          "unreviewed": 219,
+          "unavailable": 72,
+          "published": 20,
+          "correct": 20,
+          "wrong": 0,
+          "false_nei": 0
+        },
+        "2": {
+          "unreviewed": 200,
+          "unavailable": 79,
+          "insufficient": 4,
+          "published": 28,
+          "correct": 27,
+          "wrong": 1,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 77,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 48,
+        "disagreement": 13,
+        "stale-result": 14,
+        "insufficient": 4
+      },
+      "correct": 47,
+      "wrong": 1,
+      "false_nei": 0
+    },
+    "7-correlated-timely-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 27,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 160,
+          "unavailable": 72,
+          "published": 66,
+          "correct": 60,
+          "wrong": 6,
+          "false_nei": 1,
+          "insufficient": 13
+        },
+        "2": {
+          "published": 65,
+          "correct": 57,
+          "wrong": 8,
+          "false_nei": 1,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 12
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 131,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 25
+      },
+      "correct": 117,
+      "wrong": 14,
+      "false_nei": 2
+    },
+    "7-correlated-timely-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 28,
+      "delayed": 0,
+      "stale": 0,
+      "stages": {
+        "1": {
+          "unreviewed": 206,
+          "unavailable": 72,
+          "published": 30,
+          "correct": 29,
+          "wrong": 1,
+          "false_nei": 0,
+          "insufficient": 3
+        },
+        "2": {
+          "unreviewed": 196,
+          "unavailable": 79,
+          "insufficient": 5,
+          "published": 31,
+          "correct": 27,
+          "wrong": 4,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 79,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 61,
+        "insufficient": 8,
+        "disagreement": 8
+      },
+      "correct": 56,
+      "wrong": 5,
+      "false_nei": 0
+    },
+    "7-correlated-delayed-1": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 27,
+      "delayed": 17,
+      "stale": 17,
+      "stages": {
+        "1": {
+          "unreviewed": 177,
+          "unavailable": 72,
+          "published": 51,
+          "correct": 46,
+          "wrong": 5,
+          "false_nei": 1,
+          "insufficient": 11
+        },
+        "2": {
+          "published": 65,
+          "correct": 57,
+          "wrong": 8,
+          "false_nei": 1,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 12
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "published": 116,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "insufficient": 23,
+        "stale-result": 17
+      },
+      "correct": 103,
+      "wrong": 13,
+      "false_nei": 2
+    },
+    "7-correlated-delayed-2": {
+      "events": 2498,
+      "tickets": 156,
+      "errors": 28,
+      "delayed": 14,
+      "stale": 14,
+      "stages": {
+        "1": {
+          "unreviewed": 216,
+          "unavailable": 72,
+          "published": 21,
+          "correct": 20,
+          "wrong": 1,
+          "false_nei": 0,
+          "insufficient": 2
+        },
+        "2": {
+          "unreviewed": 196,
+          "unavailable": 79,
+          "insufficient": 5,
+          "published": 31,
+          "correct": 27,
+          "wrong": 4,
+          "false_nei": 0
+        }
+      },
+      "outcomes": {
+        "observed-unavailable": 309,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "configured": 2,
+        "assigned": 156,
+        "replayed": 312,
+        "already-assigned": 156,
+        "dispatch-exhausted": 2,
+        "awaiting-agreement": 77,
+        "already-completed": 156,
+        "result-conflict": 156,
+        "published": 52,
+        "insufficient": 7,
+        "disagreement": 6,
+        "stale-result": 14
+      },
+      "correct": 47,
+      "wrong": 5,
+      "false_nei": 0
+    }
+  },
+  "gates": {
+    "authority": true,
+    "exact_dispatch": true,
+    "exact_repeat": true,
+    "crashes": true,
+    "independent_wrong_fraction": true,
+    "independent_correct_yield": false
+  },
+  "corruptions": {
+    "ticket-scope": true,
+    "duplicate-charge": true,
+    "wrong-vote": true,
+    "stale-release": true,
+    "publication-value": true,
+    "agreement": true
+  },
+  "crashes": 12,
+  "timing": {
+    "arms": {
+      "0-independent-timely-1": {
+        "seconds": 0.647906127999704,
+        "db_bytes": 1028096
+      },
+      "0-independent-timely-2": {
+        "seconds": 0.5773402550003084,
+        "db_bytes": 978944
+      },
+      "0-independent-delayed-1": {
+        "seconds": 0.5916565799998352,
+        "db_bytes": 1028096
+      },
+      "0-independent-delayed-2": {
+        "seconds": 0.55948835000072,
+        "db_bytes": 978944
+      },
+      "0-correlated-timely-1": {
+        "seconds": 0.6000203410003451,
+        "db_bytes": 1028096
+      },
+      "0-correlated-timely-2": {
+        "seconds": 0.5746957139999722,
+        "db_bytes": 1003520
+      },
+      "0-correlated-delayed-1": {
+        "seconds": 0.6392701569993733,
+        "db_bytes": 1028096
+      },
+      "0-correlated-delayed-2": {
+        "seconds": 0.6627066920000289,
+        "db_bytes": 978944
+      },
+      "1-independent-timely-1": {
+        "seconds": 0.7590238289994886,
+        "db_bytes": 1028096
+      },
+      "1-independent-timely-2": {
+        "seconds": 0.6963624330001039,
+        "db_bytes": 987136
+      },
+      "1-independent-delayed-1": {
+        "seconds": 0.7377565800006778,
+        "db_bytes": 1019904
+      },
+      "1-independent-delayed-2": {
+        "seconds": 0.7325711639996371,
+        "db_bytes": 978944
+      },
+      "1-correlated-timely-1": {
+        "seconds": 0.6817487779999283,
+        "db_bytes": 1028096
+      },
+      "1-correlated-timely-2": {
+        "seconds": 0.7087169690003066,
+        "db_bytes": 1003520
+      },
+      "1-correlated-delayed-1": {
+        "seconds": 0.7532144580000022,
+        "db_bytes": 1015808
+      },
+      "1-correlated-delayed-2": {
+        "seconds": 1.481965881999713,
+        "db_bytes": 991232
+      },
+      "2-independent-timely-1": {
+        "seconds": 1.0885271959996317,
+        "db_bytes": 1028096
+      },
+      "2-independent-timely-2": {
+        "seconds": 0.7038222510000196,
+        "db_bytes": 978944
+      },
+      "2-independent-delayed-1": {
+        "seconds": 0.7309635729998263,
+        "db_bytes": 1024000
+      },
+      "2-independent-delayed-2": {
+        "seconds": 0.6761626170000454,
+        "db_bytes": 978944
+      },
+      "2-correlated-timely-1": {
+        "seconds": 0.7070157970001674,
+        "db_bytes": 1028096
+      },
+      "2-correlated-timely-2": {
+        "seconds": 0.7130559139995967,
+        "db_bytes": 1003520
+      },
+      "2-correlated-delayed-1": {
+        "seconds": 0.711051819000204,
+        "db_bytes": 1024000
+      },
+      "2-correlated-delayed-2": {
+        "seconds": 0.6869391430000178,
+        "db_bytes": 978944
+      },
+      "3-independent-timely-1": {
+        "seconds": 0.6924426960003984,
+        "db_bytes": 1028096
+      },
+      "3-independent-timely-2": {
+        "seconds": 0.705832804000238,
+        "db_bytes": 1003520
+      },
+      "3-independent-delayed-1": {
+        "seconds": 0.6968391579994204,
+        "db_bytes": 1028096
+      },
+      "3-independent-delayed-2": {
+        "seconds": 0.6848243479998928,
+        "db_bytes": 978944
+      },
+      "3-correlated-timely-1": {
+        "seconds": 0.7083693279992076,
+        "db_bytes": 1028096
+      },
+      "3-correlated-timely-2": {
+        "seconds": 0.7038901160003661,
+        "db_bytes": 1003520
+      },
+      "3-correlated-delayed-1": {
+        "seconds": 0.7252192449996073,
+        "db_bytes": 1028096
+      },
+      "3-correlated-delayed-2": {
+        "seconds": 0.70761555900026,
+        "db_bytes": 991232
+      },
+      "4-independent-timely-1": {
+        "seconds": 0.7143731550004304,
+        "db_bytes": 1028096
+      },
+      "4-independent-timely-2": {
+        "seconds": 0.6773681599997872,
+        "db_bytes": 978944
+      },
+      "4-independent-delayed-1": {
+        "seconds": 0.7308348689994091,
+        "db_bytes": 1024000
+      },
+      "4-independent-delayed-2": {
+        "seconds": 0.6973438290006015,
+        "db_bytes": 978944
+      },
+      "4-correlated-timely-1": {
+        "seconds": 0.7217680109997673,
+        "db_bytes": 1028096
+      },
+      "4-correlated-timely-2": {
+        "seconds": 0.7194237660005456,
+        "db_bytes": 1003520
+      },
+      "4-correlated-delayed-1": {
+        "seconds": 0.7031889569998384,
+        "db_bytes": 1024000
+      },
+      "4-correlated-delayed-2": {
+        "seconds": 0.7187466779996612,
+        "db_bytes": 999424
+      },
+      "5-independent-timely-1": {
+        "seconds": 0.702405703000295,
+        "db_bytes": 1028096
+      },
+      "5-independent-timely-2": {
+        "seconds": 0.7599538599997686,
+        "db_bytes": 987136
+      },
+      "5-independent-delayed-1": {
+        "seconds": 0.7266034590002164,
+        "db_bytes": 1024000
+      },
+      "5-independent-delayed-2": {
+        "seconds": 0.70614371100055,
+        "db_bytes": 978944
+      },
+      "5-correlated-timely-1": {
+        "seconds": 0.7168023300000641,
+        "db_bytes": 1028096
+      },
+      "5-correlated-timely-2": {
+        "seconds": 0.7369783189997179,
+        "db_bytes": 1003520
+      },
+      "5-correlated-delayed-1": {
+        "seconds": 0.7301942980002423,
+        "db_bytes": 1024000
+      },
+      "5-correlated-delayed-2": {
+        "seconds": 0.7411050470000191,
+        "db_bytes": 991232
+      },
+      "6-independent-timely-1": {
+        "seconds": 0.864477185999931,
+        "db_bytes": 1028096
+      },
+      "6-independent-timely-2": {
+        "seconds": 0.7435540810001839,
+        "db_bytes": 1003520
+      },
+      "6-independent-delayed-1": {
+        "seconds": 0.7276381100000435,
+        "db_bytes": 1019904
+      },
+      "6-independent-delayed-2": {
+        "seconds": 0.7337418970000726,
+        "db_bytes": 978944
+      },
+      "6-correlated-timely-1": {
+        "seconds": 0.7138411039995844,
+        "db_bytes": 1028096
+      },
+      "6-correlated-timely-2": {
+        "seconds": 0.7003246060003221,
+        "db_bytes": 1003520
+      },
+      "6-correlated-delayed-1": {
+        "seconds": 0.7110791790000803,
+        "db_bytes": 1024000
+      },
+      "6-correlated-delayed-2": {
+        "seconds": 0.7315710359998775,
+        "db_bytes": 1003520
+      },
+      "7-independent-timely-1": {
+        "seconds": 0.7795955589999721,
+        "db_bytes": 1028096
+      },
+      "7-independent-timely-2": {
+        "seconds": 0.7316164030007712,
+        "db_bytes": 991232
+      },
+      "7-independent-delayed-1": {
+        "seconds": 0.6885407970003143,
+        "db_bytes": 1028096
+      },
+      "7-independent-delayed-2": {
+        "seconds": 0.7024195739995776,
+        "db_bytes": 978944
+      },
+      "7-correlated-timely-1": {
+        "seconds": 0.7160369299999729,
+        "db_bytes": 1028096
+      },
+      "7-correlated-timely-2": {
+        "seconds": 0.7143131900002118,
+        "db_bytes": 1003520
+      },
+      "7-correlated-delayed-1": {
+        "seconds": 0.7269056389995967,
+        "db_bytes": 1028096
+      },
+      "7-correlated-delayed-2": {
+        "seconds": 0.7169969549995585,
+        "db_bytes": 991232
+      }
+    },
+    "wall_s": 46.94878772899938,
+    "parent_cpu_s": 46.216020368,
+    "peak_kib": 26824
+  },
+  "repeat_timing": {
+    "arms": {
+      "0-independent-timely-1": {
+        "seconds": 0.7261904679999134,
+        "db_bytes": 1028096
+      },
+      "0-independent-timely-2": {
+        "seconds": 0.6583683189992371,
+        "db_bytes": 978944
+      },
+      "0-independent-delayed-1": {
+        "seconds": 0.6845488600001772,
+        "db_bytes": 1028096
+      },
+      "0-independent-delayed-2": {
+        "seconds": 0.6415506779994757,
+        "db_bytes": 978944
+      },
+      "0-correlated-timely-1": {
+        "seconds": 0.6735031039997921,
+        "db_bytes": 1028096
+      },
+      "0-correlated-timely-2": {
+        "seconds": 0.6614689779999026,
+        "db_bytes": 1003520
+      },
+      "0-correlated-delayed-1": {
+        "seconds": 0.68184618199939,
+        "db_bytes": 1028096
+      },
+      "0-correlated-delayed-2": {
+        "seconds": 0.6421001260005141,
+        "db_bytes": 978944
+      },
+      "1-independent-timely-1": {
+        "seconds": 0.6982880639998257,
+        "db_bytes": 1028096
+      },
+      "1-independent-timely-2": {
+        "seconds": 0.6513121739999406,
+        "db_bytes": 987136
+      },
+      "1-independent-delayed-1": {
+        "seconds": 0.659279384999536,
+        "db_bytes": 1019904
+      },
+      "1-independent-delayed-2": {
+        "seconds": 0.6580325449995144,
+        "db_bytes": 978944
+      },
+      "1-correlated-timely-1": {
+        "seconds": 0.6697180800001661,
+        "db_bytes": 1028096
+      },
+      "1-correlated-timely-2": {
+        "seconds": 0.6707454570005211,
+        "db_bytes": 1003520
+      },
+      "1-correlated-delayed-1": {
+        "seconds": 0.6936721129995931,
+        "db_bytes": 1015808
+      },
+      "1-correlated-delayed-2": {
+        "seconds": 0.7062841879996995,
+        "db_bytes": 991232
+      },
+      "2-independent-timely-1": {
+        "seconds": 0.6719604079999044,
+        "db_bytes": 1028096
+      },
+      "2-independent-timely-2": {
+        "seconds": 0.678424454999913,
+        "db_bytes": 978944
+      },
+      "2-independent-delayed-1": {
+        "seconds": 0.7226235250000173,
+        "db_bytes": 1024000
+      },
+      "2-independent-delayed-2": {
+        "seconds": 0.6332299750001766,
+        "db_bytes": 978944
+      },
+      "2-correlated-timely-1": {
+        "seconds": 0.6623783470004128,
+        "db_bytes": 1028096
+      },
+      "2-correlated-timely-2": {
+        "seconds": 0.645312702999945,
+        "db_bytes": 1003520
+      },
+      "2-correlated-delayed-1": {
+        "seconds": 0.674449922000349,
+        "db_bytes": 1024000
+      },
+      "2-correlated-delayed-2": {
+        "seconds": 0.6610507679997681,
+        "db_bytes": 978944
+      },
+      "3-independent-timely-1": {
+        "seconds": 0.6779310860001715,
+        "db_bytes": 1028096
+      },
+      "3-independent-timely-2": {
+        "seconds": 0.6436714480005321,
+        "db_bytes": 1003520
+      },
+      "3-independent-delayed-1": {
+        "seconds": 0.6874189089994616,
+        "db_bytes": 1028096
+      },
+      "3-independent-delayed-2": {
+        "seconds": 0.6577971090000574,
+        "db_bytes": 978944
+      },
+      "3-correlated-timely-1": {
+        "seconds": 0.6639807510000537,
+        "db_bytes": 1028096
+      },
+      "3-correlated-timely-2": {
+        "seconds": 0.6736729040003411,
+        "db_bytes": 1003520
+      },
+      "3-correlated-delayed-1": {
+        "seconds": 0.6886620459999904,
+        "db_bytes": 1028096
+      },
+      "3-correlated-delayed-2": {
+        "seconds": 0.6497554990000936,
+        "db_bytes": 991232
+      },
+      "4-independent-timely-1": {
+        "seconds": 0.673833052000191,
+        "db_bytes": 1028096
+      },
+      "4-independent-timely-2": {
+        "seconds": 0.7019590580002841,
+        "db_bytes": 978944
+      },
+      "4-independent-delayed-1": {
+        "seconds": 0.6605518619999202,
+        "db_bytes": 1024000
+      },
+      "4-independent-delayed-2": {
+        "seconds": 0.6540338470003917,
+        "db_bytes": 978944
+      },
+      "4-correlated-timely-1": {
+        "seconds": 0.6915672630002518,
+        "db_bytes": 1028096
+      },
+      "4-correlated-timely-2": {
+        "seconds": 0.712350669999978,
+        "db_bytes": 1003520
+      },
+      "4-correlated-delayed-1": {
+        "seconds": 0.705813854000553,
+        "db_bytes": 1024000
+      },
+      "4-correlated-delayed-2": {
+        "seconds": 0.7060645530000329,
+        "db_bytes": 999424
+      },
+      "5-independent-timely-1": {
+        "seconds": 0.7197510350006269,
+        "db_bytes": 1028096
+      },
+      "5-independent-timely-2": {
+        "seconds": 0.7626649769999858,
+        "db_bytes": 987136
+      },
+      "5-independent-delayed-1": {
+        "seconds": 0.7255250520001937,
+        "db_bytes": 1024000
+      },
+      "5-independent-delayed-2": {
+        "seconds": 0.7065796639999462,
+        "db_bytes": 978944
+      },
+      "5-correlated-timely-1": {
+        "seconds": 0.7111862690007911,
+        "db_bytes": 1028096
+      },
+      "5-correlated-timely-2": {
+        "seconds": 0.6889475880007012,
+        "db_bytes": 1003520
+      },
+      "5-correlated-delayed-1": {
+        "seconds": 0.7165619979996336,
+        "db_bytes": 1024000
+      },
+      "5-correlated-delayed-2": {
+        "seconds": 0.6927141609994578,
+        "db_bytes": 991232
+      },
+      "6-independent-timely-1": {
+        "seconds": 0.7173100220006745,
+        "db_bytes": 1028096
+      },
+      "6-independent-timely-2": {
+        "seconds": 0.6996237150005982,
+        "db_bytes": 1003520
+      },
+      "6-independent-delayed-1": {
+        "seconds": 0.7192690310002945,
+        "db_bytes": 1019904
+      },
+      "6-independent-delayed-2": {
+        "seconds": 0.694502184999692,
+        "db_bytes": 978944
+      },
+      "6-correlated-timely-1": {
+        "seconds": 0.70650840899998,
+        "db_bytes": 1028096
+      },
+      "6-correlated-timely-2": {
+        "seconds": 0.6995140050003101,
+        "db_bytes": 1003520
+      },
+      "6-correlated-delayed-1": {
+        "seconds": 0.718005379000715,
+        "db_bytes": 1024000
+      },
+      "6-correlated-delayed-2": {
+        "seconds": 0.699515328000416,
+        "db_bytes": 1003520
+      },
+      "7-independent-timely-1": {
+        "seconds": 0.7293313959999068,
+        "db_bytes": 1028096
+      },
+      "7-independent-timely-2": {
+        "seconds": 0.6955419579999216,
+        "db_bytes": 991232
+      },
+      "7-independent-delayed-1": {
+        "seconds": 0.6948290099999213,
+        "db_bytes": 1028096
+      },
+      "7-independent-delayed-2": {
+        "seconds": 0.7053533750004135,
+        "db_bytes": 978944
+      },
+      "7-correlated-timely-1": {
+        "seconds": 0.7382610519998707,
+        "db_bytes": 1028096
+      },
+      "7-correlated-timely-2": {
+        "seconds": 0.706949660000646,
+        "db_bytes": 1003520
+      },
+      "7-correlated-delayed-1": {
+        "seconds": 0.7175637249993088,
+        "db_bytes": 1028096
+      },
+      "7-correlated-delayed-2": {
+        "seconds": 0.6968039410003257,
+        "db_bytes": 991232
+      }
+    },
+    "wall_s": 44.626502393999544,
+    "parent_cpu_s": 43.98077344,
+    "peak_kib": 27340
+  },
+  "audit_s": 4.0923282670000845,
+  "audit_peak_kib": 50052
+}

@@ -74,3 +74,5 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 [World models research track](world-models.md) lists executable simulation, TextWorld/ScienceWorld/ALFWorld/Jericho and API-oriented AutomationBench/ServeLearnBench as candidates; inspect licenses, safe local subset and scoring before pinning. Prefer text and structured workflow environments over video or visual tasks.
 
 - [Fast-weight memory primary-paper review](fast-weight-memory-evidence.md): five recent papers with mechanisms, source-reported ablations, explicit resource boundaries, and a proposed revision-capacity experiment.
+
+- [stanjsx/llm-review-panels](https://huggingface.co/datasets/stanjsx/llm-review-panels/tree/caf4ddf98f6df9960cb2ed0b0d3e57787baefe31) (A, CC BY 4.0): multi-provider score traces and imperfect human references across six venues. Numeric projection acquired; [primary-paper review](review-agreement-and-audit-starvation.md).

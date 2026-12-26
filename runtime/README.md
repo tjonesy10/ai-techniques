@@ -41,3 +41,5 @@ print(projection(db))
 ```
 
 The caller must verify actual source bytes and authenticate the reviewer before dispatch. The prototype stores checksums and receipt digests; it is not an authentication boundary or raw-text archive. Source retrieval and user-facing publishing require separately authorized adapters. This local runtime does not send messages.
+
+[X129 async_review.py](async_review.py) extends the same board with a separate dispatch budget and durable reviewer-group tickets. Dispatch reserves credit permanently even when a late result is stale. The adapter only allows trusted receipt completion, not direct review/publish calls; one- and two-group unanimous policies both check source, goal and revision. An agreement is still an imperfect semantic judgment. See [protocol](../docs/async-review-authority-protocol.md) and [results](../runs/X129-dev-001/README.md). Reviewer identity and return channel must be authenticated by a production adapter. No actual human work or remote effect is initiated.
