@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 304 |
+| `experiments` | 305 |
 | `discoveries` | 34 |
-| `runs` | 298 |
-| `preregistrations` | 304 |
+| `runs` | 299 |
+| `preregistrations` | 305 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 304 (7 planned, 60 development completed, 47 held-out completed). Runs: 298 (290 completed, 8 aborted).
+Experiments: 305 (7 planned, 60 development completed, 47 held-out completed). Runs: 299 (291 completed, 8 aborted).
 
 ## Negative and cautionary results
 
@@ -364,3 +364,4 @@ A negative result is retained; it is not a missing experiment.
 | X302 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Frozen X301 Dory and lexical routes, single model both-order agreement. | Matched Inkling WSP routing and cross-model agreement | completed | not recorded | [run](../runs/X302-dev-001/README.md) · [protocol](inkling-wsp-route-protocol.md) |
 | X303 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Matched full-history Inkling and lexical cosine name/description rankings. | External API-Bank context routing with actual Inkling | completed | not recorded | [run](../runs/X303-heldout-001/README.md) · [protocol](api-bank-scope-protocol.md) |
 | X304 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Dory full history, identical lexical rankings, archived matched Inkling. | External API-Bank context routing with matched Dory | completed | not recorded | [run](../runs/X304-heldout-001/README.md) · [protocol](api-bank-dory-matched-protocol.md) |
+| X305 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Exact schema keys and primitive types alone. | Typed API argument source support with disjoint dialogues | completed | not recorded | [run](../runs/X305-heldout-001/README.md) · [protocol](api-bank-argument-support-protocol.md) |

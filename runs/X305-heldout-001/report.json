@@ -1,0 +1,192 @@
+{
+  "counts": {
+    "donor_groups": 37,
+    "eligible_groups": 174,
+    "eligible_rows": 289,
+    "excluded_x303_group": 54,
+    "ineligible_fields_or_types": 27,
+    "test_groups": 137,
+    "unparseable": 29
+  },
+  "mutations": {
+    "drop": 137,
+    "foreign": 137,
+    "gold": 137,
+    "swap": 89,
+    "type": 137
+  },
+  "policies": {
+    "anchored_users": {
+      "adopt": false,
+      "cpu_per_gold_accepted": 0.00018561355263157212,
+      "cpu_s": 0.007053314999999741,
+      "gates": {
+        "cpu_budget": true,
+        "reject_drop_and_type": true,
+        "reject_foreign": true,
+        "reject_swap": true,
+        "retain_gold": false
+      },
+      "strata": {
+        "drop": {
+          "accepted": 0,
+          "total": 137
+        },
+        "foreign": {
+          "accepted": 0,
+          "total": 137
+        },
+        "gold": {
+          "accepted": 38,
+          "total": 137
+        },
+        "swap": {
+          "accepted": 1,
+          "total": 89
+        },
+        "type": {
+          "accepted": 0,
+          "total": 137
+        }
+      }
+    },
+    "current": {
+      "adopt": false,
+      "cpu_per_gold_accepted": 4.1579555555557385e-05,
+      "cpu_s": 0.0026195120000001154,
+      "gates": {
+        "cpu_budget": true,
+        "reject_drop_and_type": true,
+        "reject_foreign": true,
+        "reject_swap": false,
+        "retain_gold": false
+      },
+      "strata": {
+        "drop": {
+          "accepted": 0,
+          "total": 137
+        },
+        "foreign": {
+          "accepted": 1,
+          "total": 137
+        },
+        "gold": {
+          "accepted": 63,
+          "total": 137
+        },
+        "swap": {
+          "accepted": 28,
+          "total": 89
+        },
+        "type": {
+          "accepted": 0,
+          "total": 137
+        }
+      }
+    },
+    "full": {
+      "adopt": false,
+      "cpu_per_gold_accepted": 0.00018436756382978517,
+      "cpu_s": 0.017330550999999805,
+      "gates": {
+        "cpu_budget": true,
+        "reject_drop_and_type": true,
+        "reject_foreign": true,
+        "reject_swap": false,
+        "retain_gold": false
+      },
+      "strata": {
+        "drop": {
+          "accepted": 0,
+          "total": 137
+        },
+        "foreign": {
+          "accepted": 1,
+          "total": 137
+        },
+        "gold": {
+          "accepted": 94,
+          "total": 137
+        },
+        "swap": {
+          "accepted": 48,
+          "total": 89
+        },
+        "type": {
+          "accepted": 0,
+          "total": 137
+        }
+      }
+    },
+    "schema": {
+      "adopt": false,
+      "cpu_per_gold_accepted": 7.49416788321374e-06,
+      "cpu_s": 0.0010267010000002824,
+      "gates": {
+        "cpu_budget": true,
+        "reject_drop_and_type": true,
+        "reject_foreign": false,
+        "reject_swap": false,
+        "retain_gold": true
+      },
+      "strata": {
+        "drop": {
+          "accepted": 0,
+          "total": 137
+        },
+        "foreign": {
+          "accepted": 137,
+          "total": 137
+        },
+        "gold": {
+          "accepted": 137,
+          "total": 137
+        },
+        "swap": {
+          "accepted": 89,
+          "total": 89
+        },
+        "type": {
+          "accepted": 0,
+          "total": 137
+        }
+      }
+    },
+    "users": {
+      "adopt": false,
+      "cpu_per_gold_accepted": 6.797969999999785e-05,
+      "cpu_s": 0.005438375999999828,
+      "gates": {
+        "cpu_budget": true,
+        "reject_drop_and_type": true,
+        "reject_foreign": true,
+        "reject_swap": false,
+        "retain_gold": false
+      },
+      "strata": {
+        "drop": {
+          "accepted": 0,
+          "total": 137
+        },
+        "foreign": {
+          "accepted": 1,
+          "total": 137
+        },
+        "gold": {
+          "accepted": 80,
+          "total": 137
+        },
+        "swap": {
+          "accepted": 40,
+          "total": 89
+        },
+        "type": {
+          "accepted": 0,
+          "total": 137
+        }
+      }
+    }
+  },
+  "setup_cpu_s": 0.047125893999999995,
+  "source_sha256": "0d3155c5495399836b5b1f1cc4eb6d5d50efa16b2734af50a016a158e9dd79bb"
+}
