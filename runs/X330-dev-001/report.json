@@ -1,0 +1,58 @@
+{
+  "counts": {
+    "fixtures": 64,
+    "minimal_proofs": 192,
+    "cases": 576,
+    "decisions": 41472,
+    "allowable": 1496,
+    "full_checks": 36864,
+    "incremental_checks": 14736,
+    "invalid_graph_rejected": 64
+  },
+  "policies": {
+    "field_union": {
+      "correct": 6104,
+      "false_release": 35368,
+      "needless_hold": 0
+    },
+    "flat_intersection": {
+      "correct": 39976,
+      "false_release": 0,
+      "needless_hold": 1496
+    },
+    "cached_original": {
+      "correct": 40916,
+      "false_release": 556,
+      "needless_hold": 0
+    },
+    "full_dnf": {
+      "correct": 41472,
+      "false_release": 0,
+      "needless_hold": 0
+    },
+    "incremental_dnf": {
+      "correct": 41472,
+      "false_release": 0,
+      "needless_hold": 0
+    }
+  },
+  "gates": {
+    "all_fixtures": true,
+    "all_cases": true,
+    "all_decisions": true,
+    "three_minimal_proofs_per_fixture": true,
+    "invalid_graph_rejected": true,
+    "zero_false_release": true,
+    "zero_needless_hold": true,
+    "union_failure": true,
+    "flat_failure": true,
+    "cached_failure": true,
+    "incremental_checks_half": true
+  },
+  "timing": {
+    "compile_cpu_s": 0.0016317100000002444,
+    "reference_cpu_s": 0.10086617900000006,
+    "full_cpu_s": 0.05649748799999934,
+    "incremental_cpu_s": 0.02489259399999947
+  }
+}

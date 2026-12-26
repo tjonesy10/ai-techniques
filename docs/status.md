@@ -6,6 +6,10 @@ Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X317 BFCL clarification transfer](../runs/X317-heldout-001/README.md): 144 actual Dory forwards across 12 source pairs. Restricted full triples active 0/12 vs history 0/12; false READY either order 5/12 vs 6/12, 0/5 gates. 288 decisions audited; proxy labels only.
 
+- [X329 actual identity-routing context](../runs/X329-dev-001/README.md): 96 local forwards, dory1 text/projection 12/10 exact, altered 6/6, wrong lookup 1/1, 2/4 gates; inkling3 text/projection 12/12 exact, altered 6/6, wrong lookup 3/3, 1/4 gates. Cheap typed 24/24; 192 choices audited, no actual authority or calls.
+
+- [X330 complete support proofs](../runs/X330-dev-001/README.md): 41,472 synthetic decisions, incremental 0 false releases/0 needless holds; naive field union 35,368 false releases, global intersection 1,496 needless holds, cached 556 false releases. Incremental checked 40.0% of full; 11/11 gates; oracle proof semantics.
+
 - [X328 actor-scoped transactional board](../runs/X328-dev-001/README.md): 1,224 local transactions across 4,896 views; live scope exact 4,896/4,896, cached 1,937 false disclosures, full snapshot 2,682 needless holds, static 447 false disclosures/298 false-current. Two fresh campaigns, 2,448 actual forced exits, all 11 gates; private historical evidence distinct from visibility.
 
 - [X327 scoped retail reads](../runs/X327-heldout-001/README.md): independent relational domain, 1,071 variants from 153 public pre-write reads; current actor and reciprocal ownership keep all 298 allowable reads, block all 773 unsafe cases. Existence and cached scope each falsely release 745; all seven gates.
