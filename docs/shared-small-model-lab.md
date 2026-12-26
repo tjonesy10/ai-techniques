@@ -7,3 +7,27 @@ Twelve manually constructed development questions, four each arithmetic, state t
 Primary: exact correct answers out of 12 for each arm/backend/decoding rule; report invalid raw labels, missing/error as failures. Per-case prompt token count, wall and process CPU (including new context construction), plus one complete load/process receipt and peak RSS. Shared prefill cost for both decoding rules, not two separate runs. Report per-arm CPU per correct with shared startup reported separately; no pretend equal context length or comparable full-system power. Independent frozen worked answer key, exact decoding, invalid label controls. For an arm to indicate improvement in this tiny fixture require at least two additional exact correct, no lost previously correct cases, and nonincreasing per-case CPU-seconds per correct vs its matched baseline; zero-correct ratios undefined. For constrained vs raw require at least one extra correct and no lost raw correct at identical model-forward budget (not claiming equal total CPU cost). For Dory4 vs Dory1 compare direct unconstrained and example constrained separately; same two-extra/no-regression/CPU-per-correct gates. Keep negative/null and incomplete results; this is development evidence only and no promotion without larger independent held-out evaluation. 600-second timeout per configuration; no retries or tuning after observing outcomes.
 
 Reproduce: build pinned CPUs per respective smoke docs; run `python tools/x271_model_probe.py --workspace /path/to/models --output /tmp/x271 --backend dory1` then dory4 and inkling3; run `python tools/x271_model_probe_audit.py /tmp/x271`. Weight file paths and exact hashes are in the runner. 
+
+## Disposable workspace recovery
+
+The cloud workspace can be reset between sessions, including downloaded GGUFs
+and compiled runtimes. The repository and all published experiment receipts
+remain the source of truth. Recreate only the needed backend from pinned
+revisions, without any paid compute:
+
+```sh
+python -m tools.rehydrate_cpu_models --workspace /path/to/models --backend both --plan
+python -m tools.rehydrate_cpu_models --workspace /path/to/models --backend inkling
+# Or --backend dory, or --backend both if disk space allows.
+```
+
+The first command prints exact inputs without downloading or making changes.
+The second installs pinned build tools in the specified workspace, verifies
+model bytes and SHA-256, fetches the reviewed CPU runtime at its pinned revision,
+refuses mismatched/modified tracked checkouts, and builds the shared libraries.
+Downloads may resume from a partial file; a mismatched full file is not
+silently reused or overwritten. Expected model disk space is 2.76 GB for Dory
+and 7.76 GB for Inkling, plus build files and partial download overhead. No
+weights or dataset source text are committed. Record preparation costs separately
+from measured inference, especially after a cold restart. This script does not
+run model inference, pay for compute, or promise workspace persistence.
