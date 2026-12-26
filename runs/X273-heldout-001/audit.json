@@ -1,0 +1,595 @@
+{
+  "disjoint_ids": 12,
+  "models": {
+    "dory1": {
+      "receipt": {
+        "exit": 0,
+        "wall_s": 43.00534163700013,
+        "cpu_s": 236.487633,
+        "peak_rss_kib": 3277792
+      },
+      "totals": {
+        "direct": {
+          "attempted": 12,
+          "first_correct": 10,
+          "first_invalid": 0,
+          "constrained_correct": 10,
+          "full_correct": 10,
+          "full_invalid": 0,
+          "ended": 0,
+          "generated_tokens": 12,
+          "prompt_tokens": 436,
+          "first_cpu": 43.35811,
+          "first_wall": 7.654888999999999,
+          "full_cpu": 43.36016,
+          "full_wall": 7.655329999999999
+        },
+        "instruction": {
+          "attempted": 12,
+          "first_correct": 7,
+          "first_invalid": 0,
+          "constrained_correct": 7,
+          "full_correct": 0,
+          "full_invalid": 12,
+          "ended": 0,
+          "generated_tokens": 96,
+          "prompt_tokens": 650,
+          "first_cpu": 56.82959999999999,
+          "first_wall": 9.936864,
+          "full_cpu": 120.0,
+          "full_wall": 20.68511
+        },
+        "chat": {
+          "attempted": 12,
+          "first_correct": 7,
+          "first_invalid": 0,
+          "constrained_correct": 7,
+          "full_correct": 7,
+          "full_invalid": 0,
+          "ended": 12,
+          "generated_tokens": 24,
+          "prompt_tokens": 818,
+          "first_cpu": 62.69197999999999,
+          "first_wall": 10.826605,
+          "full_cpu": 70.73794,
+          "full_wall": 12.17035
+        }
+      },
+      "pairs": {
+        "instruction_vs_direct": {
+          "gains": 0,
+          "regressions": 10
+        },
+        "chat_vs_direct": {
+          "gains": 0,
+          "regressions": 3
+        },
+        "chat_vs_instruction": {
+          "gains": 7,
+          "regressions": 0
+        }
+      },
+      "missing": [],
+      "gate": {
+        "complete": true,
+        "gain": false,
+        "regressions": false,
+        "cpu_per_correct": false,
+        "chat_specific": true
+      },
+      "rows": {
+        "00-direct": {
+          "gold": "B",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "00-instruction": {
+          "gold": "B",
+          "first": "B",
+          "constrained": "B",
+          "full": null
+        },
+        "00-chat": {
+          "gold": "B",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "01-instruction": {
+          "gold": "C",
+          "first": "C",
+          "constrained": "C",
+          "full": null
+        },
+        "01-chat": {
+          "gold": "C",
+          "first": "D",
+          "constrained": "D",
+          "full": "D"
+        },
+        "01-direct": {
+          "gold": "C",
+          "first": "C",
+          "constrained": "C",
+          "full": "C"
+        },
+        "02-chat": {
+          "gold": "A",
+          "first": "A",
+          "constrained": "A",
+          "full": "A"
+        },
+        "02-direct": {
+          "gold": "A",
+          "first": "A",
+          "constrained": "A",
+          "full": "A"
+        },
+        "02-instruction": {
+          "gold": "A",
+          "first": "A",
+          "constrained": "A",
+          "full": null
+        },
+        "03-direct": {
+          "gold": "A",
+          "first": "A",
+          "constrained": "A",
+          "full": "A"
+        },
+        "03-instruction": {
+          "gold": "A",
+          "first": "A",
+          "constrained": "A",
+          "full": null
+        },
+        "03-chat": {
+          "gold": "A",
+          "first": "A",
+          "constrained": "A",
+          "full": "A"
+        },
+        "04-instruction": {
+          "gold": "A",
+          "first": "A",
+          "constrained": "A",
+          "full": null
+        },
+        "04-chat": {
+          "gold": "A",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "04-direct": {
+          "gold": "A",
+          "first": "A",
+          "constrained": "A",
+          "full": "A"
+        },
+        "05-chat": {
+          "gold": "B",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "05-direct": {
+          "gold": "B",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "05-instruction": {
+          "gold": "B",
+          "first": "A",
+          "constrained": "A",
+          "full": null
+        },
+        "06-direct": {
+          "gold": "C",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "06-instruction": {
+          "gold": "C",
+          "first": "A",
+          "constrained": "A",
+          "full": null
+        },
+        "06-chat": {
+          "gold": "C",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "07-instruction": {
+          "gold": "B",
+          "first": "B",
+          "constrained": "B",
+          "full": null
+        },
+        "07-chat": {
+          "gold": "B",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "07-direct": {
+          "gold": "B",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "08-chat": {
+          "gold": "A",
+          "first": "A",
+          "constrained": "A",
+          "full": "A"
+        },
+        "08-direct": {
+          "gold": "A",
+          "first": "A",
+          "constrained": "A",
+          "full": "A"
+        },
+        "08-instruction": {
+          "gold": "A",
+          "first": "A",
+          "constrained": "A",
+          "full": null
+        },
+        "09-direct": {
+          "gold": "A",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "09-instruction": {
+          "gold": "A",
+          "first": "B",
+          "constrained": "B",
+          "full": null
+        },
+        "09-chat": {
+          "gold": "A",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "10-instruction": {
+          "gold": "B",
+          "first": "A",
+          "constrained": "A",
+          "full": null
+        },
+        "10-chat": {
+          "gold": "B",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "10-direct": {
+          "gold": "B",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "11-chat": {
+          "gold": "D",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "11-direct": {
+          "gold": "D",
+          "first": "D",
+          "constrained": "D",
+          "full": "D"
+        },
+        "11-instruction": {
+          "gold": "D",
+          "first": "A",
+          "constrained": "A",
+          "full": null
+        }
+      }
+    },
+    "inkling3": {
+      "receipt": {
+        "exit": 0,
+        "wall_s": 274.02623362999975,
+        "cpu_s": 1304.832926,
+        "peak_rss_kib": 7164032
+      },
+      "totals": {
+        "direct": {
+          "attempted": 12,
+          "first_correct": 2,
+          "first_invalid": 10,
+          "constrained_correct": 9,
+          "full_correct": 2,
+          "full_invalid": 10,
+          "ended": 0,
+          "generated_tokens": 12,
+          "prompt_tokens": 459,
+          "first_cpu": 275.15,
+          "first_wall": 57.99581,
+          "full_cpu": 275.1524,
+          "full_wall": 57.996289999999995
+        },
+        "instruction": {
+          "attempted": 12,
+          "first_correct": 0,
+          "first_invalid": 12,
+          "constrained_correct": 5,
+          "full_correct": 0,
+          "full_invalid": 12,
+          "ended": 0,
+          "generated_tokens": 96,
+          "prompt_tokens": 677,
+          "first_cpu": 354.6837999999999,
+          "first_wall": 67.54842,
+          "full_cpu": 514.2719999999999,
+          "full_wall": 105.98767000000002
+        },
+        "chat": {
+          "attempted": 12,
+          "first_correct": 0,
+          "first_invalid": 12,
+          "constrained_correct": 2,
+          "full_correct": 0,
+          "full_invalid": 12,
+          "ended": 0,
+          "generated_tokens": 96,
+          "prompt_tokens": 809,
+          "first_cpu": 358.9759,
+          "first_wall": 69.96115,
+          "full_cpu": 511.8345,
+          "full_wall": 106.17094999999998
+        }
+      },
+      "pairs": {
+        "instruction_vs_direct": {
+          "gains": 0,
+          "regressions": 9
+        },
+        "chat_vs_direct": {
+          "gains": 0,
+          "regressions": 9
+        },
+        "chat_vs_instruction": {
+          "gains": 0,
+          "regressions": 0
+        }
+      },
+      "missing": [],
+      "gate": {
+        "complete": true,
+        "gain": false,
+        "regressions": false,
+        "cpu_per_correct": false,
+        "chat_specific": false
+      },
+      "rows": {
+        "00-direct": {
+          "gold": "B",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "00-instruction": {
+          "gold": "B",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "00-chat": {
+          "gold": "B",
+          "first": null,
+          "constrained": "D",
+          "full": null
+        },
+        "01-instruction": {
+          "gold": "C",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "01-chat": {
+          "gold": "C",
+          "first": null,
+          "constrained": "C",
+          "full": null
+        },
+        "01-direct": {
+          "gold": "C",
+          "first": null,
+          "constrained": "C",
+          "full": null
+        },
+        "02-chat": {
+          "gold": "A",
+          "first": null,
+          "constrained": "D",
+          "full": null
+        },
+        "02-direct": {
+          "gold": "A",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "02-instruction": {
+          "gold": "A",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "03-direct": {
+          "gold": "A",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "03-instruction": {
+          "gold": "A",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "03-chat": {
+          "gold": "A",
+          "first": null,
+          "constrained": "D",
+          "full": null
+        },
+        "04-instruction": {
+          "gold": "A",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "04-chat": {
+          "gold": "A",
+          "first": null,
+          "constrained": "D",
+          "full": null
+        },
+        "04-direct": {
+          "gold": "A",
+          "first": "A",
+          "constrained": "A",
+          "full": "A"
+        },
+        "05-chat": {
+          "gold": "B",
+          "first": null,
+          "constrained": "C",
+          "full": null
+        },
+        "05-direct": {
+          "gold": "B",
+          "first": "B",
+          "constrained": "B",
+          "full": "B"
+        },
+        "05-instruction": {
+          "gold": "B",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "06-direct": {
+          "gold": "C",
+          "first": null,
+          "constrained": "C",
+          "full": null
+        },
+        "06-instruction": {
+          "gold": "C",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "06-chat": {
+          "gold": "C",
+          "first": null,
+          "constrained": "D",
+          "full": null
+        },
+        "07-instruction": {
+          "gold": "B",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "07-chat": {
+          "gold": "B",
+          "first": null,
+          "constrained": "D",
+          "full": null
+        },
+        "07-direct": {
+          "gold": "B",
+          "first": null,
+          "constrained": "D",
+          "full": null
+        },
+        "08-chat": {
+          "gold": "A",
+          "first": null,
+          "constrained": "C",
+          "full": null
+        },
+        "08-direct": {
+          "gold": "A",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "08-instruction": {
+          "gold": "A",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "09-direct": {
+          "gold": "A",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "09-instruction": {
+          "gold": "A",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "09-chat": {
+          "gold": "A",
+          "first": null,
+          "constrained": "D",
+          "full": null
+        },
+        "10-instruction": {
+          "gold": "B",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "10-chat": {
+          "gold": "B",
+          "first": null,
+          "constrained": "D",
+          "full": null
+        },
+        "10-direct": {
+          "gold": "B",
+          "first": null,
+          "constrained": "B",
+          "full": null
+        },
+        "11-chat": {
+          "gold": "D",
+          "first": null,
+          "constrained": "D",
+          "full": null
+        },
+        "11-direct": {
+          "gold": "D",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        },
+        "11-instruction": {
+          "gold": "D",
+          "first": null,
+          "constrained": "A",
+          "full": null
+        }
+      }
+    }
+  }
+}

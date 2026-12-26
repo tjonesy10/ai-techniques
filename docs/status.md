@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X273 native chat and bounded decoding](../runs/X273-heldout-001/README.md): 72 real prompt forwards on 12 disjoint questions. Dory direct10/12 vs chat7, chat all EOG. Inkling direct constrained9/12 vs chat0 final; all12 native chat emitted thinking despite explicit effort0, exhausted eight-token cap. Both gates fail. Next forced final-response channel vs bounded native thinking on fresh IDs. No power.
+
 - [X272 external OpenBookQA evidence context](../runs/X272-heldout-001/README.md): 192 real model forwards/384 selections over 24 fresh public questions. Dory direct17 BM2521 oracle22 control18; Inkling restricted9/17/19/18 and direct raw3 with19 invalid. BM25 fails full adoption on both; control gain confounds evidence-specific effect. Next frozen official chat/multi-token evaluation on disjoint IDs. No power.
 
 - [X271 shared small-model lab](../runs/X271-dev-001/README.md): 72 model forwards, 144 selections, 12 synthetic development tasks. Dory1 direct 7/12 vs example5; Dory4 6/12 vs7; Inkling3 9/12 vs8. All constrained choices identical to greedy; all adoption gates fail. Shared CPU harness now supports both checkpoints with independent scoring, no paid compute or power. Next larger frozen external text and tool tasks.

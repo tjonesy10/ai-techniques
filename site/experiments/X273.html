@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X273: Native chat formatting and bounded generation on disjoint OpenBookQA</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X273: Native chat formatting and bounded generation on disjoint OpenBookQA</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Explicit model-native formatting and bounded multi-token generation improve accepted outputs relative to raw completion.</p>
+<p><strong>Baseline.</strong> Direct raw constrained label; instruction-only bounded greedy</p>
+<p><strong>Acceptance.</strong> Chat &gt;=2 more correct than direct constrained and instruction full, &lt;=1 regression vs direct, nonincreasing CPU/correct, complete.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q19: How can AI systems deliver greater verified capability and continual improvement without changing the base model weights, across context, benign activation steering, inference search/decoding and agentic tool/skill evolution?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X273-heldout-001</code></p><p>Dory direct constrained 10/12 vs native chat 7/12; Inkling direct constrained 9/12, chat 0 final with all 12 thinking at 8-token cap despite effort 0. Both adoption gates failed; output interface and budget confound.</p><p class='muted'>Report: runs/X273-heldout-001/README.md</p><p class='muted'>Protocol: docs/chat-template-small-models.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

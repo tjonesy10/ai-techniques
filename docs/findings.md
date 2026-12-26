@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 108 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 272 |
+| `experiments` | 273 |
 | `discoveries` | 29 |
-| `runs` | 266 |
-| `preregistrations` | 272 |
+| `runs` | 267 |
+| `preregistrations` | 273 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 272 (7 planned, 60 development completed, 39 held-out completed). Runs: 266 (261 completed, 5 aborted).
+Experiments: 273 (7 planned, 60 development completed, 39 held-out completed). Runs: 267 (262 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -332,3 +332,4 @@ A negative result is retained; it is not a missing experiment.
 | X270 | C | — | Q03 Memory; Q08 World models; Q13 Computational and operational efficiency; Q18… | Current and last-four inclusive observation occupancy | External maze observation horizon | Both fresh cohort adoption gates fail: all-history improves four by only 1.48 and 0.21 percentage points; zero wrong across all policies. No test tuning. | not recorded | [run](../runs/X270-dev-001/README.md) · [protocol](patchworld-external-horizon.md) |
 | X271 | C | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q14… | Matched direct greedy single-token completion; Dory one loop | Shared tiny-model text probe | All example, restricted selection and deeper-loop adoption gates fail. Dory1 direct 7/12 at 6.51 case CPU seconds/correct; Inkling direct 9/12 at 16.76. Small synthetic development only. | not recorded | [run](../runs/X271-dev-001/README.md) · [protocol](shared-small-model-lab.md) |
 | X272 | C | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q14… | Direct no evidence; length-matched nonidentical fact control | OpenBookQA evidence context with Dory and Inkling | Dory direct17 BM2521 oracle22 control18/24; Inkling constrained9/17/19/18, direct raw3 with19 invalid. BM25 full gate fails both. Inkling control gain confounds evidence-specific effect. No general ranking. | not recorded | [run](../runs/X272-heldout-001/README.md) · [protocol](openbook-evidence-models.md) |
+| X273 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Direct raw constrained label; instruction-only bounded greedy | Native chat formatting and bounded generation on disjoint OpenBookQA | Dory direct constrained 10/12 vs native chat 7/12; Inkling direct constrained 9/12, chat 0 final with all 12 thinking at 8-token cap despite effort 0. Both adoption gates failed; output interface and budget confound. | not recorded | [run](../runs/X273-heldout-001/README.md) · [protocol](chat-template-small-models.md) |
