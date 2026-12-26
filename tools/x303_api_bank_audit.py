@@ -1,7 +1,7 @@
 """Independent source-label, choice decoding and scope-policy check."""
 import argparse,json,hashlib,re
 from pathlib import Path
-def audit(source,out):
+def audit(source,out,backend="inkling3"):
     assert hashlib.sha256(source.read_bytes()).hexdigest()=='0d3155c5495399836b5b1f1cc4eb6d5d50efa16b2734af50a016a158e9dd79bb'
     src={}
     for r in json.loads(source.read_bytes()):
@@ -9,7 +9,7 @@ def audit(source,out):
         src[key]=(re.match(r'API-Request: \[([A-Za-z_][A-Za-z0-9_]*)\(',r['expected_output'].strip()).group(1),hashlib.sha256(r['file'].encode()).hexdigest(),sum(l.startswith('User: ') for l in r['input'].splitlines()))
     rs=[json.loads(x) for x in (out/'rows.jsonl').read_text().splitlines()]
     manifest=json.loads((out/'manifest.json').read_text())['rows'];assert len(rs)==len(manifest)==96
-    raw={l.split('\t')[0]:l.split('\t')[3] for l in (out/'inkling3.tsv').read_text().splitlines()[1:]};assert len(raw)==96
+    raw={l.split('\t')[0]:l.split('\t')[3] for l in (out/(backend+'.tsv')).read_text().splitlines()[1:]};assert len(raw)==96
     groups={}
     for x,m in zip(rs,manifest):
         assert all(x[k]==v for k,v in m.items())

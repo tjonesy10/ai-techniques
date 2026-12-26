@@ -1,0 +1,9 @@
+# X304: matched Dory on external API-Bank
+
+Replay exactly the X303 96 frozen prompts (12 source dialogues, target-present/absent, full/current scope, opposite choices). Use Dory2.0-4B pinned Q4 CPU, one loop, identical runner and decoding. No prompt edits, rescoring exclusions or tuning. X303 Inkling outcomes are already known, but Dory outcomes have not been observed. Test the same five scope gates, separately current/adaptive versus Dory full: +2/24 both-order exact, no more false absent proposals, no loss of present correct, beats identical lexical comparator, nonincreasing CPU per both-order correct. Actual model and lexical per-scope results, CPU, wall, token totals and process RSS retained. Rehydration costs measured separately; no cost/energy inference.
+
+As a fixed secondary diagnostic compare Dory-only and Inkling-only order-consistent non-NONE release with all-four identical non-NONE predictions (cross-model agreement), by scope. INVALID and disagreement hold, not correct explicit NONE. Count correct/wrong releases, held, absent held and CPU/correct release including both models' full inference. Agreement must preserve best single-model correct releases, lower wrong releases and not raise CPU per correct release to justify adoption. These are offline proposals, never actual tool authorization. The absent-arm target removal is synthetic; other APIs may be useful.
+
+Audit all 96 Dory raw source labels and choices, 72 scope pairs, and compare all paired rows to X303 manifest fields. Check a copied corrupted expected label is rejected by independent auditor. Cut off after 900s backend, no paid compute, no power. Use archived X303 outputs without additional Inkling inference. No generalization claim beyond matched sample.
+
+Run `python -m tools.x304_api_bank_matched --source /tmp/api-bank/level-1-api.json --workspace /path/to/models --output /tmp/x304`.

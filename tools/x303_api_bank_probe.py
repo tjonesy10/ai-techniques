@@ -16,10 +16,10 @@ def lexical(q,choices,desc):
     best=max(scores)
     return best[1] if best[0]>0 else None
 
-def score(source,out):
+def score(source,out,backend="inkling3"):
     manifest=json.loads((out/'manifest.json').read_text())
     cases,_=source_cases(source);by={x['key']:x for x in cases}
-    raw=(out/'inkling3.tsv').read_text().splitlines();assert raw[0].startswith('LOAD\t')
+    raw=(out/(backend+'.tsv')).read_text().splitlines();assert raw[0].startswith('LOAD\t')
     rr={l.split('\t')[0]:l.split('\t')[1:] for l in raw[1:]};assert len(rr)==len(manifest['rows'])==96
     rows=[];lex_cpu=0.
     for r in manifest['rows']:
