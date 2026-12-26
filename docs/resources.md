@@ -141,3 +141,7 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 ## PatchWorld trajectories
 
 - [Pinned v2 dataset](https://huggingface.co/datasets/HKBU-KnowComp/patchworld-trajectories/tree/a98456f1d6495246f2400933a827b56892183f02), declared MIT; ten environments, four task-disjoint author splits. Maze train download verified 64 trajectories/32 layouts, 1,011 transitions; locked test card 200 tasks/2,570 transitions. The full source code is not needed for a safe independent trajectory study. [X268 protocol](patchworld-partial-observation-protocol.md) freezes a partial wall-belief evaluation before reading test.
+
+## KV-cache research sources and tooling
+
+See [KV-cache research resources and validation plan](kv-cache-research-resources.md) for four maintainer-provided discovery and implementation resources, five primary-PDF reviews, pinned software revisions and a matched-quality experiment sequence.

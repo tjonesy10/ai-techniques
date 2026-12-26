@@ -38,3 +38,5 @@ These are titles/IDs returned by discovery, not reviewed findings or claims of s
 4. Only if this demonstrates utility, test integration with the project's exact memory, symbolic reasoning and durable action components. A neural candidate still cannot authorize an effect; reserve final acceptance for source-bound verification and current review.
 
 Falsification: looped architecture fails the efficiency hypothesis if better scores require more effective compute than the credible fixed-depth alternative, or if extra loops drive confidence without raising independently accepted quality. Keep negative results. No broad capability or 20 W claim from these tests.
+
+See [TALA and KV-cache research resources](kv-cache-research-resources.md) for the primary review of shared token latents across recurrent depth and the serving/evaluation alternatives; no local TALA model execution has been established.
