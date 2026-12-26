@@ -8,7 +8,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
-- [X204 planned](fp32-quantized-invariance-protocol.md): same publisher FP32 export, pinned LFS SHA256, compare 24 deterministic X202 anchors with fixed shape/padding/peer geometry in two independent repeats per precision. Next implement runner and audit, freeze code and execute. If environment resets, restore pinned source/model and X196/X197/X202 receipts; actual FP32 outcome unknown.
+- [X204 planned](fp32-quantized-invariance-protocol.md): same publisher FP32 export, pinned LFS SHA256, compare 24 deterministic X202 anchors with fixed shape/padding/peer geometry in two independent repeats per precision. FP32 artifact downloaded/hash verified, runner and audit implemented, synthetic anchor-planner test passes. Next execute four precision repeats in registered order then independent audit; commands in run README. If environment resets, restore pinned source/model and X196/X197/X202 receipts; actual FP32 outcome unknown.
 
 - [X203](../runs/X203-heldout-001/README.md): MuSiQue fresh 2,417, hybrid two-hop 697 vs strongest graph2 658 at 4KB (+1.61pp fails +3; bytes +0.353%, 3+hop162vs146), 3/4 gates. Descriptive 8KB 1,487 vs numeric1,361; graph1 vs title +5.01pp at4KB. 386,520 scores/43,506 outcomes audited, six corruptions/exact repeat. No target fit, oracle decomposition excluded. Next FP32 peer/padding control and independent predicted question decomposition.
 
