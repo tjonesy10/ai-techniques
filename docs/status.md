@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X306 matched Dory role binding](../runs/X306-heldout-001/README.md): anchor5, direct15, schema16, anchor-first fallback19/24 correct, zero wrong releases across all; fallback 5/5 gates, 16.8% less CPU and 30% less CPU/correct vs schema-only replay. 96 forwards/96 policy decisions audited. Matched narrow forced-choice diagnostic, next unchanged Inkling and disjoint realistic candidate replay. No power.
+
 - [X305 argument applicability](../runs/X305-heldout-001/README.md): 137 gold, 137 each drop/type/donor, 89 swaps; full literal94 gold/48 swaps, nearby field cue38 gold/1 swap. No policy meets adoption; 637 candidates/3,185 decisions audited; byte-identical repeat. Next matched model role assignment and source-grounded verification; no power.
 
 - [X304 matched external Dory](../runs/X304-heldout-001/README.md): 96 actual forwards, full/current/adaptive 5/3/4 of24 both-order vs lexical8/12/10, both gates 2/5. All-four Dory/Inkling agreement holds all cases, zero correct releases. 96 readouts, 72 scope pairs, 216 policy decisions audited; no power. Next disjoint typed argument applicability and provenance.

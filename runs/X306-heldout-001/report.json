@@ -1,0 +1,51 @@
+{
+  "deterministic_cpu_s": 0.0009475890000043563,
+  "gates": {
+    "fallback": {
+      "cpu_budget": true,
+      "eighteen_correct": true,
+      "no_added_wrong": true,
+      "no_wrong": true,
+      "preserve_anchor": true
+    },
+    "schema_vs_direct": {
+      "no_more_wrong": true,
+      "nonincrease_cpu_per_correct": false,
+      "three_more": false
+    }
+  },
+  "policies": {
+    "anchor": {
+      "correct": 5,
+      "cpu_per_correct": 0.00018951780000087126,
+      "cpu_s": 0.0009475890000043563,
+      "held": 19,
+      "tokens": 0,
+      "wrong": 0
+    },
+    "direct": {
+      "correct": 15,
+      "cpu_per_correct": 63.72350666666667,
+      "cpu_s": 955.8526,
+      "held": 9,
+      "tokens": 12396,
+      "wrong": 0
+    },
+    "fallback": {
+      "correct": 19,
+      "cpu_per_correct": 44.86107092573684,
+      "cpu_s": 852.360347589,
+      "held": 5,
+      "tokens": 11632,
+      "wrong": 0
+    },
+    "schema": {
+      "correct": 16,
+      "cpu_per_correct": 64.04803125,
+      "cpu_s": 1024.7685,
+      "held": 8,
+      "tokens": 14002,
+      "wrong": 0
+    }
+  }
+}
