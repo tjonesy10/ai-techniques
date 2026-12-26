@@ -1,0 +1,20 @@
+{
+  "upstream": "https://huggingface.co/datasets/ScaleAI/cooperation-bench",
+  "revision": "63b7a0ae359942b23df7a481ddcaa8a9f2db3133",
+  "license": "CC BY 4.0 data; Apache-2.0 code",
+  "holdout_tasks": [
+    "rz-w31",
+    "rz-w33",
+    "rz-w38",
+    "rz-w40",
+    "rz-w43",
+    "rz-w88",
+    "rz-x10",
+    "rz-y18"
+  ],
+  "selection": [
+    "fable-5-2",
+    "gpt-6.2-astra"
+  ],
+  "source_x233_commit": "dff30d7d0ab4fe53e7aeab2e3e05992f80d9f6ad"
+}
