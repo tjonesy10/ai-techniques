@@ -20,7 +20,7 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `experiments` | 101 |
 | `discoveries` | 21 |
 | `runs` | 93 |
-| `preregistrations` | 99 |
+| `preregistrations` | 100 |
 | `replications` | 5 |
 | `frontier_points` | 60 |
 
@@ -160,4 +160,4 @@ A negative result is retained; it is not a missing experiment.
 | X98 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Matched width32 vanilla tanh RNN, exact overwrite, exact last-16 replay. | Gated recurrent memory under rare-write retention stress | Gate failed. Rare-write length256 exact full state: exact overwrite 384/384 (100%), last16 replay 27/384 (7.03%), vanilla 68/384 (17.71%), gated 32/384 (8.33%). Dormant-only exact: exact384, window27, vanilla83 (21.61%)… | 9.538s candidate incl training; 0.624s audit; 9.150s repeat; cumulative peak child 30928 KiB. No watts. | [run](../runs/X98-dev-001/README.md) · [protocol](rare-write-retention-proving-ground.md) |
 | X99 | B | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | BM25, equally weighted TF-IDF word and character cosine; MiniLM as lightweight dense comparator. | Text embedding retrieval quality and cost against sparse baselines | MiniLM + BM25 RRF passed the registered task-specific gate: nDCG@10 .86507 vs BM25 .81375 (+.05132), recall .92083 vs .88958, 74 vs 72 hit queries, build 18.796s, median 2.98ms. ModernBERT + BM25 has highest nDCG .87815… | 175.365s candidate; 1.108s audit; 164.632s repeat; 1404028 KiB peak observed child. No watts. | [run](../runs/X99-heldout-001/README.md) · [protocol](local-embedding-retrieval-proving-ground.md) |
 | X100 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Frozen random dictionary/encoder, PCA, sparse pursuit, known factor oracle. | Sparse autoencoder known-factor recovery with rare factors and frozen random controls | planned | — | planned; no run |
-| X101 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Latest text/history retrieval, direct transition lookup, finite empirical model and oracle known dynamics. | Learn executable text-first world models from partially observed workflow traces | planned | — | planned; no run |
+| X101 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Latest-only, exact table, nearest history, non-versioned symbolic, oracle | Learn executable text-first world models from partially observed workflow traces | planned | — | planned; no run |
