@@ -1,0 +1,86 @@
+{
+  "function_name_overlap": 0,
+  "live_simple": {
+    "gates": {
+      "cpu_budget": true,
+      "fifty_percent": false,
+      "no_top1_loss": true,
+      "ten_pp_gain": false
+    },
+    "reference_excluded": 0,
+    "setup_cpu_s": 0.006915294000000016,
+    "source_counts": {
+      "eligible": 66,
+      "schema_or_length": 181,
+      "structure": 11,
+      "total": 258
+    },
+    "summaries": {
+      "field": {
+        "all_fields_top8": 22,
+        "cpu_per_top8": 0.0038899515500000147,
+        "empty_candidates": 2,
+        "evaluated": 66,
+        "fields": 113,
+        "fields_covered": 60,
+        "proposal_cpu_s": 0.0777990310000003,
+        "scoring_cpu_s": 0.002897711000000004,
+        "top1": 13,
+        "top8": 20
+      },
+      "global": {
+        "all_fields_top8": 20,
+        "cpu_per_top8": 0.0028128471500000114,
+        "empty_candidates": 2,
+        "evaluated": 66,
+        "fields": 113,
+        "fields_covered": 56,
+        "proposal_cpu_s": 0.056256943000000226,
+        "scoring_cpu_s": 0.003223671999999997,
+        "top1": 9,
+        "top8": 20
+      }
+    }
+  },
+  "simple": {
+    "gates": {
+      "cpu_budget": true,
+      "fifty_percent": false,
+      "no_top1_loss": true,
+      "ten_pp_gain": false
+    },
+    "reference_excluded": 0,
+    "setup_cpu_s": 0.011960235,
+    "source_counts": {
+      "eligible": 100,
+      "schema_or_length": 300,
+      "total": 400
+    },
+    "summaries": {
+      "field": {
+        "all_fields_top8": 26,
+        "cpu_per_top8": 0.004908588941176459,
+        "empty_candidates": 20,
+        "evaluated": 100,
+        "fields": 256,
+        "fields_covered": 154,
+        "proposal_cpu_s": 0.0834460119999998,
+        "scoring_cpu_s": 0.0043623980000000034,
+        "top1": 11,
+        "top8": 17
+      },
+      "global": {
+        "all_fields_top8": 24,
+        "cpu_per_top8": 0.006286050090909101,
+        "empty_candidates": 20,
+        "evaluated": 100,
+        "fields": 256,
+        "fields_covered": 147,
+        "proposal_cpu_s": 0.06914655100000011,
+        "scoring_cpu_s": 0.004772169999999999,
+        "top1": 5,
+        "top8": 11
+      }
+    }
+  }
+}
