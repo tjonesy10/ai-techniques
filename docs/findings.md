@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 80 |
 | `architectures` | 65 |
 | `relationships` | 32 |
-| `experiments` | 125 |
+| `experiments` | 126 |
 | `discoveries` | 25 |
 | `runs` | 119 |
-| `preregistrations` | 125 |
+| `preregistrations` | 126 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 125 (7 planned, 60 development completed, 39 held-out completed). Runs: 119 (118 completed, 1 aborted).
+Experiments: 126 (8 planned, 60 development completed, 39 held-out completed). Runs: 119 (118 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -185,3 +185,4 @@ A negative result is retained; it is not a missing experiment.
 | X123 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Stale first cache, full recompute, projected row-version invalidation, field/predicate-aware cache; full snapshots and latest-only versus d… | Versioned real-text registry and predicate-aware memory invalidation | 23,870 exact current and historical answers; predicate-aware cache reduced evaluations 83.71% versus full recompute and projected delta archive 83.18% raw / 82.68% compressed; first-cache 2,952 stale answers, latest-onl… | Candidate 0.186s / 28892 KiB; audit 1.368s / 75052 KiB; repeat 0.130s; parsing, delta/replay, query timings and comparators separated. | [run](../runs/X123-heldout-001/README.md) · [protocol](versioned-text-registry-protocol.md) |
 | X124 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Full reevaluation, stale first, winner-only removal invalidation, complete potential dependency keys with additions and deletions | Real rule churn and dependencies on previously absent rules | Dependency-complete cache 192,810/192,810 exact answers incl proof, 78.52% fewer reevaluations. Winner-removal-only 16,116 stale proof-bearing answers; actual 2,077 additions and 1,080 removals. | Candidate 2.912s / 121896 KiB; audit 2.255s / 326076 KiB; repeat 2.288s; index and parse separately measured. | [run](../runs/X124-heldout-001/README.md) · [protocol](versioned-rule-dependencies-protocol.md) |
 | X125 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Constant/claim-only, simple lexical relative ranking, individual logistic support score, pair-aware antisymmetric logistic comparison | Contrastive natural-language evidence revision and cheap verification | All gates fail: pair-aware 567/1000, individual-relative 530/1000, lexical 439/1000; pair 272 ties. Validation-chosen confidence gate 376/423 (88.9%), 47 wrong accepts; no individual gate qualifies. | Candidate 2.179s / 299052 KiB; audit 0.943s / 165172 KiB; repeat 1.995s; CPU feature/model timings separated. | [run](../runs/X125-heldout-001/README.md) · [protocol](contrastive-source-revision-protocol.md) |
+| X126 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Frozen X125 lexical/individual/pair scorers; pinned same-revision FP32 and QUINT8 AVX2 NLI; paired ranking and complementary independent cl… | Compact semantic cross-encoder for changing source evidence | planned | — | planned; no run |
