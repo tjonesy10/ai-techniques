@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 300 |
+| `experiments` | 301 |
 | `discoveries` | 34 |
-| `runs` | 294 |
-| `preregistrations` | 300 |
+| `runs` | 295 |
+| `preregistrations` | 301 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 300 (7 planned, 60 development completed, 47 held-out completed). Runs: 294 (286 completed, 8 aborted).
+Experiments: 301 (7 planned, 60 development completed, 47 held-out completed). Runs: 295 (287 completed, 8 aborted).
 
 ## Negative and cautionary results
 
@@ -360,3 +360,4 @@ A negative result is retained; it is not a missing experiment.
 | X298 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q13 C… | Ordinary exact XOR and chain evaluator; independent dense tensor reconstruction. | Independent LoopedWSP parity and chain specialist CPU check | completed | not recorded | [run](../runs/X298-heldout-001/README.md) · [protocol](looped-wsp-reference-protocol.md) |
 | X299 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q13 C… | Ordinary adjacency-list BFS; independent Bellman-Ford and dense tensor reconstruction. | Independent LoopedWSP graph specialist CPU check | completed | not recorded | [run](../runs/X299-heldout-001/README.md) · [protocol](looped-wsp-graph-protocol.md) |
 | X300 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Ordinary chain resolution, BFS and XOR; separate topological and Bellman-Ford audit. | Typed composition of three released WSP specialists | completed | not recorded | [run](../runs/X300-heldout-001/README.md) · [protocol](wsp-composition-protocol.md) |
+| X301 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Full-history same-model proposal and lexical rule on matched current task. | Actual Dory current-task text routing to WSP specialists | completed | not recorded | [run](../runs/X301-dev-001/README.md) · [protocol](wsp-text-routing-protocol.md) |

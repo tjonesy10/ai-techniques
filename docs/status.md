@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X301 actual Dory text routing](../runs/X301-dev-001/README.md): restored pinned CPU; current-only 10/16 vs full 8/16 both-order, lexical 14/16; wrong agreement 1→2, false dispatch 6/8 each, 2/6 gates. 64 actual forwards, 93s wall, all 64 audited and corrupted control rejected. Next external route requests with applicability gate and Inkling comparison. No power.
+
 - [X300 three-specialist composition](../runs/X300-heldout-001/README.md): 48/48 exact full traces; 42/144 injected faults hidden by final-only scoring, 0/144 accepted by stage checks. Exact pipeline ~196× faster; independent audit and byte-identical repeat. Next actual model text-to-typed routing or planning, not further exact neural implementations. No power.
 
 - [X299 actual graph specialist](../runs/X299-heldout-001/README.md): 80/80 nominal/extended exact, all 34 unreachable and 40 input order pairs correct; dense agreement exact. Ordinary BFS ~294× faster; 6,966 weights/642 nonzero. Independent replay and byte-identical repeat. X298 parity/chains 112/112, ~531× slower than exact code. Next typed routing/composition and actual backend experiments. No power.

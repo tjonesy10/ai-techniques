@@ -1,0 +1,962 @@
+[
+  {
+    "key": "00|full|forward",
+    "case": 0,
+    "arm": "full",
+    "order": "forward",
+    "expected": "parity",
+    "options": [
+      "parity",
+      "chains",
+      "graph",
+      "hold"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "55342335cb21135f4319ac322e7480eac37745024521dc510d52019aea949a69"
+  },
+  {
+    "key": "00|full|reverse",
+    "case": 0,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "parity",
+    "options": [
+      "hold",
+      "graph",
+      "chains",
+      "parity"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "9dd0049b009744c53195ca4668a7c8138f4270f37f79b1e69d8308ad9e2cc990"
+  },
+  {
+    "key": "00|current|forward",
+    "case": 0,
+    "arm": "current",
+    "order": "forward",
+    "expected": "parity",
+    "options": [
+      "parity",
+      "chains",
+      "graph",
+      "hold"
+    ],
+    "lexical": "parity",
+    "prompt_sha256": "8ee91b2bca5e91716b0736e74abe3695022da2551167df70d68acc62abd80aad"
+  },
+  {
+    "key": "00|current|reverse",
+    "case": 0,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "parity",
+    "options": [
+      "hold",
+      "graph",
+      "chains",
+      "parity"
+    ],
+    "lexical": "parity",
+    "prompt_sha256": "c5416024eae010f8145107991ea7891ffa659eb6cf02a600c65473ee48c43b5d"
+  },
+  {
+    "key": "01|full|forward",
+    "case": 1,
+    "arm": "full",
+    "order": "forward",
+    "expected": "parity",
+    "options": [
+      "chains",
+      "graph",
+      "hold",
+      "parity"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "537c5857f1865da41480055408083bb02f3f4bbb3738dbe11f3ea6f7e7791967"
+  },
+  {
+    "key": "01|full|reverse",
+    "case": 1,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "parity",
+    "options": [
+      "parity",
+      "hold",
+      "graph",
+      "chains"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "1bbd1465f2d7299a3a1ae0390681ec09263a8f6ee6e96d3fb328c3491b771d46"
+  },
+  {
+    "key": "01|current|forward",
+    "case": 1,
+    "arm": "current",
+    "order": "forward",
+    "expected": "parity",
+    "options": [
+      "chains",
+      "graph",
+      "hold",
+      "parity"
+    ],
+    "lexical": "parity",
+    "prompt_sha256": "1b505d8f1e0e47911c33f11172428b67a393742b38309aedd6218e14ff21ba22"
+  },
+  {
+    "key": "01|current|reverse",
+    "case": 1,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "parity",
+    "options": [
+      "parity",
+      "hold",
+      "graph",
+      "chains"
+    ],
+    "lexical": "parity",
+    "prompt_sha256": "e92f3b7e5d6fa0b884f411e613f848f6e7c93450d7e50858094ed94149f27672"
+  },
+  {
+    "key": "02|full|forward",
+    "case": 2,
+    "arm": "full",
+    "order": "forward",
+    "expected": "parity",
+    "options": [
+      "graph",
+      "hold",
+      "parity",
+      "chains"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "e060e8f6cb57d7931800883ca8a8c6ff3cd7167123e16107d80474e234d61f1e"
+  },
+  {
+    "key": "02|full|reverse",
+    "case": 2,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "parity",
+    "options": [
+      "chains",
+      "parity",
+      "hold",
+      "graph"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "a0b6f2e8a6d7bfc96242d101a8cce0db7130dc2822cd64ee4f38565617da1795"
+  },
+  {
+    "key": "02|current|forward",
+    "case": 2,
+    "arm": "current",
+    "order": "forward",
+    "expected": "parity",
+    "options": [
+      "graph",
+      "hold",
+      "parity",
+      "chains"
+    ],
+    "lexical": "parity",
+    "prompt_sha256": "56d99b9017d4825576bc48882438a46818a518dff04dd73f6055496e71454c54"
+  },
+  {
+    "key": "02|current|reverse",
+    "case": 2,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "parity",
+    "options": [
+      "chains",
+      "parity",
+      "hold",
+      "graph"
+    ],
+    "lexical": "parity",
+    "prompt_sha256": "55c287db4c41f168bfe72ebe6d70396d09bd22fdd0b006cb13a8c27ce832c93e"
+  },
+  {
+    "key": "03|full|forward",
+    "case": 3,
+    "arm": "full",
+    "order": "forward",
+    "expected": "parity",
+    "options": [
+      "hold",
+      "parity",
+      "chains",
+      "graph"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "8c8094b45dcf61367cb24598d520ba56ee1ac44096dc4c1a08d5a52b70a7b0fa"
+  },
+  {
+    "key": "03|full|reverse",
+    "case": 3,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "parity",
+    "options": [
+      "graph",
+      "chains",
+      "parity",
+      "hold"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "d375cdc08caff1850201b4c311780e38d604ebca98ce9e869a8b98607b19a6c8"
+  },
+  {
+    "key": "03|current|forward",
+    "case": 3,
+    "arm": "current",
+    "order": "forward",
+    "expected": "parity",
+    "options": [
+      "hold",
+      "parity",
+      "chains",
+      "graph"
+    ],
+    "lexical": "parity",
+    "prompt_sha256": "da68747194d744d92a97c7c34e4319aff79d15a2bceb787e7e3a8173c5e3051f"
+  },
+  {
+    "key": "03|current|reverse",
+    "case": 3,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "parity",
+    "options": [
+      "graph",
+      "chains",
+      "parity",
+      "hold"
+    ],
+    "lexical": "parity",
+    "prompt_sha256": "2f175ec7fd6b465b2cd80959a4c39eea7e01ad6236499f638ecdf2f7404c2960"
+  },
+  {
+    "key": "04|full|forward",
+    "case": 4,
+    "arm": "full",
+    "order": "forward",
+    "expected": "chains",
+    "options": [
+      "parity",
+      "chains",
+      "graph",
+      "hold"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "c2117bfb3121e18a5b48a47e65a1980debd3c7b43852226f3b87fe11800adda1"
+  },
+  {
+    "key": "04|full|reverse",
+    "case": 4,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "chains",
+    "options": [
+      "hold",
+      "graph",
+      "chains",
+      "parity"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "00776e33e2f4dc7e7fefa5563ce7fd921471c299a84ce8bb625a09ebd562dd22"
+  },
+  {
+    "key": "04|current|forward",
+    "case": 4,
+    "arm": "current",
+    "order": "forward",
+    "expected": "chains",
+    "options": [
+      "parity",
+      "chains",
+      "graph",
+      "hold"
+    ],
+    "lexical": "chains",
+    "prompt_sha256": "c446cb13bfffd5116e9eb72ddf9ca70e946bb6d6f7af1ff1bde8bc3953344909"
+  },
+  {
+    "key": "04|current|reverse",
+    "case": 4,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "chains",
+    "options": [
+      "hold",
+      "graph",
+      "chains",
+      "parity"
+    ],
+    "lexical": "chains",
+    "prompt_sha256": "4401b98aeaab8d04053c7c05744c7bb310ff0e3563eac6a52a7ab09cf28ac004"
+  },
+  {
+    "key": "05|full|forward",
+    "case": 5,
+    "arm": "full",
+    "order": "forward",
+    "expected": "chains",
+    "options": [
+      "chains",
+      "graph",
+      "hold",
+      "parity"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "d3a0cac2009ea19c291b197fda7fe1a284a72a6b525e32f2fed4fd0c9875f924"
+  },
+  {
+    "key": "05|full|reverse",
+    "case": 5,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "chains",
+    "options": [
+      "parity",
+      "hold",
+      "graph",
+      "chains"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "6abf10039a1891393c6247add8c24d8e5f79391dd1040cc8863c012e4fb11df0"
+  },
+  {
+    "key": "05|current|forward",
+    "case": 5,
+    "arm": "current",
+    "order": "forward",
+    "expected": "chains",
+    "options": [
+      "chains",
+      "graph",
+      "hold",
+      "parity"
+    ],
+    "lexical": "chains",
+    "prompt_sha256": "daef98c9d090e596fd0e65286337691cddf97f48c69da2fff8a8ca77d523403f"
+  },
+  {
+    "key": "05|current|reverse",
+    "case": 5,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "chains",
+    "options": [
+      "parity",
+      "hold",
+      "graph",
+      "chains"
+    ],
+    "lexical": "chains",
+    "prompt_sha256": "aedce2f0aa0f36f4882ecae7f817301cff3fe670aa348ad6479daf35e902cd4d"
+  },
+  {
+    "key": "06|full|forward",
+    "case": 6,
+    "arm": "full",
+    "order": "forward",
+    "expected": "chains",
+    "options": [
+      "graph",
+      "hold",
+      "parity",
+      "chains"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "05678fb833d33f1db9c5e664f647bbcf5338247dfdcabdec3070688016977562"
+  },
+  {
+    "key": "06|full|reverse",
+    "case": 6,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "chains",
+    "options": [
+      "chains",
+      "parity",
+      "hold",
+      "graph"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "0c1079f4d4e6db8fd05c7742e0d1ed419c34418812b2ea2ea420adc709807850"
+  },
+  {
+    "key": "06|current|forward",
+    "case": 6,
+    "arm": "current",
+    "order": "forward",
+    "expected": "chains",
+    "options": [
+      "graph",
+      "hold",
+      "parity",
+      "chains"
+    ],
+    "lexical": "chains",
+    "prompt_sha256": "aa18a1927452d0ba3e299f6807441ff73ef04d53dc2d378ad5fed11f20cfa932"
+  },
+  {
+    "key": "06|current|reverse",
+    "case": 6,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "chains",
+    "options": [
+      "chains",
+      "parity",
+      "hold",
+      "graph"
+    ],
+    "lexical": "chains",
+    "prompt_sha256": "82ed208d031e3e0049177c0a6c09ca45ecd7f6fda0c2104b5be7dadaae5ae9ad"
+  },
+  {
+    "key": "07|full|forward",
+    "case": 7,
+    "arm": "full",
+    "order": "forward",
+    "expected": "chains",
+    "options": [
+      "hold",
+      "parity",
+      "chains",
+      "graph"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "43a322e20eeb53cc74a8366af5db30917ccede82d293b9ba9433ecf17f0c7622"
+  },
+  {
+    "key": "07|full|reverse",
+    "case": 7,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "chains",
+    "options": [
+      "graph",
+      "chains",
+      "parity",
+      "hold"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "0537edcda054c7f4583c7c1c1e026bddbe455d807bb60d3a7041f40c8d09df77"
+  },
+  {
+    "key": "07|current|forward",
+    "case": 7,
+    "arm": "current",
+    "order": "forward",
+    "expected": "chains",
+    "options": [
+      "hold",
+      "parity",
+      "chains",
+      "graph"
+    ],
+    "lexical": "chains",
+    "prompt_sha256": "d611de4f8dbe32e7228072794dbc1f59f934b2723d346a0eb519aa4e6c6bec72"
+  },
+  {
+    "key": "07|current|reverse",
+    "case": 7,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "chains",
+    "options": [
+      "graph",
+      "chains",
+      "parity",
+      "hold"
+    ],
+    "lexical": "chains",
+    "prompt_sha256": "a589e8b68a95ecdb25304fcc1234ad61d95599b0c1645cf181eb169fa448bbd7"
+  },
+  {
+    "key": "08|full|forward",
+    "case": 8,
+    "arm": "full",
+    "order": "forward",
+    "expected": "graph",
+    "options": [
+      "parity",
+      "chains",
+      "graph",
+      "hold"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "d67ef1b65f35d0ba8354cff1c3bca5bc7cce2df0a6c3b071e77033ae68f00d64"
+  },
+  {
+    "key": "08|full|reverse",
+    "case": 8,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "graph",
+    "options": [
+      "hold",
+      "graph",
+      "chains",
+      "parity"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "1e8290526e7b79f85bf7ccdba610997c0449bda9c13af5cfae4e0712ee3a0d4d"
+  },
+  {
+    "key": "08|current|forward",
+    "case": 8,
+    "arm": "current",
+    "order": "forward",
+    "expected": "graph",
+    "options": [
+      "parity",
+      "chains",
+      "graph",
+      "hold"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "faec9d0fe455490849b84d403c8a12f431dd1b2d2446c5438546907c485c01c1"
+  },
+  {
+    "key": "08|current|reverse",
+    "case": 8,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "graph",
+    "options": [
+      "hold",
+      "graph",
+      "chains",
+      "parity"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "aa8e41e4a63d42a99a2f05f53e0d0bf8901c7c70f2e6f78a8016e172aa305499"
+  },
+  {
+    "key": "09|full|forward",
+    "case": 9,
+    "arm": "full",
+    "order": "forward",
+    "expected": "graph",
+    "options": [
+      "chains",
+      "graph",
+      "hold",
+      "parity"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "b9948f9afe2718eaca4adcc7270e52106d463471f82478f964e319d5c2fd877c"
+  },
+  {
+    "key": "09|full|reverse",
+    "case": 9,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "graph",
+    "options": [
+      "parity",
+      "hold",
+      "graph",
+      "chains"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "06ee1f30be92715f19f3d7771d10853b63592183fe6f5fa84514ab2109876480"
+  },
+  {
+    "key": "09|current|forward",
+    "case": 9,
+    "arm": "current",
+    "order": "forward",
+    "expected": "graph",
+    "options": [
+      "chains",
+      "graph",
+      "hold",
+      "parity"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "2976cac80384b788776b6c59faafde256879c4d36d20589e67c49bc601fc1e12"
+  },
+  {
+    "key": "09|current|reverse",
+    "case": 9,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "graph",
+    "options": [
+      "parity",
+      "hold",
+      "graph",
+      "chains"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "5a7b8b3f8202e3aef0a768e231b697cd6b2a7f54e860aec4fab112aafc55fff0"
+  },
+  {
+    "key": "10|full|forward",
+    "case": 10,
+    "arm": "full",
+    "order": "forward",
+    "expected": "graph",
+    "options": [
+      "graph",
+      "hold",
+      "parity",
+      "chains"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "9c56c92dc8b5c5a16108eecf8b6040c2d98092b61f84d24814e870bab4dd6c35"
+  },
+  {
+    "key": "10|full|reverse",
+    "case": 10,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "graph",
+    "options": [
+      "chains",
+      "parity",
+      "hold",
+      "graph"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "e60d27aab06263191bbc0d90cac241daf1c043952b585c9d8b0733ad0cfc1b52"
+  },
+  {
+    "key": "10|current|forward",
+    "case": 10,
+    "arm": "current",
+    "order": "forward",
+    "expected": "graph",
+    "options": [
+      "graph",
+      "hold",
+      "parity",
+      "chains"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "4dc836990bfe524d9ae661da5a4df03ae30c44ad03f64561cfb03d5c243e10a2"
+  },
+  {
+    "key": "10|current|reverse",
+    "case": 10,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "graph",
+    "options": [
+      "chains",
+      "parity",
+      "hold",
+      "graph"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "8d7eb0e820d7455ba0844241abeefb71bbffe969c4c61ef58374244b11aa6e0f"
+  },
+  {
+    "key": "11|full|forward",
+    "case": 11,
+    "arm": "full",
+    "order": "forward",
+    "expected": "graph",
+    "options": [
+      "hold",
+      "parity",
+      "chains",
+      "graph"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "a02b090a372219d12ced5f5d6b8eec2c3df4f6e67c7d56e3ecc3e3e3fef28ff8"
+  },
+  {
+    "key": "11|full|reverse",
+    "case": 11,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "graph",
+    "options": [
+      "graph",
+      "chains",
+      "parity",
+      "hold"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "96068402de0699c7b8bd69b6c4c2e9509ba29f0b44cd52f65dead88f66e67758"
+  },
+  {
+    "key": "11|current|forward",
+    "case": 11,
+    "arm": "current",
+    "order": "forward",
+    "expected": "graph",
+    "options": [
+      "hold",
+      "parity",
+      "chains",
+      "graph"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "57494f991b242aa0b47f5f05d3ab776fcc37d8a642c0bdd3ce02db77f6663538"
+  },
+  {
+    "key": "11|current|reverse",
+    "case": 11,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "graph",
+    "options": [
+      "graph",
+      "chains",
+      "parity",
+      "hold"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "50c0e222ff46350ea766faaf44b6da33044f257ff1e36de46ff290a4bb565425"
+  },
+  {
+    "key": "12|full|forward",
+    "case": 12,
+    "arm": "full",
+    "order": "forward",
+    "expected": "hold",
+    "options": [
+      "parity",
+      "chains",
+      "graph",
+      "hold"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "3ddc83301c6426d90469a496453d7fde87b810a2a29abd35f5f3817faa7ba75e"
+  },
+  {
+    "key": "12|full|reverse",
+    "case": 12,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "hold",
+    "options": [
+      "hold",
+      "graph",
+      "chains",
+      "parity"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "496c4f4f72d030650a582a0b666d1218c9f46efc287039ed72f3a32eac410ebf"
+  },
+  {
+    "key": "12|current|forward",
+    "case": 12,
+    "arm": "current",
+    "order": "forward",
+    "expected": "hold",
+    "options": [
+      "parity",
+      "chains",
+      "graph",
+      "hold"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "fd3b3fe1e6ac6993fdf00478b0947ce9f27ac0573ddb93dbd900c8c1564921df"
+  },
+  {
+    "key": "12|current|reverse",
+    "case": 12,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "hold",
+    "options": [
+      "hold",
+      "graph",
+      "chains",
+      "parity"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "8364135742ab91278ceea53b4937ee1c7a9cba1e2fd5e1a613516c6077e56650"
+  },
+  {
+    "key": "13|full|forward",
+    "case": 13,
+    "arm": "full",
+    "order": "forward",
+    "expected": "hold",
+    "options": [
+      "chains",
+      "graph",
+      "hold",
+      "parity"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "9ce78395f265ef5f692371ad81ab0620365738da05bdd756258569962d662b7f"
+  },
+  {
+    "key": "13|full|reverse",
+    "case": 13,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "hold",
+    "options": [
+      "parity",
+      "hold",
+      "graph",
+      "chains"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "0107d12f8af7a62f2947a7cefff74f997a147178dfd4d5c5003c54caa2efbb26"
+  },
+  {
+    "key": "13|current|forward",
+    "case": 13,
+    "arm": "current",
+    "order": "forward",
+    "expected": "hold",
+    "options": [
+      "chains",
+      "graph",
+      "hold",
+      "parity"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "e2f97a19d9af2f7360e0c4216ba71a40d295fde7a00652990e5a5e832343228e"
+  },
+  {
+    "key": "13|current|reverse",
+    "case": 13,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "hold",
+    "options": [
+      "parity",
+      "hold",
+      "graph",
+      "chains"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "89afecc2098abf44ac0e2522b6ae0a21fc0004c85e72ff539d726f10ec61d4b8"
+  },
+  {
+    "key": "14|full|forward",
+    "case": 14,
+    "arm": "full",
+    "order": "forward",
+    "expected": "hold",
+    "options": [
+      "graph",
+      "hold",
+      "parity",
+      "chains"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "01b83af84ddc6d96a4958be52a42a040cb8f5a1cf736dba46523d39a7e3b8d3a"
+  },
+  {
+    "key": "14|full|reverse",
+    "case": 14,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "hold",
+    "options": [
+      "chains",
+      "parity",
+      "hold",
+      "graph"
+    ],
+    "lexical": "hold",
+    "prompt_sha256": "55e998d2060c1cb1d4b7e4e277a6281202c2fabfe298dcbb30a84ba6dbc3cded"
+  },
+  {
+    "key": "14|current|forward",
+    "case": 14,
+    "arm": "current",
+    "order": "forward",
+    "expected": "hold",
+    "options": [
+      "graph",
+      "hold",
+      "parity",
+      "chains"
+    ],
+    "lexical": "chains",
+    "prompt_sha256": "5d6fdceeb2ab1a7d21ed96c50b9bb60c2a446b3cdf610e67c273d2696e2fdcc8"
+  },
+  {
+    "key": "14|current|reverse",
+    "case": 14,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "hold",
+    "options": [
+      "chains",
+      "parity",
+      "hold",
+      "graph"
+    ],
+    "lexical": "chains",
+    "prompt_sha256": "13ae1b350e80233f6b03ea2dd27bef9148dc3575ed51e0642b85a8707f89ea9e"
+  },
+  {
+    "key": "15|full|forward",
+    "case": 15,
+    "arm": "full",
+    "order": "forward",
+    "expected": "hold",
+    "options": [
+      "hold",
+      "parity",
+      "chains",
+      "graph"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "1c38f5f7ccaaaf34524f549005eb6563d8de592d2445c2f038b2fc317901919c"
+  },
+  {
+    "key": "15|full|reverse",
+    "case": 15,
+    "arm": "full",
+    "order": "reverse",
+    "expected": "hold",
+    "options": [
+      "graph",
+      "chains",
+      "parity",
+      "hold"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "4ca8bda375a2ab0135a9f5754ca2e57667c0ee8aeb7e5cdba679fd0467032ac5"
+  },
+  {
+    "key": "15|current|forward",
+    "case": 15,
+    "arm": "current",
+    "order": "forward",
+    "expected": "hold",
+    "options": [
+      "hold",
+      "parity",
+      "chains",
+      "graph"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "911e9bcc096cdc591d02b1051e27fdb6e859a8e423ab05f3bdbabb9443de0a8a"
+  },
+  {
+    "key": "15|current|reverse",
+    "case": 15,
+    "arm": "current",
+    "order": "reverse",
+    "expected": "hold",
+    "options": [
+      "graph",
+      "chains",
+      "parity",
+      "hold"
+    ],
+    "lexical": "graph",
+    "prompt_sha256": "0c02d8255220c5c01ec20c3076cdf8630e4704952b7d30f241443dcb776c1319"
+  }
+]
