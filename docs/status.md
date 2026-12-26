@@ -8,7 +8,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
-- Next bounded experiment: [X121](namespace-authority-proving-ground.md), artifact-scoped identity resolution and source recovery on offline public XML model definitions; no live industrial systems.
+- Latest completed work: [X121](../runs/X121-heldout-001/README.md) Literal IDs 15 correct / 627 wrong, 10 missed DI targets. Verified artifact scope 25 correct / 0 wrong; all five recovery gates passed. Three simulated requests across three missing/corrupt artifacts, no releases. Offline public source only.
 
 - Latest completed work: [X120](../runs/X120-heldout-001/README.md) Unseen top-5 lexical/combined/dense 375/384/375 of400. Combined high-score simulated review 90/100 vs random 77/100, zero wrong links; no auto-link gate qualifies. Gates {'recall_5': True, 'auto_gate': False, 'review_gain': True}. Simulated review rather than real human evidence.
 

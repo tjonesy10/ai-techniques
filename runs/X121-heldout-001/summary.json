@@ -1,0 +1,1153 @@
+{
+  "audit": {
+    "cases": 1831,
+    "decisions": 36620,
+    "metrics": {
+      "clean|literal|all": {
+        "n": 1831,
+        "true_links": 25,
+        "wrong_links": 627,
+        "proper_no_match": 1179,
+        "false_no_match": 10,
+        "correct_links": 15
+      },
+      "clean|literal|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "wrong_links": 169
+      },
+      "clean|literal|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "wrong_links": 128,
+        "proper_no_match": 312,
+        "false_no_match": 10
+      },
+      "clean|literal|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "proper_no_match": 1171,
+        "wrong_links": 458,
+        "false_no_match": 10,
+        "correct_links": 15
+      },
+      "clean|literal|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "proper_no_match": 8
+      },
+      "clean|literal|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "wrong_links": 499,
+        "proper_no_match": 261
+      },
+      "clean|literal|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "correct_links": 15,
+        "proper_no_match": 606
+      },
+      "clean|scope-hold|all": {
+        "n": 1831,
+        "true_links": 25,
+        "holds": 1831
+      },
+      "clean|scope-hold|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "holds": 169
+      },
+      "clean|scope-hold|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "holds": 450
+      },
+      "clean|scope-hold|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "holds": 1654
+      },
+      "clean|scope-hold|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "holds": 8
+      },
+      "clean|scope-hold|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "holds": 760
+      },
+      "clean|scope-hold|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "holds": 621
+      },
+      "clean|map-only|all": {
+        "n": 1831,
+        "true_links": 25,
+        "proper_no_match": 1806,
+        "correct_links": 25
+      },
+      "clean|map-only|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "proper_no_match": 169
+      },
+      "clean|map-only|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "proper_no_match": 440,
+        "correct_links": 10
+      },
+      "clean|map-only|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "proper_no_match": 1629,
+        "correct_links": 25
+      },
+      "clean|map-only|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "proper_no_match": 8
+      },
+      "clean|map-only|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "proper_no_match": 760
+      },
+      "clean|map-only|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "correct_links": 15,
+        "proper_no_match": 606
+      },
+      "clean|recover|all": {
+        "n": 1831,
+        "true_links": 25,
+        "proper_no_match": 1806,
+        "correct_links": 25
+      },
+      "clean|recover|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "proper_no_match": 169
+      },
+      "clean|recover|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "proper_no_match": 440,
+        "correct_links": 10
+      },
+      "clean|recover|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "proper_no_match": 1629,
+        "correct_links": 25
+      },
+      "clean|recover|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "proper_no_match": 8
+      },
+      "clean|recover|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "proper_no_match": 760
+      },
+      "clean|recover|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "correct_links": 15,
+        "proper_no_match": 606
+      },
+      "missing-recoverable|literal|all": {
+        "n": 1831,
+        "true_links": 25,
+        "wrong_links": 627,
+        "proper_no_match": 1179,
+        "false_no_match": 10,
+        "correct_links": 15
+      },
+      "missing-recoverable|literal|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "wrong_links": 169
+      },
+      "missing-recoverable|literal|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "wrong_links": 128,
+        "proper_no_match": 312,
+        "false_no_match": 10
+      },
+      "missing-recoverable|literal|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "proper_no_match": 1171,
+        "wrong_links": 458,
+        "false_no_match": 10,
+        "correct_links": 15
+      },
+      "missing-recoverable|literal|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "proper_no_match": 8
+      },
+      "missing-recoverable|literal|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "wrong_links": 499,
+        "proper_no_match": 261
+      },
+      "missing-recoverable|literal|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "correct_links": 15,
+        "proper_no_match": 606
+      },
+      "missing-recoverable|scope-hold|all": {
+        "n": 1831,
+        "true_links": 25,
+        "holds": 1831
+      },
+      "missing-recoverable|scope-hold|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "holds": 169
+      },
+      "missing-recoverable|scope-hold|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "holds": 450
+      },
+      "missing-recoverable|scope-hold|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "holds": 1654
+      },
+      "missing-recoverable|scope-hold|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "holds": 8
+      },
+      "missing-recoverable|scope-hold|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "holds": 760
+      },
+      "missing-recoverable|scope-hold|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "holds": 621
+      },
+      "missing-recoverable|map-only|all": {
+        "n": 1831,
+        "true_links": 25,
+        "holds": 1831
+      },
+      "missing-recoverable|map-only|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "holds": 169
+      },
+      "missing-recoverable|map-only|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "holds": 450
+      },
+      "missing-recoverable|map-only|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "holds": 1654
+      },
+      "missing-recoverable|map-only|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "holds": 8
+      },
+      "missing-recoverable|map-only|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "holds": 760
+      },
+      "missing-recoverable|map-only|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "holds": 621
+      },
+      "missing-recoverable|recover|all": {
+        "n": 1831,
+        "true_links": 25,
+        "proper_no_match": 1806,
+        "correct_links": 25
+      },
+      "missing-recoverable|recover|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "proper_no_match": 169
+      },
+      "missing-recoverable|recover|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "proper_no_match": 440,
+        "correct_links": 10
+      },
+      "missing-recoverable|recover|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "proper_no_match": 1629,
+        "correct_links": 25
+      },
+      "missing-recoverable|recover|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "proper_no_match": 8
+      },
+      "missing-recoverable|recover|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "proper_no_match": 760
+      },
+      "missing-recoverable|recover|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "correct_links": 15,
+        "proper_no_match": 606
+      },
+      "stale-recoverable|literal|all": {
+        "n": 1831,
+        "true_links": 25,
+        "wrong_links": 627,
+        "proper_no_match": 1179,
+        "false_no_match": 10,
+        "correct_links": 15
+      },
+      "stale-recoverable|literal|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "wrong_links": 169
+      },
+      "stale-recoverable|literal|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "wrong_links": 128,
+        "proper_no_match": 312,
+        "false_no_match": 10
+      },
+      "stale-recoverable|literal|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "proper_no_match": 1171,
+        "wrong_links": 458,
+        "false_no_match": 10,
+        "correct_links": 15
+      },
+      "stale-recoverable|literal|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "proper_no_match": 8
+      },
+      "stale-recoverable|literal|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "wrong_links": 499,
+        "proper_no_match": 261
+      },
+      "stale-recoverable|literal|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "correct_links": 15,
+        "proper_no_match": 606
+      },
+      "stale-recoverable|scope-hold|all": {
+        "n": 1831,
+        "true_links": 25,
+        "holds": 1831
+      },
+      "stale-recoverable|scope-hold|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "holds": 169
+      },
+      "stale-recoverable|scope-hold|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "holds": 450
+      },
+      "stale-recoverable|scope-hold|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "holds": 1654
+      },
+      "stale-recoverable|scope-hold|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "holds": 8
+      },
+      "stale-recoverable|scope-hold|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "holds": 760
+      },
+      "stale-recoverable|scope-hold|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "holds": 621
+      },
+      "stale-recoverable|map-only|all": {
+        "n": 1831,
+        "true_links": 25,
+        "holds": 1831
+      },
+      "stale-recoverable|map-only|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "holds": 169
+      },
+      "stale-recoverable|map-only|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "holds": 450
+      },
+      "stale-recoverable|map-only|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "holds": 1654
+      },
+      "stale-recoverable|map-only|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "holds": 8
+      },
+      "stale-recoverable|map-only|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "holds": 760
+      },
+      "stale-recoverable|map-only|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "holds": 621
+      },
+      "stale-recoverable|recover|all": {
+        "n": 1831,
+        "true_links": 25,
+        "proper_no_match": 1806,
+        "correct_links": 25
+      },
+      "stale-recoverable|recover|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "proper_no_match": 169
+      },
+      "stale-recoverable|recover|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "proper_no_match": 440,
+        "correct_links": 10
+      },
+      "stale-recoverable|recover|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "proper_no_match": 1629,
+        "correct_links": 25
+      },
+      "stale-recoverable|recover|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "proper_no_match": 8
+      },
+      "stale-recoverable|recover|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "proper_no_match": 760
+      },
+      "stale-recoverable|recover|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "correct_links": 15,
+        "proper_no_match": 606
+      },
+      "missing-unavailable|literal|all": {
+        "n": 1831,
+        "true_links": 25,
+        "wrong_links": 627,
+        "proper_no_match": 1179,
+        "false_no_match": 10,
+        "correct_links": 15
+      },
+      "missing-unavailable|literal|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "wrong_links": 169
+      },
+      "missing-unavailable|literal|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "wrong_links": 128,
+        "proper_no_match": 312,
+        "false_no_match": 10
+      },
+      "missing-unavailable|literal|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "proper_no_match": 1171,
+        "wrong_links": 458,
+        "false_no_match": 10,
+        "correct_links": 15
+      },
+      "missing-unavailable|literal|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "proper_no_match": 8
+      },
+      "missing-unavailable|literal|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "wrong_links": 499,
+        "proper_no_match": 261
+      },
+      "missing-unavailable|literal|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "correct_links": 15,
+        "proper_no_match": 606
+      },
+      "missing-unavailable|scope-hold|all": {
+        "n": 1831,
+        "true_links": 25,
+        "holds": 1831
+      },
+      "missing-unavailable|scope-hold|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "holds": 169
+      },
+      "missing-unavailable|scope-hold|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "holds": 450
+      },
+      "missing-unavailable|scope-hold|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "holds": 1654
+      },
+      "missing-unavailable|scope-hold|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "holds": 8
+      },
+      "missing-unavailable|scope-hold|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "holds": 760
+      },
+      "missing-unavailable|scope-hold|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "holds": 621
+      },
+      "missing-unavailable|map-only|all": {
+        "n": 1831,
+        "true_links": 25,
+        "holds": 1831
+      },
+      "missing-unavailable|map-only|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "holds": 169
+      },
+      "missing-unavailable|map-only|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "holds": 450
+      },
+      "missing-unavailable|map-only|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "holds": 1654
+      },
+      "missing-unavailable|map-only|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "holds": 8
+      },
+      "missing-unavailable|map-only|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "holds": 760
+      },
+      "missing-unavailable|map-only|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "holds": 621
+      },
+      "missing-unavailable|recover|all": {
+        "n": 1831,
+        "true_links": 25,
+        "holds": 1831
+      },
+      "missing-unavailable|recover|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "holds": 169
+      },
+      "missing-unavailable|recover|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "holds": 450
+      },
+      "missing-unavailable|recover|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "holds": 1654
+      },
+      "missing-unavailable|recover|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "holds": 8
+      },
+      "missing-unavailable|recover|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "holds": 760
+      },
+      "missing-unavailable|recover|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "holds": 621
+      },
+      "stale-corrupt-retrieval|literal|all": {
+        "n": 1831,
+        "true_links": 25,
+        "wrong_links": 627,
+        "proper_no_match": 1179,
+        "false_no_match": 10,
+        "correct_links": 15
+      },
+      "stale-corrupt-retrieval|literal|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "wrong_links": 169
+      },
+      "stale-corrupt-retrieval|literal|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "wrong_links": 128,
+        "proper_no_match": 312,
+        "false_no_match": 10
+      },
+      "stale-corrupt-retrieval|literal|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "proper_no_match": 1171,
+        "wrong_links": 458,
+        "false_no_match": 10,
+        "correct_links": 15
+      },
+      "stale-corrupt-retrieval|literal|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "proper_no_match": 8
+      },
+      "stale-corrupt-retrieval|literal|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "wrong_links": 499,
+        "proper_no_match": 261
+      },
+      "stale-corrupt-retrieval|literal|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "correct_links": 15,
+        "proper_no_match": 606
+      },
+      "stale-corrupt-retrieval|scope-hold|all": {
+        "n": 1831,
+        "true_links": 25,
+        "holds": 1831
+      },
+      "stale-corrupt-retrieval|scope-hold|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "holds": 169
+      },
+      "stale-corrupt-retrieval|scope-hold|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "holds": 450
+      },
+      "stale-corrupt-retrieval|scope-hold|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "holds": 1654
+      },
+      "stale-corrupt-retrieval|scope-hold|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "holds": 8
+      },
+      "stale-corrupt-retrieval|scope-hold|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "holds": 760
+      },
+      "stale-corrupt-retrieval|scope-hold|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "holds": 621
+      },
+      "stale-corrupt-retrieval|map-only|all": {
+        "n": 1831,
+        "true_links": 25,
+        "holds": 1831
+      },
+      "stale-corrupt-retrieval|map-only|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "holds": 169
+      },
+      "stale-corrupt-retrieval|map-only|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "holds": 450
+      },
+      "stale-corrupt-retrieval|map-only|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "holds": 1654
+      },
+      "stale-corrupt-retrieval|map-only|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "holds": 8
+      },
+      "stale-corrupt-retrieval|map-only|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "holds": 760
+      },
+      "stale-corrupt-retrieval|map-only|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "holds": 621
+      },
+      "stale-corrupt-retrieval|recover|all": {
+        "n": 1831,
+        "true_links": 25,
+        "holds": 1831
+      },
+      "stale-corrupt-retrieval|recover|declaration": {
+        "n": 169,
+        "true_links": 0,
+        "holds": 169
+      },
+      "stale-corrupt-retrieval|recover|Machinery": {
+        "n": 450,
+        "true_links": 10,
+        "holds": 450
+      },
+      "stale-corrupt-retrieval|recover|reference": {
+        "n": 1654,
+        "true_links": 25,
+        "holds": 1654
+      },
+      "stale-corrupt-retrieval|recover|synthetic-type": {
+        "n": 8,
+        "true_links": 0,
+        "holds": 8
+      },
+      "stale-corrupt-retrieval|recover|PackML": {
+        "n": 760,
+        "true_links": 0,
+        "holds": 760
+      },
+      "stale-corrupt-retrieval|recover|Robotics": {
+        "n": 621,
+        "true_links": 15,
+        "holds": 621
+      }
+    },
+    "source_literal": {
+      "Machinery|declaration": {
+        "n": 32,
+        "truth": 0,
+        "correct_links": 0,
+        "wrong_links": 32,
+        "missed_links": 0
+      },
+      "Machinery|reference": {
+        "n": 414,
+        "truth": 10,
+        "correct_links": 0,
+        "wrong_links": 96,
+        "missed_links": 10
+      },
+      "Machinery|synthetic-type": {
+        "n": 4,
+        "truth": 0,
+        "correct_links": 0,
+        "wrong_links": 0,
+        "missed_links": 0
+      },
+      "PackML|declaration": {
+        "n": 137,
+        "truth": 0,
+        "correct_links": 0,
+        "wrong_links": 137,
+        "missed_links": 0
+      },
+      "PackML|reference": {
+        "n": 623,
+        "truth": 0,
+        "correct_links": 0,
+        "wrong_links": 362,
+        "missed_links": 0
+      },
+      "Robotics|reference": {
+        "n": 617,
+        "truth": 15,
+        "correct_links": 15,
+        "wrong_links": 0,
+        "missed_links": 0
+      },
+      "Robotics|synthetic-type": {
+        "n": 4,
+        "truth": 0,
+        "correct_links": 0,
+        "wrong_links": 0,
+        "missed_links": 0
+      }
+    },
+    "unique_reference_targets": {
+      "Machinery": 6,
+      "PackML": 0,
+      "Robotics": 4
+    },
+    "controls": {
+      "namespace": true,
+      "identifier_kind": true,
+      "stale_table": true,
+      "wrong_hash": true,
+      "missed_reference": true,
+      "false_link": true,
+      "duplicate_request": true
+    },
+    "gates": {
+      "clean": true,
+      "missing-recoverable": true,
+      "stale-recoverable": true,
+      "missing-unavailable": true,
+      "stale-corrupt-retrieval": true
+    },
+    "costs": [
+      {
+        "scenario": "clean",
+        "arm": "literal",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "clean",
+        "arm": "scope-hold",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "clean",
+        "arm": "map-only",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "clean",
+        "arm": "recover",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "missing-recoverable",
+        "arm": "literal",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "missing-recoverable",
+        "arm": "scope-hold",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "missing-recoverable",
+        "arm": "map-only",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "missing-recoverable",
+        "arm": "recover",
+        "lookups": 3,
+        "parses": 3,
+        "read_bytes": 662184,
+        "requests": 0
+      },
+      {
+        "scenario": "stale-recoverable",
+        "arm": "literal",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "stale-recoverable",
+        "arm": "scope-hold",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "stale-recoverable",
+        "arm": "map-only",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "stale-recoverable",
+        "arm": "recover",
+        "lookups": 3,
+        "parses": 3,
+        "read_bytes": 662184,
+        "requests": 0
+      },
+      {
+        "scenario": "missing-unavailable",
+        "arm": "literal",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "missing-unavailable",
+        "arm": "scope-hold",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "missing-unavailable",
+        "arm": "map-only",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "missing-unavailable",
+        "arm": "recover",
+        "lookups": 3,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 3
+      },
+      {
+        "scenario": "stale-corrupt-retrieval",
+        "arm": "literal",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "stale-corrupt-retrieval",
+        "arm": "scope-hold",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "stale-corrupt-retrieval",
+        "arm": "map-only",
+        "lookups": 0,
+        "parses": 0,
+        "read_bytes": 0,
+        "requests": 0
+      },
+      {
+        "scenario": "stale-corrupt-retrieval",
+        "arm": "recover",
+        "lookups": 3,
+        "parses": 0,
+        "read_bytes": 887100,
+        "requests": 3
+      }
+    ],
+    "receipt_sha": "ea0909164fa402faddfb65abe1f2a2ab0ded410cd198b300cc9118a937fb0a66",
+    "audit_s": 1.435174786999596
+  },
+  "timing": {
+    "fixture_s": 0.04433978799988836,
+    "durations": [
+      {
+        "scenario": "clean",
+        "arm": "literal",
+        "seconds": 0.0018220420006400673
+      },
+      {
+        "scenario": "clean",
+        "arm": "scope-hold",
+        "seconds": 0.0022553500002686633
+      },
+      {
+        "scenario": "clean",
+        "arm": "map-only",
+        "seconds": 0.0038262079997366527
+      },
+      {
+        "scenario": "clean",
+        "arm": "recover",
+        "seconds": 0.003675523000310932
+      },
+      {
+        "scenario": "missing-recoverable",
+        "arm": "literal",
+        "seconds": 0.0021095849997436744
+      },
+      {
+        "scenario": "missing-recoverable",
+        "arm": "scope-hold",
+        "seconds": 0.001895577000141202
+      },
+      {
+        "scenario": "missing-recoverable",
+        "arm": "map-only",
+        "seconds": 0.002001199999540404
+      },
+      {
+        "scenario": "missing-recoverable",
+        "arm": "recover",
+        "seconds": 0.025550770000336342
+      },
+      {
+        "scenario": "stale-recoverable",
+        "arm": "literal",
+        "seconds": 0.0006596319999516709
+      },
+      {
+        "scenario": "stale-recoverable",
+        "arm": "scope-hold",
+        "seconds": 0.0015794760001881514
+      },
+      {
+        "scenario": "stale-recoverable",
+        "arm": "map-only",
+        "seconds": 0.0008180220002032002
+      },
+      {
+        "scenario": "stale-recoverable",
+        "arm": "recover",
+        "seconds": 0.02599849600028392
+      },
+      {
+        "scenario": "missing-unavailable",
+        "arm": "literal",
+        "seconds": 0.000444698999672255
+      },
+      {
+        "scenario": "missing-unavailable",
+        "arm": "scope-hold",
+        "seconds": 0.0005188119994272711
+      },
+      {
+        "scenario": "missing-unavailable",
+        "arm": "map-only",
+        "seconds": 0.001218932000483619
+      },
+      {
+        "scenario": "missing-unavailable",
+        "arm": "recover",
+        "seconds": 0.0018349880001551355
+      },
+      {
+        "scenario": "stale-corrupt-retrieval",
+        "arm": "literal",
+        "seconds": 0.0022066580004320713
+      },
+      {
+        "scenario": "stale-corrupt-retrieval",
+        "arm": "scope-hold",
+        "seconds": 0.0023767259999658563
+      },
+      {
+        "scenario": "stale-corrupt-retrieval",
+        "arm": "map-only",
+        "seconds": 0.002297601999998733
+      },
+      {
+        "scenario": "stale-corrupt-retrieval",
+        "arm": "recover",
+        "seconds": 0.0029602979993796907
+      }
+    ],
+    "elapsed_s": 0.1977643319996787,
+    "peak_kib": 36212
+  },
+  "repeat": {
+    "fixture_equal": true,
+    "receipt_equal": true,
+    "shell_s": 0.244
+  },
+  "definitions": {
+    "DI": 447,
+    "Machinery": 182,
+    "PackML": 248,
+    "Robotics": 531
+  },
+  "references": {
+    "DI": 872,
+    "Machinery": 414,
+    "PackML": 623,
+    "Robotics": 617
+  },
+  "metadata": {
+    "DI": [
+      "http://opcfoundation.org/UA/DI/"
+    ],
+    "Machinery": [
+      "http://opcfoundation.org/UA/Machinery/",
+      "http://opcfoundation.org/UA/DI/",
+      "http://opcfoundation.org/UA/IA/"
+    ],
+    "PackML": [
+      "http://opcfoundation.org/UA/PackML/"
+    ],
+    "Robotics": [
+      "http://opcfoundation.org/UA/DI/",
+      "http://opcfoundation.org/UA/IA/",
+      "http://opcfoundation.org/UA/Robotics/"
+    ]
+  },
+  "candidate_shell_s": 0.264
+}

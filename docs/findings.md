@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 14 |
-| `papers` | 119 |
-| `techniques` | 124 |
+| `papers` | 120 |
+| `techniques` | 125 |
 | `results` | 105 |
 | `limitations` | 94 |
-| `artifacts` | 73 |
+| `artifacts` | 77 |
 | `architectures` | 65 |
 | `relationships` | 32 |
 | `experiments` | 121 |
 | `discoveries` | 25 |
-| `runs` | 114 |
+| `runs` | 115 |
 | `preregistrations` | 121 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 121 (8 planned, 60 development completed, 39 held-out completed). Runs: 114 (113 completed, 1 aborted).
+Experiments: 121 (7 planned, 60 development completed, 39 held-out completed). Runs: 115 (114 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -180,4 +180,4 @@ A negative result is retained; it is not a missing experiment.
 | X118 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same X114 evidence packing; old paired free-generation results; crude lexical baseline; ungated and calibrated extractive specialist. | Compact extractive QA specialist for evidence-grounded memory | Old oracle 7/18 (both prior free generators 0/18); fresh oracle/retrieved 9/8 of20; gated retrieved 0 correct / 0 wrong / 20 abstain. Gates {'old_oracle': False, 'fresh_oracle': False, 'fresh_retrieved': True, 'fresh_ga… | Candidate 62.870s peak 3120976 KiB; audit 9.781s; repeat 15.098s. | [run](../runs/X118-heldout-001/README.md) · [protocol](extractive-memory-specialist-experiment.md) |
 | X119 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Lexical 12-feature logistic, MiniLM cosine-only logistic, combined 13-feature, conservative positive gate and code agreement guard. | Real confusable entity matching under seen-to-unseen shift | Unseen lexical F1 0.5106, combined 0.5000, dense 0.3354; no calibrated positive gate qualifies. Source audit failed: seen 35 and half 1664 contaminated pairs; full-unseen zero. All gates fail. | Candidate 12.788s, peak 369500 KiB, audit 2.784s, repeat 13.222s. | [run](../runs/X119-dev-001/README.md) · [protocol](entity-matching-proving-ground.md) |
 | X120 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Lexical, combined and raw dense candidate ranking; fixed validation-calibrated positive gates; matched budget hash-random versus high/low s… | Open-set catalog identity, retrieval and selective clarification | Unseen top-5 lexical/combined/dense 375/384/375 of400. Combined high-score simulated review 90/100 vs random 77/100, zero wrong links; no auto-link gate qualifies. Gates {'recall_5': True, 'auto_gate': False, 'review_ga… | Candidate 23.571s peak 390300 KiB; audit 20.386s; full repeat 26.818s. | [run](../runs/X120-heldout-001/README.md) · [protocol](open-set-entity-clarification-experiment.md) |
-| X121 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Literal raw ID match, cross-artifact scope-aware hold, provided canonical table only, canonical with source-digest recovery and one request. | Artifact-scoped identity and targeted source authority recovery | planned | — | planned; no run |
+| X121 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Literal raw ID match, cross-artifact scope-aware hold, provided canonical table only, canonical with source-digest recovery and one request. | Artifact-scoped identity and targeted source authority recovery | Literal IDs 15 correct / 627 wrong, 10 missed DI targets. Verified artifact scope 25 correct / 0 wrong; all five recovery gates passed. Three simulated requests across three missing/corrupt artifacts, no releases. | Candidate 0.264s, peak 36212 KiB; audit 1.435s, full repeat 0.244s. | [run](../runs/X121-heldout-001/README.md) · [protocol](namespace-authority-proving-ground.md) |
