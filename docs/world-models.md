@@ -91,3 +91,7 @@ At action selection time, compare candidate futures under the current model revi
 ### X187 (completed): budgeted observation
 
 [Results](../runs/X187-dev-001/README.md): 64 fresh worlds; value+sentinel reduces noisy probes by 66.7% at 96.65% vs full passive 97.71%, fails registered .5pp noninferiority. Value-only 96.58%, no probe 94.42%. Missed valid releases increase especially just after drift; all actual releases independently authorized. Real verification prices unknown. Explicit family expansion and change-aware information value remain open.
+
+### X188 (completed): adaptive hypothesis-family expansion
+
+[Results](../runs/X188-dev-001/README.md): 64 new eight-regime worlds; 327 to 561 explicit hypotheses. Surprise-triggered expansion reaches 96.73% overall with 64.4% of expanded hypothesis evaluations, but +0.36pp vs narrow in target regimes misses +2pp. Fixed expanded 97.36%, scheduled 97.48%, check-all 100%. Feedback selection hides systematic missed valid releases from exact surprise detector. Count exploration costs and validate external tasks next.

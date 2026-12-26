@@ -8,7 +8,9 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
-- [X187](../runs/X187-dev-001/README.md): fresh 64 worlds, 36,864 decisions/768 checkpoints audited, exact repeat/six corruptions. Value+sentinel 96.65% vs full 97.71%, 66.7% fewer probes/4.5% fewer checks; 5/6 gates (noninferiority fails). No probe 94.42%; exact check-all 100% and cheapest local compute. Next explicit model-family expansion under misspecification.
+- [X188](../runs/X188-dev-001/README.md): fresh 64 worlds, 30,720 decisions/640 checkpoints audited, exact repeat/six corruptions. Adaptive family expansion 96.73% at 64.4% expanded hypothesis evaluations; targeted-regime +0.36pp not registered +2pp (5/6 gates). Expanded 97.36%, scheduled 97.48%, check-all 100%. Exact-surprise misses errors from rarely-verified holds. Next external text/table binding instead of another authored variant.
+
+- [X187](../runs/X187-dev-001/README.md): fresh 64 worlds, 36,864 decisions/768 checkpoints audited, exact repeat/six corruptions. Value+sentinel 96.65% vs full 97.71%, 66.7% fewer probes/4.5% fewer checks; 5/6 gates (noninferiority fails). No probe 94.42%; exact check-all 100% and cheapest local compute. Continued in X188.
 
 - [X186](../runs/X186-dev-001/README.md): online 32 hidden changing worlds, 21,504 decisions/448 checkpoint states audited, six corruptions/exact repeat. Cumulative 83.95%, hazard-passive 97.88% at 44.69% exact checks; decision-risk 97.53% at 42.68%, 3/4 gates, no superiority, 3.3× compute. Zero invalid enforced by actual simulated check. Continued in X187.
 
