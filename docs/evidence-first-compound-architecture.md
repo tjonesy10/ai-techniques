@@ -49,4 +49,14 @@ The first stage can use Python/SQLite and the repository's existing JSONL, not a
 - A robust learned controller with calibrated uncertainty, fewer interruptions and valid effects under source misspecification could outperform finite exact planning at realistic scale.
 - A new independent workload on which the full composition fails is more informative than another synthetic success. Log the failure and revise the weakest stage.
 
+## First integrated evidence operations
+
+The research proving ground now has reusable components, not merely proposed ones:
+
+- [X162](../runs/X162-dev-001/README.md) binds a numeric expression to exact source IDs, digests, units and comparison scope. It accepted 64 valid expressions and rejected 376 hard negatives; pure arithmetic accepted 240 invalid expressions.
+- [X163](../runs/X163-dev-001/README.md) resolves restricted textual intents and quoted aliases before compilation. The strict adapter answered all 64 resolvable controlled questions and held all 80 ambiguous, unknown, incompatible or unsupported questions. A greedy interpretation baseline produced 48 bad numeric answers despite using the same checked compiler.
+- [X164](../runs/X164-dev-001/README.md) adds a durable SQLite response cache that depends on every current match, including empty reference sets. The dependency-aware board matched 864/864 current simulated outcomes; point-only cache returned 27 incorrect numbers and 70 stale receipts. It withheld 110 delayed results and reduced grammar evaluations by 70.6%. Timing is only a local replay, and this is a read-only operation, not an atomic authorization path.
+
+Stage A has a concrete implementation; Stage B is partially implemented only for the controlled grammar. Do not widen it by letting a model fabricate an executable expression. Treat model-generated source/intent hypotheses as candidates, require user clarification or independent evidence for unresolved ambiguity, and test genuinely new phrasings. A source update between reading and release still needs a single consistent snapshot or a revalidation transaction when used for durable publication.
+
 This remains candidate architecture research. No system has reached general intelligence, perfect recall, autonomy over real-world effects or the 20-watt target.
