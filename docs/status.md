@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X203](../runs/X203-heldout-001/README.md): MuSiQue fresh 2,417, hybrid two-hop 697 vs strongest graph2 658 at 4KB (+1.61pp fails +3; bytes +0.353%, 3+hop162vs146), 3/4 gates. Descriptive 8KB 1,487 vs numeric1,361; graph1 vs title +5.01pp at4KB. 386,520 scores/43,506 outcomes audited, six corruptions/exact repeat. No target fit, oracle decomposition excluded. Next FP32 peer/padding control and independent predicted question decomposition.
+
 - [X202](../runs/X202-heldout-001/README.md): 48 fixed anchor inputs, padded singleton vs tight5 decision flips; fixed256 batch short vs long4 (primary >=5 fails), repeated same input vs short7; padded singleton vs replicated and 384/384 reordered peer rows exact. 576 batches/3,264 rows audited, six controls/exact repeat. Execution profiles must be qualified; compare actual FP/static quantization next if available.
 
 - [X201](../runs/X201-heldout-001/README.md): fresh HotpotQA distractor 7,405 questions/7,404 eligible; exact title bridge 4,076 vs title3,374 at 1024B (+9.48pp) with +0.086% bytes; 4/4 gates, 1.53M scores/88,860 outcomes audited, six corruptions/exact repeat. Frozen numeric3,719 beats rich3,529; no actual answer or fullwiki claim. Next causal quantized batching X202, and graph evidence transfer on distinct task.
