@@ -1,0 +1,36 @@
+{
+  "scope": "First 8 train/test per model, using 16-row batches to preserve ONNX padding; 3 decoder layers and 2 encoders.",
+  "results": {
+    "smol8": {
+      "rows": 16,
+      "exact": true,
+      "max_abs": 0.0,
+      "within_tol": true
+    },
+    "smol15": {
+      "rows": 16,
+      "exact": true,
+      "max_abs": 0.0,
+      "within_tol": true
+    },
+    "smolfinal": {
+      "rows": 16,
+      "exact": true,
+      "max_abs": 0.0,
+      "within_tol": true
+    },
+    "mini": {
+      "rows": 16,
+      "exact": true,
+      "max_abs": 0.0,
+      "within_tol": true
+    },
+    "modern": {
+      "rows": 16,
+      "exact": true,
+      "max_abs": 0.0,
+      "within_tol": true
+    }
+  },
+  "elapsed_s": 3.0015663990002395
+}

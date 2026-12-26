@@ -1,0 +1,3484 @@
+{
+  "gate": {
+    "minilm_macro_delta_char": 0.09016114014047139,
+    "minilm_rare_delta_char": 0.16666666666666663,
+    "minilm_attributed_seconds": 1.2051245580005343,
+    "minilm_checkpoint_bytes": 23026053,
+    "minilm_pass": true,
+    "modern128_macro_delta_full": -0.0006718821486888515,
+    "modern128_rare_delta_full": -0.06666666666666676,
+    "modern128_payload_ratio": 0.16666666666666666,
+    "modern128_pass": false,
+    "smol15_standard_macro_delta_center": 0.44514464747955595,
+    "smol15_standard_rare_delta_center": 0.6333333333333333,
+    "smol15_standard_pass": true
+  },
+  "source_hashes": {
+    "train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+    "test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+    "categories.json": "53261da888122daf2d120d925458631d9619e15d82e56052e7a42e535ce32b63"
+  },
+  "groups": {
+    "cross_groups": 29,
+    "conflict_groups": 3
+  },
+  "classes": [
+    "card_payment_fee_charged",
+    "cash_withdrawal_charge",
+    "transfer_fee_charged",
+    "card_payment_wrong_exchange_rate",
+    "wrong_exchange_rate_for_cash_withdrawal",
+    "exchange_charge",
+    "extra_charge_on_statement",
+    "transaction_charged_twice"
+  ],
+  "train_counts": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    8,
+    8
+  ],
+  "test_counts": [
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30
+  ],
+  "asset_manifests": [
+    "runs/X106-dev-001/assets.json",
+    "runs/X99-heldout-001/assets.json"
+  ],
+  "models": {
+    "smol": {
+      "setup_s": 0.4402709419996427,
+      "train_extract_s": 13.943433181000273,
+      "test_extract_s": 6.8177403569998205,
+      "tokens": [
+        7590,
+        3863
+      ],
+      "model_bytes": 269060552
+    },
+    "mini": {
+      "setup_s": 0.09437422900009551,
+      "train_extract_s": 0.7476833279997663,
+      "test_extract_s": 0.357666772000357,
+      "tokens": [
+        8696,
+        4376
+      ],
+      "model_bytes": 23026053
+    },
+    "modern": {
+      "setup_s": 0.6728923109999414,
+      "train_extract_s": 6.947538297999927,
+      "test_extract_s": 3.817149481999877,
+      "tokens": [
+        9566,
+        4807
+      ],
+      "model_bytes": 150336419
+    }
+  },
+  "reps": {
+    "smol8-raw": {
+      "model": "smol",
+      "transform_s": 0.0014288329998635163,
+      "normalization_bytes": 0,
+      "dim": 576
+    },
+    "smol8-center": {
+      "model": "smol",
+      "transform_s": 0.0027826709997498256,
+      "normalization_bytes": 2304,
+      "dim": 576
+    },
+    "smol8-standard": {
+      "model": "smol",
+      "transform_s": 0.0027858620001097734,
+      "normalization_bytes": 4608,
+      "dim": 576
+    },
+    "smol15-raw": {
+      "model": "smol",
+      "transform_s": 0.0008130400001391536,
+      "normalization_bytes": 0,
+      "dim": 576
+    },
+    "smol15-center": {
+      "model": "smol",
+      "transform_s": 0.0016740710002522974,
+      "normalization_bytes": 2304,
+      "dim": 576
+    },
+    "smol15-standard": {
+      "model": "smol",
+      "transform_s": 0.0020450620004339726,
+      "normalization_bytes": 4608,
+      "dim": 576
+    },
+    "smolfinal-raw": {
+      "model": "smol",
+      "transform_s": 0.0008302139999614155,
+      "normalization_bytes": 0,
+      "dim": 576
+    },
+    "smolfinal-center": {
+      "model": "smol",
+      "transform_s": 0.0015368790000138688,
+      "normalization_bytes": 2304,
+      "dim": 576
+    },
+    "smolfinal-standard": {
+      "model": "smol",
+      "transform_s": 0.002017717999933666,
+      "normalization_bytes": 4608,
+      "dim": 576
+    },
+    "mini384": {
+      "model": "mini",
+      "transform_s": 0.0005466709999382147,
+      "normalization_bytes": 0,
+      "dim": 384
+    },
+    "modern768": {
+      "model": "modern",
+      "transform_s": 0.0009933649998856708,
+      "normalization_bytes": 0,
+      "dim": 768
+    },
+    "modern256": {
+      "model": "modern",
+      "transform_s": 0.00043558600009419024,
+      "normalization_bytes": 0,
+      "dim": 256
+    },
+    "modern128": {
+      "model": "modern",
+      "transform_s": 0.0003834270000879769,
+      "normalization_bytes": 0,
+      "dim": 128
+    }
+  },
+  "results": {
+    "136": {
+      "smol8-raw": {
+        "confusion": [
+          [
+            16,
+            0,
+            2,
+            0,
+            0,
+            9,
+            0,
+            3
+          ],
+          [
+            3,
+            11,
+            8,
+            0,
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            2,
+            15,
+            0,
+            0,
+            8,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            0,
+            21,
+            1,
+            1,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            4,
+            3,
+            18,
+            1,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            26,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            0,
+            0,
+            4,
+            19,
+            3
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            7,
+            2,
+            18
+          ]
+        ],
+        "macro_f1": 0.606193606230371,
+        "rare_recall": 0.6166666666666667,
+        "common_recall": 0.5944444444444444,
+        "accuracy": 0.6,
+        "fit_s": 0.00672381200001837,
+        "score_s": 0.0005450190001283772,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "cbb8d504c367431dfdd44b9a3bf04d54844bb8eda88e89261a0ddd2d78a893b7",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.5333333333333333,
+          "cash_withdrawal_charge": 0.36666666666666664,
+          "transfer_fee_charged": 0.5,
+          "card_payment_wrong_exchange_rate": 0.7,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.6,
+          "exchange_charge": 0.8666666666666667,
+          "extra_charge_on_statement": 0.6333333333333333,
+          "transaction_charged_twice": 0.6
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.8,
+          "cash_withdrawal_charge": 0.6111111111111112,
+          "transfer_fee_charged": 0.4166666666666667,
+          "card_payment_wrong_exchange_rate": 0.875,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.9,
+          "exchange_charge": 0.4482758620689655,
+          "extra_charge_on_statement": 0.7307692307692307,
+          "transaction_charged_twice": 0.47368421052631576
+        },
+        "attributed_seconds": 21.210142143999747,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.147292653777776
+      },
+      "smol8-center": {
+        "confusion": [
+          [
+            17,
+            1,
+            4,
+            0,
+            0,
+            6,
+            0,
+            2
+          ],
+          [
+            0,
+            15,
+            12,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            1,
+            22,
+            0,
+            1,
+            5,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            25,
+            1,
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            7,
+            4,
+            17,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            26,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            4,
+            0,
+            0,
+            2,
+            19,
+            1
+          ],
+          [
+            0,
+            5,
+            2,
+            0,
+            0,
+            3,
+            3,
+            17
+          ]
+        ],
+        "macro_f1": 0.6664357308739762,
+        "rare_recall": 0.6,
+        "common_recall": 0.6777777777777777,
+        "accuracy": 0.6583333333333333,
+        "fit_s": 0.0070509450001736695,
+        "score_s": 0.0003584700002647878,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "b6a7e18d66e420a78c76b21adc5029aa874369f1713ba497b28e691a18c03d00",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.5666666666666667,
+          "cash_withdrawal_charge": 0.5,
+          "transfer_fee_charged": 0.7333333333333333,
+          "card_payment_wrong_exchange_rate": 0.8333333333333334,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.5666666666666667,
+          "exchange_charge": 0.8666666666666667,
+          "extra_charge_on_statement": 0.6333333333333333,
+          "transaction_charged_twice": 0.5666666666666667
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 1.0,
+          "cash_withdrawal_charge": 0.5555555555555556,
+          "transfer_fee_charged": 0.4,
+          "card_payment_wrong_exchange_rate": 0.8620689655172413,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.8947368421052632,
+          "exchange_charge": 0.5909090909090909,
+          "extra_charge_on_statement": 0.7307692307692307,
+          "transaction_charged_twice": 0.7391304347826086
+        },
+        "attributed_seconds": 21.211636565999925,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.13425086434177166
+      },
+      "smol8-standard": {
+        "confusion": [
+          [
+            23,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            25,
+            3,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            22,
+            0,
+            0,
+            4,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            0,
+            26,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            2,
+            2,
+            22,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            28,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            0,
+            0,
+            1,
+            22,
+            2
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            3,
+            25
+          ]
+        ],
+        "macro_f1": 0.8052598501527976,
+        "rare_recall": 0.7833333333333333,
+        "common_recall": 0.8111111111111112,
+        "accuracy": 0.8041666666666667,
+        "fit_s": 0.006306259000211867,
+        "score_s": 0.0003410550002627133,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "cbe5b42985fd9c37524067daf3a40fbbea15c658134a6dda4c1d81dcb7bffed2",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.7666666666666667,
+          "cash_withdrawal_charge": 0.8333333333333334,
+          "transfer_fee_charged": 0.7333333333333333,
+          "card_payment_wrong_exchange_rate": 0.8666666666666667,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.7333333333333333,
+          "exchange_charge": 0.9333333333333333,
+          "extra_charge_on_statement": 0.7333333333333333,
+          "transaction_charged_twice": 0.8333333333333334
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.92,
+          "cash_withdrawal_charge": 0.7352941176470589,
+          "transfer_fee_charged": 0.7096774193548387,
+          "card_payment_wrong_exchange_rate": 0.896551724137931,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.9166666666666666,
+          "exchange_charge": 0.8235294117647058,
+          "extra_charge_on_statement": 0.8461538461538461,
+          "transaction_charged_twice": 0.6756756756756757
+        },
+        "attributed_seconds": 21.21087765600032,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.10990092049741099
+      },
+      "smol15-raw": {
+        "confusion": [
+          [
+            0,
+            4,
+            4,
+            0,
+            0,
+            21,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            9,
+            0,
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            10,
+            0,
+            0,
+            19,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            8,
+            0,
+            15,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            14,
+            3,
+            0,
+            11,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            27,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            0,
+            20,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            9,
+            0,
+            0,
+            15,
+            0,
+            5
+          ]
+        ],
+        "macro_f1": 0.2075905215298933,
+        "rare_recall": 0.15,
+        "common_recall": 0.27777777777777773,
+        "accuracy": 0.24583333333333332,
+        "fit_s": 0.002522233000036067,
+        "score_s": 0.0002767790001598769,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "e6b7f9cec66a13cec0cb8e70172b0592134a9b2d5cc5cdf625f5c0b9e84de263",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.0,
+          "cash_withdrawal_charge": 0.16666666666666666,
+          "transfer_fee_charged": 0.3333333333333333,
+          "card_payment_wrong_exchange_rate": 0.26666666666666666,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.0,
+          "exchange_charge": 0.9,
+          "extra_charge_on_statement": 0.13333333333333333,
+          "transaction_charged_twice": 0.16666666666666666
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": null,
+          "cash_withdrawal_charge": 0.45454545454545453,
+          "transfer_fee_charged": 0.16129032258064516,
+          "card_payment_wrong_exchange_rate": 0.7272727272727273,
+          "wrong_exchange_rate_for_cash_withdrawal": null,
+          "exchange_charge": 0.1875,
+          "extra_charge_on_statement": 0.8,
+          "transaction_charged_twice": 0.7142857142857143
+        },
+        "attributed_seconds": 21.20505653200007,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.35940773783050967
+      },
+      "smol15-center": {
+        "confusion": [
+          [
+            5,
+            0,
+            10,
+            0,
+            0,
+            13,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            15,
+            0,
+            0,
+            12,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            13,
+            0,
+            0,
+            15,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            14,
+            5,
+            1,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            19,
+            0,
+            2,
+            8,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            7,
+            0,
+            0,
+            21,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            9,
+            0,
+            0,
+            14,
+            7,
+            0
+          ],
+          [
+            1,
+            0,
+            16,
+            0,
+            0,
+            13,
+            0,
+            0
+          ]
+        ],
+        "macro_f1": 0.19619879047022382,
+        "rare_recall": 0.11666666666666667,
+        "common_recall": 0.26111111111111107,
+        "accuracy": 0.225,
+        "fit_s": 0.005946248000327614,
+        "score_s": 0.0003446219998295419,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "e8727fde32f02b943fbff243efe327e62a55510f1e31516717617a2fc31ae61c",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.16666666666666666,
+          "cash_withdrawal_charge": 0.03333333333333333,
+          "transfer_fee_charged": 0.43333333333333335,
+          "card_payment_wrong_exchange_rate": 0.16666666666666666,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.06666666666666667,
+          "exchange_charge": 0.7,
+          "extra_charge_on_statement": 0.23333333333333334,
+          "transaction_charged_twice": 0.0
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.7142857142857143,
+          "cash_withdrawal_charge": 0.5,
+          "transfer_fee_charged": 0.1262135922330097,
+          "card_payment_wrong_exchange_rate": 1.0,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.6666666666666666,
+          "exchange_charge": 0.19811320754716982,
+          "extra_charge_on_statement": 0.5384615384615384,
+          "transaction_charged_twice": 0.0
+        },
+        "attributed_seconds": 21.209409421000146,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.39276684112963234
+      },
+      "smol15-standard": {
+        "confusion": [
+          [
+            16,
+            1,
+            2,
+            0,
+            0,
+            6,
+            3,
+            2
+          ],
+          [
+            0,
+            17,
+            6,
+            0,
+            1,
+            1,
+            5,
+            0
+          ],
+          [
+            1,
+            0,
+            15,
+            0,
+            0,
+            7,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            18,
+            9,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            5,
+            6,
+            15,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            29,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            1,
+            0,
+            0,
+            1,
+            23,
+            2
+          ],
+          [
+            0,
+            2,
+            1,
+            0,
+            0,
+            2,
+            3,
+            22
+          ]
+        ],
+        "macro_f1": 0.6413434379497798,
+        "rare_recall": 0.75,
+        "common_recall": 0.6111111111111112,
+        "accuracy": 0.6458333333333334,
+        "fit_s": 0.005805659999623458,
+        "score_s": 0.0003866890001518186,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "043c87b10c5c89999c65741ec661fa41e572284f5499f490b45bad5088096063",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.5333333333333333,
+          "cash_withdrawal_charge": 0.5666666666666667,
+          "transfer_fee_charged": 0.5,
+          "card_payment_wrong_exchange_rate": 0.6,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.5,
+          "exchange_charge": 0.9666666666666667,
+          "extra_charge_on_statement": 0.7666666666666667,
+          "transaction_charged_twice": 0.7333333333333333
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.8888888888888888,
+          "cash_withdrawal_charge": 0.7391304347826086,
+          "transfer_fee_charged": 0.4838709677419355,
+          "card_payment_wrong_exchange_rate": 0.75,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.6,
+          "exchange_charge": 0.5918367346938775,
+          "extra_charge_on_statement": 0.6388888888888888,
+          "transaction_charged_twice": 0.6470588235294118
+        },
+        "attributed_seconds": 21.209681890999946,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.13683665736128997
+      },
+      "smolfinal-raw": {
+        "confusion": [
+          [
+            10,
+            4,
+            3,
+            0,
+            1,
+            4,
+            4,
+            4
+          ],
+          [
+            1,
+            10,
+            7,
+            0,
+            2,
+            2,
+            5,
+            3
+          ],
+          [
+            2,
+            4,
+            15,
+            0,
+            1,
+            1,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            14,
+            9,
+            2,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            3,
+            18,
+            2,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            26,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            2,
+            0,
+            0,
+            2,
+            17,
+            5
+          ],
+          [
+            0,
+            5,
+            2,
+            0,
+            0,
+            2,
+            4,
+            17
+          ]
+        ],
+        "macro_f1": 0.5245343573288921,
+        "rare_recall": 0.5666666666666667,
+        "common_recall": 0.5166666666666667,
+        "accuracy": 0.5291666666666667,
+        "fit_s": 0.007310784999845055,
+        "score_s": 0.00028086699967388995,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "d6ad1d40f2f12817c8b6c94b4c1736368e7e31dd66f932ecc727256e73663dd2",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.3333333333333333,
+          "cash_withdrawal_charge": 0.3333333333333333,
+          "transfer_fee_charged": 0.5,
+          "card_payment_wrong_exchange_rate": 0.4666666666666667,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.6,
+          "exchange_charge": 0.8666666666666667,
+          "extra_charge_on_statement": 0.5666666666666667,
+          "transaction_charged_twice": 0.5666666666666667
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.6666666666666666,
+          "cash_withdrawal_charge": 0.3333333333333333,
+          "transfer_fee_charged": 0.45454545454545453,
+          "card_payment_wrong_exchange_rate": 0.8235294117647058,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.5806451612903226,
+          "exchange_charge": 0.6341463414634146,
+          "extra_charge_on_statement": 0.4358974358974359,
+          "transaction_charged_twice": 0.5
+        },
+        "attributed_seconds": 21.209866345999217,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.16700682162204109
+      },
+      "smolfinal-center": {
+        "confusion": [
+          [
+            14,
+            3,
+            2,
+            0,
+            0,
+            4,
+            3,
+            4
+          ],
+          [
+            1,
+            13,
+            6,
+            0,
+            2,
+            1,
+            5,
+            2
+          ],
+          [
+            2,
+            4,
+            16,
+            0,
+            1,
+            2,
+            3,
+            2
+          ],
+          [
+            1,
+            1,
+            0,
+            19,
+            7,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            1,
+            6,
+            16,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            27,
+            2,
+            0
+          ],
+          [
+            3,
+            3,
+            2,
+            0,
+            0,
+            2,
+            15,
+            5
+          ],
+          [
+            0,
+            5,
+            2,
+            0,
+            0,
+            1,
+            2,
+            20
+          ]
+        ],
+        "macro_f1": 0.580630628717107,
+        "rare_recall": 0.5833333333333333,
+        "common_recall": 0.5833333333333333,
+        "accuracy": 0.5833333333333334,
+        "fit_s": 0.0062336639998648025,
+        "score_s": 0.000288661000013235,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "3fa15faf7008873c40484c283ce528f5e506eba9e4a09c06ead61404eb85bf0e",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.4666666666666667,
+          "cash_withdrawal_charge": 0.43333333333333335,
+          "transfer_fee_charged": 0.5333333333333333,
+          "card_payment_wrong_exchange_rate": 0.6333333333333333,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.5333333333333333,
+          "exchange_charge": 0.9,
+          "extra_charge_on_statement": 0.5,
+          "transaction_charged_twice": 0.6666666666666666
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.6666666666666666,
+          "cash_withdrawal_charge": 0.3939393939393939,
+          "transfer_fee_charged": 0.5517241379310345,
+          "card_payment_wrong_exchange_rate": 0.76,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.6153846153846154,
+          "exchange_charge": 0.675,
+          "extra_charge_on_statement": 0.4838709677419355,
+          "transaction_charged_twice": 0.5714285714285714
+        },
+        "attributed_seconds": 21.20950368399963,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.15149645488571162
+      },
+      "smolfinal-standard": {
+        "confusion": [
+          [
+            19,
+            4,
+            0,
+            0,
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            19,
+            2,
+            0,
+            1,
+            0,
+            5,
+            2
+          ],
+          [
+            0,
+            4,
+            19,
+            1,
+            0,
+            4,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            21,
+            6,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            2,
+            20,
+            1,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            29,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            2,
+            0,
+            1,
+            1,
+            17,
+            5
+          ],
+          [
+            0,
+            4,
+            1,
+            0,
+            0,
+            0,
+            2,
+            23
+          ]
+        ],
+        "macro_f1": 0.6967357128450185,
+        "rare_recall": 0.6666666666666667,
+        "common_recall": 0.7055555555555554,
+        "accuracy": 0.6958333333333333,
+        "fit_s": 0.005961381999895821,
+        "score_s": 0.00028202899966345285,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "5c19ef46867bbdd860f2a0579e6636909e80cddbf7fe3e67c1f33691a27f16dd",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.6333333333333333,
+          "cash_withdrawal_charge": 0.6333333333333333,
+          "transfer_fee_charged": 0.6333333333333333,
+          "card_payment_wrong_exchange_rate": 0.7,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.6666666666666666,
+          "exchange_charge": 0.9666666666666667,
+          "extra_charge_on_statement": 0.5666666666666667,
+          "transaction_charged_twice": 0.7666666666666667
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.8260869565217391,
+          "cash_withdrawal_charge": 0.5,
+          "transfer_fee_charged": 0.7916666666666666,
+          "card_payment_wrong_exchange_rate": 0.875,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.6896551724137931,
+          "exchange_charge": 0.7837837837837838,
+          "extra_charge_on_statement": 0.6296296296296297,
+          "transaction_charged_twice": 0.6052631578947368
+        },
+        "attributed_seconds": 21.20970560899923,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.1270042252035882
+      },
+      "mini384": {
+        "confusion": [
+          [
+            29,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            26,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            27,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            6,
+            0,
+            1,
+            22,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            29,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            27,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "macro_f1": 0.9155468448777573,
+        "rare_recall": 0.95,
+        "common_recall": 0.9055555555555556,
+        "accuracy": 0.9166666666666666,
+        "fit_s": 0.004551274000277772,
+        "score_s": 0.000302284000099462,
+        "probe_bytes": 24640,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "39ffe95eea5857311e2f852eb1e755b7944192df986a36a9bcc9eadd657022df",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.9666666666666667,
+          "cash_withdrawal_charge": 1.0,
+          "transfer_fee_charged": 0.8666666666666667,
+          "card_payment_wrong_exchange_rate": 0.9,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.7333333333333333,
+          "exchange_charge": 0.9666666666666667,
+          "extra_charge_on_statement": 0.9,
+          "transaction_charged_twice": 1.0
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.90625,
+          "cash_withdrawal_charge": 0.8108108108108109,
+          "transfer_fee_charged": 1.0,
+          "card_payment_wrong_exchange_rate": 0.9310344827586207,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.9565217391304348,
+          "exchange_charge": 0.9354838709677419,
+          "extra_charge_on_statement": 0.9642857142857143,
+          "transaction_charged_twice": 0.8823529411764706
+        },
+        "attributed_seconds": 1.2051245580005343,
+        "raw_vector_bytes_per_row": 1536,
+        "seconds_per_correct": 0.005477838900002429
+      },
+      "modern768": {
+        "confusion": [
+          [
+            26,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            28,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            2,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            1,
+            0,
+            1,
+            24,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "macro_f1": 0.8894408363538453,
+        "rare_recall": 0.9,
+        "common_recall": 0.888888888888889,
+        "accuracy": 0.8916666666666667,
+        "fit_s": 0.007850155000141967,
+        "score_s": 0.0003671800000120129,
+        "probe_bytes": 49216,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "d9ef0c97a400954c4c923e37797dffcf6c0dd1ce1d917fd0ee036be7b55425d8",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.8666666666666667,
+          "cash_withdrawal_charge": 1.0,
+          "transfer_fee_charged": 0.8666666666666667,
+          "card_payment_wrong_exchange_rate": 0.9333333333333333,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.6666666666666666,
+          "exchange_charge": 1.0,
+          "extra_charge_on_statement": 0.8,
+          "transaction_charged_twice": 1.0
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.8125,
+          "cash_withdrawal_charge": 0.7894736842105263,
+          "transfer_fee_charged": 1.0,
+          "card_payment_wrong_exchange_rate": 0.9032258064516129,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.9523809523809523,
+          "exchange_charge": 0.9375,
+          "extra_charge_on_statement": 0.96,
+          "transaction_charged_twice": 0.8571428571428571
+        },
+        "attributed_seconds": 11.446790790999785,
+        "raw_vector_bytes_per_row": 3072,
+        "seconds_per_correct": 0.053489676593456936
+      },
+      "modern256": {
+        "confusion": [
+          [
+            28,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            25,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            28,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            0,
+            2,
+            21,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1,
+            1,
+            0,
+            1,
+            21,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "macro_f1": 0.8843057931080336,
+        "rare_recall": 0.85,
+        "common_recall": 0.9,
+        "accuracy": 0.8875,
+        "fit_s": 0.004452094000043871,
+        "score_s": 0.0003391879999981029,
+        "probe_bytes": 16448,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "eceaea1feee2e7e09140bd44c48bf5051d95bcb700b744d452136508bd19029e",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.9333333333333333,
+          "cash_withdrawal_charge": 1.0,
+          "transfer_fee_charged": 0.8333333333333334,
+          "card_payment_wrong_exchange_rate": 0.9333333333333333,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.7,
+          "exchange_charge": 1.0,
+          "extra_charge_on_statement": 0.7,
+          "transaction_charged_twice": 1.0
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.8235294117647058,
+          "cash_withdrawal_charge": 0.7894736842105263,
+          "transfer_fee_charged": 0.9615384615384616,
+          "card_payment_wrong_exchange_rate": 0.9032258064516129,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.9545454545454546,
+          "exchange_charge": 0.9375,
+          "extra_charge_on_statement": 0.9545454545454546,
+          "transaction_charged_twice": 0.8571428571428571
+        },
+        "attributed_seconds": 11.442806958999881,
+        "raw_vector_bytes_per_row": 1024,
+        "seconds_per_correct": 0.053722098399060475
+      },
+      "modern128": {
+        "confusion": [
+          [
+            29,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            27,
+            2,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            4,
+            0,
+            2,
+            23,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            3,
+            3,
+            0,
+            0,
+            0,
+            2,
+            20,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "macro_f1": 0.8887689542051564,
+        "rare_recall": 0.8333333333333333,
+        "common_recall": 0.9111111111111111,
+        "accuracy": 0.8916666666666667,
+        "fit_s": 0.007804068000041298,
+        "score_s": 0.0003378759997758607,
+        "probe_bytes": 8256,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "afcb8e091294b874c685a1f0d5748363566a61a92aad0d3a3e408964822caf68",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.9666666666666667,
+          "cash_withdrawal_charge": 1.0,
+          "transfer_fee_charged": 0.8333333333333334,
+          "card_payment_wrong_exchange_rate": 0.9,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.7666666666666667,
+          "exchange_charge": 1.0,
+          "extra_charge_on_statement": 0.6666666666666666,
+          "transaction_charged_twice": 1.0
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.8055555555555556,
+          "cash_withdrawal_charge": 0.8108108108108109,
+          "transfer_fee_charged": 1.0,
+          "card_payment_wrong_exchange_rate": 0.9310344827586207,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.92,
+          "exchange_charge": 0.9375,
+          "extra_charge_on_statement": 0.9523809523809523,
+          "transaction_charged_twice": 0.8571428571428571
+        },
+        "attributed_seconds": 11.44610546199965,
+        "raw_vector_bytes_per_row": 512,
+        "seconds_per_correct": 0.053486474121493696
+      },
+      "char": {
+        "confusion": [
+          [
+            26,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            27,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            26,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            3,
+            19,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            2,
+            27,
+            0,
+            0
+          ],
+          [
+            1,
+            3,
+            5,
+            0,
+            0,
+            0,
+            21,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            3,
+            26
+          ]
+        ],
+        "macro_f1": 0.8253857047372859,
+        "rare_recall": 0.7833333333333333,
+        "common_recall": 0.8388888888888889,
+        "accuracy": 0.825,
+        "fit_s": 0.07133805500006929,
+        "score_s": 0.00035962899983132957,
+        "probe_bytes": 422272,
+        "vocabulary_bytes_floor": 107523,
+        "prediction_sha256": "68f759d4a8cbba43354d5528c2a59b553726ce02040ff8f32703b38f67c45671",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.8666666666666667,
+          "cash_withdrawal_charge": 0.9,
+          "transfer_fee_charged": 0.8666666666666667,
+          "card_payment_wrong_exchange_rate": 0.8666666666666667,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.6333333333333333,
+          "exchange_charge": 0.9,
+          "extra_charge_on_statement": 0.7,
+          "transaction_charged_twice": 0.8666666666666667
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.8666666666666667,
+          "cash_withdrawal_charge": 0.6585365853658537,
+          "transfer_fee_charged": 0.7428571428571429,
+          "card_payment_wrong_exchange_rate": 0.8666666666666667,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.8260869565217391,
+          "exchange_charge": 0.9,
+          "extra_charge_on_statement": 0.84,
+          "transaction_charged_twice": 1.0
+        },
+        "attributed_seconds": 0.07169768399990062,
+        "raw_vector_bytes_per_row": null,
+        "seconds_per_correct": 0.0003621095151510132
+      }
+    },
+    "496": {
+      "smol8-raw": {
+        "confusion": [
+          [
+            18,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            3
+          ],
+          [
+            4,
+            18,
+            0,
+            0,
+            0,
+            4,
+            3,
+            1
+          ],
+          [
+            1,
+            0,
+            12,
+            0,
+            1,
+            7,
+            1,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            24,
+            2,
+            2,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            9,
+            16,
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            28,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            4,
+            21,
+            3
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            6,
+            2,
+            21
+          ]
+        ],
+        "macro_f1": 0.6597935075833652,
+        "rare_recall": 0.7,
+        "common_recall": 0.6444444444444445,
+        "accuracy": 0.6583333333333333,
+        "fit_s": 0.010778940999898623,
+        "score_s": 0.0003060259996345849,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "ae2e9353779a634319c88ff71e0543643bb98500637daf74f75b250e91a35ba9",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.6,
+          "cash_withdrawal_charge": 0.6,
+          "transfer_fee_charged": 0.4,
+          "card_payment_wrong_exchange_rate": 0.8,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.5333333333333333,
+          "exchange_charge": 0.9333333333333333,
+          "extra_charge_on_statement": 0.7,
+          "transaction_charged_twice": 0.7
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.782608695652174,
+          "cash_withdrawal_charge": 0.9,
+          "transfer_fee_charged": 0.75,
+          "card_payment_wrong_exchange_rate": 0.7272727272727273,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.8421052631578947,
+          "exchange_charge": 0.4666666666666667,
+          "extra_charge_on_statement": 0.7777777777777778,
+          "transaction_charged_twice": 0.5
+        },
+        "attributed_seconds": 21.213958279999133,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.13426555873417173
+      },
+      "smol8-center": {
+        "confusion": [
+          [
+            25,
+            0,
+            1,
+            0,
+            0,
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            27,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            25,
+            0,
+            1,
+            3,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            25,
+            2,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            2,
+            27,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            29,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            3,
+            0,
+            0,
+            4,
+            20,
+            1
+          ],
+          [
+            0,
+            2,
+            1,
+            0,
+            0,
+            3,
+            2,
+            22
+          ]
+        ],
+        "macro_f1": 0.832896385205017,
+        "rare_recall": 0.7,
+        "common_recall": 0.8777777777777779,
+        "accuracy": 0.8333333333333334,
+        "fit_s": 0.01976263699998526,
+        "score_s": 0.0003577319998839812,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "72e5969efb54eedc8012c98bf55aba2908c8a4f4625f47d71479cd75e9feb214",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.8333333333333334,
+          "cash_withdrawal_charge": 0.9,
+          "transfer_fee_charged": 0.8333333333333334,
+          "card_payment_wrong_exchange_rate": 0.8333333333333334,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.9,
+          "exchange_charge": 0.9666666666666667,
+          "extra_charge_on_statement": 0.6666666666666666,
+          "transaction_charged_twice": 0.7333333333333333
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.9259259259259259,
+          "cash_withdrawal_charge": 0.8709677419354839,
+          "transfer_fee_charged": 0.7575757575757576,
+          "card_payment_wrong_exchange_rate": 0.9259259259259259,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.9,
+          "exchange_charge": 0.7073170731707317,
+          "extra_charge_on_statement": 0.8,
+          "transaction_charged_twice": 0.8461538461538461
+        },
+        "attributed_seconds": 21.224347519999355,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.10612173759999678
+      },
+      "smol8-standard": {
+        "confusion": [
+          [
+            27,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            27,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            27,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            27,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            2,
+            27,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            28,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            5,
+            0,
+            0,
+            0,
+            18,
+            1
+          ],
+          [
+            0,
+            2,
+            2,
+            0,
+            0,
+            0,
+            3,
+            23
+          ]
+        ],
+        "macro_f1": 0.848835575360406,
+        "rare_recall": 0.6833333333333333,
+        "common_recall": 0.9055555555555556,
+        "accuracy": 0.85,
+        "fit_s": 0.017667047000031744,
+        "score_s": 0.0002973159998873598,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "ca7da99d42d8280d7e0fd58761a8ed3e234c55297e207222347babacf907263b",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.9,
+          "cash_withdrawal_charge": 0.9,
+          "transfer_fee_charged": 0.9,
+          "card_payment_wrong_exchange_rate": 0.9,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.9,
+          "exchange_charge": 0.9333333333333333,
+          "extra_charge_on_statement": 0.6,
+          "transaction_charged_twice": 0.7666666666666667
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.7714285714285715,
+          "cash_withdrawal_charge": 0.9,
+          "transfer_fee_charged": 0.6923076923076923,
+          "card_payment_wrong_exchange_rate": 0.9,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.9310344827586207,
+          "exchange_charge": 0.9655172413793104,
+          "extra_charge_on_statement": 0.8571428571428571,
+          "transaction_charged_twice": 0.8518518518518519
+        },
+        "attributed_seconds": 21.222194704999765,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.10403036620097925
+      },
+      "smol15-raw": {
+        "confusion": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            24,
+            1,
+            4
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            20,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            20,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            6,
+            3,
+            16,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            9,
+            11,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            27,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            4,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            16,
+            0,
+            14
+          ]
+        ],
+        "macro_f1": 0.22930915634825325,
+        "rare_recall": 0.3,
+        "common_recall": 0.25555555555555554,
+        "accuracy": 0.26666666666666666,
+        "fit_s": 0.004632157000287407,
+        "score_s": 0.00028616700001293793,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "e8fac7ea041b2781be4f3a4c775135b196d7097d3a9ef4ae3a3058b0586994c3",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.03333333333333333,
+          "cash_withdrawal_charge": 0.03333333333333333,
+          "transfer_fee_charged": 0.06666666666666667,
+          "card_payment_wrong_exchange_rate": 0.2,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.3,
+          "exchange_charge": 0.9,
+          "extra_charge_on_statement": 0.13333333333333333,
+          "transaction_charged_twice": 0.4666666666666667
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.5,
+          "cash_withdrawal_charge": 1.0,
+          "transfer_fee_charged": 0.5,
+          "card_payment_wrong_exchange_rate": 0.6666666666666666,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.6923076923076923,
+          "exchange_charge": 0.17532467532467533,
+          "extra_charge_on_statement": 0.8,
+          "transaction_charged_twice": 0.2692307692307692
+        },
+        "attributed_seconds": 21.207175844000176,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.33136212256250275
+      },
+      "smol15-center": {
+        "confusion": [
+          [
+            9,
+            0,
+            0,
+            0,
+            4,
+            13,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0,
+            11,
+            12,
+            3,
+            1
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            10,
+            13,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6,
+            16,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            23,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            6,
+            22,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            5,
+            13,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            13,
+            13,
+            0,
+            4
+          ]
+        ],
+        "macro_f1": 0.3107597219683088,
+        "rare_recall": 0.26666666666666666,
+        "common_recall": 0.36111111111111116,
+        "accuracy": 0.3375,
+        "fit_s": 0.015579222999804188,
+        "score_s": 0.00030646999994132784,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "57aa3bbe91635066e698e305a1f4d1e9cf8a2745608f93e12f7f029c2eb5fc7c",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.3,
+          "cash_withdrawal_charge": 0.03333333333333333,
+          "transfer_fee_charged": 0.13333333333333333,
+          "card_payment_wrong_exchange_rate": 0.2,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.7666666666666667,
+          "exchange_charge": 0.7333333333333333,
+          "extra_charge_on_statement": 0.4,
+          "transaction_charged_twice": 0.13333333333333333
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.8181818181818182,
+          "cash_withdrawal_charge": 1.0,
+          "transfer_fee_charged": 0.8,
+          "card_payment_wrong_exchange_rate": 1.0,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.26136363636363635,
+          "exchange_charge": 0.21782178217821782,
+          "extra_charge_on_statement": 0.631578947368421,
+          "transaction_charged_twice": 0.4444444444444444
+        },
+        "attributed_seconds": 21.219004243999734,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.2619630153580214
+      },
+      "smol15-standard": {
+        "confusion": [
+          [
+            24,
+            0,
+            2,
+            0,
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            29,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            25,
+            0,
+            2,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            3,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            4,
+            24,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            29,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            5,
+            0,
+            1,
+            1,
+            18,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            2,
+            2,
+            24
+          ]
+        ],
+        "macro_f1": 0.8227058841472888,
+        "rare_recall": 0.7,
+        "common_recall": 0.8666666666666667,
+        "accuracy": 0.825,
+        "fit_s": 0.019821436000256654,
+        "score_s": 0.0003457369998614013,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "843eb22c376f0410787351c17331a1918eef859397d930c8e94f315c8824626f",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.8,
+          "cash_withdrawal_charge": 0.9666666666666667,
+          "transfer_fee_charged": 0.8333333333333334,
+          "card_payment_wrong_exchange_rate": 0.8333333333333334,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.8,
+          "exchange_charge": 0.9666666666666667,
+          "extra_charge_on_statement": 0.6,
+          "transaction_charged_twice": 0.8
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.9230769230769231,
+          "cash_withdrawal_charge": 0.8787878787878788,
+          "transfer_fee_charged": 0.7575757575757576,
+          "card_payment_wrong_exchange_rate": 0.8620689655172413,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.75,
+          "exchange_charge": 0.7435897435897436,
+          "extra_charge_on_statement": 0.8571428571428571,
+          "transaction_charged_twice": 0.8888888888888888
+        },
+        "attributed_seconds": 21.22365671500029,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.10719018542929439
+      },
+      "smolfinal-raw": {
+        "confusion": [
+          [
+            18,
+            1,
+            0,
+            0,
+            0,
+            3,
+            4,
+            4
+          ],
+          [
+            3,
+            13,
+            2,
+            0,
+            3,
+            2,
+            5,
+            2
+          ],
+          [
+            4,
+            6,
+            10,
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            0,
+            21,
+            4,
+            2,
+            1,
+            1
+          ],
+          [
+            0,
+            3,
+            0,
+            13,
+            10,
+            2,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            26,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            3,
+            0,
+            0,
+            2,
+            14,
+            6
+          ],
+          [
+            1,
+            3,
+            2,
+            0,
+            1,
+            2,
+            3,
+            18
+          ]
+        ],
+        "macro_f1": 0.5314674519231577,
+        "rare_recall": 0.5333333333333333,
+        "common_recall": 0.5444444444444444,
+        "accuracy": 0.5416666666666666,
+        "fit_s": 0.021120674000030704,
+        "score_s": 0.00033266500031459145,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "3b85941085b5964353d269d0b20d83a130f08515f99f839c4248b4deff359575",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.6,
+          "cash_withdrawal_charge": 0.43333333333333335,
+          "transfer_fee_charged": 0.3333333333333333,
+          "card_payment_wrong_exchange_rate": 0.7,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.3333333333333333,
+          "exchange_charge": 0.8666666666666667,
+          "extra_charge_on_statement": 0.4666666666666667,
+          "transaction_charged_twice": 0.6
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.6428571428571429,
+          "cash_withdrawal_charge": 0.41935483870967744,
+          "transfer_fee_charged": 0.5555555555555556,
+          "card_payment_wrong_exchange_rate": 0.6176470588235294,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.5263157894736842,
+          "exchange_charge": 0.6341463414634146,
+          "extra_charge_on_statement": 0.4117647058823529,
+          "transaction_charged_twice": 0.5142857142857142
+        },
+        "attributed_seconds": 21.223728033000043,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.16325944640769263
+      },
+      "smolfinal-center": {
+        "confusion": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0,
+            3,
+            2,
+            3
+          ],
+          [
+            2,
+            20,
+            3,
+            0,
+            2,
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            20,
+            0,
+            0,
+            4,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            23,
+            3,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            4,
+            22,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            28,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            6,
+            1,
+            1,
+            2,
+            13,
+            4
+          ],
+          [
+            1,
+            3,
+            3,
+            0,
+            1,
+            1,
+            1,
+            20
+          ]
+        ],
+        "macro_f1": 0.6954348375239952,
+        "rare_recall": 0.55,
+        "common_recall": 0.75,
+        "accuracy": 0.7,
+        "fit_s": 0.022324875999856886,
+        "score_s": 0.00030800300010014325,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "3026d7d0f25cb36a58b4b25e5bdbbe50a28b7586e3ceea7a0cb0784ec006ea8e",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.7333333333333333,
+          "cash_withdrawal_charge": 0.6666666666666666,
+          "transfer_fee_charged": 0.6666666666666666,
+          "card_payment_wrong_exchange_rate": 0.7666666666666667,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.7333333333333333,
+          "exchange_charge": 0.9333333333333333,
+          "extra_charge_on_statement": 0.43333333333333335,
+          "transaction_charged_twice": 0.6666666666666666
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.7586206896551724,
+          "cash_withdrawal_charge": 0.6451612903225806,
+          "transfer_fee_charged": 0.6060606060606061,
+          "card_payment_wrong_exchange_rate": 0.8214285714285714,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.7586206896551724,
+          "exchange_charge": 0.6829268292682927,
+          "extra_charge_on_statement": 0.6190476190476191,
+          "transaction_charged_twice": 0.7142857142857143
+        },
+        "attributed_seconds": 21.225614237999707,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.1263429418928554
+      },
+      "smolfinal-standard": {
+        "confusion": [
+          [
+            24,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            3
+          ],
+          [
+            1,
+            24,
+            2,
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            24,
+            0,
+            0,
+            3,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            26,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            4,
+            23,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            29,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            7,
+            0,
+            1,
+            1,
+            14,
+            4
+          ],
+          [
+            1,
+            3,
+            3,
+            0,
+            1,
+            0,
+            2,
+            20
+          ]
+        ],
+        "macro_f1": 0.7622595366956411,
+        "rare_recall": 0.5666666666666667,
+        "common_recall": 0.8333333333333335,
+        "accuracy": 0.7666666666666667,
+        "fit_s": 0.019169031999808794,
+        "score_s": 0.0003703429997585772,
+        "probe_bytes": 36928,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "7ba2329ce197977e4c9c4aaa5ff456165b5288dcd94b602c8faf7f6822f3b65b",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.8,
+          "cash_withdrawal_charge": 0.8,
+          "transfer_fee_charged": 0.8,
+          "card_payment_wrong_exchange_rate": 0.8666666666666667,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.7666666666666667,
+          "exchange_charge": 0.9666666666666667,
+          "extra_charge_on_statement": 0.4666666666666667,
+          "transaction_charged_twice": 0.6666666666666666
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.8571428571428571,
+          "cash_withdrawal_charge": 0.7741935483870968,
+          "transfer_fee_charged": 0.6153846153846154,
+          "card_payment_wrong_exchange_rate": 0.8666666666666667,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.8214285714285714,
+          "exchange_charge": 0.8055555555555556,
+          "extra_charge_on_statement": 0.7368421052631579,
+          "transaction_charged_twice": 0.6896551724137931
+        },
+        "attributed_seconds": 21.223001572999237,
+        "raw_vector_bytes_per_row": 2304,
+        "seconds_per_correct": 0.11534239985325673
+      },
+      "mini384": {
+        "confusion": [
+          [
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            27,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            29,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            1,
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            29,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            27,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "macro_f1": 0.9455132834968509,
+        "rare_recall": 0.95,
+        "common_recall": 0.9444444444444445,
+        "accuracy": 0.9458333333333333,
+        "fit_s": 0.01391868600012458,
+        "score_s": 0.00022740800022802432,
+        "probe_bytes": 24640,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "1852d15ffa4b70805d89cb9d1353eb7b3da9340acc4557ec517970af193678d1",
+        "per_class_recall": {
+          "card_payment_fee_charged": 1.0,
+          "cash_withdrawal_charge": 1.0,
+          "transfer_fee_charged": 0.9,
+          "card_payment_wrong_exchange_rate": 0.9666666666666667,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.8333333333333334,
+          "exchange_charge": 0.9666666666666667,
+          "extra_charge_on_statement": 0.9,
+          "transaction_charged_twice": 1.0
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.8823529411764706,
+          "cash_withdrawal_charge": 0.8823529411764706,
+          "transfer_fee_charged": 1.0,
+          "card_payment_wrong_exchange_rate": 0.9354838709677419,
+          "wrong_exchange_rate_for_cash_withdrawal": 1.0,
+          "exchange_charge": 1.0,
+          "extra_charge_on_statement": 0.9642857142857143,
+          "transaction_charged_twice": 0.9375
+        },
+        "attributed_seconds": 1.2144170940005097,
+        "raw_vector_bytes_per_row": 1536,
+        "seconds_per_correct": 0.005349855039649822
+      },
+      "modern768": {
+        "confusion": [
+          [
+            29,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            27,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            29,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            2,
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            26,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "macro_f1": 0.9415648881164203,
+        "rare_recall": 0.9333333333333333,
+        "common_recall": 0.9444444444444445,
+        "accuracy": 0.9416666666666667,
+        "fit_s": 0.02074035499981619,
+        "score_s": 0.0004553630001282727,
+        "probe_bytes": 49216,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "9b581d189381c275b3a020198656aa4f1845a36aedb599dcf8fd152a172beb70",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.9666666666666667,
+          "cash_withdrawal_charge": 1.0,
+          "transfer_fee_charged": 0.9,
+          "card_payment_wrong_exchange_rate": 0.9666666666666667,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.8333333333333334,
+          "exchange_charge": 1.0,
+          "extra_charge_on_statement": 0.8666666666666667,
+          "transaction_charged_twice": 1.0
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.8285714285714286,
+          "cash_withdrawal_charge": 0.9090909090909091,
+          "transfer_fee_charged": 1.0,
+          "card_payment_wrong_exchange_rate": 0.90625,
+          "wrong_exchange_rate_for_cash_withdrawal": 1.0,
+          "exchange_charge": 1.0,
+          "extra_charge_on_statement": 0.9629629629629629,
+          "transaction_charged_twice": 0.967741935483871
+        },
+        "attributed_seconds": 11.459769173999575,
+        "raw_vector_bytes_per_row": 3072,
+        "seconds_per_correct": 0.050706943247785734
+      },
+      "modern256": {
+        "confusion": [
+          [
+            29,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            28,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            2,
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            3,
+            0,
+            1,
+            22,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "macro_f1": 0.9151477867511737,
+        "rare_recall": 0.8666666666666667,
+        "common_recall": 0.9333333333333332,
+        "accuracy": 0.9166666666666666,
+        "fit_s": 0.011410571999931562,
+        "score_s": 0.00021762500000477303,
+        "probe_bytes": 16448,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "1664b038b06307ac80f44f83b83434037d1add26c3e6bd9fa5c5db9a9ab0a106",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.9666666666666667,
+          "cash_withdrawal_charge": 1.0,
+          "transfer_fee_charged": 0.8666666666666667,
+          "card_payment_wrong_exchange_rate": 0.9333333333333333,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.8333333333333334,
+          "exchange_charge": 1.0,
+          "extra_charge_on_statement": 0.7333333333333333,
+          "transaction_charged_twice": 1.0
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.8285714285714286,
+          "cash_withdrawal_charge": 0.9090909090909091,
+          "transfer_fee_charged": 1.0,
+          "card_payment_wrong_exchange_rate": 0.8484848484848485,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.9615384615384616,
+          "exchange_charge": 0.967741935483871,
+          "extra_charge_on_statement": 0.9565217391304348,
+          "transaction_charged_twice": 0.9090909090909091
+        },
+        "attributed_seconds": 11.449643873999776,
+        "raw_vector_bytes_per_row": 1024,
+        "seconds_per_correct": 0.05204383579090807
+      },
+      "modern128": {
+        "confusion": [
+          [
+            28,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            26,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            28,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            2,
+            26,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            1,
+            0,
+            2,
+            22,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "macro_f1": 0.9148530729402631,
+        "rare_recall": 0.8666666666666667,
+        "common_recall": 0.9333333333333332,
+        "accuracy": 0.9166666666666666,
+        "fit_s": 0.006187795999721857,
+        "score_s": 0.00017468099986217567,
+        "probe_bytes": 8256,
+        "vocabulary_bytes_floor": 0,
+        "prediction_sha256": "e8b8a842aaaf4a15370474a1e61306ade498da33249ac617d9c828c6f7fbe47a",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.9333333333333333,
+          "cash_withdrawal_charge": 1.0,
+          "transfer_fee_charged": 0.8666666666666667,
+          "card_payment_wrong_exchange_rate": 0.9333333333333333,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.8666666666666667,
+          "exchange_charge": 1.0,
+          "extra_charge_on_statement": 0.7333333333333333,
+          "transaction_charged_twice": 1.0
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.875,
+          "cash_withdrawal_charge": 0.8823529411764706,
+          "transfer_fee_charged": 0.9629629629629629,
+          "card_payment_wrong_exchange_rate": 0.875,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.9629629629629629,
+          "exchange_charge": 0.9375,
+          "extra_charge_on_statement": 0.9565217391304348,
+          "transaction_charged_twice": 0.9090909090909091
+        },
+        "attributed_seconds": 11.444325994999417,
+        "raw_vector_bytes_per_row": 512,
+        "seconds_per_correct": 0.052019663613633714
+      },
+      "char": {
+        "confusion": [
+          [
+            28,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            26,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            25,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            1,
+            26,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            1,
+            27,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            3,
+            1,
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            2,
+            0,
+            2,
+            0,
+            1,
+            0,
+            2,
+            23
+          ]
+        ],
+        "macro_f1": 0.8532237922769526,
+        "rare_recall": 0.7166666666666667,
+        "common_recall": 0.9,
+        "accuracy": 0.8541666666666666,
+        "fit_s": 0.18010405399991214,
+        "score_s": 0.00043853899978785194,
+        "probe_bytes": 814528,
+        "vocabulary_bytes_floor": 208590,
+        "prediction_sha256": "0e9673678fa1fea98e07ff775b5ab26b4f3c26b04164fec91921aa5e65430af1",
+        "per_class_recall": {
+          "card_payment_fee_charged": 0.9333333333333333,
+          "cash_withdrawal_charge": 1.0,
+          "transfer_fee_charged": 0.8666666666666667,
+          "card_payment_wrong_exchange_rate": 0.8333333333333334,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.8666666666666667,
+          "exchange_charge": 0.9,
+          "extra_charge_on_statement": 0.6666666666666666,
+          "transaction_charged_twice": 0.7666666666666667
+        },
+        "per_class_precision": {
+          "card_payment_fee_charged": 0.717948717948718,
+          "cash_withdrawal_charge": 0.8571428571428571,
+          "transfer_fee_charged": 0.8125,
+          "card_payment_wrong_exchange_rate": 0.8333333333333334,
+          "wrong_exchange_rate_for_cash_withdrawal": 0.8666666666666667,
+          "exchange_charge": 0.9310344827586207,
+          "extra_charge_on_statement": 0.9090909090909091,
+          "transaction_charged_twice": 1.0
+        },
+        "attributed_seconds": 0.1805425929997,
+        "raw_vector_bytes_per_row": null,
+        "seconds_per_correct": 0.0008806955756082926
+      }
+    }
+  },
+  "candidate_internal_s": 36.06245551100028,
+  "candidate_shell_s": 40.445,
+  "asset_verification_s": 0.3423627160000251,
+  "peak_kib": 1380824,
+  "audit": {
+    "source_rows": 736,
+    "verified_asset_count": 15,
+    "mean_pool_spots": 40,
+    "reconstructed_representation_rows": 9568,
+    "replayed_predictions": 6720,
+    "controls_rejected": [
+      "label",
+      "group",
+      "prediction",
+      "missing",
+      "macro",
+      "dimension"
+    ],
+    "array_sha256": "ca06d678e5cb989b6bde63f39035fd09a0169c0ab2dd50481fd6e932048cfbc9",
+    "receipt_sha256": "19faac70e23f070af374feae3fe3a8a2e7a5010db72dec67b4367b12325521a6",
+    "elapsed_s": 2.0791311250000035,
+    "scope": "Independent source and numpy feature audit; independent probe fits using verified stored features; not independent transformer implementation."
+  },
+  "repeat": {
+    "scope": "First 8 train/test per model, using 16-row batches to preserve ONNX padding; 3 decoder layers and 2 encoders.",
+    "results": {
+      "smol8": {
+        "rows": 16,
+        "exact": true,
+        "max_abs": 0.0,
+        "within_tol": true
+      },
+      "smol15": {
+        "rows": 16,
+        "exact": true,
+        "max_abs": 0.0,
+        "within_tol": true
+      },
+      "smolfinal": {
+        "rows": 16,
+        "exact": true,
+        "max_abs": 0.0,
+        "within_tol": true
+      },
+      "mini": {
+        "rows": 16,
+        "exact": true,
+        "max_abs": 0.0,
+        "within_tol": true
+      },
+      "modern": {
+        "rows": 16,
+        "exact": true,
+        "max_abs": 0.0,
+        "within_tol": true
+      }
+    },
+    "elapsed_s": 3.0015663990002395
+  }
+}

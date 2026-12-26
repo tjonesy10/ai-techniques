@@ -365,6 +365,52 @@ Scope: Same 160 held-out intents and 136 labels; measured attributed setup/extra
 | l1-top16 | [X109](../runs/) / RUN-X109-heldout-001 | 0.1344061425169768 macro_f1_136_labels | 20.486049797999385 seconds | measured | no | FP-X109-dense, FP-X109-pca, FP-X109-projection, FP-X109-random, FP-X109-char |
 | char | [X109](../runs/) / RUN-X109-heldout-001 | 0.8437445108927542 macro_f1_136_labels | 0.056775651999942056 seconds | measured | yes | — |
 
+## x110-136-macro-f1
+
+![x110-136-macro-f1 frontier](frontier/x110-136-macro-f1.svg)
+
+Scope: Same 240 balanced held-out intents and 136 labels, all 736 rows extracted for neural arms; full attributable cold load, transform, fit, predict; excludes asset fetching, audit and external model training..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| smol8-raw | [X110](../runs/) / RUN-X110-heldout-001 | 0.606193606230371 macro_f1_136_labels | 21.210142143999747 seconds | measured | no | FP-X110-smol15-standard-macro_f1, FP-X110-smolfinal-standard-macro_f1, FP-X110-mini384-macro_f1, FP-X110-modern768-macro_f1, FP-X110-modern256-macro_f1, FP-X110-modern128-macro_f1, FP-X110-char-macro_f1 |
+| smol8-center | [X110](../runs/) / RUN-X110-heldout-001 | 0.6664357308739762 macro_f1_136_labels | 21.211636565999925 seconds | measured | no | FP-X110-smol8-standard-macro_f1, FP-X110-smolfinal-standard-macro_f1, FP-X110-mini384-macro_f1, FP-X110-modern768-macro_f1, FP-X110-modern256-macro_f1, FP-X110-modern128-macro_f1, FP-X110-char-macro_f1 |
+| smol8-standard | [X110](../runs/) / RUN-X110-heldout-001 | 0.8052598501527976 macro_f1_136_labels | 21.21087765600032 seconds | measured | no | FP-X110-mini384-macro_f1, FP-X110-modern768-macro_f1, FP-X110-modern256-macro_f1, FP-X110-modern128-macro_f1, FP-X110-char-macro_f1 |
+| smol15-raw | [X110](../runs/) / RUN-X110-heldout-001 | 0.2075905215298933 macro_f1_136_labels | 21.20505653200007 seconds | measured | no | FP-X110-mini384-macro_f1, FP-X110-modern768-macro_f1, FP-X110-modern256-macro_f1, FP-X110-modern128-macro_f1, FP-X110-char-macro_f1 |
+| smol15-center | [X110](../runs/) / RUN-X110-heldout-001 | 0.19619879047022382 macro_f1_136_labels | 21.209409421000146 seconds | measured | no | FP-X110-smol15-raw-macro_f1, FP-X110-mini384-macro_f1, FP-X110-modern768-macro_f1, FP-X110-modern256-macro_f1, FP-X110-modern128-macro_f1, FP-X110-char-macro_f1 |
+| smol15-standard | [X110](../runs/) / RUN-X110-heldout-001 | 0.6413434379497798 macro_f1_136_labels | 21.209681890999946 seconds | measured | no | FP-X110-mini384-macro_f1, FP-X110-modern768-macro_f1, FP-X110-modern256-macro_f1, FP-X110-modern128-macro_f1, FP-X110-char-macro_f1 |
+| smolfinal-raw | [X110](../runs/) / RUN-X110-heldout-001 | 0.5245343573288921 macro_f1_136_labels | 21.209866345999217 seconds | measured | no | FP-X110-smol15-standard-macro_f1, FP-X110-smolfinal-center-macro_f1, FP-X110-smolfinal-standard-macro_f1, FP-X110-mini384-macro_f1, FP-X110-modern768-macro_f1, FP-X110-modern256-macro_f1, FP-X110-modern128-macro_f1, FP-X110-char-macro_f1 |
+| smolfinal-center | [X110](../runs/) / RUN-X110-heldout-001 | 0.580630628717107 macro_f1_136_labels | 21.20950368399963 seconds | measured | no | FP-X110-mini384-macro_f1, FP-X110-modern768-macro_f1, FP-X110-modern256-macro_f1, FP-X110-modern128-macro_f1, FP-X110-char-macro_f1 |
+| smolfinal-standard | [X110](../runs/) / RUN-X110-heldout-001 | 0.6967357128450185 macro_f1_136_labels | 21.20970560899923 seconds | measured | no | FP-X110-mini384-macro_f1, FP-X110-modern768-macro_f1, FP-X110-modern256-macro_f1, FP-X110-modern128-macro_f1, FP-X110-char-macro_f1 |
+| mini384 | [X110](../runs/) / RUN-X110-heldout-001 | 0.9155468448777573 macro_f1_136_labels | 1.2051245580005343 seconds | measured | yes | — |
+| modern768 | [X110](../runs/) / RUN-X110-heldout-001 | 0.8894408363538453 macro_f1_136_labels | 11.446790790999785 seconds | measured | no | FP-X110-mini384-macro_f1 |
+| modern256 | [X110](../runs/) / RUN-X110-heldout-001 | 0.8843057931080336 macro_f1_136_labels | 11.442806958999881 seconds | measured | no | FP-X110-mini384-macro_f1 |
+| modern128 | [X110](../runs/) / RUN-X110-heldout-001 | 0.8887689542051564 macro_f1_136_labels | 11.44610546199965 seconds | measured | no | FP-X110-mini384-macro_f1 |
+| char | [X110](../runs/) / RUN-X110-heldout-001 | 0.8253857047372859 macro_f1_136_labels | 0.07169768399990062 seconds | measured | yes | — |
+
+## x110-136-rare-recall
+
+![x110-136-rare-recall frontier](frontier/x110-136-rare-recall.svg)
+
+Scope: Same 240 balanced held-out intents and 136 labels, all 736 rows extracted for neural arms; full attributable cold load, transform, fit, predict; excludes asset fetching, audit and external model training..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| smol8-raw | [X110](../runs/) / RUN-X110-heldout-001 | 0.6166666666666667 rare_recall_136_labels | 21.210142143999747 seconds | measured | no | FP-X110-smol15-standard-rare_recall, FP-X110-smolfinal-standard-rare_recall, FP-X110-mini384-rare_recall, FP-X110-modern768-rare_recall, FP-X110-modern256-rare_recall, FP-X110-modern128-rare_recall, FP-X110-char-rare_recall |
+| smol8-center | [X110](../runs/) / RUN-X110-heldout-001 | 0.6 rare_recall_136_labels | 21.211636565999925 seconds | measured | no | FP-X110-smol8-raw-rare_recall, FP-X110-smol8-standard-rare_recall, FP-X110-smol15-standard-rare_recall, FP-X110-smolfinal-standard-rare_recall, FP-X110-mini384-rare_recall, FP-X110-modern768-rare_recall, FP-X110-modern256-rare_recall, FP-X110-modern128-rare_recall, FP-X110-char-rare_recall |
+| smol8-standard | [X110](../runs/) / RUN-X110-heldout-001 | 0.7833333333333333 rare_recall_136_labels | 21.21087765600032 seconds | measured | no | FP-X110-mini384-rare_recall, FP-X110-modern768-rare_recall, FP-X110-modern256-rare_recall, FP-X110-modern128-rare_recall, FP-X110-char-rare_recall |
+| smol15-raw | [X110](../runs/) / RUN-X110-heldout-001 | 0.15 rare_recall_136_labels | 21.20505653200007 seconds | measured | no | FP-X110-mini384-rare_recall, FP-X110-modern768-rare_recall, FP-X110-modern256-rare_recall, FP-X110-modern128-rare_recall, FP-X110-char-rare_recall |
+| smol15-center | [X110](../runs/) / RUN-X110-heldout-001 | 0.11666666666666667 rare_recall_136_labels | 21.209409421000146 seconds | measured | no | FP-X110-smol15-raw-rare_recall, FP-X110-mini384-rare_recall, FP-X110-modern768-rare_recall, FP-X110-modern256-rare_recall, FP-X110-modern128-rare_recall, FP-X110-char-rare_recall |
+| smol15-standard | [X110](../runs/) / RUN-X110-heldout-001 | 0.75 rare_recall_136_labels | 21.209681890999946 seconds | measured | no | FP-X110-mini384-rare_recall, FP-X110-modern768-rare_recall, FP-X110-modern256-rare_recall, FP-X110-modern128-rare_recall, FP-X110-char-rare_recall |
+| smolfinal-raw | [X110](../runs/) / RUN-X110-heldout-001 | 0.5666666666666667 rare_recall_136_labels | 21.209866345999217 seconds | measured | no | FP-X110-smol15-standard-rare_recall, FP-X110-smolfinal-center-rare_recall, FP-X110-smolfinal-standard-rare_recall, FP-X110-mini384-rare_recall, FP-X110-modern768-rare_recall, FP-X110-modern256-rare_recall, FP-X110-modern128-rare_recall, FP-X110-char-rare_recall |
+| smolfinal-center | [X110](../runs/) / RUN-X110-heldout-001 | 0.5833333333333333 rare_recall_136_labels | 21.20950368399963 seconds | measured | no | FP-X110-mini384-rare_recall, FP-X110-modern768-rare_recall, FP-X110-modern256-rare_recall, FP-X110-modern128-rare_recall, FP-X110-char-rare_recall |
+| smolfinal-standard | [X110](../runs/) / RUN-X110-heldout-001 | 0.6666666666666667 rare_recall_136_labels | 21.20970560899923 seconds | measured | no | FP-X110-smol15-standard-rare_recall, FP-X110-mini384-rare_recall, FP-X110-modern768-rare_recall, FP-X110-modern256-rare_recall, FP-X110-modern128-rare_recall, FP-X110-char-rare_recall |
+| mini384 | [X110](../runs/) / RUN-X110-heldout-001 | 0.95 rare_recall_136_labels | 1.2051245580005343 seconds | measured | yes | — |
+| modern768 | [X110](../runs/) / RUN-X110-heldout-001 | 0.9 rare_recall_136_labels | 11.446790790999785 seconds | measured | no | FP-X110-mini384-rare_recall |
+| modern256 | [X110](../runs/) / RUN-X110-heldout-001 | 0.85 rare_recall_136_labels | 11.442806958999881 seconds | measured | no | FP-X110-mini384-rare_recall |
+| modern128 | [X110](../runs/) / RUN-X110-heldout-001 | 0.8333333333333333 rare_recall_136_labels | 11.44610546199965 seconds | measured | no | FP-X110-mini384-rare_recall, FP-X110-modern256-rare_recall |
+| char | [X110](../runs/) / RUN-X110-heldout-001 | 0.7833333333333333 rare_recall_136_labels | 0.07169768399990062 seconds | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)
