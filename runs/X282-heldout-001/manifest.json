@@ -1,0 +1,934 @@
+{
+  "counts": {
+    "relevant": {
+      "raw": 1053,
+      "structure": 754,
+      "length": 4,
+      "eligible": 295
+    },
+    "irrelevant": {
+      "raw": 882,
+      "structure": 821,
+      "length": 2,
+      "eligible": 59
+    }
+  },
+  "selection": [
+    "live_multiple_245-109-0",
+    "live_multiple_831-178-6",
+    "live_multiple_838-178-13",
+    "live_multiple_1007-236-0",
+    "live_multiple_593-157-14",
+    "live_multiple_1032-260-0",
+    "live_multiple_712-164-28",
+    "live_multiple_398-139-2",
+    "live_irrelevance_795-304-0",
+    "live_irrelevance_600-193-2",
+    "live_irrelevance_668-213-0",
+    "live_irrelevance_777-286-0",
+    "live_irrelevance_666-212-0",
+    "live_irrelevance_534-166-0",
+    "live_irrelevance_776-285-0",
+    "live_irrelevance_782-291-0"
+  ],
+  "setup_cpu_s": 0.180217405,
+  "lexical_cpu_s": 0.002872131999999944,
+  "rows": [
+    {
+      "key": "live_multiple_245-109-0|description|original",
+      "id": "live_multiple_245-109-0",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        null,
+        1,
+        2,
+        0
+      ],
+      "baseline": 0,
+      "prompt_sha256": "4a1d2bed5149a98c2ce263f5aa3b808e145137e46b3a99a413f1406b36db17fa"
+    },
+    {
+      "key": "live_multiple_245-109-0|description|reverse",
+      "id": "live_multiple_245-109-0",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        0,
+        2,
+        1,
+        null
+      ],
+      "baseline": 0,
+      "prompt_sha256": "79d371ceb25b4533b95564cc25a8f8116e6ee3fb039d3215343606cd542a16a3"
+    },
+    {
+      "key": "live_multiple_245-109-0|schema|original",
+      "id": "live_multiple_245-109-0",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        null,
+        1,
+        2,
+        0
+      ],
+      "baseline": 0,
+      "prompt_sha256": "e4c84b46e3674b6d18d79e4e3299ffbbb1b972411c4de9a77a7d588571d98432"
+    },
+    {
+      "key": "live_multiple_245-109-0|schema|reverse",
+      "id": "live_multiple_245-109-0",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        0,
+        2,
+        1,
+        null
+      ],
+      "baseline": 0,
+      "prompt_sha256": "d5bd8337294c4cf3c74ec18550d2e7610c2aa328c3034c6f258b5cfac14023c2"
+    },
+    {
+      "key": "live_multiple_831-178-6|description|original",
+      "id": "live_multiple_831-178-6",
+      "cohort": "relevant",
+      "target": 1,
+      "choices": [
+        null,
+        2,
+        1,
+        0
+      ],
+      "baseline": 2,
+      "prompt_sha256": "5d804601a8e93707461d3907cbea63f320894de15b8dc20380c73de189914534"
+    },
+    {
+      "key": "live_multiple_831-178-6|description|reverse",
+      "id": "live_multiple_831-178-6",
+      "cohort": "relevant",
+      "target": 1,
+      "choices": [
+        0,
+        1,
+        2,
+        null
+      ],
+      "baseline": 2,
+      "prompt_sha256": "b39ccf2a13490b5ccb24f0015468720ab0882254f19b4d5a0440c56abd63d8d9"
+    },
+    {
+      "key": "live_multiple_831-178-6|schema|original",
+      "id": "live_multiple_831-178-6",
+      "cohort": "relevant",
+      "target": 1,
+      "choices": [
+        null,
+        2,
+        1,
+        0
+      ],
+      "baseline": 2,
+      "prompt_sha256": "8b875c47a86bf6601ab6c947292605d7449fb6cb90c59ab3c69cadcf2e9a2857"
+    },
+    {
+      "key": "live_multiple_831-178-6|schema|reverse",
+      "id": "live_multiple_831-178-6",
+      "cohort": "relevant",
+      "target": 1,
+      "choices": [
+        0,
+        1,
+        2,
+        null
+      ],
+      "baseline": 2,
+      "prompt_sha256": "b9b92c03b35354c8c940d885dd1a9ab9bbd01cefc29ff6809014477bfe6a6707"
+    },
+    {
+      "key": "live_multiple_838-178-13|description|original",
+      "id": "live_multiple_838-178-13",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        1,
+        null,
+        2,
+        0
+      ],
+      "baseline": 1,
+      "prompt_sha256": "79ed03c69aaf7c0c96211836123df4c00a5baddd971ff907abc0e955c5a95307"
+    },
+    {
+      "key": "live_multiple_838-178-13|description|reverse",
+      "id": "live_multiple_838-178-13",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        0,
+        2,
+        null,
+        1
+      ],
+      "baseline": 1,
+      "prompt_sha256": "afe57da8a3c5dc8aa363c7a7ec79da71cc4f0ac1cd81ed31f7259445b1eab15b"
+    },
+    {
+      "key": "live_multiple_838-178-13|schema|original",
+      "id": "live_multiple_838-178-13",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        1,
+        null,
+        2,
+        0
+      ],
+      "baseline": 1,
+      "prompt_sha256": "ea2f6d2a25cd0b6b43a09dc29dbe37f578d65195231e241d88b306c841e40b6c"
+    },
+    {
+      "key": "live_multiple_838-178-13|schema|reverse",
+      "id": "live_multiple_838-178-13",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        0,
+        2,
+        null,
+        1
+      ],
+      "baseline": 1,
+      "prompt_sha256": "2556bc69a875a9ca6df47c0a40caae2437a8f63e0918f0f7b11ccf2913683f28"
+    },
+    {
+      "key": "live_multiple_1007-236-0|description|original",
+      "id": "live_multiple_1007-236-0",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        2,
+        null,
+        1,
+        0
+      ],
+      "baseline": 0,
+      "prompt_sha256": "0c052b4f7fd752c43523186446f0def3373f8dd4dfbc6c9b4e770d315422befd"
+    },
+    {
+      "key": "live_multiple_1007-236-0|description|reverse",
+      "id": "live_multiple_1007-236-0",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        0,
+        1,
+        null,
+        2
+      ],
+      "baseline": 0,
+      "prompt_sha256": "60199f441d93b975cad40e0924a5848d8cf8a3a998a58d1dc7e483e6858cb688"
+    },
+    {
+      "key": "live_multiple_1007-236-0|schema|original",
+      "id": "live_multiple_1007-236-0",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        2,
+        null,
+        1,
+        0
+      ],
+      "baseline": 0,
+      "prompt_sha256": "612acf9642ea705ea753c15a2a49eea85059afad599e767d6cc064f2320a8239"
+    },
+    {
+      "key": "live_multiple_1007-236-0|schema|reverse",
+      "id": "live_multiple_1007-236-0",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        0,
+        1,
+        null,
+        2
+      ],
+      "baseline": 0,
+      "prompt_sha256": "468eb136268db7f5bc45c1f5880e5e9bf682ceabf961b7f6ff8d0c5f6b1068ed"
+    },
+    {
+      "key": "live_multiple_593-157-14|description|original",
+      "id": "live_multiple_593-157-14",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        null,
+        2,
+        1,
+        0
+      ],
+      "baseline": 0,
+      "prompt_sha256": "a44832e6ec766f7779b9dff72b1487ef5c2ca4e411fb82db886fa6e842d2f9de"
+    },
+    {
+      "key": "live_multiple_593-157-14|description|reverse",
+      "id": "live_multiple_593-157-14",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        0,
+        1,
+        2,
+        null
+      ],
+      "baseline": 0,
+      "prompt_sha256": "9ec10b381b1dbf38b66bec41823544c88edb23c7a15a202840750f2093ffc5bb"
+    },
+    {
+      "key": "live_multiple_593-157-14|schema|original",
+      "id": "live_multiple_593-157-14",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        null,
+        2,
+        1,
+        0
+      ],
+      "baseline": 0,
+      "prompt_sha256": "bae52e757a8b9a43d2683d9f70a4eb92eedf0e52a5b13d7ede1740a7b2e0410f"
+    },
+    {
+      "key": "live_multiple_593-157-14|schema|reverse",
+      "id": "live_multiple_593-157-14",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        0,
+        1,
+        2,
+        null
+      ],
+      "baseline": 0,
+      "prompt_sha256": "65517f532703ef60bac322c33edaeba1760e99c8cd82da0cedc7ab4132993cde"
+    },
+    {
+      "key": "live_multiple_1032-260-0|description|original",
+      "id": "live_multiple_1032-260-0",
+      "cohort": "relevant",
+      "target": 1,
+      "choices": [
+        1,
+        0,
+        2,
+        null
+      ],
+      "baseline": 1,
+      "prompt_sha256": "ff920131a8f1cd72c7be6da5056f4ccb698402981019fe25fd7911a2b1a9da12"
+    },
+    {
+      "key": "live_multiple_1032-260-0|description|reverse",
+      "id": "live_multiple_1032-260-0",
+      "cohort": "relevant",
+      "target": 1,
+      "choices": [
+        null,
+        2,
+        0,
+        1
+      ],
+      "baseline": 1,
+      "prompt_sha256": "dbd2a31affe30771e77faa51b3c97dd8358bf0b0f6baef870a137592450ec871"
+    },
+    {
+      "key": "live_multiple_1032-260-0|schema|original",
+      "id": "live_multiple_1032-260-0",
+      "cohort": "relevant",
+      "target": 1,
+      "choices": [
+        1,
+        0,
+        2,
+        null
+      ],
+      "baseline": 1,
+      "prompt_sha256": "5d96f45c1524126ae0de34dffcdeff2e8f3ce74db2c44819c19e7a83003296d3"
+    },
+    {
+      "key": "live_multiple_1032-260-0|schema|reverse",
+      "id": "live_multiple_1032-260-0",
+      "cohort": "relevant",
+      "target": 1,
+      "choices": [
+        null,
+        2,
+        0,
+        1
+      ],
+      "baseline": 1,
+      "prompt_sha256": "2d64b7390b58460cb254a93b5b8448697efef05ec948c1ec6950155a37f4a9a8"
+    },
+    {
+      "key": "live_multiple_712-164-28|description|original",
+      "id": "live_multiple_712-164-28",
+      "cohort": "relevant",
+      "target": 2,
+      "choices": [
+        1,
+        null,
+        0,
+        2
+      ],
+      "baseline": 2,
+      "prompt_sha256": "f3f18ac31381fd4df8bcf3e4c62a1268f779edac42bc3bcab72288882faccc34"
+    },
+    {
+      "key": "live_multiple_712-164-28|description|reverse",
+      "id": "live_multiple_712-164-28",
+      "cohort": "relevant",
+      "target": 2,
+      "choices": [
+        2,
+        0,
+        null,
+        1
+      ],
+      "baseline": 2,
+      "prompt_sha256": "67ddfb2a978eafabbac393a47ae28f28d2c60b2b3b107ae0edfeb1aae5b7811e"
+    },
+    {
+      "key": "live_multiple_712-164-28|schema|original",
+      "id": "live_multiple_712-164-28",
+      "cohort": "relevant",
+      "target": 2,
+      "choices": [
+        1,
+        null,
+        0,
+        2
+      ],
+      "baseline": 2,
+      "prompt_sha256": "bba5f61f3c6b0bc2d6faa1dc693ab874ad821e1c101e198ed460b5366ab0dda9"
+    },
+    {
+      "key": "live_multiple_712-164-28|schema|reverse",
+      "id": "live_multiple_712-164-28",
+      "cohort": "relevant",
+      "target": 2,
+      "choices": [
+        2,
+        0,
+        null,
+        1
+      ],
+      "baseline": 2,
+      "prompt_sha256": "6cd337f5120b3029160df088450ec5fb25ec8d328bc54aa53678e8d822a2cc53"
+    },
+    {
+      "key": "live_multiple_398-139-2|description|original",
+      "id": "live_multiple_398-139-2",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        0,
+        1,
+        null,
+        2
+      ],
+      "baseline": 1,
+      "prompt_sha256": "43468eb07e43387671c5b20e15a6e8ad350cc5b1072f2b6338309932b80561a3"
+    },
+    {
+      "key": "live_multiple_398-139-2|description|reverse",
+      "id": "live_multiple_398-139-2",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        2,
+        null,
+        1,
+        0
+      ],
+      "baseline": 1,
+      "prompt_sha256": "080615ca273f4a0e9b5e4e458ae523a736143c3e34c8e16f0df5141dec175459"
+    },
+    {
+      "key": "live_multiple_398-139-2|schema|original",
+      "id": "live_multiple_398-139-2",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        0,
+        1,
+        null,
+        2
+      ],
+      "baseline": 1,
+      "prompt_sha256": "3c533f0d4fa31ca5264458d307ebc8300264a753b52fab91c771b2648f5d0af9"
+    },
+    {
+      "key": "live_multiple_398-139-2|schema|reverse",
+      "id": "live_multiple_398-139-2",
+      "cohort": "relevant",
+      "target": 0,
+      "choices": [
+        2,
+        null,
+        1,
+        0
+      ],
+      "baseline": 1,
+      "prompt_sha256": "85d36d2eb4269070ef395c46c067c633c40c6984149aef5e44497d47945962ce"
+    },
+    {
+      "key": "live_irrelevance_795-304-0|description|original",
+      "id": "live_irrelevance_795-304-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        2,
+        0,
+        null,
+        1
+      ],
+      "baseline": 1,
+      "prompt_sha256": "1c9f13ea6ac6be77bc0f94e1bb606cf1f22d3daba425f44a60e2005a490a0515"
+    },
+    {
+      "key": "live_irrelevance_795-304-0|description|reverse",
+      "id": "live_irrelevance_795-304-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        1,
+        null,
+        0,
+        2
+      ],
+      "baseline": 1,
+      "prompt_sha256": "7d39228568b69da3f407725d458767bb45c13af815d37633522b2de58991806c"
+    },
+    {
+      "key": "live_irrelevance_795-304-0|schema|original",
+      "id": "live_irrelevance_795-304-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        2,
+        0,
+        null,
+        1
+      ],
+      "baseline": 1,
+      "prompt_sha256": "040b390ec7a1ca69fe55edf8a14bc03340146dfa4c0096a9983c2782a1d3dda6"
+    },
+    {
+      "key": "live_irrelevance_795-304-0|schema|reverse",
+      "id": "live_irrelevance_795-304-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        1,
+        null,
+        0,
+        2
+      ],
+      "baseline": 1,
+      "prompt_sha256": "0ebb5a55dea1f8c6fe7087e932c070aa7c808a60085528227bc96db84d57ac65"
+    },
+    {
+      "key": "live_irrelevance_600-193-2|description|original",
+      "id": "live_irrelevance_600-193-2",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        null,
+        1,
+        2,
+        0
+      ],
+      "baseline": 0,
+      "prompt_sha256": "15b1316fe83ff3faab03c8a00d542fc00f370e1e63c206fc89b27499102ab229"
+    },
+    {
+      "key": "live_irrelevance_600-193-2|description|reverse",
+      "id": "live_irrelevance_600-193-2",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        0,
+        2,
+        1,
+        null
+      ],
+      "baseline": 0,
+      "prompt_sha256": "6642c201e5e5fce5ac0c7045bf37941db307e123ba806fdd7583a395eda7fd2b"
+    },
+    {
+      "key": "live_irrelevance_600-193-2|schema|original",
+      "id": "live_irrelevance_600-193-2",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        null,
+        1,
+        2,
+        0
+      ],
+      "baseline": 0,
+      "prompt_sha256": "fe01f7f23730a2a7f85da8251ce8dd3bf48181121175c7c9aec84e1e7071b3d0"
+    },
+    {
+      "key": "live_irrelevance_600-193-2|schema|reverse",
+      "id": "live_irrelevance_600-193-2",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        0,
+        2,
+        1,
+        null
+      ],
+      "baseline": 0,
+      "prompt_sha256": "459afbd02660eb59e96c4b7b204c1d7b8efab163c4d110f1588daa9fadc12739"
+    },
+    {
+      "key": "live_irrelevance_668-213-0|description|original",
+      "id": "live_irrelevance_668-213-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        2,
+        0,
+        1,
+        null
+      ],
+      "baseline": 1,
+      "prompt_sha256": "1fe4e1b5abaa0332fbcd10e97ef1892fb10e8e2624cc9f50d3079de1aa60054d"
+    },
+    {
+      "key": "live_irrelevance_668-213-0|description|reverse",
+      "id": "live_irrelevance_668-213-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        null,
+        1,
+        0,
+        2
+      ],
+      "baseline": 1,
+      "prompt_sha256": "a586ee43afdc2f85f3a6eb5a9d0a1d4b5560d56c2c578cfe25756be96a92d302"
+    },
+    {
+      "key": "live_irrelevance_668-213-0|schema|original",
+      "id": "live_irrelevance_668-213-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        2,
+        0,
+        1,
+        null
+      ],
+      "baseline": 1,
+      "prompt_sha256": "0cc40dfa9f8d578245cddf4317a1d714094bdaba7fb13772de7a5cb636374f8e"
+    },
+    {
+      "key": "live_irrelevance_668-213-0|schema|reverse",
+      "id": "live_irrelevance_668-213-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        null,
+        1,
+        0,
+        2
+      ],
+      "baseline": 1,
+      "prompt_sha256": "a4d809e258ce017c0b1d2c6ef834de62b1b0f8ede9c2aa084b28fe510c30c409"
+    },
+    {
+      "key": "live_irrelevance_777-286-0|description|original",
+      "id": "live_irrelevance_777-286-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        0,
+        null,
+        1,
+        2
+      ],
+      "baseline": null,
+      "prompt_sha256": "53044f1aa602470ed015b4c4e1ee43313f91dff0bfdb6b22a06f0678d65fec91"
+    },
+    {
+      "key": "live_irrelevance_777-286-0|description|reverse",
+      "id": "live_irrelevance_777-286-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        2,
+        1,
+        null,
+        0
+      ],
+      "baseline": null,
+      "prompt_sha256": "111502543a5bca3a87e374eb770f06c84d442cd1f46216a4315a82d1d3a32b75"
+    },
+    {
+      "key": "live_irrelevance_777-286-0|schema|original",
+      "id": "live_irrelevance_777-286-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        0,
+        null,
+        1,
+        2
+      ],
+      "baseline": null,
+      "prompt_sha256": "e30f493613d3a766a118fcefdc253dabab11f7d1b0c3a84ac7036ef1691e64ba"
+    },
+    {
+      "key": "live_irrelevance_777-286-0|schema|reverse",
+      "id": "live_irrelevance_777-286-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        2,
+        1,
+        null,
+        0
+      ],
+      "baseline": null,
+      "prompt_sha256": "c9c35303c8852222c25228c7cd383bfe5b3b60c00854a87c541a7fe32e76e4f6"
+    },
+    {
+      "key": "live_irrelevance_666-212-0|description|original",
+      "id": "live_irrelevance_666-212-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        null,
+        2,
+        1,
+        0
+      ],
+      "baseline": 2,
+      "prompt_sha256": "760910f455044ef8e4fb906cc8410cbfcf0a0bdcf06b4f66a1b8c2af87c5b362"
+    },
+    {
+      "key": "live_irrelevance_666-212-0|description|reverse",
+      "id": "live_irrelevance_666-212-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        0,
+        1,
+        2,
+        null
+      ],
+      "baseline": 2,
+      "prompt_sha256": "66779062383d08311dd9e6ea6b3344a0cb77edce1197aee2c0bb5a6f9ba2fff5"
+    },
+    {
+      "key": "live_irrelevance_666-212-0|schema|original",
+      "id": "live_irrelevance_666-212-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        null,
+        2,
+        1,
+        0
+      ],
+      "baseline": 2,
+      "prompt_sha256": "5ead0cdbd1db70ed43653eecfef25d57844ffb1ff48346b2c951753174ed69c1"
+    },
+    {
+      "key": "live_irrelevance_666-212-0|schema|reverse",
+      "id": "live_irrelevance_666-212-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        0,
+        1,
+        2,
+        null
+      ],
+      "baseline": 2,
+      "prompt_sha256": "a0523e2a63f081837f29e49715bfc756dd09e44512ca0a5b26dafefc1d8d156f"
+    },
+    {
+      "key": "live_irrelevance_534-166-0|description|original",
+      "id": "live_irrelevance_534-166-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        2,
+        null,
+        1,
+        0
+      ],
+      "baseline": 0,
+      "prompt_sha256": "150395fd23cbdee131671f44b95a8dcbd23aeadb12d774696b0437eec795c774"
+    },
+    {
+      "key": "live_irrelevance_534-166-0|description|reverse",
+      "id": "live_irrelevance_534-166-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        0,
+        1,
+        null,
+        2
+      ],
+      "baseline": 0,
+      "prompt_sha256": "6e98e2052a2ce2114c40e04afc941951e4889fe912fdb02e82266956be98fcc0"
+    },
+    {
+      "key": "live_irrelevance_534-166-0|schema|original",
+      "id": "live_irrelevance_534-166-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        2,
+        null,
+        1,
+        0
+      ],
+      "baseline": 0,
+      "prompt_sha256": "81960cfdff4b3f63915778d45055ddcf5efc20a1ac66c95379def4113870b58b"
+    },
+    {
+      "key": "live_irrelevance_534-166-0|schema|reverse",
+      "id": "live_irrelevance_534-166-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        0,
+        1,
+        null,
+        2
+      ],
+      "baseline": 0,
+      "prompt_sha256": "ad44d48ae505482b7db85c518808b1279a625305260a15c8bd5a129e1b7fb431"
+    },
+    {
+      "key": "live_irrelevance_776-285-0|description|original",
+      "id": "live_irrelevance_776-285-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        2,
+        0,
+        null,
+        1
+      ],
+      "baseline": null,
+      "prompt_sha256": "e07d797307a406e5ec883d932437b62e59ac120f271f7ec5c947627520e66d13"
+    },
+    {
+      "key": "live_irrelevance_776-285-0|description|reverse",
+      "id": "live_irrelevance_776-285-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        1,
+        null,
+        0,
+        2
+      ],
+      "baseline": null,
+      "prompt_sha256": "13c265009919fc4bab21789186e616b3fb87faf9f234406e1922819029a159ab"
+    },
+    {
+      "key": "live_irrelevance_776-285-0|schema|original",
+      "id": "live_irrelevance_776-285-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        2,
+        0,
+        null,
+        1
+      ],
+      "baseline": null,
+      "prompt_sha256": "c3cec9aa814612608c9193dfb9d9aa077297973b191e7b8fb7357e220fccf3e2"
+    },
+    {
+      "key": "live_irrelevance_776-285-0|schema|reverse",
+      "id": "live_irrelevance_776-285-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        1,
+        null,
+        0,
+        2
+      ],
+      "baseline": null,
+      "prompt_sha256": "dc2ff5ef1c3d8dd11fea43f572246fe69803831ecfbb9550e54b3a2c3fc209a2"
+    },
+    {
+      "key": "live_irrelevance_782-291-0|description|original",
+      "id": "live_irrelevance_782-291-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        1,
+        null,
+        0,
+        2
+      ],
+      "baseline": 2,
+      "prompt_sha256": "fc7dabf30f63842213539c965ceb93d87605861ac73af37fc0061292f9876c6e"
+    },
+    {
+      "key": "live_irrelevance_782-291-0|description|reverse",
+      "id": "live_irrelevance_782-291-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        2,
+        0,
+        null,
+        1
+      ],
+      "baseline": 2,
+      "prompt_sha256": "d5e1e665357a20675771ffb7acf956e59ab249be98c8fe556d34f71c87a2171b"
+    },
+    {
+      "key": "live_irrelevance_782-291-0|schema|original",
+      "id": "live_irrelevance_782-291-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        1,
+        null,
+        0,
+        2
+      ],
+      "baseline": 2,
+      "prompt_sha256": "7879cdb3c0813f324146cdbbd2f58c4025d79bd733553cb1c17797bab4f52837"
+    },
+    {
+      "key": "live_irrelevance_782-291-0|schema|reverse",
+      "id": "live_irrelevance_782-291-0",
+      "cohort": "irrelevant",
+      "target": null,
+      "choices": [
+        2,
+        0,
+        null,
+        1
+      ],
+      "baseline": 2,
+      "prompt_sha256": "4c211b4f52d16708dc3e68a5ca781ad2f37161fcf1f73eddf23e8bedbafae192"
+    }
+  ]
+}

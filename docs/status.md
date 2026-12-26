@@ -4,6 +4,8 @@ Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashbo
 
 - [Cale circuit carving and cartridges](programmable-circuit-cartridges.md): new maintainer source, primary code/card/repository pins. One trace 16/24 vs generic5/24, teacher23/24 reported; 83.3% OOD loop rate and 161M routed is not total model. Static audit: all 24 math answer keys independently derived; raw model outputs not found in inspected public inventories, prefix-grading weakness identified. Matched-budget reproduction ladder; no weights or model execution.
 
+- [X282 typed tool schema](../runs/X282-heldout-001/README.md): 128 actual forwards on 16 BFCL live cases. Both-order exact lexical7/16, Dory description3 vs schema0, Inkling0 both. Both schema gates fail; 13/16 irrelevant presentations proposed a tool under restriction. Independent five controls passed. Next MPB paired uncertainty detector. No power.
+
 - [X281 learned candidate reranking](../runs/X281-heldout-001/README.md): 64 actual forwards; 16 new tables disjoint from X278/X280. Learned recall15/16, top1 exact13/16; both-order correct Dory7 and Inkling5. Agreement-only Inkling5 correct/0 wrong but low coverage and high cost. Both gates fail. Next shift actual model tests to a different text/tool domain or uncertainty escalation. No power.
 
 - [X280 improved cheap candidate retrieval](../runs/X280-heldout-001/README.md): 200 distinct test tables; 861KB learned specialist top3 recall176/200 vs lexical135, top1 159 vs118; hybrid173/200. Both recall gates pass, learned cheaper than hybrid. Missing SUM/AVG class limits ceiling; independent 600 pools verified. Next actual Dory/Inkling reranking with learned top1 baseline. No power.
