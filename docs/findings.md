@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 166 |
-| `techniques` | 165 |
-| `results` | 132 |
-| `limitations` | 117 |
-| `artifacts` | 85 |
+| `papers` | 168 |
+| `techniques` | 167 |
+| `results` | 134 |
+| `limitations` | 119 |
+| `artifacts` | 86 |
 | `architectures` | 66 |
-| `relationships` | 46 |
-| `experiments` | 175 |
+| `relationships` | 48 |
+| `experiments` | 177 |
 | `discoveries` | 26 |
-| `runs` | 169 |
-| `preregistrations` | 175 |
+| `runs` | 170 |
+| `preregistrations` | 177 |
 | `replications` | 5 |
-| `frontier_points` | 477 |
+| `frontier_points` | 517 |
 
-Experiments: 175 (7 planned, 60 development completed, 39 held-out completed). Runs: 169 (166 completed, 3 aborted).
+Experiments: 177 (8 planned, 60 development completed, 39 held-out completed). Runs: 170 (167 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -235,3 +235,5 @@ A negative result is retained; it is not a missing experiment.
 | X173 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Page-local BM25; exploratory equal-rank fusion and fixed modality quota | External TAT-QA mapped evidence retrieval with frozen FinQA ranker | completed | not recorded | [run](../runs/X173-heldout-001/README.md) · [protocol](tatqa-external-evidence-transfer-protocol.md) |
 | X174 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Flat cell BM25 with first-row header; exploratory forward-filled header context | Exact mapped table cell candidate retrieval with multi-row headers | completed | not recorded | [run](../runs/X174-heldout-001/README.md) · [protocol](tatqa-cell-binding-candidates-protocol.md) |
 | X175 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X174 flat/header/fill BM25; primary comparison against fill | Weak-supervised compact exact cell coordinate ranker | completed | not recorded | [run](../runs/X175-heldout-001/README.md) · [protocol](tatqa-learned-cell-candidates-protocol.md) |
+| X176 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X175 flat/header/fill BM25, primary fill; independent raw hierarchy BM25 exploratory | Independent hierarchical-table cell candidate transfer | completed | not recorded | [run](../runs/X176-heldout-001/README.md) · [protocol](hitab-transfer-protocol.md) |
+| X177 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Canonical row-major, descending numeric, earliest exclusive path mention | HiTab noncommutative ordered source operand binding | planned | — | planned; no run |

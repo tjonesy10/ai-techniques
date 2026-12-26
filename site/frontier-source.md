@@ -1175,6 +1175,64 @@ Scope: Same 1215 TAT-QA mapped-table subset of reused test, weak TagOp train onl
 | learned@5 | [X175](../runs/) / RUN-X175-heldout-001 | 954 complete_mapped_table_cell_count | 6075 items | measured | yes | — |
 | learned@10 | [X175](../runs/) / RUN-X175-heldout-001 | 1073 complete_mapped_table_cell_count | 12150 items | measured | yes | — |
 
+## x176-bytes
+
+![x176-bytes frontier](frontier/x176-bytes.svg)
+
+Scope: Same 1244 HiTab quantity-answer mapped questions, known matrix, TagOp-only train; candidate locations, not verified semantic answer..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| flat@1 | [X176](../runs/) / RUN-X176-heldout-001 | 67 complete_quantity_answer_cell_count | 57711 bytes | measured | yes | — |
+| flat@3 | [X176](../runs/) / RUN-X176-heldout-001 | 292 complete_quantity_answer_cell_count | 165386 bytes | measured | no | FP-X176-bytes-learned-1 |
+| flat@5 | [X176](../runs/) / RUN-X176-heldout-001 | 445 complete_quantity_answer_cell_count | 266918 bytes | measured | no | FP-X176-bytes-fill-3, FP-X176-bytes-learned-3, FP-X176-bytes-tree-3 |
+| flat@10 | [X176](../runs/) / RUN-X176-heldout-001 | 719 complete_quantity_answer_cell_count | 522535 bytes | measured | no | FP-X176-bytes-learned-5, FP-X176-bytes-tree-5 |
+| header@1 | [X176](../runs/) / RUN-X176-heldout-001 | 100 complete_quantity_answer_cell_count | 67558 bytes | measured | no | FP-X176-bytes-learned-1 |
+| header@3 | [X176](../runs/) / RUN-X176-heldout-001 | 388 complete_quantity_answer_cell_count | 195071 bytes | measured | no | FP-X176-bytes-learned-3 |
+| header@5 | [X176](../runs/) / RUN-X176-heldout-001 | 566 complete_quantity_answer_cell_count | 315635 bytes | measured | no | FP-X176-bytes-learned-3, FP-X176-bytes-learned-5, FP-X176-bytes-tree-3 |
+| header@10 | [X176](../runs/) / RUN-X176-heldout-001 | 772 complete_quantity_answer_cell_count | 620046 bytes | measured | no | FP-X176-bytes-learned-10, FP-X176-bytes-tree-5 |
+| fill@1 | [X176](../runs/) / RUN-X176-heldout-001 | 118 complete_quantity_answer_cell_count | 69381 bytes | measured | no | FP-X176-bytes-learned-1 |
+| fill@3 | [X176](../runs/) / RUN-X176-heldout-001 | 451 complete_quantity_answer_cell_count | 203648 bytes | measured | no | FP-X176-bytes-learned-3 |
+| fill@5 | [X176](../runs/) / RUN-X176-heldout-001 | 630 complete_quantity_answer_cell_count | 336953 bytes | measured | no | FP-X176-bytes-learned-5 |
+| fill@10 | [X176](../runs/) / RUN-X176-heldout-001 | 860 complete_quantity_answer_cell_count | 671560 bytes | measured | no | FP-X176-bytes-learned-10 |
+| learned@1 | [X176](../runs/) / RUN-X176-heldout-001 | 303 complete_quantity_answer_cell_count | 58006 bytes | measured | yes | — |
+| learned@3 | [X176](../runs/) / RUN-X176-heldout-001 | 597 complete_quantity_answer_cell_count | 177305 bytes | measured | yes | — |
+| learned@5 | [X176](../runs/) / RUN-X176-heldout-001 | 725 complete_quantity_answer_cell_count | 295737 bytes | measured | yes | — |
+| learned@10 | [X176](../runs/) / RUN-X176-heldout-001 | 883 complete_quantity_answer_cell_count | 592440 bytes | measured | yes | — |
+| tree@1 | [X176](../runs/) / RUN-X176-heldout-001 | 192 complete_quantity_answer_cell_count | 87759 bytes | measured | no | FP-X176-bytes-learned-1 |
+| tree@3 | [X176](../runs/) / RUN-X176-heldout-001 | 611 complete_quantity_answer_cell_count | 262452 bytes | measured | yes | — |
+| tree@5 | [X176](../runs/) / RUN-X176-heldout-001 | 811 complete_quantity_answer_cell_count | 438922 bytes | measured | yes | — |
+| tree@10 | [X176](../runs/) / RUN-X176-heldout-001 | 1006 complete_quantity_answer_cell_count | 884717 bytes | measured | yes | — |
+
+## x176-count
+
+![x176-count frontier](frontier/x176-count.svg)
+
+Scope: Same 1244 HiTab quantity-answer mapped questions, known matrix, TagOp-only train; candidate locations, not verified semantic answer..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| flat@1 | [X176](../runs/) / RUN-X176-heldout-001 | 67 complete_quantity_answer_cell_count | 1244 cells | measured | no | FP-X176-count-header-1, FP-X176-count-fill-1, FP-X176-count-learned-1, FP-X176-count-tree-1 |
+| flat@3 | [X176](../runs/) / RUN-X176-heldout-001 | 292 complete_quantity_answer_cell_count | 3732 cells | measured | no | FP-X176-count-header-3, FP-X176-count-fill-3, FP-X176-count-learned-1, FP-X176-count-learned-3, FP-X176-count-tree-3 |
+| flat@5 | [X176](../runs/) / RUN-X176-heldout-001 | 445 complete_quantity_answer_cell_count | 6220 cells | measured | no | FP-X176-count-header-5, FP-X176-count-fill-3, FP-X176-count-fill-5, FP-X176-count-learned-3, FP-X176-count-learned-5, FP-X176-count-tree-3, FP-X176-count-tree-5 |
+| flat@10 | [X176](../runs/) / RUN-X176-heldout-001 | 719 complete_quantity_answer_cell_count | 12440 cells | measured | no | FP-X176-count-header-10, FP-X176-count-fill-10, FP-X176-count-learned-5, FP-X176-count-learned-10, FP-X176-count-tree-5, FP-X176-count-tree-10 |
+| header@1 | [X176](../runs/) / RUN-X176-heldout-001 | 100 complete_quantity_answer_cell_count | 1244 cells | measured | no | FP-X176-count-fill-1, FP-X176-count-learned-1, FP-X176-count-tree-1 |
+| header@3 | [X176](../runs/) / RUN-X176-heldout-001 | 388 complete_quantity_answer_cell_count | 3732 cells | measured | no | FP-X176-count-fill-3, FP-X176-count-learned-3, FP-X176-count-tree-3 |
+| header@5 | [X176](../runs/) / RUN-X176-heldout-001 | 566 complete_quantity_answer_cell_count | 6220 cells | measured | no | FP-X176-count-fill-5, FP-X176-count-learned-3, FP-X176-count-learned-5, FP-X176-count-tree-3, FP-X176-count-tree-5 |
+| header@10 | [X176](../runs/) / RUN-X176-heldout-001 | 772 complete_quantity_answer_cell_count | 12440 cells | measured | no | FP-X176-count-fill-10, FP-X176-count-learned-10, FP-X176-count-tree-5, FP-X176-count-tree-10 |
+| fill@1 | [X176](../runs/) / RUN-X176-heldout-001 | 118 complete_quantity_answer_cell_count | 1244 cells | measured | no | FP-X176-count-learned-1, FP-X176-count-tree-1 |
+| fill@3 | [X176](../runs/) / RUN-X176-heldout-001 | 451 complete_quantity_answer_cell_count | 3732 cells | measured | no | FP-X176-count-learned-3, FP-X176-count-tree-3 |
+| fill@5 | [X176](../runs/) / RUN-X176-heldout-001 | 630 complete_quantity_answer_cell_count | 6220 cells | measured | no | FP-X176-count-learned-5, FP-X176-count-tree-5 |
+| fill@10 | [X176](../runs/) / RUN-X176-heldout-001 | 860 complete_quantity_answer_cell_count | 12440 cells | measured | no | FP-X176-count-learned-10, FP-X176-count-tree-10 |
+| learned@1 | [X176](../runs/) / RUN-X176-heldout-001 | 303 complete_quantity_answer_cell_count | 1244 cells | measured | yes | — |
+| learned@3 | [X176](../runs/) / RUN-X176-heldout-001 | 597 complete_quantity_answer_cell_count | 3732 cells | measured | no | FP-X176-count-tree-3 |
+| learned@5 | [X176](../runs/) / RUN-X176-heldout-001 | 725 complete_quantity_answer_cell_count | 6220 cells | measured | no | FP-X176-count-tree-5 |
+| learned@10 | [X176](../runs/) / RUN-X176-heldout-001 | 883 complete_quantity_answer_cell_count | 12440 cells | measured | no | FP-X176-count-tree-10 |
+| tree@1 | [X176](../runs/) / RUN-X176-heldout-001 | 192 complete_quantity_answer_cell_count | 1244 cells | measured | no | FP-X176-count-learned-1 |
+| tree@3 | [X176](../runs/) / RUN-X176-heldout-001 | 611 complete_quantity_answer_cell_count | 3732 cells | measured | yes | — |
+| tree@5 | [X176](../runs/) / RUN-X176-heldout-001 | 811 complete_quantity_answer_cell_count | 6220 cells | measured | yes | — |
+| tree@10 | [X176](../runs/) / RUN-X176-heldout-001 | 1006 complete_quantity_answer_cell_count | 12440 cells | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

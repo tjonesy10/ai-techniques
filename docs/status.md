@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X176](../runs/X176-heldout-001/README.md): independent corrected HiTab test, frozen TagOp ranker transfers 630→725/1244 complete @5 (+7.64pp), 12.23% fewer bytes; tree BM25 811 (+14.55pp), 30.26% more bytes. ToTTo learned regresses; arithmetic subgroup learned beats tree. Formula map metrics separate, 7,920 rank lists/56,380 coverage outcomes, six corruptions/exact repeat. One schema-crash correction preserved, no raw receipt redistribution. Next X177 ordered exact pairs.
+
 - [X175](../runs/X175-heldout-001/README.md): weak TagOp train, context-disjoint reused gold TAT-QA test: compact 1,560-byte cell ranker complete @5 954/1215 vs fill 776 (+14.65pp) with 10.59% fewer bytes. Non-year 114→188/351, learned @3 beats fill @5 with 40% fewer cells. 425,773 weak train candidates, 19,440 audited coverage outcomes, six corruptions and exact repeat. Next independent transfer and ordered binding.
 
 - [X174](../runs/X174-heldout-001/README.md): reused TAT-QA new exact cell metric, 1215 mapped-table questions. Second header BM25 complete @5 759 vs 655 flat (+8.56pp), +8.5% bytes same slots; forward-fill exploratory 776. Gains concentrate on explicit years; 14,580 audited coverage outcomes, six corruptions and exact repeat. No semantic roles or answer guarantees. Next exact role/period bindings and fresh transfer.
