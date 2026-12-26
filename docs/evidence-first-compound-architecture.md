@@ -122,3 +122,55 @@ perform substantially worse. Test version-specific support and
 incremental relabeling independently (X290), then test one-slot mutation
 routing on inspectable source spans (X291). Inkling passed 13/16 both-order with known source span and gold-included candidates. X292 removes the gold span and proposes 288/351 exact supported mutations using cheap factorized search, but no confidence threshold qualifies on calibration. X293 tests a fresh 16-case sample without oracle span or injected gold. Inkling prior-state agreement released 3/8 supported changes correctly (vs 4/8 without state) and reduced wrong releases from 1 to 0, but held 13/16 due to order disagreement; Dory held all 16 in both arms. Both gates failed. Do not treat the known-span X291 pass as reliable real mutation admission. Treat all proposals as unverified; add distinct mutation-necessity and semantic authority checks. These remain bounded proving
 grounds, not an end-to-end language agent or 20-watt result.
+
+### A source-only tool proposal is not an executable decision (Dec 26)
+
+Recent small-model results narrow the missing part of the control loop.
+[X310](../runs/X310-dev-001/README.md) and
+[X311](../runs/X311-heldout-001/README.md) show that an actual compressed
+4B model can manufacture typed arguments from raw requests: mixed top-8
+coverage increases from 5 to 20/24 on BFCL single-tool development and
+from 7 to 20/23 on a fresh multiple-tool split. Reference answers were
+not injected into the prompt or proposal pool. Those are real model
+forwards but candidate recall, **not** verified effects.
+
+The independent Glaive transfer was less straightforward.
+[X312](../runs/X312-heldout-001/README.md) could not parse twelve legacy
+reference call envelopes. [X313](../runs/X313-retrospective-001/README.md)
+repair recovered eleven, and the exact same outputs match ten. Yet
+eleven of twelve reference no-call turns had valid model proposals.
+[X314](../runs/X314-heldout-001/README.md) tested a new 24-case sample:
+the direct prompt proposed calls on 13/14 reference no-call turns; a
+literal support filter reduced that to 2/14 while keeping 6/8 correct
+calls. The evidence prompt alone returned 8/8 correct but still
+proposed calls on 11/14 no-call rows. Together the prompt and filter
+kept 7/8 and reduced no-call proposals to 3/14, meeting all registered
+gates. These synthetic annotations are not permission decisions;
+two references remain unscorable. [X316](bfcl-abstention-transfer-protocol.md)
+freezes transfer to purpose-labelled BFCL irrelevant-tool cases.
+
+The next architecture boundary should preserve these separate outputs:
+
+| Output | What it establishes | What it cannot establish |
+|---|---|---|
+| Tool candidates | Candidate operations available under a typed catalog | User intent or relevance |
+| Argument candidates | Model or exact extractor proposes typed values | Every field has the correct semantic role |
+| Evidence checks | Source spans or derivations support proposed values | Scope, intent, or permission |
+| Applicability decision | Operation fits the user's goal; missing roles or ambiguity explicitly identified | Current authorization or effect |
+| Execution certificate | Verified goal, source, policy, and effect at commit time | Whether an external service actually completed the effect |
+| Receipt and observation | Observed result and state change, or specific unknown outcome | A new unapproved operation |
+
+Keep candidate ranking and proposal production cheap. Perform literal
+or exact checks before a more expensive semantic verifier, but retain
+counterexamples: evidence can occur under the wrong field role
+([X305](../runs/X305-heldout-001/README.md)), and an otherwise correct
+call can be withheld because a conversion or inference has no literal
+representation. A verifier must be capable of validating an explicit
+derivation over source evidence rather than treating string overlap as
+a universal rule. The operational controller owns clarification and
+authority; a model merely producing valid JSON cannot become the
+controller. Use cost per accepted correct outcome, including held,
+wrong and invalid cases, to select the proposal engine and decide
+whether further inference is worthwhile. Test each interface on fresh
+text and independently checked end-to-end histories before combining
+it with a real execution boundary.
