@@ -20,3 +20,5 @@ Proceed in steps:
 3. Factorial experiment: matched base and frozen tasks, four arms no lookup/no compression, lookup only, compression only, both. If learned architecture differs, also compare against equal-size/equal-compute pretrained baseline; separate training. Measure CPU/GPU and host RAM separately, total working set, wall/throughput/transfer, wrong accepts, exact success and peak at concurrency. Report interactions, not just multiplying the two advertised ratios.
 
 Source reviews are not local replications. No energy measurement or deployment yet.
+
+See [Fast QJL](fast-qjl.md) for the structured Gaussian–Hadamard alternatives to the dense QJL residual stage.

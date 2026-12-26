@@ -39,3 +39,5 @@ The current X79/ARLoop/fast-weight results are groundwork, not validation of the
 
 - [Sub-4-bit weight frontier](sub-four-bit-weight-frontier.md): Bonsai, BitNet and ParetoQ are distinct deployment/training routes, not interchangeable nominal bit widths.
 - [Conditional memory and KV compression](conditional-memory-and-kv-compression.md): Engram and TurboQuant have complementary resource targets; test interaction, shifted costs and real exact correctness.
+
+- [Fast QJL](fast-qjl.md): structured residual/key sketches; test estimator bias, variance and downstream softmax before fused-kernel claims.
