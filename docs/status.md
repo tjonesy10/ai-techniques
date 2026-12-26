@@ -28,6 +28,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Next priorities
 
+- Maintainer supplied tiny model gain examples; [tiny model improvement](tiny-model-improvement.md) checks ten primary papers plus FunctionGemma model card, adds X106–X108 planned. Prioritize narrow specialization, full tool trajectories, checked search and measured stopping; no model size alone as efficiency claim.
+
 - Maintainer scope: text and code first across the whole lab; multimodal second. Deepen [world models](world-models.md) as a core track (six selected primary reviews, X101 and X102 complete; misspecification/noisy evidence next); [sparse autoencoders](sparse-autoencoders.md) X100 planned rare-factor recovery with random controls.
 
 - Maintainer addition: [embeddings research track](embeddings.md), including ModernBERT, Gemini Embedding 2 and EmbeddingGemma 2. X99 completed pinned external retrieval comparison; [report](../runs/X99-heldout-001/README.md). MiniLM+BM25 hybrid passes slice-specific gate; ModernBERT hybrid misses build-time gate. EmbeddingGemma 2 remains open. Continue IDA and memory work on separate frozen tests.
