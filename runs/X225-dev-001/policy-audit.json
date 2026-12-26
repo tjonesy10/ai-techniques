@@ -1,0 +1,199 @@
+{
+  "gates": {
+    "action_report_quality": true,
+    "followup": true,
+    "report_census": true,
+    "audit": true
+  },
+  "gate_pass": true,
+  "counts": {
+    "observations": 10321,
+    "exact_event_receipts": 10321,
+    "reference_actions": 8705,
+    "candidate_actions": 8705,
+    "action_exact": 10321,
+    "correct_nonnull_actions": 8705,
+    "correct_silence": 1616,
+    "empty_baseline_exact_actions": 1616,
+    "reference_review_attachments": 1744,
+    "correct_attachment_receipts": 1744,
+    "extra_actions": 0,
+    "wrong_case_or_epoch": 0,
+    "cutoffs": 112,
+    "followup_exact": 99,
+    "followup_required": 99,
+    "followup_extra": 0,
+    "followup_wrong_fields": 0,
+    "x212_typed_due_true": 99,
+    "x212_typed_due_extra": 0,
+    "x212_typed_due_missed": 0,
+    "report_expected_rows": 13487,
+    "report_candidate_rows": 13487,
+    "report_missing_rows": 0,
+    "report_extra_rows": 0,
+    "exact_cutoffs": 112,
+    "report_exact_rows": 13487,
+    "first_item_oracle_baseline_exact_rows": 6080,
+    "outstanding_items": 22156,
+    "paused_report_rows": 887,
+    "overdue_rows": 1720,
+    "stale_payment_rows": 284,
+    "open_finding_rows": 2870
+  },
+  "action_exact_rate": 1.0,
+  "report_exact_rate": 1.0,
+  "event_strata": {
+    "payment_cleanup/closure_confirmed": {
+      "total": 142,
+      "exact": 142
+    },
+    "payment_cleanup/fact_approved": {
+      "total": 912,
+      "exact": 912
+    },
+    "payment_cleanup/fact_invalidated": {
+      "total": 69,
+      "exact": 69
+    },
+    "payment_cleanup/fact_received": {
+      "total": 1002,
+      "exact": 1002
+    },
+    "payment_cleanup/internal_decision": {
+      "total": 301,
+      "exact": 301
+    },
+    "payment_cleanup/pause_requested": {
+      "total": 140,
+      "exact": 140
+    },
+    "payment_cleanup/requirement_revised": {
+      "total": 329,
+      "exact": 329
+    },
+    "payment_cleanup/resume_requested": {
+      "total": 135,
+      "exact": 135
+    },
+    "payment_cleanup/workstream_opened": {
+      "total": 237,
+      "exact": 237
+    },
+    "risk_audit/closure_confirmed": {
+      "total": 138,
+      "exact": 138
+    },
+    "risk_audit/fact_approved": {
+      "total": 761,
+      "exact": 761
+    },
+    "risk_audit/fact_invalidated": {
+      "total": 64,
+      "exact": 64
+    },
+    "risk_audit/fact_received": {
+      "total": 867,
+      "exact": 867
+    },
+    "risk_audit/internal_decision": {
+      "total": 415,
+      "exact": 415
+    },
+    "risk_audit/pause_requested": {
+      "total": 183,
+      "exact": 183
+    },
+    "risk_audit/requirement_revised": {
+      "total": 405,
+      "exact": 405
+    },
+    "risk_audit/resume_requested": {
+      "total": 175,
+      "exact": 175
+    },
+    "risk_audit/workstream_opened": {
+      "total": 250,
+      "exact": 250
+    },
+    "supplier_onboarding/closure_confirmed": {
+      "total": 175,
+      "exact": 175
+    },
+    "supplier_onboarding/fact_approved": {
+      "total": 855,
+      "exact": 855
+    },
+    "supplier_onboarding/fact_invalidated": {
+      "total": 87,
+      "exact": 87
+    },
+    "supplier_onboarding/fact_received": {
+      "total": 986,
+      "exact": 986
+    },
+    "supplier_onboarding/internal_decision": {
+      "total": 476,
+      "exact": 476
+    },
+    "supplier_onboarding/pause_requested": {
+      "total": 235,
+      "exact": 235
+    },
+    "supplier_onboarding/requirement_revised": {
+      "total": 472,
+      "exact": 472
+    },
+    "supplier_onboarding/resume_requested": {
+      "total": 223,
+      "exact": 223
+    },
+    "supplier_onboarding/workstream_opened": {
+      "total": 287,
+      "exact": 287
+    }
+  },
+  "report_strata": {
+    "payment_cleanup/pay_ap_escalation": {
+      "total": 178,
+      "exact": 178
+    },
+    "payment_cleanup/pay_ap_review": {
+      "total": 2110,
+      "exact": 2110
+    },
+    "payment_cleanup/pay_waiting_docs": {
+      "total": 1967,
+      "exact": 1967
+    },
+    "risk_audit/risk_exception": {
+      "total": 1069,
+      "exact": 1069
+    },
+    "risk_audit/risk_missing_evidence": {
+      "total": 1802,
+      "exact": 1802
+    },
+    "risk_audit/risk_security_review": {
+      "total": 1391,
+      "exact": 1391
+    },
+    "supplier_onboarding/sup_followup_due": {
+      "total": 2150,
+      "exact": 2150
+    },
+    "supplier_onboarding/sup_internal_review": {
+      "total": 1924,
+      "exact": 1924
+    },
+    "supplier_onboarding/sup_progression": {
+      "total": 896,
+      "exact": 896
+    }
+  },
+  "controls_rejected": 6,
+  "repeat_exact": true,
+  "receipt_sha256": "03369c290cc3b239fbb9172124899e687df5cbcd751acd87ef27ceb1a4760c77",
+  "miss_count": 0,
+  "audit_s": 1.6407844220002517,
+  "peak_rss_kib": 201476
+}

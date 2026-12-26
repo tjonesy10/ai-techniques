@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X225](../runs/X225-dev-001/README.md): integrated atomic signed acceptance+reducer+outbox+cursor, clean and24 actual process exits exact10,433 canonical/10,881 acceptance/8,804 planned intents/774 case state/10,321 nonce rows. 18 controls,4/4 gates;2.907/5.188s, 16.06MB final DB. Crash worker rereads211.2MB vs8.45MB clean; next authenticated indexed source reads and batching. Outbox planned only.
+
 - [X224](../runs/X224-dev-001/README.md): integrated signed typed observation path through unchanged X215 reducer on both X216 tapes, all10,433 canonical outputs byte-identical;448 injected invalid rejected,112 replays suppressed, zero extra action;12 controls,3/3 gates, repeat exact. Synthetic structured contract, sequential state only. Next actual transactional reducer+outbox persistence.
 
 - [X223](../runs/X223-dev-001/README.md): 128 synchronized races/256 actual child processes; atomic64/64 vs prevalidated48/64, 16 extra effects from distinct nonces on same parent. Six hostile mutations rejected, 4/4 gates,1.310s. Synthetic signed digest chains. Next integrate authenticated receipt path with actual multi-day vendor-policy reducer.

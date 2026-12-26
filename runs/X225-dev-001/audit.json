@@ -1,0 +1,261 @@
+{
+  "gates": {
+    "canonical_acceptance": true,
+    "outbox_state_nonce": true,
+    "crash": true,
+    "controls": true
+  },
+  "gate_pass": true,
+  "canonical_receipts": 10433,
+  "acceptance_receipts": 10881,
+  "outbox_rows": 8804,
+  "state_rows": 774,
+  "nonce_rows": 10321,
+  "crashes": 24,
+  "controls_rejected": 18,
+  "durable_controls_rejected": 6,
+  "crash_strata": {
+    "user_silence": 4,
+    "cutoff": 4,
+    "email_action": 4,
+    "closure": 4,
+    "duplicate": 4,
+    "invalid": 4
+  },
+  "exit_cuts": [
+    {
+      "exit_code": 93,
+      "expected_cursor": 1297,
+      "input_index": 1297,
+      "observed_cursor": 1297,
+      "stage": 1,
+      "stratum": "user_silence"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 1347,
+      "input_index": 1347,
+      "observed_cursor": 1347,
+      "stage": 1,
+      "stratum": "cutoff"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 1442,
+      "input_index": 1441,
+      "observed_cursor": 1442,
+      "stage": 3,
+      "stratum": "email_action"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 1933,
+      "input_index": 1933,
+      "observed_cursor": 1933,
+      "stage": 1,
+      "stratum": "closure"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 2197,
+      "input_index": 2196,
+      "observed_cursor": 2197,
+      "stage": 3,
+      "stratum": "cutoff"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 2497,
+      "input_index": 2497,
+      "observed_cursor": 2497,
+      "stage": 1,
+      "stratum": "email_action"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 3357,
+      "input_index": 3356,
+      "observed_cursor": 3357,
+      "stage": 3,
+      "stratum": "closure"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 3662,
+      "input_index": 3662,
+      "observed_cursor": 3662,
+      "stage": 0,
+      "stratum": "closure"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 4035,
+      "input_index": 4035,
+      "observed_cursor": 4035,
+      "stage": 2,
+      "stratum": "user_silence"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 4653,
+      "input_index": 4653,
+      "observed_cursor": 4653,
+      "stage": 0,
+      "stratum": "duplicate"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 4871,
+      "input_index": 4871,
+      "observed_cursor": 4871,
+      "stage": 2,
+      "stratum": "invalid"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 4874,
+      "input_index": 4874,
+      "observed_cursor": 4874,
+      "stage": 2,
+      "stratum": "duplicate"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 5154,
+      "input_index": 5154,
+      "observed_cursor": 5154,
+      "stage": 1,
+      "stratum": "duplicate"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 6277,
+      "input_index": 6277,
+      "observed_cursor": 6277,
+      "stage": 0,
+      "stratum": "email_action"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 7483,
+      "input_index": 7482,
+      "observed_cursor": 7483,
+      "stage": 3,
+      "stratum": "invalid"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 8630,
+      "input_index": 8629,
+      "observed_cursor": 8630,
+      "stage": 3,
+      "stratum": "duplicate"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 8632,
+      "input_index": 8632,
+      "observed_cursor": 8632,
+      "stage": 1,
+      "stratum": "invalid"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 8875,
+      "input_index": 8875,
+      "observed_cursor": 8875,
+      "stage": 2,
+      "stratum": "email_action"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 9561,
+      "input_index": 9561,
+      "observed_cursor": 9561,
+      "stage": 2,
+      "stratum": "cutoff"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 9627,
+      "input_index": 9626,
+      "observed_cursor": 9627,
+      "stage": 3,
+      "stratum": "user_silence"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 9696,
+      "input_index": 9696,
+      "observed_cursor": 9696,
+      "stage": 2,
+      "stratum": "closure"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 9905,
+      "input_index": 9905,
+      "observed_cursor": 9905,
+      "stage": 0,
+      "stratum": "cutoff"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 9947,
+      "input_index": 9947,
+      "observed_cursor": 9947,
+      "stage": 0,
+      "stratum": "user_silence"
+    },
+    {
+      "exit_code": 93,
+      "expected_cursor": 10414,
+      "input_index": 10414,
+      "observed_cursor": 10414,
+      "stage": 0,
+      "stratum": "invalid"
+    }
+  ],
+  "durable_table_checks": [
+    true,
+    true
+  ],
+  "db_checks": [
+    true,
+    true
+  ],
+  "policy_counts": {
+    "observations": 10321,
+    "exact_event_receipts": 10321,
+    "reference_actions": 8705,
+    "candidate_actions": 8705,
+    "action_exact": 10321,
+    "correct_nonnull_actions": 8705,
+    "correct_silence": 1616,
+    "empty_baseline_exact_actions": 1616,
+    "reference_review_attachments": 1744,
+    "correct_attachment_receipts": 1744,
+    "extra_actions": 0,
+    "wrong_case_or_epoch": 0,
+    "cutoffs": 112,
+    "followup_exact": 99,
+    "followup_required": 99,
+    "followup_extra": 0,
+    "followup_wrong_fields": 0,
+    "x212_typed_due_true": 99,
+    "x212_typed_due_extra": 0,
+    "x212_typed_due_missed": 0,
+    "report_expected_rows": 13487,
+    "report_candidate_rows": 13487,
+    "report_missing_rows": 0,
+    "report_extra_rows": 0,
+    "exact_cutoffs": 112,
+    "report_exact_rows": 13487,
+    "first_item_oracle_baseline_exact_rows": 6080,
+    "outstanding_items": 22156,
+    "paused_report_rows": 887,
+    "overdue_rows": 1720,
+    "stale_payment_rows": 284,
+    "open_finding_rows": 2870
+  }
+}

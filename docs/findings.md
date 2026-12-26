@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 224 |
+| `experiments` | 225 |
 | `discoveries` | 27 |
-| `runs` | 218 |
-| `preregistrations` | 224 |
+| `runs` | 219 |
+| `preregistrations` | 225 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 224 (7 planned, 60 development completed, 39 held-out completed). Runs: 218 (213 completed, 5 aborted).
+Experiments: 225 (7 planned, 60 development completed, 39 held-out completed). Runs: 219 (214 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -284,3 +284,4 @@ A negative result is retained; it is not a missing experiment.
 | X222 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | SQLite split commits vs single atomic commit with identical synthetic signed checks | Atomic persistent signed-event acceptance and nonce recovery | 4/4 gates; atomic64/64 vs split32/64; split intermediate cuts lose first acknowledgement, 16 old-parent alternative accepts at log-only cut. | not recorded | [run](../runs/X222-dev-001/README.md) · [protocol](vendor-signed-event-atomic-recovery-protocol.md) |
 | X223 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X222 atomic verification and commit vs prevalidation before serialized commit without rechecking freshness | Concurrent signed observations and commit-time freshness | 4/4 gates; atomic64/64 vs prevalidated48/64; stale competing parent admits16 extra effects despite serialized writes. | not recorded | [run](../runs/X223-dev-001/README.md) · [protocol](vendor-signed-event-races-protocol.md) |
 | X224 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Frozen X216 sequential text policy/independent author reference vs signed typed observation path through unchanged reducer | Authenticated observations integrated into 56-day business policy | 3/3 gates; all10,433 canonical receipts exact,448 invalids rejected,112 duplicate suppressed, zero extra actions. | not recorded | [run](../runs/X224-dev-001/README.md) · [protocol](vendor-authenticated-policy-integration-protocol.md) |
+| X225 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X224 in-memory exact baseline; atomic durable whole schedule uninterrupted vs 24 injected actual process exits | Durable authenticated business world model and planned-action outbox | 4/4 gates; clean and24-crash exact, no extra action; crash source rereads211MB vs8.45MB clean, actual2.907/5.188s. | not recorded | [run](../runs/X225-dev-001/README.md) · [protocol](vendor-durable-integrated-policy-protocol.md) |
