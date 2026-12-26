@@ -1,0 +1,130 @@
+{
+  "gates": {
+    "no_complete_regression": true,
+    "exact_synthetic": true,
+    "controls": true,
+    "new_prefix": true
+  },
+  "gate_pass": true,
+  "counts": {
+    "send_markers": 1561,
+    "full_no_id": 784,
+    "synthetic_cases": 4449,
+    "synthetic_exact": 4449,
+    "synthetic_ids": 338,
+    "prefix_id": 515,
+    "marked_truncation": 698,
+    "not_admitted": 184,
+    "full_id": 78
+  },
+  "per_tool": {
+    "slack_send_message": {
+      "send_markers": 816,
+      "full_no_id": 695,
+      "not_admitted": 121
+    },
+    "gmail_send_message": {
+      "send_markers": 177,
+      "prefix_id": 175,
+      "full_id": 2
+    },
+    "gsheets_values_update": {
+      "send_markers": 17,
+      "full_no_id": 17
+    },
+    "gmail_reply_to_message": {
+      "send_markers": 290,
+      "prefix_id": 251,
+      "full_id": 39
+    },
+    "linear_create_issue": {
+      "send_markers": 2,
+      "prefix_id": 2
+    },
+    "linear_update_issue": {
+      "send_markers": 17,
+      "prefix_id": 16,
+      "full_id": 1
+    },
+    "linear_create_comment": {
+      "send_markers": 7,
+      "full_id": 5,
+      "prefix_id": 2
+    },
+    "gcal_create_event": {
+      "send_markers": 56,
+      "prefix_id": 56
+    },
+    "linear_update_comment": {
+      "send_markers": 2,
+      "full_id": 1,
+      "prefix_id": 1
+    },
+    "gsheets_batch_update": {
+      "send_markers": 1,
+      "full_no_id": 1
+    },
+    "slack_schedule_message": {
+      "send_markers": 2,
+      "full_no_id": 2
+    },
+    "create_records_for_table": {
+      "send_markers": 22,
+      "full_no_id": 13,
+      "not_admitted": 9
+    },
+    "update_records_for_table": {
+      "send_markers": 99,
+      "not_admitted": 54,
+      "full_no_id": 45
+    },
+    "create_record_comment": {
+      "send_markers": 4,
+      "full_id": 4
+    },
+    "slack_add_reaction": {
+      "send_markers": 2,
+      "full_no_id": 2
+    },
+    "gdrive_update_file_content": {
+      "send_markers": 15,
+      "full_id": 15
+    },
+    "gmail_forward_message": {
+      "send_markers": 10,
+      "prefix_id": 10
+    },
+    "slack_create_conversation": {
+      "send_markers": 1,
+      "full_no_id": 1
+    },
+    "gmail_batch_modify_message_labels": {
+      "send_markers": 7,
+      "full_no_id": 7
+    },
+    "gdrive_create_file": {
+      "send_markers": 5,
+      "full_id": 5
+    },
+    "gdrive_update_file_metadata": {
+      "send_markers": 6,
+      "full_id": 6
+    },
+    "gmail_create_draft": {
+      "send_markers": 1,
+      "prefix_id": 1
+    },
+    "gmail_send_draft": {
+      "send_markers": 1,
+      "prefix_id": 1
+    },
+    "gcal_delete_event": {
+      "send_markers": 1,
+      "full_no_id": 1
+    }
+  },
+  "controls_passed": 8,
+  "runs": 52,
+  "wall_s": 0.4634413610001502,
+  "peak_rss_kib": 25816
+}

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 236 |
+| `experiments` | 237 |
 | `discoveries` | 27 |
-| `runs` | 230 |
-| `preregistrations` | 236 |
+| `runs` | 231 |
+| `preregistrations` | 237 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 236 (7 planned, 60 development completed, 39 held-out completed). Runs: 230 (225 completed, 5 aborted).
+Experiments: 237 (7 planned, 60 development completed, 39 held-out completed). Runs: 231 (226 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -296,3 +296,4 @@ A negative result is retained; it is not a missing experiment.
 | X234 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X232 full JSON matcher vs unchanged X233 conservative recovery, paired fresh traces | Disjoint task transfer of conservative trace evidence recovery | 4/4 gates, strict exposure66→120/164, recovered54/98 previously unconfirmed, zero regression. | not recorded | [run](../runs/X234-heldout-001/README.md) · [protocol](cooperation-fresh-truncation-transfer-protocol.md) |
 | X235 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coor… | Strict exposure coverage, recovered exact-text coverage, raw send count | Exposure coverage as a retrospective task-quality proxy | 3/4 gates; recovered7.5/11 (68.2%) vs strict4.5/11 (40.9%), missed >70% adoption threshold; secondary text-only8.5/11. | not recorded | [run](../runs/X235-retrospective-001/README.md) · [protocol](cooperation-exposure-proxy-protocol.md) |
 | X236 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q09 I… | Latest-only vs first-release state on manually annotated direct source send events | First-release correctness versus latest correction in public agent traces | 2/4 gates; all8 source send results truncated; no confirmed gold; recall undefined; 12 unconfirmed text tuples, two ambiguous excluded. | not recorded | [run](../runs/X236-heldout-001/README.md) · [protocol](cooperation-first-release-protocol.md) |
+| X237 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q09 I… | Full JSON unique-key ID vs conservative prefix ID observation | Conservative top-level result ID prefix recovery | 4/4 gates, 78 full IDs +515 conservative prefix IDs across1561 send markers. 4449/4449 synthetic prefixes exact. | not recorded | [run](../runs/X237-dev-001/README.md) · [protocol](cooperation-result-id-recovery-protocol.md) |
