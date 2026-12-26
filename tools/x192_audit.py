@@ -3,6 +3,7 @@ import argparse, collections, copy, gzip, hashlib, itertools, json, pathlib, res
 from fractions import Fraction
 from .x190_audit import infer_target, adapt
 from .x189_audit import audit
+from .x191_audit import calibrated
 from .x178_audit import number
 
 def verify(rec, source, row, candidates, gold, gate):
@@ -65,14 +66,16 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('finqa',type=pathlib.Path);p.add_argument('ranking',type=pathlib.Path);p.add_argument('first',type=pathlib.Path);p.add_argument('repeat',type=pathlib.Path);p.add_argument('output',type=pathlib.Path);a=p.parse_args();start=time.perf_counter()
     raw=gzip.decompress((a.first/'receipts.json.gz').read_bytes());assert raw==gzip.decompress((a.repeat/'receipts.json.gz').read_bytes());results=json.loads(raw)
     raw_rank=gzip.decompress((a.ranking/'receipts.json.gz').read_bytes());source=json.loads((a.finqa/'test.json').read_text());ranks=json.loads(raw_rank)
-    assert len(results)==len(source)==len(ranks)==1147
+    cal=json.loads((a.ranking/'calibration.json').read_text());assert len(results)==len(source)==len(ranks)==1147
     assert len({q['id'] for q in source})==len(source)
     expected_arms=set(itertools.product(('fixed','loose'),(3,5,6,8,12),('ranked','marginal','balanced'),(False,)))|{('fixed',6,p,True) for p in ('ranked','marginal','balanced')}
     counts=collections.defaultdict(collections.Counter);census=collections.Counter();bounds=collections.Counter();corruptions=0;events=0
     for q,row,res in zip(source,ranks,results,strict=True):
         assert res['id']==q['id']==row['id']
         gold,reason=infer_target(q,adapt(q['table']));census[reason]+=1
-        coords,top,op,gate,forced,actual,items,pairs=audit({'id':q['id'],'question':q['qa']['question']},adapt(q['table']),row)
+        check=dict(row,actual={k:v for k,v in row['actual'].items() if k!='calibrated'})
+        coords,top,op,gate,forced,actual,items,pairs=audit({'id':q['id'],'question':q['qa']['question']},adapt(q['table']),check)
+        assert row['actual']['calibrated']==calibrated(row,cal['thresholds'])
         candidates=[(coords[i],coords[j]) for i,j in pairs]
         loose=sorted(row['probs'],key=lambda o:(-row['probs'][o],o))[0]!='OTHER'
         if gold is not None and gold[1]==op and gold[0] in candidates:
