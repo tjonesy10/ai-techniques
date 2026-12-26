@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 67 |
 | `architectures` | 65 |
 | `relationships` | 32 |
-| `experiments` | 101 |
+| `experiments` | 102 |
 | `discoveries` | 21 |
 | `runs` | 94 |
-| `preregistrations` | 100 |
+| `preregistrations` | 101 |
 | `replications` | 5 |
 | `frontier_points` | 78 |
 
-Experiments: 101 (8 planned, 59 development completed, 34 held-out completed). Runs: 94 (93 completed, 1 aborted).
+Experiments: 102 (9 planned, 59 development completed, 34 held-out completed). Runs: 94 (93 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -161,3 +161,4 @@ A negative result is retained; it is not a missing experiment.
 | X99 | B | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | BM25, equally weighted TF-IDF word and character cosine; MiniLM as lightweight dense comparator. | Text embedding retrieval quality and cost against sparse baselines | MiniLM + BM25 RRF passed the registered task-specific gate: nDCG@10 .86507 vs BM25 .81375 (+.05132), recall .92083 vs .88958, 74 vs 72 hit queries, build 18.796s, median 2.98ms. ModernBERT + BM25 has highest nDCG .87815… | 175.365s candidate; 1.108s audit; 164.632s repeat; 1404028 KiB peak observed child. No watts. | [run](../runs/X99-heldout-001/README.md) · [protocol](local-embedding-retrieval-proving-ground.md) |
 | X100 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Frozen random dictionary/encoder, PCA, sparse pursuit, known factor oracle. | Sparse autoencoder known-factor recovery with rare factors and frozen random controls | planned | — | planned; no run |
 | X101 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Latest-only, exact table, nearest history, non-versioned symbolic, oracle | Learn executable text-first world models from partially observed workflow traces | Registered versioned model fails repair gate; stable 273/288 correct, zero invalid vs exact table 204/288. After drift old model 102 invalid; all new-consistent rules 240/288 correct and zero invalid; nearest-edit prior… | One local CPU process; candidate .365s wall; audit .565s; repeat .315s; peak child 22612 KiB. No spending or watt inference. | [run](../runs/X101-dev-001/README.md) · [protocol](learned-text-world-model-proving-ground.md) |
+| X102 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Uniform random, weighted soft prior, hard nearest-edit control, oracle ceiling | Active diagnostic world model repair under announced rule changes | planned | — | planned; no run |
