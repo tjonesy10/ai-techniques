@@ -146,6 +146,10 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 
 See [KV-cache research resources and validation plan](kv-cache-research-resources.md) for four maintainer-provided discovery and implementation resources, five primary-PDF reviews, pinned software revisions and a matched-quality experiment sequence. Also see [HorizonKV: disk-backed virtual attention](horizonkv-review.md) for the source audit and test design.
 
+## Weight-space programming and self-rewriting
+
+See [combined review](weight-space-programming-review.md) for the two maintainer-provided papers, pinned MIT LoopedWSP source, author results, self-edit limitations, and a proposed CPU replication.
+
 ## Inference engineering education and labs
 
 [Inference Engineering, from Scratch](inference-engineering-curriculum.md) maps the pinned 126-chapter course to our CPU-first inference evaluation, cache, scheduling, decoding and cost agenda. Use as a discovery and implementation resource, not primary benchmark evidence.
