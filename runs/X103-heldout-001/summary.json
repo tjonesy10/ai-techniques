@@ -1,0 +1,4257 @@
+{
+  "aggregate": {
+    "wine/32/prevalence": {
+      "contexts": 3,
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier": 0.2568359375,
+      "logloss": 0.7071806434644197,
+      "median_fit": 1.6349999896192458e-06,
+      "median_cold": 4.337400014264858e-05,
+      "median_warm": 7.3760002123890445e-06,
+      "median_fit_cold": 4.501200010054163e-05
+    },
+    "wine/32/logistic": {
+      "contexts": 3,
+      "accuracy": 0.6614583333333334,
+      "auc": 0.7298177083333334,
+      "balanced_accuracy": 0.6614583333333334,
+      "brier": 0.23554355883697037,
+      "logloss": 0.9532533458933219,
+      "median_fit": 0.0019705100003193365,
+      "median_cold": 0.0003003900001203874,
+      "median_warm": 0.00020064199998159893,
+      "median_fit_cold": 0.002270900000439724
+    },
+    "wine/32/extra_trees": {
+      "contexts": 3,
+      "accuracy": 0.6588541666666666,
+      "auc": 0.7534586588541666,
+      "balanced_accuracy": 0.6588541666666666,
+      "brier": 0.2124281221848947,
+      "logloss": 0.6140618791138439,
+      "median_fit": 0.08011604700004682,
+      "median_cold": 0.006638543000008212,
+      "median_warm": 0.00655531600023096,
+      "median_fit_cold": 0.08822117800036722
+    },
+    "wine/32/hist_gb": {
+      "contexts": 3,
+      "accuracy": 0.6484375,
+      "auc": 0.7086995442708334,
+      "balanced_accuracy": 0.6484375,
+      "brier": 0.2658031882783089,
+      "logloss": 0.872046761486597,
+      "median_fit": 0.022430346999954054,
+      "median_cold": 0.000902009999663278,
+      "median_warm": 0.0007610340003338933,
+      "median_fit_cold": 0.023332356999617332
+    },
+    "wine/32/tabicl": {
+      "contexts": 3,
+      "accuracy": 0.671875,
+      "auc": 0.7408854166666666,
+      "balanced_accuracy": 0.671875,
+      "brier": 0.22124434503751025,
+      "logloss": 0.6643672179981056,
+      "median_fit": 0.2738365220002379,
+      "median_cold": 0.14950702900023316,
+      "median_warm": 0.14547378300039782,
+      "median_fit_cold": 0.42334355100047105
+    },
+    "wine/64/prevalence": {
+      "contexts": 3,
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier": 0.2523600260416667,
+      "logloss": 0.6978955422954187,
+      "median_fit": 1.4709999049955513e-06,
+      "median_cold": 4.0329000057681696e-05,
+      "median_warm": 7.841999831725843e-06,
+      "median_fit_cold": 4.1789000079006655e-05
+    },
+    "wine/64/logistic": {
+      "contexts": 3,
+      "accuracy": 0.6848958333333334,
+      "auc": 0.7859700520833334,
+      "balanced_accuracy": 0.6848958333333334,
+      "brier": 0.20226807487239934,
+      "logloss": 0.6470306240536765,
+      "median_fit": 0.0021342800000638817,
+      "median_cold": 0.0002850840000974131,
+      "median_warm": 0.00016205800011448446,
+      "median_fit_cold": 0.00240124400033892
+    },
+    "wine/64/extra_trees": {
+      "contexts": 3,
+      "accuracy": 0.7109375,
+      "auc": 0.7921142578125,
+      "balanced_accuracy": 0.7109375,
+      "brier": 0.192445351017846,
+      "logloss": 0.5686148222730687,
+      "median_fit": 0.08551744600026723,
+      "median_cold": 0.008779049999702693,
+      "median_warm": 0.006535090999932436,
+      "median_fit_cold": 0.10058387500021126
+    },
+    "wine/64/hist_gb": {
+      "contexts": 3,
+      "accuracy": 0.6875,
+      "auc": 0.7662760416666666,
+      "balanced_accuracy": 0.6875,
+      "brier": 0.24191630574440876,
+      "logloss": 0.8142526445228957,
+      "median_fit": 0.030830336000235548,
+      "median_cold": 0.0010426819999338477,
+      "median_warm": 0.000848213000153919,
+      "median_fit_cold": 0.03191203500045958
+    },
+    "wine/64/tabicl": {
+      "contexts": 3,
+      "accuracy": 0.7083333333333334,
+      "auc": 0.7840983072916666,
+      "balanced_accuracy": 0.7083333333333334,
+      "brier": 0.20025360947584467,
+      "logloss": 0.6005647709354364,
+      "median_fit": 0.280535756000063,
+      "median_cold": 0.16544138299968836,
+      "median_warm": 0.15795435800009727,
+      "median_fit_cold": 0.46114152500013006
+    },
+    "wine/128/prevalence": {
+      "contexts": 3,
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier": 0.2505289713541667,
+      "logloss": 0.6942068060446747,
+      "median_fit": 1.517999862699071e-06,
+      "median_cold": 3.999799992016051e-05,
+      "median_warm": 7.328999799938174e-06,
+      "median_fit_cold": 4.1677999888634076e-05
+    },
+    "wine/128/logistic": {
+      "contexts": 3,
+      "accuracy": 0.6953125,
+      "auc": 0.7854817708333334,
+      "balanced_accuracy": 0.6953125,
+      "brier": 0.19464645339155484,
+      "logloss": 0.5803936092036855,
+      "median_fit": 0.0023007940003481053,
+      "median_cold": 0.0003174169996782439,
+      "median_warm": 0.00020401799974933965,
+      "median_fit_cold": 0.0025985239999499754
+    },
+    "wine/128/extra_trees": {
+      "contexts": 3,
+      "accuracy": 0.71875,
+      "auc": 0.7818196614583334,
+      "balanced_accuracy": 0.71875,
+      "brier": 0.19217780771078888,
+      "logloss": 0.5656410156517251,
+      "median_fit": 0.09522996199984846,
+      "median_cold": 0.0064511999999012914,
+      "median_warm": 0.006744925000020885,
+      "median_fit_cold": 0.10279145099957532
+    },
+    "wine/128/hist_gb": {
+      "contexts": 3,
+      "accuracy": 0.6822916666666666,
+      "auc": 0.7488606770833334,
+      "balanced_accuracy": 0.6822916666666666,
+      "brier": 0.2401753405370001,
+      "logloss": 0.822813770494189,
+      "median_fit": 0.05054846099983479,
+      "median_cold": 0.0011046740000892896,
+      "median_warm": 0.0010165809999307385,
+      "median_fit_cold": 0.05204837099972792
+    },
+    "wine/128/tabicl": {
+      "contexts": 3,
+      "accuracy": 0.71875,
+      "auc": 0.8033040364583334,
+      "balanced_accuracy": 0.71875,
+      "brier": 0.18871098126689703,
+      "logloss": 0.5779366490177317,
+      "median_fit": 0.33153555799981405,
+      "median_cold": 0.2183378210002047,
+      "median_warm": 0.20469598699992275,
+      "median_fit_cold": 0.5498733790000188
+    },
+    "wine/256/prevalence": {
+      "contexts": 3,
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier": 0.253448486328125,
+      "logloss": 0.7001368077078145,
+      "median_fit": 1.7060001482605003e-06,
+      "median_cold": 3.963700009990134e-05,
+      "median_warm": 7.971000286488561e-06,
+      "median_fit_cold": 4.1495000004942995e-05
+    },
+    "wine/256/logistic": {
+      "contexts": 3,
+      "accuracy": 0.7057291666666666,
+      "auc": 0.8085123697916666,
+      "balanced_accuracy": 0.7057291666666666,
+      "brier": 0.18474338933214637,
+      "logloss": 0.5402816479221538,
+      "median_fit": 0.002376298999934079,
+      "median_cold": 0.00028019000001222594,
+      "median_warm": 0.0002259669995510194,
+      "median_fit_cold": 0.002656488999946305
+    },
+    "wine/256/extra_trees": {
+      "contexts": 3,
+      "accuracy": 0.7239583333333334,
+      "auc": 0.80126953125,
+      "balanced_accuracy": 0.7239583333333334,
+      "brier": 0.18672896353588445,
+      "logloss": 0.5494785694007112,
+      "median_fit": 0.1057280630002424,
+      "median_cold": 0.007590076000269619,
+      "median_warm": 0.007194619000074454,
+      "median_fit_cold": 0.11331813900051202
+    },
+    "wine/256/hist_gb": {
+      "contexts": 3,
+      "accuracy": 0.6927083333333334,
+      "auc": 0.772705078125,
+      "balanced_accuracy": 0.6927083333333334,
+      "brier": 0.21788762687370844,
+      "logloss": 0.6864551125974462,
+      "median_fit": 0.059824422000019695,
+      "median_cold": 0.0012818580003113311,
+      "median_warm": 0.0011919500002477434,
+      "median_fit_cold": 0.061106280000331026
+    },
+    "wine/256/tabicl": {
+      "contexts": 3,
+      "accuracy": 0.734375,
+      "auc": 0.8358561197916666,
+      "balanced_accuracy": 0.734375,
+      "brier": 0.1705440830358711,
+      "logloss": 0.5070147508417688,
+      "median_fit": 0.2629385380000713,
+      "median_cold": 0.3180421329998353,
+      "median_warm": 0.31085181100024784,
+      "median_fit_cold": 0.5766468570000143
+    },
+    "bike/32/prevalence": {
+      "contexts": 3,
+      "accuracy": 0.5078125,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier": 0.26708984375,
+      "logloss": 0.7290091724806247,
+      "median_fit": 2.3729999156785198e-06,
+      "median_cold": 5.92430001233879e-05,
+      "median_warm": 8.432999948126962e-06,
+      "median_fit_cold": 6.150799981696764e-05
+    },
+    "bike/32/logistic": {
+      "contexts": 3,
+      "accuracy": 0.6848958333333334,
+      "auc": 0.7523809523809524,
+      "balanced_accuracy": 0.6833129833129833,
+      "brier": 0.2126470339731598,
+      "logloss": 0.6270492612675791,
+      "median_fit": 0.0021146070002941997,
+      "median_cold": 0.0003145050000057381,
+      "median_warm": 0.00019659800000226824,
+      "median_fit_cold": 0.002429112000299938
+    },
+    "bike/32/extra_trees": {
+      "contexts": 3,
+      "accuracy": 0.734375,
+      "auc": 0.8037444037444037,
+      "balanced_accuracy": 0.7326007326007327,
+      "brier": 0.18512611256705389,
+      "logloss": 0.5539970376221041,
+      "median_fit": 0.07305217600014657,
+      "median_cold": 0.005717109999750392,
+      "median_warm": 0.006188557999848854,
+      "median_fit_cold": 0.07876928599989697
+    },
+    "bike/32/hist_gb": {
+      "contexts": 3,
+      "accuracy": 0.765625,
+      "auc": 0.8621082621082621,
+      "balanced_accuracy": 0.7644281644281644,
+      "brier": 0.16984254148446973,
+      "logloss": 0.5246884565428025,
+      "median_fit": 0.020354755999960616,
+      "median_cold": 0.000931990000026417,
+      "median_warm": 0.0008429320000686857,
+      "median_fit_cold": 0.021342356000332074
+    },
+    "bike/32/tabicl": {
+      "contexts": 3,
+      "accuracy": 0.734375,
+      "auc": 0.8276760276760277,
+      "balanced_accuracy": 0.7329263329263329,
+      "brier": 0.1831130480404101,
+      "logloss": 0.5710950923989099,
+      "median_fit": 0.23733279299995047,
+      "median_cold": 0.1361910519999583,
+      "median_warm": 0.13440879199970368,
+      "median_fit_cold": 0.37734974400018473
+    },
+    "bike/64/prevalence": {
+      "contexts": 3,
+      "accuracy": 0.5078125,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier": 0.2755533854166667,
+      "logloss": 0.7485705957701769,
+      "median_fit": 1.8579999050416518e-06,
+      "median_cold": 4.061699974045041e-05,
+      "median_warm": 8.03500006441027e-06,
+      "median_fit_cold": 4.2329999814683106e-05
+    },
+    "bike/64/logistic": {
+      "contexts": 3,
+      "accuracy": 0.6614583333333334,
+      "auc": 0.7351241351241351,
+      "balanced_accuracy": 0.6583638583638584,
+      "brier": 0.232019279328236,
+      "logloss": 0.6808153073879473,
+      "median_fit": 0.002092024999910791,
+      "median_cold": 0.00032714999997551786,
+      "median_warm": 0.00016626800015728804,
+      "median_fit_cold": 0.002419174999886309
+    },
+    "bike/64/extra_trees": {
+      "contexts": 3,
+      "accuracy": 0.7135416666666666,
+      "auc": 0.8453398453398453,
+      "balanced_accuracy": 0.7099715099715099,
+      "brier": 0.19558999838652436,
+      "logloss": 0.572895660263537,
+      "median_fit": 0.07183169899963104,
+      "median_cold": 0.006149832000119204,
+      "median_warm": 0.007093302000157564,
+      "median_fit_cold": 0.07788133299982292
+    },
+    "bike/64/hist_gb": {
+      "contexts": 3,
+      "accuracy": 0.7265625,
+      "auc": 0.8814000814000814,
+      "balanced_accuracy": 0.7231176231176231,
+      "brier": 0.20417395388102386,
+      "logloss": 0.6610737431859571,
+      "median_fit": 0.030948480000006384,
+      "median_cold": 0.0009379990001434635,
+      "median_warm": 0.0009297830001742113,
+      "median_fit_cold": 0.03188647900014985
+    },
+    "bike/64/tabicl": {
+      "contexts": 3,
+      "accuracy": 0.75,
+      "auc": 0.883028083028083,
+      "balanced_accuracy": 0.7471713471713471,
+      "brier": 0.17673884673272608,
+      "logloss": 0.5556343895119784,
+      "median_fit": 0.22673372300005212,
+      "median_cold": 0.16223174700007803,
+      "median_warm": 0.15923617199996443,
+      "median_fit_cold": 0.3885374349997619
+    },
+    "bike/128/prevalence": {
+      "contexts": 3,
+      "accuracy": 0.5078125,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier": 0.27838134765625,
+      "logloss": 0.7543537687542186,
+      "median_fit": 2.488000063749496e-06,
+      "median_cold": 5.030700003771926e-05,
+      "median_warm": 8.152999726007693e-06,
+      "median_fit_cold": 5.285899987939047e-05
+    },
+    "bike/128/logistic": {
+      "contexts": 3,
+      "accuracy": 0.6953125,
+      "auc": 0.7606023606023605,
+      "balanced_accuracy": 0.6924297924297924,
+      "brier": 0.22282525701261505,
+      "logloss": 0.6976779336319407,
+      "median_fit": 0.0022994099999777973,
+      "median_cold": 0.0003899100001945044,
+      "median_warm": 0.0001640840000618482,
+      "median_fit_cold": 0.002580661999672884
+    },
+    "bike/128/extra_trees": {
+      "contexts": 3,
+      "accuracy": 0.6901041666666666,
+      "auc": 0.8444444444444444,
+      "balanced_accuracy": 0.685917785917786,
+      "brier": 0.1949703143261097,
+      "logloss": 0.5940778374546041,
+      "median_fit": 0.07898635099991225,
+      "median_cold": 0.006512748000204738,
+      "median_warm": 0.00649193200024456,
+      "median_fit_cold": 0.0853635389998999
+    },
+    "bike/128/hist_gb": {
+      "contexts": 3,
+      "accuracy": 0.7291666666666666,
+      "auc": 0.8973544973544972,
+      "balanced_accuracy": 0.7255189255189255,
+      "brier": 0.20265215677450052,
+      "logloss": 0.6690505863826488,
+      "median_fit": 0.04435104100002718,
+      "median_cold": 0.0010175009997510642,
+      "median_warm": 0.0009619219999876805,
+      "median_fit_cold": 0.045343620000039664
+    },
+    "bike/128/tabicl": {
+      "contexts": 3,
+      "accuracy": 0.7291666666666666,
+      "auc": 0.9131461131461132,
+      "balanced_accuracy": 0.7255189255189255,
+      "brier": 0.1860947022317215,
+      "logloss": 0.5662323579420333,
+      "median_fit": 0.24416425100025663,
+      "median_cold": 0.21094774399989547,
+      "median_warm": 0.2088243129996954,
+      "median_fit_cold": 0.4549874820004334
+    },
+    "bike/256/prevalence": {
+      "contexts": 3,
+      "accuracy": 0.5078125,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier": 0.2830047607421875,
+      "logloss": 0.7647894424624488,
+      "median_fit": 2.6530001377977896e-06,
+      "median_cold": 4.9713999942468945e-05,
+      "median_warm": 8.078000064415392e-06,
+      "median_fit_cold": 5.274699969959329e-05
+    },
+    "bike/256/logistic": {
+      "contexts": 3,
+      "accuracy": 0.703125,
+      "auc": 0.7769637769637769,
+      "balanced_accuracy": 0.6997964997964998,
+      "brier": 0.215055772482384,
+      "logloss": 0.640114741511777,
+      "median_fit": 0.002575636000074155,
+      "median_cold": 0.0002913729999818315,
+      "median_warm": 0.0001600390000930929,
+      "median_fit_cold": 0.0029013910002504417
+    },
+    "bike/256/extra_trees": {
+      "contexts": 3,
+      "accuracy": 0.7604166666666666,
+      "auc": 0.9119658119658118,
+      "balanced_accuracy": 0.7572649572649572,
+      "brier": 0.1606570119409064,
+      "logloss": 0.4890321497521225,
+      "median_fit": 0.09488732599993455,
+      "median_cold": 0.006560947999787459,
+      "median_warm": 0.0066666830002759525,
+      "median_fit_cold": 0.10149795999996059
+    },
+    "bike/256/hist_gb": {
+      "contexts": 3,
+      "accuracy": 0.78125,
+      "auc": 0.946031746031746,
+      "balanced_accuracy": 0.7785103785103785,
+      "brier": 0.16940058822078308,
+      "logloss": 0.5907497271461141,
+      "median_fit": 0.0550450760001695,
+      "median_cold": 0.0010910619998867332,
+      "median_warm": 0.0010064190000775852,
+      "median_fit_cold": 0.056136138000056235
+    },
+    "bike/256/tabicl": {
+      "contexts": 3,
+      "accuracy": 0.7708333333333334,
+      "auc": 0.9498575498575498,
+      "balanced_accuracy": 0.7678469678469678,
+      "brier": 0.15972473587028732,
+      "logloss": 0.506539689892195,
+      "median_fit": 0.23531062100028066,
+      "median_cold": 0.3117958580000959,
+      "median_warm": 0.312509769999906,
+      "median_fit_cold": 0.5472091940005157
+    },
+    "all/32/prevalence": {
+      "contexts": 6,
+      "accuracy": 0.50390625,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier": 0.261962890625,
+      "logloss": 0.7180949079725222,
+      "median_fit": 1.9514998257363914e-06,
+      "median_cold": 5.506499996954517e-05,
+      "median_warm": 8.313500075018965e-06,
+      "median_fit_cold": 5.744999975831888e-05
+    },
+    "all/32/logistic": {
+      "contexts": 6,
+      "accuracy": 0.6731770833333334,
+      "auc": 0.7410993303571428,
+      "balanced_accuracy": 0.6723856583231583,
+      "brier": 0.22409529640506506,
+      "logloss": 0.7901513035804505,
+      "median_fit": 0.0021092130000397447,
+      "median_cold": 0.00030744750006306276,
+      "median_warm": 0.00019861999999193358,
+      "median_fit_cold": 0.0024199610002142435
+    },
+    "all/32/extra_trees": {
+      "contexts": 6,
+      "accuracy": 0.6966145833333334,
+      "auc": 0.7786015312992852,
+      "balanced_accuracy": 0.6957274496336996,
+      "brier": 0.1987771173759743,
+      "logloss": 0.584029458367974,
+      "median_fit": 0.07382872750008573,
+      "median_cold": 0.006013913999822762,
+      "median_warm": 0.006371937000039907,
+      "median_fit_cold": 0.0798426414999085
+    },
+    "all/32/hist_gb": {
+      "contexts": 6,
+      "accuracy": 0.70703125,
+      "auc": 0.7854039031895477,
+      "balanced_accuracy": 0.7064328322140823,
+      "brier": 0.2178228648813893,
+      "logloss": 0.6983676090146997,
+      "median_fit": 0.02183356199998343,
+      "median_cold": 0.0009105509998335037,
+      "median_warm": 0.0008019830002012895,
+      "median_fit_cold": 0.02273821650010177
+    },
+    "all/32/tabicl": {
+      "contexts": 6,
+      "accuracy": 0.703125,
+      "auc": 0.7842807221713471,
+      "balanced_accuracy": 0.7024006664631665,
+      "brier": 0.20217869653896017,
+      "logloss": 0.6177311551985077,
+      "median_fit": 0.25269416850005655,
+      "median_cold": 0.13987156000007417,
+      "median_warm": 0.135433079500217,
+      "median_fit_cold": 0.39065277899999273
+    },
+    "all/64/prevalence": {
+      "contexts": 6,
+      "accuracy": 0.50390625,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier": 0.2639567057291667,
+      "logloss": 0.7232330690327978,
+      "median_fit": 1.6814999526104657e-06,
+      "median_cold": 4.047299989906605e-05,
+      "median_warm": 7.938499948068056e-06,
+      "median_fit_cold": 4.205949994684488e-05
+    },
+    "all/64/logistic": {
+      "contexts": 6,
+      "accuracy": 0.6731770833333334,
+      "auc": 0.7605470936037342,
+      "balanced_accuracy": 0.6716298458485959,
+      "brier": 0.21714367710031768,
+      "logloss": 0.6639229657208119,
+      "median_fit": 0.0021131524999873363,
+      "median_cold": 0.00029300250025698915,
+      "median_warm": 0.00016416300013588625,
+      "median_fit_cold": 0.0024102095001126145
+    },
+    "all/64/extra_trees": {
+      "contexts": 6,
+      "accuracy": 0.7122395833333334,
+      "auc": 0.8187270515761726,
+      "balanced_accuracy": 0.710454504985755,
+      "brier": 0.19401767470218517,
+      "logloss": 0.5707552412683029,
+      "median_fit": 0.07622622099984255,
+      "median_cold": 0.006549730500182704,
+      "median_warm": 0.006814196500045,
+      "median_fit_cold": 0.08274516649998986
+    },
+    "all/64/hist_gb": {
+      "contexts": 6,
+      "accuracy": 0.70703125,
+      "auc": 0.823838061533374,
+      "balanced_accuracy": 0.7053088115588115,
+      "brier": 0.2230451298127163,
+      "logloss": 0.7376631938544265,
+      "median_fit": 0.030889408000120966,
+      "median_cold": 0.0009886065001865063,
+      "median_warm": 0.0008889980001640652,
+      "median_fit_cold": 0.031899257000304715
+    },
+    "all/64/tabicl": {
+      "contexts": 6,
+      "accuracy": 0.7291666666666666,
+      "auc": 0.8335631951598749,
+      "balanced_accuracy": 0.7277523402523403,
+      "brier": 0.18849622810428537,
+      "logloss": 0.5780995802237074,
+      "median_fit": 0.2698950054998477,
+      "median_cold": 0.16472410999972453,
+      "median_warm": 0.15859526500003085,
+      "median_fit_cold": 0.4353949879996435
+    },
+    "all/128/prevalence": {
+      "contexts": 6,
+      "accuracy": 0.50390625,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier": 0.2644551595052083,
+      "logloss": 0.7242802873994466,
+      "median_fit": 1.5989999155863188e-06,
+      "median_cold": 4.347150002104172e-05,
+      "median_warm": 7.714000048508751e-06,
+      "median_fit_cold": 4.491749996304861e-05
+    },
+    "all/128/logistic": {
+      "contexts": 6,
+      "accuracy": 0.6953125,
+      "auc": 0.773042065717847,
+      "balanced_accuracy": 0.6938711462148962,
+      "brier": 0.20873585520208493,
+      "logloss": 0.6390357714178132,
+      "median_fit": 0.0023001020001629513,
+      "median_cold": 0.00035366349993637414,
+      "median_warm": 0.00018405099990559393,
+      "median_fit_cold": 0.0025895929998114298
+    },
+    "all/128/extra_trees": {
+      "contexts": 6,
+      "accuracy": 0.7044270833333334,
+      "auc": 0.8131320529513889,
+      "balanced_accuracy": 0.7023338929588929,
+      "brier": 0.1935740610184493,
+      "logloss": 0.5798594265531646,
+      "median_fit": 0.08169870299980175,
+      "median_cold": 0.006481974000053015,
+      "median_warm": 0.0066184285001327225,
+      "median_fit_cold": 0.08837834099972497
+    },
+    "all/128/hist_gb": {
+      "contexts": 6,
+      "accuracy": 0.7057291666666666,
+      "auc": 0.8231075872189153,
+      "balanced_accuracy": 0.7039052960927961,
+      "brier": 0.2214137486557503,
+      "logloss": 0.745932178438419,
+      "median_fit": 0.04727057800005241,
+      "median_cold": 0.001088188000039736,
+      "median_warm": 0.0010096670000621089,
+      "median_fit_cold": 0.04842216149995693
+    },
+    "all/128/tabicl": {
+      "contexts": 6,
+      "accuracy": 0.7239583333333334,
+      "auc": 0.8582250748022232,
+      "balanced_accuracy": 0.7221344627594628,
+      "brier": 0.18740284174930927,
+      "logloss": 0.5720845034798825,
+      "median_fit": 0.2531813579998925,
+      "median_cold": 0.2146425514999919,
+      "median_warm": 0.20676014999980907,
+      "median_fit_cold": 0.46500425949966484
+    },
+    "all/256/prevalence": {
+      "contexts": 6,
+      "accuracy": 0.50390625,
+      "auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "brier": 0.26822662353515625,
+      "logloss": 0.7324631250851317,
+      "median_fit": 1.989499878618517e-06,
+      "median_cold": 4.860349986302026e-05,
+      "median_warm": 8.05600006970053e-06,
+      "median_fit_cold": 5.1180499667680124e-05
+    },
+    "all/256/logistic": {
+      "contexts": 6,
+      "accuracy": 0.7044270833333334,
+      "auc": 0.7927380733777218,
+      "balanced_accuracy": 0.7027628332315832,
+      "brier": 0.19989958090726517,
+      "logloss": 0.5901981947169654,
+      "median_fit": 0.002469034999876385,
+      "median_cold": 0.00028578149999702873,
+      "median_warm": 0.00016339149988198187,
+      "median_fit_cold": 0.0028153869998277514
+    },
+    "all/256/extra_trees": {
+      "contexts": 6,
+      "accuracy": 0.7421875,
+      "auc": 0.8566176716079059,
+      "balanced_accuracy": 0.7406116452991452,
+      "brier": 0.17369298773839542,
+      "logloss": 0.5192553595764168,
+      "median_fit": 0.09764551700004631,
+      "median_cold": 0.006908200999987457,
+      "median_warm": 0.006914785499930076,
+      "median_fit_cold": 0.10436976649998542
+    },
+    "all/256/hist_gb": {
+      "contexts": 6,
+      "accuracy": 0.7369791666666666,
+      "auc": 0.859368412078373,
+      "balanced_accuracy": 0.735609355921856,
+      "brier": 0.19364410754724576,
+      "logloss": 0.6386024198717801,
+      "median_fit": 0.05647513650001201,
+      "median_cold": 0.0011559335000583815,
+      "median_warm": 0.001123843500181465,
+      "median_fit_cold": 0.05761438900003668
+    },
+    "all/256/tabicl": {
+      "contexts": 6,
+      "accuracy": 0.7526041666666666,
+      "auc": 0.8928568348246082,
+      "balanced_accuracy": 0.751110983923484,
+      "brier": 0.1651344094530792,
+      "logloss": 0.5067772203669819,
+      "median_fit": 0.2460123294999903,
+      "median_cold": 0.312803446000089,
+      "median_warm": 0.3116807905000769,
+      "median_fit_cold": 0.5606330040000103
+    }
+  },
+  "all_context_metrics": {
+    "wine/1030/32/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7010213590440149,
+      "brier": 0.25390625,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5
+    },
+    "wine/1030/32/logistic": {
+      "auc": 0.793212890625,
+      "logloss": 0.6840133247243778,
+      "brier": 0.21500075121527906,
+      "accuracy": 0.6796875,
+      "balanced_accuracy": 0.6796875
+    },
+    "wine/1030/32/extra_trees": {
+      "auc": 0.8009033203125,
+      "logloss": 0.5913783391764298,
+      "brier": 0.2015777561399672,
+      "accuracy": 0.6953125,
+      "balanced_accuracy": 0.6953125
+    },
+    "wine/1030/32/hist_gb": {
+      "auc": 0.80029296875,
+      "logloss": 0.7636059889466857,
+      "brier": 0.2165075195290305,
+      "accuracy": 0.71875,
+      "balanced_accuracy": 0.71875
+    },
+    "wine/1030/32/tabicl": {
+      "auc": 0.802001953125,
+      "logloss": 0.6612633088084034,
+      "brier": 0.2122970444366392,
+      "accuracy": 0.6953125,
+      "balanced_accuracy": 0.6953125
+    },
+    "wine/1030/64/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.697561137621728,
+      "brier": 0.252197265625,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5
+    },
+    "wine/1030/64/logistic": {
+      "auc": 0.81103515625,
+      "logloss": 0.573136649560167,
+      "brier": 0.19640222167717428,
+      "accuracy": 0.671875,
+      "balanced_accuracy": 0.671875
+    },
+    "wine/1030/64/extra_trees": {
+      "auc": 0.822998046875,
+      "logloss": 0.5374148097742237,
+      "brier": 0.18234506911701626,
+      "accuracy": 0.7109375,
+      "balanced_accuracy": 0.7109375
+    },
+    "wine/1030/64/hist_gb": {
+      "auc": 0.813720703125,
+      "logloss": 0.7777222020109401,
+      "brier": 0.2419254599215895,
+      "accuracy": 0.6953125,
+      "balanced_accuracy": 0.6953125
+    },
+    "wine/1030/64/tabicl": {
+      "auc": 0.824462890625,
+      "logloss": 0.5555609843956509,
+      "brier": 0.1916439139307724,
+      "accuracy": 0.703125,
+      "balanced_accuracy": 0.703125
+    },
+    "wine/1030/128/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.6951041302205134,
+      "brier": 0.2509765625,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5
+    },
+    "wine/1030/128/logistic": {
+      "auc": 0.82275390625,
+      "logloss": 0.5273779130638584,
+      "brier": 0.17840156888454145,
+      "accuracy": 0.7109375,
+      "balanced_accuracy": 0.7109375
+    },
+    "wine/1030/128/extra_trees": {
+      "auc": 0.79931640625,
+      "logloss": 0.5506948279815317,
+      "brier": 0.1859312289290958,
+      "accuracy": 0.7265625,
+      "balanced_accuracy": 0.7265625
+    },
+    "wine/1030/128/hist_gb": {
+      "auc": 0.721435546875,
+      "logloss": 0.9008660665531836,
+      "brier": 0.2613213057512535,
+      "accuracy": 0.65625,
+      "balanced_accuracy": 0.65625
+    },
+    "wine/1030/128/tabicl": {
+      "auc": 0.836669921875,
+      "logloss": 0.5110520574986992,
+      "brier": 0.1720671713825281,
+      "accuracy": 0.734375,
+      "balanced_accuracy": 0.734375
+    },
+    "wine/1030/256/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.6946447824619773,
+      "brier": 0.2507476806640625,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5
+    },
+    "wine/1030/256/logistic": {
+      "auc": 0.8369140625,
+      "logloss": 0.5065792387675021,
+      "brier": 0.17044467948301642,
+      "accuracy": 0.7265625,
+      "balanced_accuracy": 0.7265625
+    },
+    "wine/1030/256/extra_trees": {
+      "auc": 0.8101806640625,
+      "logloss": 0.538407881986273,
+      "brier": 0.18160747880297723,
+      "accuracy": 0.765625,
+      "balanced_accuracy": 0.765625
+    },
+    "wine/1030/256/hist_gb": {
+      "auc": 0.772216796875,
+      "logloss": 0.664544050062275,
+      "brier": 0.21656156746919547,
+      "accuracy": 0.6796875,
+      "balanced_accuracy": 0.6796875
+    },
+    "wine/1030/256/tabicl": {
+      "auc": 0.848876953125,
+      "logloss": 0.4819895918083843,
+      "brier": 0.1617052580455732,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.75
+    },
+    "wine/1031/32/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7254164411287309,
+      "brier": 0.265625,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5
+    },
+    "wine/1031/32/logistic": {
+      "auc": 0.749755859375,
+      "logloss": 0.862557752368499,
+      "brier": 0.21716198130889006,
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.6875
+    },
+    "wine/1031/32/extra_trees": {
+      "auc": 0.8033447265625,
+      "logloss": 0.5545947700660219,
+      "brier": 0.1886374851067861,
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.6875
+    },
+    "wine/1031/32/hist_gb": {
+      "auc": 0.7252197265625,
+      "logloss": 0.7665160569024622,
+      "brier": 0.23952748191858517,
+      "accuracy": 0.6796875,
+      "balanced_accuracy": 0.6796875
+    },
+    "wine/1031/32/tabicl": {
+      "auc": 0.74609375,
+      "logloss": 0.606305845009961,
+      "brier": 0.20579628583388207,
+      "accuracy": 0.65625,
+      "balanced_accuracy": 0.65625
+    },
+    "wine/1031/64/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.6951041302205134,
+      "brier": 0.2509765625,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5
+    },
+    "wine/1031/64/logistic": {
+      "auc": 0.80810546875,
+      "logloss": 0.5735027778985323,
+      "brier": 0.19118722618463105,
+      "accuracy": 0.71875,
+      "balanced_accuracy": 0.71875
+    },
+    "wine/1031/64/extra_trees": {
+      "auc": 0.800537109375,
+      "logloss": 0.5587984857523282,
+      "brier": 0.18520741330252752,
+      "accuracy": 0.71875,
+      "balanced_accuracy": 0.71875
+    },
+    "wine/1031/64/hist_gb": {
+      "auc": 0.73876953125,
+      "logloss": 0.8625629315161268,
+      "brier": 0.24722970465531546,
+      "accuracy": 0.6796875,
+      "balanced_accuracy": 0.6796875
+    },
+    "wine/1031/64/tabicl": {
+      "auc": 0.79248046875,
+      "logloss": 0.580665611541461,
+      "brier": 0.18854498284541682,
+      "accuracy": 0.7265625,
+      "balanced_accuracy": 0.7265625
+    },
+    "wine/1031/128/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.6942470221374785,
+      "brier": 0.25054931640625,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5
+    },
+    "wine/1031/128/logistic": {
+      "auc": 0.77587890625,
+      "logloss": 0.629013930182877,
+      "brier": 0.20474588306636882,
+      "accuracy": 0.6953125,
+      "balanced_accuracy": 0.6953125
+    },
+    "wine/1031/128/extra_trees": {
+      "auc": 0.815673828125,
+      "logloss": 0.5315821785351654,
+      "brier": 0.1778172316816118,
+      "accuracy": 0.734375,
+      "balanced_accuracy": 0.734375
+    },
+    "wine/1031/128/hist_gb": {
+      "auc": 0.77587890625,
+      "logloss": 0.7916033927445075,
+      "brier": 0.2310546493343703,
+      "accuracy": 0.6953125,
+      "balanced_accuracy": 0.6953125
+    },
+    "wine/1031/128/tabicl": {
+      "auc": 0.796142578125,
+      "logloss": 0.6401427820672612,
+      "brier": 0.19683394614382016,
+      "accuracy": 0.71875,
+      "balanced_accuracy": 0.71875
+    },
+    "wine/1031/256/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7095573509933386,
+      "brier": 0.2580718994140625,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5
+    },
+    "wine/1031/256/logistic": {
+      "auc": 0.79443359375,
+      "logloss": 0.5657023931838774,
+      "brier": 0.1951773632032796,
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.6875
+    },
+    "wine/1031/256/extra_trees": {
+      "auc": 0.8153076171875,
+      "logloss": 0.5414017836696664,
+      "brier": 0.18386267291174996,
+      "accuracy": 0.71875,
+      "balanced_accuracy": 0.71875
+    },
+    "wine/1031/256/hist_gb": {
+      "auc": 0.783447265625,
+      "logloss": 0.6991961451267706,
+      "brier": 0.2082028287672153,
+      "accuracy": 0.71875,
+      "balanced_accuracy": 0.71875
+    },
+    "wine/1031/256/tabicl": {
+      "auc": 0.83544921875,
+      "logloss": 0.521624877635252,
+      "brier": 0.17607809249466766,
+      "accuracy": 0.7265625,
+      "balanced_accuracy": 0.7265625
+    },
+    "wine/1032/32/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.6951041302205134,
+      "brier": 0.2509765625,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5
+    },
+    "wine/1032/32/logistic": {
+      "auc": 0.646484375,
+      "logloss": 1.313188960587089,
+      "brier": 0.27446794398674196,
+      "accuracy": 0.6171875,
+      "balanced_accuracy": 0.6171875
+    },
+    "wine/1032/32/extra_trees": {
+      "auc": 0.6561279296875,
+      "logloss": 0.6962125280990801,
+      "brier": 0.24706912530793085,
+      "accuracy": 0.59375,
+      "balanced_accuracy": 0.59375
+    },
+    "wine/1032/32/hist_gb": {
+      "auc": 0.6005859375,
+      "logloss": 1.0860182386106432,
+      "brier": 0.3413745633873109,
+      "accuracy": 0.546875,
+      "balanced_accuracy": 0.546875
+    },
+    "wine/1032/32/tabicl": {
+      "auc": 0.674560546875,
+      "logloss": 0.7255325001759525,
+      "brier": 0.2456397048420095,
+      "accuracy": 0.6640625,
+      "balanced_accuracy": 0.6640625
+    },
+    "wine/1032/64/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7010213590440149,
+      "brier": 0.25390625,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5
+    },
+    "wine/1032/64/logistic": {
+      "auc": 0.73876953125,
+      "logloss": 0.7944524447023301,
+      "brier": 0.2192147767553927,
+      "accuracy": 0.6640625,
+      "balanced_accuracy": 0.6640625
+    },
+    "wine/1032/64/extra_trees": {
+      "auc": 0.7528076171875,
+      "logloss": 0.6096311712926543,
+      "brier": 0.20978357063399422,
+      "accuracy": 0.703125,
+      "balanced_accuracy": 0.703125
+    },
+    "wine/1032/64/hist_gb": {
+      "auc": 0.746337890625,
+      "logloss": 0.8024728000416205,
+      "brier": 0.23659375265632132,
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.6875
+    },
+    "wine/1032/64/tabicl": {
+      "auc": 0.7353515625,
+      "logloss": 0.6654677168691969,
+      "brier": 0.22057193165134484,
+      "accuracy": 0.6953125,
+      "balanced_accuracy": 0.6953125
+    },
+    "wine/1032/128/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.6932692657760322,
+      "brier": 0.25006103515625,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5
+    },
+    "wine/1032/128/logistic": {
+      "auc": 0.7578125,
+      "logloss": 0.5847889843643216,
+      "brier": 0.20079190822375423,
+      "accuracy": 0.6796875,
+      "balanced_accuracy": 0.6796875
+    },
+    "wine/1032/128/extra_trees": {
+      "auc": 0.73046875,
+      "logloss": 0.6146460404384781,
+      "brier": 0.212784962521659,
+      "accuracy": 0.6953125,
+      "balanced_accuracy": 0.6953125
+    },
+    "wine/1032/128/hist_gb": {
+      "auc": 0.749267578125,
+      "logloss": 0.7759718521848761,
+      "brier": 0.22815006652537642,
+      "accuracy": 0.6953125,
+      "balanced_accuracy": 0.6953125
+    },
+    "wine/1032/128/tabicl": {
+      "auc": 0.777099609375,
+      "logloss": 0.5826151074872348,
+      "brier": 0.19723182627434285,
+      "accuracy": 0.703125,
+      "balanced_accuracy": 0.703125
+    },
+    "wine/1032/256/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.6962082896681278,
+      "brier": 0.25152587890625,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5
+    },
+    "wine/1032/256/logistic": {
+      "auc": 0.794189453125,
+      "logloss": 0.5485633118150819,
+      "brier": 0.18860812531014304,
+      "accuracy": 0.703125,
+      "balanced_accuracy": 0.703125
+    },
+    "wine/1032/256/extra_trees": {
+      "auc": 0.7783203125,
+      "logloss": 0.5686260425461939,
+      "brier": 0.1947167388929261,
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.6875
+    },
+    "wine/1032/256/hist_gb": {
+      "auc": 0.762451171875,
+      "logloss": 0.695625142603293,
+      "brier": 0.22889848438471455,
+      "accuracy": 0.6796875,
+      "balanced_accuracy": 0.6796875
+    },
+    "wine/1032/256/tabicl": {
+      "auc": 0.8232421875,
+      "logloss": 0.5174297830816702,
+      "brier": 0.17384889856737243,
+      "accuracy": 0.7265625,
+      "balanced_accuracy": 0.7265625
+    },
+    "bike/1030/32/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7394752728128529,
+      "brier": 0.27197265625,
+      "accuracy": 0.5078125,
+      "balanced_accuracy": 0.5
+    },
+    "bike/1030/32/logistic": {
+      "auc": 0.7262515262515262,
+      "logloss": 0.6819769833912289,
+      "brier": 0.2335607795781601,
+      "accuracy": 0.6484375,
+      "balanced_accuracy": 0.6452991452991452
+    },
+    "bike/1030/32/extra_trees": {
+      "auc": 0.8026862026862027,
+      "logloss": 0.570668705090559,
+      "brier": 0.18757897946569654,
+      "accuracy": 0.7265625,
+      "balanced_accuracy": 0.7246642246642246
+    },
+    "bike/1030/32/hist_gb": {
+      "auc": 0.8258852258852258,
+      "logloss": 0.6034299988543079,
+      "brier": 0.18774048462685042,
+      "accuracy": 0.7265625,
+      "balanced_accuracy": 0.7263736263736265
+    },
+    "bike/1030/32/tabicl": {
+      "auc": 0.7758241758241758,
+      "logloss": 0.7148661518213782,
+      "brier": 0.22302238518193812,
+      "accuracy": 0.6953125,
+      "balanced_accuracy": 0.6936507936507936
+    },
+    "bike/1030/64/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7394752728128529,
+      "brier": 0.27197265625,
+      "accuracy": 0.5078125,
+      "balanced_accuracy": 0.5
+    },
+    "bike/1030/64/logistic": {
+      "auc": 0.7360195360195361,
+      "logloss": 0.7184299340527079,
+      "brier": 0.24300589564761244,
+      "accuracy": 0.6640625,
+      "balanced_accuracy": 0.6606837606837607
+    },
+    "bike/1030/64/extra_trees": {
+      "auc": 0.8869352869352869,
+      "logloss": 0.5606553810277118,
+      "brier": 0.19484816988309223,
+      "accuracy": 0.703125,
+      "balanced_accuracy": 0.6986568986568986
+    },
+    "bike/1030/64/hist_gb": {
+      "auc": 0.8879120879120879,
+      "logloss": 0.6100380260863886,
+      "brier": 0.18637391148919424,
+      "accuracy": 0.71875,
+      "balanced_accuracy": 0.7152625152625153
+    },
+    "bike/1030/64/tabicl": {
+      "auc": 0.8822954822954823,
+      "logloss": 0.5368291674465453,
+      "brier": 0.17138729557607715,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.7467643467643468
+    },
+    "bike/1030/128/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7841107606369501,
+      "brier": 0.29119873046875,
+      "accuracy": 0.5078125,
+      "balanced_accuracy": 0.5
+    },
+    "bike/1030/128/logistic": {
+      "auc": 0.726984126984127,
+      "logloss": 0.7997226065881068,
+      "brier": 0.24075523313624814,
+      "accuracy": 0.703125,
+      "balanced_accuracy": 0.7006105006105006
+    },
+    "bike/1030/128/extra_trees": {
+      "auc": 0.7815628815628816,
+      "logloss": 0.7233093014837239,
+      "brier": 0.23149212201436362,
+      "accuracy": 0.625,
+      "balanced_accuracy": 0.62002442002442
+    },
+    "bike/1030/128/hist_gb": {
+      "auc": 0.8632478632478633,
+      "logloss": 0.7567213942693579,
+      "brier": 0.22252610290851127,
+      "accuracy": 0.7109375,
+      "balanced_accuracy": 0.7068376068376068
+    },
+    "bike/1030/128/tabicl": {
+      "auc": 0.8803418803418803,
+      "logloss": 0.5797031155119307,
+      "brier": 0.18730066505834214,
+      "accuracy": 0.7265625,
+      "balanced_accuracy": 0.7227106227106227
+    },
+    "bike/1030/256/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7765962277146989,
+      "brier": 0.2880859375,
+      "accuracy": 0.5078125,
+      "balanced_accuracy": 0.5
+    },
+    "bike/1030/256/logistic": {
+      "auc": 0.7645909645909645,
+      "logloss": 0.6520991362297591,
+      "brier": 0.21796527315570244,
+      "accuracy": 0.6953125,
+      "balanced_accuracy": 0.6921855921855922
+    },
+    "bike/1030/256/extra_trees": {
+      "auc": 0.900976800976801,
+      "logloss": 0.503911502620754,
+      "brier": 0.16651284962014007,
+      "accuracy": 0.734375,
+      "balanced_accuracy": 0.7311355311355312
+    },
+    "bike/1030/256/hist_gb": {
+      "auc": 0.9416361416361416,
+      "logloss": 0.5323119348829367,
+      "brier": 0.15474965768626817,
+      "accuracy": 0.796875,
+      "balanced_accuracy": 0.7943833943833944
+    },
+    "bike/1030/256/tabicl": {
+      "auc": 0.9550671550671551,
+      "logloss": 0.4839147427485907,
+      "brier": 0.15071771998345002,
+      "accuracy": 0.7890625,
+      "balanced_accuracy": 0.7862026862026862
+    },
+    "bike/1031/32/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7080769718161684,
+      "brier": 0.25732421875,
+      "accuracy": 0.5078125,
+      "balanced_accuracy": 0.5
+    },
+    "bike/1031/32/logistic": {
+      "auc": 0.708913308913309,
+      "logloss": 0.6774387659216096,
+      "brier": 0.2294119701138228,
+      "accuracy": 0.640625,
+      "balanced_accuracy": 0.6398046398046398
+    },
+    "bike/1031/32/extra_trees": {
+      "auc": 0.733089133089133,
+      "logloss": 0.6176514905750744,
+      "brier": 0.21199611160490248,
+      "accuracy": 0.671875,
+      "balanced_accuracy": 0.6703296703296704
+    },
+    "bike/1031/32/hist_gb": {
+      "auc": 0.8798534798534798,
+      "logloss": 0.46807211105887553,
+      "brier": 0.15623228274404463,
+      "accuracy": 0.78125,
+      "balanced_accuracy": 0.7802197802197802
+    },
+    "bike/1031/32/tabicl": {
+      "auc": 0.8373626373626374,
+      "logloss": 0.5264130839779939,
+      "brier": 0.1679697251865355,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.748962148962149
+    },
+    "bike/1031/64/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7141902398821433,
+      "brier": 0.26025390625,
+      "accuracy": 0.5078125,
+      "balanced_accuracy": 0.5
+    },
+    "bike/1031/64/logistic": {
+      "auc": 0.7264957264957265,
+      "logloss": 0.6512244417666524,
+      "brier": 0.22172744902840738,
+      "accuracy": 0.671875,
+      "balanced_accuracy": 0.6703296703296704
+    },
+    "bike/1031/64/extra_trees": {
+      "auc": 0.8073260073260073,
+      "logloss": 0.5564594927396906,
+      "brier": 0.18580771724383036,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.7482295482295482
+    },
+    "bike/1031/64/hist_gb": {
+      "auc": 0.8632478632478633,
+      "logloss": 0.5439721205703506,
+      "brier": 0.17170650685747874,
+      "accuracy": 0.7734375,
+      "balanced_accuracy": 0.7713064713064712
+    },
+    "bike/1031/64/tabicl": {
+      "auc": 0.8967032967032967,
+      "logloss": 0.41511885339566024,
+      "brier": 0.12997301949630882,
+      "accuracy": 0.8125,
+      "balanced_accuracy": 0.811965811965812
+    },
+    "bike/1031/128/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7394752728128529,
+      "brier": 0.27197265625,
+      "accuracy": 0.5078125,
+      "balanced_accuracy": 0.5
+    },
+    "bike/1031/128/logistic": {
+      "auc": 0.7938949938949939,
+      "logloss": 0.6253733143272165,
+      "brier": 0.20722266230634587,
+      "accuracy": 0.7109375,
+      "balanced_accuracy": 0.7080586080586081
+    },
+    "bike/1031/128/extra_trees": {
+      "auc": 0.8818070818070818,
+      "logloss": 0.49880739781488176,
+      "brier": 0.165618353817198,
+      "accuracy": 0.7578125,
+      "balanced_accuracy": 0.7547008547008547
+    },
+    "bike/1031/128/hist_gb": {
+      "auc": 0.9172161172161172,
+      "logloss": 0.568527176128324,
+      "brier": 0.18159541079618516,
+      "accuracy": 0.734375,
+      "balanced_accuracy": 0.730891330891331
+    },
+    "bike/1031/128/tabicl": {
+      "auc": 0.9435897435897436,
+      "logloss": 0.42306468731478386,
+      "brier": 0.14446505994842807,
+      "accuracy": 0.765625,
+      "balanced_accuracy": 0.7626373626373626
+    },
+    "bike/1031/256/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7447807407902031,
+      "brier": 0.27435302734375,
+      "accuracy": 0.5078125,
+      "balanced_accuracy": 0.5
+    },
+    "bike/1031/256/logistic": {
+      "auc": 0.7782661782661783,
+      "logloss": 0.6323871067788298,
+      "brier": 0.21532138885134935,
+      "accuracy": 0.6953125,
+      "balanced_accuracy": 0.6916971916971917
+    },
+    "bike/1031/256/extra_trees": {
+      "auc": 0.9081807081807082,
+      "logloss": 0.49135817856098934,
+      "brier": 0.16167221665382384,
+      "accuracy": 0.7734375,
+      "balanced_accuracy": 0.7703296703296703
+    },
+    "bike/1031/256/hist_gb": {
+      "auc": 0.946031746031746,
+      "logloss": 0.5651182561117118,
+      "brier": 0.16895251452696183,
+      "accuracy": 0.78125,
+      "balanced_accuracy": 0.7785103785103785
+    },
+    "bike/1031/256/tabicl": {
+      "auc": 0.9477411477411477,
+      "logloss": 0.45296116175818624,
+      "brier": 0.1488920147319183,
+      "accuracy": 0.7734375,
+      "balanced_accuracy": 0.7705738705738706
+    },
+    "bike/1032/32/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7394752728128529,
+      "brier": 0.27197265625,
+      "accuracy": 0.5078125,
+      "balanced_accuracy": 0.5
+    },
+    "bike/1032/32/logistic": {
+      "auc": 0.8219780219780219,
+      "logloss": 0.5217320344898991,
+      "brier": 0.1749683522274965,
+      "accuracy": 0.765625,
+      "balanced_accuracy": 0.7648351648351648
+    },
+    "bike/1032/32/extra_trees": {
+      "auc": 0.8754578754578755,
+      "logloss": 0.47367091720067905,
+      "brier": 0.15580324663056266,
+      "accuracy": 0.8046875,
+      "balanced_accuracy": 0.8028083028083028
+    },
+    "bike/1032/32/hist_gb": {
+      "auc": 0.8805860805860806,
+      "logloss": 0.5025632597152238,
+      "brier": 0.16555485708251416,
+      "accuracy": 0.7890625,
+      "balanced_accuracy": 0.7866910866910867
+    },
+    "bike/1032/32/tabicl": {
+      "auc": 0.8698412698412699,
+      "logloss": 0.47200604139735736,
+      "brier": 0.15834703375275672,
+      "accuracy": 0.7578125,
+      "balanced_accuracy": 0.7561660561660561
+    },
+    "bike/1032/64/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7920462746155348,
+      "brier": 0.29443359375,
+      "accuracy": 0.5078125,
+      "balanced_accuracy": 0.5
+    },
+    "bike/1032/64/logistic": {
+      "auc": 0.7428571428571429,
+      "logloss": 0.6727915463444816,
+      "brier": 0.23132449330868823,
+      "accuracy": 0.6484375,
+      "balanced_accuracy": 0.6440781440781441
+    },
+    "bike/1032/64/extra_trees": {
+      "auc": 0.8417582417582418,
+      "logloss": 0.6015721070232086,
+      "brier": 0.20611410803265043,
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.683028083028083
+    },
+    "bike/1032/64/hist_gb": {
+      "auc": 0.8930402930402931,
+      "logloss": 0.8292110829011323,
+      "brier": 0.25444144329639856,
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.6827838827838828
+    },
+    "bike/1032/64/tabicl": {
+      "auc": 0.8700854700854701,
+      "logloss": 0.7149551476937297,
+      "brier": 0.22885622512579223,
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.6827838827838828
+    },
+    "bike/1032/128/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7394752728128529,
+      "brier": 0.27197265625,
+      "accuracy": 0.5078125,
+      "balanced_accuracy": 0.5
+    },
+    "bike/1032/128/logistic": {
+      "auc": 0.7609279609279609,
+      "logloss": 0.6679378799804988,
+      "brier": 0.2204978755952511,
+      "accuracy": 0.671875,
+      "balanced_accuracy": 0.6686202686202686
+    },
+    "bike/1032/128/extra_trees": {
+      "auc": 0.86996336996337,
+      "logloss": 0.5601168130652068,
+      "brier": 0.1878004671467675,
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.683028083028083
+    },
+    "bike/1032/128/hist_gb": {
+      "auc": 0.9115995115995116,
+      "logloss": 0.6819031887502647,
+      "brier": 0.20383495661880516,
+      "accuracy": 0.7421875,
+      "balanced_accuracy": 0.7388278388278389
+    },
+    "bike/1032/128/tabicl": {
+      "auc": 0.9155067155067155,
+      "logloss": 0.6959292709993853,
+      "brier": 0.2265183816883943,
+      "accuracy": 0.6953125,
+      "balanced_accuracy": 0.6912087912087912
+    },
+    "bike/1032/256/prevalence": {
+      "auc": 0.5,
+      "logloss": 0.7729913588824441,
+      "brier": 0.2865753173828125,
+      "accuracy": 0.5078125,
+      "balanced_accuracy": 0.5
+    },
+    "bike/1032/256/logistic": {
+      "auc": 0.788034188034188,
+      "logloss": 0.6358579815267423,
+      "brier": 0.2118806554401002,
+      "accuracy": 0.71875,
+      "balanced_accuracy": 0.7155067155067155
+    },
+    "bike/1032/256/extra_trees": {
+      "auc": 0.9267399267399268,
+      "logloss": 0.471826768074624,
+      "brier": 0.15378596954875523,
+      "accuracy": 0.7734375,
+      "balanced_accuracy": 0.7703296703296703
+    },
+    "bike/1032/256/hist_gb": {
+      "auc": 0.9504273504273504,
+      "logloss": 0.6748189904436936,
+      "brier": 0.18449959244911918,
+      "accuracy": 0.765625,
+      "balanced_accuracy": 0.7626373626373626
+    },
+    "bike/1032/256/tabicl": {
+      "auc": 0.9467643467643467,
+      "logloss": 0.5827431651698081,
+      "brier": 0.17956447289549368,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.7467643467643468
+    }
+  },
+  "timings": [
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "prevalence",
+      "fit": 1.6119997781061102e-06,
+      "cold": 7.523899967054604e-05,
+      "warm": 1.6091999896161724e-05,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 421588
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "logistic",
+      "fit": 0.0044182569999975385,
+      "cold": 0.0004213449997223506,
+      "warm": 0.00020064199998159893,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 421588
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "extra_trees",
+      "fit": 0.08627923499989265,
+      "cold": 0.006638543000008212,
+      "warm": 0.00670154800036471,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 421588
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "hist_gb",
+      "fit": 0.026510777000112284,
+      "cold": 0.0009190920000037295,
+      "warm": 0.0007610340003338933,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 421588
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "tabicl",
+      "fit": 0.4496430179997333,
+      "cold": 0.16547870000022158,
+      "warm": 0.14547378300039782,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 559252
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "prevalence",
+      "fit": 1.4600000213249587e-06,
+      "cold": 4.0329000057681696e-05,
+      "warm": 8.56300039231428e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 559252
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "logistic",
+      "fit": 0.0030253919999267964,
+      "cold": 0.0002850840000974131,
+      "warm": 0.00022601899991059327,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 559252
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "extra_trees",
+      "fit": 0.10434983899995132,
+      "cold": 0.008779049999702693,
+      "warm": 0.006535090999932436,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 559252
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "hist_gb",
+      "fit": 0.035566367999763315,
+      "cold": 0.0010426819999338477,
+      "warm": 0.000848213000153919,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 559252
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "tabicl",
+      "fit": 0.280535756000063,
+      "cold": 0.18060576900006708,
+      "warm": 0.174506029999975,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 584732
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "prevalence",
+      "fit": 1.5139999050006736e-06,
+      "cold": 4.1448000047239475e-05,
+      "warm": 8.031000106711872e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 584732
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "logistic",
+      "fit": 0.004321672000060062,
+      "cold": 0.0005983149999337911,
+      "warm": 0.001958736999768007,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 584732
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "extra_trees",
+      "fit": 0.09522996199984846,
+      "cold": 0.007561488999726862,
+      "warm": 0.006744925000020885,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 584732
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "hist_gb",
+      "fit": 0.05054846099983479,
+      "cold": 0.0014999099998931342,
+      "warm": 0.0010165809999307385,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 584732
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "tabicl",
+      "fit": 0.3536639019998802,
+      "cold": 0.24465208299989172,
+      "warm": 0.23289130200009822,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 591180
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "prevalence",
+      "fit": 1.3909998415329028e-06,
+      "cold": 0.00010908500007644761,
+      "warm": 9.518999831925612e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 591180
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "logistic",
+      "fit": 0.0024507979996997165,
+      "cold": 0.0004224019999128359,
+      "warm": 0.0002259669995510194,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 591180
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "extra_trees",
+      "fit": 0.1141590229999565,
+      "cold": 0.008876458000031562,
+      "warm": 0.007979200000136188,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 591180
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "hist_gb",
+      "fit": 0.06378768800004764,
+      "cold": 0.0013253130000521196,
+      "warm": 0.0012355389999356703,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 591180
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "tabicl",
+      "fit": 0.2799081200000728,
+      "cold": 0.35047914500000843,
+      "warm": 0.3375437529998635,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 591492
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "prevalence",
+      "fit": 1.6379999578930438e-06,
+      "cold": 4.337400014264858e-05,
+      "warm": 7.3760002123890445e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 591492
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "logistic",
+      "fit": 0.0019705100003193365,
+      "cold": 0.0003003900001203874,
+      "warm": 0.0002312999999958265,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 591492
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "extra_trees",
+      "fit": 0.08011604700004682,
+      "cold": 0.008105131000320398,
+      "warm": 0.00655531600023096,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 591492
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "hist_gb",
+      "fit": 0.022430346999954054,
+      "cold": 0.000902009999663278,
+      "warm": 0.0009614730001885619,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 591492
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "tabicl",
+      "fit": 0.2738365220002379,
+      "cold": 0.14950702900023316,
+      "warm": 0.15918561700027567,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595616
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "prevalence",
+      "fit": 1.6499998309882358e-06,
+      "cold": 3.975999970862176e-05,
+      "warm": 7.761000233585946e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595616
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "logistic",
+      "fit": 0.002075062000130856,
+      "cold": 0.0003009210004165652,
+      "warm": 0.00016205800011448446,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595616
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "extra_trees",
+      "fit": 0.08551744600026723,
+      "cold": 0.015066428999944037,
+      "warm": 0.007397486000172648,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595616
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "hist_gb",
+      "fit": 0.029875724000248738,
+      "cold": 0.0010297610001543944,
+      "warm": 0.0008407650002482114,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595616
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "tabicl",
+      "fit": 0.3258772399999543,
+      "cold": 0.1640068369997607,
+      "warm": 0.15795435800009727,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595632
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "prevalence",
+      "fit": 1.517999862699071e-06,
+      "cold": 3.7292999877536204e-05,
+      "warm": 7.123999694158556e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595632
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "logistic",
+      "fit": 0.0022542640003848646,
+      "cold": 0.0003174169996782439,
+      "warm": 0.0001581040000928624,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595632
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "extra_trees",
+      "fit": 0.08043084999962957,
+      "cold": 0.0064511999999012914,
+      "warm": 0.006426066999665636,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595632
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "hist_gb",
+      "fit": 0.046755922000102146,
+      "cold": 0.0011046740000892896,
+      "warm": 0.0010027530001934792,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595632
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "tabicl",
+      "fit": 0.2528439329998946,
+      "cold": 0.21269805899964922,
+      "warm": 0.2020448020002732,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595664
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "prevalence",
+      "fit": 1.7060001482605003e-06,
+      "cold": 3.7321000036172336e-05,
+      "warm": 7.971000286488561e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595664
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "logistic",
+      "fit": 0.002376298999934079,
+      "cold": 0.00028019000001222594,
+      "warm": 0.0003303399998912937,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595664
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "extra_trees",
+      "fit": 0.09927425100022447,
+      "cold": 0.0072057679999488755,
+      "warm": 0.007194619000074454,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595664
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "hist_gb",
+      "fit": 0.0569758679998813,
+      "cold": 0.0011884380000992678,
+      "warm": 0.0011919500002477434,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595664
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "tabicl",
+      "fit": 0.24984227699997064,
+      "cold": 0.3180421329998353,
+      "warm": 0.30957859599993753,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595680
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "prevalence",
+      "fit": 1.6349999896192458e-06,
+      "cold": 4.149699998379219e-05,
+      "warm": 6.792000021960121e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595680
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "logistic",
+      "fit": 0.0019551850000425475,
+      "cold": 0.00029178900012993836,
+      "warm": 0.00015869899971221457,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595680
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "extra_trees",
+      "fit": 0.0703694860003452,
+      "cold": 0.005692981999800395,
+      "warm": 0.005754603000241332,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595680
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "hist_gb",
+      "fit": 0.021312249999937194,
+      "cold": 0.0008773190002102638,
+      "warm": 0.0006828350001342187,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595680
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "tabicl",
+      "fit": 0.23839320300021427,
+      "cold": 0.13972616899991408,
+      "warm": 0.13599888900034784,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595680
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "prevalence",
+      "fit": 1.4709999049955513e-06,
+      "cold": 4.255800013197586e-05,
+      "warm": 7.841999831725843e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595680
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "logistic",
+      "fit": 0.0021342800000638817,
+      "cold": 0.0002669640002750384,
+      "warm": 0.00015394399997603614,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595680
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "extra_trees",
+      "fit": 0.0777876419997483,
+      "cold": 0.006888059000175417,
+      "warm": 0.006191025000134687,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595680
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "hist_gb",
+      "fit": 0.030830336000235548,
+      "cold": 0.0010816990002240345,
+      "warm": 0.0010097119998135895,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595680
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "tabicl",
+      "fit": 0.2632462960000339,
+      "cold": 0.16544138299968836,
+      "warm": 0.1573568920002799,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595708
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "prevalence",
+      "fit": 1.6799999684735667e-06,
+      "cold": 3.999799992016051e-05,
+      "warm": 7.328999799938174e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595708
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "logistic",
+      "fit": 0.0023007940003481053,
+      "cold": 0.0002977299996018701,
+      "warm": 0.00020401799974933965,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595708
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "extra_trees",
+      "fit": 0.09839435500043692,
+      "cold": 0.006280175000028976,
+      "warm": 0.006831897999745706,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595708
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "hist_gb",
+      "fit": 0.05244375900019804,
+      "cold": 0.0010717019999901822,
+      "warm": 0.0010281360000590212,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595708
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "tabicl",
+      "fit": 0.33153555799981405,
+      "cold": 0.2183378210002047,
+      "warm": 0.20469598699992275,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595716
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "prevalence",
+      "fit": 1.8579999050416518e-06,
+      "cold": 3.963700009990134e-05,
+      "warm": 7.235000339278486e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595716
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "logistic",
+      "fit": 0.0021681859998352593,
+      "cold": 0.0002622299998620292,
+      "warm": 0.00016064600004028762,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595716
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "extra_trees",
+      "fit": 0.1057280630002424,
+      "cold": 0.007590076000269619,
+      "warm": 0.006875730000047042,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595716
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "hist_gb",
+      "fit": 0.059824422000019695,
+      "cold": 0.0012818580003113311,
+      "warm": 0.0011082010000791342,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595716
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "tabicl",
+      "fit": 0.2629385380000713,
+      "cold": 0.313708318999943,
+      "warm": 0.31085181100024784,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595740
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "prevalence",
+      "fit": 2.264999693579739e-06,
+      "cold": 5.92430001233879e-05,
+      "warm": 8.194000201910967e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595740
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "logistic",
+      "fit": 0.0021559440001510666,
+      "cold": 0.0002548659999774827,
+      "warm": 0.00015353000026152586,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595740
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "extra_trees",
+      "fit": 0.07305217600014657,
+      "cold": 0.005717109999750392,
+      "warm": 0.0068938409999645955,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595740
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "hist_gb",
+      "fit": 0.01864690899992638,
+      "cold": 0.0008812830001261318,
+      "warm": 0.0008429320000686857,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 595740
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "tabicl",
+      "fit": 0.2669951339998988,
+      "cold": 0.1361910519999583,
+      "warm": 0.13286440399997446,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 604856
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "prevalence",
+      "fit": 1.7130000742326956e-06,
+      "cold": 4.061699974045041e-05,
+      "warm": 8.03500006441027e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 604856
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "logistic",
+      "fit": 0.0020348059997559176,
+      "cold": 0.0002638939999997092,
+      "warm": 0.00015358300015577697,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 604856
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "extra_trees",
+      "fit": 0.07183169899963104,
+      "cold": 0.0060496340001918725,
+      "warm": 0.007119291999970301,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 604856
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "hist_gb",
+      "fit": 0.02978522100011105,
+      "cold": 0.0009474520002186182,
+      "warm": 0.0009920659999806958,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 604856
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "tabicl",
+      "fit": 0.27654371499966146,
+      "cold": 0.16555858199990325,
+      "warm": 0.15923617199996443,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 605884
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "prevalence",
+      "fit": 2.551999841671204e-06,
+      "cold": 5.030700003771926e-05,
+      "warm": 8.152999726007693e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 605884
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "logistic",
+      "fit": 0.0024695930001144006,
+      "cold": 0.0005113339998388255,
+      "warm": 0.0002915229997597635,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 605884
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "extra_trees",
+      "fit": 0.07885079099969516,
+      "cold": 0.006512748000204738,
+      "warm": 0.00649193200024456,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 605884
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "hist_gb",
+      "fit": 0.04127512499962904,
+      "cold": 0.0010175009997510642,
+      "warm": 0.0009246189997611509,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 605884
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "tabicl",
+      "fit": 0.2535187829998904,
+      "cold": 0.21094774399989547,
+      "warm": 0.21023298999989493,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 605884
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "prevalence",
+      "fit": 2.120999852195382e-06,
+      "cold": 4.749299978357158e-05,
+      "warm": 8.621000233688392e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 605884
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "logistic",
+      "fit": 0.002694153999982518,
+      "cold": 0.0002913729999818315,
+      "warm": 0.0001600390000930929,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 605884
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "extra_trees",
+      "fit": 0.09601678299986816,
+      "cold": 0.006242730999929336,
+      "warm": 0.006074518999866996,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 605884
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "hist_gb",
+      "fit": 0.055974405000142724,
+      "cold": 0.0010900669999500678,
+      "warm": 0.0010064190000775852,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 605884
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "tabicl",
+      "fit": 0.23531062100028066,
+      "cold": 0.31189857300023505,
+      "warm": 0.3180588820000594,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "prevalence",
+      "fit": 2.3729999156785198e-06,
+      "cold": 8.037099996727193e-05,
+      "warm": 1.0230000043520704e-05,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "logistic",
+      "fit": 0.0021146070002941997,
+      "cold": 0.0003145050000057381,
+      "warm": 0.0002186840001741075,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "extra_trees",
+      "fit": 0.0746052790000249,
+      "cold": 0.006310717999895132,
+      "warm": 0.005976692999865918,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "hist_gb",
+      "fit": 0.022354874000029668,
+      "cold": 0.000931990000026417,
+      "warm": 0.0007527449997724034,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "tabicl",
+      "fit": 0.23394854800017129,
+      "cold": 0.1358414209998955,
+      "warm": 0.13440879199970368,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "prevalence",
+      "fit": 1.8579999050416518e-06,
+      "cold": 3.838099974018405e-05,
+      "warm": 8.240000170189887e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "logistic",
+      "fit": 0.0021680859999833046,
+      "cold": 0.0003926640001736814,
+      "warm": 0.00016626800015728804,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "extra_trees",
+      "fit": 0.0746647999999368,
+      "cold": 0.006149832000119204,
+      "warm": 0.007093302000157564,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "hist_gb",
+      "fit": 0.033118421000381204,
+      "cold": 0.0009136490002674691,
+      "warm": 0.0008032499999899301,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "tabicl",
+      "fit": 0.22630568799968387,
+      "cold": 0.16223174700007803,
+      "warm": 0.16115328100022452,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "prevalence",
+      "fit": 2.488000063749496e-06,
+      "cold": 8.177700010492117e-05,
+      "warm": 1.0255000233883038e-05,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "logistic",
+      "fit": 0.0021857990000171412,
+      "cold": 0.0003899100001945044,
+      "warm": 0.00015829099993425189,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "extra_trees",
+      "fit": 0.07898635099991225,
+      "cold": 0.006351094999899942,
+      "warm": 0.006454255999869929,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "hist_gb",
+      "fit": 0.047785234000002674,
+      "cold": 0.0011984929997197469,
+      "warm": 0.001088536000224849,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "tabicl",
+      "fit": 0.24416425100025663,
+      "cold": 0.21082323100017675,
+      "warm": 0.2088243129996954,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "prevalence",
+      "fit": 3.032999757124344e-06,
+      "cold": 4.9713999942468945e-05,
+      "warm": 8.078000064415392e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "logistic",
+      "fit": 0.0024872720000530535,
+      "cold": 0.000270301999989897,
+      "warm": 0.00015454399999725865,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "extra_trees",
+      "fit": 0.0930838889998995,
+      "cold": 0.006560947999787459,
+      "warm": 0.00695384099981311,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "hist_gb",
+      "fit": 0.05488787500007675,
+      "cold": 0.0011234290000174951,
+      "warm": 0.0011394860002837959,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "tabicl",
+      "fit": 0.24218238200000997,
+      "cold": 0.3111992160002046,
+      "warm": 0.312509769999906,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "prevalence",
+      "fit": 2.5049998839676846e-06,
+      "cold": 5.088699981570244e-05,
+      "warm": 8.432999948126962e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "logistic",
+      "fit": 0.0021038189997852896,
+      "cold": 0.00036537599999064696,
+      "warm": 0.00019659800000226824,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "extra_trees",
+      "fit": 0.06595720799987248,
+      "cold": 0.005659097000261681,
+      "warm": 0.006188557999848854,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "hist_gb",
+      "fit": 0.020354755999960616,
+      "cold": 0.000987600000371458,
+      "warm": 0.0017433369998798298,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "tabicl",
+      "fit": 0.23733279299995047,
+      "cold": 0.14001695100023426,
+      "warm": 0.13486727000008614,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "prevalence",
+      "fit": 2.5469998945482075e-06,
+      "cold": 4.271299985703081e-05,
+      "warm": 7.4390000008861534e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "logistic",
+      "fit": 0.002092024999910791,
+      "cold": 0.00032714999997551786,
+      "warm": 0.00017743500029610004,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "extra_trees",
+      "fit": 0.06821220900019398,
+      "cold": 0.006211402000189992,
+      "warm": 0.006135677000202122,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "hist_gb",
+      "fit": 0.030948480000006384,
+      "cold": 0.0009379990001434635,
+      "warm": 0.0009297830001742113,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 606908
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "tabicl",
+      "fit": 0.22673372300005212,
+      "cold": 0.15967496900020706,
+      "warm": 0.15778334100014035,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 607932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "prevalence",
+      "fit": 1.3779999790131114e-06,
+      "cold": 4.5494999994843965e-05,
+      "warm": 7.3969999903056305e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 607932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "logistic",
+      "fit": 0.0022994099999777973,
+      "cold": 0.00028125199969508685,
+      "warm": 0.0001640840000618482,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 607932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "extra_trees",
+      "fit": 0.08296655599997393,
+      "cold": 0.00690807599994514,
+      "warm": 0.007290929999726359,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 607932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "hist_gb",
+      "fit": 0.04435104100002718,
+      "cold": 0.0009925790000124834,
+      "warm": 0.0009619219999876805,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 607932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "tabicl",
+      "fit": 0.2295664640000723,
+      "cold": 0.21658704400033457,
+      "warm": 0.20221509800012427,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 607932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "prevalence",
+      "fit": 2.6530001377977896e-06,
+      "cold": 5.215400005909032e-05,
+      "warm": 8.03400007498567e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 607932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "logistic",
+      "fit": 0.002575636000074155,
+      "cold": 0.00032575500017628656,
+      "warm": 0.00016613699972367613,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 607932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "extra_trees",
+      "fit": 0.09488732599993455,
+      "cold": 0.006610634000026039,
+      "warm": 0.0066666830002759525,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 607932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "hist_gb",
+      "fit": 0.0550450760001695,
+      "cold": 0.0010910619998867332,
+      "warm": 0.0009798219998629065,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 607932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "tabicl",
+      "fit": 0.23435800600009316,
+      "cold": 0.3117958580000959,
+      "warm": 0.3100269190003928,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 607932
+    }
+  ],
+  "repeat_timings": [
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "prevalence",
+      "fit": 1.1530000847415067e-06,
+      "cold": 8.481900022161426e-05,
+      "warm": 1.5996000001905486e-05,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 421700
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "logistic",
+      "fit": 0.0030850849998387275,
+      "cold": 0.0003011290000358713,
+      "warm": 0.00021706999996240484,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 421700
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "extra_trees",
+      "fit": 0.08058554499984893,
+      "cold": 0.00704280399986601,
+      "warm": 0.006645028000093589,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 421700
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "hist_gb",
+      "fit": 0.023435394999978598,
+      "cold": 0.001164267000149266,
+      "warm": 0.0008190130001821672,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 421700
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "tabicl",
+      "fit": 0.46405180300007487,
+      "cold": 0.16439966099960657,
+      "warm": 0.1547848789996351,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 559236
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "prevalence",
+      "fit": 1.475999852118548e-06,
+      "cold": 3.9707999803795246e-05,
+      "warm": 7.704999916313682e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 559236
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "logistic",
+      "fit": 0.002550903000155813,
+      "cold": 0.0004603830002452014,
+      "warm": 0.00018733000024440116,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 559236
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "extra_trees",
+      "fit": 0.08760796600017784,
+      "cold": 0.0067932639999526145,
+      "warm": 0.00641734600003474,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 559236
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "hist_gb",
+      "fit": 0.03283371699990312,
+      "cold": 0.0010864320001928718,
+      "warm": 0.0009610429997337633,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 559236
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "tabicl",
+      "fit": 0.31423211400033324,
+      "cold": 0.18173218099991573,
+      "warm": 0.18052835300022707,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 596104
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "prevalence",
+      "fit": 1.8060000002151355e-06,
+      "cold": 3.8084000152593944e-05,
+      "warm": 8.143999821186299e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 596104
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "logistic",
+      "fit": 0.0033729290003066126,
+      "cold": 0.0003151079999952344,
+      "warm": 0.0001723820000734122,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 596104
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "extra_trees",
+      "fit": 0.09498945999985153,
+      "cold": 0.006822791000104189,
+      "warm": 0.007438364000336151,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 596104
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "hist_gb",
+      "fit": 0.05562786300015432,
+      "cold": 0.0015063579999150534,
+      "warm": 0.0012498259998210415,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 596104
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "tabicl",
+      "fit": 0.28715903300007994,
+      "cold": 0.24233477999996467,
+      "warm": 0.23237269700030083,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597440
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "prevalence",
+      "fit": 1.9680001059896313e-06,
+      "cold": 4.363599964563036e-05,
+      "warm": 8.242000149039086e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597440
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "logistic",
+      "fit": 0.0023937239998303994,
+      "cold": 0.0002795999998852494,
+      "warm": 0.0001619300001038937,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597440
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "extra_trees",
+      "fit": 0.11333762599997499,
+      "cold": 0.008112844000152108,
+      "warm": 0.008584010000049602,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597440
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "hist_gb",
+      "fit": 0.06265618000043105,
+      "cold": 0.0011328420000609185,
+      "warm": 0.0010731789998317254,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597440
+    },
+    {
+      "dataset": "wine",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "tabicl",
+      "fit": 0.28738098500025444,
+      "cold": 0.34285997699998916,
+      "warm": 0.3453851150002265,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597748
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "prevalence",
+      "fit": 1.5669997992517892e-06,
+      "cold": 4.309899986765231e-05,
+      "warm": 6.56100019114092e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597748
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "logistic",
+      "fit": 0.0023539110002275265,
+      "cold": 0.0004275240003153158,
+      "warm": 0.0002196240002376726,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597748
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "extra_trees",
+      "fit": 0.07358781199991427,
+      "cold": 0.010456718999648729,
+      "warm": 0.00740046999999322,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597748
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "hist_gb",
+      "fit": 0.02352140499988309,
+      "cold": 0.000881285000104981,
+      "warm": 0.0010305659998266492,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597748
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "tabicl",
+      "fit": 0.2886692580000272,
+      "cold": 0.14956235699992249,
+      "warm": 0.15788800500013167,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597776
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "prevalence",
+      "fit": 1.4360002751345746e-06,
+      "cold": 4.217300011077896e-05,
+      "warm": 8.968999736680416e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597776
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "logistic",
+      "fit": 0.002439496000079089,
+      "cold": 0.0006330659998639021,
+      "warm": 0.00018845300019165734,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597776
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "extra_trees",
+      "fit": 0.08100690799983568,
+      "cold": 0.006918343999586796,
+      "warm": 0.008054040999923018,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597776
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "hist_gb",
+      "fit": 0.029166719000386365,
+      "cold": 0.0013210259999141272,
+      "warm": 0.0009923790003085742,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597776
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "tabicl",
+      "fit": 0.2829486240002552,
+      "cold": 0.18548906999967585,
+      "warm": 0.1708837900000617,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597792
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "prevalence",
+      "fit": 1.2969999261258636e-06,
+      "cold": 0.0008778010001151415,
+      "warm": 1.7857999864645535e-05,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597792
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "logistic",
+      "fit": 0.0036056440003449097,
+      "cold": 0.0003250999998272164,
+      "warm": 0.00016572000004089205,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597792
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "extra_trees",
+      "fit": 0.08547231600005034,
+      "cold": 0.00950435100003233,
+      "warm": 0.010668115000044054,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597792
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "hist_gb",
+      "fit": 0.053117925000151445,
+      "cold": 0.0011636919998636586,
+      "warm": 0.001158531999863044,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 597792
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "tabicl",
+      "fit": 0.25955072899978404,
+      "cold": 0.23191116299994974,
+      "warm": 0.22862640299990744,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "prevalence",
+      "fit": 1.759000042511616e-06,
+      "cold": 4.267999975127168e-05,
+      "warm": 8.04899991635466e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "logistic",
+      "fit": 0.0022021730001142714,
+      "cold": 0.0003131210000901774,
+      "warm": 0.00016125399997690693,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "extra_trees",
+      "fit": 0.11785911000015403,
+      "cold": 0.009276295999825379,
+      "warm": 0.009076545999960217,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "hist_gb",
+      "fit": 0.06395413600012034,
+      "cold": 0.0012078320000910026,
+      "warm": 0.001027480999709951,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "tabicl",
+      "fit": 0.3026925049998681,
+      "cold": 0.38463893099969937,
+      "warm": 0.3635730179998973,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "prevalence",
+      "fit": 1.511999926151475e-06,
+      "cold": 9.998299992730608e-05,
+      "warm": 1.6306999896187335e-05,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "logistic",
+      "fit": 0.004674427999816544,
+      "cold": 0.0002977970002575603,
+      "warm": 0.000654270999802975,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "extra_trees",
+      "fit": 0.07578788499995426,
+      "cold": 0.008229052999922715,
+      "warm": 0.006975284999953146,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "hist_gb",
+      "fit": 0.026750524999897607,
+      "cold": 0.0008349610002369445,
+      "warm": 0.0007171009997364308,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "tabicl",
+      "fit": 0.2700179189996561,
+      "cold": 0.1703036140002041,
+      "warm": 0.15532064000035462,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "prevalence",
+      "fit": 1.5310001799662132e-06,
+      "cold": 3.958299976147828e-05,
+      "warm": 7.789999926899327e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "logistic",
+      "fit": 0.0021181990000513906,
+      "cold": 0.00026203300012639374,
+      "warm": 0.0001855509999586502,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "extra_trees",
+      "fit": 0.07514716500008944,
+      "cold": 0.008812116000171955,
+      "warm": 0.008427165999819408,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "hist_gb",
+      "fit": 0.03778872600014438,
+      "cold": 0.0013409979997049959,
+      "warm": 0.001136590999976761,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 598816
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "tabicl",
+      "fit": 0.2654616489999171,
+      "cold": 0.17670730899999398,
+      "warm": 0.181311136000204,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "prevalence",
+      "fit": 1.5529999473073985e-06,
+      "cold": 4.0627000089443754e-05,
+      "warm": 7.525000000896398e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "logistic",
+      "fit": 0.0034494189999350056,
+      "cold": 0.000346552999872074,
+      "warm": 0.00029944299967610277,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "extra_trees",
+      "fit": 0.09659260400030689,
+      "cold": 0.008819498999855568,
+      "warm": 0.009015341000122135,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "hist_gb",
+      "fit": 0.05849215299986099,
+      "cold": 0.0010902220001298701,
+      "warm": 0.0010176559999308665,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "tabicl",
+      "fit": 0.2640095050001037,
+      "cold": 0.24221024999997098,
+      "warm": 0.23118850599985308,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "prevalence",
+      "fit": 1.3960002434032504e-06,
+      "cold": 3.999899990958511e-05,
+      "warm": 7.648000064364169e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "logistic",
+      "fit": 0.00583344999995461,
+      "cold": 0.00029389300016191555,
+      "warm": 0.00023226400026032934,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "extra_trees",
+      "fit": 0.11916699300036271,
+      "cold": 0.009397560999786947,
+      "warm": 0.008961777999957121,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "hist_gb",
+      "fit": 0.06717794099995444,
+      "cold": 0.0013062630000604258,
+      "warm": 0.0011715780001395615,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "wine",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "tabicl",
+      "fit": 0.26099566499988214,
+      "cold": 0.34695621999981086,
+      "warm": 0.3492588839999371,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "prevalence",
+      "fit": 2.716999915719498e-06,
+      "cold": 5.121200001667603e-05,
+      "warm": 8.232999789470341e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "logistic",
+      "fit": 0.002432696000141732,
+      "cold": 0.000286374999632244,
+      "warm": 0.00021439400006784126,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "extra_trees",
+      "fit": 0.0719269159999385,
+      "cold": 0.0061015179999230895,
+      "warm": 0.006921524000063073,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "hist_gb",
+      "fit": 0.024992053999994823,
+      "cold": 0.0008034219999899506,
+      "warm": 0.0007142760000533599,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 600932
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 32,
+      "arm": "tabicl",
+      "fit": 0.44050575500023115,
+      "cold": 0.15694578800003,
+      "warm": 0.1525651580000158,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 610136
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "prevalence",
+      "fit": 2.6459997570782434e-06,
+      "cold": 4.5449000026565045e-05,
+      "warm": 7.640000148967374e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 610136
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "logistic",
+      "fit": 0.0027954080001109105,
+      "cold": 0.0002840830002242001,
+      "warm": 0.00016984900003080838,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 610136
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "extra_trees",
+      "fit": 0.0836365250002018,
+      "cold": 0.006806908999806183,
+      "warm": 0.006267890999879455,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 610136
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "hist_gb",
+      "fit": 0.034954171999743266,
+      "cold": 0.001372570000057749,
+      "warm": 0.0010384119996160734,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 610136
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 64,
+      "arm": "tabicl",
+      "fit": 0.2874534370002948,
+      "cold": 0.18362144399998215,
+      "warm": 0.19310171600000103,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 610152
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "prevalence",
+      "fit": 2.4810001377773006e-06,
+      "cold": 5.277299987938022e-05,
+      "warm": 8.125000022118911e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 610152
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "logistic",
+      "fit": 0.004919526000321639,
+      "cold": 0.0003194210003130138,
+      "warm": 0.00020744199991895584,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 610152
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "extra_trees",
+      "fit": 0.09549528200022905,
+      "cold": 0.0077138679998824955,
+      "warm": 0.007548685000074329,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 610152
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "hist_gb",
+      "fit": 0.05686948400034453,
+      "cold": 0.0013601310001831735,
+      "warm": 0.0010069570002997352,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 610152
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 128,
+      "arm": "tabicl",
+      "fit": 0.288982407000276,
+      "cold": 0.23723032699990654,
+      "warm": 0.23336208799992164,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "prevalence",
+      "fit": 2.6110001272172667e-06,
+      "cold": 5.329299983714009e-05,
+      "warm": 8.11100017017452e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "logistic",
+      "fit": 0.00280244900022808,
+      "cold": 0.00033971199991356116,
+      "warm": 0.00032327000008081086,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "extra_trees",
+      "fit": 0.11043826500008436,
+      "cold": 0.00825448299974596,
+      "warm": 0.00747496299982231,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "hist_gb",
+      "fit": 0.062969800999781,
+      "cold": 0.0013918529998591112,
+      "warm": 0.0011215629997423093,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1030,
+      "budget": 256,
+      "arm": "tabicl",
+      "fit": 0.27917320699998527,
+      "cold": 0.34762243900013345,
+      "warm": 0.347292405999724,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "prevalence",
+      "fit": 2.7139999474457e-06,
+      "cold": 5.1525999879231676e-05,
+      "warm": 7.75500029703835e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "logistic",
+      "fit": 0.003029402999800368,
+      "cold": 0.000328198999795859,
+      "warm": 0.00016341200034730718,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "extra_trees",
+      "fit": 0.09202312599973084,
+      "cold": 0.00737104800009547,
+      "warm": 0.0071853909998935706,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "hist_gb",
+      "fit": 0.023627943000064988,
+      "cold": 0.0010771869997370231,
+      "warm": 0.0010285439998369839,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 32,
+      "arm": "tabicl",
+      "fit": 0.28136552400019355,
+      "cold": 0.15649542699975427,
+      "warm": 0.15076428299971667,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "prevalence",
+      "fit": 1.8989999261975754e-06,
+      "cold": 6.521199975395575e-05,
+      "warm": 8.367999726033304e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "logistic",
+      "fit": 0.002461556000071141,
+      "cold": 0.0004787219995705527,
+      "warm": 0.00024266099990200019,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "extra_trees",
+      "fit": 0.08207702700019581,
+      "cold": 0.006519441999898845,
+      "warm": 0.006757053000001179,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "hist_gb",
+      "fit": 0.07924457700028142,
+      "cold": 0.002279918000112957,
+      "warm": 0.0032537729998693976,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 64,
+      "arm": "tabicl",
+      "fit": 0.2815208269998948,
+      "cold": 0.1878601619996516,
+      "warm": 0.1745420339998418,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "prevalence",
+      "fit": 2.434000180073781e-06,
+      "cold": 5.1978000101371435e-05,
+      "warm": 8.225999863498146e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "logistic",
+      "fit": 0.0029156299997339374,
+      "cold": 0.00034176100007243804,
+      "warm": 0.0002961479999612493,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "extra_trees",
+      "fit": 0.09142016099985995,
+      "cold": 0.007130481000331201,
+      "warm": 0.010780716000226676,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "hist_gb",
+      "fit": 0.05499567299966657,
+      "cold": 0.001047154999923805,
+      "warm": 0.001117135999720631,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 128,
+      "arm": "tabicl",
+      "fit": 0.28632375100005447,
+      "cold": 0.23225427099987428,
+      "warm": 0.2378801449999628,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "prevalence",
+      "fit": 1.5509999684581999e-06,
+      "cold": 4.9636999847280094e-05,
+      "warm": 8.369999704882503e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "logistic",
+      "fit": 0.0023167320000538894,
+      "cold": 0.0003215810002075159,
+      "warm": 0.00016640099966025446,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "extra_trees",
+      "fit": 0.12581273499972667,
+      "cold": 0.0070009829996706685,
+      "warm": 0.006304797000211693,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "hist_gb",
+      "fit": 0.07147149499996885,
+      "cold": 0.0011294079999970563,
+      "warm": 0.0012777930000993365,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1031,
+      "budget": 256,
+      "arm": "tabicl",
+      "fit": 0.2931299150000086,
+      "cold": 0.3520250980000128,
+      "warm": 0.3709906570002204,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "prevalence",
+      "fit": 1.6209996829275042e-06,
+      "cold": 5.3995999678591033e-05,
+      "warm": 7.973999800015008e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "logistic",
+      "fit": 0.0023237000000335684,
+      "cold": 0.0003225489999749698,
+      "warm": 0.0001598200001353689,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "extra_trees",
+      "fit": 0.08360634000018763,
+      "cold": 0.007210058000055142,
+      "warm": 0.0072270470000148634,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "hist_gb",
+      "fit": 0.022139612000046327,
+      "cold": 0.00091128399981244,
+      "warm": 0.0007729070002824301,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 32,
+      "arm": "tabicl",
+      "fit": 0.28493762900006914,
+      "cold": 0.15728238300016528,
+      "warm": 0.14741332799985685,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "prevalence",
+      "fit": 2.524000137782423e-06,
+      "cold": 4.6070999815128744e-05,
+      "warm": 8.135999905789504e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "logistic",
+      "fit": 0.003604411999731383,
+      "cold": 0.0006169770003907615,
+      "warm": 0.00037455700021382654,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "extra_trees",
+      "fit": 0.08386793499994383,
+      "cold": 0.00606679400016219,
+      "warm": 0.006125241000063397,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "hist_gb",
+      "fit": 0.03326956099999734,
+      "cold": 0.0010102710002684034,
+      "warm": 0.001021818000026542,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 64,
+      "arm": "tabicl",
+      "fit": 0.47654354199994486,
+      "cold": 0.21244927299994742,
+      "warm": 0.1783289390000391,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "prevalence",
+      "fit": 1.693000285740709e-06,
+      "cold": 4.785700002685189e-05,
+      "warm": 7.6780002018495e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "logistic",
+      "fit": 0.0024997790001179965,
+      "cold": 0.0002774960003080196,
+      "warm": 0.000160111999775836,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "extra_trees",
+      "fit": 0.0906891459999315,
+      "cold": 0.006517531000099552,
+      "warm": 0.006141396000202803,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "hist_gb",
+      "fit": 0.05569571199976053,
+      "cold": 0.001341901999694528,
+      "warm": 0.0010150630000680394,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 612200
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 128,
+      "arm": "tabicl",
+      "fit": 0.27864981199991234,
+      "cold": 0.23845446599989373,
+      "warm": 0.24508013700005904,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 613228
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "prevalence",
+      "fit": 2.4380001377721783e-06,
+      "cold": 5.231600016486482e-05,
+      "warm": 8.213999990402954e-06,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 613228
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "logistic",
+      "fit": 0.002315775000170106,
+      "cold": 0.0002733930000431428,
+      "warm": 0.0001556429997435771,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 613228
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "extra_trees",
+      "fit": 0.10346617799996238,
+      "cold": 0.010632823000378266,
+      "warm": 0.00854630100002396,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 613228
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "hist_gb",
+      "fit": 0.061518894999608165,
+      "cold": 0.0013251800000944058,
+      "warm": 0.0011076890000367712,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 613228
+    },
+    {
+      "dataset": "bike",
+      "seed": 1032,
+      "budget": 256,
+      "arm": "tabicl",
+      "fit": 0.27966313899969464,
+      "cold": 0.3484620429999268,
+      "warm": 0.3379980639997484,
+      "warm_max_abs": 0.0,
+      "peak_rss_kib": 613228
+    }
+  ],
+  "measurement": {
+    "start": "2026-12-26T00:54:54.483196+00:00",
+    "end": "2026-12-26T00:55:45.725256+00:00",
+    "timings": {
+      "candidate": {
+        "wall": 23.850586674999704,
+        "user": 21.543339999999997,
+        "system": 2.19639,
+        "cumulative_peak_rss_kib": 607932,
+        "sampled_peak_rss_bytes": 622886912
+      },
+      "audit": {
+        "wall": 1.2028189470001962,
+        "user": 1.1174290000000013,
+        "system": 0.019900999999999947,
+        "cumulative_peak_rss_kib": 607932,
+        "sampled_peak_rss_bytes": 34926592
+      },
+      "repeat": {
+        "wall": 26.166684511999847,
+        "user": 23.810904999999998,
+        "system": 2.318354,
+        "cumulative_peak_rss_kib": 613228,
+        "sampled_peak_rss_bytes": 628191232
+      }
+    },
+    "repeat_max_abs": 0,
+    "repeat_byte_identical": true
+  },
+  "controls_rejected": [
+    "test_id",
+    "label",
+    "probability",
+    "metric",
+    "missing_context",
+    "group_crossing"
+  ],
+  "contexts_audited": 120,
+  "probabilities_audited": 15360,
+  "receipt_sha256": "429618e468d00bf8b8d94710abb827b3444403bc5e981f787feabc9f7392dd81",
+  "gate": true,
+  "best_single_baseline": "hist_gb",
+  "macro_auc_delta": 0.035117487583307905,
+  "per_dataset_delta": {
+    "wine": 0.017822265625,
+    "bike": 0.01579161579161592
+  }
+}

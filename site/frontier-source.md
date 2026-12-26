@@ -247,6 +247,49 @@ Scope: 1024 same authored held-out initial situations; diagnostic checks only; p
 | hard 4 (45 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 965 correct_task_decisions | 256 checks | measured | no | FP-X102-balance-4, FP-X102-soft-2, FP-X102-soft-4 |
 | hard 8 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 1017 correct_task_decisions | 512 checks | measured | yes | — |
 
+## x103-cpu-time-128
+
+![x103-cpu-time-128 frontier](frontier/x103-cpu-time-128.svg)
+
+Scope: 128 labels, same two external held-out slices and 3 support seeds each; cold batch128, local one-thread CPU, no watts..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| prevalence 128 | [X103](../runs/) / RUN-X103-heldout-001 | 0.5 macro_roc_auc | 4.491749996304861e-05 seconds | measured | yes | — |
+| logistic 128 | [X103](../runs/) / RUN-X103-heldout-001 | 0.773042065717847 macro_roc_auc | 0.0025895929998114298 seconds | measured | yes | — |
+| extra_trees 128 | [X103](../runs/) / RUN-X103-heldout-001 | 0.8131320529513889 macro_roc_auc | 0.08837834099972497 seconds | measured | no | FP-X103-time-128-hist_gb |
+| hist_gb 128 | [X103](../runs/) / RUN-X103-heldout-001 | 0.8231075872189153 macro_roc_auc | 0.04842216149995693 seconds | measured | yes | — |
+| tabicl 128 | [X103](../runs/) / RUN-X103-heldout-001 | 0.8582250748022232 macro_roc_auc | 0.46500425949966484 seconds | measured | yes | — |
+
+## x103-label-context
+
+![x103-label-context frontier](frontier/x103-label-context.svg)
+
+Scope: Two fixed public slices, 3 support seeds; label count only, separate CPU times; no watts..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| prevalence 32 | [X103](../runs/) / RUN-X103-heldout-001 | 0.5 macro_roc_auc | 32 rows | measured | no | FP-X103-budget-32-logistic, FP-X103-budget-32-extra_trees, FP-X103-budget-32-hist_gb, FP-X103-budget-32-tabicl |
+| logistic 32 | [X103](../runs/) / RUN-X103-heldout-001 | 0.7410993303571428 macro_roc_auc | 32 rows | measured | no | FP-X103-budget-32-extra_trees, FP-X103-budget-32-hist_gb, FP-X103-budget-32-tabicl |
+| extra_trees 32 | [X103](../runs/) / RUN-X103-heldout-001 | 0.7786015312992852 macro_roc_auc | 32 rows | measured | no | FP-X103-budget-32-hist_gb, FP-X103-budget-32-tabicl |
+| hist_gb 32 | [X103](../runs/) / RUN-X103-heldout-001 | 0.7854039031895477 macro_roc_auc | 32 rows | measured | yes | — |
+| tabicl 32 | [X103](../runs/) / RUN-X103-heldout-001 | 0.7842807221713471 macro_roc_auc | 32 rows | measured | no | FP-X103-budget-32-hist_gb |
+| prevalence 64 | [X103](../runs/) / RUN-X103-heldout-001 | 0.5 macro_roc_auc | 64 rows | measured | no | FP-X103-budget-32-prevalence, FP-X103-budget-32-logistic, FP-X103-budget-32-extra_trees, FP-X103-budget-32-hist_gb, FP-X103-budget-32-tabicl, FP-X103-budget-64-logistic, FP-X103-budget-64-extra_trees, FP-X103-budget-64-hist_gb, FP-X103-budget-64-tabicl |
+| logistic 64 | [X103](../runs/) / RUN-X103-heldout-001 | 0.7605470936037342 macro_roc_auc | 64 rows | measured | no | FP-X103-budget-32-extra_trees, FP-X103-budget-32-hist_gb, FP-X103-budget-32-tabicl, FP-X103-budget-64-extra_trees, FP-X103-budget-64-hist_gb, FP-X103-budget-64-tabicl |
+| extra_trees 64 | [X103](../runs/) / RUN-X103-heldout-001 | 0.8187270515761726 macro_roc_auc | 64 rows | measured | no | FP-X103-budget-64-hist_gb, FP-X103-budget-64-tabicl |
+| hist_gb 64 | [X103](../runs/) / RUN-X103-heldout-001 | 0.823838061533374 macro_roc_auc | 64 rows | measured | no | FP-X103-budget-64-tabicl |
+| tabicl 64 | [X103](../runs/) / RUN-X103-heldout-001 | 0.8335631951598749 macro_roc_auc | 64 rows | measured | yes | — |
+| prevalence 128 | [X103](../runs/) / RUN-X103-heldout-001 | 0.5 macro_roc_auc | 128 rows | measured | no | FP-X103-budget-32-prevalence, FP-X103-budget-32-logistic, FP-X103-budget-32-extra_trees, FP-X103-budget-32-hist_gb, FP-X103-budget-32-tabicl, FP-X103-budget-64-prevalence, FP-X103-budget-64-logistic, FP-X103-budget-64-extra_trees, FP-X103-budget-64-hist_gb, FP-X103-budget-64-tabicl, FP-X103-budget-128-logistic, FP-X103-budget-128-extra_trees, FP-X103-budget-128-hist_gb, FP-X103-budget-128-tabicl |
+| logistic 128 | [X103](../runs/) / RUN-X103-heldout-001 | 0.773042065717847 macro_roc_auc | 128 rows | measured | no | FP-X103-budget-32-extra_trees, FP-X103-budget-32-hist_gb, FP-X103-budget-32-tabicl, FP-X103-budget-64-extra_trees, FP-X103-budget-64-hist_gb, FP-X103-budget-64-tabicl, FP-X103-budget-128-extra_trees, FP-X103-budget-128-hist_gb, FP-X103-budget-128-tabicl |
+| extra_trees 128 | [X103](../runs/) / RUN-X103-heldout-001 | 0.8131320529513889 macro_roc_auc | 128 rows | measured | no | FP-X103-budget-64-extra_trees, FP-X103-budget-64-hist_gb, FP-X103-budget-64-tabicl, FP-X103-budget-128-hist_gb, FP-X103-budget-128-tabicl |
+| hist_gb 128 | [X103](../runs/) / RUN-X103-heldout-001 | 0.8231075872189153 macro_roc_auc | 128 rows | measured | no | FP-X103-budget-64-hist_gb, FP-X103-budget-64-tabicl, FP-X103-budget-128-tabicl |
+| tabicl 128 | [X103](../runs/) / RUN-X103-heldout-001 | 0.8582250748022232 macro_roc_auc | 128 rows | measured | yes | — |
+| prevalence 256 | [X103](../runs/) / RUN-X103-heldout-001 | 0.5 macro_roc_auc | 256 rows | measured | no | FP-X103-budget-32-prevalence, FP-X103-budget-32-logistic, FP-X103-budget-32-extra_trees, FP-X103-budget-32-hist_gb, FP-X103-budget-32-tabicl, FP-X103-budget-64-prevalence, FP-X103-budget-64-logistic, FP-X103-budget-64-extra_trees, FP-X103-budget-64-hist_gb, FP-X103-budget-64-tabicl, FP-X103-budget-128-prevalence, FP-X103-budget-128-logistic, FP-X103-budget-128-extra_trees, FP-X103-budget-128-hist_gb, FP-X103-budget-128-tabicl, FP-X103-budget-256-logistic, FP-X103-budget-256-extra_trees, FP-X103-budget-256-hist_gb, FP-X103-budget-256-tabicl |
+| logistic 256 | [X103](../runs/) / RUN-X103-heldout-001 | 0.7927380733777218 macro_roc_auc | 256 rows | measured | no | FP-X103-budget-64-extra_trees, FP-X103-budget-64-hist_gb, FP-X103-budget-64-tabicl, FP-X103-budget-128-extra_trees, FP-X103-budget-128-hist_gb, FP-X103-budget-128-tabicl, FP-X103-budget-256-extra_trees, FP-X103-budget-256-hist_gb, FP-X103-budget-256-tabicl |
+| extra_trees 256 | [X103](../runs/) / RUN-X103-heldout-001 | 0.8566176716079059 macro_roc_auc | 256 rows | measured | no | FP-X103-budget-128-tabicl, FP-X103-budget-256-hist_gb, FP-X103-budget-256-tabicl |
+| hist_gb 256 | [X103](../runs/) / RUN-X103-heldout-001 | 0.859368412078373 macro_roc_auc | 256 rows | measured | no | FP-X103-budget-256-tabicl |
+| tabicl 256 | [X103](../runs/) / RUN-X103-heldout-001 | 0.8928568348246082 macro_roc_auc | 256 rows | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)
