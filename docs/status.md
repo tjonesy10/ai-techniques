@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X123](../runs/X123-heldout-001/README.md) Real seven-release SPDX metadata: 23,870/23,870 current and historical exact answers; field/predicate cache 83.71% fewer answer/predicate evaluations; projected raw delta archive 83.18% smaller. Independent SQL and all six corruptions, exact repeat. Mostly additive history; next test actual churn/deletion or natural text interpretation.
+
 - Latest completed work: [X122](../runs/X122-dev-001/README.md) Scoped identity alone allowed 200 forbidden effects per available-source cohort; durable version/idempotence guard preserved all 150 valid effects, 4,986/4,986 exact end states, zero forbidden. 12/12 atomic actual process exit cases vs 6/12 split; 149,580 independently audited event decisions, full repeat. Next real document revision work.
 
 - Latest completed work: [X121](../runs/X121-heldout-001/README.md) Literal IDs 15 correct / 627 wrong, 10 missed DI targets. Verified artifact scope 25 correct / 0 wrong; all five recovery gates passed. Three simulated requests across three missing/corrupt artifacts, no releases. Offline public source only.

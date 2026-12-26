@@ -1,0 +1,163 @@
+{
+  "ids": 680,
+  "release_sizes": [
+    536,
+    557,
+    598,
+    637,
+    659,
+    666,
+    680
+  ],
+  "questions_per_release": 3410,
+  "errors": {
+    "stale": [
+      0,
+      109,
+      315,
+      513,
+      623,
+      661,
+      731
+    ],
+    "full": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "row": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "field": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "costs": {
+    "stale": [
+      3400,
+      5360,
+      0,
+      0
+    ],
+    "full": [
+      23800,
+      43330,
+      0,
+      0
+    ],
+    "row": [
+      4145,
+      43330,
+      4080,
+      0
+    ],
+    "field": [
+      4125,
+      6811,
+      4080,
+      745
+    ]
+  },
+  "valid": {
+    "stale": 20918,
+    "full": 23870,
+    "row": 23870,
+    "field": 23870
+  },
+  "delta_changes": [
+    {
+      "add": 536
+    },
+    {
+      "add": 21,
+      "patch": 1
+    },
+    {
+      "add": 41
+    },
+    {
+      "add": 39,
+      "patch": 2
+    },
+    {
+      "add": 22
+    },
+    {
+      "add": 7,
+      "patch": 2
+    },
+    {
+      "add": 14
+    }
+  ],
+  "archive_bytes": {
+    "full": [
+      496246,
+      58960
+    ],
+    "delta": [
+      83444,
+      10213
+    ]
+  },
+  "latest_only_history_errors": 2184,
+  "evaluation_reduction": 0.8370922091464323,
+  "gates": {
+    "current_exact": true,
+    "history_exact": true,
+    "evaluations": true,
+    "raw_archive": true
+  },
+  "controls": {
+    "wrong-answer": true,
+    "absent-field": true,
+    "missing-delta": true,
+    "wrong-version": true,
+    "stale-aggregate": true,
+    "cost": true
+  },
+  "audit_s": 1.3678473039999517,
+  "audit_peak_kib": 75052,
+  "receipt_sha256": "b6e0235e8667c45a2e59478846e4b4db4065b0dc50c171b8cad656c7695f343a",
+  "candidate": {
+    "parse_s": 0.027382782000131556,
+    "arm_s": {
+      "stale": 0.003798017000008258,
+      "full": 0.022323572999994212,
+      "row": 0.01211435699951835,
+      "field": 0.007873984000070777
+    },
+    "archive_s": 0.062163948000488745,
+    "elapsed_s": 0.18593243499981327,
+    "peak_kib": 28892
+  },
+  "repeat": {
+    "parse_s": 0.019038492999243317,
+    "arm_s": {
+      "stale": 0.0042699239993453375,
+      "full": 0.01600266700006614,
+      "row": 0.01050462500006688,
+      "field": 0.006535221000376623
+    },
+    "archive_s": 0.04446940399975574,
+    "elapsed_s": 0.12982104099955905,
+    "peak_kib": 28892,
+    "receipt_equal": true
+  }
+}
