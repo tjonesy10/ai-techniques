@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 200 |
-| `techniques` | 205 |
-| `results` | 175 |
-| `limitations` | 148 |
+| `papers` | 201 |
+| `techniques` | 206 |
+| `results` | 179 |
+| `limitations` | 150 |
 | `artifacts` | 113 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 289 |
+| `experiments` | 290 |
 | `discoveries` | 30 |
-| `runs` | 281 |
-| `preregistrations` | 289 |
+| `runs` | 282 |
+| `preregistrations` | 290 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 289 (9 planned, 60 development completed, 46 held-out completed). Runs: 281 (275 completed, 6 aborted).
+Experiments: 290 (9 planned, 60 development completed, 47 held-out completed). Runs: 282 (276 completed, 6 aborted).
 
 ## Negative and cautionary results
 
@@ -348,4 +348,5 @@ A negative result is retained; it is not a missing experiment.
 | X286 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | State-count and feasible-variable diversity policies; same models direct without extreme witnesses | Query-aware possible-world clarification versus frozen model choices | dev_completed | not recorded | [run](../runs/X286-dev-001/README.md) · [protocol](clarification-world-model.md) |
 | X287 | C | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Exact streaming pruned depth-first enumeration; alternate DP variable order | Exact world-state projection for scalable clarification | dev_completed | not recorded | [run](../runs/X287-dev-001/README.md) · [protocol](clarification-query-projection.md) |
 | X288 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Target-only with same compact tool contract; unconditional ACT/ASK | Clarification on externally matched ambiguity and completeness | planned | — | planned; no run |
-| X289 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Ordinary target and dialogue classifiers, paired target, style-only and always ACT/ASK | Contrastive paired training for clarification source transfer | planned | — | planned; no run |
+| X289 | C | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Ordinary target and dialogue classifiers, paired target, style-only and always ACT/ASK | Contrastive paired training for clarification source transfer | heldout_completed | not recorded | [run](../runs/X289-heldout-001/README.md) · [protocol](muddlebench-paired-training.md) |
+| X290 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Full topological exact re-evaluation; explicit version selection plus value-equality matching | Version-aware truth maintenance and incremental dependency relabeling | planned | — | planned; no run |

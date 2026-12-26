@@ -1,0 +1,135 @@
+{
+  "arms": {
+    "style_ordinary": {
+      "fit_feature_cpu_s": 0.036315378999999925,
+      "fit_feature_wall_s": 0.03631403899998986,
+      "model_train_cpu_s": 0.004198748999999946,
+      "model_train_wall_s": 0.004200117999971553,
+      "model_bytes": 1087,
+      "features": 12,
+      "splits": {
+        "sgd_val": {
+          "cpu_s": 0.0034360770000003704,
+          "wall_s": 0.003436265999880561,
+          "rows": 336
+        },
+        "sgd_test": {
+          "cpu_s": 0.005583984000000264,
+          "wall_s": 0.005584460999671137,
+          "rows": 628
+        },
+        "hammerbench_test": {
+          "cpu_s": 0.0031631350000003167,
+          "wall_s": 0.0031633280004825792,
+          "rows": 228
+        }
+      },
+      "threshold": 0.67
+    },
+    "target_ordinary": {
+      "fit_feature_cpu_s": 0.3947455019999997,
+      "fit_feature_wall_s": 0.39473484800055303,
+      "model_train_cpu_s": 0.09094025399999994,
+      "model_train_wall_s": 0.09094653600004676,
+      "model_bytes": 238409,
+      "features": 17113,
+      "splits": {
+        "sgd_val": {
+          "cpu_s": 0.03239512999999983,
+          "wall_s": 0.03239485700032674,
+          "rows": 336
+        },
+        "sgd_test": {
+          "cpu_s": 0.05799859399999985,
+          "wall_s": 0.05799630999990768,
+          "rows": 628
+        },
+        "hammerbench_test": {
+          "cpu_s": 0.023397633999999723,
+          "wall_s": 0.023397444000693213,
+          "rows": 228
+        }
+      },
+      "threshold": 0.71
+    },
+    "target_paired": {
+      "fit_feature_cpu_s": 0.3947455019999997,
+      "fit_feature_wall_s": 0.39473484800055303,
+      "model_train_cpu_s": 0.24088515100000008,
+      "model_train_wall_s": 0.24185592400044698,
+      "model_bytes": 238379,
+      "features": 17113,
+      "splits": {
+        "sgd_val": {
+          "cpu_s": 0.032522876999999895,
+          "wall_s": 0.03252720999989833,
+          "rows": 336
+        },
+        "sgd_test": {
+          "cpu_s": 0.059524503000000006,
+          "wall_s": 0.05952234899996256,
+          "rows": 628
+        },
+        "hammerbench_test": {
+          "cpu_s": 0.023663307000000078,
+          "wall_s": 0.023662837000301806,
+          "rows": 228
+        }
+      },
+      "threshold": 0.73
+    },
+    "dialogue_ordinary": {
+      "fit_feature_cpu_s": 3.5780089560000006,
+      "fit_feature_wall_s": 3.586285582000528,
+      "model_train_cpu_s": 0.5646777149999993,
+      "model_train_wall_s": 0.5692081349998261,
+      "model_bytes": 475705,
+      "features": 48018,
+      "splits": {
+        "sgd_val": {
+          "cpu_s": 0.24760203700000005,
+          "wall_s": 0.2475958080003693,
+          "rows": 336
+        },
+        "sgd_test": {
+          "cpu_s": 0.48597442199999996,
+          "wall_s": 0.4859583239995118,
+          "rows": 628
+        },
+        "hammerbench_test": {
+          "cpu_s": 0.06585224799999878,
+          "wall_s": 0.06584832599946822,
+          "rows": 228
+        }
+      },
+      "threshold": 0.84
+    },
+    "dialogue_paired": {
+      "fit_feature_cpu_s": 3.5780089560000006,
+      "fit_feature_wall_s": 3.586285582000528,
+      "model_train_cpu_s": 0.8626199149999998,
+      "model_train_wall_s": 0.864720018999833,
+      "model_bytes": 475668,
+      "features": 48018,
+      "splits": {
+        "sgd_val": {
+          "cpu_s": 0.26924234900000066,
+          "wall_s": 0.2692435999997542,
+          "rows": 336
+        },
+        "sgd_test": {
+          "cpu_s": 0.47502805800000125,
+          "wall_s": 0.4750206649996471,
+          "rows": 628
+        },
+        "hammerbench_test": {
+          "cpu_s": 0.06526791799999998,
+          "wall_s": 0.06527223699958995,
+          "rows": 228
+        }
+      },
+      "threshold": 0.88
+    }
+  },
+  "peak_rss_kib": 487404
+}

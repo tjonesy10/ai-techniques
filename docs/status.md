@@ -2,6 +2,10 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [Justification ledger](justification-ledger-review.md): primary Dec11 paper reports tuned Llama70B restate/revert JGA .653→.892; inferred edges .332–.713, gold-aligned literal rule .997. No local release found; extend beyond coincidental equality into typed declared provenance and reversible mutations. No latency/power measured.
+
+- [X289 paired training source transfer](../runs/X289-heldout-001/README.md): 522 SGD train/84 val/157 test, 57 Hammer source-heldout. Dialogue paired calibrated Hammer correct ACT84/114 but false ACT68/114; whole quads3/57 vs ordinary4/57, SGD35/157 vs38/157; 2/5 gates. 5960 receipts audited. No further tuning on this test or power.
+
 - [X287 scalable symbolic projection](../runs/X287-dev-001/README.md): all 72 outputs matched 3,093,832 independent assignments. Original/hidden DP transition reduction 90.7%/94.5%; CPU speedups 8.97x/17.43x; gates True/True. Five controls. No model calls or power.
 
 - [X286 query-aware clarification](../runs/X286-dev-001/README.md): 16 ambiguous-state/fixed-query cases; state heuristic 29/64, diversity 53/64, exact64/64. Both-order Dory 0→0/16; Inkling 0→0/16; gates False/False. Eight controls. Next scalable projection, external matched dialogue. No power.
