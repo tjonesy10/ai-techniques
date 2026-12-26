@@ -1,0 +1,70 @@
+{
+  "logical": {
+    "envelope_inline": 986751,
+    "raw_inline": 161599,
+    "raw_distinct": 122117,
+    "envelope_distinct": 785122
+  },
+  "stats": {
+    "attempts": 2341,
+    "observed-unavailable": 309,
+    "observed-verified": 471,
+    "proposed": 471,
+    "requested": 151,
+    "replay": 463,
+    "configured": 2,
+    "assigned": 156,
+    "already-assigned": 156,
+    "published": 126,
+    "insufficient": 14,
+    "invalid-op": 4,
+    "event-conflict": 2,
+    "stale-result": 16
+  },
+  "correct_historical": 126,
+  "current_publications": 67,
+  "objects": 2633,
+  "source_raw_savings": 0.24432081881694812,
+  "controls": {
+    "source-binding": true,
+    "journal-outcome": true,
+    "duplicate-effect": true,
+    "wrong-scope": true,
+    "delete": true,
+    "delete-replay": true,
+    "mutate": true,
+    "mutate-replay": true
+  },
+  "crashes": 12,
+  "gates": {
+    "retention_replay": true,
+    "authority": true,
+    "crash": true,
+    "corruptions": true,
+    "logical_savings": true
+  },
+  "timing": {
+    "wall_s": 2.568484448000163,
+    "parent_cpu_s": 2.0143535659999996,
+    "peak_kib": 27032,
+    "archive_db_bytes": 2629632,
+    "restored_db_bytes": 2629632,
+    "physical": {
+      "inline_archive_only": 1380352,
+      "cas_archive_only": 1646592
+    }
+  },
+  "repeat_timing": {
+    "wall_s": 2.6171186020001187,
+    "parent_cpu_s": 2.083682232,
+    "peak_kib": 27328,
+    "archive_db_bytes": 2629632,
+    "restored_db_bytes": 2629632,
+    "physical": {
+      "inline_archive_only": 1380352,
+      "cas_archive_only": 1646592
+    }
+  },
+  "audit_s": 0.5519707139992533,
+  "audit_peak_kib": 44400
+}

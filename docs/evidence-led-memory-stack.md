@@ -43,6 +43,8 @@ Neural representations are proposals, not the authoritative store. They may help
 
 - [X130](../runs/X130-heldout-001/README.md): actual published multi-provider review score traces; frozen pair384/600 vs primary374/600, neither full nor selective gain gate met. 80/331 agreed decisions differ from venue outcome. Different goal (continuous human mean) improves, illustrating target-specific validation and transfer risk.
 
+- [X131](../runs/X131-dev-001/README.md): exact original source bytes and complete event envelopes atomically retained; 2,341 attempts replayed from archive alone, exact current/historical effects, all 12 exits. Logical dedup saves24.43% raw bytes but content-address SQLite archive is19.29% larger physically for short records. Separate retention and efficient encoding.
+
 ## Integration order and transfer gates
 
 1. Start with a real-text entity catalog and unresolved identities. Accept only authoritative or reviewed binding. Use a fixed synthetic typed world state paired to each real entity for initial tests; never claim correctness on real product facts. Compare forced top-1, review selectivity, and authority-bound update logging.
