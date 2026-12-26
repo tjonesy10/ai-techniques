@@ -114,3 +114,8 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 - **Resource ID:** R-qasper. [Publisher dataset](https://huggingface.co/datasets/allenai/qasper/tree/fdc9d8214fbab5dd782958601db4d678e6934a54); [paper](https://arxiv.org/abs/2105.03011v1). v0.3 test archive [S3 release](https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-test-and-evaluator-v0.3.tgz), SHA256 72a52a41193e2838b8074f80ac074b94f956b84886c36a61c58a7df4171bdd72. 416 papers, 1,451 questions.
 - **License:** CC BY 4.0 per publisher card. Local data only; no downloaded evaluator executed.
 - **Plan:** [X199](paper-hierarchical-retrieval-protocol.md), fixed policies on official test, exact text evidence mapping and byte budgets. [X200](learned-paper-evidence-protocol.md), official train/dev v0.3 [archive](https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-train-dev-v0.3.tgz), SHA256 a28fdf966db827bcee3d873107d6b6669864fb7ca8fbf73a192f5e39191bdb5a, fresh dev with train-only fitting.
+
+## HotpotQA multi-document support
+
+- **Resource ID:** R-hotpotqa. [Publisher dataset](https://huggingface.co/datasets/hotpotqa/hotpot_qa/tree/1908d6afbbead072334abe2965f91bd2709910ab), [project homepage](https://hotpotqa.github.io/), [paper](https://arxiv.org/abs/1809.09600v1). Distractor validation 7,405 rows, parquet SHA256 c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6. License CC BY-SA 4.0.
+- **Plan:** [X201](bridge-evidence-transfer-protocol.md), frozen QASPER rankers and exact title-mention bridge, no target fitting. Gold docs are included; not fullwiki QA.
