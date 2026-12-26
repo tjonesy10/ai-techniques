@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X170](../runs/X170-heldout-001/README.md): independent FinQA privileged gold-program membership/arithmetical audit retains 1061/1084 references, rejects all 1084 wrong claims and 1080 fabricated absent operands; accepts 1057/1076 incorrect-reference in-source operand mutations. Structural gate passes, semantic grounding fails. 4,324 candidate classes, four policies, exact repeat and six corruptions. Next typed argument binding by row/column, entity, date and role.
+
 - [X169](../runs/X169-heldout-001/README.md): independent expert-authored FinQA questions; compact word model 493/539 exact accepted (91.47%), 54.35% supported coverage, 89.58% OTHER rejection narrowly fails 90% gate. Rich 549/602, 88.02% OTHER rejection, ~5x scoring time. Top-3 supported 90.58/92.98%; 8,120 checked policy receipts, 8,281 parser parity checks, six corruptions and exact repeat. Proposals only; next binding and evidence verification.
 
 - [X168](../runs/X168-dev-001/README.md): actual 1+1 and 4+4 proposer/reviewer processes on shared SQLite, 144/144 correct in all four runs, 34 stale requeues each, 64 unique ready publications, eight observed process exits recovered. 2,864 ownership events independently audited, six corruptions, semantic repeat despite schedule variation. Nearly identical wall time, no reliable parallel speedup. Next semantic requests and source writer interleavings.

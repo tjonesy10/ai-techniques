@@ -1,0 +1,54 @@
+{
+  "census": 1147,
+  "exclusions": {
+    "unsupported_step": 62,
+    "unsupported_operand": 1
+  },
+  "counts": {
+    "reference": {
+      "n": 1084,
+      "accepted": {
+        "arithmetic": 1084,
+        "question": 5,
+        "gold": 1061,
+        "full": 1062
+      }
+    },
+    "wrong_answer": {
+      "n": 1084,
+      "accepted": {
+        "arithmetic": 0,
+        "question": 0,
+        "gold": 0,
+        "full": 0
+      }
+    },
+    "absent_literal": {
+      "n": 1080,
+      "accepted": {
+        "arithmetic": 1080,
+        "question": 0,
+        "gold": 0,
+        "full": 0
+      }
+    },
+    "present_distractor": {
+      "n": 1076,
+      "accepted": {
+        "arithmetic": 1076,
+        "question": 18,
+        "gold": 1057,
+        "full": 1059
+      }
+    }
+  },
+  "gates": {
+    "reference_retention": true,
+    "wrong_answer_rejection": true,
+    "absent_literal_rejection": true,
+    "repeat": true,
+    "corruptions": true
+  },
+  "passed": true,
+  "corruptions_rejected": 6
+}

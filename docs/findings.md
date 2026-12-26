@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 85 |
 | `architectures` | 66 |
 | `relationships` | 43 |
-| `experiments` | 169 |
+| `experiments` | 170 |
 | `discoveries` | 26 |
-| `runs` | 163 |
-| `preregistrations` | 169 |
+| `runs` | 164 |
+| `preregistrations` | 170 |
 | `replications` | 5 |
 | `frontier_points` | 353 |
 
-Experiments: 169 (7 planned, 60 development completed, 39 held-out completed). Runs: 163 (160 completed, 3 aborted).
+Experiments: 170 (7 planned, 60 development completed, 39 held-out completed). Runs: 164 (161 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -229,3 +229,4 @@ A negative result is retained; it is not a missing experiment.
 | X167 | D | — | Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initiative and coo… | Prior-ready counterfactual ignoring source and goal changes | Current-source and goal-version atomic text research task publication | completed | not recorded | [run](../runs/X167-dev-001/README.md) · [protocol](atomic-research-task-board-protocol.md) |
 | X168 | D | — | Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initiative and coo… | Serial one-proposer/one-reviewer groups with identical task and failure schedule | Concurrent proposer and reviewer groups for durable verified research tasks | completed | not recorded | [run](../runs/X168-dev-001/README.md) · [protocol](concurrent-research-worker-groups-protocol.md) |
 | X169 | D | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q09 Initiative… | Fixed lexical cues and majority; richer word+character logistic exploratory | Question-only operator-sequence intent proposal on expert-authored FinQA | completed | not recorded | [run](../runs/X169-heldout-001/README.md) · [protocol](finqa-intent-proposal-protocol.md) |
+| X170 | D | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q09 Initiative… | Arithmetic only, question-only membership and full-report membership; privileged gold-plus-question primary | Numeric evidence membership versus independently executed arithmetic on FinQA | completed | not recorded | [run](../runs/X170-heldout-001/README.md) · [protocol](finqa-evidence-binding-protocol.md) |
