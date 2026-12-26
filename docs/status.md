@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X316 BFCL abstention transfer](../runs/X316-heldout-001/README.md): 12 callable/12 no-call/0 unscorable across24 cases; 48 actual Dory forwards. direct 11 correct/10 no-call proposals; direct_literal 7 correct/4 no-call proposals; evidence 11 correct/11 no-call proposals; evidence_literal 7 correct/5 no-call proposals. 0/3 alternatives met all gates; 96 decisions audited. No actual calls or power.
+
 - [X318 restartable Dory inference](../runs/X318-dev-001/README.md): 24/24 raw, 24/24 candidate decisions identical to X310; six shards, 6 attempts, known CPU ratio 0.924x; 5/5 gates. No actual tools or power.
 
 - [X315 matched Inkling source generation](../runs/X315-dev-002/README.md): agreement 16/24 top8, 162.19 case CPU s/correct; dory 20/24 top8, 32.80 case CPU s/correct; dory_if_valid_else_inkling 21/24 top8, 36.08 case CPU s/correct; inkling 19/24 top8, 102.05 case CPU s/correct; union 22/24 top8, 117.95 case CPU s/correct. 0/4 alternatives met all adoption gates; actual Inkling 24 forwards, 700 candidate checks. Matched development, no actual tools or power.
