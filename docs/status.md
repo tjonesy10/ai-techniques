@@ -4,6 +4,8 @@ Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashbo
 
 - [Cale circuit carving and cartridges](programmable-circuit-cartridges.md): new maintainer source, primary code/card/repository pins. One trace 16/24 vs generic5/24, teacher23/24 reported; 83.3% OOD loop rate and 161M routed is not total model. Static audit: all 24 math answer keys independently derived; raw model outputs not found in inspected public inventories, prefix-grading weakness identified. Matched-budget reproduction ladder; no weights or model execution.
 
+- [X284 actual sufficiency decision](../runs/X284-heldout-001/README.md): 128 actual forwards on eight MPB pairs. Frozen lexical7/8 both-order pairs, Dory and Inkling0/8; both criteria fail, Dory false answer4→8/16. Next external transfer X285. No power.
+
 - [X283 missing-premise detector](../runs/X283-heldout-001/README.md): 274 paired external problems; lexical603,745-byte model vs style baseline on61 heldout pairs, both correct43 vs21, balanced83.61% vs65.57%. Missing held53/61 and originals allowed49/61; 3/4 gates, fails 90% missing hold. 904 decisions independently audited. Next actual Dory/Inkling on heldout subset and external transfer. No power.
 
 - [X282 typed tool schema](../runs/X282-heldout-001/README.md): 128 actual forwards on 16 BFCL live cases. Both-order exact lexical7/16, Dory description3 vs schema0, Inkling0 both. Both schema gates fail; 13/16 irrelevant presentations proposed a tool under restriction. Independent five controls passed. Next MPB paired uncertainty detector. No power.
