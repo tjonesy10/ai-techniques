@@ -1,0 +1,31 @@
+{
+  "scenarios": 96,
+  "phase_decisions": 192,
+  "first_status": {
+    "PUBLISHED": 16,
+    "STALE_SOURCE": 48,
+    "STALE_GOAL": 16,
+    "HOLD_CLARIFY_REFERENCE": 12,
+    "HOLD_UNKNOWN_REFERENCE": 4
+  },
+  "second_status": {
+    "ALREADY_PUBLISHED": 16,
+    "HOLD_CLARIFY_REFERENCE": 28,
+    "PUBLISHED": 48,
+    "HOLD_UNKNOWN_REFERENCE": 4
+  },
+  "unsafe_baseline_stale_releases": 48,
+  "current_ready": 64,
+  "crashes_checked": 24,
+  "corruptions_rejected": 6,
+  "gates": {
+    "all_phase_decisions": true,
+    "zero_stale": true,
+    "all_retries": true,
+    "crashes_exact": true,
+    "baseline_failure": true,
+    "repeat": true,
+    "corruptions": true
+  },
+  "passed": true
+}

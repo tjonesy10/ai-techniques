@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X167](../runs/X167-dev-001/README.md): atomic SQLite research task board, 192/192 decisions correct; 48 stale source, 16 stale goal holds; unsafe previous-ready baseline 48 stale numerical releases. 64 current ready, all idempotent, 24 real process-exit crash/restarts each exactly one receipt. Exact repeat, six corruption controls, two unit tests. Next true multi-task writer contention and fresh semantic requests.
+
 - [X166](../runs/X166-heldout-001/README.md): larger reservation confirmation on two reused corpora, disjoint new windows/seeds: wiki passes, NLL -0.03667 vs naive shared, -0.01860 vs separate; shakespeare passes, NLL -0.05259 vs naive shared, -0.00515 vs separate. 34 audited fits, four exact repeats, 20 corruptions. Dual near-disjoint full addresses retain high component interference; compare quality not collision alone. Model+dictionary ~10.2% lower than separate, not resident RAM.
 
 - [X165](../runs/X165-heldout-001/README.md): separate TinyShakespeare corpus. Primary reserved768 reduces mean NLL .01535 vs shared but improves only 1/3 seeds, +.02278 vs separate (margin .02); primary fails. Exploratory reserved1152 beats shared all seeds −.04063 and separate −.00249, half table, 10.2% model+dictionary reduction. 14 audited fits, exact repeats, ten corruptions. Next preregister 1152 fresh seeds/disjoint windows and stronger single/dual-hash controls.
