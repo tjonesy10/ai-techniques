@@ -160,7 +160,8 @@ def inspect_policy(record,fixture,policy,pri):
             elif e['op']=='review':
                 assert (e['stage'],e['verdict'],e['reviewer'])==(e['revision'],f['y'],'annotation-oracle')
         got=model.execute(eid,e);assert got==want
-        t[got['outcome']]+=1;t['replayed_receipts']+=got['replay']
+        if not got['replay']:t[got['outcome']]+=1
+        t['replayed_receipts']+=got['replay']
         if got=={'outcome':'reviewed','replay':False}:accepted[e['revision']].append(e['case'])
     finalize(2)
     assert record['tables']==model.tables()
