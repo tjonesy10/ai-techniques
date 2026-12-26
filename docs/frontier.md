@@ -1039,6 +1039,50 @@ Scope: Same 1147 FinQA test questions on supplied page, all evidence types; sele
 | learned@8 | [X172](../runs/) / RUN-X172-heldout-001 | 979 complete_annotated_evidence_count | 9173 items | measured | yes | — |
 | learned-adaptive | [X172](../runs/) / RUN-X172-heldout-001 | 885 complete_annotated_evidence_count | 5735 items | measured | no | FP-X172-slots-learned-5 |
 
+## x173-bytes
+
+![x173-bytes frontier](frontier/x173-bytes.svg)
+
+Scope: Same 1663 TAT-QA gold test questions supplied context, all source types; released mapped locations not all semantic evidence; excludes retrieval scoring and generation..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| bm25@1 | [X173](../runs/) / RUN-X173-heldout-001 | 754 complete_mapped_evidence_count | 301481 bytes | measured | no | FP-X173-bytes-learned-1, FP-X173-bytes-fusion-1 |
+| bm25@3 | [X173](../runs/) / RUN-X173-heldout-001 | 1172 complete_mapped_evidence_count | 896025 bytes | measured | no | FP-X173-bytes-learned-3, FP-X173-bytes-fusion-3 |
+| bm25@5 | [X173](../runs/) / RUN-X173-heldout-001 | 1373 complete_mapped_evidence_count | 1483015 bytes | measured | no | FP-X173-bytes-learned-5, FP-X173-bytes-fusion-5, FP-X173-bytes-balanced-5 |
+| bm25@8 | [X173](../runs/) / RUN-X173-heldout-001 | 1509 complete_mapped_evidence_count | 2142336 bytes | measured | no | FP-X173-bytes-learned-8, FP-X173-bytes-fusion-8 |
+| learned@1 | [X173](../runs/) / RUN-X173-heldout-001 | 775 complete_mapped_evidence_count | 216031 bytes | measured | yes | — |
+| learned@3 | [X173](../runs/) / RUN-X173-heldout-001 | 1291 complete_mapped_evidence_count | 617895 bytes | measured | yes | — |
+| learned@5 | [X173](../runs/) / RUN-X173-heldout-001 | 1442 complete_mapped_evidence_count | 947203 bytes | measured | yes | — |
+| learned@8 | [X173](../runs/) / RUN-X173-heldout-001 | 1564 complete_mapped_evidence_count | 1505767 bytes | measured | yes | — |
+| fusion@1 | [X173](../runs/) / RUN-X173-heldout-001 | 765 complete_mapped_evidence_count | 270162 bytes | measured | no | FP-X173-bytes-learned-1 |
+| fusion@3 | [X173](../runs/) / RUN-X173-heldout-001 | 1278 complete_mapped_evidence_count | 712417 bytes | measured | no | FP-X173-bytes-learned-3 |
+| fusion@5 | [X173](../runs/) / RUN-X173-heldout-001 | 1428 complete_mapped_evidence_count | 1173509 bytes | measured | no | FP-X173-bytes-learned-5 |
+| fusion@8 | [X173](../runs/) / RUN-X173-heldout-001 | 1541 complete_mapped_evidence_count | 1803136 bytes | measured | no | FP-X173-bytes-learned-8 |
+| balanced@5 | [X173](../runs/) / RUN-X173-heldout-001 | 1378 complete_mapped_evidence_count | 1370254 bytes | measured | no | FP-X173-bytes-learned-5, FP-X173-bytes-fusion-5 |
+
+## x173-slots
+
+![x173-slots frontier](frontier/x173-slots.svg)
+
+Scope: Same 1663 TAT-QA gold test questions supplied context, all source types; released mapped locations not all semantic evidence; excludes retrieval scoring and generation..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| bm25@1 | [X173](../runs/) / RUN-X173-heldout-001 | 754 complete_mapped_evidence_count | 1663 items | measured | no | FP-X173-slots-learned-1, FP-X173-slots-fusion-1 |
+| bm25@3 | [X173](../runs/) / RUN-X173-heldout-001 | 1172 complete_mapped_evidence_count | 4989 items | measured | no | FP-X173-slots-learned-3, FP-X173-slots-fusion-3 |
+| bm25@5 | [X173](../runs/) / RUN-X173-heldout-001 | 1373 complete_mapped_evidence_count | 8315 items | measured | no | FP-X173-slots-learned-5, FP-X173-slots-fusion-5, FP-X173-slots-balanced-5 |
+| bm25@8 | [X173](../runs/) / RUN-X173-heldout-001 | 1509 complete_mapped_evidence_count | 13160 items | measured | no | FP-X173-slots-learned-8, FP-X173-slots-fusion-8 |
+| learned@1 | [X173](../runs/) / RUN-X173-heldout-001 | 775 complete_mapped_evidence_count | 1663 items | measured | yes | — |
+| learned@3 | [X173](../runs/) / RUN-X173-heldout-001 | 1291 complete_mapped_evidence_count | 4989 items | measured | yes | — |
+| learned@5 | [X173](../runs/) / RUN-X173-heldout-001 | 1442 complete_mapped_evidence_count | 8315 items | measured | yes | — |
+| learned@8 | [X173](../runs/) / RUN-X173-heldout-001 | 1564 complete_mapped_evidence_count | 13160 items | measured | yes | — |
+| fusion@1 | [X173](../runs/) / RUN-X173-heldout-001 | 765 complete_mapped_evidence_count | 1663 items | measured | no | FP-X173-slots-learned-1 |
+| fusion@3 | [X173](../runs/) / RUN-X173-heldout-001 | 1278 complete_mapped_evidence_count | 4989 items | measured | no | FP-X173-slots-learned-3 |
+| fusion@5 | [X173](../runs/) / RUN-X173-heldout-001 | 1428 complete_mapped_evidence_count | 8315 items | measured | no | FP-X173-slots-learned-5 |
+| fusion@8 | [X173](../runs/) / RUN-X173-heldout-001 | 1541 complete_mapped_evidence_count | 13160 items | measured | no | FP-X173-slots-learned-8 |
+| balanced@5 | [X173](../runs/) / RUN-X173-heldout-001 | 1378 complete_mapped_evidence_count | 8315 items | measured | no | FP-X173-slots-learned-5, FP-X173-slots-fusion-5 |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

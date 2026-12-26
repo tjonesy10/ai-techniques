@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X173](../runs/X173-heldout-001/README.md): direct frozen FinQA ranker transfers to 1663 independent TAT-QA questions; complete mapped @5 1442 vs BM25 1373 (+4.15pp), −36.1% bytes, equal slots. Prose-only regression persists; fusion partly recovers prose but loses overall gain; mapping only both sources on 9/546 mixed-labeled questions. 21,619 outcomes, 6 corruption rejects, exact repeat. No target adaptation or semantic binding claim.
+
 - [X172](../runs/X172-heldout-001/README.md): known-page mixed-source FinQA retrieval: 1.4 KB learned ranking model complete @5 888/1147 vs BM25 790/1147, 20% fewer selected bytes at equal slots, scoring ~2.3x. Table-only improves strongly, text-only worsens, mixed unchanged. Adaptive equal-budget 885 complete, negative on total completeness. All 18,270 dev/test policy outcomes audited, repeat exact, six corruptions. Next modality-safe hybrid and external transfer; no answer claims.
 
 - [X171](../runs/X171-heldout-001/README.md): rowwise table AdamW second moment passes both reused corpora on fresh disjoint windows and seeds; mean NLL −.00422/−.00238, table optimizer tensor bytes −46.875%, whole optimizer −5.96%; all six within .02 margin, five improve. Adagrad worse at fixed LR, RSS unchanged, repeat timing unstable. 28 fits, 16 corruptions, four exact repeats. Not Ember or whole-system energy evidence.
