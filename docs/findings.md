@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 99 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 249 |
+| `experiments` | 250 |
 | `discoveries` | 27 |
-| `runs` | 243 |
-| `preregistrations` | 249 |
+| `runs` | 244 |
+| `preregistrations` | 250 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 249 (7 planned, 60 development completed, 39 held-out completed). Runs: 243 (238 completed, 5 aborted).
+Experiments: 250 (7 planned, 60 development completed, 39 held-out completed). Runs: 244 (239 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -309,3 +309,4 @@ A negative result is retained; it is not a missing experiment.
 | X247 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Counterfactual cached original as current; overwrite-only latest; integrated durable scope projection and current/history ledger | Attested current and historical world-model state across actual observed filing revisions | 6/6 gates. Clean68 verified/28 hold,60 unique pubs,8 unchanged reused,55 historical-only; all 11 schedules exact. Counterfactual cache58 invalid and overwrite loses55 historical revisions. | not recorded | [run](../runs/X247-dev-001/README.md) · [protocol](sec-persistent-current-history-protocol.md) |
 | X248 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q0… | Majority fit label; literal standalone year; word TF-IDF logistic; combined word/character TF-IDF logistic with frozen calibration | Temporal ambiguity routing before exact scope work | 4/5 gates; combined accuracy70.11% exceeds majority54.08% and year49.38%; raw route wrong265/921, both calibrated policies abstain all. Do not use as authority. | not recorded | [run](../runs/X248-heldout-001/README.md) · [protocol](temporal-ambiguity-routing-protocol.md) |
 | X249 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | BM25 question, question+history, no reply, full clarification, reply-only, polarity-aware focus | Clarification-conditioned disjoint source evidence routing | 5/5 gates; polarity focus 51/134 eligible branches and12/52 disjoint pairs vs history33/134 and0; 126 unsupported branches. Still low absolute quality; no authority or actual answer claim. | not recorded | [run](../runs/X249-heldout-001/README.md) · [protocol](clarification-branch-evidence-protocol.md) |
+| X250 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Frozen history BM25 and polarity-aware BM25; tiny 21-feature logistic with source-only lexical statistics | Learned clarification branch evidence ranker versus frozen lexical focus | 3/5 gates, both quality gates fail; learned 36/104 branch and4/37 pair at1 vs polarity35 and5; top3 +5/104=4.81pp, below5pp gate and more actual selected words. Simple focus preferred. | not recorded | [run](../runs/X250-heldout-001/README.md) · [protocol](clarification-learned-branch-protocol.md) |

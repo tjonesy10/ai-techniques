@@ -1,0 +1,107 @@
+{
+  "audit": {
+    "census": {
+      "branches": 266,
+      "disjoint_pairs": 37,
+      "eligible": 104,
+      "turns": 130
+    },
+    "controls_rejected": 6,
+    "decisions": 798,
+    "policies": {
+      "history": {
+        "contaminated_pair3": 15,
+        "hit1": 16,
+        "hit3": 30,
+        "pair1": 0,
+        "pair3": 1,
+        "selected_words3": 15711
+      },
+      "learned": {
+        "contaminated_pair3": 18,
+        "hit1": 36,
+        "hit3": 59,
+        "pair1": 4,
+        "pair3": 12,
+        "selected_words3": 17921
+      },
+      "polarity": {
+        "contaminated_pair3": 17,
+        "hit1": 35,
+        "hit3": 54,
+        "pair1": 5,
+        "pair3": 11,
+        "selected_words3": 15936
+      }
+    },
+    "score_checks": 15141,
+    "train_census": {
+      "ambiguous_turns": 740,
+      "anchored_branches": 623,
+      "branches": 1540,
+      "candidate_blocks": 9599,
+      "overlap_train_turns_removed": 1,
+      "positive_blocks": 830
+    }
+  },
+  "census": {
+    "branches": 266,
+    "disjoint_pairs": 37,
+    "eligible": 104,
+    "turns": 130
+  },
+  "fit_cpu_s": 0.3838890369999999,
+  "fit_wall_s": 0.3841990630003238,
+  "gate_pass": false,
+  "gates": {
+    "coverage": true,
+    "independent_audit": true,
+    "repeat": true,
+    "top1_quality": false,
+    "top3_quality_contamination": false
+  },
+  "model_bytes": 1464,
+  "model_sha256": "a6f097054ba2bbf1fa0cb7f01a3776d571185178abeb038049f26ec84b9a6549",
+  "parse_wall_s": 0.2528034279998792,
+  "peak_rss_kib": 168492,
+  "policies": {
+    "history": {
+      "contaminated_pair3": 15,
+      "hit1": 16,
+      "hit3": 30,
+      "pair1": 0,
+      "pair3": 1,
+      "selected_words3": 15711
+    },
+    "learned": {
+      "contaminated_pair3": 18,
+      "hit1": 36,
+      "hit3": 59,
+      "pair1": 4,
+      "pair3": 12,
+      "selected_words3": 17921
+    },
+    "polarity": {
+      "contaminated_pair3": 17,
+      "hit1": 35,
+      "hit3": 54,
+      "pair1": 5,
+      "pair3": 11,
+      "selected_words3": 15936
+    }
+  },
+  "process_cpu_s": 0.7809968159999999,
+  "receipt_sha256": "6cfc6d5a5045bc956080635540a2b3910d218454ee02617c49dcfafacaee6980",
+  "repeat_model_equal": true,
+  "repeat_receipt_equal": true,
+  "train_census": {
+    "ambiguous_turns": 740,
+    "anchored_branches": 623,
+    "branches": 1540,
+    "candidate_blocks": 9599,
+    "overlap_train_turns_removed": 1,
+    "positive_blocks": 830
+  },
+  "validation_cpu_s": 0.13672756499999994,
+  "validation_wall_s": 0.13671941300026447
+}
