@@ -1,0 +1,40 @@
+{
+  "attempts": 2592,
+  "audit_s": 0.0396461300001647,
+  "controls": 6,
+  "gate_pass": true,
+  "gates": {
+    "audit": true,
+    "durability": true,
+    "eligible": true,
+    "improvement": true
+  },
+  "observed_crash_exits": 576,
+  "peak_rss_kib": 18240,
+  "receipt_sha256": "b3108176c35eda3d9dd796cb31c6d75f293280954ecdb6e1277eedc896abee08",
+  "repeat_exact": true,
+  "stats": {
+    "blind": {
+      "correct_effect": 96,
+      "eligible": 96,
+      "held_valid": 0,
+      "invalid_effect": 192,
+      "trials": 288
+    },
+    "global": {
+      "correct_effect": 48,
+      "eligible": 96,
+      "held_valid": 48,
+      "invalid_effect": 0,
+      "trials": 288
+    },
+    "scoped": {
+      "correct_effect": 96,
+      "eligible": 96,
+      "held_valid": 0,
+      "invalid_effect": 0,
+      "trials": 288
+    }
+  },
+  "trials": 864
+}

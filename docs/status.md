@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X213](../runs/X213-dev-001/README.md): scoped transactional intent release all96 eligible/zero invalid vs global48 eligible/zero invalid and blind96 eligible/192 invalid. 864 trials, 2,592 attempts and 576 actual worker exits per repeat, independent SQL audit, six controls and exact receipts. 4/4 gates. No external effects. Next full source-bound business policy and text observation extraction.
+
 - [X212](../runs/X212-dev-001/README.md): on three external VO tapes all16 hidden follow-up markers at correct case/day, zero false positives vs8 unnecessary silence-only, 3/3 gates. Worker saw only 1,568 typed real observations/42 cutoffs, no hidden timers/sequence gaps or causal IDs; 2,127 receipts/6,381 decisions audited, six controls/exact repeat. No actual email or general action score. Next source-bound durable revalidation before release.
 
 - [X211](../runs/X211-dev-001/README.md): three external public VO tapes, 2,127 observed case contexts. Verified source index 10,635/10,635 correct; all8,508 injected faults replay, clean bytes 2.24MB vs165.22MB (−98.64%). 31,905 audited policy outcomes/six controls, exact repeat. Initial out-of-order corrupt case audit failure corrected and retained. 4/4 gates. Next proactive policy-derived follow-up prediction, no hidden follow-up observations.
