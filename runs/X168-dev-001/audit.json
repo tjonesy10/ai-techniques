@@ -1,0 +1,99 @@
+{
+  "results": {
+    "w1": {
+      "tasks": 144,
+      "correct": 144,
+      "ready": 64,
+      "held": 80,
+      "stale_requeued": 34,
+      "publications": 64,
+      "claims": {
+        "proposing": 179,
+        "reviewing": 179
+      },
+      "crashes": 2,
+      "events": 716,
+      "status": {
+        "READY": 64,
+        "CLARIFY_REFERENCE": 40,
+        "UNKNOWN_REFERENCE": 8,
+        "INCOMPARABLE": 16,
+        "CLARIFY_OPERATION": 16
+      }
+    },
+    "w4": {
+      "tasks": 144,
+      "correct": 144,
+      "ready": 64,
+      "held": 80,
+      "stale_requeued": 34,
+      "publications": 64,
+      "claims": {
+        "proposing": 179,
+        "reviewing": 179
+      },
+      "crashes": 2,
+      "events": 716,
+      "status": {
+        "READY": 64,
+        "CLARIFY_REFERENCE": 40,
+        "UNKNOWN_REFERENCE": 8,
+        "INCOMPARABLE": 16,
+        "CLARIFY_OPERATION": 16
+      }
+    },
+    "w1-repeat": {
+      "tasks": 144,
+      "correct": 144,
+      "ready": 64,
+      "held": 80,
+      "stale_requeued": 34,
+      "publications": 64,
+      "claims": {
+        "proposing": 179,
+        "reviewing": 179
+      },
+      "crashes": 2,
+      "events": 716,
+      "status": {
+        "READY": 64,
+        "CLARIFY_REFERENCE": 40,
+        "UNKNOWN_REFERENCE": 8,
+        "INCOMPARABLE": 16,
+        "CLARIFY_OPERATION": 16
+      }
+    },
+    "w4-repeat": {
+      "tasks": 144,
+      "correct": 144,
+      "ready": 64,
+      "held": 80,
+      "stale_requeued": 34,
+      "publications": 64,
+      "claims": {
+        "proposing": 179,
+        "reviewing": 179
+      },
+      "crashes": 2,
+      "events": 716,
+      "status": {
+        "READY": 64,
+        "CLARIFY_REFERENCE": 40,
+        "UNKNOWN_REFERENCE": 8,
+        "INCOMPARABLE": 16,
+        "CLARIFY_OPERATION": 16
+      }
+    }
+  },
+  "gates": {
+    "all_144_exact": true,
+    "zero_duplicate_or_stale_publication": true,
+    "two_crashes_each": true,
+    "no_stranded_claims": true,
+    "semantic_repeat": true,
+    "corruptions": true
+  },
+  "passed": true,
+  "corruptions_rejected": 6,
+  "order_variation": true
+}

@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X168](../runs/X168-dev-001/README.md): actual 1+1 and 4+4 proposer/reviewer processes on shared SQLite, 144/144 correct in all four runs, 34 stale requeues each, 64 unique ready publications, eight observed process exits recovered. 2,864 ownership events independently audited, six corruptions, semantic repeat despite schedule variation. Nearly identical wall time, no reliable parallel speedup. Next semantic requests and source writer interleavings.
+
 - [X167](../runs/X167-dev-001/README.md): atomic SQLite research task board, 192/192 decisions correct; 48 stale source, 16 stale goal holds; unsafe previous-ready baseline 48 stale numerical releases. 64 current ready, all idempotent, 24 real process-exit crash/restarts each exactly one receipt. Exact repeat, six corruption controls, two unit tests. Next true multi-task writer contention and fresh semantic requests.
 
 - [X166](../runs/X166-heldout-001/README.md): larger reservation confirmation on two reused corpora, disjoint new windows/seeds: wiki passes, NLL -0.03667 vs naive shared, -0.01860 vs separate; shakespeare passes, NLL -0.05259 vs naive shared, -0.00515 vs separate. 34 audited fits, four exact repeats, 20 corruptions. Dual near-disjoint full addresses retain high component interference; compare quality not collision alone. Model+dictionary ~10.2% lower than separate, not resident RAM.
