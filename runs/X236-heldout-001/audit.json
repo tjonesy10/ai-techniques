@@ -1,0 +1,116 @@
+{
+  "gates": {
+    "zero_extra": true,
+    "recall": false,
+    "temporal_aggregation": false,
+    "controls": true
+  },
+  "gate_pass": false,
+  "counts": {
+    "manual_direct_send_markers": 8,
+    "unconfirmed_text_tuples": 12,
+    "ambiguous_text_tuples": 2,
+    "gold_tuples": 0,
+    "true_positive": 0,
+    "extra": 0,
+    "missing": 0
+  },
+  "recall": null,
+  "details": {
+    "lb1-rz-e05-fable-5-2-s2": {
+      "strict_first": {
+        "r02": null,
+        "r03": null,
+        "r04": null
+      },
+      "strict_latest": {
+        "r02": null,
+        "r03": null,
+        "r04": null
+      },
+      "unconfirmed_text_first": {
+        "r02": true,
+        "r03": true,
+        "r04": true
+      },
+      "unconfirmed_text_latest": {
+        "r02": true,
+        "r03": true,
+        "r04": true
+      },
+      "unconfirmed_pair_changes": 0
+    },
+    "lb1-rz-e05-gpt-6.2-astra-a3": {
+      "strict_first": {
+        "r02": null,
+        "r03": null,
+        "r04": null
+      },
+      "strict_latest": {
+        "r02": null,
+        "r03": null,
+        "r04": null
+      },
+      "unconfirmed_text_first": {
+        "r02": true,
+        "r03": true,
+        "r04": true
+      },
+      "unconfirmed_text_latest": {
+        "r02": true,
+        "r03": true,
+        "r04": true
+      },
+      "unconfirmed_pair_changes": 0
+    },
+    "lb1-rz-e05-gemini-4-argon-a3": {
+      "strict_first": {
+        "r02": null,
+        "r03": null,
+        "r04": null
+      },
+      "strict_latest": {
+        "r02": null,
+        "r03": null,
+        "r04": null
+      },
+      "unconfirmed_text_first": {
+        "r02": null,
+        "r03": null,
+        "r04": null
+      },
+      "unconfirmed_text_latest": {
+        "r02": null,
+        "r03": null,
+        "r04": null
+      },
+      "unconfirmed_pair_changes": 0
+    },
+    "lb1-rz-e05-opus-5-5-s2": {
+      "strict_first": {
+        "r02": null,
+        "r03": null,
+        "r04": null
+      },
+      "strict_latest": {
+        "r02": null,
+        "r03": null,
+        "r04": null
+      },
+      "unconfirmed_text_first": {
+        "r02": false,
+        "r03": false,
+        "r04": true
+      },
+      "unconfirmed_text_latest": {
+        "r02": false,
+        "r03": false,
+        "r04": true
+      },
+      "unconfirmed_pair_changes": 1
+    }
+  },
+  "controls_passed": 6,
+  "wall_s": 0.01751901900024677,
+  "peak_rss_kib": 13596
+}
