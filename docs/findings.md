@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 88 |
 | `architectures` | 66 |
 | `relationships` | 52 |
-| `experiments` | 190 |
+| `experiments` | 191 |
 | `discoveries` | 27 |
-| `runs` | 184 |
-| `preregistrations` | 190 |
+| `runs` | 185 |
+| `preregistrations` | 191 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 190 (7 planned, 60 development completed, 39 held-out completed). Runs: 184 (180 completed, 4 aborted).
+Experiments: 191 (7 planned, 60 development completed, 39 held-out completed). Runs: 185 (181 completed, 4 aborted).
 
 ## Negative and cautionary results
 
@@ -250,3 +250,4 @@ A negative result is retained; it is not a missing experiment.
 | X188 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Fixed narrow, fixed expanded, expansion at tick32, exact check-all | Online symbolic hypothesis-family expansion triggered by exact predictive surprise | 5/6 gates: adaptive 96.73% overall and 64.42% hypothesis evaluations relative to expanded, +0.36pp over narrow in targeted regimes (fails +2pp). Fixed expanded 97.36%; scheduled 97.48%; check-all 100%. No invalid given… | not recorded | [run](../runs/X188-dev-001/README.md) · [protocol](adaptive-world-family-protocol.md) |
 | X189 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Tree top2 numeric, tree top2 orientation, joint union coverage, joint logistic; historical X178 roles | Joint ordered source-cell pair compatibility for restricted text-to-table formulas | 4/5 gates: forced 39/104 vs best simple union19/104, 37.50% vs18.27%; actual24/72, selective2/2 precision but 1.92% coverage, fails coverage. Reused test; no autonomous authority. | not recorded | [run](../runs/X189-heldout-001/README.md) · [protocol](joint-table-binding-protocol.md) |
 | X190 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Same fixed X189 tree numeric/orientation, union coverage, joint logistic | Frozen HiTab joint pair ranker transfers to restricted FinQA program operands | 3/5 gates: frozen boost17/63 vs union15/63, +3.17pp fails +5pp gain. Selective1/1 but 1.59% coverage fails; intent gate only3/63. Exact X189 hashes and repeat. No release authority. | not recorded | [run](../runs/X190-heldout-001/README.md) · [protocol](cross-domain-table-pair-transfer-protocol.md) |
+| X191 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Frozen X190 HiTab trained models and same fixed target baseline rankers | Target-domain structured pair ranker and development-only selective calibration | 5/7 gates: all 4 primary pass, target boost38/63 vs frozen17/63, intent32/63 vs3/63; actual24/51, fixed selective5/5 low coverage; no eligible dev gate, calibrated hold-all and fails precision/coverage. Reused test. | not recorded | [run](../runs/X191-heldout-001/README.md) · [protocol](target-table-domain-adaptation-protocol.md) |
