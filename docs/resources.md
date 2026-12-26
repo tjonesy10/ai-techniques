@@ -96,3 +96,9 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 - **License:** [C-UDA v1.0](https://github.com/microsoft/HiTab/blob/d179602662b490249baf068a76fbe4137029126e/LICENSE), computational use; redistribution has attribution and recipient agreement requirements. Raw data and detailed receipts remain local. No third-party code executed.
 - **Use:** Fully independent transfer evaluation of a frozen inexpensive pointer ranker, then order-sensitive formula grounding. Never use linked entities/quantities, formulas, source category or gold answers as inputs. Location retrieval is not complete semantic binding; evaluate annotation quality separately.
 - **Manifest:** [X176 source manifest](../runs/X176-heldout-001/source-manifest.json).
+
+## AIT-QA
+
+- **Resource ID:** R-aitqa. [IBM airline report table QA dataset, pinned](https://github.com/IBM/AITQA/tree/0efa4da837884479754f76c31202bd27142c2406), [paper](https://arxiv.org/abs/2106.12944v1). 515 questions, 113 released tables; explicit row/column paths. Paper lists 116 tables; source mismatch documented.
+- **License:** CDLA-Sharing-1.0; local computational use, aggregate results only. Questions provide answer strings, not cell coordinates. No third-party code run.
+- **Plan:** [X193](airline-table-hierarchy-protocol.md), full fresh census, data-shape errors held, no target fitting. Separate exact value retrieval and inferred unique source-cell matching.
