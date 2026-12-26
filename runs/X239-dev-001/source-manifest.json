@@ -1,0 +1,20 @@
+{
+  "source_manifest": "runs/X238-heldout-001/source-manifest.json",
+  "source_sha256": "c1e9fb9a4a66ae2de607c7b4f64af4ee8e94f049f006d5dd4b1764c08c507963",
+  "annotation": "runs/X238-heldout-001/manual-annotation.json",
+  "annotation_sha256": "2a09729dc915949d76d9e1aa3e6a6cc46474c576ca1ba09fbb83e1be5d1dcfe5",
+  "model": "https://huggingface.co/cross-encoder/nli-MiniLM2-L6-H768/tree/b95119ce93d3e065de6214e38cd4a97b0f2f2c6d",
+  "model_revision": "b95119ce93d3e065de6214e38cd4a97b0f2f2c6d",
+  "model_license": "Apache-2.0 per upstream model card",
+  "model_hashes": {
+    "README.md": "1a6e3f880df3584acc1b209c7c667eb22cb7ddd98ab56a5905dda5cfc446ddd1",
+    "config.json": "8b0e41caff7567c0f53e6983f35591c3dec59507c9173ab125c5823394fb57f3",
+    "tokenizer.json": "82139106e603ee4e1d5bc99d056ccbed5a92bc24848b1b5a7137c26e00d0dbf6",
+    "tokenizer_config.json": "e06f5c3c435fc0255b08b5574cd574eec685390f60c85b27f83d785eb8ecaaa1",
+    "model.onnx": "44391a5241a62e0083c1a8899a71e69a092b95aea5ba89e14062925468eceac7"
+  },
+  "implementation_hashes": {
+    "tools/x239_run.py": "1aeb8252b4ef9c2b97014b09a3932678ce71c825b30cb492b84b45eb6f7de09a",
+    "tools/x238_extract.py": "ba8c46201e8092ec73a89386f6fa207dd749501269a74c5a9065cf2e190f99ba"
+  }
+}
