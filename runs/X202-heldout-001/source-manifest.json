@@ -1,0 +1,26 @@
+{
+  "dataset": "https://github.com/allenai/scifact",
+  "data_revision": "68b98a56d93e0f9da0d2aab4e6c3294699a0f72e",
+  "data_hashes": {
+    "LICENSE.md": "56ee69bc639cbab8f0b2e4b67091ec5e9390aa99a1d65f0a35e4274686c9a806",
+    "data/corpus.jsonl": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62",
+    "data/claims_dev.jsonl": "86f0435d08fdb65d1aa41d1472684f57e6e71930626497bdf4d7a9ec1a632217",
+    "data/claims_train.jsonl": "f4c8fa82d8bd0653a9cc8d61a6ea48c25eacea64e90af5dbf390ebb1b74372f0"
+  },
+  "data_archive_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+  "model": "https://huggingface.co/cross-encoder/nli-MiniLM2-L6-H768/tree/b95119ce93d3e065de6214e38cd4a97b0f2f2c6d",
+  "model_revision": "b95119ce93d3e065de6214e38cd4a97b0f2f2c6d",
+  "model_file": "onnx/model_quint8_avx2.onnx",
+  "model_as_local": "model.onnx",
+  "model_license": "Apache-2.0 per upstream model card",
+  "model_hashes": {
+    "README.md": "1a6e3f880df3584acc1b209c7c667eb22cb7ddd98ab56a5905dda5cfc446ddd1",
+    "config.json": "8b0e41caff7567c0f53e6983f35591c3dec59507c9173ab125c5823394fb57f3",
+    "tokenizer.json": "82139106e603ee4e1d5bc99d056ccbed5a92bc24848b1b5a7137c26e00d0dbf6",
+    "tokenizer_config.json": "e06f5c3c435fc0255b08b5574cd574eec685390f60c85b27f83d785eb8ecaaa1",
+    "model.onnx": "44391a5241a62e0083c1a8899a71e69a092b95aea5ba89e14062925468eceac7"
+  },
+  "x196_receipt_sha256": "b1319e0c4fe2ec9c89a4e461027c4cdc25b098dc3b72a5804bc045bb55423201",
+  "x197_receipt_sha256": "289822fbb5dad667009ed2269afe4a5aa527abc0b3f6515f1c1cfb5e154e66b4",
+  "x198_outcome_commit": "f6559af91e94087203f6368b2e16c0bf8902ee35"
+}
