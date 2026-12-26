@@ -18,3 +18,26 @@ X58 integrates a locally trained distance regressor as a trusted path-proposal c
 [X59 step_budget.py](step_budget.py) adds an independent resumable search-operation authority: actual candidate checks, root/team caps, one pending permit per job, exact local receipt settlement, no credit refund after ambiguous death. [Run](../runs/X59-dev-001/README.md) compares whole-job and incremental permits; smaller chunks trade persistence overhead for recovery granularity. Not yet integrated with X57 typed releases; trusted policy and worker parameters, no external budget guarantee.
 
 [X60 graph_schedule.py](graph_schedule.py) combines actual A-star expansion permits with immutable policy/input/checkpoint/epoch binding and atomic feasible-path release. FIFO, round-robin, shortest-first and adaptive scheduling use shared root/team limits. [Results](../runs/X60-dev-001/README.md) support simple shortest-first in hard workloads and round-robin in one faulted easy mix; no universal winner. Independent shortest-path audit is offline; trusted single dispatcher only.
+
+## Evidence review board
+
+[X128 evidence_board.py](evidence_board.py) is a local SQLite authority for text claims: immutable source identity, revision/goal state, separate model proposal and reviewed judgment, review credits, idempotent source requests and local publication receipts. A result may be currently unavailable, unreviewed, reviewed-insufficient, reviewed-decisive, or published; old publications remain in history but are not current. A retry returns its historic receipt, not fresh authorization. See [protocol](../docs/evidence-review-board-protocol.md) and [results](../runs/X128-dev-001/README.md).
+
+```python
+from runtime.evidence_board import initialize, dispatch, projection
+from hashlib import sha256
+h = lambda s: sha256(s.encode()).hexdigest()
+db = "/tmp/fresh-evidence-board.sqlite"
+initialize(db)
+scope = dict(case="claim-1", goal=1, revision=1, expected=h("source text"))
+dispatch(db, "observe-1", dict(op="observe", **scope,
+         claim=h("example claim"), observed=h("source text")))
+dispatch(db, "budget-1", dict(op="budget", stage=1, cap=1))
+# Only a trusted independent reviewer adapter may submit this judgment.
+dispatch(db, "review-1", dict(op="review", **scope, stage=1,
+         verdict=1, reviewer="trusted-reviewer"))
+dispatch(db, "publish-1", dict(op="publish", **scope))
+print(projection(db))
+```
+
+The caller must verify actual source bytes and authenticate the reviewer before dispatch. The prototype stores checksums and receipt digests; it is not an authentication boundary or raw-text archive. Source retrieval and user-facing publishing require separately authorized adapters. This local runtime does not send messages.

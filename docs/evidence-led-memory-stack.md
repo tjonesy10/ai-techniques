@@ -37,6 +37,8 @@ Neural representations are proposals, not the authoritative store. They may help
 - [X65](../runs/X65-dev-001/README.md), [X66](../runs/X66-dev-001/README.md): atomic invalidation and semantic revalidation prevented stale releases in typed synthetic state; version check alone discarded valid unchanged answers. Use current dependency checks at release, not a stale success flag.
 - [X60](../runs/X60-dev-001/README.md): scheduled verified work under actual bounded search operations and injected process failures. A simple shortest-first policy matched a more complex adaptive policy in several cases. Keep scheduling replaceable and count retries.
 
+- [X128](../runs/X128-dev-001/README.md): reusable local evidence board integrates model proposals, source recovery, scoped review and current publication. 142 vs 116 correct annotation-reviewed publications at 156 reviews, zero wrong by perfect oracle; 622 stale attempts blocked per policy and all 12 process exits recovered. Prior text outcomes, synthetic workflow, not actual human review.
+
 ## Integration order and transfer gates
 
 1. Start with a real-text entity catalog and unresolved identities. Accept only authoritative or reviewed binding. Use a fixed synthetic typed world state paired to each real entity for initial tests; never claim correctness on real product facts. Compare forced top-1, review selectivity, and authority-bound update logging.

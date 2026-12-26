@@ -1,0 +1,176 @@
+{
+  "cases": 311,
+  "scope_count": 622,
+  "priority": {
+    "0:0": 0.3888888888888889,
+    "0:1": 0.45,
+    "0:2": 0.45,
+    "1:0": 0.835820895522388,
+    "1:1": 0.8125,
+    "1:2": 0.8636363636363636,
+    "2:0": 0.6111111111111112,
+    "2:1": 0.65,
+    "2:2": 0.44
+  },
+  "policies": {
+    "hash": {
+      "events": 4024,
+      "outcomes": {
+        "observed-unavailable": 309,
+        "replayed_receipts": 287,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "already-requested": 151,
+        "registered": 2,
+        "reviewed": 156,
+        "already-reviewed": 156,
+        "budget-exhausted": 2,
+        "unreviewed": 630,
+        "insufficient": 80,
+        "unavailable": 302,
+        "published": 116,
+        "already-published": 116,
+        "event-conflict": 2,
+        "stale": 622
+      },
+      "stages": {
+        "1": {
+          "cases": 311,
+          "available": 239,
+          "unreviewed": 160,
+          "insufficient": 22,
+          "forced_releases": 134,
+          "forced_correct": 96,
+          "forced_wrong": 38,
+          "forced_nei": 19,
+          "unavailable": 72,
+          "published": 57,
+          "correct_release": 57,
+          "wrong_release": 0
+        },
+        "2": {
+          "cases": 311,
+          "available": 232,
+          "unreviewed": 155,
+          "forced_releases": 124,
+          "forced_correct": 85,
+          "forced_wrong": 39,
+          "forced_nei": 17,
+          "unavailable": 79,
+          "insufficient": 18,
+          "published": 59,
+          "correct_release": 59,
+          "wrong_release": 0
+        }
+      },
+      "requests": 151,
+      "historical_publications": 116,
+      "review_credits": 156
+    },
+    "rank": {
+      "events": 4042,
+      "outcomes": {
+        "observed-unavailable": 309,
+        "replayed_receipts": 305,
+        "observed-verified": 471,
+        "proposed": 471,
+        "requested": 151,
+        "already-requested": 151,
+        "registered": 2,
+        "reviewed": 156,
+        "already-reviewed": 156,
+        "budget-exhausted": 2,
+        "unreviewed": 630,
+        "unavailable": 302,
+        "published": 142,
+        "already-published": 142,
+        "insufficient": 28,
+        "event-conflict": 2,
+        "stale": 622
+      },
+      "stages": {
+        "1": {
+          "cases": 311,
+          "available": 239,
+          "unreviewed": 160,
+          "forced_releases": 134,
+          "forced_correct": 96,
+          "forced_wrong": 38,
+          "forced_nei": 19,
+          "unavailable": 72,
+          "published": 75,
+          "correct_release": 75,
+          "wrong_release": 0,
+          "insufficient": 4
+        },
+        "2": {
+          "cases": 311,
+          "available": 232,
+          "published": 67,
+          "correct_release": 67,
+          "wrong_release": 0,
+          "forced_releases": 124,
+          "forced_correct": 85,
+          "forced_wrong": 39,
+          "forced_nei": 17,
+          "unavailable": 79,
+          "unreviewed": 155,
+          "insufficient": 10
+        }
+      },
+      "requests": 151,
+      "historical_publications": 142,
+      "review_credits": 156
+    }
+  },
+  "crash_checks": 12,
+  "controls": {
+    "state": true,
+    "review-scope": true,
+    "model-authority": true,
+    "budget": true,
+    "availability": true,
+    "duplicate-effect": true
+  },
+  "gates": {
+    "authority": true,
+    "requests": true,
+    "budget": true,
+    "projection": true,
+    "crashes": true,
+    "rank_yield": true
+  },
+  "timing": {
+    "policies": {
+      "hash": {
+        "seconds": 0.7997733060001337,
+        "db_bytes": 1122304
+      },
+      "rank": {
+        "seconds": 0.7968694230003166,
+        "db_bytes": 1126400
+      }
+    },
+    "wall_s": 2.2535850300000675,
+    "process_cpu_s": 1.718141101,
+    "peak_kib": 37676
+  },
+  "repeat_timing": {
+    "policies": {
+      "hash": {
+        "seconds": 1.1693201380003302,
+        "db_bytes": 1122304
+      },
+      "rank": {
+        "seconds": 1.0152251720001004,
+        "db_bytes": 1126400
+      }
+    },
+    "wall_s": 2.8251215169993884,
+    "process_cpu_s": 2.324113584,
+    "peak_kib": 38192
+  },
+  "audit_s": 0.46700700300061726,
+  "audit_peak_kib": 47204
+}

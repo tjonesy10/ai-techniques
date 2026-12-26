@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X128](../runs/X128-dev-001/README.md) executable local evidence board, 622 scopes. Ranked 142 correct reviewed releases vs hash 116 at 156 simulated reviews each, zero wrong by annotation oracle; forced model 77 wrong. 151 unique source requests and 622 stale blocks per policy, 12/12 local process exits, 8,066 event outcomes verified. Next review error/delay and text-work integration.
+
 - Latest completed work: [X127](../runs/X127-heldout-001/README.md) standalone semantic FP32 350/619, balanced accuracy 58.42%, related NEI recall 109/158; INT8 347/619, scoring 2.35× faster (1.72× repeat). No calibrated release; source guard held all 100 unavailable controls. Next executable evidence review board.
 
 - Latest completed work: [X126](../runs/X126-heldout-001/README.md) FP32 NLI 320/400 pair correct vs cheap 277, INT8 310; only 398/800 independent labels FP32. NLI release gates failed. INT8 score 12.25 vs 52.50s (repeat 12.99 vs 29.38); 2.5pp accuracy drop, one inspected label flip on switching batch size. Next open-set insufficient evidence.
