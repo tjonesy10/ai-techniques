@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 72 |
 | `architectures` | 65 |
 | `relationships` | 32 |
-| `experiments` | 116 |
+| `experiments` | 117 |
 | `discoveries` | 25 |
 | `runs` | 108 |
-| `preregistrations` | 116 |
+| `preregistrations` | 117 |
 | `replications` | 5 |
 | `frontier_points` | 225 |
 
-Experiments: 116 (9 planned, 60 development completed, 39 held-out completed). Runs: 108 (107 completed, 1 aborted).
+Experiments: 117 (10 planned, 60 development completed, 39 held-out completed). Runs: 108 (107 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -176,3 +176,4 @@ A negative result is retained; it is not a missing experiment.
 | X114 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | 135M/360M greedy readers, none/oracle/BM25 top5/latest session, exact-match before/after source-span presence filter. | Actual compact readers of longitudinal evidence and source-grounded answers | 135M oracle/retrieved exact 0/0 of18, grounding gate None; 360M oracle/retrieved exact 0/0 of18, grounding gate None | Candidate 272.671s shell; peak 2848304 KiB; audit 19.710s; repeat 46.569s. No per-mode timing or watts. | [run](../runs/X114-heldout-001/README.md) · [protocol](longmemeval-compact-reader-experiment.md) |
 | X115 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same 135M local model; zero/full native, recent2048, selected2048, selected512, rank1 adapter only, adapter+selected512. | Bounded fast weights versus selected exact context on external text | planned | — | planned; no run |
 | X116 | — | — | Q02 Architecture; Q06 Continual learning; Q07 Persistent work; Q10 Trust and co… | Dense full-vocabulary projection vs slices of 32 or 128 token rows using the exact same actual 135M tied head and deterministic inputs. | Sliced vocabulary projection exact-gradient CPU microbenchmark | planned | — | planned; no run |
+| X117 | — | — | Q02 Architecture; Q03 Memory; Q06 Continual learning; Q07 Persistent work; Q08… | Two coupled delta rates, exact archive / nearest-key / gap gate, authoritative and inferred additive difference, hybrid proposal plus check… | Revision capacity under repeated editing, rollback and alias uncertainty | planned | — | planned; no run |
