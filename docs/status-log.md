@@ -174,3 +174,5 @@ The [resource comparison audit](resource-comparison-audit.md) now generates 38 p
 ## Resume packet
 
 A fresh agent should read [AGENTS.md](../AGENTS.md), select a bounded task from the table or an existing issue, and produce files plus evidence. Before stopping, leave changed paths/commit, experiment and technique IDs, exact verification or source references, unresolved blockers, and the next executable step. Update this checkpoint only for substantive changes; use issue/PR threads for transient coordination.
+
+- Hybrid CLS-v2 resubmitted by maintainer: v0.6.1 at 66e2e2fd has new 16/16 and 8/8 targeted-probe receipts with zero escalation, corrected scoped spill policy, five-way continuation ablation, and low-VRAM prefill tradeoff. [Updated source review](hybrid-cls-v2-review.md) distinguishes historical discrepancy, author evidence, and proposed compact-model ablation. No independent run.

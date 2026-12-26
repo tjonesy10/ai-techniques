@@ -63,7 +63,7 @@ At registration pin specific configs, source versions, source rights and split m
 
 ## Architecture and implementation resources
 
-- [Hybrid CLS-v2 source review](hybrid-cls-v2-review.md): constant-size adaptive memory, selected verbatim spans and exact fallback. Pinned static review identifies discrepancies between raw receipts and spill claims, and higher measured peak VRAM despite smaller register. Custom license; research reference only pending review. Prioritize independently measured cost and admission checks.
+- [Hybrid CLS-v2 source review](hybrid-cls-v2-review.md): constant-size adaptive memory, selected verbatim spans and exact fallback. Updated v0.6.1 review: new author receipts correct the earlier targeted-spill discrepancy and show modest incremental fast-weight benefit beyond exact spans; micro-chunking reduces peak allocation at a substantial prefill cost. Custom license; research reference only. Prioritize independent small-model ablation and full-system cost.
 
 ## Embedding models and retrieval evaluations
 
