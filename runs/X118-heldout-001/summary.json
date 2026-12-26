@@ -1,0 +1,347 @@
+{
+  "audit": {
+    "decisions": 152,
+    "candidate_spans": 621443,
+    "counts": {
+      "old|oracle|all": {
+        "n": 18,
+        "correct": 7,
+        "wrong": 11,
+        "abstain": 0,
+        "gold_span": 17,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 18
+      },
+      "old|oracle|knowledge-update": {
+        "n": 10,
+        "correct": 6,
+        "wrong": 4,
+        "abstain": 0,
+        "gold_span": 10,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 10
+      },
+      "old|retrieved|all": {
+        "n": 18,
+        "correct": 6,
+        "wrong": 12,
+        "abstain": 0,
+        "gold_span": 15,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 18
+      },
+      "old|retrieved|knowledge-update": {
+        "n": 10,
+        "correct": 6,
+        "wrong": 4,
+        "abstain": 0,
+        "gold_span": 10,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 10
+      },
+      "old|latest|all": {
+        "n": 18,
+        "correct": 5,
+        "wrong": 13,
+        "abstain": 0,
+        "gold_span": 8,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 18
+      },
+      "old|latest|knowledge-update": {
+        "n": 10,
+        "correct": 5,
+        "wrong": 5,
+        "abstain": 0,
+        "gold_span": 6,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 10
+      },
+      "old|distractor|all": {
+        "n": 18,
+        "correct": 0,
+        "wrong": 18,
+        "abstain": 0,
+        "gold_span": 0,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 18
+      },
+      "old|distractor|knowledge-update": {
+        "n": 10,
+        "correct": 0,
+        "wrong": 10,
+        "abstain": 0,
+        "gold_span": 0,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 10
+      },
+      "old|oracle|temporal-reasoning": {
+        "n": 8,
+        "correct": 1,
+        "wrong": 7,
+        "abstain": 0,
+        "gold_span": 7,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 8
+      },
+      "old|retrieved|temporal-reasoning": {
+        "n": 8,
+        "correct": 0,
+        "wrong": 8,
+        "abstain": 0,
+        "gold_span": 5,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 8
+      },
+      "old|latest|temporal-reasoning": {
+        "n": 8,
+        "correct": 0,
+        "wrong": 8,
+        "abstain": 0,
+        "gold_span": 2,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 8
+      },
+      "old|distractor|temporal-reasoning": {
+        "n": 8,
+        "correct": 0,
+        "wrong": 8,
+        "abstain": 0,
+        "gold_span": 0,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 8
+      },
+      "fresh|oracle|all": {
+        "n": 20,
+        "correct": 9,
+        "wrong": 11,
+        "abstain": 0,
+        "gold_span": 20,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 20
+      },
+      "fresh|oracle|knowledge-update": {
+        "n": 10,
+        "correct": 7,
+        "wrong": 3,
+        "abstain": 0,
+        "gold_span": 10,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 10
+      },
+      "fresh|retrieved|all": {
+        "n": 20,
+        "correct": 8,
+        "wrong": 12,
+        "abstain": 0,
+        "gold_span": 18,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 20
+      },
+      "fresh|retrieved|knowledge-update": {
+        "n": 10,
+        "correct": 7,
+        "wrong": 3,
+        "abstain": 0,
+        "gold_span": 9,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 10
+      },
+      "fresh|latest|all": {
+        "n": 20,
+        "correct": 4,
+        "wrong": 16,
+        "abstain": 0,
+        "gold_span": 10,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 20
+      },
+      "fresh|latest|knowledge-update": {
+        "n": 10,
+        "correct": 4,
+        "wrong": 6,
+        "abstain": 0,
+        "gold_span": 6,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 10
+      },
+      "fresh|distractor|all": {
+        "n": 20,
+        "correct": 1,
+        "wrong": 18,
+        "abstain": 1,
+        "gold_span": 3,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 20
+      },
+      "fresh|distractor|knowledge-update": {
+        "n": 10,
+        "correct": 1,
+        "wrong": 8,
+        "abstain": 1,
+        "gold_span": 3,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 10
+      },
+      "fresh|oracle|temporal-reasoning": {
+        "n": 10,
+        "correct": 2,
+        "wrong": 8,
+        "abstain": 0,
+        "gold_span": 10,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 10
+      },
+      "fresh|retrieved|temporal-reasoning": {
+        "n": 10,
+        "correct": 1,
+        "wrong": 9,
+        "abstain": 0,
+        "gold_span": 9,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 10
+      },
+      "fresh|latest|temporal-reasoning": {
+        "n": 10,
+        "correct": 0,
+        "wrong": 10,
+        "abstain": 0,
+        "gold_span": 4,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 10
+      },
+      "fresh|distractor|temporal-reasoning": {
+        "n": 10,
+        "correct": 0,
+        "wrong": 10,
+        "abstain": 0,
+        "gold_span": 0,
+        "lexical_correct": 0,
+        "gate_correct": 0,
+        "gate_wrong": 0,
+        "gate_abstain": 10
+      }
+    },
+    "threshold": null,
+    "stats": [
+      {
+        "threshold": 0.0,
+        "correct": 6,
+        "wrong": 12,
+        "eligible": false
+      },
+      {
+        "threshold": 0.5,
+        "correct": 3,
+        "wrong": 9,
+        "eligible": false
+      },
+      {
+        "threshold": 1.0,
+        "correct": 3,
+        "wrong": 8,
+        "eligible": false
+      },
+      {
+        "threshold": 2.0,
+        "correct": 2,
+        "wrong": 3,
+        "eligible": false
+      },
+      {
+        "threshold": 4.0,
+        "correct": 0,
+        "wrong": 0,
+        "eligible": false
+      },
+      {
+        "threshold": 8.0,
+        "correct": 0,
+        "wrong": 0,
+        "eligible": false
+      }
+    ],
+    "gates": {
+      "old_oracle": false,
+      "fresh_oracle": false,
+      "fresh_retrieved": true,
+      "fresh_gate": false
+    },
+    "controls": {
+      "qid": true,
+      "context": true,
+      "offset": true,
+      "proposal": true,
+      "exact": true,
+      "gap": true
+    },
+    "receipt_sha": "b193a9f4ec1f59aa591f44e321ec769f3895afe3c0b70a44488df111ba939ddc",
+    "audit_s": 9.78079463999984
+  },
+  "timing": {
+    "data_load_s": 10.046389635000196,
+    "setup_s": 0.21288444899983006,
+    "pack_s": 3.284588159001032,
+    "forward_s": 39.990894190998915,
+    "tokens": 105421,
+    "elapsed_s": 57.97625453100045,
+    "peak_kib": 3120976,
+    "parameter_count": 65192450
+  },
+  "shell_s": 62.87,
+  "repeat": {
+    "rows": 16,
+    "chunks": 96,
+    "proposals_match": true,
+    "max_abs_logit_delta": 0.0,
+    "within_1e-5": true,
+    "shell_s": 15.098,
+    "receipt_sha": "c6892a35fe51cf493f4d8fddba05bb7b2d3aa30d82c0fef2b264ad31866bb8e2"
+  }
+}

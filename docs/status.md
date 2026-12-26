@@ -8,7 +8,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
-- Next bounded experiment: [X118](extractive-memory-specialist-experiment.md), compact extractive QA vs failed free-generation readers, frozen 18 calibration + 20 fresh external conversation questions.
+- Latest completed work: [X118](../runs/X118-heldout-001/README.md) Old oracle 7/18 (both prior free generators 0/18); fresh oracle/retrieved 9/8 of20; gated retrieved 0 correct / 0 wrong / 20 abstain. Gates {'old_oracle': False, 'fresh_oracle': False, 'fresh_retrieved': True, 'fresh_gate': False}. Separate span proposal from current-state verification.
 
 - Latest completed work: [X117](../runs/X117-dev-001/README.md) Stable recall 253/256 exact-old-value difference vs 1/256 best coupled; max relative restoration 2.57e-15. Gate True; at noise .75, archive 1024/1024 vs hybrid 890/1024, no wrong accepts. Synthetic capacity diagnostic; next evaluate ambiguous text identities.
 
