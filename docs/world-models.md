@@ -87,3 +87,7 @@ At action selection time, compare candidate futures under the current model revi
 ### X186 (completed): continual online belief and active diagnosis
 
 [Results](../runs/X186-dev-001/README.md): 32 fresh authored worlds with potentially recurrent, unannounced rule changes and noisy hypothetical probes, 3,072 decisions per policy. Hazard-passive 97.88% vs cumulative 83.95%, checks 44.69% of check-all, zero invalid via exact simulated authority. Decision-risk 97.53% with 42.68% checks, but misses comparative improvement and costs 3.3× passive local compute. Check-all wins accuracy and cheap simulated computation. 448 exact-roundtrip policy checkpoint receipts and 21,504 decisions audited; six corruption controls, byte-identical repeat. Next no-diagnostic and value-gated probes to avoid redundant observation before costly exact checks.
+
+### X187 (completed): budgeted observation
+
+[Results](../runs/X187-dev-001/README.md): 64 fresh worlds; value+sentinel reduces noisy probes by 66.7% at 96.65% vs full passive 97.71%, fails registered .5pp noninferiority. Value-only 96.58%, no probe 94.42%. Missed valid releases increase especially just after drift; all actual releases independently authorized. Real verification prices unknown. Explicit family expansion and change-aware information value remain open.

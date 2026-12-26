@@ -8,7 +8,9 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
-- [X186](../runs/X186-dev-001/README.md): online 32 hidden changing worlds, 21,504 decisions/448 checkpoint states audited, six corruptions/exact repeat. Cumulative 83.95%, hazard-passive 97.88% at 44.69% exact checks; decision-risk 97.53% at 42.68%, 3/4 gates, no superiority, 3.3× compute. Zero invalid enforced by actual simulated check. Next value-gated diagnostics and no-probe control.
+- [X187](../runs/X187-dev-001/README.md): fresh 64 worlds, 36,864 decisions/768 checkpoints audited, exact repeat/six corruptions. Value+sentinel 96.65% vs full 97.71%, 66.7% fewer probes/4.5% fewer checks; 5/6 gates (noninferiority fails). No probe 94.42%; exact check-all 100% and cheapest local compute. Next explicit model-family expansion under misspecification.
+
+- [X186](../runs/X186-dev-001/README.md): online 32 hidden changing worlds, 21,504 decisions/448 checkpoint states audited, six corruptions/exact repeat. Cumulative 83.95%, hazard-passive 97.88% at 44.69% exact checks; decision-risk 97.53% at 42.68%, 3/4 gates, no superiority, 3.3× compute. Zero invalid enforced by actual simulated check. Continued in X187.
 
 - [X185](../runs/X185-heldout-001/README.md): 48 actual model cases and 147,456 scores bit-exact. Train-frequency vs identity cuts reads 9.8/12.6% shared, 4.1/2.9% separate packed batch1/6; pinned incl prewarm 20/17.4% shared, ~9% separate. 0/4 both registered resource gates, all repeats fail. Six corruptions, exact reverse, 60,463 reads. Move to X186 active learning (registered).
 
