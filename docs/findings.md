@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 310 |
+| `experiments` | 311 |
 | `discoveries` | 34 |
 | `runs` | 304 |
-| `preregistrations` | 310 |
+| `preregistrations` | 311 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 310 (7 planned, 60 development completed, 47 held-out completed). Runs: 304 (296 completed, 8 aborted).
+Experiments: 311 (8 planned, 60 development completed, 47 held-out completed). Runs: 304 (296 completed, 8 aborted).
 
 ## Negative and cautionary results
 
@@ -370,3 +370,4 @@ A negative result is retained; it is not a missing experiment.
 | X308 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Matched enhanced schema Inkling, frozen Dory X306 fallback, X305 anchor. | Matched Inkling role binding and heterogeneous fallback cascades | completed | not recorded | [run](../runs/X308-heldout-001/README.md) · [protocol](api-bank-inkling-role-protocol.md) |
 | X309 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Global evidence and source position ranking with the same bounded candidate pool and rank-sum beam. | Disjoint source-only primitive call candidate generation | completed | not recorded | [run](../runs/X309-heldout-001/README.md) · [protocol](bfcl-primitive-candidate-protocol.md) |
 | X310 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X309 fixed field-aware eight-call source-only beam. | Source-only model argument generation with bounded candidate fusion | completed | not recorded | [run](../runs/X310-dev-001/README.md) · [protocol](bfcl-model-value-proposal-protocol.md) |
+| X311 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Lexical tool ordering and round-robin source-only field-aware argument beams. | Fresh BFCL multiple joint tool and argument generation | planned | — | planned; no run |
