@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 186 |
-| `techniques` | 185 |
-| `results` | 153 |
-| `limitations` | 130 |
-| `artifacts` | 98 |
+| `papers` | 187 |
+| `techniques` | 186 |
+| `results` | 154 |
+| `limitations` | 131 |
+| `artifacts` | 99 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 248 |
+| `experiments` | 249 |
 | `discoveries` | 27 |
-| `runs` | 242 |
-| `preregistrations` | 248 |
+| `runs` | 243 |
+| `preregistrations` | 249 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 248 (7 planned, 60 development completed, 39 held-out completed). Runs: 242 (237 completed, 5 aborted).
+Experiments: 249 (7 planned, 60 development completed, 39 held-out completed). Runs: 243 (238 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -308,3 +308,4 @@ A negative result is retained; it is not a missing experiment.
 | X246 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Cached original full set; independent newest role; latest complete filing fallback; coherent latest target | Retrospective as-of filing coherence on actual historical financial observations | 6/6 gates. Coherent latest 68 valid,28 holds,0 invalid. Cached58 invalid, latest-per-role27 mixed, older complete fallback27 invalid. 60 changed target, 33 complete changed; 23 same-value stale +370 days. | not recorded | [run](../runs/X246-dev-001/README.md) · [protocol](sec-asof-filing-scope-protocol.md) |
 | X247 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Counterfactual cached original as current; overwrite-only latest; integrated durable scope projection and current/history ledger | Attested current and historical world-model state across actual observed filing revisions | 6/6 gates. Clean68 verified/28 hold,60 unique pubs,8 unchanged reused,55 historical-only; all 11 schedules exact. Counterfactual cache58 invalid and overwrite loses55 historical revisions. | not recorded | [run](../runs/X247-dev-001/README.md) · [protocol](sec-persistent-current-history-protocol.md) |
 | X248 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q0… | Majority fit label; literal standalone year; word TF-IDF logistic; combined word/character TF-IDF logistic with frozen calibration | Temporal ambiguity routing before exact scope work | 4/5 gates; combined accuracy70.11% exceeds majority54.08% and year49.38%; raw route wrong265/921, both calibrated policies abstain all. Do not use as authority. | not recorded | [run](../runs/X248-heldout-001/README.md) · [protocol](temporal-ambiguity-routing-protocol.md) |
+| X249 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | BM25 question, question+history, no reply, full clarification, reply-only, polarity-aware focus | Clarification-conditioned disjoint source evidence routing | 5/5 gates; polarity focus 51/134 eligible branches and12/52 disjoint pairs vs history33/134 and0; 126 unsupported branches. Still low absolute quality; no authority or actual answer claim. | not recorded | [run](../runs/X249-heldout-001/README.md) · [protocol](clarification-branch-evidence-protocol.md) |
