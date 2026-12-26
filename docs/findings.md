@@ -20,7 +20,7 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `experiments` | 105 |
 | `discoveries` | 23 |
 | `runs` | 95 |
-| `preregistrations` | 101 |
+| `preregistrations` | 102 |
 | `replications` | 5 |
 | `frontier_points` | 98 |
 
@@ -162,6 +162,6 @@ A negative result is retained; it is not a missing experiment.
 | X100 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Frozen random dictionary/encoder, PCA, sparse pursuit, known factor oracle. | Sparse autoencoder known-factor recovery with rare factors and frozen random controls | planned | — | planned; no run |
 | X101 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Latest-only, exact table, nearest history, non-versioned symbolic, oracle | Learn executable text-first world models from partially observed workflow traces | Registered versioned model fails repair gate; stable 273/288 correct, zero invalid vs exact table 204/288. After drift old model 102 invalid; all new-consistent rules 240/288 correct and zero invalid; nearest-edit prior… | One local CPU process; candidate .365s wall; audit .565s; repeat .315s; peak child 22612 KiB. No spending or watt inference. | [run](../runs/X101-dev-001/README.md) · [protocol](learned-text-world-model-proving-ground.md) |
 | X102 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Uniform random, weighted soft prior, hard nearest-edit control, oracle ceiling | Active diagnostic world model repair under announced rule changes | Gate passes. Four balanced diagnostics 992/1024 correct vs uniform 871, zero invalid; eight balanced 1008/1024 zero invalid; four soft 1008/1024, zero invalid. Hard pruning 45 invalid at four; still excludes true rule i… | Candidate 1.317s wall, audit 2.872s, repeat 1.117s; cumulative child peak 63036 KiB; no spending, no power measurement. | [run](../runs/X102-dev-001/README.md) · [protocol](active-world-model-repair-proving-ground.md) |
-| X103 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Matched labeled support logistic/ridge, tree and gradient boosting; larger context as resource reference. | Frozen tabular foundation model CPU context budget versus fitted specialists | planned | — | planned; no run |
+| X103 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Prevalence, fitted logistic, ExtraTrees, HistGradientBoosting, same labels. | Frozen tabular foundation model CPU context budget versus fitted specialists | planned | — | planned; no run |
 | X104 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Entity-only, scoped SQL marginal features, interaction-aware joins/aggregates, same-feature traditional classifiers and regressors. | As-of relational representations versus native relational predictive models | planned | — | planned; no run |
 | X105 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | X101/102 full version space, hard prior, noisy nearest history, oracle; silent stale model. | Continual world model learning under wrong rule family and unreliable observations | planned | — | planned; no run |
