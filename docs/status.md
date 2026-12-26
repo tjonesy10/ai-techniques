@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X224](../runs/X224-dev-001/README.md): integrated signed typed observation path through unchanged X215 reducer on both X216 tapes, all10,433 canonical outputs byte-identical;448 injected invalid rejected,112 replays suppressed, zero extra action;12 controls,3/3 gates, repeat exact. Synthetic structured contract, sequential state only. Next actual transactional reducer+outbox persistence.
+
 - [X223](../runs/X223-dev-001/README.md): 128 synchronized races/256 actual child processes; atomic64/64 vs prevalidated48/64, 16 extra effects from distinct nonces on same parent. Six hostile mutations rejected, 4/4 gates,1.310s. Synthetic signed digest chains. Next integrate authenticated receipt path with actual multi-day vendor-policy reducer.
 
 - [X222](../runs/X222-dev-001/README.md): 128 actual process exits, atomic signed log+root+receipt64/64 vs split32/64; split loses acknowledgements and admits16 alternative old-parent observations after log-only commit. All six mutations rejected, 4/4 gates. Whole harness0.700s. Synthetic chain only; next concurrent competing signed observations, then real typed business policy integration.
