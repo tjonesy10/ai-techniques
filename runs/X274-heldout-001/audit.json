@@ -1,0 +1,269 @@
+{
+  "receipt": {
+    "exit": 0,
+    "wall_s": 296.32988702299997,
+    "cpu_s": 1695.9036190000002,
+    "peak_rss_kib": 7846720
+  },
+  "totals": {
+    "direct": {
+      "attempted": 8,
+      "first_correct": 1,
+      "constrained_correct": 5,
+      "full_correct": 1,
+      "full_invalid": 7,
+      "direct": 8,
+      "generated_tokens": 8,
+      "pre_final_tokens": 0,
+      "final_channel_seen": 0,
+      "ended": 0,
+      "first_cpu": 171.1847,
+      "full_cpu": 171.1867,
+      "first_wall": 31.162590000000005,
+      "full_wall": 31.163149999999998
+    },
+    "prefill": {
+      "attempted": 8,
+      "first_correct": 5,
+      "constrained_correct": 5,
+      "full_correct": 5,
+      "full_invalid": 0,
+      "final_label": 8,
+      "generated_tokens": 24,
+      "pre_final_tokens": 0,
+      "final_channel_seen": 0,
+      "ended": 8,
+      "first_cpu": 253.02429999999998,
+      "full_cpu": 286.394,
+      "first_wall": 45.12542,
+      "full_wall": 51.05322
+    },
+    "native": {
+      "attempted": 8,
+      "first_correct": 0,
+      "constrained_correct": 2,
+      "full_correct": 0,
+      "full_invalid": 8,
+      "unclosed_thought": 8,
+      "generated_tokens": 512,
+      "pre_final_tokens": 512,
+      "final_channel_seen": 0,
+      "ended": 0,
+      "first_cpu": 253.9724,
+      "full_cpu": 1236.2281,
+      "first_wall": 44.235659999999996,
+      "full_wall": 212.52800000000002
+    }
+  },
+  "comparisons": {
+    "prefill_constrained": {
+      "gains": 1,
+      "regressions": 1,
+      "cpu_per_correct": 50.604859999999995,
+      "gate": {
+        "complete": true,
+        "gain": false,
+        "regressions": true,
+        "cpu_per_correct": false
+      }
+    },
+    "prefill_final": {
+      "gains": 1,
+      "regressions": 1,
+      "cpu_per_correct": 57.278800000000004,
+      "gate": {
+        "complete": true,
+        "gain": false,
+        "regressions": true,
+        "cpu_per_correct": false
+      }
+    },
+    "native_final": {
+      "gains": 0,
+      "regressions": 5,
+      "cpu_per_correct": null,
+      "gate": {
+        "complete": true,
+        "gain": false,
+        "regressions": false,
+        "cpu_per_correct": false
+      }
+    }
+  },
+  "missing": [],
+  "rows": {
+    "00-direct": {
+      "gold": "C",
+      "raw": null,
+      "constrained": "A",
+      "final": null,
+      "state": "direct"
+    },
+    "00-prefill": {
+      "gold": "C",
+      "raw": "C",
+      "constrained": "C",
+      "final": "C",
+      "state": "final_label"
+    },
+    "00-native": {
+      "gold": "C",
+      "raw": null,
+      "constrained": "D",
+      "final": null,
+      "state": "unclosed_thought"
+    },
+    "01-prefill": {
+      "gold": "A",
+      "raw": "C",
+      "constrained": "C",
+      "final": "C",
+      "state": "final_label"
+    },
+    "01-native": {
+      "gold": "A",
+      "raw": null,
+      "constrained": "D",
+      "final": null,
+      "state": "unclosed_thought"
+    },
+    "01-direct": {
+      "gold": "A",
+      "raw": null,
+      "constrained": "A",
+      "final": null,
+      "state": "direct"
+    },
+    "02-native": {
+      "gold": "D",
+      "raw": null,
+      "constrained": "D",
+      "final": null,
+      "state": "unclosed_thought"
+    },
+    "02-direct": {
+      "gold": "D",
+      "raw": "D",
+      "constrained": "D",
+      "final": "D",
+      "state": "direct"
+    },
+    "02-prefill": {
+      "gold": "D",
+      "raw": "D",
+      "constrained": "D",
+      "final": "D",
+      "state": "final_label"
+    },
+    "03-direct": {
+      "gold": "C",
+      "raw": null,
+      "constrained": "C",
+      "final": null,
+      "state": "direct"
+    },
+    "03-prefill": {
+      "gold": "C",
+      "raw": "C",
+      "constrained": "C",
+      "final": "C",
+      "state": "final_label"
+    },
+    "03-native": {
+      "gold": "C",
+      "raw": null,
+      "constrained": "D",
+      "final": null,
+      "state": "unclosed_thought"
+    },
+    "04-prefill": {
+      "gold": "B",
+      "raw": "C",
+      "constrained": "C",
+      "final": "C",
+      "state": "final_label"
+    },
+    "04-native": {
+      "gold": "B",
+      "raw": null,
+      "constrained": "D",
+      "final": null,
+      "state": "unclosed_thought"
+    },
+    "04-direct": {
+      "gold": "B",
+      "raw": null,
+      "constrained": "A",
+      "final": null,
+      "state": "direct"
+    },
+    "05-native": {
+      "gold": "D",
+      "raw": null,
+      "constrained": "D",
+      "final": null,
+      "state": "unclosed_thought"
+    },
+    "05-direct": {
+      "gold": "D",
+      "raw": null,
+      "constrained": "D",
+      "final": null,
+      "state": "direct"
+    },
+    "05-prefill": {
+      "gold": "D",
+      "raw": "D",
+      "constrained": "D",
+      "final": "D",
+      "state": "final_label"
+    },
+    "06-direct": {
+      "gold": "C",
+      "raw": null,
+      "constrained": "C",
+      "final": null,
+      "state": "direct"
+    },
+    "06-prefill": {
+      "gold": "C",
+      "raw": "C",
+      "constrained": "C",
+      "final": "C",
+      "state": "final_label"
+    },
+    "06-native": {
+      "gold": "C",
+      "raw": null,
+      "constrained": "D",
+      "final": null,
+      "state": "unclosed_thought"
+    },
+    "07-prefill": {
+      "gold": "B",
+      "raw": "A",
+      "constrained": "A",
+      "final": "A",
+      "state": "final_label"
+    },
+    "07-native": {
+      "gold": "B",
+      "raw": null,
+      "constrained": "D",
+      "final": null,
+      "state": "unclosed_thought"
+    },
+    "07-direct": {
+      "gold": "B",
+      "raw": null,
+      "constrained": "A",
+      "final": null,
+      "state": "direct"
+    }
+  },
+  "audit": {
+    "prompt_hash_checks": 24,
+    "parser_controls": 10,
+    "source_ids": 8
+  }
+}

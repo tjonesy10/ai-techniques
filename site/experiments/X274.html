@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X274: Inkling explicit final channel versus longer native thinking</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X274: Inkling explicit final channel versus longer native thinking</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Explicit final-channel prefill or longer native continuation improves accepted answers over direct constrained labels.</p>
+<p><strong>Baseline.</strong> Direct raw question/options and restricted first A-D</p>
+<p><strong>Acceptance.</strong> All 24 forwards complete, &gt;=2 net additional correct /8, &lt;=1 regression, nonincreasing case CPU per correct.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q19: How can AI systems deliver greater verified capability and continual improvement without changing the base model weights, across context, benign activation steering, inference search/decoding and agentic tool/skill evolution?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X274-heldout-001</code></p><p>Direct restricted 5/8 (raw 1/8); prefilled final 5/8 and all 8 valid, 1 gain and 1 regression, higher cost. Native 0/8 final; all eight exhausted 64 tokens in thinking. All adoption gates fail.</p><p class='muted'>Report: runs/X274-heldout-001/README.md</p><p class='muted'>Protocol: docs/inkling-final-channel.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>
