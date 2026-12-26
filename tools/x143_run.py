@@ -29,7 +29,7 @@ def prepare(source,prev,model,out):
         if len(ids)>=1028:texts.append((r['question_id'],ids[:1028]))
         if len(texts)==6:break
     assert len(texts)==6
-    digits={str(i):enc(' '+str(i)) for i in range(10)};assert all(len(x)==1 for x in digits.values()) and len({v[0] for v in digits.values()})==10
+    digits={str(i):enc(str(i)) for i in range(10)};assert all(len(x)==1 for x in digits.values()) and len({v[0] for v in digits.values()})==10
     digits={k:v[0] for k,v in digits.items()}
     cases={}
     for length in (128,512,1024):
@@ -41,7 +41,7 @@ def prepare(source,prev,model,out):
             before=enc('Read these records. Answer the question with only one digit.\n')
             fill=enc('\nOther key Z0 has digit 7. Other key Z1 has digit 3. Other key Z2 has digit 5.\n')
             target=enc(f'\nKey {key} has digit {digit}.\n')
-            question=enc(f'\nQuestion: What digit belongs to key {key}?\nAnswer:')
+            question=enc(f'\nQuestion: What digit belongs to key {key}?\nAnswer: ')
             n1=max(0,length//4-len(before));n2=length-len(before)-n1-len(target)-len(question);assert n2>=0
             rep=lambda n:(fill*(n//len(fill)+1))[:n]
             ids=before+rep(n1)+target+rep(n2)+question;assert len(ids)==length

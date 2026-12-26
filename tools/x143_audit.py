@@ -31,7 +31,7 @@ def audit_cases(a):
         if len(ids)>=1028:selected[i]=ids[:1028]
         if len(selected)==6:break
     assert len(selected)==6
-    digits={str(i):enc(' '+str(i))[0] for i in range(10)}
+    digits={str(i):enc(str(i))[0] for i in range(10)}
     assert bundle['digits']==digits
     for length in (128,512,1024):
         c=bundle['cases'][str(length)]
@@ -43,7 +43,7 @@ def audit_cases(a):
             assert r['id']==f'synthetic-{length}-{i}' and r['kind']=='recall' and r['key']==key and r['digit']==digit and r['target']==[digits[digit]]
             assert len(r['prompt'])==length
             decoded=tok.decode(r['prompt']);assert decoded.count(f'Key {key} has digit {digit}.')==1 and decoded.count(f'key {key}?')==1
-            assert decoded.count(key)==2 and decoded.endswith('Answer:')
+            assert decoded.count(key)==2 and decoded.endswith('Answer: ')
             pos=next(j for j in range(len(r['prompt'])) if key in tok.decode(r['prompt'][max(0,j-10):j+1]))
             assert abs(pos-length//4)<15
     return bundle

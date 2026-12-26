@@ -1,0 +1,3 @@
+# Tokenizer-only compatibility correction, before inference
+
+Initial source preparation exited at the one-token digit assertion. SmolLM2 tokenizer encodes a space and the digit separately: e.g. " 1" → [216,33]; bare "1" → [33]. No model forward or case receipt existed. Retain leading assistant space in the prompt ("Answer: ") and constrain a bare single-token digit. The task, registered budgets, scoring rule and labels are unchanged. The revised implementation and independent auditor are frozen before model inference. Count the failed preparation as setup overhead; no quality outcome is inferred.
