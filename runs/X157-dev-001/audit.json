@@ -1,0 +1,209 @@
+{
+  "results": {
+    "ask": {
+      "asks": 576,
+      "reads": 0,
+      "read_cost": 0,
+      "reply_completion": 576
+    },
+    "eager": {
+      "no_reply_completion": 351,
+      "reads": 1493,
+      "read_cost": 3056,
+      "reply_completion": 576,
+      "asks": 225
+    },
+    "greedy": {
+      "no_reply_completion": 359,
+      "reads": 1028,
+      "read_cost": 2463,
+      "reply_completion": 576,
+      "asks": 217
+    },
+    "dp": {
+      "no_reply_completion": 432,
+      "reads": 868,
+      "read_cost": 1934,
+      "reply_completion": 576,
+      "asks": 144
+    }
+  },
+  "families": {
+    "partial": {
+      "ask": {
+        "asks": 144,
+        "reads": 0,
+        "read_cost": 0,
+        "reply_completion": 144
+      },
+      "eager": {
+        "no_reply_completion": 124,
+        "reads": 340,
+        "read_cost": 552,
+        "reply_completion": 144,
+        "asks": 20
+      },
+      "greedy": {
+        "no_reply_completion": 144,
+        "reads": 291,
+        "read_cost": 528,
+        "reply_completion": 144
+      },
+      "dp": {
+        "no_reply_completion": 144,
+        "reads": 297,
+        "read_cost": 516,
+        "reply_completion": 144
+      }
+    },
+    "complementary": {
+      "ask": {
+        "asks": 144,
+        "reads": 0,
+        "read_cost": 0,
+        "reply_completion": 144
+      },
+      "eager": {
+        "no_reply_completion": 119,
+        "reads": 409,
+        "read_cost": 764,
+        "reply_completion": 144,
+        "asks": 25
+      },
+      "greedy": {
+        "no_reply_completion": 111,
+        "reads": 277,
+        "read_cost": 727,
+        "reply_completion": 144,
+        "asks": 33
+      },
+      "dp": {
+        "no_reply_completion": 144,
+        "reads": 283,
+        "read_cost": 698,
+        "reply_completion": 144
+      }
+    },
+    "decoy": {
+      "ask": {
+        "asks": 144,
+        "reads": 0,
+        "read_cost": 0,
+        "reply_completion": 144
+      },
+      "eager": {
+        "no_reply_completion": 108,
+        "reads": 336,
+        "read_cost": 744,
+        "reply_completion": 144,
+        "asks": 36
+      },
+      "greedy": {
+        "no_reply_completion": 104,
+        "reads": 316,
+        "read_cost": 788,
+        "reply_completion": 144,
+        "asks": 40
+      },
+      "dp": {
+        "no_reply_completion": 144,
+        "reads": 288,
+        "read_cost": 720,
+        "reply_completion": 144
+      }
+    },
+    "unrecoverable": {
+      "ask": {
+        "asks": 144,
+        "reads": 0,
+        "read_cost": 0,
+        "reply_completion": 144
+      },
+      "eager": {
+        "asks": 144,
+        "reads": 408,
+        "read_cost": 996,
+        "reply_completion": 144
+      },
+      "greedy": {
+        "asks": 144,
+        "reads": 144,
+        "read_cost": 420,
+        "reply_completion": 144
+      },
+      "dp": {
+        "asks": 144,
+        "reads": 0,
+        "read_cost": 0,
+        "reply_completion": 144
+      }
+    }
+  },
+  "sensitivity": {
+    "0/5": {
+      "ask": 2880,
+      "eager": 4181,
+      "greedy": 3548,
+      "dp": 2654
+    },
+    "0/20": {
+      "ask": 11520,
+      "eager": 7556,
+      "greedy": 6803,
+      "dp": 4814
+    },
+    "0/50": {
+      "ask": 28800,
+      "eager": 14306,
+      "greedy": 13313,
+      "dp": 9134
+    },
+    "0.25/5": {
+      "ask": 10080.0,
+      "eager": 6993.5,
+      "greedy": 6260.5,
+      "dp": 4454.0
+    },
+    "0.25/20": {
+      "ask": 18720.0,
+      "eager": 10368.5,
+      "greedy": 9515.5,
+      "dp": 6614.0
+    },
+    "0.25/50": {
+      "ask": 36000.0,
+      "eager": 17118.5,
+      "greedy": 16025.5,
+      "dp": 10934.0
+    },
+    "0.5/5": {
+      "ask": 17280.0,
+      "eager": 9806.0,
+      "greedy": 8973.0,
+      "dp": 6254.0
+    },
+    "0.5/20": {
+      "ask": 25920.0,
+      "eager": 13181.0,
+      "greedy": 12228.0,
+      "dp": 8414.0
+    },
+    "0.5/50": {
+      "ask": 43200.0,
+      "eager": 19931.0,
+      "greedy": 18738.0,
+      "dp": 12734.0
+    }
+  },
+  "gate": {
+    "correct_and_authorized": true,
+    "composite_cost": true,
+    "no_reply_completion": true,
+    "repeat": true
+  },
+  "passed": true,
+  "composite_reduction": 0.30492354579370495,
+  "corruptions_rejected": 6,
+  "world_reply_outcomes": 4608,
+  "planning_states": 6013
+}
