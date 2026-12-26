@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X201](../runs/X201-heldout-001/README.md): fresh HotpotQA distractor 7,405 questions/7,404 eligible; exact title bridge 4,076 vs title3,374 at 1024B (+9.48pp) with +0.086% bytes; 4/4 gates, 1.53M scores/88,860 outcomes audited, six corruptions/exact repeat. Frozen numeric3,719 beats rich3,529; no actual answer or fullwiki claim. Next causal quantized batching X202, and graph evidence transfer on distinct task.
+
 - [X200](../runs/X200-heldout-001/README.md): 888 train/281 fresh dev papers, 800 eligible; rich 16,512 B coefficients 472 vs heading423 complete (+6.125pp), multi 44 vs35, bytes +10.11% narrowly fails 10% threshold (3/4). Numeric433 at similar bytes. 100,744 training rows, 186,180 dev scores, 8,040 outcomes audited/six corruptions; exact repeat. Next frozen transfer and graph retrieval on fresh multi-document data.
 
 - [X198](../runs/X198-heldout-001/README.md): global sorting reduces padded tokens 40.30%, total wall 44.07%/31.77%, top3 194 vs 189/339, 24/38 strict; but 202/1873 stance or gate decisions change. Window64 181/339, 186 flips. Global 5/6, window64 4/6; no deployment transparency. 11,238 receipts/1,410 batches, six controls, each exact repeat. Next qualify scheduling as part of model policy; no independent authority.

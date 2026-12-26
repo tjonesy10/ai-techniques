@@ -1,0 +1,718 @@
+{
+  "audit_s": 28.785833257001286,
+  "census": {
+    "annotated_facts": 18005,
+    "duplicate_gold_facts": 0,
+    "eligible": 7404,
+    "questions": 7405,
+    "unmappable_facts": 1,
+    "unmappable_questions": 1
+  },
+  "corruptions_rejected": 6,
+  "counts": {
+    "candidates": 306438,
+    "graph_active": 4586,
+    "matched_edges": 7139,
+    "questions": 7405,
+    "title_tests": 198794
+  },
+  "gate_pass": true,
+  "gates": {
+    "audit": true,
+    "bridge": true,
+    "bytes": true,
+    "gain": true
+  },
+  "metrics": {
+    "diverse": {
+      "1024": {
+        "all_gold_docs": 5189,
+        "bytes": 7358510,
+        "complete": 3381,
+        "complete_rate": 0.456645056726094,
+        "doc_complete_rate": 0.7008373851971907,
+        "eligible": 7404,
+        "f1": 2790.1318833126775,
+        "mean_f1": 0.37684115117675276,
+        "oracle": 7381,
+        "paired_vs_title": {
+          "loss": 31,
+          "tie": 7335,
+          "win": 38
+        },
+        "questions": 7405,
+        "strata": {
+          "all": {
+            "all_gold_docs": 5189,
+            "complete": 3381,
+            "complete_rate": 0.456645056726094,
+            "eligible": 7404
+          },
+          "bridge": {
+            "all_gold_docs": 3958,
+            "complete": 2435,
+            "complete_rate": 0.41152611120500254,
+            "eligible": 5917
+          },
+          "comparison": {
+            "all_gold_docs": 1231,
+            "complete": 946,
+            "complete_rate": 0.6361802286482852,
+            "eligible": 1487
+          },
+          "graph_active": {
+            "all_gold_docs": 3246,
+            "complete": 2235,
+            "complete_rate": 0.487352812908853,
+            "eligible": 4586
+          },
+          "graph_inactive": {
+            "all_gold_docs": 1943,
+            "complete": 1146,
+            "complete_rate": 0.40667139815471964,
+            "eligible": 2818
+          },
+          "multi_doc": {
+            "all_gold_docs": 5189,
+            "complete": 3381,
+            "complete_rate": 0.456645056726094,
+            "eligible": 7404
+          }
+        },
+        "units": 50645
+      },
+      "2048": {
+        "all_gold_docs": 6468,
+        "bytes": 14863637,
+        "complete": 5059,
+        "complete_rate": 0.6832793084819017,
+        "doc_complete_rate": 0.873581847649919,
+        "eligible": 7404,
+        "f1": 1982.056742179995,
+        "mean_f1": 0.2677008025634785,
+        "oracle": 7404,
+        "paired_vs_title": {
+          "loss": 0,
+          "tie": 7404,
+          "win": 0
+        },
+        "questions": 7405,
+        "strata": {
+          "all": {
+            "all_gold_docs": 6468,
+            "complete": 5059,
+            "complete_rate": 0.6832793084819017,
+            "eligible": 7404
+          },
+          "bridge": {
+            "all_gold_docs": 5035,
+            "complete": 3758,
+            "complete_rate": 0.6351191482170019,
+            "eligible": 5917
+          },
+          "comparison": {
+            "all_gold_docs": 1433,
+            "complete": 1301,
+            "complete_rate": 0.874915938130464,
+            "eligible": 1487
+          },
+          "graph_active": {
+            "all_gold_docs": 4041,
+            "complete": 3269,
+            "complete_rate": 0.7128216310510248,
+            "eligible": 4586
+          },
+          "graph_inactive": {
+            "all_gold_docs": 2427,
+            "complete": 1790,
+            "complete_rate": 0.6352022711142654,
+            "eligible": 2818
+          },
+          "multi_doc": {
+            "all_gold_docs": 6468,
+            "complete": 5059,
+            "complete_rate": 0.6832793084819017,
+            "eligible": 7404
+          }
+        },
+        "units": 96606
+      }
+    },
+    "flat": {
+      "1024": {
+        "all_gold_docs": 4756,
+        "bytes": 7330894,
+        "complete": 2629,
+        "complete_rate": 0.3550783360345759,
+        "doc_complete_rate": 0.6423554835224203,
+        "eligible": 7404,
+        "f1": 2551.112152716478,
+        "mean_f1": 0.3445586375900159,
+        "oracle": 7381,
+        "paired_vs_title": {
+          "loss": 950,
+          "tie": 6249,
+          "win": 205
+        },
+        "questions": 7405,
+        "strata": {
+          "all": {
+            "all_gold_docs": 4756,
+            "complete": 2629,
+            "complete_rate": 0.3550783360345759,
+            "eligible": 7404
+          },
+          "bridge": {
+            "all_gold_docs": 3800,
+            "complete": 1974,
+            "complete_rate": 0.33361500760520535,
+            "eligible": 5917
+          },
+          "comparison": {
+            "all_gold_docs": 956,
+            "complete": 655,
+            "complete_rate": 0.44048419636852726,
+            "eligible": 1487
+          },
+          "graph_active": {
+            "all_gold_docs": 2929,
+            "complete": 1782,
+            "complete_rate": 0.3885739206279983,
+            "eligible": 4586
+          },
+          "graph_inactive": {
+            "all_gold_docs": 1827,
+            "complete": 847,
+            "complete_rate": 0.30056777856635913,
+            "eligible": 2818
+          },
+          "multi_doc": {
+            "all_gold_docs": 4756,
+            "complete": 2629,
+            "complete_rate": 0.3550783360345759,
+            "eligible": 7404
+          }
+        },
+        "units": 49344
+      },
+      "2048": {
+        "all_gold_docs": 6406,
+        "bytes": 14794234,
+        "complete": 4221,
+        "complete_rate": 0.570097244732577,
+        "doc_complete_rate": 0.8652079956780119,
+        "eligible": 7404,
+        "f1": 1880.6118776274618,
+        "mean_f1": 0.2539994432235902,
+        "oracle": 7404,
+        "paired_vs_title": {
+          "loss": 1033,
+          "tie": 6176,
+          "win": 195
+        },
+        "questions": 7405,
+        "strata": {
+          "all": {
+            "all_gold_docs": 6406,
+            "complete": 4221,
+            "complete_rate": 0.570097244732577,
+            "eligible": 7404
+          },
+          "bridge": {
+            "all_gold_docs": 5034,
+            "complete": 3192,
+            "complete_rate": 0.5394625654892682,
+            "eligible": 5917
+          },
+          "comparison": {
+            "all_gold_docs": 1372,
+            "complete": 1029,
+            "complete_rate": 0.6919973100201748,
+            "eligible": 1487
+          },
+          "graph_active": {
+            "all_gold_docs": 4002,
+            "complete": 2844,
+            "complete_rate": 0.6201482773658962,
+            "eligible": 4586
+          },
+          "graph_inactive": {
+            "all_gold_docs": 2404,
+            "complete": 1377,
+            "complete_rate": 0.4886444286728176,
+            "eligible": 2818
+          },
+          "multi_doc": {
+            "all_gold_docs": 6406,
+            "complete": 4221,
+            "complete_rate": 0.570097244732577,
+            "eligible": 7404
+          }
+        },
+        "units": 93472
+      }
+    },
+    "graph": {
+      "1024": {
+        "all_gold_docs": 5799,
+        "bytes": 7364006,
+        "complete": 4076,
+        "complete_rate": 0.5505132360886008,
+        "doc_complete_rate": 0.7832252836304701,
+        "eligible": 7404,
+        "f1": 2973.1319479539097,
+        "mean_f1": 0.401557529437319,
+        "oracle": 7381,
+        "paired_vs_title": {
+          "loss": 99,
+          "tie": 6504,
+          "win": 801
+        },
+        "questions": 7405,
+        "strata": {
+          "all": {
+            "all_gold_docs": 5799,
+            "complete": 4076,
+            "complete_rate": 0.5505132360886008,
+            "eligible": 7404
+          },
+          "bridge": {
+            "all_gold_docs": 4513,
+            "complete": 3058,
+            "complete_rate": 0.5168159540307589,
+            "eligible": 5917
+          },
+          "comparison": {
+            "all_gold_docs": 1286,
+            "complete": 1018,
+            "complete_rate": 0.6845998655010087,
+            "eligible": 1487
+          },
+          "graph_active": {
+            "all_gold_docs": 3870,
+            "complete": 2923,
+            "complete_rate": 0.6373746184038378,
+            "eligible": 4586
+          },
+          "graph_inactive": {
+            "all_gold_docs": 1929,
+            "complete": 1153,
+            "complete_rate": 0.4091554293825408,
+            "eligible": 2818
+          },
+          "multi_doc": {
+            "all_gold_docs": 5799,
+            "complete": 4076,
+            "complete_rate": 0.5505132360886008,
+            "eligible": 7404
+          }
+        },
+        "units": 50780
+      },
+      "2048": {
+        "all_gold_docs": 6787,
+        "bytes": 14867688,
+        "complete": 5607,
+        "complete_rate": 0.7572933549432739,
+        "doc_complete_rate": 0.9166666666666666,
+        "eligible": 7404,
+        "f1": 2055.6608463035313,
+        "mean_f1": 0.2776419295385645,
+        "oracle": 7404,
+        "paired_vs_title": {
+          "loss": 52,
+          "tie": 6752,
+          "win": 600
+        },
+        "questions": 7405,
+        "strata": {
+          "all": {
+            "all_gold_docs": 6787,
+            "complete": 5607,
+            "complete_rate": 0.7572933549432739,
+            "eligible": 7404
+          },
+          "bridge": {
+            "all_gold_docs": 5342,
+            "complete": 4270,
+            "complete_rate": 0.7216494845360825,
+            "eligible": 5917
+          },
+          "comparison": {
+            "all_gold_docs": 1445,
+            "complete": 1337,
+            "complete_rate": 0.8991257565568258,
+            "eligible": 1487
+          },
+          "graph_active": {
+            "all_gold_docs": 4360,
+            "complete": 3817,
+            "complete_rate": 0.832315743567379,
+            "eligible": 4586
+          },
+          "graph_inactive": {
+            "all_gold_docs": 2427,
+            "complete": 1790,
+            "complete_rate": 0.6352022711142654,
+            "eligible": 2818
+          },
+          "multi_doc": {
+            "all_gold_docs": 6787,
+            "complete": 5607,
+            "complete_rate": 0.7572933549432739,
+            "eligible": 7404
+          }
+        },
+        "units": 96935
+      }
+    },
+    "numeric": {
+      "1024": {
+        "all_gold_docs": 5024,
+        "bytes": 7418071,
+        "complete": 3719,
+        "complete_rate": 0.5022960561858455,
+        "doc_complete_rate": 0.6785521339816315,
+        "eligible": 7404,
+        "f1": 3024.727901510129,
+        "mean_f1": 0.40852618875069274,
+        "oracle": 7381,
+        "paired_vs_title": {
+          "loss": 437,
+          "tie": 6185,
+          "win": 782
+        },
+        "questions": 7405,
+        "strata": {
+          "all": {
+            "all_gold_docs": 5024,
+            "complete": 3719,
+            "complete_rate": 0.5022960561858455,
+            "eligible": 7404
+          },
+          "bridge": {
+            "all_gold_docs": 3727,
+            "complete": 2613,
+            "complete_rate": 0.4416089234409329,
+            "eligible": 5917
+          },
+          "comparison": {
+            "all_gold_docs": 1297,
+            "complete": 1106,
+            "complete_rate": 0.7437794216543376,
+            "eligible": 1487
+          },
+          "graph_active": {
+            "all_gold_docs": 3143,
+            "complete": 2420,
+            "complete_rate": 0.5276929786306149,
+            "eligible": 4586
+          },
+          "graph_inactive": {
+            "all_gold_docs": 1881,
+            "complete": 1299,
+            "complete_rate": 0.4609652235628105,
+            "eligible": 2818
+          },
+          "multi_doc": {
+            "all_gold_docs": 5024,
+            "complete": 3719,
+            "complete_rate": 0.5022960561858455,
+            "eligible": 7404
+          }
+        },
+        "units": 47496
+      },
+      "2048": {
+        "all_gold_docs": 6397,
+        "bytes": 14962935,
+        "complete": 5416,
+        "complete_rate": 0.731496488384657,
+        "doc_complete_rate": 0.8639924365207996,
+        "eligible": 7404,
+        "f1": 2150.6502618755244,
+        "mean_f1": 0.29047140219820694,
+        "oracle": 7404,
+        "paired_vs_title": {
+          "loss": 357,
+          "tie": 6333,
+          "win": 714
+        },
+        "questions": 7405,
+        "strata": {
+          "all": {
+            "all_gold_docs": 6397,
+            "complete": 5416,
+            "complete_rate": 0.731496488384657,
+            "eligible": 7404
+          },
+          "bridge": {
+            "all_gold_docs": 4941,
+            "complete": 4052,
+            "complete_rate": 0.684806489775224,
+            "eligible": 5917
+          },
+          "comparison": {
+            "all_gold_docs": 1456,
+            "complete": 1364,
+            "complete_rate": 0.9172831203765972,
+            "eligible": 1487
+          },
+          "graph_active": {
+            "all_gold_docs": 3996,
+            "complete": 3449,
+            "complete_rate": 0.75207152202355,
+            "eligible": 4586
+          },
+          "graph_inactive": {
+            "all_gold_docs": 2401,
+            "complete": 1967,
+            "complete_rate": 0.6980127750177431,
+            "eligible": 2818
+          },
+          "multi_doc": {
+            "all_gold_docs": 6397,
+            "complete": 5416,
+            "complete_rate": 0.731496488384657,
+            "eligible": 7404
+          }
+        },
+        "units": 90623
+      }
+    },
+    "rich": {
+      "1024": {
+        "all_gold_docs": 4867,
+        "bytes": 7417466,
+        "complete": 3529,
+        "complete_rate": 0.47663425175580765,
+        "doc_complete_rate": 0.6573473797947056,
+        "eligible": 7404,
+        "f1": 2958.697779997657,
+        "mean_f1": 0.39960801998887857,
+        "oracle": 7381,
+        "paired_vs_title": {
+          "loss": 575,
+          "tie": 6099,
+          "win": 730
+        },
+        "questions": 7405,
+        "strata": {
+          "all": {
+            "all_gold_docs": 4867,
+            "complete": 3529,
+            "complete_rate": 0.47663425175580765,
+            "eligible": 7404
+          },
+          "bridge": {
+            "all_gold_docs": 3633,
+            "complete": 2492,
+            "complete_rate": 0.42115937130302517,
+            "eligible": 5917
+          },
+          "comparison": {
+            "all_gold_docs": 1234,
+            "complete": 1037,
+            "complete_rate": 0.6973772696704774,
+            "eligible": 1487
+          },
+          "graph_active": {
+            "all_gold_docs": 3036,
+            "complete": 2307,
+            "complete_rate": 0.503052769297863,
+            "eligible": 4586
+          },
+          "graph_inactive": {
+            "all_gold_docs": 1831,
+            "complete": 1222,
+            "complete_rate": 0.43364088005677787,
+            "eligible": 2818
+          },
+          "multi_doc": {
+            "all_gold_docs": 4867,
+            "complete": 3529,
+            "complete_rate": 0.47663425175580765,
+            "eligible": 7404
+          }
+        },
+        "units": 47579
+      },
+      "2048": {
+        "all_gold_docs": 6188,
+        "bytes": 14964135,
+        "complete": 5211,
+        "complete_rate": 0.703808752025932,
+        "doc_complete_rate": 0.8357644516477579,
+        "eligible": 7404,
+        "f1": 2100.2420421368074,
+        "mean_f1": 0.2836631607424105,
+        "oracle": 7404,
+        "paired_vs_title": {
+          "loss": 512,
+          "tie": 6228,
+          "win": 664
+        },
+        "questions": 7405,
+        "strata": {
+          "all": {
+            "all_gold_docs": 6188,
+            "complete": 5211,
+            "complete_rate": 0.703808752025932,
+            "eligible": 7404
+          },
+          "bridge": {
+            "all_gold_docs": 4756,
+            "complete": 3884,
+            "complete_rate": 0.6564137231705256,
+            "eligible": 5917
+          },
+          "comparison": {
+            "all_gold_docs": 1432,
+            "complete": 1327,
+            "complete_rate": 0.8924008069939475,
+            "eligible": 1487
+          },
+          "graph_active": {
+            "all_gold_docs": 3873,
+            "complete": 3336,
+            "complete_rate": 0.7274313126907981,
+            "eligible": 4586
+          },
+          "graph_inactive": {
+            "all_gold_docs": 2315,
+            "complete": 1875,
+            "complete_rate": 0.6653655074520937,
+            "eligible": 2818
+          },
+          "multi_doc": {
+            "all_gold_docs": 6188,
+            "complete": 5211,
+            "complete_rate": 0.703808752025932,
+            "eligible": 7404
+          }
+        },
+        "units": 91242
+      }
+    },
+    "title": {
+      "1024": {
+        "all_gold_docs": 5139,
+        "bytes": 7357682,
+        "complete": 3374,
+        "complete_rate": 0.45569962182603996,
+        "doc_complete_rate": 0.6940842787682334,
+        "eligible": 7404,
+        "f1": 2793.224784855575,
+        "mean_f1": 0.3772588850426222,
+        "oracle": 7381,
+        "paired_vs_title": {
+          "loss": 0,
+          "tie": 7404,
+          "win": 0
+        },
+        "questions": 7405,
+        "strata": {
+          "all": {
+            "all_gold_docs": 5139,
+            "complete": 3374,
+            "complete_rate": 0.45569962182603996,
+            "eligible": 7404
+          },
+          "bridge": {
+            "all_gold_docs": 3916,
+            "complete": 2429,
+            "complete_rate": 0.4105120838262633,
+            "eligible": 5917
+          },
+          "comparison": {
+            "all_gold_docs": 1223,
+            "complete": 945,
+            "complete_rate": 0.6355077336919973,
+            "eligible": 1487
+          },
+          "graph_active": {
+            "all_gold_docs": 3210,
+            "complete": 2221,
+            "complete_rate": 0.48430004361099,
+            "eligible": 4586
+          },
+          "graph_inactive": {
+            "all_gold_docs": 1929,
+            "complete": 1153,
+            "complete_rate": 0.4091554293825408,
+            "eligible": 2818
+          },
+          "multi_doc": {
+            "all_gold_docs": 5139,
+            "complete": 3374,
+            "complete_rate": 0.45569962182603996,
+            "eligible": 7404
+          }
+        },
+        "units": 50702
+      },
+      "2048": {
+        "all_gold_docs": 6468,
+        "bytes": 14863643,
+        "complete": 5059,
+        "complete_rate": 0.6832793084819017,
+        "doc_complete_rate": 0.873581847649919,
+        "eligible": 7404,
+        "f1": 1982.0640951211715,
+        "mean_f1": 0.26770179566736513,
+        "oracle": 7404,
+        "paired_vs_title": {
+          "loss": 0,
+          "tie": 7404,
+          "win": 0
+        },
+        "questions": 7405,
+        "strata": {
+          "all": {
+            "all_gold_docs": 6468,
+            "complete": 5059,
+            "complete_rate": 0.6832793084819017,
+            "eligible": 7404
+          },
+          "bridge": {
+            "all_gold_docs": 5035,
+            "complete": 3758,
+            "complete_rate": 0.6351191482170019,
+            "eligible": 5917
+          },
+          "comparison": {
+            "all_gold_docs": 1433,
+            "complete": 1301,
+            "complete_rate": 0.874915938130464,
+            "eligible": 1487
+          },
+          "graph_active": {
+            "all_gold_docs": 4041,
+            "complete": 3269,
+            "complete_rate": 0.7128216310510248,
+            "eligible": 4586
+          },
+          "graph_inactive": {
+            "all_gold_docs": 2427,
+            "complete": 1790,
+            "complete_rate": 0.6352022711142654,
+            "eligible": 2818
+          },
+          "multi_doc": {
+            "all_gold_docs": 6468,
+            "complete": 5059,
+            "complete_rate": 0.6832793084819017,
+            "eligible": 7404
+          }
+        },
+        "units": 96605
+      }
+    }
+  },
+  "model_sha256": "b6b19787b4740b65c20bd4b707f00e7c9603392f10ac405d9076cff859b5f900",
+  "peak_rss_kib": 113600,
+  "receipt_sha256": "bc53c00a02048f5026104ee4394544db0964c9c23e8cb4810a9143c49e59b536",
+  "repeat_exact": true,
+  "verified_policy_budgets": 88860,
+  "verified_scores": 1532190
+}
