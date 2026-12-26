@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X254](../runs/X254-dev-001/README.md): all183 strict numeric proposals considered (53 supported/3 wrong/127 unknown). Rich calibration12/13→9/12 (75%, retains16.98%) fails90%/25%; question-only holds all. 2/3 gates,1,281 decisions/856 scores/six controls/repeat. Move to structurally declared task applicability or fresh dataset, not more tuning here.
+
 - [X253](../runs/X253-heldout-001/README.md): numeric value+year on reused PACIFIC domain, 85/1,982 eligible. Pending65 correct vs current61/history50, 11 temporal cases9 vs5. Strict53/3/29 but127 unscored outputs; applicability not established. 5/5 gates,7,928 decisions/six controls/repeat. Next gate one-cell executor applicability.
 
 - [X252](../runs/X252-heldout-001/README.md): reused PACIFIC validation, new explicit year-set target. 130 temporal prompts/120 known; latest prior13/120, full history61, reply117, immediate question+reply120, source guard116 (zero wrong known; five unknown targets routed). 5/5 gates,910 decisions/six controls/exact repeat. Lexical scope only, next actual numeric source selection.

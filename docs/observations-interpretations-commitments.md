@@ -46,6 +46,8 @@ Key design principle: an interpretation never overwrites its observation, and a 
 
 - [X253](../runs/X253-heldout-001/README.md): direct numeric cell retrieval benefited from the pending-question binding (65/85 eligible vs61 current-only); strict source guard retained53 correct and3 wrong known, but another127 outputs had unknown applicability. Applicability of the executor is a separate contract, not established by source membership.
 
+- [X254](../runs/X254-dev-001/README.md): calibration for whole executor applicability declined from12/13 supported to9/12, retaining9/53 correct strict proposals. Unknown routes fell127→2, but the adoption gate failed. Explicit task-type and operation contract remains necessary; the source-aware classifier is a proposal, not a verifier.
+
 ## Minimal implementation contract
 
 Start with portable records, no compulsory graph database, model family, or agent framework.
