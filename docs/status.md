@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X265](../runs/X265-heldout-001/README.md): 48 fresh VA contexts, 268/384 both, no new certificates, 4 source-label false meta, 6.8% added CPU, 6/9 gates. Independent physical receipts, 34 witnesses and repeat agree. Eight of 14 caps reveal ingredient-named oven-goal parser mismatch; one retained source context has a four-step free witness. Next normalize exact recipe goal references and retest; preserve all historical scores.
+
 - [X264](../runs/X264-heldout-001/README.md): unchanged A* vs BFS on next12 VA hash contexts, 64/96 vs16/96, all 16 BFS correct retained, 8/12 vs2/12 pairs; 100% conditional, no false meta, 48.8% fewer expansions and34.8% lower CPU. Four A* caps, 9/11 gates; coverage/overall fail. Both alternate physical audits and exact repeats pass. Next bounded certificates or larger budget, not tuning on these as held-out.
 
 - [X263](../runs/X263-dev-001/README.md): recipe-guided A* development repeat, same12 contexts×8 and same3,000 expansion cap. 96/96 vs32/96 BFS, 12/12 full pairs, no false meta; all four known optima matched. 4,560 vs27,018 expansions, CPU1.563 vs5.195s; two physical kernels agree, 12 witnesses replayed, five controls/exact repeat. All gates pass; fresh disjoint VA contexts next, no heuristic tuning.
