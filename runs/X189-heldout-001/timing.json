@@ -1,0 +1,33 @@
+{
+  "train_classes": {
+    "OTHER": 6999,
+    "-": 141,
+    "/": 277
+  },
+  "train_pairs": 161184,
+  "train_augmented": 150,
+  "feature_dims": 142,
+  "fit_s": 17.76118161299746,
+  "score_s": 23.22215200100254,
+  "score_components_s": {
+    "intent_load": 1.3321531710971612,
+    "features": 16.927147822971165,
+    "baselines": 1.5925469950198021,
+    "learned_ranking": 3.3422286309833
+  },
+  "total_s": 45.286203988001944,
+  "peak_rss_kib": 663148,
+  "model_bytes": {
+    "intent": 775533,
+    "orient": 2916,
+    "lr": 5604,
+    "boost": 208778
+  },
+  "model_sha256": {
+    "intent": "46d10a5c0a28b065eda14eb41fffb6bf2411bcc0b0e181b2e8945b4c8974d531",
+    "orient": "ea5edec252494f5f63d8aa03257e472eca68accfc34674da243de3e6e7ce90c6",
+    "lr": "3057c892f2f2466c66da437a668836b9f9313d4051f1ed0116f707e1d4495003",
+    "boost": "bd5ea373130e0ce55ba996f628365639fea420ea5084db468ba107fcb7e9d31c"
+  },
+  "receipt_sha256": "dd48e50e322b6ffc763f678e3abbbd2c3483b949e4713f4ef5a1be034e1bd3c9"
+}
