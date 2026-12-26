@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 60 |
 | `experiments` | 208 |
 | `discoveries` | 27 |
-| `runs` | 201 |
+| `runs` | 202 |
 | `preregistrations` | 208 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 208 (8 planned, 60 development completed, 39 held-out completed). Runs: 201 (196 completed, 5 aborted).
+Experiments: 208 (7 planned, 60 development completed, 39 held-out completed). Runs: 202 (197 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -267,4 +267,4 @@ A negative result is retained; it is not a missing experiment.
 | X205 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | FP32 lexical full 1873-pair workload; X198 historical QUINT8 lexical/global | Full-census FP32 batch scheduling qualification | 5/5 gates. Global 40.30% fewer padded tokens, 27.03/47.16% faster, 1873/1873 vectors exact. FP32 vs QUINT8 quality mixed. | not recorded | [run](../runs/X205-heldout-001/README.md) · [protocol](fp32-full-schedule-protocol.md) |
 | X206 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Publisher FP32 and QUINT8 X204 exact diagnostic geometries, disjoint train-only calibration | Static QDQ calibrated fixed-geometry invariance | Aborted before target inference. Independently rederived 96 calibration input receipts and 12 batches; no success gates evaluated. | not recorded | [run](../runs/X206-heldout-001/README.md) · [protocol](static-qdq-invariance-protocol.md) |
 | X207 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X198 actual QUINT8 global and independently verified X205 actual FP32 global, same 1873 pairs | Risk-ranked higher-precision fallback on frozen full workload | 4/5 gates: primary 25% 152/189 discrepancy recovery 80.42% vs random 25%, strict 26/42; stance187/339 vs194/339 −2.0649pp fails 2pp gate. 50% descriptive exact decision agreement. | not recorded | [run](../runs/X207-heldout-001/README.md) · [protocol](precision-cascade-protocol.md) |
-| X208 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X206 aborted build, X204 matched publisher FP32 and QUINT8 diagnostic | Static QDQ calibration retry with accumulation limit disabled | planned | — | planned; no run |
+| X208 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X206 aborted build, X204 matched publisher FP32 and QUINT8 diagnostic | Static QDQ calibration retry with accumulation limit disabled | 3/4 gates. Bit-exact padding/peer/order/repeat, model 25.22% FP32 bytes, 16/24 decisions agree with FP32; fails >=22/24 gate. No observed historical speed gain. | not recorded | [run](../runs/X208-heldout-001/README.md) · [protocol](static-qdq-calibrator-retry-protocol.md) |
