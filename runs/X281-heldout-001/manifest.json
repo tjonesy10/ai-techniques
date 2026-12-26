@@ -1,0 +1,1537 @@
+{
+  "model_sha": "1ca10b8e8d24aa3abf13140a58f5255b697ca0a7d11fc25af4a9d397e4d77f62",
+  "selection": [
+    3753,
+    152,
+    2483,
+    159,
+    3403,
+    1296,
+    3047,
+    3454,
+    3887,
+    7066,
+    4248,
+    8984,
+    15725,
+    1672,
+    15509,
+    11290
+  ],
+  "counts": {
+    "total": 15878,
+    "outside_scope": 5351,
+    "prior_tables": 710,
+    "eligible": 9817
+  },
+  "too_long": 0,
+  "prior_unique_tables": 211,
+  "setup_cpu_s": 6.916671225999999,
+  "ranking_cpu_s": 0.014113749999999925,
+  "rows": [
+    {
+      "key": "3753-original",
+      "idx": 3753,
+      "table_hash": "4f45702cec5f62e308ef3cc477d069822b8c76cd830e8daf1023fb9cb92e06e3",
+      "gold": [
+        2,
+        1,
+        0
+      ],
+      "learned": [
+        2,
+        1,
+        0
+      ],
+      "lexical": [
+        2,
+        1,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          4,
+          1,
+          0
+        ],
+        null,
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "prompt_sha256": "b8867563b58be193639664dfb56218881e69ed70696e255b4fe92c667888cda2",
+      "candidate_result_hashes": [
+        "979b964af182be8ab837b4c356ed7632bfd0b0eb5c656f6ff02159fd9527d4b9",
+        null,
+        "114e249b57ab90eefbda1afacfbe24abeaec79c284072dd34cf3076a4996c67a",
+        "ea1e8570bcceab15e6f88da94c86affd9535778ddced6bc872f58422bb2f1d98"
+      ],
+      "gold_result_hash": "ea1e8570bcceab15e6f88da94c86affd9535778ddced6bc872f58422bb2f1d98"
+    },
+    {
+      "key": "3753-reverse",
+      "idx": 3753,
+      "table_hash": "4f45702cec5f62e308ef3cc477d069822b8c76cd830e8daf1023fb9cb92e06e3",
+      "gold": [
+        2,
+        1,
+        0
+      ],
+      "learned": [
+        2,
+        1,
+        0
+      ],
+      "lexical": [
+        2,
+        1,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        null,
+        [
+          4,
+          1,
+          0
+        ]
+      ],
+      "prompt_sha256": "220d924f6b8e9e2a031f79f7e0a99d6e29f4787d0ff04182b623148e4be42c7b",
+      "candidate_result_hashes": [
+        "ea1e8570bcceab15e6f88da94c86affd9535778ddced6bc872f58422bb2f1d98",
+        "114e249b57ab90eefbda1afacfbe24abeaec79c284072dd34cf3076a4996c67a",
+        null,
+        "979b964af182be8ab837b4c356ed7632bfd0b0eb5c656f6ff02159fd9527d4b9"
+      ],
+      "gold_result_hash": "ea1e8570bcceab15e6f88da94c86affd9535778ddced6bc872f58422bb2f1d98"
+    },
+    {
+      "key": "152-original",
+      "idx": 152,
+      "table_hash": "ad4b922eeaa9d16e31646546523d4089a037515ee5334ee09aaf47194d0b5fda",
+      "gold": [
+        0,
+        2,
+        0
+      ],
+      "learned": [
+        0,
+        2,
+        0
+      ],
+      "lexical": [
+        0,
+        2,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          6,
+          2,
+          0
+        ],
+        null,
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "prompt_sha256": "1b502de96382c5a0ce8c4557b5919c268e43bc4d168ce00521e1caa82dd70947",
+      "candidate_result_hashes": [
+        "3211252d679633ff35e08c90ab6ed1569009bb213bd525e0c336b2ea46777706",
+        null,
+        "b8274cdc41467395599227a51b1d93a498b2f24a308c431b9d5b1c922d02fe34",
+        "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30"
+      ],
+      "gold_result_hash": "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30"
+    },
+    {
+      "key": "152-reverse",
+      "idx": 152,
+      "table_hash": "ad4b922eeaa9d16e31646546523d4089a037515ee5334ee09aaf47194d0b5fda",
+      "gold": [
+        0,
+        2,
+        0
+      ],
+      "learned": [
+        0,
+        2,
+        0
+      ],
+      "lexical": [
+        0,
+        2,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        null,
+        [
+          6,
+          2,
+          0
+        ]
+      ],
+      "prompt_sha256": "e060e5288ab973e2cfd4b4c314aa3135de558fe9a86a2dede01f5be57cbde324",
+      "candidate_result_hashes": [
+        "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30",
+        "b8274cdc41467395599227a51b1d93a498b2f24a308c431b9d5b1c922d02fe34",
+        null,
+        "3211252d679633ff35e08c90ab6ed1569009bb213bd525e0c336b2ea46777706"
+      ],
+      "gold_result_hash": "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30"
+    },
+    {
+      "key": "2483-original",
+      "idx": 2483,
+      "table_hash": "2627fa9f4a99bd1c4de49122e548055d357afeb7f1b8936d4e58f8fd33943f0a",
+      "gold": [
+        2,
+        1,
+        0
+      ],
+      "learned": [
+        2,
+        3,
+        0
+      ],
+      "lexical": [
+        2,
+        3,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        null,
+        [
+          3,
+          3,
+          0
+        ]
+      ],
+      "prompt_sha256": "29c37eb99d6b36f3640d74317689469412cacfb7cae6c70b676e89717ae6faf1",
+      "candidate_result_hashes": [
+        "ac7702db9d8037e341b45a06904a01d5be7d9b347186ff15eb998365d630e58a",
+        "19bca06590dd662d4d7d4d8fe3b33a0ebbc974ad57724d9b26a7cc467fecce53",
+        null,
+        "19bca06590dd662d4d7d4d8fe3b33a0ebbc974ad57724d9b26a7cc467fecce53"
+      ],
+      "gold_result_hash": "ac7702db9d8037e341b45a06904a01d5be7d9b347186ff15eb998365d630e58a"
+    },
+    {
+      "key": "2483-reverse",
+      "idx": 2483,
+      "table_hash": "2627fa9f4a99bd1c4de49122e548055d357afeb7f1b8936d4e58f8fd33943f0a",
+      "gold": [
+        2,
+        1,
+        0
+      ],
+      "learned": [
+        2,
+        3,
+        0
+      ],
+      "lexical": [
+        2,
+        3,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          3,
+          3,
+          0
+        ],
+        null,
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "prompt_sha256": "089ee979cc6b4391d2b1c911861a8fb0fcc8ef2f806bc6a02aed6c3f61eca6d4",
+      "candidate_result_hashes": [
+        "19bca06590dd662d4d7d4d8fe3b33a0ebbc974ad57724d9b26a7cc467fecce53",
+        null,
+        "19bca06590dd662d4d7d4d8fe3b33a0ebbc974ad57724d9b26a7cc467fecce53",
+        "ac7702db9d8037e341b45a06904a01d5be7d9b347186ff15eb998365d630e58a"
+      ],
+      "gold_result_hash": "ac7702db9d8037e341b45a06904a01d5be7d9b347186ff15eb998365d630e58a"
+    },
+    {
+      "key": "159-original",
+      "idx": 159,
+      "table_hash": "e18c9cec7fc90d9cef8d8fce823fa2c7957fafe49728de335d5ba737075215c3",
+      "gold": [
+        4,
+        1,
+        0
+      ],
+      "learned": [
+        4,
+        1,
+        0
+      ],
+      "lexical": [
+        4,
+        3,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          4,
+          1,
+          0
+        ],
+        null,
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          0
+        ]
+      ],
+      "prompt_sha256": "edf072f22593ebb56fc9201c94f901a635d8c996a258a52f7842770ea5474c21",
+      "candidate_result_hashes": [
+        "f734caf6b7ae8f535774f5ce7cb8d57e7ea54c296b597a54db791378b90a6954",
+        null,
+        "fd79f9e84a8587c984c81f4c439ca8ffe908e8e8880a66a1408f8a2c3e389fa5",
+        "43ccc5d7010c17b7521897e52194dc373f0eb57ac5a827c96a26caaa47f2b92a"
+      ],
+      "gold_result_hash": "f734caf6b7ae8f535774f5ce7cb8d57e7ea54c296b597a54db791378b90a6954"
+    },
+    {
+      "key": "159-reverse",
+      "idx": 159,
+      "table_hash": "e18c9cec7fc90d9cef8d8fce823fa2c7957fafe49728de335d5ba737075215c3",
+      "gold": [
+        4,
+        1,
+        0
+      ],
+      "learned": [
+        4,
+        1,
+        0
+      ],
+      "lexical": [
+        4,
+        3,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          5,
+          1,
+          0
+        ],
+        null,
+        [
+          4,
+          1,
+          0
+        ]
+      ],
+      "prompt_sha256": "750956ebfe91e1372a562132ff1ceff8c56974981b4bd61b1bca76d48d3efde8",
+      "candidate_result_hashes": [
+        "43ccc5d7010c17b7521897e52194dc373f0eb57ac5a827c96a26caaa47f2b92a",
+        "fd79f9e84a8587c984c81f4c439ca8ffe908e8e8880a66a1408f8a2c3e389fa5",
+        null,
+        "f734caf6b7ae8f535774f5ce7cb8d57e7ea54c296b597a54db791378b90a6954"
+      ],
+      "gold_result_hash": "f734caf6b7ae8f535774f5ce7cb8d57e7ea54c296b597a54db791378b90a6954"
+    },
+    {
+      "key": "3403-original",
+      "idx": 3403,
+      "table_hash": "8f940cd11102378cdcb47ca1071f808e378179043e5befa67e5c0f35e8aad35c",
+      "gold": [
+        3,
+        2,
+        0
+      ],
+      "learned": [
+        0,
+        2,
+        0
+      ],
+      "lexical": [
+        0,
+        3,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        null,
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "prompt_sha256": "8c6019e7bfe06196ab9babf2516ca86158821ac93ac91b02751dd8a2dd9dddaa",
+      "candidate_result_hashes": [
+        null,
+        "a41d93cf0e58a2496a20fefac2e9b99cdbc1b032d518bf155334a76fa4fafb96",
+        "28d8dcc017b52c600a5c04abdfd74d40983e84ba9da07a4ddea9196a1787ab4e",
+        "37aed087d1cfac1ac1185c1622819ee5100567b178df43d6c00e8a7db4bc244b"
+      ],
+      "gold_result_hash": "37aed087d1cfac1ac1185c1622819ee5100567b178df43d6c00e8a7db4bc244b"
+    },
+    {
+      "key": "3403-reverse",
+      "idx": 3403,
+      "table_hash": "8f940cd11102378cdcb47ca1071f808e378179043e5befa67e5c0f35e8aad35c",
+      "gold": [
+        3,
+        2,
+        0
+      ],
+      "learned": [
+        0,
+        2,
+        0
+      ],
+      "lexical": [
+        0,
+        3,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        null
+      ],
+      "prompt_sha256": "38d435ca45918cbc83ec95675edaec93dfba59b9c08a165ca68a401daf4d07b1",
+      "candidate_result_hashes": [
+        "37aed087d1cfac1ac1185c1622819ee5100567b178df43d6c00e8a7db4bc244b",
+        "28d8dcc017b52c600a5c04abdfd74d40983e84ba9da07a4ddea9196a1787ab4e",
+        "a41d93cf0e58a2496a20fefac2e9b99cdbc1b032d518bf155334a76fa4fafb96",
+        null
+      ],
+      "gold_result_hash": "37aed087d1cfac1ac1185c1622819ee5100567b178df43d6c00e8a7db4bc244b"
+    },
+    {
+      "key": "1296-original",
+      "idx": 1296,
+      "table_hash": "3ca1a40e53f3ea0871cb1cc5f370ea3f832a23398c76a146588b278ab028db72",
+      "gold": [
+        4,
+        2,
+        0
+      ],
+      "learned": [
+        0,
+        0,
+        0
+      ],
+      "lexical": [
+        0,
+        0,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        null
+      ],
+      "prompt_sha256": "2edb7a83d883a9eca8deda324237fc2be93d4947d0111748bd3d53f48661f062",
+      "candidate_result_hashes": [
+        "0751a44b5305cf4d3cb4aa457cc67c6fb70d55e9614e84f6c709b2eb32a3cef2",
+        "a6fa7982e90f91003cc1490c12f4221559ae4238875fe5ee19a49fda9a62f3b7",
+        "089ec6786087ee942493390608140da5f421e5fe47543765f2fb709acbb1e83e",
+        null
+      ],
+      "gold_result_hash": "4e616165a67dad597e8d782260ba35447945a7edf3c71245d211ce21361da4cb"
+    },
+    {
+      "key": "1296-reverse",
+      "idx": 1296,
+      "table_hash": "3ca1a40e53f3ea0871cb1cc5f370ea3f832a23398c76a146588b278ab028db72",
+      "gold": [
+        4,
+        2,
+        0
+      ],
+      "learned": [
+        0,
+        0,
+        0
+      ],
+      "lexical": [
+        0,
+        0,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        null,
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "prompt_sha256": "96a8be63ed2d1d10382c1aa2646419e4d2ada14f3fa754e75e6a028a4378871d",
+      "candidate_result_hashes": [
+        null,
+        "089ec6786087ee942493390608140da5f421e5fe47543765f2fb709acbb1e83e",
+        "a6fa7982e90f91003cc1490c12f4221559ae4238875fe5ee19a49fda9a62f3b7",
+        "0751a44b5305cf4d3cb4aa457cc67c6fb70d55e9614e84f6c709b2eb32a3cef2"
+      ],
+      "gold_result_hash": "4e616165a67dad597e8d782260ba35447945a7edf3c71245d211ce21361da4cb"
+    },
+    {
+      "key": "3047-original",
+      "idx": 3047,
+      "table_hash": "99cf6a1d210bef5ba1867ef9512bcf8b58f942a63e95575e38706c00665aee3a",
+      "gold": [
+        4,
+        1,
+        0
+      ],
+      "learned": [
+        4,
+        1,
+        0
+      ],
+      "lexical": [
+        4,
+        1,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        null
+      ],
+      "prompt_sha256": "e8248822042363afc311e66557575b915c5abae117d22ea4d1c687ec9b55ded7",
+      "candidate_result_hashes": [
+        "1f811de74efe39e1398fc526cc8919acc6840a47f0d31e0913702199b582d4c6",
+        "aee47e99a78719310d06c66cd1a9ed9fc389420c6a1de6c0513c428fe6bca6c5",
+        "5b4c12d699e282d748165fd54163c0f10c741499184c10ebc23c40967c2f96cb",
+        null
+      ],
+      "gold_result_hash": "1f811de74efe39e1398fc526cc8919acc6840a47f0d31e0913702199b582d4c6"
+    },
+    {
+      "key": "3047-reverse",
+      "idx": 3047,
+      "table_hash": "99cf6a1d210bef5ba1867ef9512bcf8b58f942a63e95575e38706c00665aee3a",
+      "gold": [
+        4,
+        1,
+        0
+      ],
+      "learned": [
+        4,
+        1,
+        0
+      ],
+      "lexical": [
+        4,
+        1,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        null,
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          1,
+          0
+        ]
+      ],
+      "prompt_sha256": "949c1af72c27b8bf146f227905135d671d9d95ffd665030ecc4d948c0fdb2739",
+      "candidate_result_hashes": [
+        null,
+        "5b4c12d699e282d748165fd54163c0f10c741499184c10ebc23c40967c2f96cb",
+        "aee47e99a78719310d06c66cd1a9ed9fc389420c6a1de6c0513c428fe6bca6c5",
+        "1f811de74efe39e1398fc526cc8919acc6840a47f0d31e0913702199b582d4c6"
+      ],
+      "gold_result_hash": "1f811de74efe39e1398fc526cc8919acc6840a47f0d31e0913702199b582d4c6"
+    },
+    {
+      "key": "3454-original",
+      "idx": 3454,
+      "table_hash": "2bb486bfa92420a6986d84507e4e5ecaf4245425cb13cd4adfa85e0d73ca7d69",
+      "gold": [
+        5,
+        2,
+        0
+      ],
+      "learned": [
+        5,
+        2,
+        0
+      ],
+      "lexical": [
+        5,
+        2,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          5,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        null,
+        [
+          5,
+          1,
+          0
+        ]
+      ],
+      "prompt_sha256": "724e1cff0931bffa97408563cf3e38f0eb883b7c23a234ff42e4b9dbc5ef7c65",
+      "candidate_result_hashes": [
+        "7d6e643436a9adad840326dc9e405bc8edc5c9addda61656eff8c7ed6e67ef0c",
+        "f990efdf829c25f6816431c506ff796b2f154a3359be5db304f43c98f2d2dfc5",
+        null,
+        "f3bd01ff8125a7f3d1e56fbdcd094f44343c28ab054f7fcb79e1038eefaecf52"
+      ],
+      "gold_result_hash": "7d6e643436a9adad840326dc9e405bc8edc5c9addda61656eff8c7ed6e67ef0c"
+    },
+    {
+      "key": "3454-reverse",
+      "idx": 3454,
+      "table_hash": "2bb486bfa92420a6986d84507e4e5ecaf4245425cb13cd4adfa85e0d73ca7d69",
+      "gold": [
+        5,
+        2,
+        0
+      ],
+      "learned": [
+        5,
+        2,
+        0
+      ],
+      "lexical": [
+        5,
+        2,
+        0
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          5,
+          1,
+          0
+        ],
+        null,
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          5,
+          2,
+          0
+        ]
+      ],
+      "prompt_sha256": "35a026cefbb6fedd44930af0c1754dcc760e1ab52d3be72edad665138b8934db",
+      "candidate_result_hashes": [
+        "f3bd01ff8125a7f3d1e56fbdcd094f44343c28ab054f7fcb79e1038eefaecf52",
+        null,
+        "f990efdf829c25f6816431c506ff796b2f154a3359be5db304f43c98f2d2dfc5",
+        "7d6e643436a9adad840326dc9e405bc8edc5c9addda61656eff8c7ed6e67ef0c"
+      ],
+      "gold_result_hash": "7d6e643436a9adad840326dc9e405bc8edc5c9addda61656eff8c7ed6e67ef0c"
+    },
+    {
+      "key": "3887-original",
+      "idx": 3887,
+      "table_hash": "f8a5acd31462f28042c541247de870fd340e78f0cc9c87e3b4c50d8c9baaf0b7",
+      "gold": [
+        1,
+        0,
+        1
+      ],
+      "learned": [
+        1,
+        0,
+        1
+      ],
+      "lexical": [
+        1,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        null,
+        [
+          6,
+          0,
+          1
+        ]
+      ],
+      "prompt_sha256": "8bb2c6b32784f95063d71406156117033aadf83746b013da0b94acabf3753ef8",
+      "candidate_result_hashes": [
+        "6c0d263110ce613731c92e1b039cbfaede58ee77fbb2b6321d584bcc50a96c32",
+        "6c0d263110ce613731c92e1b039cbfaede58ee77fbb2b6321d584bcc50a96c32",
+        null,
+        "415259434150a533d17711a13f4d1b4a9c72bbc8d96afad114f88c4adb41478b"
+      ],
+      "gold_result_hash": "6c0d263110ce613731c92e1b039cbfaede58ee77fbb2b6321d584bcc50a96c32"
+    },
+    {
+      "key": "3887-reverse",
+      "idx": 3887,
+      "table_hash": "f8a5acd31462f28042c541247de870fd340e78f0cc9c87e3b4c50d8c9baaf0b7",
+      "gold": [
+        1,
+        0,
+        1
+      ],
+      "learned": [
+        1,
+        0,
+        1
+      ],
+      "lexical": [
+        1,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          6,
+          0,
+          1
+        ],
+        null,
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "prompt_sha256": "968d0c7d54d4dc8eafef420180ae3a138944d573d700772212b6816b3cac16d5",
+      "candidate_result_hashes": [
+        "415259434150a533d17711a13f4d1b4a9c72bbc8d96afad114f88c4adb41478b",
+        null,
+        "6c0d263110ce613731c92e1b039cbfaede58ee77fbb2b6321d584bcc50a96c32",
+        "6c0d263110ce613731c92e1b039cbfaede58ee77fbb2b6321d584bcc50a96c32"
+      ],
+      "gold_result_hash": "6c0d263110ce613731c92e1b039cbfaede58ee77fbb2b6321d584bcc50a96c32"
+    },
+    {
+      "key": "7066-original",
+      "idx": 7066,
+      "table_hash": "f2231f268821fa37a12de3846b1a9f3dd5e080da789686968cc6bcfb9fa3a31c",
+      "gold": [
+        0,
+        0,
+        1
+      ],
+      "learned": [
+        0,
+        0,
+        1
+      ],
+      "lexical": [
+        0,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        null,
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          5,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "prompt_sha256": "60edc360b946b2446dffd68e5c4ed8b26ead9fb58350d77e9d46c876fedf55fa",
+      "candidate_result_hashes": [
+        null,
+        "b67e5e5ca9174372e99f84037b000864232e58f41a8b73eefaa7ae75c0751bde",
+        "49ee31b40bd3f12902f57fdc9b2fab3551c672939b38001d30988752d3c31c7e",
+        "b67e5e5ca9174372e99f84037b000864232e58f41a8b73eefaa7ae75c0751bde"
+      ],
+      "gold_result_hash": "b67e5e5ca9174372e99f84037b000864232e58f41a8b73eefaa7ae75c0751bde"
+    },
+    {
+      "key": "7066-reverse",
+      "idx": 7066,
+      "table_hash": "f2231f268821fa37a12de3846b1a9f3dd5e080da789686968cc6bcfb9fa3a31c",
+      "gold": [
+        0,
+        0,
+        1
+      ],
+      "learned": [
+        0,
+        0,
+        1
+      ],
+      "lexical": [
+        0,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          5,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        null
+      ],
+      "prompt_sha256": "2abfc89981ea51f72c1232b812e2da5144238902acd5348e5c0e07970b477b28",
+      "candidate_result_hashes": [
+        "b67e5e5ca9174372e99f84037b000864232e58f41a8b73eefaa7ae75c0751bde",
+        "49ee31b40bd3f12902f57fdc9b2fab3551c672939b38001d30988752d3c31c7e",
+        "b67e5e5ca9174372e99f84037b000864232e58f41a8b73eefaa7ae75c0751bde",
+        null
+      ],
+      "gold_result_hash": "b67e5e5ca9174372e99f84037b000864232e58f41a8b73eefaa7ae75c0751bde"
+    },
+    {
+      "key": "4248-original",
+      "idx": 4248,
+      "table_hash": "cf62953f0a6ad8c94d165bfe2259b1495135bace72b42f9820ab28619f7bd877",
+      "gold": [
+        5,
+        3,
+        1
+      ],
+      "learned": [
+        5,
+        3,
+        1
+      ],
+      "lexical": [
+        5,
+        3,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          4,
+          3,
+          1
+        ],
+        null,
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "prompt_sha256": "203be9d7c0ff669508c20da13c94fc9cae9540f146f104517dd6f7963936aeb6",
+      "candidate_result_hashes": [
+        "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30",
+        null,
+        "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30",
+        "961dd5dcc2fd953d54b96bb2d6d093a849227ed5261548de842a3f705f986f17"
+      ],
+      "gold_result_hash": "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30"
+    },
+    {
+      "key": "4248-reverse",
+      "idx": 4248,
+      "table_hash": "cf62953f0a6ad8c94d165bfe2259b1495135bace72b42f9820ab28619f7bd877",
+      "gold": [
+        5,
+        3,
+        1
+      ],
+      "learned": [
+        5,
+        3,
+        1
+      ],
+      "lexical": [
+        5,
+        3,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        null,
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "prompt_sha256": "79c040fba9f7037afe56c625451d94a25b2b802799d9163da28302b774516b62",
+      "candidate_result_hashes": [
+        "961dd5dcc2fd953d54b96bb2d6d093a849227ed5261548de842a3f705f986f17",
+        "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30",
+        null,
+        "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30"
+      ],
+      "gold_result_hash": "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30"
+    },
+    {
+      "key": "8984-original",
+      "idx": 8984,
+      "table_hash": "ed2506793cb32105908f9d725dd99f4e0fc24fafe98bc1445523414e051d4996",
+      "gold": [
+        1,
+        0,
+        1
+      ],
+      "learned": [
+        1,
+        0,
+        1
+      ],
+      "lexical": [
+        1,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          1,
+          3,
+          1
+        ],
+        null,
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "prompt_sha256": "84863785882c3869cd9a9b2a18ec7f7a8f8506745ca7430377e6327dd4edbbca",
+      "candidate_result_hashes": [
+        "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30",
+        null,
+        "c70ff09e5939f7acb8f56736051194d6856e7bc0d83f0860528edee36acb2be5",
+        "3603c507616780904f083ca1c966ecfc27cf33614707a82c428e6f8813a9beaa"
+      ],
+      "gold_result_hash": "3603c507616780904f083ca1c966ecfc27cf33614707a82c428e6f8813a9beaa"
+    },
+    {
+      "key": "8984-reverse",
+      "idx": 8984,
+      "table_hash": "ed2506793cb32105908f9d725dd99f4e0fc24fafe98bc1445523414e051d4996",
+      "gold": [
+        1,
+        0,
+        1
+      ],
+      "learned": [
+        1,
+        0,
+        1
+      ],
+      "lexical": [
+        1,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        null,
+        [
+          1,
+          3,
+          1
+        ]
+      ],
+      "prompt_sha256": "1b30724dc91bef4ae54fcdcfa44342242f516a436cbd15b3282a5945ff6d57a4",
+      "candidate_result_hashes": [
+        "3603c507616780904f083ca1c966ecfc27cf33614707a82c428e6f8813a9beaa",
+        "c70ff09e5939f7acb8f56736051194d6856e7bc0d83f0860528edee36acb2be5",
+        null,
+        "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30"
+      ],
+      "gold_result_hash": "3603c507616780904f083ca1c966ecfc27cf33614707a82c428e6f8813a9beaa"
+    },
+    {
+      "key": "15725-original",
+      "idx": 15725,
+      "table_hash": "2b83a8250a8c488c9218ec461ea95cf6c62e4b44185521c27cb4fe2ac39f86d7",
+      "gold": [
+        1,
+        0,
+        1
+      ],
+      "learned": [
+        1,
+        0,
+        1
+      ],
+      "lexical": [
+        1,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          1,
+          0,
+          1
+        ],
+        null,
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "prompt_sha256": "db877c0e5092934c03798cf8e591af0c868fc15c8265c3256f6e57298a5a9981",
+      "candidate_result_hashes": [
+        "0812bc6f7d410f30aaee7a9f010a1346b70f5a4cb500c351815e1af005742e6b",
+        null,
+        "ecfd160805b1b0481fd0793c745be3b45d2054582de1c4df5d9b8fa4d78e7fbc",
+        "0812bc6f7d410f30aaee7a9f010a1346b70f5a4cb500c351815e1af005742e6b"
+      ],
+      "gold_result_hash": "0812bc6f7d410f30aaee7a9f010a1346b70f5a4cb500c351815e1af005742e6b"
+    },
+    {
+      "key": "15725-reverse",
+      "idx": 15725,
+      "table_hash": "2b83a8250a8c488c9218ec461ea95cf6c62e4b44185521c27cb4fe2ac39f86d7",
+      "gold": [
+        1,
+        0,
+        1
+      ],
+      "learned": [
+        1,
+        0,
+        1
+      ],
+      "lexical": [
+        1,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        null,
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "prompt_sha256": "edf77180cfa22ea685d825d45a31233894be3b04d3617e035f39f14d082d4b92",
+      "candidate_result_hashes": [
+        "0812bc6f7d410f30aaee7a9f010a1346b70f5a4cb500c351815e1af005742e6b",
+        "ecfd160805b1b0481fd0793c745be3b45d2054582de1c4df5d9b8fa4d78e7fbc",
+        null,
+        "0812bc6f7d410f30aaee7a9f010a1346b70f5a4cb500c351815e1af005742e6b"
+      ],
+      "gold_result_hash": "0812bc6f7d410f30aaee7a9f010a1346b70f5a4cb500c351815e1af005742e6b"
+    },
+    {
+      "key": "1672-original",
+      "idx": 1672,
+      "table_hash": "1a90b4b963a46c7f223fc14ba64643234406c33454131d644223b58e960430ba",
+      "gold": [
+        3,
+        0,
+        1
+      ],
+      "learned": [
+        3,
+        0,
+        1
+      ],
+      "lexical": [
+        3,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        null
+      ],
+      "prompt_sha256": "eb7c4bec865efad6122b5b1b9733ebf3a134de9d67aa56203d3dd8e17b44c46b",
+      "candidate_result_hashes": [
+        "fd2a2e7ce4bc60a8733bf75eeb01517bad3c80096f9a9ccad5668bcff21f61ab",
+        "fc5cdc06a254971dd99e7d9c024f857695f798752fc6cae54ff55f90f398d105",
+        "fc5cdc06a254971dd99e7d9c024f857695f798752fc6cae54ff55f90f398d105",
+        null
+      ],
+      "gold_result_hash": "fc5cdc06a254971dd99e7d9c024f857695f798752fc6cae54ff55f90f398d105"
+    },
+    {
+      "key": "1672-reverse",
+      "idx": 1672,
+      "table_hash": "1a90b4b963a46c7f223fc14ba64643234406c33454131d644223b58e960430ba",
+      "gold": [
+        3,
+        0,
+        1
+      ],
+      "learned": [
+        3,
+        0,
+        1
+      ],
+      "lexical": [
+        3,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        null,
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "prompt_sha256": "1c2b53c4458c91e4d3582f4965440558d3abfefdbee164f09e8b11d133860cea",
+      "candidate_result_hashes": [
+        null,
+        "fc5cdc06a254971dd99e7d9c024f857695f798752fc6cae54ff55f90f398d105",
+        "fc5cdc06a254971dd99e7d9c024f857695f798752fc6cae54ff55f90f398d105",
+        "fd2a2e7ce4bc60a8733bf75eeb01517bad3c80096f9a9ccad5668bcff21f61ab"
+      ],
+      "gold_result_hash": "fc5cdc06a254971dd99e7d9c024f857695f798752fc6cae54ff55f90f398d105"
+    },
+    {
+      "key": "15509-original",
+      "idx": 15509,
+      "table_hash": "3cebaff1b496604d3955882f469bdd77e398e469f2d201117b0e1ff1d17ff1d8",
+      "gold": [
+        2,
+        0,
+        1
+      ],
+      "learned": [
+        2,
+        0,
+        1
+      ],
+      "lexical": [
+        2,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        null
+      ],
+      "prompt_sha256": "795cc05e669fcb5a60e41e4705d27768f8286fb4a72c6e7bc9ca9e03fbd57880",
+      "candidate_result_hashes": [
+        "37aed087d1cfac1ac1185c1622819ee5100567b178df43d6c00e8a7db4bc244b",
+        "313c957775154312ac019a052d56e6c6dd27ee954ebbabf70d395b5f5842209c",
+        "313c957775154312ac019a052d56e6c6dd27ee954ebbabf70d395b5f5842209c",
+        null
+      ],
+      "gold_result_hash": "313c957775154312ac019a052d56e6c6dd27ee954ebbabf70d395b5f5842209c"
+    },
+    {
+      "key": "15509-reverse",
+      "idx": 15509,
+      "table_hash": "3cebaff1b496604d3955882f469bdd77e398e469f2d201117b0e1ff1d17ff1d8",
+      "gold": [
+        2,
+        0,
+        1
+      ],
+      "learned": [
+        2,
+        0,
+        1
+      ],
+      "lexical": [
+        2,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        null,
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          4,
+          0,
+          1
+        ]
+      ],
+      "prompt_sha256": "8895ef2b8af6d2e315a8b5a213a94a8bef6169a3bf759b1f72e0c011faa927d3",
+      "candidate_result_hashes": [
+        null,
+        "313c957775154312ac019a052d56e6c6dd27ee954ebbabf70d395b5f5842209c",
+        "313c957775154312ac019a052d56e6c6dd27ee954ebbabf70d395b5f5842209c",
+        "37aed087d1cfac1ac1185c1622819ee5100567b178df43d6c00e8a7db4bc244b"
+      ],
+      "gold_result_hash": "313c957775154312ac019a052d56e6c6dd27ee954ebbabf70d395b5f5842209c"
+    },
+    {
+      "key": "11290-original",
+      "idx": 11290,
+      "table_hash": "27e95a79dd31d9407d4178aa9346df4732e815d1c393caaa77ea560363bb25a4",
+      "gold": [
+        0,
+        0,
+        1
+      ],
+      "learned": [
+        0,
+        0,
+        1
+      ],
+      "lexical": [
+        0,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        null
+      ],
+      "prompt_sha256": "a04bed87a7573b917723555c5bc610f5d863d5438574a26ba1daf48debc0afe7",
+      "candidate_result_hashes": [
+        "43a9a1ef92c45509def968c20a1fa374c99074d938fb24717ec8f7a6ace14340",
+        "4534bbbb8cbba1cf7fa24f4e1cda21b0845fbc68dccae5241dbd3e761f768cc4",
+        "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30",
+        null
+      ],
+      "gold_result_hash": "43a9a1ef92c45509def968c20a1fa374c99074d938fb24717ec8f7a6ace14340"
+    },
+    {
+      "key": "11290-reverse",
+      "idx": 11290,
+      "table_hash": "27e95a79dd31d9407d4178aa9346df4732e815d1c393caaa77ea560363bb25a4",
+      "gold": [
+        0,
+        0,
+        1
+      ],
+      "learned": [
+        0,
+        0,
+        1
+      ],
+      "lexical": [
+        0,
+        0,
+        1
+      ],
+      "lexical_valid": true,
+      "choices": [
+        null,
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "prompt_sha256": "35cbca6a8fc0e8c6b6d8756ee726cda7144c5a0f49fd619d05c7efefa0c4f7cb",
+      "candidate_result_hashes": [
+        null,
+        "c2272c0a862f11de35da66ec8be34349001ddebae43b85ab1dafb188f8ad7b30",
+        "4534bbbb8cbba1cf7fa24f4e1cda21b0845fbc68dccae5241dbd3e761f768cc4",
+        "43a9a1ef92c45509def968c20a1fa374c99074d938fb24717ec8f7a6ace14340"
+      ],
+      "gold_result_hash": "43a9a1ef92c45509def968c20a1fa374c99074d938fb24717ec8f7a6ace14340"
+    }
+  ]
+}

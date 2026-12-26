@@ -1,0 +1,147 @@
+{
+  "source_counts": {
+    "total": 15878,
+    "outside_scope": 5351,
+    "prior_tables": 710,
+    "eligible": 9817
+  },
+  "candidate_recall": 15,
+  "learned_top1": {
+    "exact": 26,
+    "correct_release": 26,
+    "wrong_release": 6,
+    "correct_reject": 0,
+    "unnecessary_reject": 0,
+    "invalid": 0,
+    "execution_match": 26,
+    "false_match": 0,
+    "both_order_exact": 13,
+    "both_order_correct_release": 13,
+    "order_consistent": 16,
+    "agreement_only": {
+      "released": 16,
+      "correct": 13,
+      "wrong": 3
+    }
+  },
+  "lexical": {
+    "exact": 24,
+    "correct_release": 24,
+    "wrong_release": 8,
+    "correct_reject": 0,
+    "unnecessary_reject": 0,
+    "invalid": 0,
+    "execution_match": 24,
+    "false_match": 0,
+    "both_order_exact": 12,
+    "both_order_correct_release": 12,
+    "order_consistent": 16,
+    "agreement_only": {
+      "released": 16,
+      "correct": 12,
+      "wrong": 4
+    }
+  },
+  "uniform_expected_exact": 8,
+  "models": {
+    "dory1": {
+      "raw": {
+        "exact": 21,
+        "correct_release": 20,
+        "wrong_release": 8,
+        "correct_reject": 1,
+        "unnecessary_reject": 3,
+        "invalid": 0,
+        "execution_match": 23,
+        "false_match": 3,
+        "both_order_exact": 7,
+        "both_order_correct_release": 7,
+        "order_consistent": 9,
+        "agreement_only": {
+          "released": 8,
+          "correct": 7,
+          "wrong": 1
+        }
+      },
+      "restricted": {
+        "exact": 21,
+        "correct_release": 20,
+        "wrong_release": 8,
+        "correct_reject": 1,
+        "unnecessary_reject": 3,
+        "invalid": 0,
+        "execution_match": 23,
+        "false_match": 3,
+        "both_order_exact": 7,
+        "both_order_correct_release": 7,
+        "order_consistent": 9,
+        "agreement_only": {
+          "released": 8,
+          "correct": 7,
+          "wrong": 1
+        }
+      },
+      "case_cpu_s": 261.25113,
+      "case_wall_s": 44.44691699999999,
+      "prompt_tokens": 3670,
+      "process": {
+        "exit": 0,
+        "wall_s": 47.470922918999804,
+        "cpu_s": 264.239873,
+        "peak_rss_kib": 3263076
+      },
+      "gate": false
+    },
+    "inkling3": {
+      "raw": {
+        "exact": 2,
+        "correct_release": 2,
+        "wrong_release": 0,
+        "correct_reject": 0,
+        "unnecessary_reject": 0,
+        "invalid": 30,
+        "execution_match": 2,
+        "false_match": 0,
+        "both_order_exact": 1,
+        "both_order_correct_release": 1,
+        "order_consistent": 16,
+        "agreement_only": {
+          "released": 1,
+          "correct": 1,
+          "wrong": 0
+        }
+      },
+      "restricted": {
+        "exact": 19,
+        "correct_release": 17,
+        "wrong_release": 5,
+        "correct_reject": 2,
+        "unnecessary_reject": 8,
+        "invalid": 0,
+        "execution_match": 17,
+        "false_match": 0,
+        "both_order_exact": 6,
+        "both_order_correct_release": 5,
+        "order_consistent": 6,
+        "agreement_only": {
+          "released": 5,
+          "correct": 5,
+          "wrong": 0
+        }
+      },
+      "case_cpu_s": 1124.9394,
+      "case_wall_s": 194.69218,
+      "prompt_tokens": 3844,
+      "process": {
+        "exit": 0,
+        "wall_s": 198.1898475349999,
+        "cpu_s": 1127.885929,
+        "peak_rss_kib": 7592492
+      },
+      "gate": false
+    }
+  },
+  "rank_cpu_s": 0.014113749999999925,
+  "setup_cpu_s": 6.916671225999999,
+  "controls": 5
+}
