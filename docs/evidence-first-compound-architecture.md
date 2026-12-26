@@ -17,6 +17,8 @@ This is an integration hypothesis (SYS-D), building on SYS-A/B/C in the architec
 | Learning and skill store | Retain failed cases and successful verified skills; propose edits to world rules or procedures, test in separate held-out cases before promotion | X93/X95 warn that distillation/transfer may lose to straightforward direct learning or replanning; X102 shows value of targeted diagnostics in a known rule family |
 | Resource authority | Reserve budget, meter compute/read/verification, stop at explicit quality/scope limits, account for failed work | X56–X60 demonstrate transactional budgets in typed workloads. Watts and actual cost per accepted real task remain unmeasured |
 
+The [StateGraph review](stategraph-review.md) supports a separate dependency-discovery interface: infer tentative scope-aware support links from text only when declared execution provenance is unavailable; exact propagation requires validated links. The source reports candidate recall 62.5%, edge F1 61.7%, and does not report action-decision outcomes. Keep unknown links and correlated verification errors outside the authority boundary.
+
 Neural memory is a separate path: trainable static lookups and learned recurrent state may help a proposal engine. X156/X158 show promising shared-table and collision-aware allocation in tiny byte models, but actual peak process memory did not decline. X143's KV payload reduction likewise failed to reduce process RSS. Do not treat these component findings as proof of an economical whole system. Dynamic private or recently changed facts remain in the source ledger/retrieval layer rather than being frozen into table weights. Keep raw archival retention distinct from compact summaries and inference caching.
 
 ## Concrete control loop

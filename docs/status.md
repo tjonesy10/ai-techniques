@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [StateGraph primary review](stategraph-review.md): author-reported 79.5 impact F1 vs 64.3 CUPMem, edge recall only 62.5%; full 12.5K tokens/92s per case, action evaluation omitted. Next distinguish learned dependency discovery from X290 exact propagation; no code found or local reproduction.
+
 - [Schema-Mem primary review](schema-mem-review.md): source-reported fact extraction86.4% supported, judged update correctness .75; Qwen3B LongMemEval .16. Ingest vs response costs trade off; derived token/time break-even depend on query/utterance ratio. No code found or local reproduction.
 
 - [X292 joint mutation proposal](../runs/X292-heldout-001/README.md): 8,227 train/1,895 cal/1,962 fresh test; supported top3 span343/351, lexical250, factorized288, joint287 exact ungated; all calibration release thresholds null, adoption fails. 3,857 rows and 11,571 proposals audited, full exact repeat. No autonomous writes or power. Next independent gate and actual model choice.
