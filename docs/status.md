@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Next bounded experiment: [X118](extractive-memory-specialist-experiment.md), compact extractive QA vs failed free-generation readers, frozen 18 calibration + 20 fresh external conversation questions.
+
 - Latest completed work: [X117](../runs/X117-dev-001/README.md) Stable recall 253/256 exact-old-value difference vs 1/256 best coupled; max relative restoration 2.57e-15. Gate True; at noise .75, archive 1024/1024 vs hybrid 890/1024, no wrong accepts. Synthetic capacity diagnostic; next evaluate ambiguous text identities.
 
 - Latest completed work: [X116](../runs/X116-dev-001/README.md) 128-sliced at 1024 rows numerical=True, memory=True, latency=True; RSS reduction 59.10%, time ratio 0.690. Independent analytic FP64 gradient checks; isolated CPU mechanism, no whole-model or GPU claim.

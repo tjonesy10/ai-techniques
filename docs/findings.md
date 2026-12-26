@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 72 |
 | `architectures` | 65 |
 | `relationships` | 32 |
-| `experiments` | 117 |
+| `experiments` | 118 |
 | `discoveries` | 25 |
 | `runs` | 111 |
-| `preregistrations` | 117 |
+| `preregistrations` | 118 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 117 (7 planned, 60 development completed, 39 held-out completed). Runs: 111 (110 completed, 1 aborted).
+Experiments: 118 (8 planned, 60 development completed, 39 held-out completed). Runs: 111 (110 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -177,3 +177,4 @@ A negative result is retained; it is not a missing experiment.
 | X115 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same 135M local model; zero/full native, recent2048, selected2048, selected512, rank1 adapter only, adapter+selected512. | Bounded fast weights versus selected exact context on external text | Hybrid NLL 2.09734 vs same spans 2.09735, strongest equal-byte 1.41456; gate False. | Candidate 246.646s shell; 3117180 KiB peak; audit 12.409s; repeat 51.023s. Actual component stage cost and separate payload vs cache. No watts. | [run](../runs/X115-heldout-001/README.md) · [protocol](bounded-fast-weight-memory-experiment.md) |
 | X116 | C | — | Q02 Architecture; Q06 Continual learning; Q07 Persistent work; Q10 Trust and co… | Dense full-vocabulary projection vs slices of 32 or 128 token rows using the exact same actual 135M tied head and deterministic inputs. | Sliced vocabulary projection exact-gradient CPU microbenchmark | 128-sliced at 1024 rows numerical=True, memory=True, latency=True; RSS reduction 59.10%, time ratio 0.690. | Candidate 17.943s shell, max isolated 1172612 KiB; audit 3.073s, repeat 8.642s. | [run](../runs/X116-dev-001/README.md) · [protocol](sliced-projection-experiment.md) |
 | X117 | C | — | Q02 Architecture; Q03 Memory; Q06 Continual learning; Q07 Persistent work; Q08… | Two coupled delta rates, exact archive / nearest-key / gap gate, authoritative and inferred additive difference, hybrid proposal plus check… | Revision capacity under repeated editing, rollback and alias uncertainty | Stable recall 253/256 exact-old-value difference vs 1/256 best coupled; max relative restoration 2.57e-15. Gate True; at noise .75, archive 1024/1024 vs hybrid 890/1024, no wrong accepts. | Candidate 4.771s, peak 32536 KiB; one matrix 32768 bytes; separate archive 4N bytes and shared catalogs 262144 bytes. | [run](../runs/X117-dev-001/README.md) · [protocol](revision-capacity-experiment.md) |
+| X118 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same X114 evidence packing; old paired free-generation results; crude lexical baseline; ungated and calibrated extractive specialist. | Compact extractive QA specialist for evidence-grounded memory | planned | — | planned; no run |
