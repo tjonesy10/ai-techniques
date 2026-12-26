@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X267",
+  "experiment_id": "X267",
+  "registered_at": "2026-12-26T14:13:33.057475+00:00",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "The unchanged X266 semantic repair transfers from global optimality verification to direct plan comparison.",
+  "primary_metric": "Exact DA letter, new correct/wrong, prior retention, all4 rotation groups, receipt invariance/corruptions/repeat, CPU and RSS",
+  "baseline": "Exact X261 pinned DA receipts",
+  "heldout_split": "Reused X261 800 DA source presentations, development transfer only",
+  "success_threshold": ">=16 additional correct, >=4 additional all4 groups, all prior correct, zero new wrong, exact baseline/independent receipt/invariance/corruptions/repeat, <=1.20x CPU/RSS",
+  "analysis_plan": "# X267: transfer frozen recipe-goal compiler to direct action comparison\n\nDevelopment-only cross-task transfer, not new holdout: all 800 short-horizon Direct Action (DA) presentations from X261, pinned same source input/answer digests. Baseline replicate X261's exact receipt (known SHA-256), candidate only substitutes unchanged X266 input-to-output goal compiler before the same four program simulations and unique-min decision. No global search, model calls, new parser rules, threshold tuning, or source-label corrections. Candidate does not read the answer file. Use separate processes, compare exact source correct letters, coverage, rotation-group completeness, preservation of prior correct, newly wrong and per-run CPU/RSS. Alternate independently coded physical transitions plus frozen alternative X266 alias parser must match all 3,200 option timings and 800 choices per arm (6,400 timings total), source rotation metadata and unchanged goals must be invariant. Repeat candidate identical. Five altered receipt controls must be rejected. Gate: >=16 additional correct, at least four additional all-four correct groups, all prior correct retained, zero newly wrong, independent exact baseline and candidate receipts, unchanged-goal invariance and all corruption controls, exact repeat, <=1.20x original CPU/RSS. 60s per process. Report failures. No inference or power. After this diagnostic use a different source or genuinely new benchmark, not tune on this DA or VA corpus.\n",
+  "protocol_path": "docs/tandembench-da-goal-transfer-protocol.md",
+  "frozen_hash": "163a73abce874f949a54c9d5740ef14c72e8213c94a723d388c3364c75144f27"
+}
