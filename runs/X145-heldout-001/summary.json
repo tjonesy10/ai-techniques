@@ -1,0 +1,912 @@
+{
+  "rows": 7776,
+  "trace_count": 162,
+  "trace_manifest_sha256": "4a51d05affc872b4a25f1dea68336a25b618b9975a0a2ef81d361e5635a055a3",
+  "receipt_sha256": "6f65e8c1108b3e8494e1e9e7509c8e4f4db0cf37fcd9cbf59d6eafe581553f57",
+  "native_max_error": [
+    3.594822132191311e-07,
+    2.3564307554124753e-06
+  ],
+  "corruptions_rejected": 6,
+  "metrics": {
+    "128-0": {
+      "scalar2": {
+        "logit_rmse": 0.5946898278114142,
+        "tv": 0.18618367155568516,
+        "top": 0.5069444444444444,
+        "rel_l2": 0.24799741285606997,
+        "key_bytes": 2560.0,
+        "operator_bytes": 96.0,
+        "seconds": 0.0008681018819187455,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar3": {
+        "logit_rmse": 0.3060804177488258,
+        "tv": 0.10236940546423774,
+        "top": 0.6319444444444444,
+        "rel_l2": 0.12781742550762695,
+        "key_bytes": 3584.0,
+        "operator_bytes": 128.0,
+        "seconds": 0.0009223612429802112,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar4": {
+        "logit_rmse": 0.17958255437943216,
+        "tv": 0.06275429448911299,
+        "top": 0.7777777777777778,
+        "rel_l2": 0.07785566070143457,
+        "key_bytes": 4608.0,
+        "operator_bytes": 192.0,
+        "seconds": 0.0012453357221476028,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "dense-residual": {
+        "logit_rmse": 0.686735829502263,
+        "tv": 0.233923653260114,
+        "top": 0.4236111111111111,
+        "rel_l2": 0.33234604937982254,
+        "key_bytes": 4096.0,
+        "operator_bytes": 32864.0,
+        "seconds": 6.243797210774776e-05,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "d-residual": {
+        "logit_rmse": 0.9970010980104982,
+        "tv": 0.31336094094653144,
+        "top": 0.3541666666666667,
+        "rel_l2": 0.3817065302252375,
+        "key_bytes": 4096.0,
+        "operator_bytes": 1184.0,
+        "seconds": 0.000438105770828972,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "p-residual": {
+        "logit_rmse": 0.8025538502004783,
+        "tv": 0.2678260126810459,
+        "top": 0.3958333333333333,
+        "rel_l2": 0.3666743142189233,
+        "key_bytes": 4096.0,
+        "operator_bytes": 1696.0,
+        "seconds": 0.00041994045139088284,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      }
+    },
+    "128-14": {
+      "scalar2": {
+        "logit_rmse": 1.3892034108096496,
+        "tv": 0.2651714982009979,
+        "top": 0.8263888888888888,
+        "rel_l2": 0.7434712002793056,
+        "key_bytes": 2560.0,
+        "operator_bytes": 96.0,
+        "seconds": 0.0008258385070121221,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar3": {
+        "logit_rmse": 0.734160805925677,
+        "tv": 0.1343127117790955,
+        "top": 0.9513888888888888,
+        "rel_l2": 0.3458516159501262,
+        "key_bytes": 3584.0,
+        "operator_bytes": 128.0,
+        "seconds": 0.0009052413054935945,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar4": {
+        "logit_rmse": 0.451446931043827,
+        "tv": 0.07866776438250704,
+        "top": 0.9305555555555556,
+        "rel_l2": 0.19739069335137574,
+        "key_bytes": 4608.0,
+        "operator_bytes": 192.0,
+        "seconds": 0.001185144208319697,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "dense-residual": {
+        "logit_rmse": 1.6790933914879733,
+        "tv": 0.3617888597772317,
+        "top": 0.6041666666666666,
+        "rel_l2": 1.0793652561093772,
+        "key_bytes": 4096.0,
+        "operator_bytes": 32864.0,
+        "seconds": 7.745982633069716e-05,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "d-residual": {
+        "logit_rmse": 2.7078914530615186,
+        "tv": 0.607077234225108,
+        "top": 0.3194444444444444,
+        "rel_l2": 2.053495924347802,
+        "key_bytes": 4096.0,
+        "operator_bytes": 1184.0,
+        "seconds": 0.0004963800694971118,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "p-residual": {
+        "logit_rmse": 1.9697963848228166,
+        "tv": 0.4305479038257507,
+        "top": 0.4861111111111111,
+        "rel_l2": 1.3215548535003205,
+        "key_bytes": 4096.0,
+        "operator_bytes": 1696.0,
+        "seconds": 0.0004497870277570352,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      }
+    },
+    "128-29": {
+      "scalar2": {
+        "logit_rmse": 1.292068710224981,
+        "tv": 0.32550609915228246,
+        "top": 0.5694444444444444,
+        "rel_l2": 0.4431970707608571,
+        "key_bytes": 2560.0,
+        "operator_bytes": 96.0,
+        "seconds": 0.0008036168610993223,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar3": {
+        "logit_rmse": 0.6891716261845823,
+        "tv": 0.1834691746499379,
+        "top": 0.6597222222222222,
+        "rel_l2": 0.23217798880876858,
+        "key_bytes": 3584.0,
+        "operator_bytes": 128.0,
+        "seconds": 0.0010321102014232667,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar4": {
+        "logit_rmse": 0.4257028833489409,
+        "tv": 0.10479172183557091,
+        "top": 0.7847222222222222,
+        "rel_l2": 0.12544982799218374,
+        "key_bytes": 4608.0,
+        "operator_bytes": 192.0,
+        "seconds": 0.0011807913472618263,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "dense-residual": {
+        "logit_rmse": 1.5852245367973863,
+        "tv": 0.40899088694829655,
+        "top": 0.4513888888888889,
+        "rel_l2": 0.6325827103799989,
+        "key_bytes": 4096.0,
+        "operator_bytes": 32864.0,
+        "seconds": 7.96049861517329e-05,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "d-residual": {
+        "logit_rmse": 2.5324728312374827,
+        "tv": 0.6066027309128312,
+        "top": 0.2847222222222222,
+        "rel_l2": 1.0036655270579895,
+        "key_bytes": 4096.0,
+        "operator_bytes": 1184.0,
+        "seconds": 0.0004902910417033329,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "p-residual": {
+        "logit_rmse": 2.006835871562646,
+        "tv": 0.45331118927754677,
+        "top": 0.4444444444444444,
+        "rel_l2": 0.7142109608689404,
+        "key_bytes": 4096.0,
+        "operator_bytes": 1696.0,
+        "seconds": 0.0004118494653590056,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      }
+    },
+    "512-0": {
+      "scalar2": {
+        "logit_rmse": 0.5943443927287284,
+        "tv": 0.18859186644062043,
+        "top": 0.4166666666666667,
+        "rel_l2": 0.23732797909985193,
+        "key_bytes": 10240.0,
+        "operator_bytes": 96.0,
+        "seconds": 0.002830959777712552,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar3": {
+        "logit_rmse": 0.3028402429338393,
+        "tv": 0.10398101854754,
+        "top": 0.5416666666666666,
+        "rel_l2": 0.11133433652650411,
+        "key_bytes": 14336.0,
+        "operator_bytes": 128.0,
+        "seconds": 0.0034667102708251856,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar4": {
+        "logit_rmse": 0.1793193564887556,
+        "tv": 0.06266358344953323,
+        "top": 0.6736111111111112,
+        "rel_l2": 0.06366451297103343,
+        "key_bytes": 18432.0,
+        "operator_bytes": 192.0,
+        "seconds": 0.00456554609029859,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "dense-residual": {
+        "logit_rmse": 0.6552318334548127,
+        "tv": 0.22084514473910183,
+        "top": 0.3958333333333333,
+        "rel_l2": 0.2576364113079731,
+        "key_bytes": 16384.0,
+        "operator_bytes": 32864.0,
+        "seconds": 0.00020068968063292737,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "d-residual": {
+        "logit_rmse": 1.0258962787451837,
+        "tv": 0.3379942594422202,
+        "top": 0.2569444444444444,
+        "rel_l2": 0.42712408517684675,
+        "key_bytes": 16384.0,
+        "operator_bytes": 1184.0,
+        "seconds": 0.0015991899305921227,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "p-residual": {
+        "logit_rmse": 0.7993455593696547,
+        "tv": 0.26199763016346683,
+        "top": 0.2916666666666667,
+        "rel_l2": 0.30807999714796497,
+        "key_bytes": 16384.0,
+        "operator_bytes": 1696.0,
+        "seconds": 0.0016815132083820572,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      }
+    },
+    "512-14": {
+      "scalar2": {
+        "logit_rmse": 1.515019398074669,
+        "tv": 0.30760559068823395,
+        "top": 0.8125,
+        "rel_l2": 0.7790226884459144,
+        "key_bytes": 10240.0,
+        "operator_bytes": 96.0,
+        "seconds": 0.0031012015764165174,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar3": {
+        "logit_rmse": 0.7936905592520368,
+        "tv": 0.1651814670238216,
+        "top": 0.9305555555555556,
+        "rel_l2": 0.3829192353249897,
+        "key_bytes": 14336.0,
+        "operator_bytes": 128.0,
+        "seconds": 0.0036340512569192165,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar4": {
+        "logit_rmse": 0.4811385770268657,
+        "tv": 0.10214368294118333,
+        "top": 0.9513888888888888,
+        "rel_l2": 0.2268471052891332,
+        "key_bytes": 18432.0,
+        "operator_bytes": 192.0,
+        "seconds": 0.00505248833325014,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "dense-residual": {
+        "logit_rmse": 1.8531856193286087,
+        "tv": 0.44479007282068395,
+        "top": 0.5694444444444444,
+        "rel_l2": 1.2080742305294572,
+        "key_bytes": 16384.0,
+        "operator_bytes": 32864.0,
+        "seconds": 0.00020645759728823678,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "d-residual": {
+        "logit_rmse": 2.86134353893708,
+        "tv": 0.7027979381736384,
+        "top": 0.18055555555555555,
+        "rel_l2": 2.0862428959282804,
+        "key_bytes": 16384.0,
+        "operator_bytes": 1184.0,
+        "seconds": 0.001765929333259919,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "p-residual": {
+        "logit_rmse": 2.2250436478629587,
+        "tv": 0.528410391755073,
+        "top": 0.4444444444444444,
+        "rel_l2": 1.511948280044859,
+        "key_bytes": 16384.0,
+        "operator_bytes": 1696.0,
+        "seconds": 0.0018963150971431889,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      }
+    },
+    "512-29": {
+      "scalar2": {
+        "logit_rmse": 1.3053158967325362,
+        "tv": 0.3630680977545084,
+        "top": 0.6944444444444444,
+        "rel_l2": 0.43106712773854783,
+        "key_bytes": 10240.0,
+        "operator_bytes": 96.0,
+        "seconds": 0.0028593617708262777,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar3": {
+        "logit_rmse": 0.6889049884842804,
+        "tv": 0.19588898481725467,
+        "top": 0.8125,
+        "rel_l2": 0.23039503891486224,
+        "key_bytes": 14336.0,
+        "operator_bytes": 128.0,
+        "seconds": 0.0036021594652184932,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar4": {
+        "logit_rmse": 0.4231341350024735,
+        "tv": 0.11902480343048388,
+        "top": 0.9027777777777778,
+        "rel_l2": 0.1285863516369778,
+        "key_bytes": 18432.0,
+        "operator_bytes": 192.0,
+        "seconds": 0.005351527583343341,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "dense-residual": {
+        "logit_rmse": 1.624111255176675,
+        "tv": 0.4415437953024708,
+        "top": 0.5416666666666666,
+        "rel_l2": 0.611762790153162,
+        "key_bytes": 16384.0,
+        "operator_bytes": 32864.0,
+        "seconds": 0.0001949713750314509,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "d-residual": {
+        "logit_rmse": 2.503326572940235,
+        "tv": 0.6420853568774296,
+        "top": 0.3611111111111111,
+        "rel_l2": 1.0780657036376384,
+        "key_bytes": 16384.0,
+        "operator_bytes": 1184.0,
+        "seconds": 0.0016270273819903498,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "p-residual": {
+        "logit_rmse": 1.8933423270726,
+        "tv": 0.5026342521517025,
+        "top": 0.4930555555555556,
+        "rel_l2": 0.6399246869735405,
+        "key_bytes": 16384.0,
+        "operator_bytes": 1696.0,
+        "seconds": 0.0015800935625520651,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      }
+    },
+    "1024-0": {
+      "scalar2": {
+        "logit_rmse": 0.6023780399232179,
+        "tv": 0.20366312955280336,
+        "top": 0.3958333333333333,
+        "rel_l2": 0.27607568622938217,
+        "key_bytes": 20480.0,
+        "operator_bytes": 96.0,
+        "seconds": 0.0052421543748677225,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar3": {
+        "logit_rmse": 0.30700739142932143,
+        "tv": 0.10437321234054732,
+        "top": 0.6041666666666666,
+        "rel_l2": 0.11458806063217647,
+        "key_bytes": 28672.0,
+        "operator_bytes": 128.0,
+        "seconds": 0.0064598343123962974,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar4": {
+        "logit_rmse": 0.1797021166277335,
+        "tv": 0.06577839329742886,
+        "top": 0.6666666666666666,
+        "rel_l2": 0.07660106745775087,
+        "key_bytes": 36864.0,
+        "operator_bytes": 192.0,
+        "seconds": 0.00883368809031203,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "dense-residual": {
+        "logit_rmse": 0.7034746017007397,
+        "tv": 0.23161792827203653,
+        "top": 0.3125,
+        "rel_l2": 0.2964888829663717,
+        "key_bytes": 32768.0,
+        "operator_bytes": 32864.0,
+        "seconds": 0.0003383417777184958,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "d-residual": {
+        "logit_rmse": 1.0115300030263796,
+        "tv": 0.34299227785116937,
+        "top": 0.18055555555555555,
+        "rel_l2": 0.41087027726056685,
+        "key_bytes": 32768.0,
+        "operator_bytes": 1184.0,
+        "seconds": 0.002888221715225983,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "p-residual": {
+        "logit_rmse": 0.8399739289615636,
+        "tv": 0.27483413152613845,
+        "top": 0.3125,
+        "rel_l2": 0.30406773208521515,
+        "key_bytes": 32768.0,
+        "operator_bytes": 1696.0,
+        "seconds": 0.0031463931388013102,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      }
+    },
+    "1024-14": {
+      "scalar2": {
+        "logit_rmse": 1.5693921539450968,
+        "tv": 0.2967473676259018,
+        "top": 0.8958333333333334,
+        "rel_l2": 0.7069037193862892,
+        "key_bytes": 20480.0,
+        "operator_bytes": 96.0,
+        "seconds": 0.005188452861274426,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar3": {
+        "logit_rmse": 0.809667711408543,
+        "tv": 0.16213793363875398,
+        "top": 0.9652777777777778,
+        "rel_l2": 0.3597444005781331,
+        "key_bytes": 28672.0,
+        "operator_bytes": 128.0,
+        "seconds": 0.006311040819355185,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar4": {
+        "logit_rmse": 0.48694513565295605,
+        "tv": 0.09556702551900904,
+        "top": 0.9722222222222222,
+        "rel_l2": 0.21836131648444457,
+        "key_bytes": 36864.0,
+        "operator_bytes": 192.0,
+        "seconds": 0.00854191520138809,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "dense-residual": {
+        "logit_rmse": 1.8620807590996509,
+        "tv": 0.4615480283005902,
+        "top": 0.5833333333333334,
+        "rel_l2": 1.2619303958838313,
+        "key_bytes": 32768.0,
+        "operator_bytes": 32864.0,
+        "seconds": 0.00032408562495018286,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "d-residual": {
+        "logit_rmse": 2.8660753099679024,
+        "tv": 0.6796544526984735,
+        "top": 0.2569444444444444,
+        "rel_l2": 1.9554675847260237,
+        "key_bytes": 32768.0,
+        "operator_bytes": 1184.0,
+        "seconds": 0.0029285841667261695,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "p-residual": {
+        "logit_rmse": 2.176583478903725,
+        "tv": 0.4845140861637375,
+        "top": 0.5486111111111112,
+        "rel_l2": 1.362676305299527,
+        "key_bytes": 32768.0,
+        "operator_bytes": 1696.0,
+        "seconds": 0.0031483852708207552,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      }
+    },
+    "1024-29": {
+      "scalar2": {
+        "logit_rmse": 1.3355107534091777,
+        "tv": 0.3506584651045156,
+        "top": 0.7083333333333334,
+        "rel_l2": 0.4296710442632919,
+        "key_bytes": 20480.0,
+        "operator_bytes": 96.0,
+        "seconds": 0.0052173227222738205,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar3": {
+        "logit_rmse": 0.6962736665094703,
+        "tv": 0.1882479874288272,
+        "top": 0.8055555555555556,
+        "rel_l2": 0.21014077871325304,
+        "key_bytes": 28672.0,
+        "operator_bytes": 128.0,
+        "seconds": 0.006403613118158723,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "scalar4": {
+        "logit_rmse": 0.42534948300352393,
+        "tv": 0.12035679918346659,
+        "top": 0.9027777777777778,
+        "rel_l2": 0.13627163250831917,
+        "key_bytes": 36864.0,
+        "operator_bytes": 192.0,
+        "seconds": 0.008784928638824062,
+        "n": 144,
+        "absolute_gate": false
+      },
+      "dense-residual": {
+        "logit_rmse": 1.5921442266896464,
+        "tv": 0.44096946615473076,
+        "top": 0.5208333333333334,
+        "rel_l2": 0.5776762184887984,
+        "key_bytes": 32768.0,
+        "operator_bytes": 32864.0,
+        "seconds": 0.00034836189594342513,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "d-residual": {
+        "logit_rmse": 2.639050543385929,
+        "tv": 0.6786382130309369,
+        "top": 0.2847222222222222,
+        "rel_l2": 1.0791028257249815,
+        "key_bytes": 32768.0,
+        "operator_bytes": 1184.0,
+        "seconds": 0.0028817676180021103,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      },
+      "p-residual": {
+        "logit_rmse": 2.0269976950606106,
+        "tv": 0.4935589647226505,
+        "top": 0.5486111111111112,
+        "rel_l2": 0.6684359417498685,
+        "key_bytes": 32768.0,
+        "operator_bytes": 1696.0,
+        "seconds": 0.003158433277841747,
+        "n": 144,
+        "absolute_gate": false,
+        "gates": {
+          "tv_vs2": false,
+          "tv_vs3": false,
+          "l2_vs3": false,
+          "top_vs3": false,
+          "bytes": true,
+          "operator": true
+        }
+      }
+    }
+  },
+  "overall": {
+    "scalar2": {
+      "logit_rmse": 1.1331025092954967,
+      "tv": 0.27635508734172765,
+      "top": 0.6473765432098766,
+      "rel_l2": 0.47719265878439,
+      "operator_bytes": 96.0,
+      "absolute_passes": 0,
+      "relative_passes": null
+    },
+    "scalar3": {
+      "logit_rmse": 0.5919774899862863,
+      "tv": 0.14888465507666843,
+      "top": 0.7669753086419753,
+      "rel_l2": 0.23499654232849337,
+      "operator_bytes": 128.0,
+      "absolute_passes": 0,
+      "relative_passes": null
+    },
+    "scalar4": {
+      "logit_rmse": 0.3591467969527231,
+      "tv": 0.09019422983647732,
+      "top": 0.8402777777777778,
+      "rel_l2": 0.13900312982140592,
+      "operator_bytes": 192.0,
+      "absolute_passes": 0,
+      "relative_passes": null
+    },
+    "dense-residual": {
+      "logit_rmse": 1.3601424503597506,
+      "tv": 0.3606686483972507,
+      "top": 0.48919753086419754,
+      "rel_l2": 0.695318105022088,
+      "operator_bytes": 32864.0,
+      "absolute_passes": 0,
+      "relative_passes": 0
+    },
+    "d-residual": {
+      "logit_rmse": 2.1271764032569123,
+      "tv": 0.5456892671287042,
+      "top": 0.27546296296296297,
+      "rel_l2": 1.1639712615650408,
+      "operator_bytes": 1184.0,
+      "absolute_passes": 0,
+      "relative_passes": 0
+    },
+    "p-residual": {
+      "logit_rmse": 1.6378303048685616,
+      "tv": 0.4108482846963458,
+      "top": 0.44058641975308643,
+      "rel_l2": 0.7997303413210177,
+      "operator_bytes": 1696.0,
+      "absolute_passes": 0,
+      "relative_passes": 0
+    }
+  },
+  "capture_timing": {
+    "wall_s": 18.458233841000038,
+    "peak_kib": 1270724
+  },
+  "scoring_timing": {
+    "wall_s": 23.424266115000137,
+    "peak_kib": 43592
+  },
+  "repeat_timing": {
+    "wall_s": 21.389672680999865,
+    "peak_kib": 43620
+  },
+  "non_time_repeat_exact": true,
+  "semantic_receipt_sha256": "ba1cbea543b92b2fbae9718266f2f5962c9be5603df629252f7dffe43a0a2430",
+  "repeat_receipt_sha256": "3f07e8a2eefbe3057d33b852bfc8614c9b1385d32e724d146a60dd181e095601"
+}

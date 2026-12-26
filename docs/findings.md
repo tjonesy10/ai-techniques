@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 43 |
 | `experiments` | 145 |
 | `discoveries` | 25 |
-| `runs` | 138 |
+| `runs` | 139 |
 | `preregistrations` | 145 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 145 (8 planned, 60 development completed, 39 held-out completed). Runs: 138 (136 completed, 2 aborted).
+Experiments: 145 (7 planned, 60 development completed, 39 held-out completed). Runs: 139 (137 completed, 2 aborted).
 
 ## Negative and cautionary results
 
@@ -204,4 +204,4 @@ A negative result is retained; it is not a missing experiment.
 | X142 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Fixed short P0 prompt, development-selected one of four contexts, lexical match; both-order agreement. | Frozen 135M model development-only prompt selection and constrained proposals | P2 gains 43 both-order correct by near-universal abstention, 0/48 relevant; 2 of 4 gates pass, no utility or selective gate. P0 agrees on 33 wrong drafted choices. | Dev 82.408s; test 104.995s; dev/test repeats 80.840/92.272s; test peak 1253216 KiB. Actual prompt tokens recorded. | [run](../runs/X142-heldout-001/README.md) · [protocol](frozen-prompt-selection-protocol.md) |
 | X143 | D | — | Q03 Memory; Q05 Creativity; Q13 Computational and operational efficiency; Q14 C… | Same FP32 frozen checkpoint and cache; BF16 and symmetric INT8 reference cache storage with FP32 reconstruction. | Frozen 135M model persistent KV precision and whole-process memory | negative | Preparation 9.24s; initial scoring arms 39.07/38.93/34.43s; repeat 39.78/39.09/42.46s. Peak scoring RSS 1,260,560 KiB, preparation 2,873,744 KiB; failed preflight and audit includ… | [run](../runs/X143-heldout-001/README.md) · [protocol](kv-precision-ram-protocol.md) |
 | X144 | D | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Exact full precision, dense Gaussian QJL, single RHT and Gaussian-Hadamard prototype. | Paired Fast QJL estimator and attention distortion diagnostic | negative | Candidate 4.132s, repeat 3.935s, peak 26,696 KiB; independent audit completed; exact receipt checksum repeated. Arm timings exclude operator generation and JSON I/O, shared genera… | [run](../runs/X144-heldout-001/README.md) · [protocol](fast-qjl-protocol.md) |
-| X145 | — | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Native exact attention, fixed 2/3/4-bit rotated scalar estimators, dense QJL residual. | Residual key sketches on frozen language-model attention traces | planned | — | planned; no run |
+| X145 | D | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Native exact attention, fixed 2/3/4-bit rotated scalar estimators, dense QJL residual. | Residual key sketches on frozen language-model attention traces | negative | Capture 18.458s peak 1,270,724 KiB; scoring 23.424s peak 43,592 KiB; repeat 21.390s peak 43,620 KiB. Audit time included in timestamp but not separately instrumented. | [run](../runs/X145-heldout-001/README.md) · [protocol](residual-key-sketch-protocol.md) |

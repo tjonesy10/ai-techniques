@@ -14,6 +14,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 - Reviewed [Fast QJL](fast-qjl.md) and added D-FQJL/P-FQJL to Q20; theoretical guarantees distinguished from unmeasured CUDA claims. CPU estimator audit follows X143.
 - Added [per-layer memory](per-layer-memory.md), contrasting unigram and N-gram PLE, Engram and editable external retrieval. Kept reported serving costs distinct from trained quality.
 - Added [Chorus, Ember and SlackTier](shared-table-deadline-placement.md) to Q20; next compare representation sharing, packed I/O and measured deadline scheduling. [X144](../runs/X144-heldout-001/README.md) completed: P-FQJL passes 3/6 matched shape gates, D-FQJL 0/6; per-query attention distortion remains despite empirical mean-bias checks.
+- [X145](../runs/X145-heldout-001/README.md) completed: 162 real attention traces, simple residual sketches fail all nine quality strata. Native low-bit methods and deadline-aware lookup remain open.
 
 - Maintainer supplied architecture/RAM overview; added Q20 [inference RAM frontier](inference-ram-frontier.md), five architectural pillars and four reviewed primary source mechanisms. Test actual resident memory, not active parameters or theoretical model size.
 
