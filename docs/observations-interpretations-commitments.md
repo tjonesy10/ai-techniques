@@ -39,6 +39,9 @@ Key design principle: an interpretation never overwrites its observation, and a 
 
 - [X248](../runs/X248-heldout-001/README.md): a new author-labelled temporal-ambiguity benchmark yielded70.11% held-out classification accuracy for a 470KB combined text specialist, but 265 wrong routes at its ordinary decision threshold. Neither calibration-selected policy could release any question at the registered precision/coverage gate. Detection alone cannot resolve intended cutoff or authority; use explicit alternatives or clarification, then exact source verification.
 
+- [X249–X250](../runs/X249-heldout-001/README.md): clarifying and actually using the reply are distinct capabilities. Full concatenated clarification hit zero disjoint pairs; polarity-aware focus hit12/52. A learned ranker did not improve paired top1 on separate validation. Even correct intent-conditioned retrieval does not certify the answer.
+- [X251](../runs/X251-heldout-001/README.md): question-only in-domain detector beat source-augmented balanced accuracy (82.36% vs82.03%), while both admitted wrong routes. Cross-domain calibration precision fell96.35%→82.04%. Keep uncertainty explicit and bind the actual clarification reply to exact scope before verification.
+
 ## Minimal implementation contract
 
 Start with portable records, no compulsory graph database, model family, or agent framework.
