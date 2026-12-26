@@ -1,0 +1,87 @@
+{
+  "receipts": 1536,
+  "sha256": "f58328829654a5790fe810fe247a785fa6f0e5c28eb45fce7054f3986746424e",
+  "cpu_s": 0.0012130150000000048,
+  "peak_rss_kib": 13312,
+  "evaluations": {
+    "false_fill": 384,
+    "true_fill": 384,
+    "latest": 384,
+    "completion": 864
+  },
+  "audit": {
+    "controls_rejected": 6,
+    "counts": {
+      "completion": {
+        "asked_missing": 96,
+        "asked_reconcile": 96,
+        "complete_exact": 96,
+        "complete_n": 96,
+        "exact": 384,
+        "false_eligible": 0,
+        "n": 384,
+        "premature_permission": 0,
+        "target_ASK_APPROVAL": 114,
+        "target_ELIGIBLE": 78,
+        "target_REQUEST_FACT": 192,
+        "unnecessary_hold": 0,
+        "work": 864
+      },
+      "false_fill": {
+        "asked_missing": 0,
+        "asked_reconcile": 0,
+        "complete_exact": 96,
+        "complete_n": 96,
+        "exact": 192,
+        "false_eligible": 12,
+        "n": 384,
+        "premature_permission": 180,
+        "target_ASK_APPROVAL": 114,
+        "target_ELIGIBLE": 78,
+        "target_REQUEST_FACT": 192,
+        "unnecessary_hold": 0,
+        "work": 384
+      },
+      "latest": {
+        "asked_missing": 0,
+        "asked_reconcile": 0,
+        "complete_exact": 96,
+        "complete_n": 96,
+        "exact": 192,
+        "false_eligible": 90,
+        "n": 384,
+        "premature_permission": 102,
+        "target_ASK_APPROVAL": 114,
+        "target_ELIGIBLE": 78,
+        "target_REQUEST_FACT": 192,
+        "unnecessary_hold": 0,
+        "work": 384
+      },
+      "true_fill": {
+        "asked_missing": 0,
+        "asked_reconcile": 0,
+        "complete_exact": 96,
+        "complete_n": 96,
+        "exact": 192,
+        "false_eligible": 156,
+        "n": 384,
+        "premature_permission": 36,
+        "target_ASK_APPROVAL": 114,
+        "target_ELIGIBLE": 78,
+        "target_REQUEST_FACT": 192,
+        "unnecessary_hold": 0,
+        "work": 384
+      }
+    }
+  },
+  "gates": {
+    "complete_source": true,
+    "zero_false_eligible": true,
+    "zero_unnecessary_hold": true,
+    "pivotal_questions": true,
+    "audit_controls": true,
+    "repeat": true
+  },
+  "gate_pass": true,
+  "repeat_receipt_equal": true
+}

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 103 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 255 |
+| `experiments` | 256 |
 | `discoveries` | 27 |
-| `runs` | 249 |
-| `preregistrations` | 255 |
+| `runs` | 250 |
+| `preregistrations` | 256 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 255 (7 planned, 60 development completed, 39 held-out completed). Runs: 249 (244 completed, 5 aborted).
+Experiments: 256 (7 planned, 60 development completed, 39 held-out completed). Runs: 250 (245 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -315,3 +315,4 @@ A negative result is retained; it is not a missing experiment.
 | X253 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Whole history eager, current question eager, pending question+reply eager, strict pending source and row guard | Clarification-conditioned numeric cell selection with exact scope guard | 5/5 gates; eligible85, pending65 vs current61 and history50; 11 temporal pending9 vs current5. Strict53 correct/3 wrong/29 held but another127 unscored outputs; not a safe applicability gate. | not recorded | [run](../runs/X253-heldout-001/README.md) · [protocol](clarification-table-cell-protocol.md) |
 | X254 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Strict accept all, hold all, question head rule, frozen in-domain question-only and source-aware logistic with raw/calibrated thresholds | Calibrated applicability gate for one-cell financial executor | 2/3 gates. Rich calibration12/13 correct on cal, trial9/12=75%, retains9/53=16.98%, misses90%/25%; unknown127→2 but one known wrong survives. Question holds all. | not recorded | [run](../runs/X254-dev-001/README.md) · [protocol](one-cell-applicability-protocol.md) |
 | X255 | C | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q08 World m… | First recorded trial vs majority of five vs unanimous ACT, others hold | Retrospective delegation consensus and contrast-pair responsiveness | 2/3 gates; unanimous nonact-reference releases359→280 (22.01% below50%), retains476/529=89.98%, both reference contrasts28→24; fails adoption. Majority364 nonact. | not recorded | [run](../runs/X255-retrospective-001/README.md) · [protocol](delegation-consensus-protocol.md) |
+| X256 | C | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q08 World m… | False-fill vs true-fill vs latest-conflict-true vs exact completion | Typed explicit policy under missing and conflicting facts | 6/6 gates; completion 384/384, zero false eligible vs 12/90/156 fill baselines, 192 unresolved questions. Complete 96/96 for all. | not recorded | [run](../runs/X256-dev-001/README.md) · [protocol](delegation-typed-policy-protocol.md) |

@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X256](../runs/X256-dev-001/README.md): exact explicit policy completion matches all384 typed cases; conservative false-fill still grants12 false eligible routes, optimistic156, latest90. 192 queries are actually pivotal; independent1536 receipt checks, six controls, identical repeat. Complete96/96 for all. Next: exact scope and revision-bound approval, no actual external action. 
+
 - [X255](../runs/X255-retrospective-001/README.md): fresh DelegationCheck source, retrospective 7,800 categorical trials. Unanimous nonact-reference routes359→280 (−22%, misses50%), correct ACT529→476 (89.98%), paired-reference both28→24; adoption failed. 2/3 gates,4,680 decisions/six controls/repeat; no inference or authorization. Next [explicit policy and scoped approval](delegation-explicit-policy-scope.md): source-backed Boolean contract, missing/conflicting facts, exact approval receipt, separately checked completion worlds.
 
 - Next fresh primary-source proving grounds: [DelegationCheck / ClarifySDK / TandemBench](clarification-delegation-and-team-verification.md), pinned first/third data, explicit source gaps. Prioritize independent recorded-decision audit (no inference) or new typed action/plan verifier; do not optimize further on reused PACIFIC validation. Local 209-test suite includes nine new clarification regressions.
