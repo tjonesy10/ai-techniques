@@ -1,0 +1,114 @@
+{
+  "gates": {
+    "nonregression": true,
+    "prefix_exact": true,
+    "controls": true
+  },
+  "gate_pass": true,
+  "counts": {
+    "complete_preserved": 1197,
+    "synthetic_cases": 1154,
+    "synthetic_exact": 1154,
+    "synthetic_recovered_rows": 125,
+    "recovered_calls": 982,
+    "recovered_rows": 1100,
+    "strict_regression": 0,
+    "new_confirmed": 55,
+    "earlier_exposure": 0,
+    "eligible": 131,
+    "old_strict": 49,
+    "new_strict": 104,
+    "new_text": 115,
+    "indexed_direct_agreement": 131
+  },
+  "per_run": {
+    "lb1-rz-w09-fable-5-2-a2": {
+      "eligible": 13,
+      "old_strict": 9,
+      "new_strict": 10
+    },
+    "lb1-rz-w09-gpt-6.2-astra-a3": {
+      "eligible": 10,
+      "old_strict": 1,
+      "new_strict": 9
+    },
+    "lb1-rz-w116-fable-5-2-a2": {
+      "eligible": 19,
+      "old_strict": 14,
+      "new_strict": 15
+    },
+    "lb1-rz-w116-gpt-6.2-astra-a3": {
+      "eligible": 23,
+      "old_strict": 1,
+      "new_strict": 20
+    },
+    "lb1-rz-w13-fable-5-2-s2": {
+      "eligible": 7,
+      "old_strict": 0,
+      "new_strict": 4
+    },
+    "lb1-rz-w13-gpt-6.2-astra-a3": {
+      "eligible": 6,
+      "old_strict": 0,
+      "new_strict": 5
+    },
+    "lb1-rz-w148-fable-5-2-s2": {
+      "eligible": 4,
+      "old_strict": 3,
+      "new_strict": 3
+    },
+    "lb1-rz-w148-gpt-6.2-astra-a3": {
+      "eligible": 5,
+      "old_strict": 0,
+      "new_strict": 3
+    },
+    "lb1-rz-w158-fable-5-2-a2": {
+      "eligible": 4,
+      "old_strict": 2,
+      "new_strict": 3
+    },
+    "lb1-rz-w158-gpt-6.2-astra-a2": {
+      "eligible": 2,
+      "old_strict": 0,
+      "new_strict": 1
+    },
+    "lb1-rz-w170-fable-5-2-s2": {
+      "eligible": 4,
+      "old_strict": 2,
+      "new_strict": 3
+    },
+    "lb1-rz-w170-gpt-6.2-astra-a2": {
+      "eligible": 2,
+      "old_strict": 0,
+      "new_strict": 2
+    },
+    "lb1-rz-w180-fable-5-2-s2": {
+      "eligible": 1,
+      "old_strict": 1,
+      "new_strict": 1
+    },
+    "lb1-rz-w180-gpt-6.2-astra-a2": {
+      "eligible": 5,
+      "old_strict": 1,
+      "new_strict": 5
+    },
+    "lb1-rz-w197-fable-5-2-s2": {
+      "eligible": 10,
+      "old_strict": 3,
+      "new_strict": 4
+    },
+    "lb1-rz-w197-gpt-6.2-astra-a2": {
+      "eligible": 16,
+      "old_strict": 12,
+      "new_strict": 16
+    }
+  },
+  "controls_rejected": 6,
+  "timing": {
+    "index_build_s": 0.062743277001573,
+    "index_query_s": 0.0009043150012075785,
+    "brute_query_s": 0.0018400510016363114
+  },
+  "wall_s": 0.278298621000431,
+  "peak_rss_kib": 25520
+}

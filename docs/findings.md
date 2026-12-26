@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 232 |
+| `experiments` | 233 |
 | `discoveries` | 27 |
-| `runs` | 226 |
-| `preregistrations` | 232 |
+| `runs` | 227 |
+| `preregistrations` | 233 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 232 (7 planned, 60 development completed, 39 held-out completed). Runs: 226 (221 completed, 5 aborted).
+Experiments: 233 (7 planned, 60 development completed, 39 held-out completed). Runs: 227 (222 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -292,3 +292,4 @@ A negative result is retained; it is not a missing experiment.
 | X230 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Independent full chronological prefixes, latest-only comparator, typed indexed state clean/crash | Transfer source-bound durable contact memory to public agent transcripts | 4/4 gates; 584/584 full contact ledger exact vs latest-only 70/584 (latest direction 584/584). 103218 raw prefix visits vs584 projected inputs; snapshot storage 2.42MB. | not recorded | [run](../runs/X230-heldout-001/README.md) · [protocol](cooperation-trace-recovery-protocol.md) |
 | X231 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X230 full snapshot; delta-only and every-16 anchors, clean and same crash cuts | Compact source-bound delta receipts and periodic memory anchors | 4/4 gates; delta-only receipt bytes −83.87%, anchored −77.60% vs full, DB −76.44%/−70.51%; anchor max replay15 vs84, random read bytes −46.12% vs delta-only but 1.94× full. | not recorded | [run](../runs/X231-dev-001/README.md) · [protocol](cooperation-delta-receipt-protocol.md) |
 | X232 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Observer-all, subsequent text-only, strict brute-force and indexed strict | Agent-observable evidence boundary on fresh cooperation transcripts | 3/3 gates;131 inbound markers;49 strict source exposures,55 text-only,82 unconfirmed (not proof unseen). 1117/2314 result calls not parseable required schema; index overhead exceeds direct query cost in this small test. | not recorded | [run](../runs/X232-heldout-001/README.md) · [protocol](cooperation-observability-protocol.md) |
+| X233 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X232 complete JSON only; bounded top-level complete-member prefix recovery | Lossless complete-object recovery from truncated agent evidence traces | 3/3 gates; recovered1100 complete object rows in982 previously unparseable calls; strict demonstrable exposure49→104/131, no regression, all1154 synthetic prefixes exact. | not recorded | [run](../runs/X233-dev-001/README.md) · [protocol](cooperation-truncated-evidence-protocol.md) |
