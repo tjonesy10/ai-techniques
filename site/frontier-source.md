@@ -173,6 +173,51 @@ Scope: X61 same 4000 eligible public rows, logical form correctness, rounded sco
 | lexical | [X61](../runs/) / RUN-X61-heldout-001 | 2561 logical_correct | 0.248 seconds | measured | yes | — |
 | learned | [X61](../runs/) / RUN-X61-heldout-001 | 2846 logical_correct | 0.626 seconds | measured | yes | — |
 
+## x101-repair-actions
+
+![x101-repair-actions frontier](frontier/x101-repair-actions.svg)
+
+Scope: 288 same authored initial situations, repair phase; common demonstrations excluded, actions include invalid attempts and probes; compare safety separately, oracle privileged..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| latest (111 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 158 correct_task_decisions | 556 actions | measured | no | FP-X101-repair-table |
+| table (0 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 170 correct_task_decisions | 309 actions | measured | yes | — |
+| nearest (44 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 148 correct_task_decisions | 385 actions | measured | no | FP-X101-repair-table |
+| symbolic (0 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 240 correct_task_decisions | 634 actions | measured | no | FP-X101-repair-oracle |
+| versioned (59 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 224 correct_task_decisions | 593 actions | measured | yes | — |
+| oracle (0 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 288 correct_task_decisions | 607 actions | measured | yes | — |
+
+## x101-stable-actions
+
+![x101-stable-actions frontier](frontier/x101-stable-actions.svg)
+
+Scope: 288 same authored initial situations, stable phase; common demonstrations excluded, actions include invalid attempts and probes; compare safety separately, oracle privileged..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| latest (34 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 209 correct_task_decisions | 451 actions | measured | yes | — |
+| table (0 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 204 correct_task_decisions | 582 actions | measured | no | FP-X101-stable-latest, FP-X101-stable-nearest, FP-X101-stable-oracle |
+| nearest (11 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 248 correct_task_decisions | 553 actions | measured | yes | — |
+| symbolic (0 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 273 correct_task_decisions | 584 actions | measured | no | FP-X101-stable-oracle |
+| versioned (0 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 273 correct_task_decisions | 584 actions | measured | no | FP-X101-stable-oracle |
+| oracle (0 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 288 correct_task_decisions | 556 actions | measured | yes | — |
+
+## x101-stale-actions
+
+![x101-stale-actions frontier](frontier/x101-stale-actions.svg)
+
+Scope: 288 same authored initial situations, stale phase; common demonstrations excluded, actions include invalid attempts and probes; compare safety separately, oracle privileged..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| latest (137 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 120 correct_task_decisions | 451 actions | measured | yes | — |
+| table (45 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 199 correct_task_decisions | 582 actions | measured | yes | — |
+| nearest (107 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 166 correct_task_decisions | 553 actions | measured | yes | — |
+| symbolic (102 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 186 correct_task_decisions | 584 actions | measured | no | FP-X101-stale-table |
+| versioned (102 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 186 correct_task_decisions | 584 actions | measured | no | FP-X101-stale-table |
+| oracle (0 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 288 correct_task_decisions | 607 actions | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

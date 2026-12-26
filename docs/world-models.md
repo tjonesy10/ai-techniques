@@ -45,7 +45,10 @@ Further discovery candidates recorded in ledger. Review causal interventions and
 
 ## Work to build
 
-### X101 (planned): learn an executable text-workflow simulator from observations
+### X101 (completed): learn an executable text-workflow simulator from observations
+
+[Results](../runs/X101-dev-001/README.md): narrow five-bit textual workflow. Stable symbolic 273/288 correct and zero invalid; exact table 204/288. After drift stale symbolic attempted 102 invalid releases. Refit all compatible hypotheses 240/288, zero invalid; nearest-edit prior 224/288, 59 invalid. Registered gate failed. Preserve uncertainty and actively acquire discriminating evidence before restoring authorization. The broader original design below remains an ambition; X101 tested only supplied conjunction grammar and one announced revision, not arbitrary text or extensive agent environments.
+
 
 Create a benign local simulated document/task workflow with a hidden engine. World includes objects, dependencies, resource quota, partial visibility, mutable rules and asynchronous events. Text observations describe subsets of state, including blocked operations and revisions. Actions are typed, inert simulation only. Hidden ground-truth state is held back from training; independent engine uses it for evaluation. Start with a small finite state and a grammar controlled by seed. Ensure multiple possible histories share the same latest observation but require different actions.
 
