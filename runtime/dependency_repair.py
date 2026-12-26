@@ -56,14 +56,17 @@ class Catalog:
         return python_ok,edges
 
 class Planner:
-    def __init__(self,catalog,py):
+    def __init__(self,catalog,py,allowed=None):
         self.c=catalog
+        self.allowed={n:frozenset(vs) for n,vs in (catalog.versions if allowed is None else allowed).items()}
+        if set(self.allowed)!=set(catalog.names) or any(not vs.issubset(catalog.versions[n]) for n,vs in self.allowed.items()):
+            raise ValueError("invalid allowed catalog")
         self.py=py
         self.py_ok,self.edges=catalog.compile(py)
     def valid(self,assignment,goal):
         c=self.c
         return (set(assignment)==set(c.names) and all(assignment.get(n)==v for n,v in goal.items())
-            and all((n,v) in c.rows and self.py_ok[n,v] for n,v in assignment.items())
+            and all((n,v) in c.rows and v in self.allowed[n] and self.py_ok[n,v] for n,v in assignment.items())
             and all(assignment[dest] in allowed for n,v in assignment.items() for dest,allowed in self.edges[n,v]))
     def objective(self,plan,before):
         return (sum(plan[n]!=before[n] for n in self.c.names),tuple(self.c.versions[n].index(plan[n]) for n in self.c.names))
@@ -71,7 +74,7 @@ class Planner:
         c=self.c
         if set(before)!=set(c.names) or any((n,v) not in c.rows for n,v in before.items()) or any((n,v) not in c.rows for n,v in goal.items()):
             raise ValueError("unknown inventory or goal version")
-        domains={n:[v for v in c.versions[n] if self.py_ok[n,v] and (n not in goal or v==goal[n])] for n in c.names}
+        domains={n:[v for v in c.versions[n] if v in self.allowed[n] and self.py_ok[n,v] and (n not in goal or v==goal[n])] for n in c.names}
         best=None
         best_key=None
         nodes=0
