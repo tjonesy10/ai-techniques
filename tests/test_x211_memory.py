@@ -9,6 +9,8 @@ class SourceBoundTests(unittest.TestCase):
         source=[e(1),e(2)];rows=[encode(x) for x in source]
         self.assertEqual(fingerprint(rows),commitment(source))
         self.assertEqual(project('case',rows),projection('case',source))
+        self.assertEqual(project('case',list(reversed(rows))),projection('case',source))
+        self.assertEqual(projection('case',list(reversed(source))),projection('case',source))
         altered=e(2);altered['payload']['event']['revision']=9
         self.assertNotEqual(fingerprint(rows),fingerprint([rows[0],encode(altered)]))
         for v in ('stale','mutated','alien','duplicate'):

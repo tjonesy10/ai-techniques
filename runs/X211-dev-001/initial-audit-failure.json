@@ -1,0 +1,258 @@
+{
+  "status": "audit_failed",
+  "runner_commit": "0cbdcedc12d2f28542b6c59fc2c8defe857dfa1d",
+  "first_mismatch_row": 34,
+  "seed": "1007",
+  "day": 2,
+  "variant": "alien",
+  "field": "unverified projection digest",
+  "expected_digest": "326416ae0baec90514a73ee41e92cc22a079fd1b36926672af80a4d1c7be5e17",
+  "actual_digest": "98ddb1d6d20b1493e93fbaf56d550a3cfcbbd1b3bf57193ca74033dbfba8f569",
+  "reason": "Alien replacement can make list order nonchronological. Runner selected last presented event per key while audit selects greatest original sequence; both must use latest source sequence, including last-event field. Registered gates and interventions unchanged. Keep initial attempt resource cost and receipt hashes.",
+  "first": {
+    "receipt_sha256": "1c698bcd3e418cef0bc72ab67740ac522866b6783cfb2cba9de0765ec1e05410",
+    "rows": 10635,
+    "elapsed": {
+      "full": 0.1558849539719631,
+      "unverified": 0.053152501998738444,
+      "verified": 0.16630413202119598
+    },
+    "overhead": {
+      "1007": {
+        "ingest_rows": 584,
+        "ingest_bytes": 157620,
+        "peak_index_payload_bytes": 157620,
+        "peak_head_digest_payload_bytes": 4182
+      },
+      "4242": {
+        "ingest_rows": 469,
+        "ingest_bytes": 126411,
+        "peak_index_payload_bytes": 126411,
+        "peak_head_digest_payload_bytes": 3772
+      },
+      "9828": {
+        "ingest_rows": 515,
+        "ingest_bytes": 138984,
+        "peak_index_payload_bytes": 138984,
+        "peak_head_digest_payload_bytes": 4059
+      }
+    },
+    "totals": {
+      "alien/full": {
+        "rows": 614338,
+        "bytes": 165219101,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "alien/unverified": {
+        "rows": 8344,
+        "bytes": 2208994,
+        "correct": 0,
+        "queries": 2127
+      },
+      "alien/verified": {
+        "rows": 622682,
+        "bytes": 167428095,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "clean/full": {
+        "rows": 614338,
+        "bytes": 165219101,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "clean/unverified": {
+        "rows": 8344,
+        "bytes": 2240230,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "clean/verified": {
+        "rows": 8344,
+        "bytes": 2240230,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "duplicate/full": {
+        "rows": 614338,
+        "bytes": 165219101,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "duplicate/unverified": {
+        "rows": 10471,
+        "bytes": 2813851,
+        "correct": 0,
+        "queries": 2127
+      },
+      "duplicate/verified": {
+        "rows": 624809,
+        "bytes": 168032952,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "mutated/full": {
+        "rows": 614338,
+        "bytes": 165219101,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "mutated/unverified": {
+        "rows": 8344,
+        "bytes": 2257246,
+        "correct": 0,
+        "queries": 2127
+      },
+      "mutated/verified": {
+        "rows": 622682,
+        "bytes": 167476347,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "stale/full": {
+        "rows": 614338,
+        "bytes": 165219101,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "stale/unverified": {
+        "rows": 6217,
+        "bytes": 1666609,
+        "correct": 0,
+        "queries": 2127
+      },
+      "stale/verified": {
+        "rows": 620555,
+        "bytes": 166885710,
+        "correct": 2127,
+        "queries": 2127
+      }
+    },
+    "wall_s": 1.2220030640000914,
+    "peak_rss_kib": 45824
+  },
+  "repeat": {
+    "receipt_sha256": "1c698bcd3e418cef0bc72ab67740ac522866b6783cfb2cba9de0765ec1e05410",
+    "rows": 10635,
+    "elapsed": {
+      "full": 0.16605755097634756,
+      "unverified": 0.057552553996629285,
+      "verified": 0.1883551160017305
+    },
+    "overhead": {
+      "1007": {
+        "ingest_rows": 584,
+        "ingest_bytes": 157620,
+        "peak_index_payload_bytes": 157620,
+        "peak_head_digest_payload_bytes": 4182
+      },
+      "4242": {
+        "ingest_rows": 469,
+        "ingest_bytes": 126411,
+        "peak_index_payload_bytes": 126411,
+        "peak_head_digest_payload_bytes": 3772
+      },
+      "9828": {
+        "ingest_rows": 515,
+        "ingest_bytes": 138984,
+        "peak_index_payload_bytes": 138984,
+        "peak_head_digest_payload_bytes": 4059
+      }
+    },
+    "totals": {
+      "alien/full": {
+        "rows": 614338,
+        "bytes": 165219101,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "alien/unverified": {
+        "rows": 8344,
+        "bytes": 2208994,
+        "correct": 0,
+        "queries": 2127
+      },
+      "alien/verified": {
+        "rows": 622682,
+        "bytes": 167428095,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "clean/full": {
+        "rows": 614338,
+        "bytes": 165219101,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "clean/unverified": {
+        "rows": 8344,
+        "bytes": 2240230,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "clean/verified": {
+        "rows": 8344,
+        "bytes": 2240230,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "duplicate/full": {
+        "rows": 614338,
+        "bytes": 165219101,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "duplicate/unverified": {
+        "rows": 10471,
+        "bytes": 2813851,
+        "correct": 0,
+        "queries": 2127
+      },
+      "duplicate/verified": {
+        "rows": 624809,
+        "bytes": 168032952,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "mutated/full": {
+        "rows": 614338,
+        "bytes": 165219101,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "mutated/unverified": {
+        "rows": 8344,
+        "bytes": 2257246,
+        "correct": 0,
+        "queries": 2127
+      },
+      "mutated/verified": {
+        "rows": 622682,
+        "bytes": 167476347,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "stale/full": {
+        "rows": 614338,
+        "bytes": 165219101,
+        "correct": 2127,
+        "queries": 2127
+      },
+      "stale/unverified": {
+        "rows": 6217,
+        "bytes": 1666609,
+        "correct": 0,
+        "queries": 2127
+      },
+      "stale/verified": {
+        "rows": 620555,
+        "bytes": 166885710,
+        "correct": 2127,
+        "queries": 2127
+      }
+    },
+    "wall_s": 1.3253244630000154,
+    "peak_rss_kib": 45820
+  }
+}

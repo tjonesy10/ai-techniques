@@ -13,12 +13,13 @@ def project(case,rows):
     def event(row):
         e=row[0];v=e['payload']['event']
         return dict(id=e['event_id'],source=v['source'],revision=v['revision'],epoch=v['epoch'],day=e['day'],sequence=e['sequence_no'])
+    ordered=sorted(rows,key=lambda row:row[0]['sequence_no'])
     latest={};pause=None
-    for row in rows:
+    for row in ordered:
         v=row[0]['payload']['event'];key=(v['kind'],v['subject'] or '')
         latest[key]=event(row)
         if v['kind'] in ('pause_requested','resume_requested'):pause={'kind':v['kind'],**event(row)}
-    return dict(case=case,count=len(rows),last=event(rows[-1]),pause_resume=pause,
+    return dict(case=case,count=len(rows),last=event(ordered[-1]),pause_resume=pause,
                 latest=[dict(kind=k[0],subject=k[1] or None,**latest[k]) for k in sorted(latest)])
 def fingerprint(rows):
     h=hashlib.sha256()

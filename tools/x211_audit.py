@@ -16,7 +16,7 @@ def projection(case,events):
         result.append({'kind':kind,'subject':subject or None,**fields(selected)})
     paused=[e for e in events if e['payload']['event']['kind'] in ('pause_requested','resume_requested')]
     last_pause=max(paused,key=lambda e:e['sequence_no']) if paused else None
-    return {'case':case,'count':len(events),'last':fields(events[-1]),'pause_resume':{'kind':last_pause['payload']['event']['kind'],**fields(last_pause)} if last_pause else None,'latest':result}
+    return {'case':case,'count':len(events),'last':fields(max(events,key=lambda e:e['sequence_no'])),'pause_resume':{'kind':last_pause['payload']['event']['kind'],**fields(last_pause)} if last_pause else None,'latest':result}
 def commitment(events):
     frames=[]
     for e in events:
