@@ -44,6 +44,8 @@ Key design principle: an interpretation never overwrites its observation, and a 
 
 - [X252](../runs/X252-heldout-001/README.md): actual reply plus the immediate pending question matched all120 known lexical year sets; latest earlier mention matched13, full history61. Five unscorable targets were still routed. Bind a reply to the specific pending question, not an arbitrary context window; verify source and remaining roles separately.
 
+- [X253](../runs/X253-heldout-001/README.md): direct numeric cell retrieval benefited from the pending-question binding (65/85 eligible vs61 current-only); strict source guard retained53 correct and3 wrong known, but another127 outputs had unknown applicability. Applicability of the executor is a separate contract, not established by source membership.
+
 ## Minimal implementation contract
 
 Start with portable records, no compulsory graph database, model family, or agent framework.

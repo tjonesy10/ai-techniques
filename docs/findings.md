@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 100 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 252 |
+| `experiments` | 253 |
 | `discoveries` | 27 |
-| `runs` | 246 |
-| `preregistrations` | 252 |
+| `runs` | 247 |
+| `preregistrations` | 253 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 252 (7 planned, 60 development completed, 39 held-out completed). Runs: 246 (241 completed, 5 aborted).
+Experiments: 253 (7 planned, 60 development completed, 39 held-out completed). Runs: 247 (242 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -312,3 +312,4 @@ A negative result is retained; it is not a missing experiment.
 | X250 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Frozen history BM25 and polarity-aware BM25; tiny 21-feature logistic with source-only lexical statistics | Learned clarification branch evidence ranker versus frozen lexical focus | 3/5 gates, both quality gates fail; learned 36/104 branch and4/37 pair at1 vs polarity35 and5; top3 +5/104=4.81pp, below5pp gate and more actual selected words. Simple focus preferred. | not recorded | [run](../runs/X250-heldout-001/README.md) · [protocol](clarification-learned-branch-protocol.md) |
 | X251 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Route-all, year rule, Abg question-only transfer, PACIFIC question-only, history, history+source numeric features, frozen calibrated routing | Financial clarification routing with context and cross-domain transfer | 2/4 gates; source balanced82.03% vs question82.36%, source calibration precision95.14% coverage76.84% ambiguity recall76.88% below80%; question baseline passes numerical conditions but still64 wrong routes. Transfer pre… | not recorded | [run](../runs/X251-heldout-001/README.md) · [protocol](financial-clarification-routing-protocol.md) |
 | X252 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Prior question, latest prior mention, all history/reply union, reply, immediate question/reply union, date recovery, source guard | Explicit year scope binding following financial clarifications | 5/5 gates; direct reply117/120 vs prior13/120, narrow immediate question+reply120/120, source guard116/120 and zero known wrong; five unknown targets still routed, one guard false hold. | not recorded | [run](../runs/X252-heldout-001/README.md) · [protocol](clarification-year-binding-protocol.md) |
+| X253 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Whole history eager, current question eager, pending question+reply eager, strict pending source and row guard | Clarification-conditioned numeric cell selection with exact scope guard | 5/5 gates; eligible85, pending65 vs current61 and history50; 11 temporal pending9 vs current5. Strict53 correct/3 wrong/29 held but another127 unscored outputs; not a safe applicability gate. | not recorded | [run](../runs/X253-heldout-001/README.md) · [protocol](clarification-table-cell-protocol.md) |

@@ -1,0 +1,155 @@
+{
+  "audit": {
+    "controls_rejected": 6,
+    "decisions": 7928,
+    "policies": {
+      "current": {
+        "correct": 61,
+        "duplicate_value_correct": 5,
+        "hold": 9,
+        "unknown_hold": 1395,
+        "unknown_route": 502,
+        "value_only": 61,
+        "wrong": 15
+      },
+      "history": {
+        "correct": 50,
+        "duplicate_value_correct": 4,
+        "hold": 9,
+        "unknown_hold": 1395,
+        "unknown_route": 502,
+        "value_only": 50,
+        "wrong": 26
+      },
+      "pending": {
+        "correct": 65,
+        "duplicate_value_correct": 5,
+        "hold": 9,
+        "unknown_hold": 1396,
+        "unknown_route": 501,
+        "value_only": 65,
+        "wrong": 11
+      },
+      "strict": {
+        "correct": 53,
+        "duplicate_value_correct": 4,
+        "hold": 29,
+        "unknown_hold": 1770,
+        "unknown_route": 127,
+        "value_only": 53,
+        "wrong": 3
+      }
+    },
+    "rows": 1982,
+    "temporal_policies": {
+      "current": {
+        "correct": 5,
+        "hold": 2,
+        "unknown_hold": 79,
+        "unknown_route": 40,
+        "wrong": 4
+      },
+      "history": {
+        "correct": 7,
+        "hold": 2,
+        "unknown_hold": 79,
+        "unknown_route": 40,
+        "wrong": 2
+      },
+      "pending": {
+        "correct": 9,
+        "hold": 2,
+        "unknown_hold": 80,
+        "unknown_route": 39
+      },
+      "strict": {
+        "correct": 6,
+        "hold": 5,
+        "unknown_hold": 100,
+        "unknown_route": 19
+      }
+    }
+  },
+  "eligible": 85,
+  "gate_pass": true,
+  "gates": {
+    "eligible_census": true,
+    "independent_audit": true,
+    "pending_quality": true,
+    "repeat": true,
+    "strict_quality": true
+  },
+  "peak_rss_kib": 19096,
+  "policies": {
+    "current": {
+      "correct": 61,
+      "duplicate_value_correct": 5,
+      "hold": 9,
+      "unknown_hold": 1395,
+      "unknown_route": 502,
+      "value_only": 61,
+      "wrong": 15
+    },
+    "history": {
+      "correct": 50,
+      "duplicate_value_correct": 4,
+      "hold": 9,
+      "unknown_hold": 1395,
+      "unknown_route": 502,
+      "value_only": 50,
+      "wrong": 26
+    },
+    "pending": {
+      "correct": 65,
+      "duplicate_value_correct": 5,
+      "hold": 9,
+      "unknown_hold": 1396,
+      "unknown_route": 501,
+      "value_only": 65,
+      "wrong": 11
+    },
+    "strict": {
+      "correct": 53,
+      "duplicate_value_correct": 4,
+      "hold": 29,
+      "unknown_hold": 1770,
+      "unknown_route": 127,
+      "value_only": 53,
+      "wrong": 3
+    }
+  },
+  "process_cpu_s": 0.142100171,
+  "receipt_sha256": "7c502c3042edbc55734a109fa15c08827697d275b63f704ade2a9236cd7a99dd",
+  "repeat_receipt_equal": true,
+  "rows": 1982,
+  "temporal_eligible": 11,
+  "temporal_policies": {
+    "current": {
+      "correct": 5,
+      "hold": 2,
+      "unknown_hold": 79,
+      "unknown_route": 40,
+      "wrong": 4
+    },
+    "history": {
+      "correct": 7,
+      "hold": 2,
+      "unknown_hold": 79,
+      "unknown_route": 40,
+      "wrong": 2
+    },
+    "pending": {
+      "correct": 9,
+      "hold": 2,
+      "unknown_hold": 80,
+      "unknown_route": 39
+    },
+    "strict": {
+      "correct": 6,
+      "hold": 5,
+      "unknown_hold": 100,
+      "unknown_route": 19
+    }
+  },
+  "temporal_rows": 130
+}
