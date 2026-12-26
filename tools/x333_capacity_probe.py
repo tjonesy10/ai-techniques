@@ -3,6 +3,19 @@ import argparse,collections,hashlib,json,re,time,subprocess,sys
 from pathlib import Path
 from tools.x271_model_probe import ROOT,STATES
 from tools.x331_retail_observation_cards import BACKENDS,construct,prepare,prompt,h
+def extract_preflight(out,backend):
+    # Runtime logs can contain arbitrary tokenizer bytes. Decode only the
+    # controlled ASCII preflight marker rows, not unrelated diagnostics.
+    marker=b"X333_PRECHECK\t"
+    checks=[]
+    for line in (out/(backend+".log")).read_bytes().splitlines():
+        if line.startswith(marker):
+            k,n=line[len(marker):].decode("ascii").split("\t")
+            assert re.fullmatch(r"[0-9a-f]{64}",k) and n.isdigit()
+            checks.append([k,n])
+    (out/(backend+".preflight.json")).write_text(json.dumps(checks,indent=2)+"\n")
+    return checks
+
 def run(workspace,out,backend):
     family,filename,rev,sha,loops=STATES[backend]
     runtime=workspace/family/"llama.cpp"; weights=workspace/family/filename
@@ -30,8 +43,7 @@ sys.exit(rc)
     p=subprocess.run([sys.executable,"-c",harness,str(exe),str(weights),str(loops),str(out/"inputs.tsv"),
         str(out/(backend+".tsv")),str(out/(backend+".log"))],capture_output=True,text=True)
     (out/(backend+".receipt.json")).write_text(p.stdout)
-    checks=[l.split("\t")[1:] for l in (out/(backend+".log")).read_text().splitlines() if l.startswith("X333_PRECHECK\t")]
-    (out/(backend+".preflight.json")).write_text(json.dumps(checks,indent=2)+"\n")
+    extract_preflight(out,backend)
     print(backend,p.stdout,p.stderr,flush=True)
     return p.returncode
 def score(source,out,audit=False):

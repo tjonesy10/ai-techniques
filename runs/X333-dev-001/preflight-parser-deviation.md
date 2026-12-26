@@ -1,0 +1,3 @@
+# X333 preflight log extraction maintenance
+
+Dory's 24-forward process returned zero and wrote the original raw readout and process receipt. The wrapper subsequently raised UnicodeDecodeError reading unrelated runtime log text as UTF-8; all 24 ASCII preflight marker rows exist. No outcome scores were inspected before this maintenance. Fix only the wrapper to select raw binary marker lines and decode their strictly ASCII fields; recover Dory preflight from existing log without inference replay. Freeze this correction before Inkling inference. No change to C++ probe, prompts, logits, model, frozen manifest or thresholds. Retain the original freeze for the Dory process and the subsequent parser-fix commit separately.
