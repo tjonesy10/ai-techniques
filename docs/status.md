@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X226](../runs/X226-dev-001/README.md): authenticated indexed source, 172 blocks, all X225 outputs/24 exit cuts byte-identical. 3/3 gates/six controls. Actual crash worker source211.2MB→10.21MB (−95.17%), wall5.093→3.618s (−28.96%), child peakRSS69,212→41,980KiB. Setup0.235s and 8.47MB extra index/blocks; clean source overhead retained. Next group commit and explicit acknowledgement boundary.
+
 - [X225](../runs/X225-dev-001/README.md): integrated atomic signed acceptance+reducer+outbox+cursor, clean and24 actual process exits exact10,433 canonical/10,881 acceptance/8,804 planned intents/774 case state/10,321 nonce rows. 18 controls,4/4 gates;2.907/5.188s, 16.06MB final DB. Crash worker rereads211.2MB vs8.45MB clean; next authenticated indexed source reads and batching. Outbox planned only.
 
 - [X224](../runs/X224-dev-001/README.md): integrated signed typed observation path through unchanged X215 reducer on both X216 tapes, all10,433 canonical outputs byte-identical;448 injected invalid rejected,112 replays suppressed, zero extra action;12 controls,3/3 gates, repeat exact. Synthetic structured contract, sequential state only. Next actual transactional reducer+outbox persistence.

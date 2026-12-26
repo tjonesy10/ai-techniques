@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X226: Authenticated indexed source recovery for durable long-horizon work</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X226: Authenticated indexed source recovery for durable long-horizon work</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Authenticated random-access source blocks eliminate full-stream rereads after crashes while preserving exact business state and planned intent receipts.</p>
+<p><strong>Baseline.</strong> Fresh X225 full source array clean/crash vs authenticated 64-row indexed block reader clean/crash</p>
+<p><strong>Acceptance.</strong> All X225 outputs exact,24 crash cursors exact,6 corruption controls,&gt;=85% reduction in worker source bytes on crash schedule</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li><li>Q18: Which combinations of working, episodic, semantic, procedural and neural memory tiers preserve trustworthy recall, revision, continual transfer and sustained work at lower complete-system cost than flat retrieval or long context?</li><li>Q19: How can AI systems deliver greater verified capability and continual improvement without changing the base model weights, across context, benign activation steering, inference search/decoding and agentic tool/skill evolution?</li><li>Q20: Which native low-bit, hybrid recurrent-attention, recurrent-depth, conditional/offloaded and mutable-memory architectures maximize verified useful text capability at measured complete inference RAM budgets?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X226-dev-001</code></p><p>3/3 gates; crash source211.2MB→10.21MB (−95.17%), wall5.093→3.618s (−28.96%), child RSS −39.3%; setup0.235s.</p><p class='muted'>Report: runs/X226-dev-001/README.md</p><p class='muted'>Protocol: docs/vendor-indexed-source-recovery-protocol.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

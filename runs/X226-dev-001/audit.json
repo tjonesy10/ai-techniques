@@ -1,0 +1,94 @@
+{
+  "gates": {
+    "outputs": true,
+    "integrity": true,
+    "source_reduction": true
+  },
+  "gate_pass": true,
+  "rows": 10993,
+  "blocks": 172,
+  "exact": {
+    "clean": true,
+    "crash": true
+  },
+  "controls_rejected": 6,
+  "crash_source_reduction": 0.9516643440611156,
+  "crash_wall_reduction": 0.2896050076409378,
+  "timing": {
+    "baseline_clean": {
+      "mode": "clean",
+      "wall_s": 2.8632480609994673,
+      "peak_parent_rss_kib": 109068,
+      "peak_child_rss_kib": 68660,
+      "worker_starts": 1,
+      "worker_source_bytes": 8448127,
+      "harness_source_bytes": 8448127,
+      "closed_db_bytes": 16056320,
+      "final_cursor": 10993,
+      "source_sha256": "0edb65a8176d644e979becb21645a193bfaa312a3b68d7c4cc05ebd076a74850"
+    },
+    "baseline_crash": {
+      "mode": "crash",
+      "wall_s": 5.093371160999595,
+      "peak_parent_rss_kib": 109100,
+      "peak_child_rss_kib": 69212,
+      "worker_starts": 25,
+      "worker_source_bytes": 211203175,
+      "harness_source_bytes": 8448127,
+      "closed_db_bytes": 16056320,
+      "final_cursor": 10993,
+      "source_sha256": "0edb65a8176d644e979becb21645a193bfaa312a3b68d7c4cc05ebd076a74850"
+    },
+    "indexed_clean": {
+      "mode": "clean",
+      "wall_s": 2.509402061000401,
+      "peak_parent_rss_kib": 110252,
+      "peak_child_rss_kib": 39892,
+      "worker_starts": 1,
+      "worker_source_bytes": 8471439,
+      "read_bytes": {
+        "index": 23142,
+        "block": 8448297,
+        "keys": 546
+      },
+      "read_calls": {
+        "index": 1,
+        "block": 172,
+        "keys": 1
+      },
+      "harness_source_bytes": 8448127,
+      "closed_db_bytes": 16060416,
+      "final_cursor": 10993,
+      "source_sha256": "0edb65a8176d644e979becb21645a193bfaa312a3b68d7c4cc05ebd076a74850"
+    },
+    "indexed_crash": {
+      "mode": "crash",
+      "wall_s": 3.6183053670001755,
+      "peak_parent_rss_kib": 110292,
+      "peak_child_rss_kib": 41980,
+      "worker_starts": 25,
+      "worker_source_bytes": 10208644,
+      "read_bytes": {
+        "index": 578550,
+        "block": 9630094,
+        "keys": 13650
+      },
+      "read_calls": {
+        "index": 25,
+        "block": 196,
+        "keys": 25
+      },
+      "harness_source_bytes": 8448127,
+      "closed_db_bytes": 16060416,
+      "final_cursor": 10993,
+      "source_sha256": "0edb65a8176d644e979becb21645a193bfaa312a3b68d7c4cc05ebd076a74850"
+    }
+  },
+  "setup": {
+    "source_bytes": 8448127,
+    "block_bytes": 8448297,
+    "index_bytes": 23142,
+    "index_sha256": "2922c3f373723b5363df6185c78ff45398db1a6f63c5bc5b9373e43fa33141c6",
+    "wall_s": 0.23451147000014316
+  }
+}

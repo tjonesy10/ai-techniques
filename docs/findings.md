@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 225 |
+| `experiments` | 226 |
 | `discoveries` | 27 |
-| `runs` | 219 |
-| `preregistrations` | 225 |
+| `runs` | 220 |
+| `preregistrations` | 226 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 225 (7 planned, 60 development completed, 39 held-out completed). Runs: 219 (214 completed, 5 aborted).
+Experiments: 226 (7 planned, 60 development completed, 39 held-out completed). Runs: 220 (215 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -285,3 +285,4 @@ A negative result is retained; it is not a missing experiment.
 | X223 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X222 atomic verification and commit vs prevalidation before serialized commit without rechecking freshness | Concurrent signed observations and commit-time freshness | 4/4 gates; atomic64/64 vs prevalidated48/64; stale competing parent admits16 extra effects despite serialized writes. | not recorded | [run](../runs/X223-dev-001/README.md) · [protocol](vendor-signed-event-races-protocol.md) |
 | X224 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Frozen X216 sequential text policy/independent author reference vs signed typed observation path through unchanged reducer | Authenticated observations integrated into 56-day business policy | 3/3 gates; all10,433 canonical receipts exact,448 invalids rejected,112 duplicate suppressed, zero extra actions. | not recorded | [run](../runs/X224-dev-001/README.md) · [protocol](vendor-authenticated-policy-integration-protocol.md) |
 | X225 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X224 in-memory exact baseline; atomic durable whole schedule uninterrupted vs 24 injected actual process exits | Durable authenticated business world model and planned-action outbox | 4/4 gates; clean and24-crash exact, no extra action; crash source rereads211MB vs8.45MB clean, actual2.907/5.188s. | not recorded | [run](../runs/X225-dev-001/README.md) · [protocol](vendor-durable-integrated-policy-protocol.md) |
+| X226 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Fresh X225 full source array clean/crash vs authenticated 64-row indexed block reader clean/crash | Authenticated indexed source recovery for durable long-horizon work | 3/3 gates; crash source211.2MB→10.21MB (−95.17%), wall5.093→3.618s (−28.96%), child RSS −39.3%; setup0.235s. | not recorded | [run](../runs/X226-dev-001/README.md) · [protocol](vendor-indexed-source-recovery-protocol.md) |
