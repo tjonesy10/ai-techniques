@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 32 |
 | `experiments` | 105 |
 | `discoveries` | 23 |
-| `runs` | 96 |
+| `runs` | 97 |
 | `preregistrations` | 103 |
 | `replications` | 5 |
 | `frontier_points` | 123 |
 
-Experiments: 105 (10 planned, 60 development completed, 35 held-out completed). Runs: 96 (95 completed, 1 aborted).
+Experiments: 105 (9 planned, 60 development completed, 36 held-out completed). Runs: 97 (96 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -163,5 +163,5 @@ A negative result is retained; it is not a missing experiment.
 | X101 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Latest-only, exact table, nearest history, non-versioned symbolic, oracle | Learn executable text-first world models from partially observed workflow traces | Registered versioned model fails repair gate; stable 273/288 correct, zero invalid vs exact table 204/288. After drift old model 102 invalid; all new-consistent rules 240/288 correct and zero invalid; nearest-edit prior… | One local CPU process; candidate .365s wall; audit .565s; repeat .315s; peak child 22612 KiB. No spending or watt inference. | [run](../runs/X101-dev-001/README.md) · [protocol](learned-text-world-model-proving-ground.md) |
 | X102 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Uniform random, weighted soft prior, hard nearest-edit control, oracle ceiling | Active diagnostic world model repair under announced rule changes | Gate passes. Four balanced diagnostics 992/1024 correct vs uniform 871, zero invalid; eight balanced 1008/1024 zero invalid; four soft 1008/1024, zero invalid. Hard pruning 45 invalid at four; still excludes true rule i… | Candidate 1.317s wall, audit 2.872s, repeat 1.117s; cumulative child peak 63036 KiB; no spending, no power measurement. | [run](../runs/X102-dev-001/README.md) · [protocol](active-world-model-repair-proving-ground.md) |
 | X103 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Prevalence, fitted logistic, ExtraTrees, HistGradientBoosting, same labels. | Frozen tabular foundation model CPU context budget versus fitted specialists | Gate passes: TabICLv2 macro AUC 0.8582 vs HistGB 0.8231 at 128 labels, both domains improve but median fit+cold ~9.6x slower. HistGB slightly wins at 32; no full benchmark/generalization claim. | 23.85s candidate, 1.20s audit, 26.17s repeat; cumulative peak child 613228 KiB; median TFM 128 context .465s fit+cold; no paid API or watts. | [run](../runs/X103-heldout-001/README.md) · [protocol](tabular-foundation-cpu-proving-ground.md) |
-| X104 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Entity-only, scoped SQL marginal features, interaction-aware joins/aggregates, same-feature traditional classifiers and regressors. | As-of relational representations versus native relational predictive models | planned | — | planned; no run |
+| X104 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Entity-only, scoped SQL marginal features, interaction-aware joins/aggregates, same-feature traditional classifiers and regressors. | As-of relational representations versus native relational predictive models | Both preregistered adoption gates fail: at 128 labels joint TFM .86062 AUC vs one-hop .86647; joint ExtraTrees .86006, TFM +.00057 but 7.8x median fit+cold. Prefer cheap SQL one-hop before extra complexity. | 25.798s candidate, 3.774s audit, 25.236s repeat, 7.705s initial failed ingestion; 625028 KiB peak child, shared exact SQL 0.112s plus source setup 0.539s. No watts or paid API. | [run](../runs/X104-heldout-001/README.md) · [protocol](relational-asof-experiment.md) |
 | X105 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | X101/102 full version space, hard prior, noisy nearest history, oracle; silent stale model. | Continual world model learning under wrong rule family and unreliable observations | planned | — | planned; no run |
