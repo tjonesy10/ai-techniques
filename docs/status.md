@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X195](../runs/X195-heldout-001/README.md): 113 connected groups, 515 reused AIT-QA, 440 unique. Five target-trained rich models yield 244/440 vs source-only248, fixed axis243; both +5pp gates fail. Target-calibrated90/104 (86.54%), 20.45% coverage, +0.71% bytes; 3/6 gates. 8,240 heldout outcomes, ten scalers, six controls/exact repeat. Next fresh task and semantic evidence binding, not further tuning AIT-QA.
+
 - [X194](../runs/X194-heldout-001/README.md): source-disjoint HiTab 3,978 labels/486,730 cells, 944 dev, reused AIT-QA. Rich LR248/440 vs axis243, +1.14pp fails +5pp, bytes −3.55%; source-dev calibrated target115/145 (79.31% vs90% target), 26.14% exact coverage. 3/5 gates, 17,508 outcomes and manual logits/audit, six controls/exact repeat. Next table-group-disjoint target adaptation.
 
 - [X193](../runs/X193-heldout-001/README.md): fresh 515 AIT-QA lookup questions, 440 uniquely answer-mapped cells. Adaptive232 vs leaf216/440 (+3.64pp) and 2.12x bytes fail both primary gates, @3 answer +6.41pp passes. Separate axes243/440, 274/515 matching answer strings (53.20%) without trained model; 1.58x bytes, total ranking .276s. 7,725 outcomes audited, six controls/exact repeat. 12 malformed-table holds. Next grouped/source-disjoint trained header-aware pointer.

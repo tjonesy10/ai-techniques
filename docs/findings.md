@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 90 |
 | `architectures` | 66 |
 | `relationships` | 54 |
-| `experiments` | 194 |
+| `experiments` | 195 |
 | `discoveries` | 27 |
-| `runs` | 188 |
-| `preregistrations` | 194 |
+| `runs` | 189 |
+| `preregistrations` | 195 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 194 (7 planned, 60 development completed, 39 held-out completed). Runs: 188 (184 completed, 4 aborted).
+Experiments: 195 (7 planned, 60 development completed, 39 held-out completed). Runs: 189 (185 completed, 4 aborted).
 
 ## Negative and cautionary results
 
@@ -254,3 +254,4 @@ A negative result is retained; it is not a missing experiment.
 | X192 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Ranked candidate pair with explicit atomic confirmations and memoization | Budgeted atomic clarification of ordered source pairs | 3/4 gates: marginal29 vs ranked28 at cap6 (+1.59pp fails +5pp), 134 vs 133 units, 4.62 vs4.75 per exact. Balanced same. Noisy diagnostic fewer releases; no robust claim. | not recorded | [run](../runs/X192-heldout-001/README.md) · [protocol](budgeted-source-clarification-protocol.md) |
 | X193 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Leaf-only BM25 on valid nonempty body coordinates | Independent airline report hierarchical source retrieval | 2/4 gates; primary adaptive232/440 vs leaf216 fails +5pp and bytes2.12x fails1.5x; secondary answer @3 372 vs339 passes. Axis243/440 and274/515 answer strings, 1.58x bytes, no learned model. | not recorded | [run](../runs/X193-heldout-001/README.md) · [protocol](airline-table-hierarchy-protocol.md) |
 | X194 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Fixed axis BM25 and full-path BM25, same candidates | Compact cross-domain hierarchical cell ranker | 3/5 gates: rich248/440 vs axis243 fails +5pp despite -3.55% bytes; source-selected target precision115/145=79.31% fails 90%, exact coverage26.14 passes. | not recorded | [run](../runs/X194-heldout-001/README.md) · [protocol](hierarchical-source-transfer-protocol.md) |
+| X195 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X194 frozen source-only rich LR and fixed axis BM25; same candidates | Group-disjoint compact target adaptation | 3/6 gates; target-rich 244/440 vs source248 and axis243, 90/104 selective=86.54%, 20.45% coverage, +0.71% bytes. Negative rank gain, precision target unmet. | not recorded | [run](../runs/X195-heldout-001/README.md) · [protocol](hierarchical-group-adaptation-protocol.md) |

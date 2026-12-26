@@ -1,0 +1,645 @@
+{
+  "audit_s": 2.3741795280002407,
+  "census": [
+    {
+      "dev": 115,
+      "dev_unique": 102,
+      "fold": 0,
+      "test": 130,
+      "test_groups": 23,
+      "test_unique": 111,
+      "train_candidates": 11115,
+      "train_unique": 227
+    },
+    {
+      "dev": 103,
+      "dev_unique": 84,
+      "fold": 1,
+      "test": 115,
+      "test_groups": 23,
+      "test_unique": 102,
+      "train_candidates": 14890,
+      "train_unique": 254
+    },
+    {
+      "dev": 83,
+      "dev_unique": 73,
+      "fold": 2,
+      "test": 103,
+      "test_groups": 23,
+      "test_unique": 84,
+      "train_candidates": 16398,
+      "train_unique": 283
+    },
+    {
+      "dev": 84,
+      "dev_unique": 70,
+      "fold": 3,
+      "test": 83,
+      "test_groups": 22,
+      "test_unique": 73,
+      "train_candidates": 19308,
+      "train_unique": 297
+    },
+    {
+      "dev": 130,
+      "dev_unique": 111,
+      "fold": 4,
+      "test": 84,
+      "test_groups": 22,
+      "test_unique": 70,
+      "train_candidates": 13445,
+      "train_unique": 259
+    }
+  ],
+  "checks": 8240,
+  "corruptions_rejected": 6,
+  "fold_metrics": [
+    {
+      "calibration": {
+        "source_rich": {
+          "accepted": 32,
+          "correct": 29,
+          "gate": [
+            0.8,
+            0.2
+          ],
+          "qualified": 2
+        },
+        "target_axis": {
+          "accepted": 34,
+          "correct": 31,
+          "gate": [
+            0.4,
+            0.2
+          ],
+          "qualified": 4
+        },
+        "target_rich": {
+          "accepted": 0,
+          "correct": 0,
+          "gate": null,
+          "qualified": 0
+        }
+      },
+      "fold": 0,
+      "selective": {
+        "source_fixed": {
+          "accepted": 47,
+          "answer": 37,
+          "eligible": 111,
+          "exact": 35,
+          "n": 130
+        },
+        "source_rich": {
+          "accepted": 45,
+          "answer": 36,
+          "eligible": 111,
+          "exact": 34,
+          "n": 130
+        },
+        "target_axis": {
+          "accepted": 38,
+          "answer": 31,
+          "eligible": 111,
+          "exact": 27,
+          "n": 130
+        },
+        "target_rich": {
+          "accepted": 0,
+          "answer": 0,
+          "eligible": 111,
+          "exact": 0,
+          "n": 130
+        }
+      },
+      "top1": {
+        "axis": {
+          "answer": 66,
+          "bytes": 9066,
+          "eligible": 111,
+          "exact": 58,
+          "n": 130
+        },
+        "source_rich": {
+          "answer": 70,
+          "bytes": 8836,
+          "eligible": 111,
+          "exact": 61,
+          "n": 130
+        },
+        "target_axis": {
+          "answer": 66,
+          "bytes": 8874,
+          "eligible": 111,
+          "exact": 58,
+          "n": 130
+        },
+        "target_rich": {
+          "answer": 68,
+          "bytes": 8882,
+          "eligible": 111,
+          "exact": 60,
+          "n": 130
+        }
+      }
+    },
+    {
+      "calibration": {
+        "source_rich": {
+          "accepted": 42,
+          "correct": 39,
+          "gate": [
+            0.6,
+            0.1
+          ],
+          "qualified": 11
+        },
+        "target_axis": {
+          "accepted": 41,
+          "correct": 38,
+          "gate": [
+            0.8,
+            0.05
+          ],
+          "qualified": 11
+        },
+        "target_rich": {
+          "accepted": 44,
+          "correct": 40,
+          "gate": [
+            0.6,
+            0.05
+          ],
+          "qualified": 11
+        }
+      },
+      "fold": 1,
+      "selective": {
+        "source_fixed": {
+          "accepted": 33,
+          "answer": 29,
+          "eligible": 102,
+          "exact": 29,
+          "n": 115
+        },
+        "source_rich": {
+          "accepted": 49,
+          "answer": 42,
+          "eligible": 102,
+          "exact": 38,
+          "n": 115
+        },
+        "target_axis": {
+          "accepted": 59,
+          "answer": 55,
+          "eligible": 102,
+          "exact": 48,
+          "n": 115
+        },
+        "target_rich": {
+          "accepted": 58,
+          "answer": 54,
+          "eligible": 102,
+          "exact": 48,
+          "n": 115
+        }
+      },
+      "top1": {
+        "axis": {
+          "answer": 68,
+          "bytes": 7716,
+          "eligible": 102,
+          "exact": 62,
+          "n": 115
+        },
+        "source_rich": {
+          "answer": 70,
+          "bytes": 7516,
+          "eligible": 102,
+          "exact": 61,
+          "n": 115
+        },
+        "target_axis": {
+          "answer": 70,
+          "bytes": 7646,
+          "eligible": 102,
+          "exact": 61,
+          "n": 115
+        },
+        "target_rich": {
+          "answer": 71,
+          "bytes": 7634,
+          "eligible": 102,
+          "exact": 64,
+          "n": 115
+        }
+      }
+    },
+    {
+      "calibration": {
+        "source_rich": {
+          "accepted": 25,
+          "correct": 23,
+          "gate": [
+            0.9,
+            0.05
+          ],
+          "qualified": 1
+        },
+        "target_axis": {
+          "accepted": 19,
+          "correct": 18,
+          "gate": [
+            0.2,
+            0.2
+          ],
+          "qualified": 5
+        },
+        "target_rich": {
+          "accepted": 30,
+          "correct": 27,
+          "gate": [
+            0.8,
+            0.05
+          ],
+          "qualified": 1
+        }
+      },
+      "fold": 2,
+      "selective": {
+        "source_fixed": {
+          "accepted": 31,
+          "answer": 30,
+          "eligible": 84,
+          "exact": 29,
+          "n": 103
+        },
+        "source_rich": {
+          "accepted": 37,
+          "answer": 36,
+          "eligible": 84,
+          "exact": 35,
+          "n": 103
+        },
+        "target_axis": {
+          "accepted": 28,
+          "answer": 28,
+          "eligible": 84,
+          "exact": 26,
+          "n": 103
+        },
+        "target_rich": {
+          "accepted": 46,
+          "answer": 44,
+          "eligible": 84,
+          "exact": 42,
+          "n": 103
+        }
+      },
+      "top1": {
+        "axis": {
+          "answer": 58,
+          "bytes": 6097,
+          "eligible": 84,
+          "exact": 54,
+          "n": 103
+        },
+        "source_rich": {
+          "answer": 60,
+          "bytes": 5944,
+          "eligible": 84,
+          "exact": 57,
+          "n": 103
+        },
+        "target_axis": {
+          "answer": 61,
+          "bytes": 5936,
+          "eligible": 84,
+          "exact": 57,
+          "n": 103
+        },
+        "target_rich": {
+          "answer": 57,
+          "bytes": 5870,
+          "eligible": 84,
+          "exact": 54,
+          "n": 103
+        }
+      }
+    },
+    {
+      "calibration": {
+        "source_rich": {
+          "accepted": 0,
+          "correct": 0,
+          "gate": null,
+          "qualified": 0
+        },
+        "target_axis": {
+          "accepted": 0,
+          "correct": 0,
+          "gate": null,
+          "qualified": 0
+        },
+        "target_rich": {
+          "accepted": 0,
+          "correct": 0,
+          "gate": null,
+          "qualified": 0
+        }
+      },
+      "fold": 3,
+      "selective": {
+        "source_fixed": {
+          "accepted": 10,
+          "answer": 9,
+          "eligible": 73,
+          "exact": 8,
+          "n": 83
+        },
+        "source_rich": {
+          "accepted": 0,
+          "answer": 0,
+          "eligible": 73,
+          "exact": 0,
+          "n": 83
+        },
+        "target_axis": {
+          "accepted": 0,
+          "answer": 0,
+          "eligible": 73,
+          "exact": 0,
+          "n": 83
+        },
+        "target_rich": {
+          "accepted": 0,
+          "answer": 0,
+          "eligible": 73,
+          "exact": 0,
+          "n": 83
+        }
+      },
+      "top1": {
+        "axis": {
+          "answer": 38,
+          "bytes": 4523,
+          "eligible": 73,
+          "exact": 35,
+          "n": 83
+        },
+        "source_rich": {
+          "answer": 38,
+          "bytes": 4274,
+          "eligible": 73,
+          "exact": 34,
+          "n": 83
+        },
+        "target_axis": {
+          "answer": 38,
+          "bytes": 4287,
+          "eligible": 73,
+          "exact": 35,
+          "n": 83
+        },
+        "target_rich": {
+          "answer": 37,
+          "bytes": 4334,
+          "eligible": 73,
+          "exact": 34,
+          "n": 83
+        }
+      }
+    },
+    {
+      "calibration": {
+        "source_rich": {
+          "accepted": 0,
+          "correct": 0,
+          "gate": null,
+          "qualified": 0
+        },
+        "target_axis": {
+          "accepted": 0,
+          "correct": 0,
+          "gate": null,
+          "qualified": 0
+        },
+        "target_rich": {
+          "accepted": 0,
+          "correct": 0,
+          "gate": null,
+          "qualified": 0
+        }
+      },
+      "fold": 4,
+      "selective": {
+        "source_fixed": {
+          "accepted": 24,
+          "answer": 17,
+          "eligible": 70,
+          "exact": 14,
+          "n": 84
+        },
+        "source_rich": {
+          "accepted": 0,
+          "answer": 0,
+          "eligible": 70,
+          "exact": 0,
+          "n": 84
+        },
+        "target_axis": {
+          "accepted": 0,
+          "answer": 0,
+          "eligible": 70,
+          "exact": 0,
+          "n": 84
+        },
+        "target_rich": {
+          "accepted": 0,
+          "answer": 0,
+          "eligible": 70,
+          "exact": 0,
+          "n": 84
+        }
+      },
+      "top1": {
+        "axis": {
+          "answer": 44,
+          "bytes": 5248,
+          "eligible": 70,
+          "exact": 34,
+          "n": 84
+        },
+        "source_rich": {
+          "answer": 45,
+          "bytes": 4922,
+          "eligible": 70,
+          "exact": 35,
+          "n": 84
+        },
+        "target_axis": {
+          "answer": 46,
+          "bytes": 4984,
+          "eligible": 70,
+          "exact": 35,
+          "n": 84
+        },
+        "target_rich": {
+          "answer": 42,
+          "bytes": 4996,
+          "eligible": 70,
+          "exact": 32,
+          "n": 84
+        }
+      }
+    }
+  ],
+  "gate_pass": false,
+  "gates": {
+    "audit": true,
+    "axis_gain": false,
+    "bytes": true,
+    "coverage": true,
+    "precision": false,
+    "source_gain": false
+  },
+  "groups": 113,
+  "metrics": {
+    "axis": {
+      "1": {
+        "answer": 274,
+        "bytes": 32650,
+        "eligible": 440,
+        "exact": 243,
+        "n": 515
+      },
+      "3": {
+        "answer": 375,
+        "bytes": 100753,
+        "eligible": 440,
+        "exact": 328,
+        "n": 515
+      },
+      "5": {
+        "answer": 404,
+        "bytes": 168450,
+        "eligible": 440,
+        "exact": 356,
+        "n": 515
+      }
+    },
+    "source_rich": {
+      "1": {
+        "answer": 283,
+        "bytes": 31492,
+        "eligible": 440,
+        "exact": 248,
+        "n": 515
+      },
+      "3": {
+        "answer": 380,
+        "bytes": 96383,
+        "eligible": 440,
+        "exact": 333,
+        "n": 515
+      },
+      "5": {
+        "answer": 401,
+        "bytes": 161687,
+        "eligible": 440,
+        "exact": 353,
+        "n": 515
+      }
+    },
+    "target_axis": {
+      "1": {
+        "answer": 281,
+        "bytes": 31727,
+        "eligible": 440,
+        "exact": 246,
+        "n": 515
+      },
+      "3": {
+        "answer": 372,
+        "bytes": 96515,
+        "eligible": 440,
+        "exact": 324,
+        "n": 515
+      },
+      "5": {
+        "answer": 404,
+        "bytes": 162007,
+        "eligible": 440,
+        "exact": 354,
+        "n": 515
+      }
+    },
+    "target_rich": {
+      "1": {
+        "answer": 275,
+        "bytes": 31716,
+        "eligible": 440,
+        "exact": 244,
+        "n": 515
+      },
+      "3": {
+        "answer": 367,
+        "bytes": 96713,
+        "eligible": 440,
+        "exact": 324,
+        "n": 515
+      },
+      "5": {
+        "answer": 402,
+        "bytes": 162520,
+        "eligible": 440,
+        "exact": 354,
+        "n": 515
+      }
+    }
+  },
+  "model_parameter_sha256": "a1d8697199d8dbf684600b11f28587f108caf09c881141ed55631d5776bbb45d",
+  "peak_rss_kib": 104252,
+  "receipt_sha256": "fa94f2bd92dc81925bedff6d87367707b44538f204d015c48429ec09c65d313e",
+  "repeat_exact": true,
+  "selective": {
+    "source_fixed": {
+      "accepted": 145,
+      "answer": 122,
+      "coverage": 0.26136363636363635,
+      "eligible": 440,
+      "exact": 115,
+      "n": 515,
+      "precision": 0.7931034482758621
+    },
+    "source_rich": {
+      "accepted": 131,
+      "answer": 114,
+      "coverage": 0.2431818181818182,
+      "eligible": 440,
+      "exact": 107,
+      "n": 515,
+      "precision": 0.816793893129771
+    },
+    "target_axis": {
+      "accepted": 125,
+      "answer": 114,
+      "coverage": 0.22954545454545455,
+      "eligible": 440,
+      "exact": 101,
+      "n": 515,
+      "precision": 0.808
+    },
+    "target_rich": {
+      "accepted": 104,
+      "answer": 98,
+      "coverage": 0.20454545454545456,
+      "eligible": 440,
+      "exact": 90,
+      "n": 515,
+      "precision": 0.8653846153846154
+    }
+  },
+  "training_scalers": 10
+}
