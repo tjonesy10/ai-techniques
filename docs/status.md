@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X159](../runs/X159-heldout-001/README.md): fresh SGD 64 quads, 512 privileged typed field cases. Context span ranker only 4/384 valid exact vs lexical target 40, 18/128 wrong missing-K releases despite 312/384 candidate coverage. Gate fails; exact repeat, seven corruptions. Next semantic source adapters and typed value normalization on separate cohorts.
+
 - [X158](../runs/X158-heldout-001/README.md): trained frequent-pair reservation beats equal-capacity shared hash by .01996 nats all fresh seeds, separate by .01739; table −50%, model+dictionary −9.7% vs separate; heldout input collision occurrence 45.35%→3.56%, fit+prep +7.4% vs shared. RSS slightly higher; all gates pass, 14 receipts, 10 corruptions, exact repeat.
 
 - [X156](../runs/X156-heldout-001/README.md): primary shared-1024 passes fresh three-seed noninferiority with −.00478 nats mean NLL, 33.3% lower table bytes, 6.9% lower parameter bytes, fit +6.0%, no RSS reduction. Packed layout exactly matches separate logical table and losses; 20 receipts, 8 corruptions, repeat exact. Exploratory shared-768 passes quality but needs new registration; matched hash assignment / actual I/O next.
