@@ -1,0 +1,118 @@
+{
+  "anchors": 32,
+  "audit": {
+    "controls_rejected": 6,
+    "cutoff_requests": 96,
+    "policies": {
+      "final": {
+        "cached_original": {
+          "hold": 1,
+          "invalid": 30,
+          "invalid_same_values": 4,
+          "valid": 1
+        },
+        "coherent_latest": {
+          "hold": 27,
+          "valid": 5
+        },
+        "latest_complete_fallback": {
+          "invalid": 27,
+          "valid": 5
+        },
+        "latest_per_role": {
+          "invalid": 27,
+          "mixed_accessions": 27,
+          "valid": 5
+        }
+      },
+      "initial": {
+        "cached_original": {
+          "hold": 1,
+          "valid": 31
+        },
+        "coherent_latest": {
+          "hold": 1,
+          "valid": 31
+        },
+        "latest_complete_fallback": {
+          "hold": 1,
+          "valid": 31
+        },
+        "latest_per_role": {
+          "hold": 1,
+          "valid": 31
+        }
+      },
+      "plus370": {
+        "cached_original": {
+          "false_hold": 1,
+          "hold": 1,
+          "invalid": 28,
+          "invalid_different_values": 5,
+          "invalid_same_values": 23,
+          "valid": 3
+        },
+        "coherent_latest": {
+          "valid": 32
+        },
+        "latest_complete_fallback": {
+          "valid": 32
+        },
+        "latest_per_role": {
+          "valid": 32
+        }
+      }
+    },
+    "receipt_sha256": "bdc9efea27ba7ba4e04155788f89856e128459d673c65acccfd04902f84b7a56",
+    "stats": {
+      "final": {
+        "changed_complete": 4,
+        "changed_target": 31,
+        "complete_target": 5,
+        "conflicting_target": 0,
+        "missing_target": 27,
+        "queries": 32
+      },
+      "initial": {
+        "changed_complete": 0,
+        "changed_target": 0,
+        "complete_target": 31,
+        "conflicting_target": 0,
+        "missing_target": 1,
+        "queries": 32
+      },
+      "plus370": {
+        "changed_complete": 29,
+        "changed_target": 29,
+        "complete_target": 32,
+        "conflicting_target": 0,
+        "missing_target": 0,
+        "queries": 32
+      }
+    }
+  },
+  "counts": {
+    "changed_and_complete": 33,
+    "queries": 96,
+    "target_changed": 60,
+    "target_complete": 68
+  },
+  "gate_pass": true,
+  "gates": {
+    "audit_controls": true,
+    "baseline_contrast": true,
+    "changed_target_support": true,
+    "exact_coherent": true,
+    "repeat": true,
+    "support": true
+  },
+  "peak_rss_kib": 168908,
+  "receipt_sha256": "bdc9efea27ba7ba4e04155788f89856e128459d673c65acccfd04902f84b7a56",
+  "repeat_receipt_equal": true,
+  "source_rows": 121652,
+  "timing_s": {
+    "index": 0.2178101859999515,
+    "parse": 0.7631670949999716,
+    "requests_and_score": 0.011584413000036875
+  }
+}
