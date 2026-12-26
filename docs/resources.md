@@ -119,3 +119,8 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 
 - **Resource ID:** R-hotpotqa. [Publisher dataset](https://huggingface.co/datasets/hotpotqa/hotpot_qa/tree/1908d6afbbead072334abe2965f91bd2709910ab), [project homepage](https://hotpotqa.github.io/), [paper](https://arxiv.org/abs/1809.09600v1). Distractor validation 7,405 rows, parquet SHA256 c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6. License CC BY-SA 4.0.
 - **Plan:** [X201](bridge-evidence-transfer-protocol.md), frozen QASPER rankers and exact title-mention bridge, no target fitting. Gold docs are included; not fullwiki QA.
+
+## MuSiQue compositional multi-hop evidence
+
+- **Resource ID:** R-musique. [Author repository](https://github.com/StonyBrookNLP/musique/tree/922ac98f19a201998dbdae6d7f2887a5258dbdeb), [paper](https://arxiv.org/abs/2108.00573v1). Official raw answerable dev from pinned data registry, 2,417 rows, SHA256 76eb07a2cd7b60b3336374a28097e90867f979791023f5626e7397dc2d083dd5. CC BY 4.0; oracle decompositions and answers excluded from scoring.
+- **Plan:** [X203](compositional-bridge-hybrid-protocol.md), frozen numerical ranker + bounded graph propagation versus separate components.
