@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "runs": 20,
+    "frozen_code_bound": 20,
+    "current_code_bound": 20,
+    "prereg_bound": 19,
+    "receipts_bound": 20,
+    "complete_closure": 19,
+    "current_only_code": 0,
+    "historical_only_code": 0,
+    "mutations": 60,
+    "digest_rejected": 60,
+    "shape_accepts": 60,
+    "valid_original_mutations": 59,
+    "valid_mutations_rejected": 59
+  },
+  "gates": {
+    "all_runs": true,
+    "code_coverage": true,
+    "protocol_coverage": true,
+    "receipt_coverage": true,
+    "complete_closure": true,
+    "all_mutations": true,
+    "all_mutation_rejected": true,
+    "valid_original_mutations_rejected": true,
+    "shape_baseline_failure": true
+  },
+  "cpu_s": 0.04437258100000002,
+  "wall_s": 0.14174937899952056
+}

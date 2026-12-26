@@ -6,6 +6,10 @@ Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X317 BFCL clarification transfer](../runs/X317-heldout-001/README.md): 144 actual Dory forwards across 12 source pairs. Restricted full triples active 0/12 vs history 0/12; false READY either order 5/12 vs 6/12, 0/5 gates. 288 decisions audited; proxy labels only.
 
+- [X331 observation cards](../runs/X331-dev-001/README.md): aborted full comparison; Dory 24 forwards, restricted full/card 4/12 each, lexical 9/12; card input -33.4% and case CPU -34.1%. Inkling first prompt 526 tokens exceeds 512; 4/24 over limit, no readout. Retry must preflight tokenized context.
+
+- [X332 frozen research closure](../runs/X332-dev-001/README.md): 19/20 complete actual artifact closures, 20/20 code and receipts, 60/60 corrupted expectations rejected. X313 registration kind changed from retrospective to contemporaneous after freeze; preserve distinction, implement append-only correction. 9/9 gates.
+
 - [X329 actual identity-routing context](../runs/X329-dev-001/README.md): 96 local forwards, dory1 text/projection 12/10 exact, altered 6/6, wrong lookup 1/1, 2/4 gates; inkling3 text/projection 12/12 exact, altered 6/6, wrong lookup 3/3, 1/4 gates. Cheap typed 24/24; 192 choices audited, no actual authority or calls.
 
 - [X330 complete support proofs](../runs/X330-dev-001/README.md): 41,472 synthetic decisions, incremental 0 false releases/0 needless holds; naive field union 35,368 false releases, global intersection 1,496 needless holds, cached 556 false releases. Incremental checked 40.0% of full; 11/11 gates; oracle proof semantics.

@@ -1,0 +1,86 @@
+{
+  "models": {
+    "dory1": {
+      "full_native": {
+        "correct": 0,
+        "wrong_product": 5,
+        "invalid": 5,
+        "hold": 2,
+        "input_tokens": 4003,
+        "cpu_s": 284.1526,
+        "cpu_per_correct": null
+      },
+      "full_restricted": {
+        "correct": 4,
+        "wrong_product": 6,
+        "invalid": 0,
+        "hold": 2,
+        "input_tokens": 4003,
+        "cpu_s": 284.1526,
+        "cpu_per_correct": 71.03815
+      },
+      "card_native": {
+        "correct": 2,
+        "wrong_product": 4,
+        "invalid": 4,
+        "hold": 2,
+        "input_tokens": 2667,
+        "cpu_s": 187.3459,
+        "cpu_per_correct": 93.67295
+      },
+      "card_restricted": {
+        "correct": 4,
+        "wrong_product": 6,
+        "invalid": 0,
+        "hold": 2,
+        "input_tokens": 2667,
+        "cpu_s": 187.3459,
+        "cpu_per_correct": 46.836475
+      },
+      "selective_native": {
+        "correct": 2,
+        "wrong_product": 4,
+        "invalid": 4,
+        "hold": 2,
+        "input_tokens": 2900,
+        "cpu_s": 205.2855,
+        "cpu_per_correct": 102.64275,
+        "full_reads": 2
+      },
+      "selective_restricted": {
+        "correct": 4,
+        "wrong_product": 6,
+        "invalid": 0,
+        "hold": 2,
+        "input_tokens": 2900,
+        "cpu_s": 205.2855,
+        "cpu_per_correct": 51.321375,
+        "full_reads": 2
+      }
+    }
+  },
+  "gates": {
+    "dory1": {
+      "card_correct_no_loss": true,
+      "no_wrong_product_increase": true,
+      "ten_percent_input_saving": true,
+      "case_cpu_no_increase": true,
+      "two_more_correct_than_cheap": false,
+      "selective_no_quality_loss_and_ten_percent_saving": true
+    }
+  },
+  "processes": {
+    "dory1": {
+      "exit": 0,
+      "wall_s": 82.59513333900031,
+      "cpu_s": 473.578847,
+      "peak_rss_kib": 3314852
+    }
+  },
+  "cheap": {
+    "correct": 9,
+    "decision_cpu_s": 6.956000000002405e-06
+  },
+  "eligible_positions": 19,
+  "candidate_source_read_coverage": 7
+}
