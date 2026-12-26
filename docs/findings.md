@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 309 |
+| `experiments` | 310 |
 | `discoveries` | 34 |
 | `runs` | 302 |
-| `preregistrations` | 309 |
+| `preregistrations` | 310 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 309 (8 planned, 60 development completed, 47 held-out completed). Runs: 302 (294 completed, 8 aborted).
+Experiments: 310 (9 planned, 60 development completed, 47 held-out completed). Runs: 302 (294 completed, 8 aborted).
 
 ## Negative and cautionary results
 
@@ -369,3 +369,4 @@ A negative result is retained; it is not a missing experiment.
 | X307 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X306 archived enhanced-only and replayed fallback, same 24 source groups. | Actual selective execution of Dory anchor-first fallback | completed | not recorded | [run](../runs/X307-dev-001/README.md) · [protocol](api-bank-actual-fallback-protocol.md) |
 | X308 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Matched enhanced schema Inkling, frozen Dory X306 fallback, X305 anchor. | Matched Inkling role binding and heterogeneous fallback cascades | planned | — | planned; no run |
 | X309 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Global evidence and source position ranking with the same bounded candidate pool and rank-sum beam. | Disjoint source-only primitive call candidate generation | completed | not recorded | [run](../runs/X309-heldout-001/README.md) · [protocol](bfcl-primitive-candidate-protocol.md) |
+| X310 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X309 fixed field-aware eight-call source-only beam. | Source-only model argument generation with bounded candidate fusion | planned | — | planned; no run |
