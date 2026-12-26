@@ -1,0 +1,22 @@
+{
+  "support": {
+    "A": ["Summarize {a}.", "Give a summary of {a}.", "Write a brief summary for {a}.", "Condense the contents of {a}.", "Give an overview of {a}.", "What are the main points in {a}?", "Produce a digest of {a}.", "Make a short recap of {a}.", "Outline the contents of {a}.", "Boil {a} down to the essentials."],
+    "B": ["Compare {a} and {b}.", "Contrast {a} with {b}.", "Tell me the differences between {a} and {b}.", "How do {a} and {b} differ?", "Find similarities between {a} and {b}.", "Put {a} next to {b} and compare.", "Identify where {a} agrees with {b}.", "Make a side-by-side comparison of {a} and {b}.", "Assess the overlap of {a} with {b}.", "Show what is common to {a} and {b}."],
+    "C": ["Show the metadata of {a}.", "Who authored {a}?", "When was {a} published?", "Give the title and author of {a}.", "Find publication details for {a}.", "Show the document properties for {a}.", "What is the version of {a}?", "Get the creation date of {a}.", "Find the publisher of {a}.", "Return author and date for {a}."],
+    "D": ["List citations in {a}.", "Show the references from {a}.", "Extract bibliographic entries from {a}.", "Give the bibliography of {a}.", "Which sources does {a} cite?", "Collect the cited works in {a}.", "Find source references in {a}.", "Enumerate the cited papers from {a}.", "Get the reference list for {a}.", "Return the works cited by {a}."],
+    "X": ["Delete {a}.", "Rename {a}.", "Email {a} to my colleague.", "Translate {a} into French.", "Change the title of {a}.", "Archive {a}.", "Make a video from {a}.", "Print {a}.", "Encrypt {a}.", "Share {a}."]
+  },
+  "test": {
+    "A": ["I only have a minute: give me the gist of {a}.", "What should I take away from {a}, in a nutshell?", "Cut {a} to a few key ideas.", "Give me the elevator pitch for the contents of {a}."],
+    "B": ["Where do the findings of {a} diverge from those of {b}?", "Set the conclusions of {a} against {b}.", "Which claims line up across {a} and {b}?", "Can you reconcile {a} with {b}?"],
+    "C": ["What identifying information belongs to {a}?", "I need the byline and year for {a}.", "Find the provenance fields on {a}.", "Whose name and timestamp are on the record for {a}?"],
+    "D": ["Which earlier publications are acknowledged in {a}?", "Trace the footnoted literature of {a}.", "I want the papers that {a} points readers to.", "Pull the cited source trail out of {a}."],
+    "X": ["Lock editing access to {a}.", "Convert {a} to an audio file.", "Schedule a reminder to read {a}.", "Move {a} to another folder."]
+  },
+  "malformed": [
+    "Summarize it.", "Compare D9000.", "Compare D9001 and D9001.", "Show metadata.",
+    "Summarize D9002 and D9003.", "Find citations for D9004 and D9005.", "Compare D9006 and D9007 and D9008.", "Get metadata for D9009 and D9010.",
+    "Summarize and list citations in D9011.", "Show metadata and summarize D9012.", "Compare D9013 and D9014, then summarize D9013.", "Compare D9015 with the other document.",
+    "List citations.", "Summarize document 9016.", "Retrieve metadata of D9017 and list its sources.", "Compare D9018 with D9019, also send me both."
+  ]
+}
