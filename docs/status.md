@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X198 planned](quantized-length-batching-protocol.md): exact X197 1,873 inputs, compare original lexical ID batches vs global length sort vs within-64 windows, all batch8. Matched repeat cost/quality and separate per-pair invariance gates; no measurement yet. Next implement and freeze, then run repeat/audit. If environment reset restore SciFact pinned archive, model/tokenizer files and X196/X197 receipts from protocols; no raw data is committed.
+
 - [X197](../runs/X197-heldout-001/README.md): actual pinned quantized MiniLM2 NLI, 1,873 inputs, 75.61s CPU, model 82,823,063 B, 3/6 gates. Known top3 189/339 vs empty 135, full 141; strict selective 21/34, coverage 10.05%; end-to-end gated 19/188. Exact repeat, six controls, independent source/token/outcome audit. Source retrieval and entailment remain separate; no clinical release.
 
 - [X196](../runs/X196-heldout-001/README.md): fresh SciFact 300, 188 positive, 209 gold abstract pairs, 5,183 abstracts. Full/title+abstract then sentence BM25 133/188 complete rationale at 3×3 vs fused/diverse105, doc any157 vs132; −14.89pp, −1.47% bytes, 2/4 gates. Known-source top3 165/209 vs164. Two exact passes, 3.1M doc scores and all outcomes audited/six corruptions. Evidence retrieval not entailment; next disjoint training stance and claim-only artifact controls.
