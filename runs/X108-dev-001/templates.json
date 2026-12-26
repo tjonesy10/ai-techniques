@@ -1,0 +1,10 @@
+{
+  "descriptions": {
+    "support": {"A":"reverse the list","B":"sort the numbers from smallest to largest","C":"rotate the list left once","D":"rotate the list right once","E":"negate every element","F":"take the absolute value of each element","G":"add one to every entry","H":"multiply every entry by two"},
+    "test": {"A":"put the items in opposite order","B":"arrange values in ascending order","C":"move the first item to the end","D":"move the last item to the front","E":"flip the sign of every value","F":"replace every number with its nonnegative magnitude","G":"increase every value by one","H":"double every value"}
+  },
+  "templates": {
+    "support":["First {a}; then {b}.","Please {a} and afterwards {b}."],
+    "test":["Begin by doing this: {a}. Follow it with: {b}.","The required sequence is to {a}, followed by a step to {b}.","Do not swap the order: {a}, next {b}."]
+  }
+}
