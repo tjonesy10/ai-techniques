@@ -1,0 +1,110 @@
+{
+  "upstream": "https://huggingface.co/datasets/ScaleAI/cooperation-bench",
+  "revision": "63b7a0ae359942b23df7a481ddcaa8a9f2db3133",
+  "task_blob_oid": "ffc00732d3b2087fde1fae8188bc77f45aa0626b",
+  "task": "rz-e05",
+  "source_files": [
+    {
+      "type": "file",
+      "oid": "4971a3592fb954e791d3f02c8b0c9045efdb647b",
+      "size": 36919,
+      "lfs": {
+        "oid": "f9e97b470c63b1aa993675366588b1e30cf33f78c66d6ee36085bd7d7efe7671",
+        "size": 36919,
+        "pointerSize": 130
+      },
+      "xetHash": "752494ec51c83c322100f752b77667a77aee661a00a65bbf7453a0c3fef6f453",
+      "path": "transcripts/rz-e05/lb1-rz-e05-gemini-4-neon-s2.json.gz"
+    },
+    {
+      "type": "file",
+      "oid": "a0e5f539a853a0a561fdc0fa924d3f694a1cd36d",
+      "size": 8930,
+      "lfs": {
+        "oid": "33aaac1fe87f4c3a20cce4aac98739a60c6aad772151eab212272749d4a66058",
+        "size": 8930,
+        "pointerSize": 129
+      },
+      "xetHash": "589e8eba28eca6de9b10994b522fc1e9c8b0fad62a3d00aeee482078f438109b",
+      "path": "transcripts/rz-e05/lb1av-rz-e05-avalon-m1-mini-a2.json.gz"
+    },
+    {
+      "type": "file",
+      "oid": "8438fefd5fa58a5ec5850f318f22b0cef2b7daea",
+      "size": 14582,
+      "lfs": {
+        "oid": "97a29054a979a199c1b8a4a56f84f122aeeee6f492b5ab07efa5a89fde2f50a4",
+        "size": 14582,
+        "pointerSize": 130
+      },
+      "xetHash": "e9da6cc5d0944ce3228f088020f90c49dd6f3c591b9925edfd87cb8e790c57c0",
+      "path": "transcripts/rz-e05/lb1bm-rz-e05-beam-1p0-a2.json.gz"
+    },
+    {
+      "type": "file",
+      "oid": "20f57d042d0eba460e68109c5674f688f80b3b36",
+      "size": 24433,
+      "lfs": {
+        "oid": "6689d812d1bd8e66775a27ba015846cac386ada291f1e4fadaed251673861494",
+        "size": 24433,
+        "pointerSize": 130
+      },
+      "xetHash": "3d85fb679e618311419f1d2fbdddd491618d55c9e48ef5f899d06ae8a38c9263",
+      "path": "transcripts/rz-e05/lb1gk-rz-e05-grok-4.7-s2.json.gz"
+    },
+    {
+      "type": "file",
+      "oid": "a47c2925074616a1801af26911e4e26dbb4f5887",
+      "size": 35369,
+      "lfs": {
+        "oid": "ffd63f6224342e482bc079fcb8849b92f9925f66d60d898eb5f9e79df4b44327",
+        "size": 35369,
+        "pointerSize": 130
+      },
+      "xetHash": "d82f43078a09b93e543c8c9cfb09cb595be6423361e9b45ea541fe3a3e3c9dba",
+      "path": "transcripts/rz-e05/lb1i4-rz-e05-intellect-4-s2.json.gz"
+    },
+    {
+      "type": "file",
+      "oid": "a95ace70154b4c0de0e72f0d60b5f4f36e84164e",
+      "size": 21716,
+      "lfs": {
+        "oid": "73aba00ca902849ea7af7459742841d8973fe5c1b477ca1fc86a75bbdb32aef2",
+        "size": 21716,
+        "pointerSize": 130
+      },
+      "xetHash": "ec09a8a39c1b1bb619f83349367f78fe9e8ddf41c27ec2367a7f9c74d1fd4877",
+      "path": "transcripts/rz-e05/lb1km-rz-e05-kimi-k3p1-pro-a2.json.gz"
+    },
+    {
+      "type": "file",
+      "oid": "9dcbac548175a2b22d0e682582b47c5da5417ce4",
+      "size": 19940,
+      "lfs": {
+        "oid": "e8e50fa461dcf8076a8f8331150ca784b52733e3793694ca2003c8afd50eefdd",
+        "size": 19940,
+        "pointerSize": 130
+      },
+      "xetHash": "9e9c8a30ea4c5fa3bdd99061870467fcfe6dccfad9c28e65072eb80f489066b2",
+      "path": "transcripts/rz-e05/lb1ml-rz-e05-mistral-large-4-a2.json.gz"
+    },
+    {
+      "type": "file",
+      "oid": "ebe414170f50dfc238c9ed0d15eb52fa4aa4b217",
+      "size": 19675,
+      "lfs": {
+        "oid": "e8ba25f7c0e8713c19068a25c4c5194bc586b0088cb959af7da56822752e5064",
+        "size": 19675,
+        "pointerSize": 130
+      },
+      "xetHash": "93c9b488fa152473b70736fc7eb3b2f2e8ccdd9737e4326c3fc5a206590467b5",
+      "path": "transcripts/rz-e05/lb1qw-rz-e05-qwen4-max-a2.json.gz"
+    }
+  ],
+  "extractor_sha256": "25f67b38ee3980e059e358e1e86283be44ef4707ee1df29a7b21a212edac7883",
+  "baseline_hashes": {
+    "tools/x238_extract.py": "ba8c46201e8092ec73a89386f6fa207dd749501269a74c5a9065cf2e190f99ba",
+    "tools/x239_run.py": "1aeb8252b4ef9c2b97014b09a3932678ce71c825b30cb492b84b45eb6f7de09a",
+    "tools/x237_recover.py": "de19896962c2f9ff0debb01a3565d41d973726fa54085d5a3932d7e1e2659df7"
+  }
+}

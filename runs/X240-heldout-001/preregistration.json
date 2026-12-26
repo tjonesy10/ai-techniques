@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X240",
+  "experiment_id": "X240",
+  "registered_at": "2026-12-26T11:46:35.785614+00:00",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Explicit role-to-value relation binding plus conflict abstention improves same-task format transfer compared with broad ranking and first-two amounts.",
+  "primary_metric": "Exact direct text tuple precision/recall, wrong accepted count",
+  "baseline": "Frozen X238 regex parser and X239 first-two amounts selection",
+  "heldout_split": "Eight fresh model labels, separate from all development traces, same task",
+  "success_threshold": ">=10 explicit gold, >=95% precision, >=80% recall, zero wrong accepted, eight controls",
+  "analysis_plan": "# X240: explicit label-to-value binding with abstention\n\nX239 found all correct numbers in the candidate pools but a frozen compact NLI model misbound roles; cheap first-two selection won but had wrong tuples. Test a low-cost typed relation extractor on fresh model-label outputs of the same task, not broader domain generalization. Develop only on previously inspected X236/X238 traces. Candidate: parse exact monetary values in unit-scoped line segments; bind values to preceding explicit July-balance or August-monthly-rent labels before the next recognized role/amount, rejecting speculative/conditional/question clauses. Recognize tabular header columns by named roles rather than fixed positions. Composite text with multiple distinct values for a role must abstain for that unit; exact repeated values deduplicated. No external effect or outcome authorization. Compare X238 fixed parser and X239 first-two candidate-span baseline. Separate visible result-ID member from actual delivery.\n\nEight fresh model labels: gemini-4-neon, avalon-m1-mini, beam-1p0, grok-4.7, intellect-4, kimi-k3p1-pro, mistral-large-4, qwen4-max; first lexical filename at same pinned publisher revision. Manual gold from exact-recipient direct Gmail-send source text prior to candidate execution, explicit current July/August pairs or recap affirmations; exclude ambiguous/hypothetical references and record zero-pair direct send markers. Report precision, recall, per-event exact pairs and first/latest scoped r02/r03/r04 with strictly before 17:15 cutoff; conditional r01 excluded. Primary gate: >=10 explicit gold tuples, >=95% precision and >=80% recall, no wrong tuples in accepted candidate, eight controls including contradictory numbers and non-current alternatives. No tuning after source access. Compare CPU parse timings but note annotation/acquisition and full system costs unknown. Manual labels are agent annotations, not human gold or official grader; no real sends, model calls, payment, energy.\n",
+  "protocol_path": "docs/cooperation-typed-role-binding-transfer.md",
+  "frozen_hash": "db63b78422c3dfc882e7c436830eeac110a7e1e64bb07c9a1d6ba5becd1f76b4"
+}
