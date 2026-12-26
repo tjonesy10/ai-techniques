@@ -26,3 +26,5 @@ Frozen Qwen3.5-4B CPU pilot (16 table + 16 prose) strict agreement closed book/d
 - Distinguish initial extraction accuracy, recall, independently verified binding, correct calculation, safe release, and repair damage. Compare no repair, full repair, narrow evidence-bound correction. Never learn from unchecked self-revisions or use a gold operand as an input.
 
 This complements the live [argument-evidence contract](argument-evidence-contract.md). It is not an implementation of the papers or a claim of benchmark parity.
+
+**Local X172 outcome:** [mixed-source FinQA retrieval](../runs/X172-heldout-001/README.md) improves complete @5 by 8.54 points and selected bytes by 20% (fixed item count) using a 12-feature, 1.4 KB classifier. Gains concentrate in table-only questions, regressions in prose; mixed is unchanged. Adaptive equal-slot ranking misses three extra complete questions. Supplied originating page, no gold modality. This quantifies retrieval, not semantic role binding.

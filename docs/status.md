@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X172](../runs/X172-heldout-001/README.md): known-page mixed-source FinQA retrieval: 1.4 KB learned ranking model complete @5 888/1147 vs BM25 790/1147, 20% fewer selected bytes at equal slots, scoring ~2.3x. Table-only improves strongly, text-only worsens, mixed unchanged. Adaptive equal-budget 885 complete, negative on total completeness. All 18,270 dev/test policy outcomes audited, repeat exact, six corruptions. Next modality-safe hybrid and external transfer; no answer claims.
+
 - [X171](../runs/X171-heldout-001/README.md): rowwise table AdamW second moment passes both reused corpora on fresh disjoint windows and seeds; mean NLL −.00422/−.00238, table optimizer tensor bytes −46.875%, whole optimizer −5.96%; all six within .02 margin, five improve. Adagrad worse at fixed LR, RSS unchanged, repeat timing unstable. 28 fits, 16 corruptions, four exact repeats. Not Ember or whole-system energy evidence.
 
 - [X170](../runs/X170-heldout-001/README.md): independent FinQA privileged gold-program membership/arithmetical audit retains 1061/1084 references, rejects all 1084 wrong claims and 1080 fabricated absent operands; accepts 1057/1076 incorrect-reference in-source operand mutations. Structural gate passes, semantic grounding fails. 4,324 candidate classes, four policies, exact repeat and six corruptions. Next typed argument binding by row/column, entity, date and role.

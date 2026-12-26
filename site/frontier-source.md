@@ -1003,6 +1003,42 @@ Scope: X171 wiki, same disjoint heldout blocks, paired seeds 193/197/199; optimi
 | adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.863508633027474 heldout_next_subword_nll | 1448396 bytes | measured | no | FP-X171-wiki-whole-state-row_adagrad |
 | row_adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.859311528503895 heldout_next_subword_nll | 1356236 bytes | measured | yes | — |
 
+## x172-bytes
+
+![x172-bytes frontier](frontier/x172-bytes.svg)
+
+Scope: Same 1147 FinQA test questions on supplied page, all evidence types; selected context items/bytes exclude scoring and model inference; does not prove semantic grounding..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| bm25@1 | [X172](../runs/) / RUN-X172-heldout-001 | 357 complete_annotated_evidence_count | 179729 bytes | measured | no | FP-X172-bytes-learned-1 |
+| bm25@3 | [X172](../runs/) / RUN-X172-heldout-001 | 623 complete_annotated_evidence_count | 538477 bytes | measured | no | FP-X172-bytes-learned-3 |
+| bm25@5 | [X172](../runs/) / RUN-X172-heldout-001 | 790 complete_annotated_evidence_count | 899995 bytes | measured | no | FP-X172-bytes-learned-5, FP-X172-bytes-learned-adaptive |
+| bm25@8 | [X172](../runs/) / RUN-X172-heldout-001 | 907 complete_annotated_evidence_count | 1438968 bytes | measured | no | FP-X172-bytes-learned-8 |
+| learned@1 | [X172](../runs/) / RUN-X172-heldout-001 | 423 complete_annotated_evidence_count | 160712 bytes | measured | yes | — |
+| learned@3 | [X172](../runs/) / RUN-X172-heldout-001 | 768 complete_annotated_evidence_count | 448362 bytes | measured | yes | — |
+| learned@5 | [X172](../runs/) / RUN-X172-heldout-001 | 888 complete_annotated_evidence_count | 720001 bytes | measured | yes | — |
+| learned@8 | [X172](../runs/) / RUN-X172-heldout-001 | 979 complete_annotated_evidence_count | 1144792 bytes | measured | yes | — |
+| learned-adaptive | [X172](../runs/) / RUN-X172-heldout-001 | 885 complete_annotated_evidence_count | 723960 bytes | measured | no | FP-X172-bytes-learned-5 |
+
+## x172-slots
+
+![x172-slots frontier](frontier/x172-slots.svg)
+
+Scope: Same 1147 FinQA test questions on supplied page, all evidence types; selected context items/bytes exclude scoring and model inference; does not prove semantic grounding..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| bm25@1 | [X172](../runs/) / RUN-X172-heldout-001 | 357 complete_annotated_evidence_count | 1147 items | measured | no | FP-X172-slots-learned-1 |
+| bm25@3 | [X172](../runs/) / RUN-X172-heldout-001 | 623 complete_annotated_evidence_count | 3441 items | measured | no | FP-X172-slots-learned-3 |
+| bm25@5 | [X172](../runs/) / RUN-X172-heldout-001 | 790 complete_annotated_evidence_count | 5735 items | measured | no | FP-X172-slots-learned-5, FP-X172-slots-learned-adaptive |
+| bm25@8 | [X172](../runs/) / RUN-X172-heldout-001 | 907 complete_annotated_evidence_count | 9173 items | measured | no | FP-X172-slots-learned-8 |
+| learned@1 | [X172](../runs/) / RUN-X172-heldout-001 | 423 complete_annotated_evidence_count | 1147 items | measured | yes | — |
+| learned@3 | [X172](../runs/) / RUN-X172-heldout-001 | 768 complete_annotated_evidence_count | 3441 items | measured | yes | — |
+| learned@5 | [X172](../runs/) / RUN-X172-heldout-001 | 888 complete_annotated_evidence_count | 5735 items | measured | yes | — |
+| learned@8 | [X172](../runs/) / RUN-X172-heldout-001 | 979 complete_annotated_evidence_count | 9173 items | measured | yes | — |
+| learned-adaptive | [X172](../runs/) / RUN-X172-heldout-001 | 885 complete_annotated_evidence_count | 5735 items | measured | no | FP-X172-slots-learned-5 |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)
