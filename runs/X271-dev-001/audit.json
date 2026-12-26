@@ -1,0 +1,527 @@
+{
+  "dory1": {
+    "receipt": {
+      "exit": 0,
+      "wall_s": 22.702557942999874,
+      "cpu_s": 118.78390999999999,
+      "peak_rss_kib": 3279436
+    },
+    "arms": {
+      "direct": {
+        "attempts": 12,
+        "raw_correct": 7,
+        "raw_invalid": 0,
+        "constrained_correct": 7,
+        "prompt_tokens": 411,
+        "cpu_s": 45.5816,
+        "wall_s": 8.18153
+      },
+      "example": {
+        "attempts": 12,
+        "raw_correct": 5,
+        "raw_invalid": 0,
+        "constrained_correct": 5,
+        "prompt_tokens": 895,
+        "cpu_s": 71.07198,
+        "wall_s": 12.257725999999998
+      }
+    },
+    "missing": [],
+    "rows": [
+      {
+        "id": "a1-direct",
+        "gold": "B",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "a1-example",
+        "gold": "B",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "a2-example",
+        "gold": "C",
+        "raw": "D",
+        "constrained": "D"
+      },
+      {
+        "id": "a2-direct",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "a3-direct",
+        "gold": "A",
+        "raw": "A",
+        "constrained": "A"
+      },
+      {
+        "id": "a3-example",
+        "gold": "A",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "a4-example",
+        "gold": "D",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "a4-direct",
+        "gold": "D",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "s1-direct",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "s1-example",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "s2-example",
+        "gold": "A",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "s2-direct",
+        "gold": "A",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "s3-direct",
+        "gold": "D",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "s3-example",
+        "gold": "D",
+        "raw": "D",
+        "constrained": "D"
+      },
+      {
+        "id": "s4-example",
+        "gold": "B",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "s4-direct",
+        "gold": "B",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "l1-direct",
+        "gold": "D",
+        "raw": "D",
+        "constrained": "D"
+      },
+      {
+        "id": "l1-example",
+        "gold": "D",
+        "raw": "D",
+        "constrained": "D"
+      },
+      {
+        "id": "l2-example",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "l2-direct",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "l3-direct",
+        "gold": "A",
+        "raw": "A",
+        "constrained": "A"
+      },
+      {
+        "id": "l3-example",
+        "gold": "A",
+        "raw": "A",
+        "constrained": "A"
+      },
+      {
+        "id": "l4-example",
+        "gold": "B",
+        "raw": "A",
+        "constrained": "A"
+      },
+      {
+        "id": "l4-direct",
+        "gold": "B",
+        "raw": "D",
+        "constrained": "D"
+      }
+    ]
+  },
+  "dory4": {
+    "receipt": {
+      "exit": 0,
+      "wall_s": 52.867113894999875,
+      "cpu_s": 292.472638,
+      "peak_rss_kib": 3293400
+    },
+    "arms": {
+      "direct": {
+        "attempts": 12,
+        "raw_correct": 6,
+        "raw_invalid": 0,
+        "constrained_correct": 6,
+        "prompt_tokens": 411,
+        "cpu_s": 113.67663,
+        "wall_s": 20.193379999999998
+      },
+      "example": {
+        "attempts": 12,
+        "raw_correct": 7,
+        "raw_invalid": 0,
+        "constrained_correct": 7,
+        "prompt_tokens": 895,
+        "cpu_s": 176.26250000000002,
+        "wall_s": 30.50311
+      }
+    },
+    "missing": [],
+    "rows": [
+      {
+        "id": "a1-direct",
+        "gold": "B",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "a1-example",
+        "gold": "B",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "a2-example",
+        "gold": "C",
+        "raw": "D",
+        "constrained": "D"
+      },
+      {
+        "id": "a2-direct",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "a3-direct",
+        "gold": "A",
+        "raw": "A",
+        "constrained": "A"
+      },
+      {
+        "id": "a3-example",
+        "gold": "A",
+        "raw": "A",
+        "constrained": "A"
+      },
+      {
+        "id": "a4-example",
+        "gold": "D",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "a4-direct",
+        "gold": "D",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "s1-direct",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "s1-example",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "s2-example",
+        "gold": "A",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "s2-direct",
+        "gold": "A",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "s3-direct",
+        "gold": "D",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "s3-example",
+        "gold": "D",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "s4-example",
+        "gold": "B",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "s4-direct",
+        "gold": "B",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "l1-direct",
+        "gold": "D",
+        "raw": "D",
+        "constrained": "D"
+      },
+      {
+        "id": "l1-example",
+        "gold": "D",
+        "raw": "D",
+        "constrained": "D"
+      },
+      {
+        "id": "l2-example",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "l2-direct",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "l3-direct",
+        "gold": "A",
+        "raw": "A",
+        "constrained": "A"
+      },
+      {
+        "id": "l3-example",
+        "gold": "A",
+        "raw": "A",
+        "constrained": "A"
+      },
+      {
+        "id": "l4-example",
+        "gold": "B",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "l4-direct",
+        "gold": "B",
+        "raw": "C",
+        "constrained": "C"
+      }
+    ]
+  },
+  "inkling3": {
+    "receipt": {
+      "exit": 0,
+      "wall_s": 76.61497905499982,
+      "cpu_s": 426.535495,
+      "peak_rss_kib": 7881356
+    },
+    "arms": {
+      "direct": {
+        "attempts": 12,
+        "raw_correct": 9,
+        "raw_invalid": 0,
+        "constrained_correct": 9,
+        "prompt_tokens": 393,
+        "cpu_s": 150.87249999999997,
+        "wall_s": 26.70297
+      },
+      "example": {
+        "attempts": 12,
+        "raw_correct": 8,
+        "raw_invalid": 0,
+        "constrained_correct": 8,
+        "prompt_tokens": 865,
+        "cpu_s": 273.10249999999996,
+        "wall_s": 47.290389999999995
+      }
+    },
+    "missing": [],
+    "rows": [
+      {
+        "id": "a1-direct",
+        "gold": "B",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "a1-example",
+        "gold": "B",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "a2-example",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "a2-direct",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "a3-direct",
+        "gold": "A",
+        "raw": "A",
+        "constrained": "A"
+      },
+      {
+        "id": "a3-example",
+        "gold": "A",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "a4-example",
+        "gold": "D",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "a4-direct",
+        "gold": "D",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "s1-direct",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "s1-example",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "s2-example",
+        "gold": "A",
+        "raw": "A",
+        "constrained": "A"
+      },
+      {
+        "id": "s2-direct",
+        "gold": "A",
+        "raw": "A",
+        "constrained": "A"
+      },
+      {
+        "id": "s3-direct",
+        "gold": "D",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "s3-example",
+        "gold": "D",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "s4-example",
+        "gold": "B",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "s4-direct",
+        "gold": "B",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "l1-direct",
+        "gold": "D",
+        "raw": "D",
+        "constrained": "D"
+      },
+      {
+        "id": "l1-example",
+        "gold": "D",
+        "raw": "D",
+        "constrained": "D"
+      },
+      {
+        "id": "l2-example",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "l2-direct",
+        "gold": "C",
+        "raw": "C",
+        "constrained": "C"
+      },
+      {
+        "id": "l3-direct",
+        "gold": "A",
+        "raw": "A",
+        "constrained": "A"
+      },
+      {
+        "id": "l3-example",
+        "gold": "A",
+        "raw": "A",
+        "constrained": "A"
+      },
+      {
+        "id": "l4-example",
+        "gold": "B",
+        "raw": "B",
+        "constrained": "B"
+      },
+      {
+        "id": "l4-direct",
+        "gold": "B",
+        "raw": "B",
+        "constrained": "B"
+      }
+    ]
+  }
+}
