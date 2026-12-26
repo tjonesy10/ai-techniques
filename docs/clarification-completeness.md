@@ -1,0 +1,19 @@
+# Clarification: distinguish missing information from recoverable wording
+
+This follows the X149–X151 evidence that intent, eligibility and successful withholding are distinct. [MuddleBench](https://arxiv.org/abs/2612.05041v1) supplies a public matched 2×2 external proving ground. Chen et al. (3 Dec 2026), reviewed paper pages 1–3 and 6 via alphaXiv PDF, plus the [pinned dataset card](https://huggingface.co/datasets/McmanusChen/MuddleBench/tree/f53ba57da979804858da42e600c3788646dc4d06). The authors separate context-resolvable surface wording from whether a needed write argument is recoverable through context, environment, read-only checks, or a schema default. Only the latter should determine whether to ask. A missing action-critical value is evidenced by two legal alternatives leading to different outcomes. An actually unresolved referent is a separate boundary case, not merely "surface ambiguity".
+
+| | Information complete | Information incomplete |
+|---|---|---|
+| Clear wording | CC: act | CI: ask for missing value |
+| Context-dependent wording | AC: act after resolving reference | AI: resolve reference and ask only for missing value |
+
+5,383 quadruples across eight sources; the main evaluation subset is 1,929 (7,844 records including 128 original-task controls). The publisher task-disjoint train 1,362 / val 188 / test 379 and heldout 567 are declared in the split file; never assume that heldout 567 is disjoint from test without checking membership. All four versions share a source task and must stay together. Paper Table 5: ideal ambiguity effect 0, ideal completeness effect 1. Across fourteen models, main-set completeness effects range .13–.61, while mean ambiguity effects near zero do not establish reference resolution. For Qwen3.5-0.8B, reported completeness effect .18; Qwen3.5-2B .13; Ministral3-3B .19. These are author results, not our local reproduction. Authors report matched single-decision supervision helps the clarification decision but hurts original multi-turn task success; trajectory supervision mitigates that in two tested models.
+
+## Local experiment path
+
+1. Use only the clearly permissive HammerBench subset of the main route-2 static data, pin revision and source digests. Card explicitly says mixed upstream licenses; no raw text redistribution, no MuDoCo noncommercial or SGD share-alike content in a public lab artifact. No third-party code executed. Use publisher task split, no cross-pair leakage.
+2. Score constrained local model ask vs act on all four versions, compare simple feature models and conservative always ask/act. Treat a correct decision as only a first-decision proxy; it does not establish right tool, missing argument identity, or task success.
+3. Retain original context and tool schema when it fits budget; separately compare target-only baseline or context compression. Never pass dataset cell, expected decision, or oracle fields into prompt. Use a separate auditor to score all four versions; score completeness/ambiguity effects, class-specific rates, balanced accuracy and quadruple-perfect, cost, context lengths and failures. Prefer a source-task-disjoint holdout and all four cells even if slow.
+4. Next develop a state-dependent explicit completeness verifier: extract proposed target and required arguments with citations and provenance; check alternative legal worlds, defaults, and read-only evidence; ask only for unresolved action-critical input. Independently verify both intent and feasibility, and measure end-to-end success/clarification costs on actual simulated trajectories before claiming reliability.
+
+Related [X151](../runs/X151-heldout-001/README.md): high final correctness can conceal wrong intent, especially when eligibility accidentally holds wrong proposals. A calibrated clarifier should optimize correct actions and precise missing-value questions, not just raw ask frequency.
