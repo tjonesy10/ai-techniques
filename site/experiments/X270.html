@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X270: External maze observation horizon</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X270: External maze observation horizon</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Longer memory must earn its additional storage on external trajectory cohorts.</p>
+<p><strong>Baseline.</strong> Current and last-four inclusive observation occupancy</p>
+<p><strong>Acceptance.</strong> Both fresh validation cohorts all-history zero wrong, exact poses/terminal, &gt;=5pp coverage vs current and &gt;=2pp vs four; independent audit, five corruptions and identical repeat.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q18: Which combinations of working, episodic, semantic, procedural and neural memory tiers preserve trustworthy recall, revision, continual transfer and sustained work at lower complete-system cost than flat retrieval or long context?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X270-dev-001</code></p><p>Both fresh cohort adoption gates fail: all-history improves four by only 1.48 and 0.21 percentage points; zero wrong across all policies. No test tuning.</p><p class='muted'>Report: runs/X270-dev-001/README.md</p><p class='muted'>Protocol: docs/patchworld-external-horizon.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>
