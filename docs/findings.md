@@ -15,16 +15,16 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `results` | 129 |
 | `limitations` | 114 |
 | `artifacts` | 85 |
-| `architectures` | 65 |
+| `architectures` | 66 |
 | `relationships` | 43 |
-| `experiments` | 159 |
+| `experiments` | 160 |
 | `discoveries` | 26 |
 | `runs` | 153 |
-| `preregistrations` | 159 |
+| `preregistrations` | 160 |
 | `replications` | 5 |
-| `frontier_points` | 249 |
+| `frontier_points` | 277 |
 
-Experiments: 159 (7 planned, 60 development completed, 39 held-out completed). Runs: 153 (150 completed, 3 aborted).
+Experiments: 160 (8 planned, 60 development completed, 39 held-out completed). Runs: 153 (150 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -219,3 +219,4 @@ A negative result is retained; it is not a missing experiment.
 | X157 | D | — | Q04 Critical thinking; Q09 Initiative and coordination; Q13 Computational and o… | Immediate ask, cost-ordered read, greedy effect-entropy per cost | Cost-bounded active evidence recovery before clarification | completed | not recorded | [run](../runs/X157-dev-001/README.md) · [protocol](active-argument-evidence-policy-protocol.md) |
 | X158 | D | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Separate512×3; shared768 original hash; reserved384 and reserved576 shared768 | Training-only frequent-pair reservation at matched shared table capacity | completed | not recorded | [run](../runs/X158-heldout-001/README.md) · [protocol](ngram-frequency-collision-protocol.md) |
 | X159 | D | — | Q04 Critical thinking; Q09 Initiative and coordination; Q13 Computational and o… | Fixed lexical and learned target-only vs context-aware under matched span candidate generation, privileged correct tool and slot | Typed argument source-span grounding on unseen external domains | completed | not recorded | [run](../runs/X159-heldout-001/README.md) · [protocol](typed-evidence-span-grounding-protocol.md) |
+| X160 | — | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Separate1024×3; shared1536; reserved768(shared1536); exploratory reserved1152 | Transfer collision-aware shared N-gram table to 1024-token BPE models | planned | — | planned; no run |

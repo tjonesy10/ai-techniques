@@ -1,0 +1,52 @@
+# A compound architecture worth testing next
+
+The current evidence supports a **proposed division of labor**, not a winning general intelligence architecture. Small neural models are useful proposal engines when their capability is measured; exact state, constraints and source checks should control irreversible effects. Trainable representations can compress stable knowledge but cannot provide lossless editable memory. A system should spend more computation only when uncertainty, a difficult search or the consequences of being wrong justify it.
+
+This is an integration hypothesis (SYS-D), building on SYS-A/B/C in the architecture ledger. The goal is a text-first system that can do a useful job over weeks, keep a truthful record of what it learned, recover from interruption, and improve its own procedures. Its neural backbones, memory technologies and controller may all be different architectures.
+
+## Interfaces and responsibility
+
+| Component | Contract | Evidence and limits |
+|---|---|---|
+| Event/source ledger | Append observations; source ID, effective and observation time, revision, authority, content digest; distinguish unavailable, contradicted, retracted and unverified | X07–X15 and X64–X66 show exact/revision-aware state can remove errors in bounded tests; retention is not recall or factual truth |
+| World state and prediction | Reconstruct current typed entities, relations, preconditions, effect equivalence; carry uncertainty and source scope separately | X101–X102 show active diagnostics on supplied candidate rules, but misspecified rule-family recovery remains an open problem |
+| Retrieval & association | Return candidate source spans with provenance, plus ranked alternatives; never claim retrieval completeness without a certified search boundary | X99 hybrid retrieval helps on a relevance-conditioned slice; X140/X141 hierarchy fails to beat simpler sparse/flat methods; X159 source binding transfers poorly |
+| Proposal engines | Typed candidate intent, argument, rule or plan, not permission; specialist, compact language model, latent loop, exact search or other generator selectable by measured domain capability | X53/X61 support narrow specialists; X136–X154 tiny-model routing and slot tests warn against treating top-k retrieval as authorized action |
+| Evidence controller | Choose read, ask, hold, deny, clarify or propose act; compare effect-equivalent possible worlds under budget and current source contract | X157 exact planning succeeds with supplied observation tables; X159 shows that text-to-typed evidence is still a bottleneck, not solved by this controller |
+| Verifier and execution boundary | Revalidate source revision, goal, policy and effect immediately before release; durable idempotency key and postcondition receipt | X14/X15 and X27–X30 demonstrate stale/duplicate effect rejection in finite simulators; unknown effects require reconciliation, not blind retries |
+| Learning and skill store | Retain failed cases and successful verified skills; propose edits to world rules or procedures, test in separate held-out cases before promotion | X93/X95 warn that distillation/transfer may lose to straightforward direct learning or replanning; X102 shows value of targeted diagnostics in a known rule family |
+| Resource authority | Reserve budget, meter compute/read/verification, stop at explicit quality/scope limits, account for failed work | X56–X60 demonstrate transactional budgets in typed workloads. Watts and actual cost per accepted real task remain unmeasured |
+
+Neural memory is a separate path: trainable static lookups and learned recurrent state may help a proposal engine. X156/X158 show promising shared-table and collision-aware allocation in tiny byte models, but actual peak process memory did not decline. X143's KV payload reduction likewise failed to reduce process RSS. Do not treat these component findings as proof of an economical whole system. Dynamic private or recently changed facts remain in the source ledger/retrieval layer rather than being frozen into table weights. Keep raw archival retention distinct from compact summaries and inference caching.
+
+## Concrete control loop
+
+1. **Interpret:** emit typed candidate goals and referents; retain the original request, alternative interpretations and confidence. A cheap deterministic parser is the default for a supported grammar; a model proposes when the grammar fails.
+2. **Acquire:** determine what each possible intended effect requires. Recover allowed evidence first when useful; avoid asking questions whose answer cannot change the action. Ask specifically or hold when the state cannot be resolved.
+3. **Plan:** search over reversible or explicitly permitted candidate actions and verify constraints in the current world model. Make assumptions explicit. Budget expensive specialists, repeated inference and search using accepted-outcome measurements.
+4. **Commit:** bind intent, evidence, goal version, policy and effect; independently check before any mutation. Distinguish terminal denial, blocked action, no reply and successful effect. Reconcile ambiguous receipts.
+5. **Observe and learn:** compare predicted vs observed state; store falsified assumptions and propose a rule/skill correction. Promote only after independent tests on new cases; keep prior versions and allow rollback.
+6. **Resume:** persist typed task progress, evidence dependencies and approvals so another worker can continue without replaying the conversation. Reschedule only tasks whose preconditions or evidence changed.
+
+## Build a single milestone, not a collection of disconnected demos
+
+**Research operations proving ground.** The lab already has versioned experiment protocols, evidence, run receipts, derived findings and a frontier. Use those real records as a read-only world. Tasks: inspect a measurement claim, locate the controlling run and scope, compare a matched baseline, disallow unsupported claims, and produce a reproducible correction or ask for the missing source. Begin with typed tasks and a narrow, independently verified JSON/text rendering contract. Then add text-extraction as a separate, frozen boundary. No automated edits or external execution from randomized tests.
+
+| Stage | Required evidence before advancing |
+|---|---|
+| A. Typed evidence operations | Correct result and source revision on a frozen census of real lab records and deliberate malformed claims; low query work and zero stale publication after replayed source updates |
+| B. Source-text bridge | Held-out natural paraphrases from new task families; report source/value correctness and explicit useful coverage, not merely abstention; compare lexical, semantic and typed adapters; exact gate still authoritative |
+| C. Persistent task loop | Multi-session task board, partial completion, conflicting new sources, no user reply, interrupted work; independent replay checks actual valid outcomes, not final text |
+| D. Adaptive composition | Freeze routing and procedure-learning rules, evaluate new task families under equal total budget; promote only changes that actually improve verified outcome/cost, including failed attempts |
+| E. Independent stress test | Separate evaluator and new corpus/tasks, source revisions and failures not shown during construction; record why any baseline beats the compound system |
+
+The first stage can use Python/SQLite and the repository's existing JSONL, not a new agent framework or expensive model. An explicit measurement/claim contract is a practical bridge between perfect retention and critical checking: preserve the actual measurement and dependency boundary, reject comparisons that mix accuracy with coverage or parameter bytes with resident RAM, and never turn a negative result into an unsupported general conclusion. Only after the typed layer is dependable should text prompts and multiple groups of agents coordinate over it.
+
+## Evidence that would change this design
+
+- A verified learned model that consistently binds source values or plans better than the typed baseline at comparable correctness and total cost would justify a wider model role.
+- A shared neural memory that retains current, retracted, contradictory and provenance-labeled values with auditable exactness could take over part of the external memory role; current lookup studies establish neither that nor unbounded retention.
+- A robust learned controller with calibrated uncertainty, fewer interruptions and valid effects under source misspecification could outperform finite exact planning at realistic scale.
+- A new independent workload on which the full composition fails is more informative than another synthetic success. Log the failure and revise the weakest stage.
+
+This remains candidate architecture research. No system has reached general intelligence, perfect recall, autonomy over real-world effects or the 20-watt target.

@@ -949,6 +949,133 @@
 </svg>
 
 <p>Same heldout 8192 bytes with 3 paired training seeds. Actual FP32 parameter tensor bytes only, not peak resident memory or full serving cost.</p>
+<h2>x156-ngram-fit</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x156-ngram-fit: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (mean_fit_and_dictionary_seconds, seconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (heldout_next_byte_nll)</text>
+<path d="M70.0,360.0 L246.6,111.7 L520.7,51.4 L690.0,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="246.6" cy="111.7" r="6" fill="#1f6f4a"/>
+<text x="254.6" y="103.7" font-size="11" font-family="sans-serif">separate</text>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">shared_512</text>
+<circle cx="574.6" cy="176.3" r="6" fill="#b0aaa0"/>
+<text x="582.6" y="168.3" font-size="11" font-family="sans-serif">shared_768</text>
+<circle cx="520.7" cy="51.4" r="6" fill="#1f6f4a"/>
+<text x="528.7" y="43.4" font-size="11" font-family="sans-serif">shared_1024</text>
+<circle cx="690.0" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="698.0" y="32.0" font-size="11" font-family="sans-serif">shared_1536</text>
+<circle cx="325.4" cy="111.7" r="6" fill="#b0aaa0"/>
+<text x="333.4" y="103.7" font-size="11" font-family="sans-serif">packed</text>
+</svg>
+
+<p>X156 same pinned 8192 heldout bytes and 3 paired seeds; observed CPU model fit plus dictionary construction only; excludes data loading and scoring; shared environment</p>
+<h2>x156-ngram-storage</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x156-ngram-storage: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (parameter_plus_dictionary_bytes, bytes)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (heldout_next_byte_nll)</text>
+<path d="M70.0,360.0 L225.0,176.3 L380.0,51.4 L690.0,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="690.0" cy="111.7" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="103.7" font-size="11" font-family="sans-serif">separate</text>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">shared_512</text>
+<circle cx="225.0" cy="176.3" r="6" fill="#1f6f4a"/>
+<text x="233.0" y="168.3" font-size="11" font-family="sans-serif">shared_768</text>
+<circle cx="380.0" cy="51.4" r="6" fill="#1f6f4a"/>
+<text x="388.0" y="43.4" font-size="11" font-family="sans-serif">shared_1024</text>
+<circle cx="690.0" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="698.0" y="32.0" font-size="11" font-family="sans-serif">shared_1536</text>
+<circle cx="690.0" cy="111.7" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="103.7" font-size="11" font-family="sans-serif">packed</text>
+</svg>
+
+<p>X156 same pinned 8192 heldout bytes and 3 paired seeds; actual model tensor and dictionary bytes only; not optimizer, inference resident memory or wall power</p>
+<h2>x157-evidence-reads</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x157-evidence-reads: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (read_count, reads)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (no_reply_correct_terminal_count)</text>
+<path d="M70.0,360.0 L430.5,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">ask</text>
+<circle cx="690.0" cy="100.0" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="92.0" font-size="11" font-family="sans-serif">eager</text>
+<circle cx="496.9" cy="94.1" r="6" fill="#b0aaa0"/>
+<text x="504.9" y="86.1" font-size="11" font-family="sans-serif">greedy</text>
+<circle cx="430.5" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="438.5" y="32.0" font-size="11" font-family="sans-serif">dp</text>
+</svg>
+
+<p>X157 identical 576 synthetic possible worlds without user reply; includes correct denials; read operations in supplied observation simulator, not real time or money</p>
+<h2>x158-ngram-fit</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x158-ngram-fit: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (mean_fit_and_dictionary_seconds, seconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (heldout_next_byte_nll)</text>
+<path d="M70.0,327.0 L422.5,103.8 L690.0,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="70.0" cy="327.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="319.0" font-size="11" font-family="sans-serif">separate</text>
+<circle cx="124.8" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="132.8" y="352.0" font-size="11" font-family="sans-serif">shared_768</text>
+<circle cx="422.5" cy="103.8" r="6" fill="#1f6f4a"/>
+<text x="430.5" y="95.8" font-size="11" font-family="sans-serif">reserved384</text>
+<circle cx="690.0" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="698.0" y="32.0" font-size="11" font-family="sans-serif">reserved576</text>
+</svg>
+
+<p>X158 same pinned 8192 heldout bytes and 3 paired seeds; observed CPU model fit plus dictionary construction only; excludes data loading and scoring; shared environment</p>
+<h2>x158-ngram-storage</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x158-ngram-storage: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (parameter_plus_dictionary_bytes, bytes)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (heldout_next_byte_nll)</text>
+<path d="M70.0,360.0 L108.8,103.8 L128.1,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="690.0" cy="327.0" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="319.0" font-size="11" font-family="sans-serif">separate</text>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">shared_768</text>
+<circle cx="108.8" cy="103.8" r="6" fill="#1f6f4a"/>
+<text x="116.8" y="95.8" font-size="11" font-family="sans-serif">reserved384</text>
+<circle cx="128.1" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="136.1" y="32.0" font-size="11" font-family="sans-serif">reserved576</text>
+</svg>
+
+<p>X158 same pinned 8192 heldout bytes and 3 paired seeds; actual model tensor and dictionary bytes only; not optimizer, inference resident memory or wall power</p>
+<h2>x159-source-candidates</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x159-source-candidates: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (candidate_span_count, spans)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (exact_grounded_applicable_count)</text>
+<circle cx="70.0" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="32.0" font-size="11" font-family="sans-serif">lex_target</text>
+<circle cx="690.0" cy="40.0" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="32.0" font-size="11" font-family="sans-serif">lex_context</text>
+<circle cx="70.0" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">learn_target</text>
+<circle cx="690.0" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="352.0" font-size="11" font-family="sans-serif">learn_context</text>
+</svg>
+
+<p>X159 same fresh 512 SGD field cases, 384 applicable; privileged tool and field, source and value exact; candidate count is a measured work count, not elapsed time; missing-K wrong releases reported separately</p>
 <h2>x99-retrieval-build</h2>
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
 <rect width="100%" height="100%" fill="#fbfaf7"/>

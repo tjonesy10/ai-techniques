@@ -596,6 +596,88 @@ Scope: Same heldout 8192 bytes with 3 paired training seeds. Actual FP32 paramet
 | shared_small | [X155](../runs/) / RUN-X155-heldout-001 | 2.262539812363684 heldout_next_byte_nll | 409728 bytes | measured | yes | — |
 | shared_equal | [X155](../runs/) / RUN-X155-heldout-001 | 2.2194151896983385 heldout_next_byte_nll | 475264 bytes | measured | yes | — |
 
+## x156-ngram-fit
+
+![x156-ngram-fit frontier](frontier/x156-ngram-fit.svg)
+
+Scope: X156 same pinned 8192 heldout bytes and 3 paired seeds; observed CPU model fit plus dictionary construction only; excludes data loading and scoring; shared environment.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X156](../runs/) / RUN-X156-heldout-001 | 2.238268188511332 heldout_next_byte_nll | 3.4976427550003186 seconds | measured | yes | — |
+| shared_512 | [X156](../runs/) / RUN-X156-heldout-001 | 2.257973788306117 heldout_next_byte_nll | 3.362405718001052 seconds | measured | yes | — |
+| shared_768 | [X156](../runs/) / RUN-X156-heldout-001 | 2.243392421553532 heldout_next_byte_nll | 3.748846932332526 seconds | measured | no | FP-X156-fit-separate, FP-X156-fit-shared_1024, FP-X156-fit-packed |
+| shared_1024 | [X156](../runs/) / RUN-X156-heldout-001 | 2.233486437549194 heldout_next_byte_nll | 3.707558138667082 seconds | measured | yes | — |
+| shared_1536 | [X156](../runs/) / RUN-X156-heldout-001 | 2.232579135335982 heldout_next_byte_nll | 3.837243900999359 seconds | measured | yes | — |
+| packed | [X156](../runs/) / RUN-X156-heldout-001 | 2.238268188511332 heldout_next_byte_nll | 3.5579990719985894 seconds | measured | no | FP-X156-fit-separate |
+
+## x156-ngram-storage
+
+![x156-ngram-storage frontier](frontier/x156-ngram-storage.svg)
+
+Scope: X156 same pinned 8192 heldout bytes and 3 paired seeds; actual model tensor and dictionary bytes only; not optimizer, inference resident memory or wall power.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X156](../runs/) / RUN-X156-heldout-001 | 2.238268188511332 heldout_next_byte_nll | 475264 bytes | measured | no | FP-X156-storage-shared_1024, FP-X156-storage-shared_1536 |
+| shared_512 | [X156](../runs/) / RUN-X156-heldout-001 | 2.257973788306117 heldout_next_byte_nll | 409728 bytes | measured | yes | — |
+| shared_768 | [X156](../runs/) / RUN-X156-heldout-001 | 2.243392421553532 heldout_next_byte_nll | 426112 bytes | measured | yes | — |
+| shared_1024 | [X156](../runs/) / RUN-X156-heldout-001 | 2.233486437549194 heldout_next_byte_nll | 442496 bytes | measured | yes | — |
+| shared_1536 | [X156](../runs/) / RUN-X156-heldout-001 | 2.232579135335982 heldout_next_byte_nll | 475264 bytes | measured | yes | — |
+| packed | [X156](../runs/) / RUN-X156-heldout-001 | 2.238268188511332 heldout_next_byte_nll | 475264 bytes | measured | no | FP-X156-storage-shared_1024, FP-X156-storage-shared_1536 |
+
+## x157-evidence-reads
+
+![x157-evidence-reads frontier](frontier/x157-evidence-reads.svg)
+
+Scope: X157 identical 576 synthetic possible worlds without user reply; includes correct denials; read operations in supplied observation simulator, not real time or money.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| ask | [X157](../runs/) / RUN-X157-dev-001 | 0 no_reply_correct_terminal_count | 0 reads | measured | yes | — |
+| eager | [X157](../runs/) / RUN-X157-dev-001 | 351 no_reply_correct_terminal_count | 1493 reads | measured | no | FP-X157-reads-greedy, FP-X157-reads-dp |
+| greedy | [X157](../runs/) / RUN-X157-dev-001 | 359 no_reply_correct_terminal_count | 1028 reads | measured | no | FP-X157-reads-dp |
+| dp | [X157](../runs/) / RUN-X157-dev-001 | 432 no_reply_correct_terminal_count | 868 reads | measured | yes | — |
+
+## x158-ngram-fit
+
+![x158-ngram-fit frontier](frontier/x158-ngram-fit.svg)
+
+Scope: X158 same pinned 8192 heldout bytes and 3 paired seeds; observed CPU model fit plus dictionary construction only; excludes data loading and scoring; shared environment.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X158](../runs/) / RUN-X158-heldout-001 | 2.24451269240429 heldout_next_byte_nll | 3.334850677000456 seconds | measured | yes | — |
+| shared_768 | [X158](../runs/) / RUN-X158-heldout-001 | 2.2470860416069627 heldout_next_byte_nll | 3.381219841001439 seconds | measured | no | FP-X158-fit-separate |
+| reserved384 | [X158](../runs/) / RUN-X158-heldout-001 | 2.2271236268182597 heldout_next_byte_nll | 3.6330244116664594 seconds | measured | yes | — |
+| reserved576 | [X158](../runs/) / RUN-X158-heldout-001 | 2.2221496210743985 heldout_next_byte_nll | 3.8593526713326964 seconds | measured | yes | — |
+
+## x158-ngram-storage
+
+![x158-ngram-storage frontier](frontier/x158-ngram-storage.svg)
+
+Scope: X158 same pinned 8192 heldout bytes and 3 paired seeds; actual model tensor and dictionary bytes only; not optimizer, inference resident memory or wall power.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X158](../runs/) / RUN-X158-heldout-001 | 2.24451269240429 heldout_next_byte_nll | 475264 bytes | measured | no | FP-X158-storage-reserved384, FP-X158-storage-reserved576 |
+| shared_768 | [X158](../runs/) / RUN-X158-heldout-001 | 2.2470860416069627 heldout_next_byte_nll | 426112 bytes | measured | yes | — |
+| reserved384 | [X158](../runs/) / RUN-X158-heldout-001 | 2.2271236268182597 heldout_next_byte_nll | 429184 bytes | measured | yes | — |
+| reserved576 | [X158](../runs/) / RUN-X158-heldout-001 | 2.2221496210743985 heldout_next_byte_nll | 430720 bytes | measured | yes | — |
+
+## x159-source-candidates
+
+![x159-source-candidates frontier](frontier/x159-source-candidates.svg)
+
+Scope: X159 same fresh 512 SGD field cases, 384 applicable; privileged tool and field, source and value exact; candidate count is a measured work count, not elapsed time; missing-K wrong releases reported separately.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| lex_target | [X159](../runs/) / RUN-X159-heldout-001 | 40 exact_grounded_applicable_count | 55782 spans | measured | yes | — |
+| lex_context | [X159](../runs/) / RUN-X159-heldout-001 | 40 exact_grounded_applicable_count | 355958 spans | measured | no | FP-X159-candidates-lex_target |
+| learn_target | [X159](../runs/) / RUN-X159-heldout-001 | 4 exact_grounded_applicable_count | 55782 spans | measured | no | FP-X159-candidates-lex_target |
+| learn_context | [X159](../runs/) / RUN-X159-heldout-001 | 4 exact_grounded_applicable_count | 355958 spans | measured | no | FP-X159-candidates-lex_target, FP-X159-candidates-lex_context, FP-X159-candidates-learn_target |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

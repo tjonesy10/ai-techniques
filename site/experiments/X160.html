@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X160: Transfer collision-aware shared N-gram table to 1024-token BPE models</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X160: Transfer collision-aware shared N-gram table to 1024-token BPE models</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade — — ungraded planned work</p>
+<div class='card'><h2>Hypothesis</h2><p>Training-frequency reservation continues to improve fixed-capacity shared N-gram tables on subword tokens and longer training.</p>
+<p><strong>Baseline.</strong> Separate1024×3; shared1536; reserved768(shared1536); exploratory reserved1152</p>
+<p><strong>Acceptance.</strong> Tokenizer exact repeat; reserved768 &gt;=.005 NLL gain vs shared mean, &gt;=2/3 paired improve, &lt;=.02 worse than separate mean and &gt;=2/3, &lt;=.95× separate storage, &lt;=1.25× shared fit+prep, exact repeat.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li><li>Q20: Which native low-bit, hybrid recurrent-attention, recurrent-depth, conditional/offloaded and mutable-memory architectures maximize verified useful text capability at measured complete inference RAM budgets?</li></ul></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

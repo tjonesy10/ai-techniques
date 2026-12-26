@@ -4,6 +4,8 @@ The most useful first question is not which model resembles the brain most. It i
 
 ## Candidate portfolio
 
+- **Evidence-first compound system (SYS-D):** [explicit interfaces and staged research proving ground](evidence-first-compound-architecture.md). This is a proposed composition of bounded findings, not a validated end-to-end architecture.
+
 1. **Small model plus exact memory and checked actions**: start with cheap deterministic decisions and lossless event storage; use a model for ambiguity and a validated planner for actions. Test if exact recall and rules make a small model adequate.
 2. **Dynamic specialist portfolio**: compare dense, recurrent/state-space, hybrid, sparse and low-bit models. Route by observed task quality and total resource/cost profile, not provider price alone. Include routing/retry costs and hardware support.
 3. **Looped transformers / recurrent-depth models**: share parameters across repeated latent refinement, test fixed versus adaptive depth against parameter- and compute-matched untied models, and explore integration with deterministic verification and memory. See [looped transformers research track](looped-transformers.md).
