@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X132](../runs/X132-dev-001/README.md) runnable read-only evidence workbench, 933 exact scoped queries/311 histories; 67 current published,79 unavailable,155 unreviewed,10 insufficient; 16 stale tickets explicitly historical. Archive unchanged, corruption held. Direct .01435s vs decoded scan .02295s; 2x speed gate fails first, repeat passes.
+
 - Latest completed work: [X131](../runs/X131-dev-001/README.md) actual text source bytes plus full event history reconstruct working database without original corpus. All 2,341 attempts and 12 crashes verified, 24.43% logical raw byte savings but content-address SQLite archive 19.29% larger than inline. Next usable evidence workbench and adaptive archival boundary.
 
 - Latest completed work: [X130](../runs/X130-heldout-001/README.md) actual four-provider score traces, 526 earlier cal/600 contemporary heldout. Frozen primary374/600 vs pair384/600, margin383/600 at900 vs hash379.25 average; gain gates fail. 80/331 unanimous errors against venue label. Actual score ranking shifted on contemporary venues. Next raw evidence archival and replay.

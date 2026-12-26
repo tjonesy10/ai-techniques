@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 32 |
 | `experiments` | 132 |
 | `discoveries` | 25 |
-| `runs` | 125 |
+| `runs` | 126 |
 | `preregistrations` | 132 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 132 (8 planned, 60 development completed, 39 held-out completed). Runs: 125 (124 completed, 1 aborted).
+Experiments: 132 (7 planned, 60 development completed, 39 held-out completed). Runs: 126 (125 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -191,4 +191,4 @@ A negative result is retained; it is not a missing experiment.
 | X129 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Single group A reviewer vs two-group unanimous agreement, same ranked dispatch budget; 8 seeds, independent/correlated synthetic reviewer e… | Asynchronous review tickets and imperfect multi-group agreement | Five of six gates pass. Independent timely single962 correct/92 wrong vs dual412/5; dual wrong fraction1.20% vs8.73%, correct yield42.83% fails50%. Correlated timely single976/90 vs dual470/35 (6.93% vs8.44%). Stale wor… | 46.949s wall/46.216s parent CPU/26824KiB RSS; repeat44.627s; audit4.092s/50052KiB; 9984 dispatched synthetic credits, child CPU/RSS excluded, no inference. | [run](../runs/X129-dev-001/README.md) · [protocol](async-review-authority-protocol.md) |
 | X130 | C | — | Q02 Architecture; Q06 Continual learning; Q07 Persistent work; Q08 World models… | Four common reviewer models, six pair means, single strongest calibration reviewer, best-other/complementary pair and exact half-budget ran… | Empirical multi-provider review panel and selective second opinions | Primary374/600, frozen pair384/600; misses +2pp. Margin383/600 and value377/600 vs hash average379.25/600 at900 calls, partial gate fails. Agreed331, wrong80. GLM397 and Gemini414 singles outperform selected pair but te… | Candidate .361s/42080KiB, repeat .332s/42084KiB, audit .298s/49244KiB; primary600/pair1200/partial900 hypothetical reviewer calls. | [run](../runs/X130-heldout-001/README.md) · [protocol](empirical-review-panel-protocol.md) |
 | X131 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | X129 hash-only authority extended with original content archive, inline raw storage baseline; source-independent replay and pure independen… | Content-addressed source-byte archive and standalone durable replay | All 5 gates pass. Exact retained bytes and reconstruction from archive alone, 126 correct historical and 67 current by annotation oracle, 16 stale held. Logical raw saving24.43%, actual CAS-only SQLite19.29% larger than… | 2.568s wall/2.014s parent CPU/27032KiB, repeat2.617s, audit .552s/44400KiB; inline archive1,380,352 bytes vs CAS1,646,592 bytes; full DB2,629,632 bytes. Child CPU/RSS excluded. | [run](../runs/X131-dev-001/README.md) · [protocol](source-byte-archive-protocol.md) |
-| X132 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Direct SQLite current/historical lookup vs journal-scan snapshot reconstruction; same bytes and authority scope | Scope-safe evidence workbench and reviewer inbox | planned | — | planned; no run |
+| X132 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Direct SQLite current/historical lookup vs journal-scan snapshot reconstruction; same bytes and authority scope | Scope-safe evidence workbench and reviewer inbox | Five correctness/operational gates pass; direct-time ratio .625 fails .5 first, .454 repeat. Correct 67 published,79 unavailable,155 unreviewed,10 insufficient; 16 stale tickets explicitly historical. No writes. | Direct .01435s vs scan .02295s + setup .00898; repeat .01127/.02481 + .00699; candidate .430s and audit .115s. | [run](../runs/X132-dev-001/README.md) · [protocol](evidence-workbench-protocol.md) |

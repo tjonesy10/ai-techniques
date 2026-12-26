@@ -1,0 +1,49 @@
+{
+  "queries": 933,
+  "history_cases": 311,
+  "counts": {
+    "published": 67,
+    "source-unavailable": 79,
+    "unreviewed": 155,
+    "insufficient": 10
+  },
+  "stale_tickets": 16,
+  "current_requests": 79,
+  "scan_rows": 727740,
+  "cli": {
+    "case": true,
+    "history": true,
+    "inbox": true,
+    "source": true,
+    "summary": true,
+    "text": true
+  },
+  "controls": {
+    "delete": true,
+    "mutate": true
+  },
+  "gates": {
+    "scoped_queries": true,
+    "history_inbox": true,
+    "cli": true,
+    "corruptions": true,
+    "no_writes": true,
+    "direct_time": false
+  },
+  "timing": {
+    "direct_s": 0.014345311000397487,
+    "scan_s": 0.022946745999433915,
+    "scan_setup_s": 0.008975427999757812,
+    "wall_s": 0.43016469000031066,
+    "peak_kib": 21988
+  },
+  "repeat_timing": {
+    "direct_s": 0.011265197000284388,
+    "scan_s": 0.02480864399967686,
+    "scan_setup_s": 0.006987409000430489,
+    "wall_s": 0.348381648999748,
+    "peak_kib": 21936
+  },
+  "audit_s": 0.11523633600063476,
+  "audit_peak_kib": 33292
+}
