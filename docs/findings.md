@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 97 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 243 |
+| `experiments` | 244 |
 | `discoveries` | 27 |
-| `runs` | 237 |
-| `preregistrations` | 243 |
+| `runs` | 238 |
+| `preregistrations` | 244 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 243 (7 planned, 60 development completed, 39 held-out completed). Runs: 237 (232 completed, 5 aborted).
+Experiments: 244 (7 planned, 60 development completed, 39 held-out completed). Runs: 238 (233 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -303,3 +303,4 @@ A negative result is retained; it is not a missing experiment.
 | X241 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | All source candidate pairs, nearest span per type, fixed logistic 0.5/0.9 | Scientific quantity-scope relation linking with supplied spans | 4/5 gates: F1 80.48 vs 72.79; high confidence precision 93.45 vs 95 target, recall 54.69. Ten article nonoverlap slice F1 81.85 vs 74.02. | not recorded | [run](../runs/X241-heldout-001/README.md) · [protocol](measeval-quantity-scope-protocol.md) |
 | X242 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Nearest; fixed logistic pair and exact-set thresholds 0.5/0.9 | Article-disjoint calibrated pair and complete-set selective quantity linking | 2/6 gates. Pair 0.95 206 correct/15 wrong,93.21% precision,37.39% recall. Full-set selected abstain all; fixed 0.9 correct 60/75. | not recorded | [run](../runs/X242-heldout-001/README.md) · [protocol](measeval-calibrated-set-protocol.md) |
 | X243 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Numeric membership of supplied values; exact individual scope-link check; full request-inventory census | Explicit complete-scope certificate on pinned SEC companyfacts | 7/7 gates: 31 valid and 353 invalid exact; numeric membership321 wrong, scoped link65 wrong; 64 same-value wrong-scope controls. One genuine missing, no genuine conflict. | not recorded | [run](../runs/X243-heldout-001/README.md) · [protocol](sec-closed-scope-certificate-protocol.md) |
+| X244 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q09 I… | Unchanged X243 full indexed verifier; authenticated projection with trusted registry root | Authenticated complete-scope projection versus full source indexing | 5/5 gates. 105277 vs 18336877 runtime source bytes (0.574%); 17292 vs 172648 KiB median RSS; 16.7% lower warm score time; builder/audit 2.162s, estimated ~3 comparable workers to amortize. | not recorded | [run](../runs/X244-dev-001/README.md) · [protocol](sec-attested-scope-projection-protocol.md) |
