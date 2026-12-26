@@ -518,6 +518,38 @@ Scope: Same 18 public questions and all source histories; cold attributed common
 | rrf-full | [X113](../runs/) / RUN-X113-heldout-001 | 0.9722222222222222 mean_recall_at_5 | 26.47063701100342 seconds | measured | no | FP-X113-bm25-all-5, FP-X113-mini-key-5, FP-X113-cascade12-5 |
 | cascade12 | [X113](../runs/) / RUN-X113-heldout-001 | 0.9722222222222222 mean_recall_at_5 | 11.256313831002899 seconds | measured | no | FP-X113-bm25-all-5 |
 
+## x115-nll-cold
+
+![x115-nll-cold frontier](frontier/x115-nll-cold.svg)
+
+Scope: Same six histories; measured common source/setup + required selection, adapter setup, prefill and scoring; excludes external training, audit, archival/fallback..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| zero | [X115](../runs/) / RUN-X115-heldout-001 | 2.1190880920482686 mean_continuation_nll | 12.558877268000288 seconds | measured | yes | — |
+| full | [X115](../runs/) / RUN-X115-heldout-001 | 1.4129727487610706 mean_continuation_nll | 97.8338075820011 seconds | measured | yes | — |
+| recent2048 | [X115](../runs/) / RUN-X115-heldout-001 | 1.4145578014346347 mean_continuation_nll | 50.492039660000046 seconds | measured | yes | — |
+| selected2048 | [X115](../runs/) / RUN-X115-heldout-001 | 1.585884138422393 mean_continuation_nll | 70.64065858599952 seconds | measured | no | FP-X115-recent2048-cold |
+| selected512 | [X115](../runs/) / RUN-X115-heldout-001 | 2.097347602924708 mean_continuation_nll | 37.03450192699984 seconds | measured | yes | — |
+| adapter | [X115](../runs/) / RUN-X115-heldout-001 | 2.1190427037534567 mean_continuation_nll | 42.005571240999416 seconds | measured | no | FP-X115-selected512-cold |
+| hybrid | [X115](../runs/) / RUN-X115-heldout-001 | 2.097339083417308 mean_continuation_nll | 66.9118161389988 seconds | measured | no | FP-X115-recent2048-cold |
+
+## x115-nll-payload
+
+![x115-nll-payload frontier](frontier/x115-nll-payload.svg)
+
+Scope: Same six 3072-token histories and continuation; uint16 stored token IDs + FP32 low-rank adapter bytes only; excludes common base, source archive, metadata, native cache..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| zero | [X115](../runs/) / RUN-X115-heldout-001 | 2.1190880920482686 mean_continuation_nll | 0 bytes | estimated | yes | — |
+| full | [X115](../runs/) / RUN-X115-heldout-001 | 1.4129727487610706 mean_continuation_nll | 6144 bytes | estimated | yes | — |
+| recent2048 | [X115](../runs/) / RUN-X115-heldout-001 | 1.4145578014346347 mean_continuation_nll | 4096 bytes | estimated | yes | — |
+| selected2048 | [X115](../runs/) / RUN-X115-heldout-001 | 1.585884138422393 mean_continuation_nll | 4096 bytes | estimated | no | FP-X115-recent2048-payload |
+| selected512 | [X115](../runs/) / RUN-X115-heldout-001 | 2.097347602924708 mean_continuation_nll | 1024 bytes | estimated | yes | — |
+| adapter | [X115](../runs/) / RUN-X115-heldout-001 | 2.1190427037534567 mean_continuation_nll | 3072 bytes | estimated | no | FP-X115-selected512-payload |
+| hybrid | [X115](../runs/) / RUN-X115-heldout-001 | 2.097339083417308 mean_continuation_nll | 4096 bytes | estimated | no | FP-X115-recent2048-payload, FP-X115-selected2048-payload |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X115](../runs/X115-heldout-001/README.md) Hybrid NLL 2.09734 vs same spans 2.09735, strongest equal-byte 1.41456; gate False. Six histories, 42 arms, 5,334 NLL values independently audited; separate repeat. Compare same-byte exact memory before adding online training.
+
 - Latest completed work: [X114](../runs/X114-heldout-001/README.md) 135M oracle/retrieved exact 0/0 of18, grounding gate None; 360M oracle/retrieved exact 0/0 of18, grounding gate None. 144 decisions independently audited. Distinguish retrieval coverage, reader competence and current truth. X115 independent fixed-budget fast-weight ablation preregistered.
 
 - Latest completed work: [X113](../runs/X113-heldout-001/README.md) actual public LongMemEval cleaned small evidence retrieval. Full RRF ties BM25-all recall@5 .9722, all17/18; primary fails. Cascade12 71.3% less actual key encoding vs full RRF, same scores; choose lexical at this operating point. Mini-key top10 all18/18 but cost larger. 14,757 score positions, 126 rankings, six controls; two-question repeat exact. Next temporal/current-state validation and hard memory negatives, real downstream answer acceptance distinct from retrieval.

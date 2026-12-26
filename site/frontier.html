@@ -832,6 +832,58 @@
 </svg>
 
 <p>Same 18 public questions and all source histories; cold attributed common source load/prepare + required index/query/encode/fusion/setup, excludes fetch, audit and external model training.</p>
+<h2>x115-nll-cold</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x115-nll-cold: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (cold_attributed_seconds, seconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (mean_continuation_nll)</text>
+<path d="M70.0,360.0 L248.0,350.1 L345.8,40.7 L690.0,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">zero</text>
+<circle cx="690.0" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="698.0" y="32.0" font-size="11" font-family="sans-serif">full</text>
+<circle cx="345.8" cy="40.7" r="6" fill="#1f6f4a"/>
+<text x="353.8" y="32.7" font-size="11" font-family="sans-serif">recent2048</text>
+<circle cx="492.3" cy="118.4" r="6" fill="#b0aaa0"/>
+<text x="500.3" y="110.4" font-size="11" font-family="sans-serif">selected2048</text>
+<circle cx="248.0" cy="350.1" r="6" fill="#1f6f4a"/>
+<text x="256.0" y="342.1" font-size="11" font-family="sans-serif">selected512</text>
+<circle cx="284.1" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="292.1" y="352.0" font-size="11" font-family="sans-serif">adapter</text>
+<circle cx="465.2" cy="350.1" r="6" fill="#b0aaa0"/>
+<text x="473.2" y="342.1" font-size="11" font-family="sans-serif">hybrid</text>
+</svg>
+
+<p>Same six histories; measured common source/setup + required selection, adapter setup, prefill and scoring; excludes external training, audit, archival/fallback.</p>
+<h2>x115-nll-payload</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x115-nll-payload: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (persistent_memory_payload_bytes, bytes)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (mean_continuation_nll)</text>
+<path d="M70.0,360.0 L173.3,350.1 L483.3,40.7 L690.0,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">zero</text>
+<circle cx="690.0" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="698.0" y="32.0" font-size="11" font-family="sans-serif">full</text>
+<circle cx="483.3" cy="40.7" r="6" fill="#1f6f4a"/>
+<text x="491.3" y="32.7" font-size="11" font-family="sans-serif">recent2048</text>
+<circle cx="483.3" cy="118.4" r="6" fill="#b0aaa0"/>
+<text x="491.3" y="110.4" font-size="11" font-family="sans-serif">selected2048</text>
+<circle cx="173.3" cy="350.1" r="6" fill="#1f6f4a"/>
+<text x="181.3" y="342.1" font-size="11" font-family="sans-serif">selected512</text>
+<circle cx="380.0" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="388.0" y="352.0" font-size="11" font-family="sans-serif">adapter</text>
+<circle cx="483.3" cy="350.1" r="6" fill="#b0aaa0"/>
+<text x="491.3" y="342.1" font-size="11" font-family="sans-serif">hybrid</text>
+</svg>
+
+<p>Same six 3072-token histories and continuation; uint16 stored token IDs + FP32 low-rank adapter bytes only; excludes common base, source archive, metadata, native cache.</p>
 <h2>x99-retrieval-build</h2>
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
 <rect width="100%" height="100%" fill="#fbfaf7"/>
