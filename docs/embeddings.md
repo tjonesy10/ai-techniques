@@ -2,6 +2,8 @@
 
 Maintainer requested embeddings on 2026-12-26 UTC, explicitly ModernBERT, Gemini Embedding 2 and EmbeddingGemma 2. Status: selected primary sources reviewed and candidate models pinned; no local embedding inference or benchmark yet. The goal is **useful intelligence per total resource**, not just a higher retrieval leaderboard score.
 
+**Priority update:** text/code retrieval and language-mediated state modeling first. Use only the text tower of a modular multimodal model unless a later, separately justified media task requires other modalities.
+
 ## Why this belongs in the architecture
 
 An encoder maps an observation or query to a representation suitable for comparisons. A retrieval system can use that representation to locate related experiences, evidence, documents, code, tools and skills without running a generative model over everything. The exact event ledger and source objects remain the authority; an embedding is a lossy, versioned index, not the source of truth or proof of similarity in every relevant respect.

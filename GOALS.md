@@ -2,6 +2,10 @@
 
 These gates are measurable against named baselines in the ledgers. They are not a claim that the 20 W system already exists.
 
+## Workload priority
+
+Prioritize language, code, structured data and simulated/real tool-mediated work. Study action-conditioned world models, memory, reasoning, planning and continual learning on text-first workloads. Multimodal is a secondary extension; do not choose visual/audio benchmarks over useful text work merely because they are novel. Preserve prior results.
+
 ## Named baselines
 
 - **B-exact**: cheapest exact or deterministic method already recorded for the same frozen workload.

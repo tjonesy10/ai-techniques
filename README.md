@@ -6,6 +6,8 @@ This repository is the durable record: JSONL ledgers in `data/`, protocols in `d
 
 ## What this lab is doing
 
+Text, code and structured tool-mediated work are the primary workloads. [World models](docs/world-models.md), [embeddings](docs/embeddings.md), and [sparse autoencoders](docs/sparse-autoencoders.md) are research tracks, with multimodal tasks secondary.
+
 Architectures are treated as composable hypotheses. Dense attention, state-space and recurrent models, sparse experts, low-bit models, symbolic planning, retrieval, deterministic tools, specialist routing and persistent workflows are compared against the simplest credible alternative. No architecture is the presumed winner.
 
 The [research questions](data/questions.jsonl) cover energy, architecture, memory, critical and creative thinking, continual learning, long-running work, world models, initiative, trust, resilience and self-improvement. Perfect memory is a target with separate tests for record integrity, retrieval, temporal updates, abstention, access and deletion.

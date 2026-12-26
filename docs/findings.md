@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 14 |
-| `papers` | 78 |
-| `techniques` | 81 |
-| `results` | 77 |
-| `limitations` | 77 |
+| `papers` | 87 |
+| `techniques` | 90 |
+| `results` | 86 |
+| `limitations` | 86 |
 | `artifacts` | 67 |
 | `architectures` | 65 |
-| `relationships` | 29 |
-| `experiments` | 99 |
-| `discoveries` | 20 |
+| `relationships` | 32 |
+| `experiments` | 101 |
+| `discoveries` | 21 |
 | `runs` | 92 |
 | `preregistrations` | 99 |
 | `replications` | 5 |
 | `frontier_points` | 42 |
 
-Experiments: 99 (8 planned, 58 development completed, 33 held-out completed). Runs: 92 (91 completed, 1 aborted).
+Experiments: 101 (10 planned, 58 development completed, 33 held-out completed). Runs: 92 (91 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -159,3 +159,5 @@ A negative result is retained; it is not a missing experiment.
 | X97 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Exact full overwrite memory; exact last-16 replay; width 8 vs 32 tanh RNN and state-reset diagnostic. | Learned recurrent memory versus exact overwrite and bounded replay | Gate failed. Width32 improved over last-16 replay at length256 (288/384 vs 230/384, +15.10pp), but exact full-state accuracy fell from 334/384 (86.98%) at training length16 to 288/384 (75.00%) at length256; width8 score… | 3.875s candidate incl training; 0.624s audit; 3.843s repeat; cumulative child peak 30340 KiB. No watts. | [run](../runs/X97-dev-001/README.md) · [protocol](recurrent-register-memory-proving-ground.md) |
 | X98 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Matched width32 vanilla tanh RNN, exact overwrite, exact last-16 replay. | Gated recurrent memory under rare-write retention stress | Gate failed. Rare-write length256 exact full state: exact overwrite 384/384 (100%), last16 replay 27/384 (7.03%), vanilla 68/384 (17.71%), gated 32/384 (8.33%). Dormant-only exact: exact384, window27, vanilla83 (21.61%)… | 9.538s candidate incl training; 0.624s audit; 9.150s repeat; cumulative peak child 30928 KiB. No watts. | [run](../runs/X98-dev-001/README.md) · [protocol](rare-write-retention-proving-ground.md) |
 | X99 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | BM25, equally weighted TF-IDF word and character cosine; MiniLM as lightweight dense comparator. | Text embedding retrieval quality and cost against sparse baselines | planned | — | planned; no run |
+| X100 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Frozen random dictionary/encoder, PCA, sparse pursuit, known factor oracle. | Sparse autoencoder known-factor recovery with rare factors and frozen random controls | planned | — | planned; no run |
+| X101 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Latest text/history retrieval, direct transition lookup, finite empirical model and oracle known dynamics. | Learn executable text-first world models from partially observed workflow traces | planned | — | planned; no run |

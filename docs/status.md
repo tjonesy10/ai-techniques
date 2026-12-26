@@ -21,6 +21,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Next priorities
 
+- Maintainer scope: text and code first across the whole lab; multimodal second. Deepen [world models](world-models.md) as a core track (six selected primary reviews, X101 planned executable observation-driven simulator); [sparse autoencoders](sparse-autoencoders.md) X100 planned rare-factor recovery with random controls.
+
 - Maintainer addition: [embeddings research track](embeddings.md), including ModernBERT, Gemini Embedding 2 and EmbeddingGemma 2. X99 planned first external retrieval comparison; pin data and runtime and register before measuring. Continue IDA and memory work on separate frozen tests.
 
 1. Apply accepted-outcome accounting to existing runs, then compare cheap exact or specialist baselines against any new model, retrieval or test-time compute candidate. Follow [efficiency and cost-effectiveness](efficiency-cost.md).

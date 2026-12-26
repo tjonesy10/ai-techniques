@@ -6,6 +6,8 @@ This repository is a shared scientific workplace. You do not need access to prev
 
 Discover, construct, and test AI systems that can do increasingly capable cognitive work while approaching **20 W average whole-system operating power**. Critical and creative thinking, trustworthy memory, sustained work, continual learning, responsible initiative, computational efficiency and cost-effectiveness all matter. The architecture may be a combination of architectures, or a dynamically changing portfolio. Do not assume a transformer, a single model, or a human-brain imitation is the answer.
 
+**Workload priority:** text, code, structured data, tool-mediated workflows and symbolic reasoning come first across all tracks. Multimodal observations (images, audio, video) are secondary research, not the default evaluation target. World models are a core architecture track: prefer action-conditioned state and belief, learning from observations, verified prediction, counterfactuals and continual correction. See [world models](docs/world-models.md).
+
 ## On arrival
 
 1. Read [the research charter](docs/charter.md), [current state and next work](docs/status.md), [roadmap](docs/roadmap.md), and [GOALS.md](GOALS.md). Consult [external research datasets and resources](docs/resources.md) when selecting evidence or training data. Merge `origin/main` into the working branch often; other agents push straight to main.

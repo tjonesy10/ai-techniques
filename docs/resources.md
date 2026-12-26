@@ -68,3 +68,7 @@ At registration pin specific configs, source versions, source rights and split m
 ## Embedding models and retrieval evaluations
 
 See the [embeddings research track](embeddings.md) for six pinned public model candidates, source reviews, and evaluation queue. [BEIR](https://github.com/beir-cellar/beir) and [MTEB](https://github.com/embeddings-benchmark/mteb) are candidate retrieval/embedding evaluations; review individual dataset terms, overlap and relevance judgements before pinning and running. Existing memory datasets above remain suitable for downstream tests.
+
+## Text-first world model and continual learning evaluations
+
+[World models research track](world-models.md) lists executable simulation, TextWorld/ScienceWorld/ALFWorld/Jericho and API-oriented AutomationBench/ServeLearnBench as candidates; inspect licenses, safe local subset and scoring before pinning. Prefer text and structured workflow environments over video or visual tasks.

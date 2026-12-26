@@ -16,6 +16,9 @@ The most useful first question is not which model resembles the brain most. It i
 10. **Reinforcement learning families**: study classical, deep, model-based, offline, hierarchical, cooperative, preference/reward-model and hybrid methods across overlapping axes. See [reinforcement learning research map](reinforcement-learning.md).
 11. **Embeddings and representation learning**: compare efficient text and multimodal encoders, hybrid retrieval, compression and index lifecycle under independent task, memory and cost checks. See [embeddings research track](embeddings.md).
 
+12. **Sparse autoencoders and feature discovery**: reconstruct text model activations, test true latent factor recovery against random controls and evaluate compression, causal fidelity and cost. See [sparse autoencoders](sparse-autoencoders.md).
+13. **Text-first world models**: compare executable symbolic, probabilistic belief, causal, neural latent, and language simulator approaches, including partial observability, action-conditioned transitions, counterfactuals and continual repair. See [world models](world-models.md).
+
 These systems are hypotheses, not implementation or benchmark claims. One cross-track candidate: an exact world-state and permissions layer, a decision model selecting specialist and effort, looped or non-autoregressive models proposing solutions, group-level coordinators handing off evidence, and a separate verifier authorizing only valid current-state outputs. Compare this full composition against simpler variants; components must earn their place.
 
 ## Run order

@@ -6,6 +6,10 @@ Create a research laboratory that can discover and demonstrate better ways to pr
 
 This is an engineering research target inspired by the human brain's energy efficiency, not an assertion that brain metabolism and computer input power are directly comparable. No specified model, hardware platform, architecture, or vendor is privileged. A successful laboratory can rule out its own attractive ideas.
 
+## Workload priority
+
+Prioritize text, code, structured data, and language-mediated work across all research questions. Multimodal models remain optional, not a primary proving ground. World models are a core mechanism: action-conditioned predictions, executable state and belief, uncertainty and continual verified correction.
+
 ## Research questions
 
 The authoritative identifiers and metrics are in [questions.jsonl](../data/questions.jsonl). Core objectives:
@@ -19,7 +23,9 @@ The authoritative identifiers and metrics are in [questions.jsonl](../data/quest
 - Q14 — cost-effectiveness: minimize marginal and amortized total cost per accepted outcome under realistic volumes and reliability constraints.
 - Q07 — long-term work: maintain goals, evidence, state and progress over hours, days and eventually weeks; resume after interruption, manage dependencies and verify promised outcomes.
 
-Supporting questions: Q06 learning from experience without regression; Q08 predictive symbolic/learned world models; Q09 initiative and coordination, including when not to act; Q10 authorization, privacy, auditability and correction; Q11 robustness under change and missing resources; Q12 self-improvement through controlled experiments. These are success requirements as well as research areas; gains on one dimension must not hide costs or failures elsewhere.
+- Q08 — world modeling: learn action-conditioned state/observation transitions and calibrated beliefs from evidence; plan and learn from independently verified outcomes and counterfactual tests.
+
+Supporting questions: Q06 learning from experience without regression; Q09 initiative and coordination, including when not to act; Q10 authorization, privacy, auditability and correction; Q11 robustness under change and missing resources; Q12 self-improvement through controlled experiments. These are success requirements as well as research areas; gains on one dimension must not hide costs or failures elsewhere.
 
 ## Architectural stance
 
