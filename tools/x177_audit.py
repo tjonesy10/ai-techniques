@@ -7,6 +7,7 @@ from . import x177_run as candidate
 def independent(q,t):
     fs=q['answer_formulas']
     if len(fs)!=1:return None,'not_single_formula'
+    if not isinstance(fs[0],str):return None,'unsupported_formula'
     f=fs[0].strip()
     if not f.startswith('='):return None,'unsupported_formula'
     f=f[1:].strip()

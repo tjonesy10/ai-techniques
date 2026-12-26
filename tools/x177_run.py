@@ -20,6 +20,7 @@ def number(s):
 def extract(q,t):
     fs=q['answer_formulas']
     if len(fs)!=1:return None,'not_single_formula'
+    if not isinstance(fs[0],str):return None,'unsupported_formula'
     f=fs[0].strip();m=FORM.fullmatch(f)
     if not m or f.count('(')!=f.count(')'):return None,'unsupported_formula'
     refs=[m[1].replace('$','').upper(),m[3].replace('$','').upper()]
