@@ -1,0 +1,57 @@
+{
+  "counts": {
+    "source_reads": 153,
+    "before_commit": 612,
+    "retry_exact": 1224,
+    "conflict_rejected": 1224,
+    "current": 1490,
+    "views": 4896,
+    "hidden": 2065,
+    "historical": 1341,
+    "exact_archive": 1224,
+    "cases": 1224,
+    "after_commit": 612
+  },
+  "policies": {
+    "cached_original": {
+      "correct": 1618,
+      "false_disclosure": 1937,
+      "needless_hold": 0,
+      "false_current": 1341
+    },
+    "full_snapshot": {
+      "correct": 2214,
+      "false_disclosure": 0,
+      "needless_hold": 2682,
+      "false_current": 0
+    },
+    "static_publish": {
+      "correct": 2512,
+      "false_disclosure": 447,
+      "needless_hold": 1490,
+      "false_current": 298
+    },
+    "scoped_live": {
+      "correct": 4896,
+      "false_disclosure": 0,
+      "needless_hold": 0,
+      "false_current": 0
+    }
+  },
+  "gates": {
+    "all_source_reads": true,
+    "all_cases": true,
+    "all_views": true,
+    "both_crash_windows": true,
+    "exact_once_and_conflict": true,
+    "no_false_disclosure": true,
+    "no_false_current": true,
+    "no_needless_hold": true,
+    "cached_failure": true,
+    "full_snapshot_failure": true,
+    "static_failure": true
+  },
+  "database_bytes": 35094528,
+  "wall_s": 6.844725455000116,
+  "cpu_s": 6.970220343
+}

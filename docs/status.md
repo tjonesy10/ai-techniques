@@ -6,6 +6,8 @@ Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X317 BFCL clarification transfer](../runs/X317-heldout-001/README.md): 144 actual Dory forwards across 12 source pairs. Restricted full triples active 0/12 vs history 0/12; false READY either order 5/12 vs 6/12, 0/5 gates. 288 decisions audited; proxy labels only.
 
+- [X328 actor-scoped transactional board](../runs/X328-dev-001/README.md): 1,224 local transactions across 4,896 views; live scope exact 4,896/4,896, cached 1,937 false disclosures, full snapshot 2,682 needless holds, static 447 false disclosures/298 false-current. Two fresh campaigns, 2,448 actual forced exits, all 11 gates; private historical evidence distinct from visibility.
+
 - [X327 scoped retail reads](../runs/X327-heldout-001/README.md): independent relational domain, 1,071 variants from 153 public pre-write reads; current actor and reciprocal ownership keep all 298 allowable reads, block all 773 unsafe cases. Existence and cached scope each falsely release 745; all seven gates.
 
 - [X323 actual model ranking](../runs/X323-dev-001/README.md): 72 actual Dory/Inkling forwards on18 fixed candidate sets; cheap cue 9/18 exact, selective Dory 5/18 (2/4 gates), Inkling 5/18 (2/4). 144 decisions audited; development comparison, no execution.
