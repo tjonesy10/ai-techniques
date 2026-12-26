@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X231](../runs/X231-dev-001/README.md): X230 delta receipt chain with/without anchors,4 policies all584 exact each;48 real exits,8 controls,4/4 gates. Receipt bytes1.82MB→293KB(−83.9%)/407KB(−77.6%), DB2.42→0.569/0.713MB. Period16 max random delta replay15 vs84, read3.53MB vs6.56MB no anchor but1.94× full receipt scan. Same-source development; verified source-bound chain, not semantic completion.
+
 - [X230](../runs/X230-heldout-001/README.md): cross-source 16 real released Cooperation Bench model transcripts/eight tasks,584 publisher send/msg boundaries all exact against raw prefix after24 actual exits and six controls. Latest-only history70/584 but direction584/584. 103,218 raw prefix visits vs584 projected inputs; full snapshots2.42MB DB vs126KB projected data. 145 unknown counterpart markers retained. 4/4 gates; retrospective metadata, no semantic reply or official task success. Next compact hash-chained delta receipts.
 
 - [X229](../runs/X229-heldout-001/README.md): two new 84-day author tapes. Unchanged text and durable worker all17,457 canonical/17,849 acceptance/14,534 planned intents/1,175 cases/17,289 nonces byte-exact by outcome, including863 closures/22,274 report rows/133 followups; 448 invalid rejected112 repeats suppressed. 24 real exits, six controls,4/4 gates. K8 clean4.761 vs K1 5.319; crash6.041s/83 replays. Fresh same-domain templates, no real actions.

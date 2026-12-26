@@ -1,0 +1,118 @@
+{
+  "gates": {
+    "exact": true,
+    "db_crashes": true,
+    "controls": true,
+    "compact": true
+  },
+  "gate_pass": true,
+  "checks": {
+    "clean-0": {
+      "exact": true,
+      "db": true,
+      "cuts": true
+    },
+    "crash-0": {
+      "exact": true,
+      "db": true,
+      "cuts": true
+    },
+    "clean-16": {
+      "exact": true,
+      "db": true,
+      "cuts": true
+    },
+    "crash-16": {
+      "exact": true,
+      "db": true,
+      "cuts": true
+    }
+  },
+  "random_access": {
+    "clean-0": {
+      "exact": 584,
+      "queries": 584,
+      "delta_records_replayed": 13054,
+      "max_delta_replay": 84,
+      "logical_receipt_bytes_read": 6556336
+    },
+    "crash-0": {
+      "exact": 584,
+      "queries": 584,
+      "delta_records_replayed": 13054,
+      "max_delta_replay": 84,
+      "logical_receipt_bytes_read": 6556336
+    },
+    "clean-16": {
+      "exact": 584,
+      "queries": 584,
+      "delta_records_replayed": 4158,
+      "max_delta_replay": 15,
+      "logical_receipt_bytes_read": 3532299
+    },
+    "crash-16": {
+      "exact": 584,
+      "queries": 584,
+      "delta_records_replayed": 4158,
+      "max_delta_replay": 15,
+      "logical_receipt_bytes_read": 3532299
+    }
+  },
+  "full_snapshot_bytes": 1819404,
+  "full_random_access_logical_bytes": 1819404,
+  "count": 584,
+  "actual_exits": 48,
+  "controls_rejected": 8,
+  "timing": {
+    "clean-0": {
+      "wall_s": 0.04634794100002182,
+      "peak_parent_rss_kib": 11776,
+      "peak_child_rss_kib": 8896,
+      "source_bytes": 127063,
+      "read_calls": 11,
+      "closed_db_bytes": 569344,
+      "receipt_bytes": 293451,
+      "anchor_bytes": 0,
+      "period": 0,
+      "worker_starts": 1
+    },
+    "crash-0": {
+      "wall_s": 0.1978070260001914,
+      "peak_parent_rss_kib": 11776,
+      "peak_child_rss_kib": 8260,
+      "source_bytes": 491760,
+      "read_calls": 59,
+      "closed_db_bytes": 569344,
+      "receipt_bytes": 293451,
+      "anchor_bytes": 0,
+      "period": 0,
+      "worker_starts": 25
+    },
+    "clean-16": {
+      "wall_s": 0.05004565299987007,
+      "peak_parent_rss_kib": 11904,
+      "peak_child_rss_kib": 9148,
+      "source_bytes": 127063,
+      "read_calls": 11,
+      "closed_db_bytes": 712704,
+      "receipt_bytes": 295311,
+      "anchor_bytes": 112184,
+      "period": 16,
+      "worker_starts": 1
+    },
+    "crash-16": {
+      "wall_s": 0.1703184739999415,
+      "peak_parent_rss_kib": 11904,
+      "peak_child_rss_kib": 8392,
+      "source_bytes": 491760,
+      "read_calls": 59,
+      "closed_db_bytes": 712704,
+      "receipt_bytes": 295311,
+      "anchor_bytes": 112184,
+      "period": 16,
+      "worker_starts": 25
+    }
+  },
+  "audit_wall_s": 0.7319186220001939,
+  "audit_peak_rss_kib": 26756
+}
