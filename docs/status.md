@@ -2,6 +2,10 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X242](../runs/X242-heldout-001/README.md): article-disjoint fit/calibration/trial (48/15/14 articles), 281 trial anchors and 2,880 candidate pairs. Calibration-selected 0.95 gives206 correct/15 wrong,93.21% precision/37.39% recall; full-set calibration abstains all, fixed0.9 releases60 correct/15 wrong.2/6 gates, independent census/6 controls, digest repeat. Next implement the [scope completeness contract](observations-interpretations-commitments.md) using a new closed inventory, treating unknown and not-applicable distinctly.
+- [X241](../runs/X241-heldout-001/README.md): 499 official eval anchors,4,645 pairs,991 positive; 323KB logistic F1 80.48% vs nearest72.79%, 0.9 gives542 correct/38 wrong,93.45% precision/54.69% recall. Ten article nonoverlap slice corroborates F1 but not precision.4/5 gates, independent census/6 controls, digest repeat. Gold spans supplied, not extraction or scientific truth.
+
+
 Lab process additions: contemporaneous preregistration, evidence grades, a quality-cost frontier, replication audits X83–X87, local X78/X79 CPU measurements, and a generated static site. See [GOALS.md](../GOALS.md), [findings](findings.md) and [frontier](frontier.md).
 
 Historical reverse-chronological notes were moved verbatim to [status-log.md](status-log.md). Current counts come from the ledgers and the generated [findings scoreboard](findings.md).
