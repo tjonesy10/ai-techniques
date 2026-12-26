@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X231",
+  "experiment_id": "X231",
+  "registered_at": "2026-12-26T11:20:34.401286+00:00",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Hash-chained changed-contact receipt deltas preserve full exact history with lower stored bytes; periodic verified anchor bounds random-access replay.",
+  "primary_metric": "Exact reconstructed receipt, source pointer, replay cost, bytes incl anchors and SQLite, elapsed/RSS, actual restarts",
+  "baseline": "X230 full snapshot; delta-only and every-16 anchors, clean and same crash cuts",
+  "heldout_split": "Reused X230 584 exact source rows (development only)",
+  "success_threshold": "All full snapshots exact, DB and actual exits exact, eight controls, delta-only receipt bytes at least 50% smaller than full",
+  "analysis_plan": "# X231: compact, reconstructible communication history receipts\n\nReused X230 584 source markers across 16 public model transcripts (no new model/grade data). Full per-boundary snapshot receipt repeats all prior source pointers and contact summaries. Test lossless changed-contact deltas, each containing exact new pointer, source-bound summary, prior receipt hash and current hash, commit atomically with the original pointer/contact state and cursor. Compare original full policy with two delta policies: no anchors and per-run full anchors every 16th boundary, clean and same 24 actual process exit positions/stages. Deltas chain per run, not between unrelated runs. Anchors explicitly hash-bound in corresponding delta. No trust in anchor independently of source; validate full reconstruction against X230 independent raw census. Independent random-access census at every boundary replays from nearest eligible anchor (or run origin), verifies per-run continuity and source-derived contact state; count records/serialized bytes read including anchor. Verify actual DB tables, final state, cursor, all receipts and source, clean/crash equivalence and 48 actual exits. Eight controls incl deletion, reordering, wrong source pointer, invalid prior hash, plausible rehashed changed summary, anchor tampering, missing anchor and wrong cursor. Gate all snapshots exact, zero missing/extra or invalid pointer, all controls, delta-only receipt bytes at least 50% smaller than full, both policies contain latest direction/historical pointer evidence. Timing/storage/bytes all measured including anchors; random-access reconstruction includes chain checks with trusted verified prior anchor, not end-to-end fresh anchor authentication. No external activity, model, or energy. Same-source development, not semantic reply inference.\n",
+  "protocol_path": "docs/cooperation-delta-receipt-protocol.md",
+  "frozen_hash": "4b0c8012dae7ae42710654847b614e34fbb24a2653d682518eb962e1015fe65b"
+}
