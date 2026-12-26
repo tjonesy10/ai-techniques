@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 215 |
+| `experiments` | 216 |
 | `discoveries` | 27 |
-| `runs` | 209 |
-| `preregistrations` | 215 |
+| `runs` | 210 |
+| `preregistrations` | 216 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 215 (7 planned, 60 development completed, 39 held-out completed). Runs: 209 (204 completed, 5 aborted).
+Experiments: 216 (7 planned, 60 development completed, 39 held-out completed). Runs: 210 (205 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -275,3 +275,4 @@ A negative result is retained; it is not a missing experiment.
 | X213 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Blind and strict global revision with same atomic idempotence | Durable proactive follow-up intent release | 4/4 gates; scoped 96/96 valid and zero invalid vs blind 192 invalid and global 48 held valid. | not recorded | [run](../runs/X213-dev-001/README.md) · [protocol](vendor-proactive-release-protocol.md) |
 | X214 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Typed history, family unknown until distinguishing subject | Text-first business observation extraction | 4/4 gates; 1500/1500 fresh fields, 276/276 opening families; 444 fresh formerly unknown case-cutoffs recovered. | not recorded | [run](../runs/X214-heldout-001/README.md) · [protocol](vendor-text-reconstruction-protocol.md) |
 | X215 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Empty actions/reports, first-item report projection, X212 typed timing | Full independent text-first business policy world model | 4/4 gates; all 1543 required nonnull actions,181 silence,25 followups,2356 reports exact; zero extra; no closure events. | not recorded | [run](../runs/X215-heldout-001/README.md) · [protocol](vendor-full-world-model-protocol.md) |
+| X216 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Unchanged sequential and full-prefix replay X215 policy | Longer-horizon symbolic work with verified daily checkpoints | 4/4 gates; 95.76% fewer source bytes and 55.64% fewer combined logical source and checkpoint bytes vs replay; 62.39% less wall, exact results incl 455 closures. | not recorded | [run](../runs/X216-heldout-001/README.md) · [protocol](vendor-long-horizon-checkpoint-protocol.md) |

@@ -1,0 +1,144 @@
+{
+  "gates": {
+    "quality": true,
+    "closure": true,
+    "source_replay_savings": true,
+    "integrity": true
+  },
+  "gate_pass": true,
+  "reference_receipt_count": 10433,
+  "exact_receipts": {
+    "sequential": 10433,
+    "checkpoint": 10433,
+    "repeat": 10433,
+    "replay": 10433
+  },
+  "closures": {
+    "supplier_onboarding": 175,
+    "payment_cleanup": 142,
+    "risk_audit": 138
+  },
+  "later_closed_case_cutoffs": 8095,
+  "resolved_report_leaks": 0,
+  "checkpoint_controls_rejected": 6,
+  "receipt_controls_rejected": 6,
+  "checkpoint_source_reduction": 0.9576329881824529,
+  "policies_semantically_exact": true,
+  "all_policy_bytes_exact": true,
+  "timing": {
+    "sequential": {
+      "wall_s": 0.4677478350004094,
+      "peak_rss_kib": 49672
+    },
+    "checkpoint": {
+      "source_rows": 10433,
+      "source_bytes": 2211741,
+      "checkpoint_written_bytes": 10472569,
+      "checkpoint_read_bytes": 10472569,
+      "daily_checkpoints": 112,
+      "peak_checkpoint_bytes": 198996,
+      "wall_s": 2.3063367549993927,
+      "peak_rss_kib": 56008,
+      "receipt_sha256": "03369c290cc3b239fbb9172124899e687df5cbcd751acd87ef27ceb1a4760c77"
+    },
+    "repeat": {
+      "source_rows": 10433,
+      "source_bytes": 2211741,
+      "checkpoint_written_bytes": 10472569,
+      "checkpoint_read_bytes": 10472569,
+      "daily_checkpoints": 112,
+      "peak_checkpoint_bytes": 198996,
+      "wall_s": 2.410263400000076,
+      "peak_rss_kib": 55824,
+      "receipt_sha256": "03369c290cc3b239fbb9172124899e687df5cbcd751acd87ef27ceb1a4760c77"
+    },
+    "replay": {
+      "source_rows": 244666,
+      "source_bytes": 52204319,
+      "checkpoint_written_bytes": 0,
+      "checkpoint_read_bytes": 0,
+      "daily_checkpoints": 0,
+      "peak_checkpoint_bytes": 0,
+      "wall_s": 6.132417889999488,
+      "peak_rss_kib": 53272,
+      "receipt_sha256": "03369c290cc3b239fbb9172124899e687df5cbcd751acd87ef27ceb1a4760c77"
+    },
+    "ref": {
+      "wall_s": 0.8417172800000117,
+      "peak_rss_kib": 62768
+    },
+    "preparation_wall_s": 4.318
+  },
+  "policy_counts": {
+    "observations": 10321,
+    "exact_event_receipts": 10321,
+    "reference_actions": 8705,
+    "candidate_actions": 8705,
+    "action_exact": 10321,
+    "correct_nonnull_actions": 8705,
+    "correct_silence": 1616,
+    "empty_baseline_exact_actions": 1616,
+    "reference_review_attachments": 1744,
+    "correct_attachment_receipts": 1744,
+    "extra_actions": 0,
+    "wrong_case_or_epoch": 0,
+    "cutoffs": 112,
+    "followup_exact": 99,
+    "followup_required": 99,
+    "followup_extra": 0,
+    "followup_wrong_fields": 0,
+    "x212_typed_due_true": 99,
+    "x212_typed_due_extra": 0,
+    "x212_typed_due_missed": 0,
+    "report_expected_rows": 13487,
+    "report_candidate_rows": 13487,
+    "report_missing_rows": 0,
+    "report_extra_rows": 0,
+    "exact_cutoffs": 112,
+    "report_exact_rows": 13487,
+    "first_item_oracle_baseline_exact_rows": 6080,
+    "outstanding_items": 22156,
+    "paused_report_rows": 887,
+    "overdue_rows": 1720,
+    "stale_payment_rows": 284,
+    "open_finding_rows": 2870
+  },
+  "audit_s": 2.8417122519995246,
+  "peak_rss_kib": 289648,
+  "source_tapes": {
+    "1007": {
+      "public": true,
+      "sha256": "2f1d5b8747ec85441edd0a962c57f213e97d3f6117ca17ca121e452e6a905842",
+      "tape_rows": 616,
+      "visible_rows": 598
+    },
+    "112358": {
+      "public": false,
+      "sha256": "597ac2d56f265f42eadefea93a57c836b638e53ddb1115cdf343b9fcf47f6e79",
+      "tape_rows": 5417,
+      "visible_rows": 5314
+    },
+    "4242": {
+      "public": true,
+      "sha256": "9a5f647429eb2d9cfa58bd7ae03f79ab57c36cabf1f3cee4709d608913de0b2b",
+      "tape_rows": 505,
+      "visible_rows": 483
+    },
+    "9828": {
+      "public": true,
+      "sha256": "dce0c829746af87acf655b097704a686f3bc8f6fcb5324f3e98da8c20a8c35aa",
+      "tape_rows": 547,
+      "visible_rows": 529
+    },
+    "999983": {
+      "public": false,
+      "sha256": "7d17eb8af9426037acf24d80c80f39cd1f14b0eae0bdb29f4913cc0cd8ae6417",
+      "tape_rows": 5227,
+      "visible_rows": 5119
+    }
+  },
+  "reference_sha256": "03369c290cc3b239fbb9172124899e687df5cbcd751acd87ef27ceb1a4760c77",
+  "visible_sha256": "6ed0347cad10f58f1494de3d9eb94ed802eae96dc5697a2c31a5df46846b57ec",
+  "total_logical_input_plus_checkpoint_byte_reduction": 0.5564183300619245,
+  "checkpoint_wall_reduction_vs_replay": 0.6239106994387191
+}
