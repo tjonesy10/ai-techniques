@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 81 |
 | `architectures` | 65 |
 | `relationships` | 32 |
-| `experiments` | 128 |
+| `experiments` | 129 |
 | `discoveries` | 25 |
 | `runs` | 122 |
-| `preregistrations` | 128 |
+| `preregistrations` | 129 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 128 (7 planned, 60 development completed, 39 held-out completed). Runs: 122 (121 completed, 1 aborted).
+Experiments: 129 (8 planned, 60 development completed, 39 held-out completed). Runs: 122 (121 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -188,3 +188,4 @@ A negative result is retained; it is not a missing experiment.
 | X126 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Frozen X125 lexical/individual/pair scorers; pinned same-revision FP32 and QUINT8 AVX2 NLI; paired ranking and complementary independent cl… | Compact semantic cross-encoder for changing source evidence | FP32 NLI 320/400 vs cheap pair 277/400; INT8 310/400. FP32 and INT8 paired release failed 95% gate (223/238,203/216); independent labels only 398/800 and393/800. INT8 scoring 12.25 vs52.50s, but >2pp quality loss; batch… | FP32 52.496s score / 671040 KiB peak; INT8 12.253s / 393616 KiB; repeat 29.377/12.986s. Preparation, digest, load separately. Audit 10.294s / 660372 KiB. | [run](../runs/X126-heldout-001/README.md) · [protocol](compact-nli-revision-protocol.md) |
 | X127 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Pinned X126 FP32/INT8 standalone NLI, raw classification, global/class-specific calibration, authority guard vs blind availability controls | Open-set source sufficiency and class-conditioned release policy | FP32 350/619, balanced accuracy 58.42%, related NEI recall 109/158; INT8 347/619, 57.59%, same related NEI recall. Neither variant calibrated release. Guard held all 100 unavailable controls; blind decisive 28/32. INT8… | FP32 25.968s/688736KiB, INT8 11.043s/391388KiB scoring; repeat 27.436/15.932s. Audit 6.865s/747532KiB. | [run](../runs/X127-heldout-001/README.md) · [protocol](open-evidence-sufficiency-protocol.md) |
 | X128 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Forced standalone FP32 model; deterministic hash-ranked annotation-oracle review vs calibration-ranked annotation-oracle review, same durab… | Versioned executable evidence review board | All six gates pass. Rank 142 correct historical releases vs hash 116 on 156 simulated reviews each, zero wrong by oracle. Forced FP32 181 correct/77 wrong; 151 unique source requests, 622 stale rejects per policy, all 1… | 2.254s wall, parent CPU1.718s, 37676KiB parent RSS (child CPU/RSS excluded), repeat 2.825s; audit .467s. DB 1122304/1126400 bytes. Prior inference not rerun. | [run](../runs/X128-dev-001/README.md) · [protocol](evidence-review-board-protocol.md) |
+| X129 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Single group A reviewer vs two-group unanimous agreement, same ranked dispatch budget; 8 seeds, independent/correlated synthetic reviewer e… | Asynchronous review tickets and imperfect multi-group agreement | planned | — | planned; no run |
