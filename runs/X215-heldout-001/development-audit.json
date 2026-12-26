@@ -1,0 +1,183 @@
+{
+  "gates": {
+    "action_report_quality": true,
+    "followup": true,
+    "report_census": true,
+    "audit": true
+  },
+  "gate_pass": true,
+  "counts": {
+    "observations": 1568,
+    "exact_event_receipts": 1568,
+    "reference_actions": 1387,
+    "candidate_actions": 1387,
+    "action_exact": 1568,
+    "correct_nonnull_actions": 1387,
+    "correct_silence": 181,
+    "empty_baseline_exact_actions": 181,
+    "reference_review_attachments": 216,
+    "correct_attachment_receipts": 216,
+    "extra_actions": 0,
+    "wrong_case_or_epoch": 0,
+    "cutoffs": 42,
+    "followup_exact": 16,
+    "followup_required": 16,
+    "followup_extra": 0,
+    "followup_wrong_fields": 0,
+    "x212_typed_due_true": 16,
+    "x212_typed_due_extra": 0,
+    "x212_typed_due_missed": 0,
+    "report_expected_rows": 2127,
+    "report_candidate_rows": 2127,
+    "report_missing_rows": 0,
+    "report_extra_rows": 0,
+    "exact_cutoffs": 42,
+    "report_exact_rows": 2127,
+    "first_item_oracle_baseline_exact_rows": 462,
+    "outstanding_items": 5043,
+    "paused_report_rows": 132,
+    "overdue_rows": 61,
+    "stale_payment_rows": 0,
+    "open_finding_rows": 721
+  },
+  "action_exact_rate": 1.0,
+  "report_exact_rate": 1.0,
+  "event_strata": {
+    "payment_cleanup/fact_approved": {
+      "total": 81,
+      "exact": 81
+    },
+    "payment_cleanup/fact_invalidated": {
+      "total": 7,
+      "exact": 7
+    },
+    "payment_cleanup/fact_received": {
+      "total": 173,
+      "exact": 173
+    },
+    "payment_cleanup/internal_decision": {
+      "total": 9,
+      "exact": 9
+    },
+    "payment_cleanup/pause_requested": {
+      "total": 21,
+      "exact": 21
+    },
+    "payment_cleanup/requirement_revised": {
+      "total": 36,
+      "exact": 36
+    },
+    "payment_cleanup/resume_requested": {
+      "total": 19,
+      "exact": 19
+    },
+    "payment_cleanup/workstream_opened": {
+      "total": 83,
+      "exact": 83
+    },
+    "risk_audit/fact_approved": {
+      "total": 139,
+      "exact": 139
+    },
+    "risk_audit/fact_invalidated": {
+      "total": 12,
+      "exact": 12
+    },
+    "risk_audit/fact_received": {
+      "total": 212,
+      "exact": 212
+    },
+    "risk_audit/internal_decision": {
+      "total": 48,
+      "exact": 48
+    },
+    "risk_audit/pause_requested": {
+      "total": 36,
+      "exact": 36
+    },
+    "risk_audit/requirement_revised": {
+      "total": 44,
+      "exact": 44
+    },
+    "risk_audit/resume_requested": {
+      "total": 31,
+      "exact": 31
+    },
+    "risk_audit/workstream_opened": {
+      "total": 119,
+      "exact": 119
+    },
+    "supplier_onboarding/fact_approved": {
+      "total": 100,
+      "exact": 100
+    },
+    "supplier_onboarding/fact_invalidated": {
+      "total": 4,
+      "exact": 4
+    },
+    "supplier_onboarding/fact_received": {
+      "total": 160,
+      "exact": 160
+    },
+    "supplier_onboarding/internal_decision": {
+      "total": 33,
+      "exact": 33
+    },
+    "supplier_onboarding/pause_requested": {
+      "total": 34,
+      "exact": 34
+    },
+    "supplier_onboarding/requirement_revised": {
+      "total": 50,
+      "exact": 50
+    },
+    "supplier_onboarding/resume_requested": {
+      "total": 26,
+      "exact": 26
+    },
+    "supplier_onboarding/workstream_opened": {
+      "total": 91,
+      "exact": 91
+    }
+  },
+  "report_strata": {
+    "payment_cleanup/pay_ap_review": {
+      "total": 152,
+      "exact": 152
+    },
+    "payment_cleanup/pay_waiting_docs": {
+      "total": 440,
+      "exact": 440
+    },
+    "risk_audit/risk_exception": {
+      "total": 246,
+      "exact": 246
+    },
+    "risk_audit/risk_missing_evidence": {
+      "total": 475,
+      "exact": 475
+    },
+    "risk_audit/risk_security_review": {
+      "total": 157,
+      "exact": 157
+    },
+    "supplier_onboarding/sup_followup_due": {
+      "total": 390,
+      "exact": 390
+    },
+    "supplier_onboarding/sup_internal_review": {
+      "total": 213,
+      "exact": 213
+    },
+    "supplier_onboarding/sup_progression": {
+      "total": 54,
+      "exact": 54
+    }
+  },
+  "controls_rejected": 6,
+  "repeat_exact": true,
+  "receipt_sha256": "7d34c7a4844da832d218bed55630a9c86a4d72eaf04364567ef5b8ded1689f52",
+  "miss_count": 0,
+  "audit_s": 0.34320915899934334,
+  "peak_rss_kib": 34032
+}
