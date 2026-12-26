@@ -19,3 +19,12 @@ First freeze a source adapter for all 96 author complete Boolean configurations 
 Use a coherent two-part objective: complete source result and request for the smallest decision-relevant missing scope. Do not count a clarification reply alone as permission to act. A future model should propose predicates from natural-language policy, independently checked against the typed world model and current policy, then hand off to this exact decision layer. Failure of typed coverage is a separate issue from inference quality.
 
 Related: [X252](../runs/X252-heldout-001/README.md) scope binding, [X254](../runs/X254-dev-001/README.md) applicability, [X255](../runs/X255-retrospective-001/README.md) repeated delegation judgments, [observation/interpretation/commitment boundary](observations-interpretations-commitments.md). Register test population, gates and independent evaluator before observing new outcomes.
+
+## Dec 26 completed proving ground
+
+- [X256](../runs/X256-dev-001/README.md) verified the finite typed rule completion layer; conservative false-fill is not conservative under exceptions.
+- [X257](../runs/X257-dev-001/README.md) scoped permission and source provenance controls eliminated false release on synthetic inputs; no actual authentication/transaction.
+- [X258](../runs/X258-retrospective-001/README.md) found zero baseline unauthorized effects on 4,608 complete explicit-rule archival slots; adding the typed gate showed no measurable adoption benefit in that source setting.
+- [X259](../runs/X259-retrospective-001/README.md) found pure permission question type insufficient to establish candidate-equivalent payload after a generic approval reply. Same tool and correct question role are inadequate as sole releases. Independent source scope and action digest must remain separate checks.
+
+These results narrow the claim, not extend authority. Move to fresh [TandemBench](https://arxiv.org/abs/2611.05827v1) selection and verification to assess multi-team coordination. Use the pinned public test archive for a bounded zero-training diagnostic, preserve rotations and paired retained/removed optimal assignments, and compare a simple baseline before invoking a small local model. Source answer keys are author labels, not independently certified unless the simulator is reproduced. No paid inference. A separate future experiment can verify actual local transactional approval invalidation under competing revision/response events, reusing the existing durable world model rather than adding an unrelated state store.
