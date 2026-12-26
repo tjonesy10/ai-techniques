@@ -1125,6 +1125,56 @@ Scope: Same 1215 TAT-QA mapped-table subset of reused test, gold coordinates aud
 | fill@5 | [X174](../runs/) / RUN-X174-heldout-001 | 776 complete_mapped_table_cell_count | 6075 items | measured | yes | — |
 | fill@10 | [X174](../runs/) / RUN-X174-heldout-001 | 996 complete_mapped_table_cell_count | 12150 items | measured | yes | — |
 
+## x175-bytes
+
+![x175-bytes frontier](frontier/x175-bytes.svg)
+
+Scope: Same 1215 TAT-QA mapped-table subset of reused test, weak TagOp train only; selected representation bytes not actual prompt or verified semantic bindings..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| flat@1 | [X175](../runs/) / RUN-X175-heldout-001 | 34 complete_mapped_table_cell_count | 62808 bytes | measured | no | FP-X175-bytes-learned-1 |
+| flat@3 | [X175](../runs/) / RUN-X175-heldout-001 | 383 complete_mapped_table_cell_count | 171479 bytes | measured | yes | — |
+| flat@5 | [X175](../runs/) / RUN-X175-heldout-001 | 655 complete_mapped_table_cell_count | 281050 bytes | measured | no | FP-X175-bytes-learned-3 |
+| flat@10 | [X175](../runs/) / RUN-X175-heldout-001 | 956 complete_mapped_table_cell_count | 560223 bytes | measured | yes | — |
+| header@1 | [X175](../runs/) / RUN-X175-heldout-001 | 56 complete_mapped_table_cell_count | 67887 bytes | measured | no | FP-X175-bytes-learned-1 |
+| header@3 | [X175](../runs/) / RUN-X175-heldout-001 | 526 complete_mapped_table_cell_count | 187698 bytes | measured | no | FP-X175-bytes-learned-3 |
+| header@5 | [X175](../runs/) / RUN-X175-heldout-001 | 759 complete_mapped_table_cell_count | 304941 bytes | measured | no | FP-X175-bytes-learned-3, FP-X175-bytes-learned-5 |
+| header@10 | [X175](../runs/) / RUN-X175-heldout-001 | 987 complete_mapped_table_cell_count | 596168 bytes | measured | no | FP-X175-bytes-learned-10 |
+| fill@1 | [X175](../runs/) / RUN-X175-heldout-001 | 57 complete_mapped_table_cell_count | 69706 bytes | measured | no | FP-X175-bytes-learned-1 |
+| fill@3 | [X175](../runs/) / RUN-X175-heldout-001 | 572 complete_mapped_table_cell_count | 200527 bytes | measured | no | FP-X175-bytes-learned-3 |
+| fill@5 | [X175](../runs/) / RUN-X175-heldout-001 | 776 complete_mapped_table_cell_count | 330391 bytes | measured | no | FP-X175-bytes-learned-3, FP-X175-bytes-learned-5 |
+| fill@10 | [X175](../runs/) / RUN-X175-heldout-001 | 996 complete_mapped_table_cell_count | 646763 bytes | measured | no | FP-X175-bytes-learned-10 |
+| learned@1 | [X175](../runs/) / RUN-X175-heldout-001 | 189 complete_mapped_table_cell_count | 59275 bytes | measured | yes | — |
+| learned@3 | [X175](../runs/) / RUN-X175-heldout-001 | 793 complete_mapped_table_cell_count | 181749 bytes | measured | yes | — |
+| learned@5 | [X175](../runs/) / RUN-X175-heldout-001 | 954 complete_mapped_table_cell_count | 295404 bytes | measured | yes | — |
+| learned@10 | [X175](../runs/) / RUN-X175-heldout-001 | 1073 complete_mapped_table_cell_count | 584268 bytes | measured | yes | — |
+
+## x175-slots
+
+![x175-slots frontier](frontier/x175-slots.svg)
+
+Scope: Same 1215 TAT-QA mapped-table subset of reused test, weak TagOp train only; selected representation bytes not actual prompt or verified semantic bindings..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| flat@1 | [X175](../runs/) / RUN-X175-heldout-001 | 34 complete_mapped_table_cell_count | 1215 items | measured | no | FP-X175-slots-header-1, FP-X175-slots-fill-1, FP-X175-slots-learned-1 |
+| flat@3 | [X175](../runs/) / RUN-X175-heldout-001 | 383 complete_mapped_table_cell_count | 3645 items | measured | no | FP-X175-slots-header-3, FP-X175-slots-fill-3, FP-X175-slots-learned-3 |
+| flat@5 | [X175](../runs/) / RUN-X175-heldout-001 | 655 complete_mapped_table_cell_count | 6075 items | measured | no | FP-X175-slots-header-5, FP-X175-slots-fill-5, FP-X175-slots-learned-3, FP-X175-slots-learned-5 |
+| flat@10 | [X175](../runs/) / RUN-X175-heldout-001 | 956 complete_mapped_table_cell_count | 12150 items | measured | no | FP-X175-slots-header-10, FP-X175-slots-fill-10, FP-X175-slots-learned-10 |
+| header@1 | [X175](../runs/) / RUN-X175-heldout-001 | 56 complete_mapped_table_cell_count | 1215 items | measured | no | FP-X175-slots-fill-1, FP-X175-slots-learned-1 |
+| header@3 | [X175](../runs/) / RUN-X175-heldout-001 | 526 complete_mapped_table_cell_count | 3645 items | measured | no | FP-X175-slots-fill-3, FP-X175-slots-learned-3 |
+| header@5 | [X175](../runs/) / RUN-X175-heldout-001 | 759 complete_mapped_table_cell_count | 6075 items | measured | no | FP-X175-slots-fill-5, FP-X175-slots-learned-3, FP-X175-slots-learned-5 |
+| header@10 | [X175](../runs/) / RUN-X175-heldout-001 | 987 complete_mapped_table_cell_count | 12150 items | measured | no | FP-X175-slots-fill-10, FP-X175-slots-learned-10 |
+| fill@1 | [X175](../runs/) / RUN-X175-heldout-001 | 57 complete_mapped_table_cell_count | 1215 items | measured | no | FP-X175-slots-learned-1 |
+| fill@3 | [X175](../runs/) / RUN-X175-heldout-001 | 572 complete_mapped_table_cell_count | 3645 items | measured | no | FP-X175-slots-learned-3 |
+| fill@5 | [X175](../runs/) / RUN-X175-heldout-001 | 776 complete_mapped_table_cell_count | 6075 items | measured | no | FP-X175-slots-learned-3, FP-X175-slots-learned-5 |
+| fill@10 | [X175](../runs/) / RUN-X175-heldout-001 | 996 complete_mapped_table_cell_count | 12150 items | measured | no | FP-X175-slots-learned-10 |
+| learned@1 | [X175](../runs/) / RUN-X175-heldout-001 | 189 complete_mapped_table_cell_count | 1215 items | measured | yes | — |
+| learned@3 | [X175](../runs/) / RUN-X175-heldout-001 | 793 complete_mapped_table_cell_count | 3645 items | measured | yes | — |
+| learned@5 | [X175](../runs/) / RUN-X175-heldout-001 | 954 complete_mapped_table_cell_count | 6075 items | measured | yes | — |
+| learned@10 | [X175](../runs/) / RUN-X175-heldout-001 | 1073 complete_mapped_table_cell_count | 12150 items | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

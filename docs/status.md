@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X175](../runs/X175-heldout-001/README.md): weak TagOp train, context-disjoint reused gold TAT-QA test: compact 1,560-byte cell ranker complete @5 954/1215 vs fill 776 (+14.65pp) with 10.59% fewer bytes. Non-year 114→188/351, learned @3 beats fill @5 with 40% fewer cells. 425,773 weak train candidates, 19,440 audited coverage outcomes, six corruptions and exact repeat. Next independent transfer and ordered binding.
+
 - [X174](../runs/X174-heldout-001/README.md): reused TAT-QA new exact cell metric, 1215 mapped-table questions. Second header BM25 complete @5 759 vs 655 flat (+8.56pp), +8.5% bytes same slots; forward-fill exploratory 776. Gains concentrate on explicit years; 14,580 audited coverage outcomes, six corruptions and exact repeat. No semantic roles or answer guarantees. Next exact role/period bindings and fresh transfer.
 
 - [X173](../runs/X173-heldout-001/README.md): direct frozen FinQA ranker transfers to 1663 independent TAT-QA questions; complete mapped @5 1442 vs BM25 1373 (+4.15pp), −36.1% bytes, equal slots. Prose-only regression persists; fusion partly recovers prose but loses overall gain; mapping only both sources on 9/546 mixed-labeled questions. 21,619 outcomes, 6 corruption rejects, exact repeat. No target adaptation or semantic binding claim.

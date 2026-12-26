@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 85 |
 | `architectures` | 66 |
 | `relationships` | 46 |
-| `experiments` | 174 |
+| `experiments` | 175 |
 | `discoveries` | 26 |
-| `runs` | 168 |
-| `preregistrations` | 174 |
+| `runs` | 169 |
+| `preregistrations` | 175 |
 | `replications` | 5 |
-| `frontier_points` | 445 |
+| `frontier_points` | 477 |
 
-Experiments: 174 (7 planned, 60 development completed, 39 held-out completed). Runs: 168 (165 completed, 3 aborted).
+Experiments: 175 (7 planned, 60 development completed, 39 held-out completed). Runs: 169 (166 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -234,3 +234,4 @@ A negative result is retained; it is not a missing experiment.
 | X172 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | BM25 page-local top5, fixed top1/3/8 and adaptive learned budget | Mixed text/table evidence retrieval under a fixed item budget on FinQA | completed | not recorded | [run](../runs/X172-heldout-001/README.md) · [protocol](finqa-row-evidence-retrieval-protocol.md) |
 | X173 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Page-local BM25; exploratory equal-rank fusion and fixed modality quota | External TAT-QA mapped evidence retrieval with frozen FinQA ranker | completed | not recorded | [run](../runs/X173-heldout-001/README.md) · [protocol](tatqa-external-evidence-transfer-protocol.md) |
 | X174 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Flat cell BM25 with first-row header; exploratory forward-filled header context | Exact mapped table cell candidate retrieval with multi-row headers | completed | not recorded | [run](../runs/X174-heldout-001/README.md) · [protocol](tatqa-cell-binding-candidates-protocol.md) |
+| X175 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X174 flat/header/fill BM25; primary comparison against fill | Weak-supervised compact exact cell coordinate ranker | completed | not recorded | [run](../runs/X175-heldout-001/README.md) · [protocol](tatqa-learned-cell-candidates-protocol.md) |
