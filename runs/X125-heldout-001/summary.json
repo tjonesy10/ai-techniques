@@ -1,0 +1,143 @@
+{
+  "groups": {
+    "train": 2000,
+    "cal": 500,
+    "test": 1000
+  },
+  "lineage": {
+    "dev": {
+      "rows": 63054,
+      "nonbinary": 9042,
+      "not_real_or_id": 20764,
+      "groups": 21201,
+      "one_label": 9222,
+      "same_text": 2,
+      "duplicate_group": 93,
+      "eligible": 11884
+    },
+    "test": {
+      "rows": 55197,
+      "nonbinary": 7268,
+      "not_real_or_id": 20716,
+      "groups": 17294,
+      "one_label": 7419,
+      "duplicate_group": 60,
+      "eligible": 9815
+    },
+    "overlaps": {
+      "page": 0,
+      "case": 0,
+      "claim": 1,
+      "evidence": 13,
+      "unique_id": 0
+    },
+    "available": {
+      "train": 10136,
+      "cal": 1748,
+      "test": 9801
+    }
+  },
+  "metrics": {
+    "train": {
+      "lexical": {
+        "n": 2000,
+        "correct": 734,
+        "ties": 878
+      },
+      "individual": {
+        "n": 2000,
+        "correct": 944,
+        "ties": 686
+      },
+      "pair": {
+        "n": 2000,
+        "correct": 983,
+        "ties": 686
+      },
+      "individual_labels_correct": 2203
+    },
+    "cal": {
+      "lexical": {
+        "n": 500,
+        "correct": 231,
+        "ties": 186
+      },
+      "individual": {
+        "n": 500,
+        "correct": 277,
+        "ties": 132
+      },
+      "pair": {
+        "n": 500,
+        "correct": 289,
+        "ties": 132
+      },
+      "individual_labels_correct": 557
+    },
+    "test": {
+      "lexical": {
+        "n": 1000,
+        "correct": 439,
+        "ties": 381
+      },
+      "individual": {
+        "n": 1000,
+        "correct": 530,
+        "ties": 272
+      },
+      "pair": {
+        "n": 1000,
+        "correct": 567,
+        "ties": 272
+      },
+      "individual_labels_correct": 1113
+    }
+  },
+  "thresholds": {
+    "individual": null,
+    "pair": 0.7
+  },
+  "gated": {
+    "individual": {
+      "accepted": 0,
+      "correct": 0
+    },
+    "pair": {
+      "accepted": 423,
+      "correct": 376
+    }
+  },
+  "gates": {
+    "pair_accuracy": false,
+    "pair_gain": false,
+    "calibrated": false
+  },
+  "controls": {
+    "label": true,
+    "orientation": true,
+    "lineage": true,
+    "feature": true,
+    "score": true,
+    "threshold": true
+  },
+  "audit_s": 0.9430362540006172,
+  "audit_peak_kib": 165172,
+  "receipt_sha256": "2886d4ed53ec117ff13b657b2776eb4c04abf892d9ea752386fe3efffcf36f59",
+  "candidate": {
+    "selection_s": 1.5057442529996479,
+    "features_s": 0.49958029400022497,
+    "fit_s": 0.02219785699981003,
+    "predict_s": 0.10585925099985616,
+    "elapsed_s": 2.1790968900004373,
+    "peak_kib": 299052
+  },
+  "repeat": {
+    "selection_s": 1.266991749999761,
+    "features_s": 0.5570368539993069,
+    "fit_s": 0.022288212999228563,
+    "predict_s": 0.10584036300042499,
+    "elapsed_s": 1.9953447070001857,
+    "peak_kib": 298768,
+    "receipt_equal": true
+  }
+}

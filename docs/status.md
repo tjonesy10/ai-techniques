@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X125](../runs/X125-heldout-001/README.md) Actual VitaminC revision contrasts: pair-aware 567/1,000, individual-relative 530, lexical 439; gated 376/423 correct (47 wrong), all gates fail. Independent source/feature/score audit, exact repeat. Next pinned small NLI model with distinct training corpus on separate preregistered sample.
+
 - Latest completed work: [X124](../runs/X124-heldout-001/README.md) Actual public rule churn (2,077 added, 1,080 removed); complete potential dependencies 192,810 exact answers, 78.52% fewer reevaluations. Winner-only invalidation stale 16,116 including proof. 771,240 decisions independently audited; exact repeat. Next apply dependency discipline to natural-language propositions.
 
 - Latest completed work: [X123](../runs/X123-heldout-001/README.md) Real seven-release SPDX metadata: 23,870/23,870 current and historical exact answers; field/predicate cache 83.71% fewer answer/predicate evaluations; projected raw delta archive 83.18% smaller. Independent SQL and all six corruptions, exact repeat. Mostly additive history; next test actual churn/deletion or natural text interpretation.
