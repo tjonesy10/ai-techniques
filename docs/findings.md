@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 212 |
+| `experiments` | 213 |
 | `discoveries` | 27 |
 | `runs` | 206 |
-| `preregistrations` | 212 |
+| `preregistrations` | 213 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 212 (7 planned, 60 development completed, 39 held-out completed). Runs: 206 (201 completed, 5 aborted).
+Experiments: 213 (8 planned, 60 development completed, 39 held-out completed). Runs: 206 (201 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -272,3 +272,4 @@ A negative result is retained; it is not a missing experiment.
 | X210 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Contemporary FP32 global and W4 lexical | Full workload weight-only qualification | 3/5 gates: exact invariance and scheduling, but W4 quality and joint size/time fail. FP32 global preferred. | not recorded | [run](../runs/X210-heldout-001/README.md) · [protocol](weight-only-full-schedule-protocol.md) |
 | X211 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Per-query raw full prefix scan and unverified case index | Source-bound case memory on external vendor work tapes | 4/4 gates: zero wrong verified projections, all 8508 faults held/replayed; 98.64% fewer clean logical bytes. | not recorded | [run](../runs/X211-dev-001/README.md) · [protocol](vendor-case-source-replay-protocol.md) |
 | X212 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Silence-only and silence with pause/closure guard | Proactive policy-derived vendor follow-up | 3/3 gates, policy exact 16/16 with zero extra vs 8 unnecessary silence-only. No model or email. | not recorded | [run](../runs/X212-dev-001/README.md) · [protocol](vendor-proactive-followup-protocol.md) |
+| X213 | — | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Blind and strict global revision with same atomic idempotence | Durable proactive follow-up intent release | planned | — | planned; no run |
