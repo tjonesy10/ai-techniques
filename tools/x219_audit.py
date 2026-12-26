@@ -16,8 +16,8 @@ def check(r,full,item,y,threshold):
 
 def run(prep,base1,guard1,guard2,base2,manifest,out):
     truth=json.loads((prep/'truth.json').read_text()); data={x['id']:x for x in json.loads((prep/'visible.json').read_text())}
-    m=json.loads(manifest.read_text()); assert hashlib.sha256((prep/'visible.json').read_bytes()).hexdigest()==m['visible_sha256']
-    assert hashlib.sha256((prep/'truth.json').read_bytes()).hexdigest()==m['reference_sha256']
+    m=json.loads(manifest.read_text()); assert hashlib.sha256((prep/'visible.json').read_bytes()).hexdigest()==m['perturbed_visible_sha256']
+    assert hashlib.sha256((prep/'truth.json').read_bytes()).hexdigest()==m['perturbed_truth_sha256']
     def receipts(d):return json.loads((d/'receipts.json').read_text())
     def timing(d):return json.loads((d/'timing.json').read_text())
     b=receipts(base1);g=receipts(guard1);assert len(b)==len(g)==len(data)==len(truth)

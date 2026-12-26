@@ -16,7 +16,10 @@
     "tools/x218_run.py": "4d30d958f06d99fa30aad7468e4a03b77917183c11748c46e12cb68404959866",
     "tools/x218_audit.py": "3e7a47ad05c70a70a6cdd0400c989d13ee1732b2857fdf98ad51840f7252f045",
     "tools/x219_run.py": "11486a4f8ff9680b7f706f799294ecbf5f3de5e7dcb67b8c5e468de1199c389e",
-    "tools/x219_audit.py": "62f119713c8a98aae81f9ded6c4882ceedb06b5451e72ec97e50a77b8737ee17"
+    "tools/x219_audit.py": "ae6751293691bea1e3540bf969ea912420fa25bbdfdaa294cf7494073ff57db5"
   },
-  "source_x218_commit": "de57daa655d7482667d4ac5fbc1bdd01d3709d2c"
+  "source_x218_commit": "de57daa655d7482667d4ac5fbc1bdd01d3709d2c",
+  "perturbed_visible_sha256": "9b0adf1d365274308fb0b880c7b7edc91186e57c964384596318ff545fd562dd",
+  "perturbed_truth_sha256": "df5c89c565ce1c4cc536690bd11d185a2fddcc04a4b47c9a6e0aa75d5d4365a8",
+  "audit_correction": "Before reading any new model outcomes, corrected the audit to distinguish X218 parent tape hashes from exact prepared perturbation file hashes. Worker, fixtures, gates unchanged."
 }
