@@ -717,6 +717,32 @@ Scope: X160 same 8192 heldout BPE tokens and 3 new paired seeds, actual model te
 | reserved768 | [X160](../runs/) / RUN-X160-heldout-001 | 4.773631319403648 heldout_next_bpe_token_nll | 779392 bytes | measured | yes | — |
 | reserved1152 | [X160](../runs/) / RUN-X160-heldout-001 | 4.769566571339965 heldout_next_bpe_token_nll | 782464 bytes | measured | yes | — |
 
+## x161-claim-board-eval
+
+![x161-claim-board-eval frontier](frontier/x161-claim-board-eval.svg)
+
+Scope: X161 identical 4050 typed queries over simulated revisions to actual frontier records; count of actual task evaluations; cache bookkeeping not counted; stale receipt count separate.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| numeric | [X161](../runs/) / RUN-X161-dev-001 | 3493 correct_current_claim_count | 4050 evaluations | measured | no | FP-X161-eval-exact, FP-X161-eval-point_cache, FP-X161-eval-dependency_cache |
+| exact | [X161](../runs/) / RUN-X161-dev-001 | 4050 correct_current_claim_count | 4050 evaluations | measured | no | FP-X161-eval-dependency_cache |
+| point_cache | [X161](../runs/) / RUN-X161-dev-001 | 3741 correct_current_claim_count | 1480 evaluations | measured | yes | — |
+| dependency_cache | [X161](../runs/) / RUN-X161-dev-001 | 4050 correct_current_claim_count | 2116 evaluations | measured | yes | — |
+
+## x161-claim-board-time
+
+![x161-claim-board-time frontier](frontier/x161-claim-board-time.svg)
+
+Scope: X161 identical 4050 typed queries over simulated revisions to actual frontier records; observed first policy runtime including SQLite cache reads/writes, excludes shared world update and audit; stale receipt count separate.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| numeric | [X161](../runs/) / RUN-X161-dev-001 | 3493 correct_current_claim_count | 0.15854501699868706 seconds | measured | yes | — |
+| exact | [X161](../runs/) / RUN-X161-dev-001 | 4050 correct_current_claim_count | 0.1753566299994418 seconds | measured | yes | — |
+| point_cache | [X161](../runs/) / RUN-X161-dev-001 | 3741 correct_current_claim_count | 0.16439929000262055 seconds | measured | yes | — |
+| dependency_cache | [X161](../runs/) / RUN-X161-dev-001 | 4050 correct_current_claim_count | 0.19597778300521895 seconds | measured | no | FP-X161-time-exact |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

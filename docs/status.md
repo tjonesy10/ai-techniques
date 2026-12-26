@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X161](../runs/X161-dev-001/README.md): actual 277 frontier rows, 810 queries × five source snapshots; dependency-aware persistent board 4050/4050 correct, zero stale vs point-only cache 843 stale releases (309 wrong). 47.75% fewer evaluations, 23.26% fewer comparisons but slightly slower elapsed vs exact recompute. 19,440 policy/late receipts checked, six corruptions, exact repeat. Real ledger typed proving ground, simulated revisions; next reusable claim expression/source binding and text bridge.
+
 - [X160](../runs/X160-heldout-001/README.md): 1024-token BPE, two identical train-only derivations; primary reserved768 passes subword transfer, −.03488 NLL vs shared; −.02030 vs separate, 50% less table, 10.6% fewer model+dictionary bytes, fit+prep +7.4%, unchanged RSS. All seeds improve, 14 audited receipts, 10 corruptions, exact repeat. Same corpus not independent corpus; next external text/code.
 
 - [X159](../runs/X159-heldout-001/README.md): fresh SGD 64 quads, 512 privileged typed field cases. Context span ranker only 4/384 valid exact vs lexical target 40, 18/128 wrong missing-K releases despite 312/384 candidate coverage. Gate fails; exact repeat, seven corruptions. Next semantic source adapters and typed value normalization on separate cohorts.
