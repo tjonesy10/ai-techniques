@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 85 |
 | `architectures` | 66 |
 | `relationships` | 43 |
-| `experiments` | 167 |
+| `experiments` | 168 |
 | `discoveries` | 26 |
 | `runs` | 161 |
-| `preregistrations` | 167 |
+| `preregistrations` | 168 |
 | `replications` | 5 |
 | `frontier_points` | 347 |
 
-Experiments: 167 (7 planned, 60 development completed, 39 held-out completed). Runs: 161 (158 completed, 3 aborted).
+Experiments: 168 (8 planned, 60 development completed, 39 held-out completed). Runs: 161 (158 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -227,3 +227,4 @@ A negative result is retained; it is not a missing experiment.
 | X165 | D | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Separate per-layer tables and equal-capacity unreserved shared table | Independent TinyShakespeare BPE transfer of collision-aware shared N-gram memory | completed | not recorded | [run](../runs/X165-heldout-001/README.md) · [protocol](ngram-independent-text-transfer-protocol.md) |
 | X166 | D | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Separate three tables and naive shared1536; stronger single and dual hashes as exploratory matched table controls | Confirm larger frequency reservation against dictionary-free single and factorized dual hash | completed | not recorded | [run](../runs/X166-heldout-001/README.md) · [protocol](ngram-factorized-hash-confirmation-protocol.md) |
 | X167 | D | — | Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initiative and coo… | Prior-ready counterfactual ignoring source and goal changes | Current-source and goal-version atomic text research task publication | completed | not recorded | [run](../runs/X167-dev-001/README.md) · [protocol](atomic-research-task-board-protocol.md) |
+| X168 | — | — | Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initiative and coo… | Serial one-proposer/one-reviewer groups with identical task and failure schedule | Concurrent proposer and reviewer groups for durable verified research tasks | planned | — | planned; no run |
