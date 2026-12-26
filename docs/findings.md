@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 63 |
-| `experiments` | 330 |
+| `experiments` | 331 |
 | `discoveries` | 35 |
 | `runs` | 323 |
-| `preregistrations` | 330 |
+| `preregistrations` | 331 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 330 (9 planned, 60 development completed, 47 held-out completed). Runs: 323 (314 completed, 9 aborted).
+Experiments: 331 (10 planned, 60 development completed, 47 held-out completed). Runs: 323 (314 completed, 9 aborted).
 
 ## Negative and cautionary results
 
@@ -390,3 +390,4 @@ A negative result is retained; it is not a missing experiment.
 | X328 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Cached original grant, entire snapshot equality, static publication classification. | Transactional actor-scoped board with live disclosure and historical evidence | completed | not recorded | [run](../runs/X328-dev-001/README.md) · [protocol](tau-retail-actor-board-protocol.md) |
 | X329 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Same model with text only; cheap typed field and conflict rule. | Actual Dory and Inkling identity-routing context intervention on public retail tasks | planned | — | planned; no run |
 | X330 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Naive per-field union, global scope intersection, cached exact initial grant, full DNF live evaluation. | Alternative complete support proofs with live non-amplifying authority and incremental invalidation | planned | — | planned; no run |
+| X331 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Same models with full nonpersonal order item projection; lexical candidate ranker. | Actual small-model product-read proposals from exact observation cards versus item projection | planned | — | planned; no run |
