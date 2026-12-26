@@ -75,3 +75,48 @@ A checkpoint hash does not fully identify a neural computation. For a reproducib
 ### Clarification lifecycle and applicability
 
 [X249–X254](observations-interpretations-commitments.md) separate identifying ambiguity, using a reply, binding source, and checking that the candidate operation is appropriate. Introduce a durable pending-question ID tied to task/goal revision, explicit alternatives, missing role or permission, candidate operation type, and the user response evidence. A reply only fills the declared role; it does not silently approve a different action. Retain unfilled roles, scope conflicts, source revision and verification independently. Reuse the typed execution/receipt boundary only after the requested operation is explicit. The X254 confidence gate falls from92.31% supported calibration to75% on reused validation and holds44/53 correct candidates; do not authorize on model scores. Next independent workloads: [DelegationCheck, ClarifySDK, TandemBench](clarification-delegation-and-team-verification.md).
+
+### Query uncertainty and why a belief is still valid (Dec 26)
+
+Do not conflate a partially unknown world with an unknown requested
+outcome. [X286](../runs/X286-dev-001/README.md) found 16 supplied typed
+cases where many hidden states agreed on the requested quantity. Exact
+query partitioning chose all 64 reference decisions, compared with
+29/64 for state-count and 53/64 for variable-diversity heuristics. Both
+actual small models failed their both-order gate even with extreme-value
+witnesses; the witness identifies query insufficiency, not which question
+best resolves it. [X287](../runs/X287-dev-001/README.md) preserves the
+complete requested-value and clarification partitions through state
+merging, avoiding 94.5% of attempted transitions and saving 17.4× CPU on
+24 supplied finite problems, with more live records; dense systems
+benefit much less. Pick the solver by measured resource frontier.
+
+The language front end remains the bottleneck: [X285](../runs/X285-heldout-001/README.md)
+shows a short-text sufficiency classifier losing transfer, and
+[X289](../runs/X289-heldout-001/README.md) finds that adding dialogue
+context and paired contrastive examples fails to make completeness
+classification safe across source domains. Neither confidence nor the
+absence of a warning authorizes an action. A proposed contract is:
+
+1. Extract a source-bound observation or one candidate mutation; carry
+   explicit unknown, alternative and contradiction rather than guessing.
+2. Check semantic key binding, evidence span, value type and authority;
+   leave unresolved candidates proposed, not current truth.
+3. Maintain immutable observation identities and declared justification
+   edges. Distinguish a new equal value from a reactivated observation
+   unless the domain explicitly defines value equivalence.
+4. Query only the necessary outcome or authorized effect; evaluate all
+   feasible variants or use a certified exact projection. If outcomes
+   diverge, choose the smallest question or observation reducing future
+   uncertainty.
+5. Revalidate goal, source and effect before release; log the verification
+   result and propagate changes only to dependent conclusions.
+
+The [justification-ledger review](justification-ledger-review.md) offers
+external support for the neural/exact separation, but also an important
+negative result: the authors' near-frontier comparison depends on a
+literal copy rule that generates their labels, and LLM-inferred edges
+perform substantially worse. Test version-specific support and
+incremental relabeling independently (X290), then test one-slot mutation
+routing on inspectable source spans (X291). These remain bounded proving
+grounds, not an end-to-end language agent or 20-watt result.

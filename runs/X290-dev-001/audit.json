@@ -1,0 +1,249 @@
+{
+  "worlds": 36,
+  "events": 648,
+  "policy_outcomes": 1944,
+  "totals": {
+    "full": {
+      "visits": 102144,
+      "cpu_s": 0.16703409700000005,
+      "wall_s": 0.1670791599981385,
+      "nodes": 5808,
+      "wrong_states": 0,
+      "unjustified_active": 0,
+      "missing_valid": 0
+    },
+    "incremental": {
+      "visits": 16904,
+      "cpu_s": 0.07216836099999999,
+      "wall_s": 0.07218369699694449,
+      "nodes": 5808,
+      "wrong_states": 0,
+      "unjustified_active": 0,
+      "missing_valid": 0
+    },
+    "value": {
+      "visits": 102144,
+      "cpu_s": 0.1882045150000001,
+      "wall_s": 0.18827330299791356,
+      "nodes": 5808,
+      "wrong_states": 122,
+      "unjustified_active": 3614,
+      "missing_valid": 0
+    }
+  },
+  "by_kind": {
+    "chain": {
+      "full": {
+        "visits": 25536,
+        "cpu_s": 0.029697166000000004,
+        "wall_s": 0.029698598999857495,
+        "nodes": 1452,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "incremental": {
+        "visits": 2805,
+        "cpu_s": 0.0055903240000000146,
+        "wall_s": 0.005591719999756606,
+        "nodes": 1452,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "value": {
+        "visits": 25536,
+        "cpu_s": 0.031793328,
+        "wall_s": 0.031795436000720656,
+        "nodes": 1452,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      }
+    },
+    "sparse_tree": {
+      "full": {
+        "visits": 25536,
+        "cpu_s": 0.06424627599999998,
+        "wall_s": 0.06425816399860196,
+        "nodes": 1452,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "incremental": {
+        "visits": 7561,
+        "cpu_s": 0.03400894700000001,
+        "wall_s": 0.03401169100015977,
+        "nodes": 1452,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "value": {
+        "visits": 25536,
+        "cpu_s": 0.05859086599999999,
+        "wall_s": 0.05859470299947134,
+        "nodes": 1452,
+        "wrong_states": 54,
+        "unjustified_active": 2363,
+        "missing_valid": 0
+      }
+    },
+    "fanout": {
+      "full": {
+        "visits": 25536,
+        "cpu_s": 0.039435142000000145,
+        "wall_s": 0.039468233999286895,
+        "nodes": 1452,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "incremental": {
+        "visits": 4050,
+        "cpu_s": 0.01906233399999996,
+        "wall_s": 0.01906766999854881,
+        "nodes": 1452,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "value": {
+        "visits": 25536,
+        "cpu_s": 0.04923656900000006,
+        "wall_s": 0.04928787899825693,
+        "nodes": 1452,
+        "wrong_states": 54,
+        "unjustified_active": 1229,
+        "missing_valid": 0
+      }
+    },
+    "multi_support": {
+      "full": {
+        "visits": 25536,
+        "cpu_s": 0.033655512999999915,
+        "wall_s": 0.033654163000392145,
+        "nodes": 1452,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "incremental": {
+        "visits": 2488,
+        "cpu_s": 0.013506756000000009,
+        "wall_s": 0.013512615998479305,
+        "nodes": 1452,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "value": {
+        "visits": 25536,
+        "cpu_s": 0.048583752000000036,
+        "wall_s": 0.04859528499946464,
+        "nodes": 1452,
+        "wrong_states": 14,
+        "unjustified_active": 22,
+        "missing_valid": 0
+      }
+    }
+  },
+  "by_size": {
+    "64": {
+      "full": {
+        "visits": 14592,
+        "cpu_s": 0.021019352999999956,
+        "wall_s": 0.02105152599961002,
+        "nodes": 912,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "incremental": {
+        "visits": 2478,
+        "cpu_s": 0.009913694999999959,
+        "wall_s": 0.009916701999827637,
+        "nodes": 912,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "value": {
+        "visits": 14592,
+        "cpu_s": 0.022173866000000035,
+        "wall_s": 0.022176881001541915,
+        "nodes": 912,
+        "wrong_states": 39,
+        "unjustified_active": 413,
+        "missing_valid": 0
+      }
+    },
+    "128": {
+      "full": {
+        "visits": 29184,
+        "cpu_s": 0.04466324900000005,
+        "wall_s": 0.044666326999504236,
+        "nodes": 1680,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "incremental": {
+        "visits": 4846,
+        "cpu_s": 0.018300139999999958,
+        "wall_s": 0.018305887999304105,
+        "nodes": 1680,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "value": {
+        "visits": 29184,
+        "cpu_s": 0.05582699300000006,
+        "wall_s": 0.05589011699612456,
+        "nodes": 1680,
+        "wrong_states": 40,
+        "unjustified_active": 984,
+        "missing_valid": 0
+      }
+    },
+    "256": {
+      "full": {
+        "visits": 58368,
+        "cpu_s": 0.10135149500000004,
+        "wall_s": 0.10136130699902424,
+        "nodes": 3216,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "incremental": {
+        "visits": 9580,
+        "cpu_s": 0.04395452600000008,
+        "wall_s": 0.04396110699781275,
+        "nodes": 3216,
+        "wrong_states": 0,
+        "unjustified_active": 0,
+        "missing_valid": 0
+      },
+      "value": {
+        "visits": 58368,
+        "cpu_s": 0.110203656,
+        "wall_s": 0.11020630500024708,
+        "nodes": 3216,
+        "wrong_states": 43,
+        "unjustified_active": 2217,
+        "missing_valid": 0
+      }
+    }
+  },
+  "gates": {
+    "exact": true,
+    "visits": true,
+    "cpu": true
+  },
+  "gate": true,
+  "controls": 9,
+  "candidate_controls": 12
+}

@@ -2,6 +2,10 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X290 justification ledger](../runs/X290-dev-001/README.md): exact incremental matched all648 after-event states; equality baseline wrong 122/648, 3614 unjustified active nodes; visits 83.5% lower, CPU 2.31x, gate True. 1,944 outcomes audited and 21 controls. No power.
+
+- [X288 matched dialogue context](../runs/X288-dev-001/README.md): both-order Dory 0→0/16; Inkling 0→0/16; gates False/False, 128 actual model forwards and five controls. No actual tool calls or power.
+
 - [Justification ledger](justification-ledger-review.md): primary Dec11 paper reports tuned Llama70B restate/revert JGA .653→.892; inferred edges .332–.713, gold-aligned literal rule .997. No local release found; extend beyond coincidental equality into typed declared provenance and reversible mutations. No latency/power measured.
 
 - [X289 paired training source transfer](../runs/X289-heldout-001/README.md): 522 SGD train/84 val/157 test, 57 Hammer source-heldout. Dialogue paired calibrated Hammer correct ACT84/114 but false ACT68/114; whole quads3/57 vs ordinary4/57, SGD35/157 vs38/157; 2/5 gates. 5960 receipts audited. No further tuning on this test or power.
