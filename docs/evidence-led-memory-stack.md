@@ -52,6 +52,8 @@ Neural representations are proposals, not the authoritative store. They may help
 
 See the [argument-evidence contract](argument-evidence-contract.md) for a proposed bridge from text proposals to typed belief, evidence recovery, precise clarification and verified effects.
 
+- [X196–X200](../runs/X200-heldout-001/README.md): source-evidence retrieval and semantic stance have distinct error budgets. X197 compact quantized reader failed confidence precision; [X198](../runs/X198-heldout-001/README.md) global length scheduling saved 32–44% total time but changed 202/1,873 stance or gate decisions at fixed inputs and weights. Treat model runtime/batch regime as part of the validated behavior profile. [X199](../runs/X199-heldout-001/README.md) hard section pruning lost complete evidence; X200 small learned ranker added 6.125pp mapped complete recall but missed byte gate. Keep exact source anchors and test loss from hard pruning; learned ranking is neither fact authority nor guaranteed efficiency.
+
 ## Integration order and transfer gates
 
 1. Start with a real-text entity catalog and unresolved identities. Accept only authoritative or reviewed binding. Use a fixed synthetic typed world state paired to each real entity for initial tests; never claim correctness on real product facts. Compare forced top-1, review selectivity, and authority-bound update logging.

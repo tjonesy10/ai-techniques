@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X200](../runs/X200-heldout-001/README.md): 888 train/281 fresh dev papers, 800 eligible; rich 16,512 B coefficients 472 vs heading423 complete (+6.125pp), multi 44 vs35, bytes +10.11% narrowly fails 10% threshold (3/4). Numeric433 at similar bytes. 100,744 training rows, 186,180 dev scores, 8,040 outcomes audited/six corruptions; exact repeat. Next frozen transfer and graph retrieval on fresh multi-document data.
+
 - [X198](../runs/X198-heldout-001/README.md): global sorting reduces padded tokens 40.30%, total wall 44.07%/31.77%, top3 194 vs 189/339, 24/38 strict; but 202/1873 stance or gate decisions change. Window64 181/339, 186 flips. Global 5/6, window64 4/6; no deployment transparency. 11,238 receipts/1,410 batches, six controls, each exact repeat. Next qualify scheduling as part of model policy; no independent authority.
 
 - [X199](../runs/X199-heldout-001/README.md): fresh QASPER 416 papers/1,451 questions, 1,228 eligible. Hard top3 sections 619 vs flat662 complete at 4KB, −3.50pp fails noninferiority, −44.81% score evaluations/−12.04% bytes. Heading690, soft689 descriptive; 3/4 gates, exact repeat, 11,608 audited outcomes/six corruptions. Next separate train→fresh dev lightweight evidence ranker; no test tuning.
