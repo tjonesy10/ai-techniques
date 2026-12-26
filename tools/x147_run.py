@@ -34,7 +34,7 @@ def request(port,path,payload=None,timeout=20):
 def rss(pid):
     m=re.search(r'^VmHWM:\s+(\d+)',pathlib.Path(f'/proc/{pid}/status').read_text(),re.M)
     return int(m.group(1)) if m else 0
-def main(cache,assets,receipt,out,arm,port):
+def main(cache,assets,receipt,out,arm,port,selected_cases=None):
     target=cache/(arm+'.gguf'); meta=read(ROOT/'assets.json')[target.name]
     assert verify(target,meta['bytes'],meta['sha256'])
     runtime=cache/'llama-b13708'
@@ -52,7 +52,7 @@ def main(cache,assets,receipt,out,arm,port):
                 except (OSError,urllib.error.HTTPError):pass
                 time.sleep(.2)
             startup=time.monotonic()-started
-            for c in cases(assets,receipt):
+            for c in (cases(assets,receipt) if selected_cases is None else selected_cases):
                 for rev in (False,True):
                     if time.monotonic()-started>220:raise TimeoutError('model run budget')
                     content,mapping=prompt(c,rev)
