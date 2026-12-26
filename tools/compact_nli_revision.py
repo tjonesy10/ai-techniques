@@ -8,7 +8,7 @@ HASHES={
 'config.json':'8e5e5a78c49ae3de93ba511c07fe76b895e148b486829429b2027d11e97be1f1',
 'tokenizer.json':'ff6f6cebf55bcccc4a80b52e956f16ae9d11b0bad02c7db4e7b36975488bf840',
 'tokenizer_config.json':'4a12c6f429c27b63f45d4df052c9fd5a0cae0a7ddb42879f3f97bd2137bb9da9',
-'special_tokens_map.json':'66715ae6a0dd4aff4fe228bcaacc6e52c83fd0ba80992c2be7d0e43b362307',
+'special_tokens_map.json':'66715ae6a0dd4aff4fe228bcaaccac6e52c83fd0ba80992c2be7d0e43b362307',
 'vocab.json':'ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e',
 'merges.txt':'1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5',
 'onnx/model.onnx':'807d33fffefd95ad60e2a91f54eed50a92aa53c077945a6842bb587a49a3fdf3',
