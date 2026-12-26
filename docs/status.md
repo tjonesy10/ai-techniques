@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X193](../runs/X193-heldout-001/README.md): fresh 515 AIT-QA lookup questions, 440 uniquely answer-mapped cells. Adaptive232 vs leaf216/440 (+3.64pp) and 2.12x bytes fail both primary gates, @3 answer +6.41pp passes. Separate axes243/440, 274/515 matching answer strings (53.20%) without trained model; 1.58x bytes, total ranking .276s. 7,725 outcomes audited, six controls/exact repeat. 12 malformed-table holds. Next grouped/source-disjoint trained header-aware pointer.
+
 - [X192](../runs/X192-heldout-001/README.md): reused FinQA simulated perfect confirmation, marginal29 vs ranked28/63 at cap6, +1.59pp fails +5pp, 4.62 vs4.75 modeled units/exact; three of four gates. 37,851 policy receipts, 5,984 responses independently audited; six corruptions, exact clarification repeat. Original X191 rank digest differs on rebuilt runtime, headline counts match. No human or real verification claim. Next fresh AIT-QA hierarchical source evidence.
 
 - [X191](../runs/X191-heldout-001/README.md): target FinQA training with exact-table overlap removed (6,221 train/882 dev), same 63 eligible reused test. Forced38 vs frozen17, intent32 vs3; actual24/51 exact, fixed selective5/5 at7.94% coverage. All 4 primary gates, 5/7 overall; no dev-qualified gate, hold-all. Exact repeat and independent replay, six corruptions. Next clarification budget and fresh external evidence.

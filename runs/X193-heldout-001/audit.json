@@ -1,0 +1,1246 @@
+{
+  "audit_s": 1.1640175200009253,
+  "candidate_n": 28136,
+  "census": {
+    "absent": 6,
+    "ambiguous": 57,
+    "shape-error": 12,
+    "unique": 440
+  },
+  "checks": 7725,
+  "corruptions_rejected": 6,
+  "gate_pass": false,
+  "gates": {
+    "audit": true,
+    "primary_bytes": false,
+    "primary_coord": false,
+    "secondary_answer": true
+  },
+  "metrics": {
+    "adaptive": {
+      "1": {
+        "KPI-driven": {
+          "answer_rate": 0.5586206896551724,
+          "bytes": 14087,
+          "bytes_per_matched": 173.91358024691357,
+          "coordinate": 80,
+          "coordinate_rate": 0.5594405594405595,
+          "matched": 81,
+          "n": 145,
+          "slots": 145,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.4918918918918919,
+          "bytes": 29750,
+          "bytes_per_matched": 163.46153846153845,
+          "coordinate": 152,
+          "coordinate_rate": 0.5117845117845118,
+          "matched": 182,
+          "n": 370,
+          "slots": 358,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.5106796116504855,
+          "bytes": 43837,
+          "bytes_per_matched": 166.680608365019,
+          "coordinate": 232,
+          "coordinate_rate": 0.5272727272727272,
+          "matched": 263,
+          "n": 515,
+          "slots": 503,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.5121951219512195,
+          "bytes": 33012,
+          "bytes_per_matched": 174.66666666666666,
+          "coordinate": 167,
+          "coordinate_rate": 0.5318471337579618,
+          "matched": 189,
+          "n": 369,
+          "slots": 359,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.5068493150684932,
+          "bytes": 10825,
+          "bytes_per_matched": 146.28378378378378,
+          "coordinate": 65,
+          "coordinate_rate": 0.5158730158730159,
+          "matched": 74,
+          "n": 146,
+          "slots": 144,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.023809523809523808,
+          "bytes": 14552,
+          "bytes_per_matched": 7276.0,
+          "coordinate": 2,
+          "coordinate_rate": 0.024691358024691357,
+          "matched": 2,
+          "n": 84,
+          "slots": 84,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.605568445475638,
+          "bytes": 29285,
+          "bytes_per_matched": 112.20306513409962,
+          "coordinate": 230,
+          "coordinate_rate": 0.6406685236768802,
+          "matched": 261,
+          "n": 431,
+          "slots": 419,
+          "unique": 359
+        }
+      },
+      "3": {
+        "KPI-driven": {
+          "answer_rate": 0.7379310344827587,
+          "bytes": 42754,
+          "bytes_per_matched": 399.5700934579439,
+          "coordinate": 105,
+          "coordinate_rate": 0.7342657342657343,
+          "matched": 107,
+          "n": 145,
+          "slots": 435,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.7162162162162162,
+          "bytes": 89656,
+          "bytes_per_matched": 338.3245283018868,
+          "coordinate": 225,
+          "coordinate_rate": 0.7575757575757576,
+          "matched": 265,
+          "n": 370,
+          "slots": 1074,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.7223300970873786,
+          "bytes": 132410,
+          "bytes_per_matched": 355.94086021505376,
+          "coordinate": 330,
+          "coordinate_rate": 0.75,
+          "matched": 372,
+          "n": 515,
+          "slots": 1509,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.7317073170731707,
+          "bytes": 99959,
+          "bytes_per_matched": 370.2185185185185,
+          "coordinate": 240,
+          "coordinate_rate": 0.7643312101910829,
+          "matched": 270,
+          "n": 369,
+          "slots": 1077,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.6986301369863014,
+          "bytes": 32451,
+          "bytes_per_matched": 318.1470588235294,
+          "coordinate": 90,
+          "coordinate_rate": 0.7142857142857143,
+          "matched": 102,
+          "n": 146,
+          "slots": 432,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.5595238095238095,
+          "bytes": 43656,
+          "bytes_per_matched": 928.8510638297872,
+          "coordinate": 46,
+          "coordinate_rate": 0.5679012345679012,
+          "matched": 47,
+          "n": 84,
+          "slots": 252,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.7540603248259861,
+          "bytes": 88754,
+          "bytes_per_matched": 273.08923076923077,
+          "coordinate": 284,
+          "coordinate_rate": 0.7910863509749304,
+          "matched": 325,
+          "n": 431,
+          "slots": 1257,
+          "unique": 359
+        }
+      },
+      "5": {
+        "KPI-driven": {
+          "answer_rate": 0.8206896551724138,
+          "bytes": 71818,
+          "bytes_per_matched": 603.5126050420168,
+          "coordinate": 117,
+          "coordinate_rate": 0.8181818181818182,
+          "matched": 119,
+          "n": 145,
+          "slots": 725,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.8027027027027027,
+          "bytes": 150349,
+          "bytes_per_matched": 506.2255892255892,
+          "coordinate": 252,
+          "coordinate_rate": 0.8484848484848485,
+          "matched": 297,
+          "n": 370,
+          "slots": 1790,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.8077669902912621,
+          "bytes": 222167,
+          "bytes_per_matched": 534.0552884615385,
+          "coordinate": 369,
+          "coordinate_rate": 0.8386363636363636,
+          "matched": 416,
+          "n": 515,
+          "slots": 2515,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.8184281842818428,
+          "bytes": 167582,
+          "bytes_per_matched": 554.9072847682119,
+          "coordinate": 268,
+          "coordinate_rate": 0.8535031847133758,
+          "matched": 302,
+          "n": 369,
+          "slots": 1795,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.7808219178082192,
+          "bytes": 54585,
+          "bytes_per_matched": 478.8157894736842,
+          "coordinate": 101,
+          "coordinate_rate": 0.8015873015873016,
+          "matched": 114,
+          "n": 146,
+          "slots": 720,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.8214285714285714,
+          "bytes": 72703,
+          "bytes_per_matched": 1053.6666666666667,
+          "coordinate": 66,
+          "coordinate_rate": 0.8148148148148148,
+          "matched": 69,
+          "n": 84,
+          "slots": 420,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.8051044083526682,
+          "bytes": 149464,
+          "bytes_per_matched": 430.7319884726225,
+          "coordinate": 303,
+          "coordinate_rate": 0.8440111420612814,
+          "matched": 347,
+          "n": 431,
+          "slots": 2095,
+          "unique": 359
+        }
+      }
+    },
+    "axis": {
+      "1": {
+        "KPI-driven": {
+          "answer_rate": 0.6206896551724138,
+          "bytes": 11391,
+          "bytes_per_matched": 126.56666666666666,
+          "coordinate": 89,
+          "coordinate_rate": 0.6223776223776224,
+          "matched": 90,
+          "n": 145,
+          "slots": 145,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.4972972972972973,
+          "bytes": 21259,
+          "bytes_per_matched": 115.53804347826087,
+          "coordinate": 154,
+          "coordinate_rate": 0.5185185185185185,
+          "matched": 184,
+          "n": 370,
+          "slots": 358,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.5320388349514563,
+          "bytes": 32650,
+          "bytes_per_matched": 119.16058394160584,
+          "coordinate": 243,
+          "coordinate_rate": 0.5522727272727272,
+          "matched": 274,
+          "n": 515,
+          "slots": 503,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.5365853658536586,
+          "bytes": 21884,
+          "bytes_per_matched": 110.52525252525253,
+          "coordinate": 175,
+          "coordinate_rate": 0.5573248407643312,
+          "matched": 198,
+          "n": 369,
+          "slots": 359,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.5205479452054794,
+          "bytes": 10766,
+          "bytes_per_matched": 141.6578947368421,
+          "coordinate": 68,
+          "coordinate_rate": 0.5396825396825397,
+          "matched": 76,
+          "n": 146,
+          "slots": 144,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.20238095238095238,
+          "bytes": 3094,
+          "bytes_per_matched": 182.0,
+          "coordinate": 17,
+          "coordinate_rate": 0.20987654320987653,
+          "matched": 17,
+          "n": 84,
+          "slots": 84,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.5962877030162413,
+          "bytes": 29556,
+          "bytes_per_matched": 115.00389105058366,
+          "coordinate": 226,
+          "coordinate_rate": 0.6295264623955432,
+          "matched": 257,
+          "n": 431,
+          "slots": 419,
+          "unique": 359
+        }
+      },
+      "3": {
+        "KPI-driven": {
+          "answer_rate": 0.8,
+          "bytes": 35013,
+          "bytes_per_matched": 301.83620689655174,
+          "coordinate": 114,
+          "coordinate_rate": 0.7972027972027972,
+          "matched": 116,
+          "n": 145,
+          "slots": 435,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.7,
+          "bytes": 65740,
+          "bytes_per_matched": 253.82239382239382,
+          "coordinate": 214,
+          "coordinate_rate": 0.7205387205387206,
+          "matched": 259,
+          "n": 370,
+          "slots": 1074,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.7281553398058253,
+          "bytes": 100753,
+          "bytes_per_matched": 268.67466666666667,
+          "coordinate": 328,
+          "coordinate_rate": 0.7454545454545455,
+          "matched": 375,
+          "n": 515,
+          "slots": 1509,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.7344173441734417,
+          "bytes": 67432,
+          "bytes_per_matched": 248.82656826568265,
+          "coordinate": 237,
+          "coordinate_rate": 0.7547770700636943,
+          "matched": 271,
+          "n": 369,
+          "slots": 1077,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.7123287671232876,
+          "bytes": 33321,
+          "bytes_per_matched": 320.3942307692308,
+          "coordinate": 91,
+          "coordinate_rate": 0.7222222222222222,
+          "matched": 104,
+          "n": 146,
+          "slots": 432,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.5595238095238095,
+          "bytes": 9365,
+          "bytes_per_matched": 199.25531914893617,
+          "coordinate": 45,
+          "coordinate_rate": 0.5555555555555556,
+          "matched": 47,
+          "n": 84,
+          "slots": 252,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.7610208816705336,
+          "bytes": 91388,
+          "bytes_per_matched": 278.6219512195122,
+          "coordinate": 283,
+          "coordinate_rate": 0.7883008356545961,
+          "matched": 328,
+          "n": 431,
+          "slots": 1257,
+          "unique": 359
+        }
+      },
+      "5": {
+        "KPI-driven": {
+          "answer_rate": 0.8344827586206897,
+          "bytes": 58739,
+          "bytes_per_matched": 485.44628099173553,
+          "coordinate": 119,
+          "coordinate_rate": 0.8321678321678322,
+          "matched": 121,
+          "n": 145,
+          "slots": 725,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.7648648648648648,
+          "bytes": 109711,
+          "bytes_per_matched": 387.6713780918728,
+          "coordinate": 237,
+          "coordinate_rate": 0.797979797979798,
+          "matched": 283,
+          "n": 370,
+          "slots": 1790,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.7844660194174757,
+          "bytes": 168450,
+          "bytes_per_matched": 416.95544554455444,
+          "coordinate": 356,
+          "coordinate_rate": 0.8090909090909091,
+          "matched": 404,
+          "n": 515,
+          "slots": 2515,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.7940379403794038,
+          "bytes": 113297,
+          "bytes_per_matched": 386.679180887372,
+          "coordinate": 259,
+          "coordinate_rate": 0.8248407643312102,
+          "matched": 293,
+          "n": 369,
+          "slots": 1795,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.7602739726027398,
+          "bytes": 55153,
+          "bytes_per_matched": 496.8738738738739,
+          "coordinate": 97,
+          "coordinate_rate": 0.7698412698412699,
+          "matched": 111,
+          "n": 146,
+          "slots": 720,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.6904761904761905,
+          "bytes": 15404,
+          "bytes_per_matched": 265.58620689655174,
+          "coordinate": 56,
+          "coordinate_rate": 0.691358024691358,
+          "matched": 58,
+          "n": 84,
+          "slots": 420,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.802784222737819,
+          "bytes": 153046,
+          "bytes_per_matched": 442.32947976878614,
+          "coordinate": 300,
+          "coordinate_rate": 0.8356545961002786,
+          "matched": 346,
+          "n": 431,
+          "slots": 2095,
+          "unique": 359
+        }
+      }
+    },
+    "full": {
+      "1": {
+        "KPI-driven": {
+          "answer_rate": 0.5862068965517241,
+          "bytes": 10883,
+          "bytes_per_matched": 128.03529411764706,
+          "coordinate": 84,
+          "coordinate_rate": 0.5874125874125874,
+          "matched": 85,
+          "n": 145,
+          "slots": 145,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.4945945945945946,
+          "bytes": 21108,
+          "bytes_per_matched": 115.34426229508196,
+          "coordinate": 153,
+          "coordinate_rate": 0.5151515151515151,
+          "matched": 183,
+          "n": 370,
+          "slots": 358,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.5203883495145631,
+          "bytes": 31991,
+          "bytes_per_matched": 119.36940298507463,
+          "coordinate": 237,
+          "coordinate_rate": 0.5386363636363637,
+          "matched": 268,
+          "n": 515,
+          "slots": 503,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.5257452574525745,
+          "bytes": 21354,
+          "bytes_per_matched": 110.0721649484536,
+          "coordinate": 172,
+          "coordinate_rate": 0.5477707006369427,
+          "matched": 194,
+          "n": 369,
+          "slots": 359,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.5068493150684932,
+          "bytes": 10637,
+          "bytes_per_matched": 143.74324324324326,
+          "coordinate": 65,
+          "coordinate_rate": 0.5158730158730159,
+          "matched": 74,
+          "n": 146,
+          "slots": 144,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.08333333333333333,
+          "bytes": 2706,
+          "bytes_per_matched": 386.57142857142856,
+          "coordinate": 7,
+          "coordinate_rate": 0.08641975308641975,
+          "matched": 7,
+          "n": 84,
+          "slots": 84,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.605568445475638,
+          "bytes": 29285,
+          "bytes_per_matched": 112.20306513409962,
+          "coordinate": 230,
+          "coordinate_rate": 0.6406685236768802,
+          "matched": 261,
+          "n": 431,
+          "slots": 419,
+          "unique": 359
+        }
+      },
+      "3": {
+        "KPI-driven": {
+          "answer_rate": 0.7241379310344828,
+          "bytes": 33611,
+          "bytes_per_matched": 320.1047619047619,
+          "coordinate": 103,
+          "coordinate_rate": 0.7202797202797203,
+          "matched": 105,
+          "n": 145,
+          "slots": 435,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.6810810810810811,
+          "bytes": 64085,
+          "bytes_per_matched": 254.30555555555554,
+          "coordinate": 211,
+          "coordinate_rate": 0.7104377104377104,
+          "matched": 252,
+          "n": 370,
+          "slots": 1074,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.6932038834951456,
+          "bytes": 97696,
+          "bytes_per_matched": 273.6582633053221,
+          "coordinate": 314,
+          "coordinate_rate": 0.7136363636363636,
+          "matched": 357,
+          "n": 515,
+          "slots": 1509,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.6883468834688347,
+          "bytes": 65849,
+          "bytes_per_matched": 259.248031496063,
+          "coordinate": 223,
+          "coordinate_rate": 0.7101910828025477,
+          "matched": 254,
+          "n": 369,
+          "slots": 1077,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.7054794520547946,
+          "bytes": 31847,
+          "bytes_per_matched": 309.19417475728153,
+          "coordinate": 91,
+          "coordinate_rate": 0.7222222222222222,
+          "matched": 103,
+          "n": 146,
+          "slots": 432,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.38095238095238093,
+          "bytes": 8942,
+          "bytes_per_matched": 279.4375,
+          "coordinate": 30,
+          "coordinate_rate": 0.37037037037037035,
+          "matched": 32,
+          "n": 84,
+          "slots": 252,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.7540603248259861,
+          "bytes": 88754,
+          "bytes_per_matched": 273.08923076923077,
+          "coordinate": 284,
+          "coordinate_rate": 0.7910863509749304,
+          "matched": 325,
+          "n": 431,
+          "slots": 1257,
+          "unique": 359
+        }
+      },
+      "5": {
+        "KPI-driven": {
+          "answer_rate": 0.8,
+          "bytes": 56619,
+          "bytes_per_matched": 488.0948275862069,
+          "coordinate": 114,
+          "coordinate_rate": 0.7972027972027972,
+          "matched": 116,
+          "n": 145,
+          "slots": 725,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.754054054054054,
+          "bytes": 107746,
+          "bytes_per_matched": 386.18637992831543,
+          "coordinate": 235,
+          "coordinate_rate": 0.7912457912457912,
+          "matched": 279,
+          "n": 370,
+          "slots": 1790,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.7669902912621359,
+          "bytes": 164365,
+          "bytes_per_matched": 416.11392405063293,
+          "coordinate": 349,
+          "coordinate_rate": 0.7931818181818182,
+          "matched": 395,
+          "n": 515,
+          "slots": 2515,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.7615176151761518,
+          "bytes": 110855,
+          "bytes_per_matched": 394.5017793594306,
+          "coordinate": 248,
+          "coordinate_rate": 0.7898089171974523,
+          "matched": 281,
+          "n": 369,
+          "slots": 1795,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.7808219178082192,
+          "bytes": 53510,
+          "bytes_per_matched": 469.3859649122807,
+          "coordinate": 101,
+          "coordinate_rate": 0.8015873015873016,
+          "matched": 114,
+          "n": 146,
+          "slots": 720,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.5714285714285714,
+          "bytes": 14901,
+          "bytes_per_matched": 310.4375,
+          "coordinate": 46,
+          "coordinate_rate": 0.5679012345679012,
+          "matched": 48,
+          "n": 84,
+          "slots": 420,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.8051044083526682,
+          "bytes": 149464,
+          "bytes_per_matched": 430.7319884726225,
+          "coordinate": 303,
+          "coordinate_rate": 0.8440111420612814,
+          "matched": 347,
+          "n": 431,
+          "slots": 2095,
+          "unique": 359
+        }
+      }
+    },
+    "leaf": {
+      "1": {
+        "KPI-driven": {
+          "answer_rate": 0.5448275862068965,
+          "bytes": 6618,
+          "bytes_per_matched": 83.77215189873418,
+          "coordinate": 78,
+          "coordinate_rate": 0.5454545454545454,
+          "matched": 79,
+          "n": 145,
+          "slots": 145,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.45135135135135135,
+          "bytes": 14040,
+          "bytes_per_matched": 84.07185628742515,
+          "coordinate": 138,
+          "coordinate_rate": 0.46464646464646464,
+          "matched": 167,
+          "n": 370,
+          "slots": 358,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.47766990291262135,
+          "bytes": 20658,
+          "bytes_per_matched": 83.97560975609755,
+          "coordinate": 216,
+          "coordinate_rate": 0.4909090909090909,
+          "matched": 246,
+          "n": 515,
+          "slots": 503,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.5067750677506775,
+          "bytes": 14511,
+          "bytes_per_matched": 77.59893048128342,
+          "coordinate": 165,
+          "coordinate_rate": 0.5254777070063694,
+          "matched": 187,
+          "n": 369,
+          "slots": 359,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.4041095890410959,
+          "bytes": 6147,
+          "bytes_per_matched": 104.1864406779661,
+          "coordinate": 51,
+          "coordinate_rate": 0.40476190476190477,
+          "matched": 59,
+          "n": 146,
+          "slots": 144,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.08333333333333333,
+          "bytes": 2706,
+          "bytes_per_matched": 386.57142857142856,
+          "coordinate": 7,
+          "coordinate_rate": 0.08641975308641975,
+          "matched": 7,
+          "n": 84,
+          "slots": 84,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.5545243619489559,
+          "bytes": 17952,
+          "bytes_per_matched": 75.11297071129707,
+          "coordinate": 209,
+          "coordinate_rate": 0.5821727019498607,
+          "matched": 239,
+          "n": 431,
+          "slots": 419,
+          "unique": 359
+        }
+      },
+      "3": {
+        "KPI-driven": {
+          "answer_rate": 0.7103448275862069,
+          "bytes": 20779,
+          "bytes_per_matched": 201.7378640776699,
+          "coordinate": 101,
+          "coordinate_rate": 0.7062937062937062,
+          "matched": 103,
+          "n": 145,
+          "slots": 435,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.6378378378378379,
+          "bytes": 43751,
+          "bytes_per_matched": 185.385593220339,
+          "coordinate": 199,
+          "coordinate_rate": 0.67003367003367,
+          "matched": 236,
+          "n": 370,
+          "slots": 1074,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.658252427184466,
+          "bytes": 64530,
+          "bytes_per_matched": 190.35398230088495,
+          "coordinate": 300,
+          "coordinate_rate": 0.6818181818181818,
+          "matched": 339,
+          "n": 515,
+          "slots": 1509,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.6693766937669376,
+          "bytes": 45736,
+          "bytes_per_matched": 185.165991902834,
+          "coordinate": 217,
+          "coordinate_rate": 0.6910828025477707,
+          "matched": 247,
+          "n": 369,
+          "slots": 1077,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.6301369863013698,
+          "bytes": 18794,
+          "bytes_per_matched": 204.2826086956522,
+          "coordinate": 83,
+          "coordinate_rate": 0.6587301587301587,
+          "matched": 92,
+          "n": 146,
+          "slots": 432,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.38095238095238093,
+          "bytes": 8942,
+          "bytes_per_matched": 279.4375,
+          "coordinate": 30,
+          "coordinate_rate": 0.37037037037037035,
+          "matched": 32,
+          "n": 84,
+          "slots": 252,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.7122969837587007,
+          "bytes": 55588,
+          "bytes_per_matched": 181.06840390879478,
+          "coordinate": 270,
+          "coordinate_rate": 0.7520891364902507,
+          "matched": 307,
+          "n": 431,
+          "slots": 1257,
+          "unique": 359
+        }
+      },
+      "5": {
+        "KPI-driven": {
+          "answer_rate": 0.8,
+          "bytes": 35087,
+          "bytes_per_matched": 302.4741379310345,
+          "coordinate": 114,
+          "coordinate_rate": 0.7972027972027972,
+          "matched": 116,
+          "n": 145,
+          "slots": 725,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.7162162162162162,
+          "bytes": 73637,
+          "bytes_per_matched": 277.8754716981132,
+          "coordinate": 224,
+          "coordinate_rate": 0.7542087542087542,
+          "matched": 265,
+          "n": 370,
+          "slots": 1790,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.7398058252427184,
+          "bytes": 108724,
+          "bytes_per_matched": 285.36482939632543,
+          "coordinate": 338,
+          "coordinate_rate": 0.7681818181818182,
+          "matched": 381,
+          "n": 515,
+          "slots": 2515,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.7506775067750677,
+          "bytes": 77242,
+          "bytes_per_matched": 278.8519855595668,
+          "coordinate": 244,
+          "coordinate_rate": 0.7770700636942676,
+          "matched": 277,
+          "n": 369,
+          "slots": 1795,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.7123287671232876,
+          "bytes": 31482,
+          "bytes_per_matched": 302.71153846153845,
+          "coordinate": 94,
+          "coordinate_rate": 0.746031746031746,
+          "matched": 104,
+          "n": 146,
+          "slots": 720,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.5714285714285714,
+          "bytes": 14901,
+          "bytes_per_matched": 310.4375,
+          "coordinate": 46,
+          "coordinate_rate": 0.5679012345679012,
+          "matched": 48,
+          "n": 84,
+          "slots": 420,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.7726218097447796,
+          "bytes": 93823,
+          "bytes_per_matched": 281.75075075075074,
+          "coordinate": 292,
+          "coordinate_rate": 0.8133704735376045,
+          "matched": 333,
+          "n": 431,
+          "slots": 2095,
+          "unique": 359
+        }
+      }
+    },
+    "row_context": {
+      "1": {
+        "KPI-driven": {
+          "answer_rate": 0.2689655172413793,
+          "bytes": 32561,
+          "bytes_per_matched": 834.8974358974359,
+          "coordinate": 38,
+          "coordinate_rate": 0.26573426573426573,
+          "matched": 39,
+          "n": 145,
+          "slots": 145,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.24594594594594596,
+          "bytes": 62662,
+          "bytes_per_matched": 688.5934065934066,
+          "coordinate": 69,
+          "coordinate_rate": 0.23232323232323232,
+          "matched": 91,
+          "n": 370,
+          "slots": 358,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.2524271844660194,
+          "bytes": 95223,
+          "bytes_per_matched": 732.4846153846154,
+          "coordinate": 107,
+          "coordinate_rate": 0.2431818181818182,
+          "matched": 130,
+          "n": 515,
+          "slots": 503,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.23577235772357724,
+          "bytes": 67975,
+          "bytes_per_matched": 781.3218390804598,
+          "coordinate": 72,
+          "coordinate_rate": 0.22929936305732485,
+          "matched": 87,
+          "n": 369,
+          "slots": 359,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.2945205479452055,
+          "bytes": 27248,
+          "bytes_per_matched": 633.6744186046511,
+          "coordinate": 35,
+          "coordinate_rate": 0.2777777777777778,
+          "matched": 43,
+          "n": 146,
+          "slots": 144,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.023809523809523808,
+          "bytes": 14552,
+          "bytes_per_matched": 7276.0,
+          "coordinate": 2,
+          "coordinate_rate": 0.024691358024691357,
+          "matched": 2,
+          "n": 84,
+          "slots": 84,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.29698375870069604,
+          "bytes": 80671,
+          "bytes_per_matched": 630.2421875,
+          "coordinate": 105,
+          "coordinate_rate": 0.2924791086350975,
+          "matched": 128,
+          "n": 431,
+          "slots": 419,
+          "unique": 359
+        }
+      },
+      "3": {
+        "KPI-driven": {
+          "answer_rate": 0.5862068965517241,
+          "bytes": 97772,
+          "bytes_per_matched": 1150.2588235294118,
+          "coordinate": 84,
+          "coordinate_rate": 0.5874125874125874,
+          "matched": 85,
+          "n": 145,
+          "slots": 435,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.6243243243243243,
+          "bytes": 188041,
+          "bytes_per_matched": 814.030303030303,
+          "coordinate": 191,
+          "coordinate_rate": 0.6430976430976431,
+          "matched": 231,
+          "n": 370,
+          "slots": 1074,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.6135922330097088,
+          "bytes": 285813,
+          "bytes_per_matched": 904.4715189873418,
+          "coordinate": 275,
+          "coordinate_rate": 0.625,
+          "matched": 316,
+          "n": 515,
+          "slots": 1509,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.6151761517615176,
+          "bytes": 204109,
+          "bytes_per_matched": 899.1585903083701,
+          "coordinate": 198,
+          "coordinate_rate": 0.6305732484076433,
+          "matched": 227,
+          "n": 369,
+          "slots": 1077,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.6095890410958904,
+          "bytes": 81704,
+          "bytes_per_matched": 918.0224719101124,
+          "coordinate": 77,
+          "coordinate_rate": 0.6111111111111112,
+          "matched": 89,
+          "n": 146,
+          "slots": 432,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.5595238095238095,
+          "bytes": 43656,
+          "bytes_per_matched": 928.8510638297872,
+          "coordinate": 46,
+          "coordinate_rate": 0.5679012345679012,
+          "matched": 47,
+          "n": 84,
+          "slots": 252,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.6241299303944315,
+          "bytes": 242157,
+          "bytes_per_matched": 900.2118959107806,
+          "coordinate": 229,
+          "coordinate_rate": 0.637883008356546,
+          "matched": 269,
+          "n": 431,
+          "slots": 1257,
+          "unique": 359
+        }
+      },
+      "5": {
+        "KPI-driven": {
+          "answer_rate": 0.7310344827586207,
+          "bytes": 163058,
+          "bytes_per_matched": 1538.2830188679245,
+          "coordinate": 105,
+          "coordinate_rate": 0.7342657342657343,
+          "matched": 106,
+          "n": 145,
+          "slots": 725,
+          "unique": 143
+        },
+        "Table-driven": {
+          "answer_rate": 0.772972972972973,
+          "bytes": 313032,
+          "bytes_per_matched": 1094.5174825174824,
+          "coordinate": 240,
+          "coordinate_rate": 0.8080808080808081,
+          "matched": 286,
+          "n": 370,
+          "slots": 1790,
+          "unique": 297
+        },
+        "all": {
+          "answer_rate": 0.7611650485436893,
+          "bytes": 476090,
+          "bytes_per_matched": 1214.515306122449,
+          "coordinate": 345,
+          "coordinate_rate": 0.7840909090909091,
+          "matched": 392,
+          "n": 515,
+          "slots": 2515,
+          "unique": 440
+        },
+        "hierarchy_No": {
+          "answer_rate": 0.7777777777777778,
+          "bytes": 339856,
+          "bytes_per_matched": 1184.1672473867595,
+          "coordinate": 253,
+          "coordinate_rate": 0.8057324840764332,
+          "matched": 287,
+          "n": 369,
+          "slots": 1795,
+          "unique": 314
+        },
+        "hierarchy_Yes": {
+          "answer_rate": 0.7191780821917808,
+          "bytes": 136234,
+          "bytes_per_matched": 1297.4666666666667,
+          "coordinate": 92,
+          "coordinate_rate": 0.7301587301587301,
+          "matched": 105,
+          "n": 146,
+          "slots": 720,
+          "unique": 126
+        },
+        "row_header_absent": {
+          "answer_rate": 0.8214285714285714,
+          "bytes": 72703,
+          "bytes_per_matched": 1053.6666666666667,
+          "coordinate": 66,
+          "coordinate_rate": 0.8148148148148148,
+          "matched": 69,
+          "n": 84,
+          "slots": 420,
+          "unique": 81
+        },
+        "row_header_present": {
+          "answer_rate": 0.7494199535962877,
+          "bytes": 403387,
+          "bytes_per_matched": 1248.8761609907122,
+          "coordinate": 279,
+          "coordinate_rate": 0.7771587743732591,
+          "matched": 323,
+          "n": 431,
+          "slots": 2095,
+          "unique": 359
+        }
+      }
+    }
+  },
+  "paraphrase_groups": {
+    "adaptive": {
+      "all_correct": 24,
+      "any_correct": 49,
+      "n": 72
+    },
+    "axis": {
+      "all_correct": 26,
+      "any_correct": 52,
+      "n": 72
+    },
+    "full": {
+      "all_correct": 25,
+      "any_correct": 51,
+      "n": 72
+    },
+    "leaf": {
+      "all_correct": 24,
+      "any_correct": 44,
+      "n": 72
+    },
+    "row_context": {
+      "all_correct": 11,
+      "any_correct": 19,
+      "n": 72
+    }
+  },
+  "peak_rss_kib": 21384,
+  "receipt_sha256": "4d3276ab5c7a90730084ee67d207116ec307fe11b78c5163c9edc4024b71cb54",
+  "repeat_exact": true
+}

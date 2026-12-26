@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 53 |
 | `experiments` | 193 |
 | `discoveries` | 27 |
-| `runs` | 186 |
+| `runs` | 187 |
 | `preregistrations` | 193 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 193 (8 planned, 60 development completed, 39 held-out completed). Runs: 186 (182 completed, 4 aborted).
+Experiments: 193 (7 planned, 60 development completed, 39 held-out completed). Runs: 187 (183 completed, 4 aborted).
 
 ## Negative and cautionary results
 
@@ -252,4 +252,4 @@ A negative result is retained; it is not a missing experiment.
 | X190 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Same fixed X189 tree numeric/orientation, union coverage, joint logistic | Frozen HiTab joint pair ranker transfers to restricted FinQA program operands | 3/5 gates: frozen boost17/63 vs union15/63, +3.17pp fails +5pp gain. Selective1/1 but 1.59% coverage fails; intent gate only3/63. Exact X189 hashes and repeat. No release authority. | not recorded | [run](../runs/X190-heldout-001/README.md) · [protocol](cross-domain-table-pair-transfer-protocol.md) |
 | X191 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Frozen X190 HiTab trained models and same fixed target baseline rankers | Target-domain structured pair ranker and development-only selective calibration | 5/7 gates: all 4 primary pass, target boost38/63 vs frozen17/63, intent32/63 vs3/63; actual24/51, fixed selective5/5 low coverage; no eligible dev gate, calibrated hold-all and fails precision/coverage. Reused test. | not recorded | [run](../runs/X191-heldout-001/README.md) · [protocol](target-table-domain-adaptation-protocol.md) |
 | X192 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Ranked candidate pair with explicit atomic confirmations and memoization | Budgeted atomic clarification of ordered source pairs | 3/4 gates: marginal29 vs ranked28 at cap6 (+1.59pp fails +5pp), 134 vs 133 units, 4.62 vs4.75 per exact. Balanced same. Noisy diagnostic fewer releases; no robust claim. | not recorded | [run](../runs/X192-heldout-001/README.md) · [protocol](budgeted-source-clarification-protocol.md) |
-| X193 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Leaf-only BM25 on valid nonempty body coordinates | Independent airline report hierarchical source retrieval | planned | — | planned; no run |
+| X193 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Leaf-only BM25 on valid nonempty body coordinates | Independent airline report hierarchical source retrieval | 2/4 gates; primary adaptive232/440 vs leaf216 fails +5pp and bytes2.12x fails1.5x; secondary answer @3 372 vs339 passes. Axis243/440 and274/515 answer strings, 1.58x bytes, no learned model. | not recorded | [run](../runs/X193-heldout-001/README.md) · [protocol](airline-table-hierarchy-protocol.md) |
