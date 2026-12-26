@@ -28,7 +28,7 @@ def independent_pool(x,model,learn):
     def key(q):
         s,a,c=q;rw=rankw[c];rs=ranks[c][s];ra=ranka[a]
         return rw+rs+ra,rw,rs,ra,q
-    order=sorted([[s,a,c] for s in range(n) for a in range(6) for c in range(conditions)
+    order=sorted([[s,a,c] for s in range(n) for a in ar for c in range(conditions)
                   if a not in (4,5) or x["types"][s]=="real"],key=key)
     if not learn:
         _,_,first=derive_candidates(x)

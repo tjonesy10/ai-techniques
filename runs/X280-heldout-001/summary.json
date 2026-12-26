@@ -1,0 +1,231 @@
+{
+  "fit": {
+    "sha": "1ca10b8e8d24aa3abf13140a58f5255b697ca0a7d11fc25af4a9d397e4d77f62",
+    "bytes": 861076,
+    "meta": {
+      "fit_seconds": 1.0014689759996145,
+      "grid": [
+        {
+          "threshold": 0,
+          "accepted": 1500,
+          "correct": 1118
+        },
+        {
+          "threshold": 0.25,
+          "accepted": 1262,
+          "correct": 1050
+        },
+        {
+          "threshold": 0.5,
+          "accepted": 1168,
+          "correct": 1000
+        },
+        {
+          "threshold": 1,
+          "accepted": 938,
+          "correct": 840
+        },
+        {
+          "threshold": 1.5,
+          "accepted": 699,
+          "correct": 638
+        },
+        {
+          "threshold": 2,
+          "accepted": 410,
+          "correct": 387
+        },
+        {
+          "threshold": 3,
+          "accepted": 32,
+          "correct": 31
+        },
+        {
+          "threshold": 4,
+          "accepted": 1,
+          "correct": 1
+        }
+      ],
+      "gate": 1.5,
+      "train_count": 9000,
+      "dev_count": 1500
+    },
+    "train": {
+      "scanned": 9624,
+      "eligible": 9000,
+      "tables": 2649
+    },
+    "validation": {
+      "scanned": 1615,
+      "eligible": 1500,
+      "tables": 447
+    },
+    "cpu_s": 5.945551838
+  },
+  "selection_config": {
+    "limit": 100,
+    "minimum": 100,
+    "salt": "x280-candidate-census-v1:"
+  },
+  "source_counts": {
+    "total": 15878,
+    "outside_scope": 5351,
+    "eligible": 10527
+  },
+  "balance": [
+    100,
+    100
+  ],
+  "summary": {
+    "lexical/0/1": {
+      "total": 100,
+      "covered": 50,
+      "candidates": 100
+    },
+    "lexical/0/3": {
+      "total": 100,
+      "covered": 53,
+      "candidates": 300
+    },
+    "lexical/0/5": {
+      "total": 100,
+      "covered": 74,
+      "candidates": 500
+    },
+    "lexical/0/10": {
+      "total": 100,
+      "covered": 94,
+      "candidates": 1000
+    },
+    "learned/0/1": {
+      "total": 100,
+      "covered": 81,
+      "candidates": 100
+    },
+    "learned/0/3": {
+      "total": 100,
+      "covered": 91,
+      "candidates": 300
+    },
+    "learned/0/5": {
+      "total": 100,
+      "covered": 96,
+      "candidates": 500
+    },
+    "learned/0/10": {
+      "total": 100,
+      "covered": 99,
+      "candidates": 1000
+    },
+    "hybrid/0/1": {
+      "total": 100,
+      "covered": 81,
+      "candidates": 100
+    },
+    "hybrid/0/3": {
+      "total": 100,
+      "covered": 89,
+      "candidates": 300
+    },
+    "hybrid/0/5": {
+      "total": 100,
+      "covered": 94,
+      "candidates": 500
+    },
+    "hybrid/0/10": {
+      "total": 100,
+      "covered": 97,
+      "candidates": 1000
+    },
+    "lexical/1/1": {
+      "total": 100,
+      "covered": 68,
+      "candidates": 100
+    },
+    "lexical/1/3": {
+      "total": 100,
+      "covered": 82,
+      "candidates": 300
+    },
+    "lexical/1/5": {
+      "total": 100,
+      "covered": 86,
+      "candidates": 500
+    },
+    "lexical/1/10": {
+      "total": 100,
+      "covered": 93,
+      "candidates": 1000
+    },
+    "learned/1/1": {
+      "total": 100,
+      "covered": 78,
+      "candidates": 100
+    },
+    "learned/1/3": {
+      "total": 100,
+      "covered": 85,
+      "candidates": 300
+    },
+    "learned/1/5": {
+      "total": 100,
+      "covered": 89,
+      "candidates": 500
+    },
+    "learned/1/10": {
+      "total": 100,
+      "covered": 93,
+      "candidates": 1000
+    },
+    "hybrid/1/1": {
+      "total": 100,
+      "covered": 78,
+      "candidates": 100
+    },
+    "hybrid/1/3": {
+      "total": 100,
+      "covered": 84,
+      "candidates": 300
+    },
+    "hybrid/1/5": {
+      "total": 100,
+      "covered": 88,
+      "candidates": 500
+    },
+    "hybrid/1/10": {
+      "total": 100,
+      "covered": 92,
+      "candidates": 1000
+    }
+  },
+  "totals": {
+    "lexical": {
+      "1": 118,
+      "3": 135,
+      "5": 160,
+      "10": 187
+    },
+    "learned": {
+      "1": 159,
+      "3": 176,
+      "5": 185,
+      "10": 192
+    },
+    "hybrid": {
+      "1": 159,
+      "3": 173,
+      "5": 182,
+      "10": 189
+    }
+  },
+  "gate": {
+    "learned": true,
+    "hybrid": true
+  },
+  "setup_cpu_s": 6.059155747,
+  "ranking_cpu_s": {
+    "lexical": 0.08745831399999826,
+    "learned": 0.25729165199999304,
+    "hybrid": 0.0045193599999961975
+  }
+}
