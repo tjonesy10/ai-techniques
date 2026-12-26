@@ -77,6 +77,7 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 
 - [stanjsx/llm-review-panels](https://huggingface.co/datasets/stanjsx/llm-review-panels/tree/caf4ddf98f6df9960cb2ed0b0d3e57787baefe31) (A, CC BY 4.0): multi-provider score traces and imperfect human references across six venues. Numeric projection acquired; [primary-paper review](review-agreement-and-audit-starvation.md).
 
+- [API-Bank](https://huggingface.co/datasets/liminghao1630/API-Bank/tree/12e8158b7628c168f07e8f31fbbe3445e99f44cf) (MIT declared): independent external dialogue/tool-selection source; [prepared paired routing fixture](../benchmarks/api-bank-routing/README.md) contains 12 distinct source dialogues and 96 frozen prompts, no scoring. [Primary paper](https://aclanthology.org/2023.emnlp-main.187/).
 - [Berkeley Function Calling Leaderboard (BFCL)](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/tree/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda) (A, Apache-2.0 declared): live single-turn schema/request selection, irrelevant requests, argument labels. Actual pinned documents acquired for [X136](../runs/X136-heldout-001/preregistration.json); no execution or raw text redistribution. [Primary ICML paper](https://proceedings.mlr.press/v267/patil25a.html).
 
 ### Matched clarification decisions
