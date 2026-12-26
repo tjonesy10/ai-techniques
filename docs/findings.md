@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 218 |
+| `experiments` | 219 |
 | `discoveries` | 27 |
-| `runs` | 212 |
-| `preregistrations` | 218 |
+| `runs` | 213 |
+| `preregistrations` | 219 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 218 (7 planned, 60 development completed, 39 held-out completed). Runs: 212 (207 completed, 5 aborted).
+Experiments: 219 (7 planned, 60 development completed, 39 held-out completed). Runs: 213 (208 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -278,3 +278,4 @@ A negative result is retained; it is not a missing experiment.
 | X216 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Unchanged sequential and full-prefix replay X215 policy | Longer-horizon symbolic work with verified daily checkpoints | 4/4 gates; 95.76% fewer source bytes and 55.64% fewer combined logical source and checkpoint bytes vs replay; 62.39% less wall, exact results incl 455 closures. | not recorded | [run](../runs/X216-heldout-001/README.md) · [protocol](vendor-long-horizon-checkpoint-protocol.md) |
 | X217 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X216 full daily JSON checkpoints; SQLite full-state delta vs compact tombstone delta | Case-scoped transactional state checkpoint with closed tombstones | 4/4 gates; 28.76% logical traffic savings vs bulk and17.43% vs full delta, no wall win vs bulk; WAL 12MB, DB footprint larger. | not recorded | [run](../runs/X217-dev-001/README.md) · [protocol](vendor-case-scoped-checkpoint-protocol.md) |
 | X218 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Strict X214, header-only, normalized body equality; NLI alone vs structural guard | Verified model fallback at text observation boundary | 4/4 gates; normalization 224 valid, model adds89/112 paraphrases, all336 invalid rejected; header-only wrongly accepts336. Model-only and guarded same quality. | not recorded | [run](../runs/X218-dev-001/README.md) · [protocol](vendor-observation-drift-protocol.md) |
+| X219 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X218 full NLI fallback then structural guard vs identical guard-first worker | Guard-first scheduling for selective real model inference | 4/4 gates; actual model pairs 896→256 (−71.43%), median wall −69.13%, all672 decisions exact; 89/112 para, zero invalid accepted unchanged. | not recorded | [run](../runs/X219-dev-001/README.md) · [protocol](vendor-observation-guard-scheduling-protocol.md) |

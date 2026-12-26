@@ -1,0 +1,86 @@
+{
+  "gates": {
+    "equivalent": true,
+    "pairs": true,
+    "wall": true,
+    "integrity": true
+  },
+  "gate_pass": true,
+  "rows": 672,
+  "same_guarded_decisions": 672,
+  "correct_paraphrases": 89,
+  "invalid_accepts": 0,
+  "wrong_accepts": 0,
+  "baseline_pairs": 896,
+  "guard_first_pairs": 256,
+  "pair_reduction": 0.7142857142857143,
+  "wall_reduction": 0.6913074708082849,
+  "max_abs_logit_drift": 0.0,
+  "compared_logits": 768,
+  "checks": 672,
+  "controls_rejected": 6,
+  "repeat_exact": [
+    true,
+    true
+  ],
+  "baseline_timings": [
+    {
+      "wall_s": 12.845084155000222,
+      "deterministic_s": 0.02139214999988326,
+      "load_token_s": 0.8810319980002532,
+      "inference_s": 10.78018538500055,
+      "model_pairs": 896,
+      "model_rows": 448,
+      "padded_tokens": 31280,
+      "effective_tokens": 31172,
+      "peak_rss_kib": 588936,
+      "model_bytes": 328649957,
+      "receipt_sha256": "4c044289a99c9799cddf0ba8c1ebabe4bfd2bab33fd6dad038e323b188ddad68",
+      "onnxruntime": "1.21.0"
+    },
+    {
+      "wall_s": 11.886151583000355,
+      "deterministic_s": 0.018534193000050436,
+      "load_token_s": 0.756522792999931,
+      "inference_s": 10.68944042000021,
+      "model_pairs": 896,
+      "model_rows": 448,
+      "padded_tokens": 31280,
+      "effective_tokens": 31172,
+      "peak_rss_kib": 595208,
+      "model_bytes": 328649957,
+      "receipt_sha256": "4c044289a99c9799cddf0ba8c1ebabe4bfd2bab33fd6dad038e323b188ddad68",
+      "onnxruntime": "1.21.0"
+    }
+  ],
+  "guard_first_timings": [
+    {
+      "wall_s": 3.514829828999609,
+      "deterministic_s": 0.019206177999876672,
+      "load_token_s": 0.6936127190001571,
+      "inference_s": 2.4249572190001345,
+      "model_pairs": 256,
+      "model_rows": 128,
+      "padded_tokens": 8064,
+      "effective_tokens": 8022,
+      "peak_rss_kib": 591728,
+      "model_bytes": 328649957,
+      "receipt_sha256": "c615cc1abe44df14a74d938f206c166d1df0f92a9106bbea050afb4daa64367a",
+      "onnxruntime": "1.21.0"
+    },
+    {
+      "wall_s": 4.11951788100032,
+      "deterministic_s": 0.01728976399954263,
+      "load_token_s": 0.9646430520006106,
+      "inference_s": 2.712639827000203,
+      "model_pairs": 256,
+      "model_rows": 128,
+      "padded_tokens": 8064,
+      "effective_tokens": 8022,
+      "peak_rss_kib": 591368,
+      "model_bytes": 328649957,
+      "receipt_sha256": "c615cc1abe44df14a74d938f206c166d1df0f92a9106bbea050afb4daa64367a",
+      "onnxruntime": "1.21.0"
+    }
+  ]
+}
