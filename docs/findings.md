@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 169 |
-| `techniques` | 168 |
-| `results` | 137 |
-| `limitations` | 120 |
-| `artifacts` | 87 |
+| `papers` | 170 |
+| `techniques` | 169 |
+| `results` | 139 |
+| `limitations` | 121 |
+| `artifacts` | 88 |
 | `architectures` | 66 |
-| `relationships` | 50 |
-| `experiments` | 189 |
+| `relationships` | 52 |
+| `experiments` | 190 |
 | `discoveries` | 27 |
-| `runs` | 183 |
-| `preregistrations` | 189 |
+| `runs` | 184 |
+| `preregistrations` | 190 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 189 (7 planned, 60 development completed, 39 held-out completed). Runs: 183 (179 completed, 4 aborted).
+Experiments: 190 (7 planned, 60 development completed, 39 held-out completed). Runs: 184 (180 completed, 4 aborted).
 
 ## Negative and cautionary results
 
@@ -249,3 +249,4 @@ A negative result is retained; it is not a missing experiment.
 | X187 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Full passive, no probe, periodic probe, value-only, exact check-all | Value-gated world-model observation with periodic sentinels | 5/6 gates: sentinel 96.65% vs full passive 97.71%, 66.72% fewer noisy probes and 4.51% fewer checks; fails .5pp noninferiority. No invalid with exact authority, check-all 100%. | not recorded | [run](../runs/X187-dev-001/README.md) · [protocol](adaptive-world-observation-protocol.md) |
 | X188 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Fixed narrow, fixed expanded, expansion at tick32, exact check-all | Online symbolic hypothesis-family expansion triggered by exact predictive surprise | 5/6 gates: adaptive 96.73% overall and 64.42% hypothesis evaluations relative to expanded, +0.36pp over narrow in targeted regimes (fails +2pp). Fixed expanded 97.36%; scheduled 97.48%; check-all 100%. No invalid given… | not recorded | [run](../runs/X188-dev-001/README.md) · [protocol](adaptive-world-family-protocol.md) |
 | X189 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Tree top2 numeric, tree top2 orientation, joint union coverage, joint logistic; historical X178 roles | Joint ordered source-cell pair compatibility for restricted text-to-table formulas | 4/5 gates: forced 39/104 vs best simple union19/104, 37.50% vs18.27%; actual24/72, selective2/2 precision but 1.92% coverage, fails coverage. Reused test; no autonomous authority. | not recorded | [run](../runs/X189-heldout-001/README.md) · [protocol](joint-table-binding-protocol.md) |
+| X190 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Same fixed X189 tree numeric/orientation, union coverage, joint logistic | Frozen HiTab joint pair ranker transfers to restricted FinQA program operands | 3/5 gates: frozen boost17/63 vs union15/63, +3.17pp fails +5pp gain. Selective1/1 but 1.59% coverage fails; intent gate only3/63. Exact X189 hashes and repeat. No release authority. | not recorded | [run](../runs/X190-heldout-001/README.md) · [protocol](cross-domain-table-pair-transfer-protocol.md) |
