@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X223](../runs/X223-dev-001/README.md): 128 synchronized races/256 actual child processes; atomic64/64 vs prevalidated48/64, 16 extra effects from distinct nonces on same parent. Six hostile mutations rejected, 4/4 gates,1.310s. Synthetic signed digest chains. Next integrate authenticated receipt path with actual multi-day vendor-policy reducer.
+
 - [X222](../runs/X222-dev-001/README.md): 128 actual process exits, atomic signed log+root+receipt64/64 vs split32/64; split loses acknowledgements and admits16 alternative old-parent observations after log-only commit. All six mutations rejected, 4/4 gates. Whole harness0.700s. Synthetic chain only; next concurrent competing signed observations, then real typed business policy integration.
 
 - [X221](../runs/X221-dev-001/README.md): 112 further disjoint positions ×10 signed synthetic receipt variants; exact full224/224 valid, zero896 invalid, 4/4 gates. MAC-only accepts560 invalid; strict parser784. 1,120 receipts/4,480 outcomes, six controls/exact repeat, whole workers0.060/0.046s. Supplied state and synthetic keys, no actual authority. Next atomic persistent nonce/derived state and receipt recovery.

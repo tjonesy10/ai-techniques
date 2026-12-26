@@ -1,0 +1,64 @@
+{
+  "gates": {
+    "atomic": true,
+    "prevalidated_failure": true,
+    "integrity": true,
+    "processes": true
+  },
+  "gate_pass": true,
+  "races": 128,
+  "child_processes": 256,
+  "atomic_exact": 64,
+  "prevalidated_exact": 48,
+  "controls_rejected": 6,
+  "strata": {
+    "atomic/collision": {
+      "rows": 16,
+      "exact": 16,
+      "extra_effects": 0,
+      "acks": 16
+    },
+    "atomic/compete": {
+      "rows": 16,
+      "exact": 16,
+      "extra_effects": 0,
+      "acks": 16
+    },
+    "atomic/retry": {
+      "rows": 16,
+      "exact": 16,
+      "extra_effects": 0,
+      "acks": 32
+    },
+    "atomic/wrong_role": {
+      "rows": 16,
+      "exact": 16,
+      "extra_effects": 0,
+      "acks": 16
+    },
+    "prevalidated/collision": {
+      "rows": 16,
+      "exact": 16,
+      "extra_effects": 0,
+      "acks": 16
+    },
+    "prevalidated/compete": {
+      "rows": 16,
+      "exact": 0,
+      "extra_effects": 16,
+      "acks": 32
+    },
+    "prevalidated/retry": {
+      "rows": 16,
+      "exact": 16,
+      "extra_effects": 0,
+      "acks": 32
+    },
+    "prevalidated/wrong_role": {
+      "rows": 16,
+      "exact": 16,
+      "extra_effects": 0,
+      "acks": 16
+    }
+  }
+}
