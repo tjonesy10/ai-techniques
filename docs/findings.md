@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 69 |
 | `architectures` | 65 |
 | `relationships` | 32 |
-| `experiments` | 110 |
+| `experiments` | 111 |
 | `discoveries` | 24 |
 | `runs` | 104 |
-| `preregistrations` | 110 |
+| `preregistrations` | 111 |
 | `replications` | 5 |
 | `frontier_points` | 181 |
 
-Experiments: 110 (7 planned, 60 development completed, 38 held-out completed). Runs: 104 (103 completed, 1 aborted).
+Experiments: 111 (8 planned, 60 development completed, 38 held-out completed). Runs: 104 (103 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -170,3 +170,4 @@ A negative result is retained; it is not a missing experiment.
 | X108 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Frozen student and teacher, direct gold, direct on student prefixes, teacher gold prefix, teacher on-policy prefix. | Small policy on-policy corrective distillation and stop behavior | Gate failed: teacher-on 0/72 vs teacher-off 0 and direct-on 2; stop 0/72. Teacher baseline 0/72 and stop 0/72; strict composition weak. Require teacher competence gate. | Full candidate 464.753s internal, 469.410s shell peak 2596620 KiB; 240 teacher contexts per soft arm; audit 0.101s; no watts or USD. | [run](../runs/X108-dev-001/README.md) · [protocol](tiny-token-distillation-experiment.md) |
 | X109 | B | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Dense activations, PCA64, random projection64, frozen TopK, L1/top16, char TF-IDF; same support. | Sparse probes on real compact language-model activations under induced rare intents | Gate fails: TopK macro F1 .1045 vs dense .1504 and char .8437 despite EV .99874; rare recall .375 vs char .75. | All extraction 18.295s plus setup .694s, SAE fit 1.976s, entire candidate 28.473s shell; char probe fit .0565s at 136 labels; peak 1214724 KiB; power unmeasured. | [run](../runs/X109-heldout-001/README.md) · [protocol](text-activation-sparse-probe-experiment.md) |
 | X110 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Character TF-IDF, SmolLM2 layer8/15/final raw/centered/standardized, MiniLM, ModernBERT full768/prefix256/prefix128. | Few-label rare intent classification with dedicated encoders and activation normalization | MiniLM passed: 136 labels F1 .9155 vs .8254, rare .95 vs .7833 at 1.205s. Layer15 standardization improves F1 .1962→.6413. Modern128 rare .8333 vs .90 fails. | MiniLM 1.205s attributed versus char .0717s; full candidate 40.445s shell, peak 1380824 KiB, audit 2.079s repeat 3.002s. Watts unknown. | [run](../runs/X110-heldout-001/README.md) · [protocol](embedding-intent-probe-experiment.md) |
+| X111 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Passive, robust uniform, robust fixed rich, robust balance, robust cost-aware, fragile cost-aware, narrow robust cost-aware. | Cost-aware active specification learning with noisy diagnostic responses | planned | — | planned; no run |
