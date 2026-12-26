@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X276 small-model temporal memory](../runs/X276-dev-001/README.md): 48 actual forwards over eight synthetic bitemporal tasks. Dory history/projection/tool2/1/1, Inkling3/0/5. Inkling tool-renderer beats history gates but still three wrong; typed exact tool8/8. Both state projections fail gains. Next language-to-typed-query and verified tools separately. No power.
+
 - [X275 Dory selective depth](../runs/X275-heldout-001/README.md): 60 actual forwards, 12 calibration/24 disjoint trial. Fixed shallow/deep18/24, gap cascade19/24 with four reruns and no regression; CPU/correct4.72/12.38/6.57. Matched-control mean18.09; 3/6 gates, no adoption. Next text memory and verified tool use. No power.
 
 - [X274 explicit Inkling final channel](../runs/X274-heldout-001/README.md): 24 real forwards on eight fresh test IDs; direct restricted5/8 vs forced final5/8 (all valid, one gain/one loss, higher CPU/correct). Native 0/8 final, all64-token caps in thinking. Three adoption gates fail; restore pinned model runtime after workspace reset. Next selective recurrent depth on Dory. No power.

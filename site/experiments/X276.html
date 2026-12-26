@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X276: Actual small-model temporal memory with state projection and verified tool output</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X276: Actual small-model temporal memory with state projection and verified tool output</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Exact bitemporal state projection or exact-tool result yields more verified answers per CPU second than flat event history.</p>
+<p><strong>Baseline.</strong> Flat history; exact typed tool release without model</p>
+<p><strong>Acceptance.</strong> Complete 24 forwards/backend; &gt;=2 net additional correct vs history, &lt;=1 regression, nonincreasing adjusted CPU/correct.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q18: Which combinations of working, episodic, semantic, procedural and neural memory tiers preserve trustworthy recall, revision, continual transfer and sustained work at lower complete-system cost than flat retrieval or long context?</li><li>Q19: How can AI systems deliver greater verified capability and continual improvement without changing the base model weights, across context, benign activation steering, inference search/decoding and agentic tool/skill evolution?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X276-dev-001</code></p><p>Dory history/projection/tool 2/1/1; Inkling3 3/0/5. Tool rendering only Inkling passes vs history but still 3 wrong; exact direct typed release 8/8. Projection fails both.</p><p class='muted'>Report: runs/X276-dev-001/README.md</p><p class='muted'>Protocol: docs/small-model-temporal-memory.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

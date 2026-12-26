@@ -1,0 +1,453 @@
+{
+  "models": {
+    "dory1": {
+      "totals": {
+        "history": {
+          "attempted": 8,
+          "raw_correct": 2,
+          "raw_invalid": 0,
+          "restricted_correct": 2,
+          "wrong_rejected_by_exact_verifier": 6,
+          "prompt_tokens": 1540,
+          "cpu_s": 120.3142,
+          "adjusted_cpu_s": 120.3142,
+          "wall_s": 20.96225
+        },
+        "projection": {
+          "attempted": 8,
+          "raw_correct": 1,
+          "raw_invalid": 0,
+          "restricted_correct": 1,
+          "wrong_rejected_by_exact_verifier": 7,
+          "prompt_tokens": 521,
+          "cpu_s": 45.602259999999994,
+          "adjusted_cpu_s": 45.602281682,
+          "wall_s": 7.849843999999999
+        },
+        "tool": {
+          "attempted": 8,
+          "raw_correct": 1,
+          "raw_invalid": 0,
+          "restricted_correct": 1,
+          "wrong_rejected_by_exact_verifier": 7,
+          "prompt_tokens": 528,
+          "cpu_s": 46.81409000000001,
+          "adjusted_cpu_s": 46.814119715,
+          "wall_s": 8.011205
+        }
+      },
+      "comparisons": {
+        "projection": {
+          "gains": 0,
+          "regressions": 1,
+          "cpu_per_correct": 45.602281682,
+          "gate": {
+            "complete": true,
+            "gain": false,
+            "regressions": true,
+            "cpu_per_correct": true
+          }
+        },
+        "tool": {
+          "gains": 0,
+          "regressions": 1,
+          "cpu_per_correct": 46.814119715,
+          "gate": {
+            "complete": true,
+            "gain": false,
+            "regressions": true,
+            "cpu_per_correct": true
+          }
+        }
+      },
+      "missing": [],
+      "receipt": {
+        "exit": 0,
+        "wall_s": 38.80939515599994,
+        "cpu_s": 215.08023699999998,
+        "peak_rss_kib": 3264712
+      },
+      "rows": {
+        "tm00-history": {
+          "gold": "B",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm00-projection": {
+          "gold": "B",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm00-tool": {
+          "gold": "B",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm01-projection": {
+          "gold": "A",
+          "raw": "B",
+          "restricted": "B"
+        },
+        "tm01-tool": {
+          "gold": "A",
+          "raw": "B",
+          "restricted": "B"
+        },
+        "tm01-history": {
+          "gold": "A",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm02-tool": {
+          "gold": "A",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm02-history": {
+          "gold": "A",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm02-projection": {
+          "gold": "A",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm03-history": {
+          "gold": "A",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm03-projection": {
+          "gold": "A",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm03-tool": {
+          "gold": "A",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm04-projection": {
+          "gold": "C",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm04-tool": {
+          "gold": "C",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm04-history": {
+          "gold": "C",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm05-tool": {
+          "gold": "D",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm05-history": {
+          "gold": "D",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm05-projection": {
+          "gold": "D",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm06-history": {
+          "gold": "D",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm06-projection": {
+          "gold": "D",
+          "raw": "B",
+          "restricted": "B"
+        },
+        "tm06-tool": {
+          "gold": "D",
+          "raw": "B",
+          "restricted": "B"
+        },
+        "tm07-projection": {
+          "gold": "D",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm07-tool": {
+          "gold": "D",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm07-history": {
+          "gold": "D",
+          "raw": "C",
+          "restricted": "C"
+        }
+      }
+    },
+    "inkling3": {
+      "totals": {
+        "history": {
+          "attempted": 8,
+          "raw_correct": 3,
+          "raw_invalid": 0,
+          "restricted_correct": 3,
+          "wrong_rejected_by_exact_verifier": 5,
+          "prompt_tokens": 1488,
+          "cpu_s": 413.6102,
+          "adjusted_cpu_s": 413.6102,
+          "wall_s": 70.57631
+        },
+        "projection": {
+          "attempted": 8,
+          "raw_correct": 0,
+          "raw_invalid": 5,
+          "restricted_correct": 0,
+          "wrong_rejected_by_exact_verifier": 8,
+          "prompt_tokens": 496,
+          "cpu_s": 177.091,
+          "adjusted_cpu_s": 177.09102168200002,
+          "wall_s": 30.212339999999998
+        },
+        "tool": {
+          "attempted": 8,
+          "raw_correct": 5,
+          "raw_invalid": 0,
+          "restricted_correct": 5,
+          "wrong_rejected_by_exact_verifier": 3,
+          "prompt_tokens": 502,
+          "cpu_s": 179.84810000000002,
+          "adjusted_cpu_s": 179.848129715,
+          "wall_s": 30.703500000000002
+        }
+      },
+      "comparisons": {
+        "projection": {
+          "gains": 0,
+          "regressions": 3,
+          "cpu_per_correct": null,
+          "gate": {
+            "complete": true,
+            "gain": false,
+            "regressions": false,
+            "cpu_per_correct": false
+          }
+        },
+        "tool": {
+          "gains": 3,
+          "regressions": 1,
+          "cpu_per_correct": 35.969625943,
+          "gate": {
+            "complete": true,
+            "gain": true,
+            "regressions": true,
+            "cpu_per_correct": true
+          }
+        }
+      },
+      "missing": [],
+      "receipt": {
+        "exit": 0,
+        "wall_s": 134.30601011500016,
+        "cpu_s": 773.14959,
+        "peak_rss_kib": 7829904
+      },
+      "rows": {
+        "tm00-history": {
+          "gold": "B",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm00-projection": {
+          "gold": "B",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm00-tool": {
+          "gold": "B",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm01-projection": {
+          "gold": "A",
+          "raw": null,
+          "restricted": "C"
+        },
+        "tm01-tool": {
+          "gold": "A",
+          "raw": "A",
+          "restricted": "A"
+        },
+        "tm01-history": {
+          "gold": "A",
+          "raw": "A",
+          "restricted": "A"
+        },
+        "tm02-tool": {
+          "gold": "A",
+          "raw": "A",
+          "restricted": "A"
+        },
+        "tm02-history": {
+          "gold": "A",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm02-projection": {
+          "gold": "A",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm03-history": {
+          "gold": "A",
+          "raw": "A",
+          "restricted": "A"
+        },
+        "tm03-projection": {
+          "gold": "A",
+          "raw": null,
+          "restricted": "C"
+        },
+        "tm03-tool": {
+          "gold": "A",
+          "raw": "A",
+          "restricted": "A"
+        },
+        "tm04-projection": {
+          "gold": "C",
+          "raw": null,
+          "restricted": "A"
+        },
+        "tm04-tool": {
+          "gold": "C",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm04-history": {
+          "gold": "C",
+          "raw": "A",
+          "restricted": "A"
+        },
+        "tm05-tool": {
+          "gold": "D",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm05-history": {
+          "gold": "D",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm05-projection": {
+          "gold": "D",
+          "raw": null,
+          "restricted": "A"
+        },
+        "tm06-history": {
+          "gold": "D",
+          "raw": "D",
+          "restricted": "D"
+        },
+        "tm06-projection": {
+          "gold": "D",
+          "raw": null,
+          "restricted": "A"
+        },
+        "tm06-tool": {
+          "gold": "D",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm07-projection": {
+          "gold": "D",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm07-tool": {
+          "gold": "D",
+          "raw": "C",
+          "restricted": "C"
+        },
+        "tm07-history": {
+          "gold": "D",
+          "raw": "C",
+          "restricted": "C"
+        }
+      }
+    }
+  },
+  "exact_tool_direct_correct": 8,
+  "exact_tool_cpu_s": 2.9714999999985725e-05,
+  "states": {
+    "tm00": {
+      "state": {
+        "A": 1
+      },
+      "answer": 1,
+      "gold": "B"
+    },
+    "tm01": {
+      "state": {
+        "A": 15,
+        "B": null
+      },
+      "answer": null,
+      "gold": "A"
+    },
+    "tm02": {
+      "state": {
+        "A": 5,
+        "B": 12
+      },
+      "answer": 17,
+      "gold": "A"
+    },
+    "tm03": {
+      "state": {
+        "A": 14
+      },
+      "answer": 14,
+      "gold": "A"
+    },
+    "tm04": {
+      "state": {
+        "A": 7,
+        "B": 3
+      },
+      "answer": 10,
+      "gold": "C"
+    },
+    "tm05": {
+      "state": {
+        "A": null
+      },
+      "answer": null,
+      "gold": "D"
+    },
+    "tm06": {
+      "state": {
+        "A": 15
+      },
+      "answer": 15,
+      "gold": "D"
+    },
+    "tm07": {
+      "state": {
+        "A": 2,
+        "B": 8
+      },
+      "answer": 10,
+      "gold": "D"
+    }
+  },
+  "audit": {
+    "source_cases": 8,
+    "prompt_hash_checks": 48,
+    "controls": 5
+  }
+}
