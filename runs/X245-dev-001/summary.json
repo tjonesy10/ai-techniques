@@ -1,0 +1,67 @@
+{
+  "audit": {
+    "cases": 1002,
+    "controls_rejected": 6,
+    "db_integrity_checks": 1002,
+    "receipt_sha256": "33dfbf043fbfe8946dfa2423de30452b43f9303c8bc71da4461d879ed8298909",
+    "totals": {
+      "cached": {
+        "actual_process_exits": 24,
+        "correct_publications": 140,
+        "duplicate_effects": 0,
+        "false_current_validity": 0,
+        "false_holds": 0,
+        "historical_retries": 39,
+        "holds": 0,
+        "stale_cas_rejections": 31,
+        "stale_publications": 194
+      },
+      "epoch": {
+        "actual_process_exits": 24,
+        "correct_publications": 78,
+        "duplicate_effects": 0,
+        "false_current_validity": 0,
+        "false_holds": 62,
+        "historical_retries": 39,
+        "holds": 256,
+        "stale_cas_rejections": 31,
+        "stale_publications": 0
+      },
+      "scope": {
+        "actual_process_exits": 24,
+        "correct_publications": 140,
+        "duplicate_effects": 0,
+        "false_current_validity": 0,
+        "false_holds": 0,
+        "historical_retries": 39,
+        "holds": 194,
+        "stale_cas_rejections": 31,
+        "stale_publications": 0
+      }
+    }
+  },
+  "cases": 1002,
+  "child_cpu_s": 0.13957999999999998,
+  "cpu_s": 2.163372517,
+  "db_bytes": 49250304,
+  "gate_pass": true,
+  "gates": {
+    "actual_exits": true,
+    "audit_controls": true,
+    "baseline_contrast": true,
+    "case_count": true,
+    "durable_cas": true,
+    "scope_safety": true
+  },
+  "mode_wall_s": {
+    "cached": 0.7395349720013655,
+    "epoch": 0.726839914999573,
+    "scope": 0.7171476180012633
+  },
+  "normal_cases": 930,
+  "peak_rss_kib": 44336,
+  "process_exits": 72,
+  "receipt_sha256": "33dfbf043fbfe8946dfa2423de30452b43f9303c8bc71da4461d879ed8298909",
+  "repeat_receipt_equal": true,
+  "wall_s": 2.3041578160000427
+}

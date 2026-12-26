@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 97 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 244 |
+| `experiments` | 245 |
 | `discoveries` | 27 |
-| `runs` | 238 |
-| `preregistrations` | 244 |
+| `runs` | 239 |
+| `preregistrations` | 245 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 244 (7 planned, 60 development completed, 39 held-out completed). Runs: 238 (233 completed, 5 aborted).
+Experiments: 245 (7 planned, 60 development completed, 39 held-out completed). Runs: 239 (234 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -304,3 +304,4 @@ A negative result is retained; it is not a missing experiment.
 | X242 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Nearest; fixed logistic pair and exact-set thresholds 0.5/0.9 | Article-disjoint calibrated pair and complete-set selective quantity linking | 2/6 gates. Pair 0.95 206 correct/15 wrong,93.21% precision,37.39% recall. Full-set selected abstain all; fixed 0.9 correct 60/75. | not recorded | [run](../runs/X242-heldout-001/README.md) · [protocol](measeval-calibrated-set-protocol.md) |
 | X243 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Numeric membership of supplied values; exact individual scope-link check; full request-inventory census | Explicit complete-scope certificate on pinned SEC companyfacts | 7/7 gates: 31 valid and 353 invalid exact; numeric membership321 wrong, scoped link65 wrong; 64 same-value wrong-scope controls. One genuine missing, no genuine conflict. | not recorded | [run](../runs/X243-heldout-001/README.md) · [protocol](sec-closed-scope-certificate-protocol.md) |
 | X244 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q09 I… | Unchanged X243 full indexed verifier; authenticated projection with trusted registry root | Authenticated complete-scope projection versus full source indexing | 5/5 gates. 105277 vs 18336877 runtime source bytes (0.574%); 17292 vs 172648 KiB median RSS; 16.7% lower warm score time; builder/audit 2.162s, estimated ~3 comparable workers to amortize. | not recorded | [run](../runs/X244-dev-001/README.md) · [protocol](sec-attested-scope-projection-protocol.md) |
+| X245 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Cached verified approval; strict global generation plus exact leaf; atomic current leaf digest and active completeness | Durable scoped authority under registry revision and actual process loss | 6/6 gates: atomic scope 140 correct/0 stale/0 false holds; cached194 stale; strict global epoch62 false holds; 39 historical retries and31 stale CAS rejections each mode. | not recorded | [run](../runs/X245-dev-001/README.md) · [protocol](sec-scope-authority-transition-protocol.md) |
