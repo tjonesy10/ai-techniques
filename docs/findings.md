@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 60 |
 | `experiments` | 315 |
 | `discoveries` | 34 |
-| `runs` | 307 |
+| `runs` | 308 |
 | `preregistrations` | 315 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 315 (9 planned, 60 development completed, 47 held-out completed). Runs: 307 (299 completed, 8 aborted).
+Experiments: 315 (8 planned, 60 development completed, 47 held-out completed). Runs: 308 (300 completed, 8 aborted).
 
 ## Negative and cautionary results
 
@@ -373,5 +373,5 @@ A negative result is retained; it is not a missing experiment.
 | X311 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Lexical tool ordering and round-robin source-only field-aware argument beams. | Fresh BFCL multiple joint tool and argument generation | completed | not recorded | [run](../runs/X311-heldout-001/README.md) · [protocol](bfcl-joint-tool-value-protocol.md) |
 | X312 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X311 lexical tool rank and eight-call round-robin field-aware source-only beam. | Independent Glaive first-turn joint tool and argument transfer | completed | not recorded | [run](../runs/X312-heldout-001/README.md) · [protocol](glaive-source-only-transfer-protocol.md) |
 | X313 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Archived X312 strict JSON reference decoder and unchanged readouts. | Legacy Glaive reference parser correction on frozen model readouts | completed | not recorded | [run](../runs/X313-retrospective-001/README.md) · [protocol](glaive-reference-repair-replay-protocol.md) |
-| X314 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Unchanged X311 direct tool+arguments-or-empty prompt, typed proposal validity only. | Fresh source-evidence and abstention prompt test with real Dory | planned | — | planned; no run |
+| X314 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Unchanged X311 direct tool+arguments-or-empty prompt, typed proposal validity only. | Fresh source-evidence and abstention prompt test with real Dory | completed | not recorded | [run](../runs/X314-heldout-001/README.md) · [protocol](glaive-abstention-source-evidence-protocol.md) |
 | X315 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Archived X310 Dory actual source-only outputs with unchanged source-only baseline field beam. | Matched Inkling source-only JSON value generation and heterogeneous pools | planned | — | planned; no run |

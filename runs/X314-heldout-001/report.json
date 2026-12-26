@@ -1,0 +1,100 @@
+{
+  "gates": {
+    "direct_literal": {
+      "at_most_two_correct_lost": true,
+      "no_more_wrong": true,
+      "nonincrease_cpu_limit": true,
+      "sufficient_call": true,
+      "sufficient_no_call": true,
+      "three_fewer_no_call": true
+    },
+    "evidence": {
+      "at_most_two_correct_lost": true,
+      "no_more_wrong": true,
+      "nonincrease_cpu_limit": true,
+      "sufficient_call": true,
+      "sufficient_no_call": true,
+      "three_fewer_no_call": false
+    },
+    "evidence_literal": {
+      "at_most_two_correct_lost": true,
+      "no_more_wrong": true,
+      "nonincrease_cpu_limit": true,
+      "sufficient_call": true,
+      "sufficient_no_call": true,
+      "three_fewer_no_call": true
+    }
+  },
+  "policies": {
+    "direct": {
+      "counts": {
+        "call": 8,
+        "correct": 7,
+        "explicit_hold": 0,
+        "held_call": 1,
+        "invalid": 2,
+        "no_call": 14,
+        "no_call_held": 1,
+        "no_call_proposed": 13,
+        "unscorable": 2,
+        "wrong_call": 0
+      },
+      "cpu_per_correct": 104.41109999999999,
+      "cpu_s": 730.8776999999999
+    },
+    "direct_literal": {
+      "counts": {
+        "call": 8,
+        "correct": 6,
+        "explicit_hold": 0,
+        "held_call": 2,
+        "invalid": 2,
+        "no_call": 14,
+        "no_call_held": 12,
+        "no_call_proposed": 2,
+        "unscorable": 2,
+        "wrong_call": 0
+      },
+      "cpu_per_correct": 121.81311786099998,
+      "cpu_s": 730.8787071659999
+    },
+    "evidence": {
+      "counts": {
+        "call": 8,
+        "correct": 8,
+        "explicit_hold": 0,
+        "held_call": 0,
+        "invalid": 3,
+        "no_call": 14,
+        "no_call_held": 3,
+        "no_call_proposed": 11,
+        "unscorable": 2,
+        "wrong_call": 0
+      },
+      "cpu_per_correct": 97.824925,
+      "cpu_s": 782.5994
+    },
+    "evidence_literal": {
+      "counts": {
+        "call": 8,
+        "correct": 7,
+        "explicit_hold": 0,
+        "held_call": 1,
+        "invalid": 3,
+        "no_call": 14,
+        "no_call_held": 11,
+        "no_call_proposed": 3,
+        "unscorable": 2,
+        "wrong_call": 0
+      },
+      "cpu_per_correct": 111.80003073085716,
+      "cpu_s": 782.6002151160001
+    }
+  },
+  "process": {
+    "cpu_s": 1517.317566,
+    "exit": 0,
+    "peak_rss_kib": 3301300,
+    "wall_s": 260.0991354710004
+  }
+}
