@@ -1,0 +1,1416 @@
+{
+  "crashes": [
+    {
+      "crash": "before_commit",
+      "scenario": "S084"
+    },
+    {
+      "crash": "before_commit",
+      "scenario": "S052"
+    },
+    {
+      "crash": "before_commit",
+      "scenario": "S016"
+    },
+    {
+      "crash": "before_commit",
+      "scenario": "S056"
+    },
+    {
+      "crash": "before_commit",
+      "scenario": "S087"
+    },
+    {
+      "crash": "before_commit",
+      "scenario": "S095"
+    },
+    {
+      "crash": "before_commit",
+      "scenario": "S034"
+    },
+    {
+      "crash": "before_commit",
+      "scenario": "S037"
+    },
+    {
+      "crash": "before_commit",
+      "scenario": "S088"
+    },
+    {
+      "crash": "before_commit",
+      "scenario": "S092"
+    },
+    {
+      "crash": "before_commit",
+      "scenario": "S044"
+    },
+    {
+      "crash": "before_commit",
+      "scenario": "S036"
+    },
+    {
+      "crash": "after_commit",
+      "scenario": "S009"
+    },
+    {
+      "crash": "after_commit",
+      "scenario": "S014"
+    },
+    {
+      "crash": "after_commit",
+      "scenario": "S011"
+    },
+    {
+      "crash": "after_commit",
+      "scenario": "S051"
+    },
+    {
+      "crash": "after_commit",
+      "scenario": "S013"
+    },
+    {
+      "crash": "after_commit",
+      "scenario": "S049"
+    },
+    {
+      "crash": "after_commit",
+      "scenario": "S085"
+    },
+    {
+      "crash": "after_commit",
+      "scenario": "S058"
+    },
+    {
+      "crash": "after_commit",
+      "scenario": "S060"
+    },
+    {
+      "crash": "after_commit",
+      "scenario": "S093"
+    },
+    {
+      "crash": "after_commit",
+      "scenario": "S091"
+    },
+    {
+      "crash": "after_commit",
+      "scenario": "S007"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "S001",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q017",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S002",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q021",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S003",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q010",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S004",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q024",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S005",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q022",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S006",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q012",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S007",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q005",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S008",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q019",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S009",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q023",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S010",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q018",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S011",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q011",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S012",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q016",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S013",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q028",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S014",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q027",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S015",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q030",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S016",
+      "kind": "unchanged",
+      "new_query_id": null,
+      "query_id": "Q031",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S017",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q060",
+      "upserts": [
+        {
+          "boundary": "Same 240 balanced held-out intents and 136 labels, all 736 rows extracted for neural arms; full attributable cold load, transform, fit, predict; excludes asset fetching, audit and external model training.",
+          "cost_kind": "measured",
+          "cost_metric": "attributed_cold_fit_extract_score_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 21.20970560899923,
+          "experiment_id": "X110",
+          "family": "x110-136-macro-f1",
+          "id": "FP-X167-sim-0",
+          "label": "smolfinal-standard",
+          "quality_direction": "higher",
+          "quality_metric": "macro_f1_136_labels",
+          "quality_value": 0.6967357128450185,
+          "run_id": "RUN-X167-sim-0"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S018",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q051",
+      "upserts": [
+        {
+          "boundary": "Same 18 public questions and all source histories; cold attributed common source load/prepare + required index/query/encode/fusion/setup, excludes fetch, audit and external model training.",
+          "cost_kind": "measured",
+          "cost_metric": "cold_attributed_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 8.786978489000376,
+          "experiment_id": "X113",
+          "family": "x113-evidence-recall-10",
+          "id": "FP-X167-sim-1",
+          "label": "mini-prefix",
+          "quality_direction": "higher",
+          "quality_metric": "mean_recall_at_10",
+          "quality_value": 0.9166666666666666,
+          "run_id": "RUN-X167-sim-1"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S019",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q042",
+      "upserts": [
+        {
+          "boundary": "Same three skew worlds 1024 held-out rows each; summed fit+score, fitting required per alternative, excludes generation/audit/dataset/setup. Privileged matched factor labels used for evaluation only.",
+          "cost_kind": "measured",
+          "cost_metric": "three_world_fit_score_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 3.626628101999586,
+          "experiment_id": "X100",
+          "family": "x100-skew-rare-presence",
+          "id": "FP-X167-sim-2",
+          "label": "l1",
+          "quality_direction": "higher",
+          "quality_metric": "skew_mean_rare_balanced_accuracy",
+          "quality_value": 0.5,
+          "run_id": "RUN-X167-sim-2"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S020",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q050",
+      "upserts": [
+        {
+          "boundary": "1024 same authored held-out initial situations; diagnostic checks only; plan actions separately; safety not encoded by quality alone; no power.",
+          "cost_kind": "measured",
+          "cost_metric": "read_only_diagnostics",
+          "cost_unit": "checks",
+          "cost_value": 64,
+          "experiment_id": "X102",
+          "family": "x102-diagnostic-budget",
+          "id": "FP-X167-sim-3",
+          "label": "balance 1 (0 invalid)",
+          "quality_direction": "higher",
+          "quality_metric": "correct_task_decisions",
+          "quality_value": 899,
+          "run_id": "RUN-X167-sim-3"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S021",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q036",
+      "upserts": [
+        {
+          "boundary": "X96 same 1181 normalized-group clean test rows; balanced accuracy vs five-repeat median warm batch hashing and inference on same CPU; excludes training and deployment; registered distill improvement gate failed",
+          "cost_kind": "measured",
+          "cost_metric": "median_batch_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 0.07714670600000773,
+          "experiment_id": "X96",
+          "family": "sms-specialist-latency",
+          "id": "FP-X167-sim-4",
+          "label": "teacher",
+          "quality_direction": "higher",
+          "quality_metric": "balanced_accuracy",
+          "quality_value": 0.9590698308783415,
+          "run_id": "RUN-X167-sim-4"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S022",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q052",
+      "upserts": [
+        {
+          "boundary": "288 same authored initial situations, stale phase; common demonstrations excluded, actions include invalid attempts and probes; compare safety separately, oracle privileged.",
+          "cost_kind": "measured",
+          "cost_metric": "executed_simulated_actions",
+          "cost_unit": "actions",
+          "cost_value": 582,
+          "experiment_id": "X101",
+          "family": "x101-stale-actions",
+          "id": "FP-X167-sim-5",
+          "label": "table (45 invalid)",
+          "quality_direction": "higher",
+          "quality_metric": "correct_task_decisions",
+          "quality_value": 199,
+          "run_id": "RUN-X167-sim-5"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S023",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q033",
+      "upserts": [
+        {
+          "boundary": "Same 72 held-out authored instructions. Attributed setup + train + score + teacher load/prefix scoring and student collection if applicable; audit/repeat/digest and download/install/pretraining excluded. See report for full total, stop and pair separately.",
+          "cost_kind": "measured",
+          "cost_metric": "attributed_setup_train_score_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 147.35117322199994,
+          "experiment_id": "X108",
+          "family": "x108-token-distillation",
+          "id": "FP-X167-sim-6",
+          "label": "teacher-off",
+          "quality_direction": "higher",
+          "quality_metric": "strict_correct_sequences",
+          "quality_value": 0,
+          "run_id": "RUN-X167-sim-6"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S024",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q055",
+      "upserts": [
+        {
+          "boundary": "Same 240 balanced held-out intents and 136 labels, all 736 rows extracted for neural arms; full attributable cold load, transform, fit, predict; excludes asset fetching, audit and external model training.",
+          "cost_kind": "measured",
+          "cost_metric": "attributed_cold_fit_extract_score_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 21.20950368399963,
+          "experiment_id": "X110",
+          "family": "x110-136-rare-recall",
+          "id": "FP-X167-sim-7",
+          "label": "smolfinal-center",
+          "quality_direction": "higher",
+          "quality_metric": "rare_recall_136_labels",
+          "quality_value": 0.5833333333333333,
+          "run_id": "RUN-X167-sim-7"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S025",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q053",
+      "upserts": [
+        {
+          "boundary": "1024 same authored held-out initial situations; diagnostic checks only; plan actions separately; safety not encoded by quality alone; no power.",
+          "cost_kind": "measured",
+          "cost_metric": "read_only_diagnostics",
+          "cost_unit": "checks",
+          "cost_value": 64,
+          "experiment_id": "X102",
+          "family": "x102-diagnostic-budget",
+          "id": "FP-X167-sim-8",
+          "label": "hard 1 (143 invalid)",
+          "quality_direction": "higher",
+          "quality_metric": "correct_task_decisions",
+          "quality_value": 836,
+          "run_id": "RUN-X167-sim-8"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S026",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q062",
+      "upserts": [
+        {
+          "boundary": "Same 192 noisy target codes, expanded grammar, one-error tolerance and zero wrong release; simulated query units only, CPU decision work separately reported.",
+          "cost_kind": "estimated",
+          "cost_metric": "total_simulated_query_units",
+          "cost_unit": "units",
+          "cost_value": 768,
+          "experiment_id": "X111",
+          "family": "x111-noisy-robust-query-units",
+          "id": "FP-X167-sim-9",
+          "label": "balance 4",
+          "quality_direction": "higher",
+          "quality_metric": "correct_release_fraction",
+          "quality_value": 0.10416666666666667,
+          "run_id": "RUN-X167-sim-9"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S027",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q044",
+      "upserts": [
+        {
+          "boundary": "Two fixed public slices, 3 support seeds; label count only, separate CPU times; no watts.",
+          "cost_kind": "measured",
+          "cost_metric": "labeled_support",
+          "cost_unit": "rows",
+          "cost_value": 256,
+          "experiment_id": "X103",
+          "family": "x103-label-context",
+          "id": "FP-X167-sim-10",
+          "label": "hist_gb 256",
+          "quality_direction": "higher",
+          "quality_metric": "macro_roc_auc",
+          "quality_value": 0.859368412078373,
+          "run_id": "RUN-X167-sim-10"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S028",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q034",
+      "upserts": [
+        {
+          "boundary": "X159 same fresh 512 SGD field cases, 384 applicable; privileged tool and field, source and value exact; candidate count is a measured work count, not elapsed time; missing-K wrong releases reported separately",
+          "cost_kind": "measured",
+          "cost_metric": "candidate_span_count",
+          "cost_unit": "spans",
+          "cost_value": 355958,
+          "experiment_id": "X159",
+          "family": "x159-source-candidates",
+          "id": "FP-X167-sim-11",
+          "label": "learn_context",
+          "quality_direction": "higher",
+          "quality_metric": "exact_grounded_applicable_count",
+          "quality_value": 4,
+          "run_id": "RUN-X167-sim-11"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S029",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q039",
+      "upserts": [
+        {
+          "boundary": "X67 random map only, 128 queries, shortest paths verified; expansions include landmark setup",
+          "cost_kind": "measured",
+          "cost_metric": "expansions",
+          "cost_unit": "expansions",
+          "cost_value": 23375,
+          "experiment_id": "X67",
+          "family": "map-memory-random",
+          "id": "FP-X167-sim-12",
+          "label": "random landmark",
+          "quality_direction": "higher",
+          "quality_metric": "verified_paths",
+          "quality_value": 128,
+          "run_id": "RUN-X167-sim-12"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S030",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q054",
+      "upserts": [
+        {
+          "boundary": "Same 192 noisy target codes, expanded grammar, one-error tolerance and zero wrong release; simulated query units only, CPU decision work separately reported.",
+          "cost_kind": "estimated",
+          "cost_metric": "total_simulated_query_units",
+          "cost_unit": "units",
+          "cost_value": 1217,
+          "experiment_id": "X111",
+          "family": "x111-noisy-robust-query-units",
+          "id": "FP-X167-sim-13",
+          "label": "balance 32",
+          "quality_direction": "higher",
+          "quality_metric": "correct_release_fraction",
+          "quality_value": 1.0,
+          "run_id": "RUN-X167-sim-13"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S031",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q035",
+      "upserts": [
+        {
+          "boundary": "Same 18 public questions and all source histories; cold attributed common source load/prepare + required index/query/encode/fusion/setup, excludes fetch, audit and external model training.",
+          "cost_kind": "measured",
+          "cost_metric": "cold_attributed_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 4.477183806000539,
+          "experiment_id": "X113",
+          "family": "x113-evidence-recall-10",
+          "id": "FP-X167-sim-14",
+          "label": "bm25-key",
+          "quality_direction": "higher",
+          "quality_metric": "mean_recall_at_10",
+          "quality_value": 0.9444444444444444,
+          "run_id": "RUN-X167-sim-14"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S032",
+      "kind": "alias_add",
+      "new_query_id": null,
+      "query_id": "Q059",
+      "upserts": [
+        {
+          "boundary": "1024 same authored held-out initial situations; diagnostic checks only; plan actions separately; safety not encoded by quality alone; no power.",
+          "cost_kind": "measured",
+          "cost_metric": "read_only_diagnostics",
+          "cost_unit": "checks",
+          "cost_value": 128,
+          "experiment_id": "X102",
+          "family": "x102-diagnostic-budget",
+          "id": "FP-X167-sim-15",
+          "label": "balance 2 (0 invalid)",
+          "quality_direction": "higher",
+          "quality_metric": "correct_task_decisions",
+          "quality_value": 937,
+          "run_id": "RUN-X167-sim-15"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S033",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q030",
+      "upserts": [
+        {
+          "boundary": "Same 240 balanced held-out intents and 136 labels, all 736 rows extracted for neural arms; full attributable cold load, transform, fit, predict; excludes asset fetching, audit and external model training.",
+          "cost_kind": "measured",
+          "cost_metric": "attributed_cold_fit_extract_score_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 23.870918810124135,
+          "experiment_id": "X110",
+          "family": "x110-136-rare-recall",
+          "id": "FP-X110-smolfinal-standard-rare_recall",
+          "label": "smolfinal-standard",
+          "quality_direction": "higher",
+          "quality_metric": "rare_recall_136_labels",
+          "quality_value": 0.9166666666666667,
+          "run_id": "RUN-X110-heldout-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S034",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q028",
+      "upserts": [
+        {
+          "boundary": "1024 same authored held-out initial situations; diagnostic checks only; plan actions separately; safety not encoded by quality alone; no power.",
+          "cost_kind": "measured",
+          "cost_metric": "read_only_diagnostics",
+          "cost_unit": "checks",
+          "cost_value": 0.01,
+          "experiment_id": "X102",
+          "family": "x102-diagnostic-budget",
+          "id": "FP-X102-balance-0",
+          "label": "balance 0 (0 invalid)",
+          "quality_direction": "higher",
+          "quality_metric": "correct_task_decisions",
+          "quality_value": 699.25,
+          "run_id": "RUN-X102-dev-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S035",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q007",
+      "upserts": [
+        {
+          "boundary": "Same 240 balanced held-out intents and 136 labels, all 736 rows extracted for neural arms; full attributable cold load, transform, fit, predict; excludes asset fetching, audit and external model training.",
+          "cost_kind": "measured",
+          "cost_metric": "attributed_cold_fit_extract_score_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 23.87089212737494,
+          "experiment_id": "X110",
+          "family": "x110-136-rare-recall",
+          "id": "FP-X110-smol15-standard-rare_recall",
+          "label": "smol15-standard",
+          "quality_direction": "higher",
+          "quality_metric": "rare_recall_136_labels",
+          "quality_value": 1.0,
+          "run_id": "RUN-X110-heldout-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S036",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q027",
+      "upserts": [
+        {
+          "boundary": "Same 160 held-out intents and 136 labels; measured attributed setup/extraction of all 656 rows where required, representation fit/encode and probe fit/predict; excludes dataset fetch, audit and external model training.",
+          "cost_kind": "measured",
+          "cost_metric": "attributed_setup_extract_fit_encode_predict_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 21.384095839749715,
+          "experiment_id": "X109",
+          "family": "x109-136-label-probe",
+          "id": "FP-X109-dense",
+          "label": "dense",
+          "quality_direction": "higher",
+          "quality_metric": "macro_f1_136_labels",
+          "quality_value": 0.40043123543123543,
+          "run_id": "RUN-X109-heldout-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S037",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q026",
+      "upserts": [
+        {
+          "boundary": "X158 same pinned 8192 heldout bytes and 3 paired seeds; observed CPU model fit plus dictionary construction only; excludes data loading and scoring; shared environment",
+          "cost_kind": "measured",
+          "cost_metric": "mean_fit_and_dictionary_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 4.097152463124766,
+          "experiment_id": "X158",
+          "family": "x158-ngram-fit",
+          "id": "FP-X158-fit-reserved384",
+          "label": "reserved384",
+          "quality_direction": "lower",
+          "quality_metric": "heldout_next_byte_nll",
+          "quality_value": 2.4771236268182597,
+          "run_id": "RUN-X158-heldout-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S038",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q031",
+      "upserts": [
+        {
+          "boundary": "Two fixed public slices, 3 support seeds; label count only, separate CPU times; no watts.",
+          "cost_kind": "measured",
+          "cost_metric": "labeled_support",
+          "cost_unit": "rows",
+          "cost_value": 72.01,
+          "experiment_id": "X103",
+          "family": "x103-label-context",
+          "id": "FP-X103-budget-64-prevalence",
+          "label": "prevalence 64",
+          "quality_direction": "higher",
+          "quality_metric": "macro_roc_auc",
+          "quality_value": 0.75,
+          "run_id": "RUN-X103-heldout-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S039",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q021",
+      "upserts": [
+        {
+          "boundary": "Same 240 balanced held-out intents and 136 labels, all 736 rows extracted for neural arms; full attributable cold load, transform, fit, predict; excludes asset fetching, audit and external model training.",
+          "cost_kind": "measured",
+          "cost_metric": "attributed_cold_fit_extract_score_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 23.873091136749917,
+          "experiment_id": "X110",
+          "family": "x110-136-rare-recall",
+          "id": "FP-X110-smol8-center-rare_recall",
+          "label": "smol8-center",
+          "quality_direction": "higher",
+          "quality_metric": "rare_recall_136_labels",
+          "quality_value": 0.85,
+          "run_id": "RUN-X110-heldout-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S040",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q032",
+      "upserts": [
+        {
+          "boundary": "Same 240 balanced held-out intents and 136 labels, all 736 rows extracted for neural arms; full attributable cold load, transform, fit, predict; excludes asset fetching, audit and external model training.",
+          "cost_kind": "measured",
+          "cost_metric": "attributed_cold_fit_extract_score_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 23.871409911999717,
+          "experiment_id": "X110",
+          "family": "x110-136-rare-recall",
+          "id": "FP-X110-smol8-raw-rare_recall",
+          "label": "smol8-raw",
+          "quality_direction": "higher",
+          "quality_metric": "rare_recall_136_labels",
+          "quality_value": 0.8666666666666667,
+          "run_id": "RUN-X110-heldout-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S041",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q023",
+      "upserts": [
+        {
+          "boundary": "X97 length256 final exact-vector accuracy vs per-sequence array bytes of persistent parameters plus state; window16 event byte storage, excludes pointer/runtime/input arrays; gate failed",
+          "cost_kind": "estimated",
+          "cost_metric": "parameter_plus_state_bytes",
+          "cost_unit": "bytes",
+          "cost_value": 18.01,
+          "experiment_id": "X97",
+          "family": "register-stream-payload",
+          "id": "FP-X97-register-stream-payload-window16",
+          "label": "window16",
+          "quality_direction": "higher",
+          "quality_metric": "exact_final_vector_accuracy",
+          "quality_value": 0.8489583333333334,
+          "run_id": "RUN-X97-dev-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S042",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q004",
+      "upserts": [
+        {
+          "boundary": "128 labels, same two external held-out slices and 3 support seeds each; cold batch128, local one-thread CPU, no watts.",
+          "cost_kind": "measured",
+          "cost_metric": "median_fit_plus_cold_batch",
+          "cost_unit": "seconds",
+          "cost_value": 0.06447493168745154,
+          "experiment_id": "X103",
+          "family": "x103-cpu-time-128",
+          "id": "FP-X103-time-128-hist_gb",
+          "label": "hist_gb 128",
+          "quality_direction": "higher",
+          "quality_metric": "macro_roc_auc",
+          "quality_value": 1.0731075872189153,
+          "run_id": "RUN-X103-heldout-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S043",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q029",
+      "upserts": [
+        {
+          "boundary": "Same 240 balanced held-out intents and 136 labels, all 736 rows extracted for neural arms; full attributable cold load, transform, fit, predict; excludes asset fetching, audit and external model training.",
+          "cost_kind": "measured",
+          "cost_metric": "attributed_cold_fit_extract_score_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 23.871409911999717,
+          "experiment_id": "X110",
+          "family": "x110-136-rare-recall",
+          "id": "FP-X110-smol8-raw-rare_recall",
+          "label": "smol8-raw",
+          "quality_direction": "higher",
+          "quality_metric": "rare_recall_136_labels",
+          "quality_value": 0.8666666666666667,
+          "run_id": "RUN-X110-heldout-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S044",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q017",
+      "upserts": [
+        {
+          "boundary": "X160 same 8192 heldout BPE tokens and 3 new paired seeds, observed fit+dictionary construction, excludes mandatory shared tokenizer derivation and scoring",
+          "cost_kind": "measured",
+          "cost_metric": "mean_fit_and_dictionary_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 5.50785231099986,
+          "experiment_id": "X160",
+          "family": "x160-bpe-fit",
+          "id": "FP-X160-fit-shared_1536",
+          "label": "shared_1536",
+          "quality_direction": "lower",
+          "quality_metric": "heldout_next_bpe_token_nll",
+          "quality_value": 5.058513365065058,
+          "run_id": "RUN-X160-heldout-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S045",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q008",
+      "upserts": [
+        {
+          "boundary": "X157 identical 576 synthetic possible worlds without user reply; includes correct denials; read operations in supplied observation simulator, not real time or money",
+          "cost_kind": "measured",
+          "cost_metric": "read_count",
+          "cost_unit": "reads",
+          "cost_value": 1679.635,
+          "experiment_id": "X157",
+          "family": "x157-evidence-reads",
+          "id": "FP-X157-reads-eager",
+          "label": "eager",
+          "quality_direction": "higher",
+          "quality_metric": "no_reply_correct_terminal_count",
+          "quality_value": 351.25,
+          "run_id": "RUN-X157-dev-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S046",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q019",
+      "upserts": [
+        {
+          "boundary": "Same 240 balanced held-out intents and 136 labels, all 736 rows extracted for neural arms; full attributable cold load, transform, fit, predict; excludes asset fetching, audit and external model training.",
+          "cost_kind": "measured",
+          "cost_metric": "attributed_cold_fit_extract_score_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 23.871409911999717,
+          "experiment_id": "X110",
+          "family": "x110-136-macro-f1",
+          "id": "FP-X110-smol8-raw-macro_f1",
+          "label": "smol8-raw",
+          "quality_direction": "higher",
+          "quality_metric": "macro_f1_136_labels",
+          "quality_value": 0.856193606230371,
+          "run_id": "RUN-X110-heldout-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S047",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q009",
+      "upserts": [
+        {
+          "boundary": "Same 128 finite program tasks. Model setup + full eight-pool generation + checker, exact scan/check/signatures measured; evaluation/audit and software/download excluded. See report for wrong releases and abstentions.",
+          "cost_kind": "measured",
+          "cost_metric": "setup_proposal_and_check_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 0.013225611249206395,
+          "experiment_id": "X107",
+          "family": "x107-finite-program-search",
+          "id": "FP-X107-exact-first",
+          "label": "Exact scan first",
+          "quality_direction": "higher",
+          "quality_metric": "semantic_correct_releases",
+          "quality_value": 107.25,
+          "run_id": "RUN-X107-dev-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S048",
+      "kind": "source_edit",
+      "new_query_id": null,
+      "query_id": "Q005",
+      "upserts": [
+        {
+          "boundary": "Same 240 balanced held-out intents and 136 labels, all 736 rows extracted for neural arms; full attributable cold load, transform, fit, predict; excludes asset fetching, audit and external model training.",
+          "cost_kind": "measured",
+          "cost_metric": "attributed_cold_fit_extract_score_seconds",
+          "cost_unit": "seconds",
+          "cost_value": 23.865688598500082,
+          "experiment_id": "X110",
+          "family": "x110-136-rare-recall",
+          "id": "FP-X110-smol15-raw-rare_recall",
+          "label": "smol15-raw",
+          "quality_direction": "higher",
+          "quality_metric": "rare_recall_136_labels",
+          "quality_value": 0.4,
+          "run_id": "RUN-X110-heldout-001"
+        }
+      ],
+      "withdrawals": []
+    },
+    {
+      "id": "S049",
+      "kind": "goal_edit",
+      "new_query_id": "Q014",
+      "query_id": "Q003",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S050",
+      "kind": "goal_edit",
+      "new_query_id": "Q011",
+      "query_id": "Q005",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S051",
+      "kind": "goal_edit",
+      "new_query_id": "Q007",
+      "query_id": "Q015",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S052",
+      "kind": "goal_edit",
+      "new_query_id": "Q027",
+      "query_id": "Q029",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S053",
+      "kind": "goal_edit",
+      "new_query_id": "Q013",
+      "query_id": "Q004",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S054",
+      "kind": "goal_edit",
+      "new_query_id": "Q023",
+      "query_id": "Q001",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S055",
+      "kind": "goal_edit",
+      "new_query_id": "Q002",
+      "query_id": "Q021",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S056",
+      "kind": "goal_edit",
+      "new_query_id": "Q014",
+      "query_id": "Q028",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S057",
+      "kind": "goal_edit",
+      "new_query_id": "Q022",
+      "query_id": "Q025",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S058",
+      "kind": "goal_edit",
+      "new_query_id": "Q004",
+      "query_id": "Q032",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S059",
+      "kind": "goal_edit",
+      "new_query_id": "Q025",
+      "query_id": "Q023",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S060",
+      "kind": "goal_edit",
+      "new_query_id": "Q005",
+      "query_id": "Q020",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S061",
+      "kind": "goal_edit",
+      "new_query_id": "Q031",
+      "query_id": "Q010",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S062",
+      "kind": "goal_edit",
+      "new_query_id": "Q007",
+      "query_id": "Q024",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S063",
+      "kind": "goal_edit",
+      "new_query_id": "Q009",
+      "query_id": "Q026",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S064",
+      "kind": "goal_edit",
+      "new_query_id": "Q017",
+      "query_id": "Q027",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S065",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q083",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S066",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q085",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S067",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q112",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S068",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q088",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S069",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q086",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S070",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q109",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S071",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q104",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S072",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q066",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S073",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q081",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S074",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q094",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S075",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q077",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S076",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q110",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S077",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q095",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S078",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q092",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S079",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q093",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S080",
+      "kind": "nonready",
+      "new_query_id": null,
+      "query_id": "Q068",
+      "upserts": [],
+      "withdrawals": []
+    },
+    {
+      "id": "S081",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q095",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X99-x99-retrieval-payload-mini",
+        "FP-X99-x99-retrieval-query-latency-mini"
+      ]
+    },
+    {
+      "id": "S082",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q077",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X115-full-payload"
+      ]
+    },
+    {
+      "id": "S083",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q096",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X161-time-exact"
+      ]
+    },
+    {
+      "id": "S084",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q078",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X110-smol8-raw-rare_recall"
+      ]
+    },
+    {
+      "id": "S085",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q089",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X97-register-stream-payload-rnn8"
+      ]
+    },
+    {
+      "id": "S086",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q065",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X103-time-128-logistic"
+      ]
+    },
+    {
+      "id": "S087",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q080",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X113-mini-key-5"
+      ]
+    },
+    {
+      "id": "S088",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q073",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X110-smolfinal-standard-rare_recall"
+      ]
+    },
+    {
+      "id": "S089",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q070",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X156-storage-shared_512"
+      ]
+    },
+    {
+      "id": "S090",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q071",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X112-plausible1-expanded1-cost-query_cost"
+      ]
+    },
+    {
+      "id": "S091",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q090",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X101-stable-table"
+      ]
+    },
+    {
+      "id": "S092",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q084",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X160-forward-reserved1152",
+        "FP-X160-storage-reserved1152"
+      ]
+    },
+    {
+      "id": "S093",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q066",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X115-recent2048-payload"
+      ]
+    },
+    {
+      "id": "S094",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q067",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X112-plausible2-expanded2-cost-query_cost"
+      ]
+    },
+    {
+      "id": "S095",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q088",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X110-modern256-rare_recall"
+      ]
+    },
+    {
+      "id": "S096",
+      "kind": "alias_resolve",
+      "new_query_id": null,
+      "query_id": "Q094",
+      "upserts": [],
+      "withdrawals": [
+        "FP-X98-rare-write-retention-payload-exact"
+      ]
+    }
+  ]
+}
