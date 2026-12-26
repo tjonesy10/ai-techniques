@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 59 |
-| `experiments` | 203 |
+| `experiments` | 204 |
 | `discoveries` | 27 |
 | `runs` | 197 |
-| `preregistrations` | 203 |
+| `preregistrations` | 204 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 203 (7 planned, 60 development completed, 39 held-out completed). Runs: 197 (193 completed, 4 aborted).
+Experiments: 204 (8 planned, 60 development completed, 39 held-out completed). Runs: 197 (193 completed, 4 aborted).
 
 ## Negative and cautionary results
 
@@ -263,3 +263,4 @@ A negative result is retained; it is not a missing experiment.
 | X201 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Title-enriched sentence BM25 on fresh full HotpotQA distractor dev; same exact source units | Frozen scientific evidence ranking and exact-title graph transfer | 4/4 gates: graph 4076 vs title3374/7404 at 1024B (+9.48pp), bytes +0.086%, bridge subset +10.63pp. Frozen numeric3719 vs rich3529 descriptive. | not recorded | [run](../runs/X201-heldout-001/README.md) · [protocol](bridge-evidence-transfer-protocol.md) |
 | X202 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X197/X198 same exact model/input; singleton and fixed shape replicated control | Isolate dynamic quantized inference padding and peer composition | 1/2 gates. Primary short vs long peers 4/48 flips below5; padding only5, replicated vs short7, replicated vs long3; row permutation 384/384 bit-exact, padded singleton vs replica identical. | not recorded | [run](../runs/X202-heldout-001/README.md) · [protocol](quantized-peer-sensitivity-protocol.md) |
 | X203 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Strongest frozen numeric, one-hop graph and two-hop graph on fresh MuSiQue answerable dev | Frozen text specialist + bounded two-hop symbolic evidence graph | 3/4 gates: hybrid2 697 vs graph2658/2417 (+1.61pp fails +3), +0.353% bytes, 3+hop162vs146; descriptive 8192 hybrid21487 vs numeric1361. | not recorded | [run](../runs/X203-heldout-001/README.md) · [protocol](compositional-bridge-hybrid-protocol.md) |
+| X204 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Pinned QUINT8 export and X202 same-geometry subset of 24 deterministic anchors | FP32 control for quantized batch peer and padding drift | planned | — | planned; no run |
