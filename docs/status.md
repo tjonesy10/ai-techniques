@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [Inkling 2 Mini CPU smoke](inkling2-cpu-smoke.md): pinned IQ1_S community quant successfully ran text-only with fixed three loop passes (48 layer applications); 7.49 GiB peak RSS, 1.39 decode tok/s. No GPU, power or accuracy evaluation.
+
 - [Dory2.0 CPU smoke](dory2-cpu-smoke.md): pinned community Q4 checkpoint ran on Xeon CPU at one/two/four loops; 52/76/124 executed layers, ~3.05–3.10 GiB peak RSS, one raw prompt. No GPU, power or accuracy evaluation.
 
 - [Hugging Face compute runner](hugging-face-compute.md): bounded dry-run-first GitHub Actions setup; paid smoke test blocked on protected environment, scoped token, credit and explicit approval. No remote job launched.
