@@ -2,7 +2,7 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
-- [Cale circuit carving and cartridges](programmable-circuit-cartridges.md): new maintainer source, primary code/card/repository pins. One trace 16/24 vs generic5/24, teacher23/24 reported; 83.3% OOD loop rate and 161M routed is not total model. Static audit limitations and matched-budget reproduction ladder; no weights or execution.
+- [Cale circuit carving and cartridges](programmable-circuit-cartridges.md): new maintainer source, primary code/card/repository pins. One trace 16/24 vs generic5/24, teacher23/24 reported; 83.3% OOD loop rate and 161M routed is not total model. Static audit: all 24 math answer keys independently derived; raw model outputs not found in inspected public inventories, prefix-grading weakness identified. Matched-budget reproduction ladder; no weights or model execution.
 
 - [X276 small-model temporal memory](../runs/X276-dev-001/README.md): 48 actual forwards over eight synthetic bitemporal tasks. Dory history/projection/tool2/1/1, Inkling3/0/5. Inkling tool-renderer beats history gates but still three wrong; typed exact tool8/8. Both state projections fail gains. Next language-to-typed-query and verified tools separately. No power.
 
