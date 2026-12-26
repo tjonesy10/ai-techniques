@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 60 |
 | `experiments` | 295 |
 | `discoveries` | 30 |
-| `runs` | 287 |
+| `runs` | 289 |
 | `preregistrations` | 295 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 295 (9 planned, 60 development completed, 47 held-out completed). Runs: 287 (281 completed, 6 aborted).
+Experiments: 295 (7 planned, 60 development completed, 47 held-out completed). Runs: 289 (281 completed, 8 aborted).
 
 ## Negative and cautionary results
 
@@ -353,5 +353,5 @@ A negative result is retained; it is not a missing experiment.
 | X291 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same source span and candidate slot schema, target-only and history lexical policies | Source-span routing into one typed world-state slot | dev_completed | not recorded | [run](../runs/X291-dev-001/README.md) · [protocol](sgd-slot-routing.md) |
 | X292 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Matched learned span enumerator; lexical and learned factorized slot selection; no-span hold; frozen calibrated thresholds. | Joint source-grounded text memory mutation proposal | completed | not recorded | [run](../runs/X292-heldout-001/README.md) · [protocol](sgd-mutation-proposal.md) |
 | X293 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Always hold, factorized top proposal, deterministic same-prior-value hold, equal candidate model prompt without prior state. | Actual small-model mutation reranking with prior authoritative state | dev_completed | not recorded | [run](../runs/X293-dev-001/README.md) · [protocol](sgd-model-mutation-rerank.md) |
-| X294 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same X292 factorized proposals with confidence, same-prior-value rejection, supportedness head, all hold and hash-ranked review. | Out-of-fold correctness admission and budgeted review of memory proposals | planned | — | planned; no run |
-| X295 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Blind apply, verified updates with stale retention, global invalidation, candidate-only invalidation and privileged oracle changed-slot mas… | Rolling source-grounded memory projection under partial review | planned | — | planned; no run |
+| X294 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same X292 factorized proposals with confidence, same-prior-value rejection, supportedness head, all hold and hash-ranked review. | Out-of-fold correctness admission and budgeted review of memory proposals | aborted | not recorded | [run](../runs/X294-heldout-001/README.md) · [protocol](sgd-mutation-admission.md) |
+| X295 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Blind apply, verified updates with stale retention, global invalidation, candidate-only invalidation and privileged oracle changed-slot mas… | Rolling source-grounded memory projection under partial review | aborted | not recorded | [run](../runs/X295-heldout-001/README.md) · [protocol](sgd-long-horizon-state.md) |
