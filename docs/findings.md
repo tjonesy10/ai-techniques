@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 63 |
-| `experiments` | 331 |
+| `experiments` | 332 |
 | `discoveries` | 35 |
 | `runs` | 325 |
-| `preregistrations` | 331 |
+| `preregistrations` | 332 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 331 (8 planned, 60 development completed, 47 held-out completed). Runs: 325 (316 completed, 9 aborted).
+Experiments: 332 (9 planned, 60 development completed, 47 held-out completed). Runs: 325 (316 completed, 9 aborted).
 
 ## Negative and cautionary results
 
@@ -391,3 +391,4 @@ A negative result is retained; it is not a missing experiment.
 | X329 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Same model with text only; cheap typed field and conflict rule. | Actual Dory and Inkling identity-routing context intervention on public retail tasks | completed | not recorded | [run](../runs/X329-dev-001/README.md) · [protocol](tau-retail-identity-context-protocol.md) |
 | X330 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Naive per-field union, global scope intersection, cached exact initial grant, full DNF live evaluation. | Alternative complete support proofs with live non-amplifying authority and incremental invalidation | completed | not recorded | [run](../runs/X330-dev-001/README.md) · [protocol](derived-scope-proof-alternatives-protocol.md) |
 | X331 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Same models with full nonpersonal order item projection; lexical candidate ranker. | Actual small-model product-read proposals from exact observation cards versus item projection | planned | — | planned; no run |
+| X332 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Shape-only digest check; current-file-only implementation hash. | Machine-checkable frozen research run provenance closure | planned | — | planned; no run |
