@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 85 |
 | `architectures` | 66 |
 | `relationships` | 43 |
-| `experiments` | 165 |
+| `experiments` | 166 |
 | `discoveries` | 26 |
 | `runs` | 159 |
-| `preregistrations` | 165 |
+| `preregistrations` | 166 |
 | `replications` | 5 |
 | `frontier_points` | 317 |
 
-Experiments: 165 (7 planned, 60 development completed, 39 held-out completed). Runs: 159 (156 completed, 3 aborted).
+Experiments: 166 (8 planned, 60 development completed, 39 held-out completed). Runs: 159 (156 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -225,3 +225,4 @@ A negative result is retained; it is not a missing experiment.
 | X163 | D | — | Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initiative and coo… | Greedy first-match aliases and default value fallback using same checked numeric compiler | Controlled natural-language query adapter with exact source and scope ambiguity | completed | not recorded | [run](../runs/X163-dev-001/README.md) · [protocol](research-text-query-adapter-protocol.md) |
 | X164 | D | — | Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initiative and coo… | Full recomputation and point-only digest cache ignoring new reference matches | Persistent controlled text query board with alias membership invalidation | completed | not recorded | [run](../runs/X164-dev-001/README.md) · [protocol](persistent-text-query-board-protocol.md) |
 | X165 | D | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Separate per-layer tables and equal-capacity unreserved shared table | Independent TinyShakespeare BPE transfer of collision-aware shared N-gram memory | completed | not recorded | [run](../runs/X165-heldout-001/README.md) · [protocol](ngram-independent-text-transfer-protocol.md) |
+| X166 | — | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Separate three tables and naive shared1536; stronger single and dual hashes as exploratory matched table controls | Confirm larger frequency reservation against dictionary-free single and factorized dual hash | planned | — | planned; no run |

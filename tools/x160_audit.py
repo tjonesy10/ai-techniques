@@ -38,6 +38,8 @@ def collision_check(split,starts,rows,keys):
         buckets[row].append((k,count))
     colliding=[(k,count) for values in buckets.values() if len(values)>1 for k,count in values]
     return dict(observed_distinct=len(counts),occupied=len(buckets),colliding_keys=len(colliding),colliding_occurrences=sum(v for k,v in colliding),occurrences=sum(counts.values()),reserved_observed=sum(k in mapping for k in counts),reserved_colliding=sum(k in mapping for k,v in colliding))
+def evaluation_starts(total,n):
+    return np.random.default_rng(20261229).choice(total,n,replace=False)*64
 def check(r,lens):
     arm=r['arm'];assert arm in ARMS and r['seed'] in SEEDS and r['source_hashes']==PIN
     assert r['bytes_lengths']==lens
@@ -63,7 +65,7 @@ def check(r,lens):
     assert r['peak_rss_kib']<3*1024**2
     for s,n in [('validation',64),('test',128)]:
         v=r['eval'][s];total=(lens[s]-1)//64
-        starts=np.random.default_rng(20261229).choice(total,n,replace=False)*64
+        starts=evaluation_starts(total,n)
         assert v['starts']==starts.tolist() and len(set(v['starts']))==n and all(0<=x and x+64<lens[s] for x in v['starts'])
         assert v['tokens']==n*64 and len(v['loss_sums'])==n
         assert all(math.isfinite(x) and x>=0 for x in v['loss_sums'])
