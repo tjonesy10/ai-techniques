@@ -30,6 +30,11 @@ def sets(rows, labels, prob, anchors):
 def set_stats(correct,confidence,t):
     accept=confidence>=t;n=int(accept.sum());k=int((accept&correct).sum())
     return {"accepted":n,"correct":k,"wrong":n-k,"abstained":len(correct)-n,"coverage":n/len(correct),"precision":k/n if n else None}
+class TrialPathAdapter:
+    def __init__(self,z): self.z=z
+    def namelist(self): return self.z.namelist()
+    def read(self,name): return self.z.read(name.replace('/data/trial/text/','/data/trial/txt/'))
+
 def main():
     src=Path(sys.argv[1]);out=Path(sys.argv[2]);assert hashlib.sha256(src.read_bytes()).hexdigest()==SHA
     t0=time.perf_counter()
@@ -46,7 +51,7 @@ def main():
         pair_t,pair_cal=choose(cg,cp,30); sc,cf=sets(cr,cg,cp,can);set_t,set_cal=choose(sc,cf,20)
         t1=time.perf_counter()
         # Trial contents are not opened until fit and calibration complete.
-        rows,feat,gold,near,ea,ex,an=build(z,"trial")
+        rows,feat,gold,near,ea,ex,an=build(TrialPathAdapter(z),"trial")
         assert not ea&fit and not ea&ca and not fit&ca
         prob=model.predict_proba(vec.transform(feat))[:,1]
     t2=time.perf_counter()

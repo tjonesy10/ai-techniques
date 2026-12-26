@@ -10,7 +10,7 @@ def census(path):
         for n in sorted(z.namelist()):
             if "/data/trial/tsv/" not in n or not n.endswith(".tsv"):continue
             doc=Path(n).stem
-            text=z.read(n.replace("/tsv/","/text/")[:-4]+".txt").decode("utf-8-sig")
+            text=z.read(n.replace("/tsv/","/txt/")[:-4]+".txt").decode("utf-8-sig")
             group=collections.defaultdict(list); invalid=False
             for r in csv.DictReader(io.StringIO(z.read(n).decode("utf-8-sig")),delimiter="\t"):
                 a,b=int(r["startOffset"]),int(r["endOffset"])
