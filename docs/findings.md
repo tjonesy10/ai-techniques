@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 32 |
 | `experiments` | 122 |
 | `discoveries` | 25 |
-| `runs` | 115 |
+| `runs` | 116 |
 | `preregistrations` | 122 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 122 (8 planned, 60 development completed, 39 held-out completed). Runs: 115 (114 completed, 1 aborted).
+Experiments: 122 (7 planned, 60 development completed, 39 held-out completed). Runs: 116 (115 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -181,4 +181,4 @@ A negative result is retained; it is not a missing experiment.
 | X119 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Lexical 12-feature logistic, MiniLM cosine-only logistic, combined 13-feature, conservative positive gate and code agreement guard. | Real confusable entity matching under seen-to-unseen shift | Unseen lexical F1 0.5106, combined 0.5000, dense 0.3354; no calibrated positive gate qualifies. Source audit failed: seen 35 and half 1664 contaminated pairs; full-unseen zero. All gates fail. | Candidate 12.788s, peak 369500 KiB, audit 2.784s, repeat 13.222s. | [run](../runs/X119-dev-001/README.md) · [protocol](entity-matching-proving-ground.md) |
 | X120 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Lexical, combined and raw dense candidate ranking; fixed validation-calibrated positive gates; matched budget hash-random versus high/low s… | Open-set catalog identity, retrieval and selective clarification | Unseen top-5 lexical/combined/dense 375/384/375 of400. Combined high-score simulated review 90/100 vs random 77/100, zero wrong links; no auto-link gate qualifies. Gates {'recall_5': True, 'auto_gate': False, 'review_ga… | Candidate 23.571s peak 390300 KiB; audit 20.386s; full repeat 26.818s. | [run](../runs/X120-heldout-001/README.md) · [protocol](open-set-entity-clarification-experiment.md) |
 | X121 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Literal raw ID match, cross-artifact scope-aware hold, provided canonical table only, canonical with source-digest recovery and one request. | Artifact-scoped identity and targeted source authority recovery | Literal IDs 15 correct / 627 wrong, 10 missed DI targets. Verified artifact scope 25 correct / 0 wrong; all five recovery gates passed. Three simulated requests across three missing/corrupt artifacts, no releases. | Candidate 0.264s, peak 36212 KiB; audit 1.435s, full repeat 0.244s. | [run](../runs/X121-heldout-001/README.md) · [protocol](namespace-authority-proving-ground.md) |
-| X122 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Literal raw ID blind edits; verified canonical ID blind edits; verified canonical durable revision/goal/idempotence guard; split vs atomic… | Authority-bound annotation revision and crash recovery | planned | — | planned; no run |
+| X122 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Literal raw ID blind edits; verified canonical ID blind edits; verified canonical durable revision/goal/idempotence guard; split vs atomic… | Authority-bound annotation revision and crash recovery | With correct canonical bindings, blind edits still produced 200 forbidden effects per clean/recoverable cohort. Durable guard preserved all 150 valid effects, zero forbidden, 4,986/4,986 exact end states and 12/12 atomi… | Candidate 3.562s / 67808 KiB; audit 5.034s / 152580 KiB; repeat 2.556s; all receipts include synthetic failed attempts. | [run](../runs/X122-dev-001/README.md) · [protocol](identity-durable-work-protocol.md) |

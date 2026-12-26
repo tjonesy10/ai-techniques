@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X122](../runs/X122-dev-001/README.md) Scoped identity alone allowed 200 forbidden effects per available-source cohort; durable version/idempotence guard preserved all 150 valid effects, 4,986/4,986 exact end states, zero forbidden. 12/12 atomic actual process exit cases vs 6/12 split; 149,580 independently audited event decisions, full repeat. Next real document revision work.
+
 - Latest completed work: [X121](../runs/X121-heldout-001/README.md) Literal IDs 15 correct / 627 wrong, 10 missed DI targets. Verified artifact scope 25 correct / 0 wrong; all five recovery gates passed. Three simulated requests across three missing/corrupt artifacts, no releases. Offline public source only.
 
 - Latest completed work: [X120](../runs/X120-heldout-001/README.md) Unseen top-5 lexical/combined/dense 375/384/375 of400. Combined high-score simulated review 90/100 vs random 77/100, zero wrong links; no auto-link gate qualifies. Gates {'recall_5': True, 'auto_gate': False, 'review_gain': True}. Simulated review rather than real human evidence.
