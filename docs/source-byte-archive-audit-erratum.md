@@ -1,0 +1,3 @@
+# X131 independent reducer correction
+
+The frozen candidate and standalone source-free replay completed, as did the full repeat. The independent audit then stopped while checking a **new event ID with the same ticket ID**. X129's pure reducer stored ticket fields as a list and compared that slice against a tuple in its same-ticket branch, which X129's changed-ticket-ID duplicate and same-event ID retries did not exercise. Convert that slice to a tuple before comparison; do not change candidate, expected outcome, thresholds, fixture or existing receipts. Preserve both completed candidate directories and rerun only auditor. This is an audit representation bug, not evidence of a rejected/repeated actual assignment.

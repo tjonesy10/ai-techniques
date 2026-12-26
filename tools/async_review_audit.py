@@ -53,7 +53,7 @@ class Authority:
         if op=='assign':
             assert current and group in ('A','B')[:self.budgets[s][2]]
             if ticket in self.tickets:
-                assert self.tickets[ticket][:5]==frozen;return 'already-assigned'
+                assert tuple(self.tickets[ticket][:5])==frozen;return 'already-assigned'
             if frozen in self.assigned:return 'already-assigned'
             b=self.budgets[s]
             if b[1]==b[0]:return 'dispatch-exhausted'
