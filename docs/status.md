@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X235](../runs/X235-retrospective-001/README.md): new retrospective grade proxy test on all48 public traces/24 paired tasks.13 score ties;11 comparable. Strict4.5/11 vs recovery7.5/11 (68.2%), secondary text-only8.5/11, sends5/11.3/4 gates, adoption fails >70%;44 rational pair/proxy checks,6 controls, exact repeat. Source-reported grades, no causal or comprehension conclusion. Need explicit independently checked obligations, not exposure proxy.
+
 - [X234](../runs/X234-heldout-001/README.md): fresh disjoint 16 traces, eight tasks. Strict66→120/164;54/98 previously unconfirmed recovered;2 earlier exposures, zero regression.1,163 calls/1,491 complete objects recovered;1,016 artificial cuts exact;164 index/direct agree;6+6 controls,4/4 recovery and3/3 baseline gates. Structural transfer only. Next semantic ask/wait/tell obligation annotation.
 
 - [X233](../runs/X233-dev-001/README.md): conservative complete top-level JSON object recovery from explicitly truncated X232 trace results. 982 previously unparseable calls/1,100 recovered objects; strict source exposures49→104/131, zero regression,1,154 synthetic prefixes exact (125 recovered rows),131 index/direct exact, six controls,3/3 gates. Remaining27 unconfirmed not unseen. Same-source development; next validate on disjoint traces then explicit ask/wait/tell obligations.

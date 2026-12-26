@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 234 |
+| `experiments` | 235 |
 | `discoveries` | 27 |
-| `runs` | 228 |
-| `preregistrations` | 234 |
+| `runs` | 229 |
+| `preregistrations` | 235 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 234 (7 planned, 60 development completed, 39 held-out completed). Runs: 228 (223 completed, 5 aborted).
+Experiments: 235 (7 planned, 60 development completed, 39 held-out completed). Runs: 229 (224 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -294,3 +294,4 @@ A negative result is retained; it is not a missing experiment.
 | X232 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Observer-all, subsequent text-only, strict brute-force and indexed strict | Agent-observable evidence boundary on fresh cooperation transcripts | 3/3 gates;131 inbound markers;49 strict source exposures,55 text-only,82 unconfirmed (not proof unseen). 1117/2314 result calls not parseable required schema; index overhead exceeds direct query cost in this small test. | not recorded | [run](../runs/X232-heldout-001/README.md) · [protocol](cooperation-observability-protocol.md) |
 | X233 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X232 complete JSON only; bounded top-level complete-member prefix recovery | Lossless complete-object recovery from truncated agent evidence traces | 3/3 gates; recovered1100 complete object rows in982 previously unparseable calls; strict demonstrable exposure49→104/131, no regression, all1154 synthetic prefixes exact. | not recorded | [run](../runs/X233-dev-001/README.md) · [protocol](cooperation-truncated-evidence-protocol.md) |
 | X234 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X232 full JSON matcher vs unchanged X233 conservative recovery, paired fresh traces | Disjoint task transfer of conservative trace evidence recovery | 4/4 gates, strict exposure66→120/164, recovered54/98 previously unconfirmed, zero regression. | not recorded | [run](../runs/X234-heldout-001/README.md) · [protocol](cooperation-fresh-truncation-transfer-protocol.md) |
+| X235 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coor… | Strict exposure coverage, recovered exact-text coverage, raw send count | Exposure coverage as a retrospective task-quality proxy | 3/4 gates; recovered7.5/11 (68.2%) vs strict4.5/11 (40.9%), missed >70% adoption threshold; secondary text-only8.5/11. | not recorded | [run](../runs/X235-retrospective-001/README.md) · [protocol](cooperation-exposure-proxy-protocol.md) |

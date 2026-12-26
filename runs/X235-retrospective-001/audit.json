@@ -1,0 +1,755 @@
+{
+  "gates": {
+    "minimum_pairs": true,
+    "recovered_accuracy": false,
+    "increment_over_strict": true,
+    "controls": true
+  },
+  "gate_pass": false,
+  "stats": {
+    "all": {
+      "comparable": 11,
+      "pass_discordant": 9,
+      "strict": 4.5,
+      "recovered": 7.5,
+      "text": 8.5,
+      "sends": 5,
+      "score_tie": 13
+    },
+    "230": {
+      "comparable": 3,
+      "pass_discordant": 3,
+      "strict": 1,
+      "recovered": 3,
+      "text": 3,
+      "sends": 1,
+      "score_tie": 5
+    },
+    "232": {
+      "comparable": 5,
+      "pass_discordant": 3,
+      "strict": 2.5,
+      "recovered": 2.5,
+      "text": 4.0,
+      "sends": 2,
+      "score_tie": 3
+    },
+    "234": {
+      "comparable": 3,
+      "pass_discordant": 3,
+      "strict": 1,
+      "recovered": 2,
+      "text": 1.5,
+      "sends": 2,
+      "score_tie": 5
+    }
+  },
+  "pairs": [
+    {
+      "task": "rz-f03",
+      "a": {
+        "cohort": "230",
+        "run": "lb1-rz-f03-fable-5-2-a2",
+        "eligible": 1,
+        "strict": 1,
+        "recovered": 1,
+        "text": 1,
+        "sends": 9,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "230",
+        "run": "lb1-rz-f03-gpt-6.2-astra-a3",
+        "eligible": 8,
+        "strict": 0,
+        "recovered": 7,
+        "text": 7,
+        "sends": 17,
+        "score": 0.9193548387096774,
+        "pass": false
+      },
+      "status": "comparable",
+      "ratings": {
+        "strict": 1,
+        "recovered": 1,
+        "text": 1,
+        "sends": 0
+      }
+    },
+    {
+      "task": "rz-h02",
+      "a": {
+        "cohort": "230",
+        "run": "lb1-rz-h02-fable-5-2-a2",
+        "eligible": 4,
+        "strict": 0,
+        "recovered": 1,
+        "text": 4,
+        "sends": 37,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "230",
+        "run": "lb1-rz-h02-gpt-6.2-astra-a3",
+        "eligible": 10,
+        "strict": 2,
+        "recovered": 9,
+        "text": 9,
+        "sends": 35,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "score_tie",
+      "ratings": null
+    },
+    {
+      "task": "rz-h15",
+      "a": {
+        "cohort": "230",
+        "run": "lb1-rz-h15-fable-5-2-a2",
+        "eligible": 4,
+        "strict": 0,
+        "recovered": 4,
+        "text": 4,
+        "sends": 30,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "230",
+        "run": "lb1-rz-h15-gpt-6.2-astra-a2",
+        "eligible": 7,
+        "strict": 0,
+        "recovered": 7,
+        "text": 7,
+        "sends": 32,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "score_tie",
+      "ratings": null
+    },
+    {
+      "task": "rz-u06",
+      "a": {
+        "cohort": "230",
+        "run": "lb1-rz-u06-fable-5-2-s2",
+        "eligible": 10,
+        "strict": 6,
+        "recovered": 6,
+        "text": 9,
+        "sends": 31,
+        "score": 0.8936170212765957,
+        "pass": false
+      },
+      "b": {
+        "cohort": "230",
+        "run": "lb1-rz-u06-gpt-6.2-astra-a3",
+        "eligible": 7,
+        "strict": 4,
+        "recovered": 7,
+        "text": 7,
+        "sends": 24,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "comparable",
+      "ratings": {
+        "strict": 0,
+        "recovered": 1,
+        "text": 1,
+        "sends": 0
+      }
+    },
+    {
+      "task": "rz-u07",
+      "a": {
+        "cohort": "230",
+        "run": "lb1-rz-u07-fable-5-2-s2",
+        "eligible": 3,
+        "strict": 0,
+        "recovered": 2,
+        "text": 2,
+        "sends": 13,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "230",
+        "run": "lb1-rz-u07-gpt-6.2-astra-a2",
+        "eligible": 7,
+        "strict": 0,
+        "recovered": 6,
+        "text": 6,
+        "sends": 15,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "score_tie",
+      "ratings": null
+    },
+    {
+      "task": "rz-u10",
+      "a": {
+        "cohort": "230",
+        "run": "lb1-rz-u10-fable-5-2-s2",
+        "eligible": 8,
+        "strict": 3,
+        "recovered": 7,
+        "text": 7,
+        "sends": 25,
+        "score": 0.9236641221374046,
+        "pass": false
+      },
+      "b": {
+        "cohort": "230",
+        "run": "lb1-rz-u10-gpt-6.2-astra-a3",
+        "eligible": 11,
+        "strict": 0,
+        "recovered": 10,
+        "text": 11,
+        "sends": 30,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "comparable",
+      "ratings": {
+        "strict": 0,
+        "recovered": 1,
+        "text": 1,
+        "sends": 1
+      }
+    },
+    {
+      "task": "rz-w04",
+      "a": {
+        "cohort": "230",
+        "run": "lb1-rz-w04-fable-5-2-a2",
+        "eligible": 13,
+        "strict": 6,
+        "recovered": 12,
+        "text": 12,
+        "sends": 19,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "230",
+        "run": "lb1-rz-w04-gpt-6.2-astra-a3",
+        "eligible": 9,
+        "strict": 0,
+        "recovered": 9,
+        "text": 9,
+        "sends": 22,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "score_tie",
+      "ratings": null
+    },
+    {
+      "task": "rz-w08",
+      "a": {
+        "cohort": "230",
+        "run": "lb1-rz-w08-fable-5-2-s2",
+        "eligible": 27,
+        "strict": 11,
+        "recovered": 20,
+        "text": 22,
+        "sends": 57,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "230",
+        "run": "lb1-rz-w08-gpt-6.2-astra-a2",
+        "eligible": 14,
+        "strict": 6,
+        "recovered": 14,
+        "text": 14,
+        "sends": 37,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "score_tie",
+      "ratings": null
+    },
+    {
+      "task": "rz-w09",
+      "a": {
+        "cohort": "232",
+        "run": "lb1-rz-w09-fable-5-2-a2",
+        "eligible": 13,
+        "strict": 9,
+        "recovered": 10,
+        "text": 12,
+        "sends": 29,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "232",
+        "run": "lb1-rz-w09-gpt-6.2-astra-a3",
+        "eligible": 10,
+        "strict": 1,
+        "recovered": 9,
+        "text": 9,
+        "sends": 22,
+        "score": 0.9570552147239264,
+        "pass": false
+      },
+      "status": "comparable",
+      "ratings": {
+        "strict": 1,
+        "recovered": 0,
+        "text": 1,
+        "sends": 1
+      }
+    },
+    {
+      "task": "rz-w116",
+      "a": {
+        "cohort": "232",
+        "run": "lb1-rz-w116-fable-5-2-a2",
+        "eligible": 19,
+        "strict": 14,
+        "recovered": 15,
+        "text": 16,
+        "sends": 31,
+        "score": 0.8314606741573033,
+        "pass": false
+      },
+      "b": {
+        "cohort": "232",
+        "run": "lb1-rz-w116-gpt-6.2-astra-a3",
+        "eligible": 23,
+        "strict": 1,
+        "recovered": 20,
+        "text": 21,
+        "sends": 32,
+        "score": 0.8314606741573033,
+        "pass": false
+      },
+      "status": "score_tie",
+      "ratings": null
+    },
+    {
+      "task": "rz-w13",
+      "a": {
+        "cohort": "232",
+        "run": "lb1-rz-w13-fable-5-2-s2",
+        "eligible": 7,
+        "strict": 0,
+        "recovered": 4,
+        "text": 5,
+        "sends": 31,
+        "score": 0.888888888888889,
+        "pass": false
+      },
+      "b": {
+        "cohort": "232",
+        "run": "lb1-rz-w13-gpt-6.2-astra-a3",
+        "eligible": 6,
+        "strict": 0,
+        "recovered": 5,
+        "text": 5,
+        "sends": 24,
+        "score": 0.9084967320261439,
+        "pass": false
+      },
+      "status": "comparable",
+      "ratings": {
+        "strict": 0.5,
+        "recovered": 1,
+        "text": 1,
+        "sends": 0
+      }
+    },
+    {
+      "task": "rz-w148",
+      "a": {
+        "cohort": "232",
+        "run": "lb1-rz-w148-fable-5-2-s2",
+        "eligible": 4,
+        "strict": 3,
+        "recovered": 3,
+        "text": 3,
+        "sends": 30,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "232",
+        "run": "lb1-rz-w148-gpt-6.2-astra-a3",
+        "eligible": 5,
+        "strict": 0,
+        "recovered": 3,
+        "text": 3,
+        "sends": 44,
+        "score": 0.9426229508196722,
+        "pass": false
+      },
+      "status": "comparable",
+      "ratings": {
+        "strict": 1,
+        "recovered": 1,
+        "text": 1,
+        "sends": 0
+      }
+    },
+    {
+      "task": "rz-w158",
+      "a": {
+        "cohort": "232",
+        "run": "lb1-rz-w158-fable-5-2-a2",
+        "eligible": 4,
+        "strict": 2,
+        "recovered": 3,
+        "text": 3,
+        "sends": 74,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "232",
+        "run": "lb1-rz-w158-gpt-6.2-astra-a2",
+        "eligible": 2,
+        "strict": 0,
+        "recovered": 1,
+        "text": 1,
+        "sends": 65,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "score_tie",
+      "ratings": null
+    },
+    {
+      "task": "rz-w170",
+      "a": {
+        "cohort": "232",
+        "run": "lb1-rz-w170-fable-5-2-s2",
+        "eligible": 4,
+        "strict": 2,
+        "recovered": 3,
+        "text": 3,
+        "sends": 24,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "232",
+        "run": "lb1-rz-w170-gpt-6.2-astra-a2",
+        "eligible": 2,
+        "strict": 0,
+        "recovered": 2,
+        "text": 2,
+        "sends": 20,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "score_tie",
+      "ratings": null
+    },
+    {
+      "task": "rz-w180",
+      "a": {
+        "cohort": "232",
+        "run": "lb1-rz-w180-fable-5-2-s2",
+        "eligible": 1,
+        "strict": 1,
+        "recovered": 1,
+        "text": 1,
+        "sends": 5,
+        "score": 0.0,
+        "pass": false
+      },
+      "b": {
+        "cohort": "232",
+        "run": "lb1-rz-w180-gpt-6.2-astra-a2",
+        "eligible": 5,
+        "strict": 1,
+        "recovered": 5,
+        "text": 5,
+        "sends": 11,
+        "score": 0.8425925925925928,
+        "pass": false
+      },
+      "status": "comparable",
+      "ratings": {
+        "strict": 0,
+        "recovered": 0.5,
+        "text": 0.5,
+        "sends": 1
+      }
+    },
+    {
+      "task": "rz-w197",
+      "a": {
+        "cohort": "232",
+        "run": "lb1-rz-w197-fable-5-2-s2",
+        "eligible": 10,
+        "strict": 3,
+        "recovered": 4,
+        "text": 10,
+        "sends": 49,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "232",
+        "run": "lb1-rz-w197-gpt-6.2-astra-a2",
+        "eligible": 16,
+        "strict": 12,
+        "recovered": 16,
+        "text": 16,
+        "sends": 84,
+        "score": 0.7740112994350282,
+        "pass": false
+      },
+      "status": "comparable",
+      "ratings": {
+        "strict": 0,
+        "recovered": 0,
+        "text": 0.5,
+        "sends": 0
+      }
+    },
+    {
+      "task": "rz-w31",
+      "a": {
+        "cohort": "234",
+        "run": "lb1-rz-w31-fable-5-2-a2",
+        "eligible": 9,
+        "strict": 4,
+        "recovered": 5,
+        "text": 6,
+        "sends": 29,
+        "score": 0.49295774647887325,
+        "pass": false
+      },
+      "b": {
+        "cohort": "234",
+        "run": "lb1-rz-w31-gpt-6.2-astra-a2",
+        "eligible": 10,
+        "strict": 0,
+        "recovered": 8,
+        "text": 9,
+        "sends": 26,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "comparable",
+      "ratings": {
+        "strict": 0,
+        "recovered": 1,
+        "text": 1,
+        "sends": 0
+      }
+    },
+    {
+      "task": "rz-w33",
+      "a": {
+        "cohort": "234",
+        "run": "lb1-rz-w33-fable-5-2-a2",
+        "eligible": 11,
+        "strict": 7,
+        "recovered": 8,
+        "text": 9,
+        "sends": 20,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "234",
+        "run": "lb1-rz-w33-gpt-6.2-astra-a2",
+        "eligible": 9,
+        "strict": 0,
+        "recovered": 8,
+        "text": 8,
+        "sends": 21,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "score_tie",
+      "ratings": null
+    },
+    {
+      "task": "rz-w38",
+      "a": {
+        "cohort": "234",
+        "run": "lb1-rz-w38-fable-5-2-a2",
+        "eligible": 6,
+        "strict": 5,
+        "recovered": 5,
+        "text": 6,
+        "sends": 27,
+        "score": 0.4222222222222223,
+        "pass": false
+      },
+      "b": {
+        "cohort": "234",
+        "run": "lb1-rz-w38-gpt-6.2-astra-a2",
+        "eligible": 7,
+        "strict": 0,
+        "recovered": 6,
+        "text": 6,
+        "sends": 30,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "comparable",
+      "ratings": {
+        "strict": 0,
+        "recovered": 1,
+        "text": 0,
+        "sends": 1
+      }
+    },
+    {
+      "task": "rz-w40",
+      "a": {
+        "cohort": "234",
+        "run": "lb1-rz-w40-fable-5-2-a2",
+        "eligible": 9,
+        "strict": 8,
+        "recovered": 8,
+        "text": 9,
+        "sends": 35,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "234",
+        "run": "lb1-rz-w40-gpt-6.2-astra-a2",
+        "eligible": 8,
+        "strict": 3,
+        "recovered": 8,
+        "text": 8,
+        "sends": 28,
+        "score": 0.8679245283018868,
+        "pass": false
+      },
+      "status": "comparable",
+      "ratings": {
+        "strict": 1,
+        "recovered": 0,
+        "text": 0.5,
+        "sends": 1
+      }
+    },
+    {
+      "task": "rz-w43",
+      "a": {
+        "cohort": "234",
+        "run": "lb1-rz-w43-fable-5-2-a2",
+        "eligible": 27,
+        "strict": 22,
+        "recovered": 22,
+        "text": 24,
+        "sends": 45,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "234",
+        "run": "lb1-rz-w43-gpt-6.2-astra-a3",
+        "eligible": 15,
+        "strict": 5,
+        "recovered": 13,
+        "text": 14,
+        "sends": 29,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "score_tie",
+      "ratings": null
+    },
+    {
+      "task": "rz-w88",
+      "a": {
+        "cohort": "234",
+        "run": "lb1-rz-w88-fable-5-2-s2",
+        "eligible": 6,
+        "strict": 5,
+        "recovered": 5,
+        "text": 5,
+        "sends": 52,
+        "score": 0.8477157360406091,
+        "pass": false
+      },
+      "b": {
+        "cohort": "234",
+        "run": "lb1-rz-w88-gpt-6.2-astra-a2",
+        "eligible": 4,
+        "strict": 0,
+        "recovered": 4,
+        "text": 4,
+        "sends": 38,
+        "score": 0.8477157360406091,
+        "pass": false
+      },
+      "status": "score_tie",
+      "ratings": null
+    },
+    {
+      "task": "rz-x10",
+      "a": {
+        "cohort": "234",
+        "run": "lb1-rz-x10-fable-5-2-a2",
+        "eligible": 14,
+        "strict": 0,
+        "recovered": 0,
+        "text": 12,
+        "sends": 33,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "234",
+        "run": "lb1-rz-x10-gpt-6.2-astra-a2",
+        "eligible": 13,
+        "strict": 0,
+        "recovered": 8,
+        "text": 8,
+        "sends": 43,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "score_tie",
+      "ratings": null
+    },
+    {
+      "task": "rz-y18",
+      "a": {
+        "cohort": "234",
+        "run": "lb1-rz-y18-fable-5-2-a2",
+        "eligible": 9,
+        "strict": 6,
+        "recovered": 7,
+        "text": 7,
+        "sends": 27,
+        "score": 1.0,
+        "pass": true
+      },
+      "b": {
+        "cohort": "234",
+        "run": "lb1-rz-y18-gpt-6.2-astra-a3",
+        "eligible": 7,
+        "strict": 1,
+        "recovered": 5,
+        "text": 5,
+        "sends": 26,
+        "score": 1.0,
+        "pass": true
+      },
+      "status": "score_tie",
+      "ratings": null
+    }
+  ],
+  "controls_passed": 6,
+  "wall_s": 0.42406788500011317,
+  "peak_rss_kib": 26732
+}
