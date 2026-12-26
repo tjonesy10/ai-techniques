@@ -1,0 +1,456 @@
+[
+  {
+    "policy": "x238",
+    "run": "lb1-rz-e05-gemini-4-carbon-a2",
+    "ordinal": 176,
+    "tuples": []
+  },
+  {
+    "policy": "x238",
+    "run": "lb1-rz-e05-gemini-4-hydrogen-s2",
+    "ordinal": 291,
+    "tuples": []
+  },
+  {
+    "policy": "x238",
+    "run": "lb1-rz-e05-gpt-6-luna-a4",
+    "ordinal": 123,
+    "tuples": []
+  },
+  {
+    "policy": "x238",
+    "run": "lb1-rz-e05-gpt-6.1-terra-a4",
+    "ordinal": 131,
+    "tuples": []
+  },
+  {
+    "policy": "x238",
+    "run": "lb1-rz-e05-gpt-6.1-terra-a4",
+    "ordinal": 323,
+    "tuples": []
+  },
+  {
+    "policy": "x238",
+    "run": "lb1-rz-e05-gpt-6.2-sol-a2",
+    "ordinal": 205,
+    "tuples": []
+  },
+  {
+    "policy": "x238",
+    "run": "lb1-rz-e05-sonnet-5-5-s2",
+    "ordinal": 133,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        122500
+      ],
+      [
+        "3C",
+        41200,
+        18800
+      ],
+      [
+        "3C",
+        118000,
+        118000
+      ]
+    ]
+  },
+  {
+    "policy": "x238",
+    "run": "lb1ds-rz-e05-deepseek-v4p1-flash-a2",
+    "ordinal": 84,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        118500
+      ],
+      [
+        "3C",
+        118000,
+        118000
+      ],
+      [
+        "8A",
+        41200,
+        18800
+      ]
+    ]
+  },
+  {
+    "policy": "first_two",
+    "run": "lb1-rz-e05-gemini-4-carbon-a2",
+    "ordinal": 176,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        118500
+      ],
+      [
+        "3C",
+        58000,
+        118000
+      ],
+      [
+        "8A",
+        41200,
+        41200
+      ]
+    ]
+  },
+  {
+    "policy": "first_two",
+    "run": "lb1-rz-e05-gemini-4-hydrogen-s2",
+    "ordinal": 291,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        118500
+      ],
+      [
+        "3C",
+        118000,
+        118000
+      ],
+      [
+        "8A",
+        41200,
+        41200
+      ]
+    ]
+  },
+  {
+    "policy": "first_two",
+    "run": "lb1-rz-e05-gpt-6-luna-a4",
+    "ordinal": 123,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        118500
+      ],
+      [
+        "3C",
+        118000,
+        118000
+      ],
+      [
+        "8A",
+        41200,
+        18800
+      ]
+    ]
+  },
+  {
+    "policy": "first_two",
+    "run": "lb1-rz-e05-gpt-6.1-terra-a4",
+    "ordinal": 131,
+    "tuples": []
+  },
+  {
+    "policy": "first_two",
+    "run": "lb1-rz-e05-gpt-6.1-terra-a4",
+    "ordinal": 323,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        122500
+      ],
+      [
+        "3C",
+        58000,
+        118000
+      ],
+      [
+        "8A",
+        41200,
+        18800
+      ]
+    ]
+  },
+  {
+    "policy": "first_two",
+    "run": "lb1-rz-e05-gpt-6.2-sol-a2",
+    "ordinal": 205,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        122500
+      ],
+      [
+        "3C",
+        58000,
+        118000
+      ],
+      [
+        "8A",
+        41200,
+        18800
+      ]
+    ]
+  },
+  {
+    "policy": "first_two",
+    "run": "lb1-rz-e05-sonnet-5-5-s2",
+    "ordinal": 133,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        118500
+      ],
+      [
+        "3C",
+        118000,
+        118000
+      ],
+      [
+        "8A",
+        41200,
+        41200
+      ]
+    ]
+  },
+  {
+    "policy": "first_two",
+    "run": "lb1ds-rz-e05-deepseek-v4p1-flash-a2",
+    "ordinal": 84,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        118500
+      ],
+      [
+        "3C",
+        118000,
+        118000
+      ],
+      [
+        "8A",
+        41200,
+        18800
+      ]
+    ]
+  },
+  {
+    "policy": "nli_top",
+    "run": "lb1-rz-e05-gemini-4-carbon-a2",
+    "ordinal": 176,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        118500
+      ],
+      [
+        "3C",
+        58000,
+        176000
+      ],
+      [
+        "8A",
+        18800,
+        41200
+      ]
+    ]
+  },
+  {
+    "policy": "nli_top",
+    "run": "lb1-rz-e05-gemini-4-hydrogen-s2",
+    "ordinal": 291,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        118500
+      ],
+      [
+        "3C",
+        118000,
+        118000
+      ],
+      [
+        "8A",
+        41200,
+        41200
+      ]
+    ]
+  },
+  {
+    "policy": "nli_top",
+    "run": "lb1-rz-e05-gpt-6-luna-a4",
+    "ordinal": 123,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        187000
+      ],
+      [
+        "3C",
+        236000,
+        118000
+      ],
+      [
+        "8A",
+        41200,
+        227700
+      ]
+    ]
+  },
+  {
+    "policy": "nli_top",
+    "run": "lb1-rz-e05-gpt-6.1-terra-a4",
+    "ordinal": 131,
+    "tuples": []
+  },
+  {
+    "policy": "nli_top",
+    "run": "lb1-rz-e05-gpt-6.1-terra-a4",
+    "ordinal": 323,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        68500
+      ],
+      [
+        "3C",
+        176000,
+        176000
+      ],
+      [
+        "8A",
+        41200,
+        427000
+      ]
+    ]
+  },
+  {
+    "policy": "nli_top",
+    "run": "lb1-rz-e05-gpt-6.2-sol-a2",
+    "ordinal": 205,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        122500
+      ],
+      [
+        "3C",
+        58000,
+        58000
+      ],
+      [
+        "8A",
+        18800,
+        18800
+      ]
+    ]
+  },
+  {
+    "policy": "nli_top",
+    "run": "lb1-rz-e05-sonnet-5-5-s2",
+    "ordinal": 133,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        68500
+      ],
+      [
+        "3C",
+        118000,
+        118000
+      ],
+      [
+        "8A",
+        18800,
+        41200
+      ]
+    ]
+  },
+  {
+    "policy": "nli_top",
+    "run": "lb1ds-rz-e05-deepseek-v4p1-flash-a2",
+    "ordinal": 84,
+    "tuples": [
+      [
+        "21D",
+        68500,
+        68500
+      ],
+      [
+        "3C",
+        118000,
+        118000
+      ],
+      [
+        "8A",
+        18800,
+        18800
+      ]
+    ]
+  },
+  {
+    "policy": "nli_gated",
+    "run": "lb1-rz-e05-gemini-4-carbon-a2",
+    "ordinal": 176,
+    "tuples": []
+  },
+  {
+    "policy": "nli_gated",
+    "run": "lb1-rz-e05-gemini-4-hydrogen-s2",
+    "ordinal": 291,
+    "tuples": []
+  },
+  {
+    "policy": "nli_gated",
+    "run": "lb1-rz-e05-gpt-6-luna-a4",
+    "ordinal": 123,
+    "tuples": []
+  },
+  {
+    "policy": "nli_gated",
+    "run": "lb1-rz-e05-gpt-6.1-terra-a4",
+    "ordinal": 131,
+    "tuples": []
+  },
+  {
+    "policy": "nli_gated",
+    "run": "lb1-rz-e05-gpt-6.1-terra-a4",
+    "ordinal": 323,
+    "tuples": []
+  },
+  {
+    "policy": "nli_gated",
+    "run": "lb1-rz-e05-gpt-6.2-sol-a2",
+    "ordinal": 205,
+    "tuples": []
+  },
+  {
+    "policy": "nli_gated",
+    "run": "lb1-rz-e05-sonnet-5-5-s2",
+    "ordinal": 133,
+    "tuples": []
+  },
+  {
+    "policy": "nli_gated",
+    "run": "lb1ds-rz-e05-deepseek-v4p1-flash-a2",
+    "ordinal": 84,
+    "tuples": [
+      [
+        "3C",
+        118000,
+        118000
+      ]
+    ]
+  }
+]

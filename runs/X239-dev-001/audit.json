@@ -1,0 +1,58 @@
+{
+  "gates": {
+    "support": true,
+    "ungated_recall_gain": false,
+    "gated_precision": true,
+    "gated_coverage": false,
+    "controls": true
+  },
+  "gate_pass": false,
+  "stats": {
+    "x238": {
+      "gold": 21,
+      "tp": 5,
+      "extra": 1,
+      "missing": 16,
+      "precision": 0.8333333333333334,
+      "recall": 0.23809523809523808
+    },
+    "first_two": {
+      "gold": 21,
+      "tp": 16,
+      "extra": 5,
+      "missing": 5,
+      "precision": 0.7619047619047619,
+      "recall": 0.7619047619047619
+    },
+    "nli_top": {
+      "gold": 21,
+      "tp": 5,
+      "extra": 16,
+      "missing": 16,
+      "precision": 0.23809523809523808,
+      "recall": 0.23809523809523808
+    },
+    "nli_gated": {
+      "gold": 21,
+      "tp": 1,
+      "extra": 0,
+      "missing": 20,
+      "precision": 1.0,
+      "recall": 0.047619047619047616
+    }
+  },
+  "pool_hits": 21,
+  "model_jobs": 152,
+  "effective_tokens": 19600,
+  "controls_passed": 6,
+  "prep_s": 0.025757254999916768,
+  "parser_s": 0.0008692619994690176,
+  "pool_and_jobs_s": 0.0008068529987212969,
+  "truncated_model_jobs": 0,
+  "model_load_s": 0.8029478459993697,
+  "token_s": 0.07349921500463097,
+  "infer_s": 3.585323834004157,
+  "wall_s": 4.926525546999983,
+  "peak_rss_kib": 342388,
+  "model_bytes": 82823063
+}

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 238 |
+| `experiments` | 239 |
 | `discoveries` | 27 |
-| `runs` | 232 |
-| `preregistrations` | 238 |
+| `runs` | 233 |
+| `preregistrations` | 239 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 238 (7 planned, 60 development completed, 39 held-out completed). Runs: 232 (227 completed, 5 aborted).
+Experiments: 239 (7 planned, 60 development completed, 39 held-out completed). Runs: 233 (228 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -298,3 +298,4 @@ A negative result is retained; it is not a missing experiment.
 | X236 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q09 I… | Latest-only vs first-release state on manually annotated direct source send events | First-release correctness versus latest correction in public agent traces | 2/4 gates; all8 source send results truncated; no confirmed gold; recall undefined; 12 unconfirmed text tuples, two ambiguous excluded. | not recorded | [run](../runs/X236-heldout-001/README.md) · [protocol](cooperation-first-release-protocol.md) |
 | X237 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q09 I… | Full JSON unique-key ID vs conservative prefix ID observation | Conservative top-level result ID prefix recovery | 4/4 gates, 78 full IDs +515 conservative prefix IDs across1561 send markers. 4449/4449 synthetic prefixes exact. | not recorded | [run](../runs/X237-dev-001/README.md) · [protocol](cooperation-result-id-recovery-protocol.md) |
 | X238 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q09 I… | Manually annotated explicit direct send text; distinguish source ID from actual receipt | Bounded semantic tuple extraction on fresh same-task model traces | 3/5 gates; 8/8 visible result IDs, but semantic direct tuple parser5/21 matched,1 extra,16 missing;83.33% precision,23.81% recall; do not adopt. | not recorded | [run](../runs/X238-heldout-001/README.md) · [protocol](cooperation-first-release-semantic-transfer.md) |
+| X239 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | X238 parser, first two amounts in unit span, frozen NLI top and gated | Compact frozen NLI numeric claim proposal versus cheap span baselines | 3/5 gates; candidate pool21/21, first-two16/21 5 wrong vs NLI5/21 16 wrong; gated1/21 zero wrong, adoption fails. | not recorded | [run](../runs/X239-dev-001/README.md) · [protocol](cooperation-nli-typed-proposal-protocol.md) |
