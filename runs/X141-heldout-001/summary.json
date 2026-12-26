@@ -1,0 +1,294 @@
+{
+  "eligible": {
+    "knowledge-update": 34,
+    "multi-session": 103,
+    "temporal-reasoning": 91
+  },
+  "metrics": {
+    "chrono": {
+      "candidate_recall": 0.6069444444444445,
+      "dots": 224,
+      "leaves": 558,
+      "lookup": 7086,
+      "metrics": {
+        "10": {
+          "all": 14,
+          "recall": 0.5930555555555556
+        },
+        "5": {
+          "all": 12,
+          "recall": 0.5768518518518518
+        }
+      }
+    },
+    "chrono_bound": {
+      "candidate_recall": 1.0,
+      "dots": 0,
+      "leaves": 1625,
+      "lookup": 23473,
+      "metrics": {
+        "10": {
+          "all": 33,
+          "recall": 0.9513888888888888
+        },
+        "5": {
+          "all": 27,
+          "recall": 0.8972222222222221
+        }
+      }
+    },
+    "dense": {
+      "candidate_recall": 1.0,
+      "dots": 1682,
+      "leaves": 0,
+      "lookup": 0,
+      "metrics": {
+        "10": {
+          "all": 31,
+          "recall": 0.9166666666666666
+        },
+        "5": {
+          "all": 26,
+          "recall": 0.8532407407407407
+        }
+      }
+    },
+    "fallback": {
+      "candidate_recall": 0.9513888888888888,
+      "dots": 1906,
+      "leaves": 594,
+      "lookup": 7526,
+      "metrics": {
+        "10": {
+          "all": 32,
+          "recall": 0.9375
+        },
+        "5": {
+          "all": 29,
+          "recall": 0.8865740740740741
+        }
+      }
+    },
+    "flat16": {
+      "candidate_recall": 0.9583333333333334,
+      "dots": 1682,
+      "leaves": 576,
+      "lookup": 7312,
+      "metrics": {
+        "10": {
+          "all": 32,
+          "recall": 0.9166666666666666
+        },
+        "5": {
+          "all": 30,
+          "recall": 0.9004629629629629
+        }
+      }
+    },
+    "postings": {
+      "candidate_recall": 1.0,
+      "dots": 0,
+      "leaves": 1682,
+      "lookup": 9923,
+      "metrics": {
+        "10": {
+          "all": 33,
+          "recall": 0.9513888888888888
+        },
+        "5": {
+          "all": 27,
+          "recall": 0.8972222222222221
+        }
+      }
+    },
+    "rrf": {
+      "candidate_recall": 1.0,
+      "dots": 1682,
+      "leaves": 1682,
+      "lookup": 9923,
+      "metrics": {
+        "10": {
+          "all": 34,
+          "recall": 0.9791666666666666
+        },
+        "5": {
+          "all": 30,
+          "recall": 0.8958333333333334
+        }
+      }
+    },
+    "semantic": {
+      "candidate_recall": 0.7314814814814814,
+      "dots": 224,
+      "leaves": 553,
+      "lookup": 7019,
+      "metrics": {
+        "10": {
+          "all": 18,
+          "recall": 0.7175925925925926
+        },
+        "5": {
+          "all": 16,
+          "recall": 0.6666666666666666
+        }
+      }
+    },
+    "semantic_bound": {
+      "candidate_recall": 1.0,
+      "dots": 0,
+      "leaves": 1597,
+      "lookup": 23104,
+      "metrics": {
+        "10": {
+          "all": 33,
+          "recall": 0.9513888888888888
+        },
+        "5": {
+          "all": 27,
+          "recall": 0.8972222222222221
+        }
+      }
+    }
+  },
+  "gates": {
+    "bound_lookup": false,
+    "exact_bound": true,
+    "leaf_budget": true,
+    "semantic_vs_chrono": true,
+    "semantic_vs_flat": false
+  },
+  "flat_scan_lookup": 21290,
+  "audit": {
+    "cases": 36,
+    "gates": {
+      "semantic_vs_chrono": true,
+      "semantic_vs_flat": false,
+      "leaf_budget": true,
+      "exact_bound": true,
+      "bound_lookup": false
+    },
+    "controls": {
+      "wrong_case": true,
+      "bad_vector_hash": true,
+      "wrong_group": true,
+      "wrong_bound": true,
+      "wrong_rank": true,
+      "altered_aggregate": true
+    },
+    "timing": {
+      "wall_s": 6.897276447998593,
+      "peak_kib": 2475604
+    }
+  },
+  "candidate_timing": {
+    "prep_s": 5.506144655000753,
+    "model_setup_s": 0.19067698900107644,
+    "components": {
+      "lex_build_s": 0.8451139519984281,
+      "schema_encode_s": 20.434336426995287,
+      "query_encode_s": 0.09430516700194858,
+      "post_build_s": 0.31021709499873396,
+      "post_query_s": 0.00405749499805097,
+      "dense_query_s": 0.00221437099025934,
+      "rrf_merge_s": 0.0012801489956473233,
+      "flat16_rerank_s": 0.0032005399971239967,
+      "semantic_cluster_s": 0.00701285500144877,
+      "chrono_centroid_s": 0.009535675004372024,
+      "chrono_bound_build_s": 0.12147539699799381,
+      "chrono_bound_query_s": 0.007713999006227823,
+      "semantic_centroid_s": 0.008880792991476483,
+      "semantic_bound_build_s": 0.11831983800220769,
+      "semantic_bound_query_s": 0.0062055359994701575,
+      "fallback_rerank_s": 0.0023545399963040836
+    },
+    "wall_s": 27.77829443399969,
+    "peak_kib": 2493552
+  },
+  "repeat_timing": {
+    "prep_s": 4.3575690319994465,
+    "model_setup_s": 0.15715497600103845,
+    "components": {
+      "lex_build_s": 0.8781886010001472,
+      "schema_encode_s": 20.76308404800875,
+      "query_encode_s": 0.10435531999974046,
+      "post_build_s": 0.3364224039942201,
+      "post_query_s": 0.004617143993527861,
+      "dense_query_s": 0.002199719998316141,
+      "rrf_merge_s": 0.0009493070028838702,
+      "flat16_rerank_s": 0.00313209699561412,
+      "semantic_cluster_s": 0.007574178998766001,
+      "chrono_centroid_s": 0.009168962002149783,
+      "chrono_bound_build_s": 0.1222483400033525,
+      "chrono_bound_query_s": 0.007047599998259102,
+      "semantic_centroid_s": 0.008883120002792566,
+      "semantic_bound_build_s": 0.11983046399654995,
+      "semantic_bound_query_s": 0.006667975003438187,
+      "fallback_rerank_s": 0.0016648670025460888
+    },
+    "wall_s": 26.998197163999066,
+    "peak_kib": 2493428
+  },
+  "repeat_exact": true,
+  "receipt_sha256": "846e9574013ad8d5c37a879e201540d2282758442e7525e45855f032ec5db54d",
+  "totals": {
+    "n": 1682,
+    "model_tokens": 205601,
+    "vector_bytes": 2638848,
+    "cluster_dots": 5586,
+    "docs_truncated": 631,
+    "query_truncated": 0,
+    "leaf_entries": 790591
+  },
+  "bound_entries": {
+    "chrono": 507869,
+    "semantic": 495465
+  },
+  "modeled_reuse_seconds": {
+    "postings": {
+      "1": 1.159388541995213,
+      "10": 1.1959059969776717,
+      "100": 1.561080546802259
+    },
+    "dense": {
+      "1": 20.72153295398857,
+      "10": 21.590208795918443,
+      "100": 30.276967215217155
+    },
+    "rrf": {
+      "1": 21.882201644979432,
+      "10": 22.798916282852588,
+      "100": 31.966062661584147
+    },
+    "flat16": {
+      "1": 21.569847445984124,
+      "10": 22.46732814788811,
+      "100": 31.442135166927983
+    },
+    "chrono": {
+      "1": 21.573968210001112,
+      "10": 22.508535788057998,
+      "100": 31.85421156862685
+    },
+    "semantic": {
+      "1": 21.580326182989666,
+      "10": 22.50899982293049,
+      "100": 31.795736222338746
+    },
+    "chrono_bound": {
+      "1": 0.9743033480026497,
+      "10": 1.0437293390587001,
+      "100": 1.7379892496192042
+    },
+    "semantic_bound": {
+      "1": 21.60166559699792,
+      "10": 21.65751542099315,
+      "100": 22.216013660945464
+    },
+    "fallback": {
+      "1": 21.58489509397623,
+      "10": 22.554688932796125,
+      "100": 32.25262732099509
+    }
+  },
+  "reuse_note": "Aggregate actual component times extrapolated as setup + N same-history queries; combined centroid creation+query charged each time. Not measured repeated request traffic; excludes shared source parse, audit and model pretraining."
+}

@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed: [X141](../runs/X141-heldout-001/README.md), actual 23MB semantic embedding groupings on 36 fresh LongMemEval questions. Semantic centroid .667 recall@5 vs chrono .577 but flat dense shortlist .900 and BM25 .897; equal leaf budget. Exact bound all top10, search work gate fails. No reason to add this hierarchy on this workload.
+
 - Latest completed: [X140](../runs/X140-heldout-001/README.md) source-backed hierarchical retrieval vs flat exact BM25 on 36 fresh LongMemEval questions. Exact hierarchy preserves all top10 but incurs 11.8% more term lookups than scan; sparse postings uses 53.9% fewer. Gist loses most gold evidence; prefix fallback recovers much but misses quality/cost gates. Next semantic grouping or procedural context optimization.
 
 - [X138 partial](../runs/X138-heldout-001/README.md): purpose-trained 135M tool generator exceeded registered CPU budget (180s); general same-size shared-prompt arm had 28 invalid results, eight overlength holds. No specialist correctness recorded; prefer a fresh constrained/quantized diagnostic rather than relaxing the cap.
