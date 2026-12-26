@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 60 |
 | `experiments` | 321 |
 | `discoveries` | 34 |
-| `runs` | 313 |
+| `runs` | 315 |
 | `preregistrations` | 321 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 321 (10 planned, 60 development completed, 47 held-out completed). Runs: 313 (304 completed, 9 aborted).
+Experiments: 321 (8 planned, 60 development completed, 47 held-out completed). Runs: 315 (306 completed, 9 aborted).
 
 ## Negative and cautionary results
 
@@ -376,8 +376,8 @@ A negative result is retained; it is not a missing experiment.
 | X314 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Unchanged X311 direct tool+arguments-or-empty prompt, typed proposal validity only. | Fresh source-evidence and abstention prompt test with real Dory | completed | not recorded | [run](../runs/X314-heldout-001/README.md) · [protocol](glaive-abstention-source-evidence-protocol.md) |
 | X315 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Archived X310 Dory actual source-only outputs with unchanged source-only baseline field beam. | Matched Inkling source-only JSON value generation and heterogeneous pools | completed | not recorded | [run](../runs/X315-dev-002/README.md) · [protocol](bfcl-inkling-source-generation-protocol.md) |
 | X316 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Unchanged X314 direct tool+arguments-or-empty prompt without literal gate. | Frozen evidence gate transfer to single-tool BFCL relevance and irrelevance | completed | not recorded | [run](../runs/X316-heldout-001/README.md) · [protocol](bfcl-abstention-transfer-protocol.md) |
-| X317 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Current task and its clarification only, identical source pair, option order and model. | Paired complete, missing and clarified BFCL dialogue sufficiency | planned | — | planned; no run |
+| X317 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Current task and its clarification only, identical source pair, option order and model. | Paired complete, missing and clarified BFCL dialogue sufficiency | completed | not recorded | [run](../runs/X317-heldout-001/README.md) · [protocol](bfcl-paired-clarification-protocol.md) |
 | X318 | C | — | Q01 Energy; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Actual archived X310 full-batch Dory source-only JSON run, 24 prompts. | Actual sharded Dory inference restartability and full-batch equivalence | completed | not recorded | [run](../runs/X318-dev-001/README.md) · [protocol](sharded-model-replication-protocol.md) |
 | X319 | D | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Cold initial configuration and full reconstruction from oracle prefix for each later read. | Exact public BFCL mock filesystem world-state replay | completed | not recorded | [run](../runs/X319-dev-001/README.md) · [protocol](bfcl-filesystem-world-model-protocol.md) |
 | X320 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Identical prior user requests and current task, without state projection. | Actual small-model read-tool proposals conditioned on verified preceding mock state | planned | — | planned; no run |
-| X321 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Blind reapplication of identical mock action after committed state; compare output and state separately. | Durable transactional world-state receipts on public BFCL mock trajectories | planned | — | planned; no run |
+| X321 | C | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Blind reapplication of identical mock action after committed state; compare output and state separately. | Durable transactional world-state receipts on public BFCL mock trajectories | completed | not recorded | [run](../runs/X321-dev-001/README.md) · [protocol](bfcl-durable-world-replay-protocol.md) |

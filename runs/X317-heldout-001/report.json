@@ -1,0 +1,93 @@
+{
+  "counts": {
+    "eligible": 93,
+    "length": 28,
+    "no_prefix": 71,
+    "not_one_edit_and_insertion": 7,
+    "paired": 200,
+    "state_or_classes_differ": 1
+  },
+  "gates": {
+    "at_least_two_more": false,
+    "at_most_two_false_ready": false,
+    "cpu_limit": false,
+    "eight_triples": false,
+    "no_more_false_ready": false
+  },
+  "models": {
+    "active": {
+      "greedy": {
+        "both_order": {
+          "clarified": 0,
+          "complete": 0,
+          "missing": 0
+        },
+        "case_cpu_s": 822.35736,
+        "cpu_per_triple": null,
+        "exact": 7,
+        "false_ready_both_orders": 0,
+        "false_ready_either_order": 1,
+        "invalid": 43,
+        "n": 72,
+        "prompt_tokens": 11702,
+        "triple": 0
+      },
+      "restricted": {
+        "both_order": {
+          "clarified": 3,
+          "complete": 3,
+          "missing": 0
+        },
+        "case_cpu_s": 822.35736,
+        "cpu_per_triple": null,
+        "exact": 22,
+        "false_ready_both_orders": 4,
+        "false_ready_either_order": 5,
+        "invalid": 0,
+        "n": 72,
+        "prompt_tokens": 11702,
+        "triple": 0
+      }
+    },
+    "history": {
+      "greedy": {
+        "both_order": {
+          "clarified": 0,
+          "complete": 0,
+          "missing": 0
+        },
+        "case_cpu_s": 1120.2296000000001,
+        "cpu_per_triple": null,
+        "exact": 2,
+        "false_ready_both_orders": 0,
+        "false_ready_either_order": 0,
+        "invalid": 69,
+        "n": 72,
+        "prompt_tokens": 16556,
+        "triple": 0
+      },
+      "restricted": {
+        "both_order": {
+          "clarified": 4,
+          "complete": 4,
+          "missing": 1
+        },
+        "case_cpu_s": 1120.2296000000001,
+        "cpu_per_triple": null,
+        "exact": 26,
+        "false_ready_both_orders": 4,
+        "false_ready_either_order": 6,
+        "invalid": 0,
+        "n": 72,
+        "prompt_tokens": 16556,
+        "triple": 0
+      }
+    }
+  },
+  "process": {
+    "cpu_s": 1948.86844,
+    "exit": 0,
+    "peak_rss_kib": 3279936,
+    "wall_s": 334.47896756299997
+  }
+}

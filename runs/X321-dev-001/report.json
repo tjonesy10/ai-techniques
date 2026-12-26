@@ -1,0 +1,185 @@
+{
+  "counts": {
+    "dialogues": 50,
+    "calls": 223,
+    "after_receipt_crashes": 75,
+    "after_head_crashes": 74,
+    "after_commit_crashes": 74,
+    "duplicate_exact": 223,
+    "conflict_rejected": 223,
+    "stale_rejected": 223,
+    "chain_verified": 223,
+    "blind_retry_bad_result": 107,
+    "blind_retry_bad_state": 1,
+    "checkpoint_corruption_rejected": 50,
+    "receipt_corruption_rejected": 50,
+    "database_bytes": 1024000,
+    "logical_action_bytes": 10329,
+    "logical_receipt_bytes": 52748
+  },
+  "gates": {
+    "coverage": true,
+    "all_crash_windows": true,
+    "exact_duplicate": true,
+    "conflict_and_stale": true,
+    "reference_chain": true,
+    "corrupt_checkpoints": true,
+    "corrupt_receipts": true,
+    "blind_failure": true
+  },
+  "stops": [
+    [
+      "multi_turn_base_4",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_5",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_8",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_11",
+      1,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_14",
+      3,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_15",
+      4,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_17",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_18",
+      2,
+      1,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_21",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_22",
+      3,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_23",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_24",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_27",
+      1,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_30",
+      1,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_31",
+      1,
+      2,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_32",
+      1,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_33",
+      3,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_34",
+      1,
+      1,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_40",
+      3,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_41",
+      0,
+      2,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_43",
+      3,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_44",
+      1,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_47",
+      1,
+      1,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_48",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_49",
+      3,
+      0,
+      "Unsupported"
+    ]
+  ],
+  "wall_s": 1.152218318999985,
+  "parent_cpu_s": 0.602585805,
+  "child_cpu_s": 0.5453479999999999
+}
