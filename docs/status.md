@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X179](../runs/X179-dev-001/README.md): actual O_DIRECT extent reads virtual ext4, computed nominal deadline exposure; grouping 0/8 gates, ~2x packed direct reads. Partition 15/24 incl identical packed control noise; separate batch6 partition 4/4 reduces computed exposure, slightly more reads. Packed fastest overall read prep. 217,784 actual 4KiB reads, 18,432 step receipts, six corruptions, exact semantic repeat, no GPU/physical SSD claim. Next concurrent reads and compute overlap.
+
 - [X178](../runs/X178-heldout-001/README.md): negative end-to-end binary formula test on full 1584 HiTab census, no operator/pair oracle. Intent predicts 99/104 forced, actual rejects 98.92% OTHER; learned roles recover unordered 24/104 vs tree 19, but exact ordered only 7 vs 18 numeric baseline. Actual accepts 6 correct/72; stricter gate holds all. 11,088 policy outcomes, 9,001 formula checks, six corruptions, exact repeat. Joint pair semantics rather than independent ranks next.
 
 - [X177](../runs/X177-heldout-001/README.md): privileged exact unordered pair+operator diagnostic, 418 train/104 test simple binary formulas, disjoint tables. 2.9KB ranker 84/104 vs strongest numeric 78; selective 62/68 at 65.4% coverage, both registered gates pass but six wrong accepted. Descending numeric 42/42 subtraction vs learned 33/42, division learned 51/62 vs numeric 36; posthoc hybrid not independent. 9,001 census audits, six corruptions, exact repeat. Next remove oracle pair/operator, check ordered binding, correct result and unsupported rejection.
