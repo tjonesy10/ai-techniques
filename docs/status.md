@@ -6,6 +6,8 @@ Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X317 BFCL clarification transfer](../runs/X317-heldout-001/README.md): 144 actual Dory forwards across 12 source pairs. Restricted full triples active 0/12 vs history 0/12; false READY either order 5/12 vs 6/12, 0/5 gates. 288 decisions audited; proxy labels only.
 
+- [X324 scope-aware read invalidation](../runs/X324-dev-001/README.md): 504 perturbations across63 public later-read states, scoped safe reuse 304 vs 134 full digest, both zero false reuse; needless holds 31 vs 201. All six gates, 1008 audited decisions, bounded mock read certificate.
+
 - [X322 structured read proposals](../runs/X322-heldout-001/README.md): 18 new source dialogues, 16/18 exact candidate coverage; cue top1/top4/top8 9/13/15 vs lexical 5/9/12. All four gates, 0.016 CPU seconds for candidate+rank; no model or execution.
 
 - [X320 actual Dory state-conditioned tool proposals](../runs/X320-heldout-001/README.md): 24 actual forwards; history 4/12 exact actions vs state 6/12, 5/12 vs 6/12 non-error output, 3/5 gates. 24 receipts audited; oracle earlier state, not autonomous completion.

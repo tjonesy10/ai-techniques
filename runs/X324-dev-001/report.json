@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "full": {
+      "safe_release": 134,
+      "false_release": 0,
+      "safe_held": 201,
+      "unsafe_held": 169
+    },
+    "scoped": {
+      "safe_release": 304,
+      "false_release": 0,
+      "safe_held": 31,
+      "unsafe_held": 169
+    }
+  },
+  "totals": {
+    "source_read_ops": 63,
+    "variants": 504,
+    "state_changed": 370,
+    "safe": 335,
+    "safe_changed": 201,
+    "unsafe": 169
+  },
+  "gates": {
+    "all_source_reads": true,
+    "all_variants": true,
+    "zero_false_release": true,
+    "meaningful_recovery": true,
+    "half_safe_held_recovered": true,
+    "cost_limit": true
+  },
+  "timing": {
+    "full_check_cpu_s": 0.01975833999999943,
+    "scoped_check_cpu_s": 0.008424714
+  }
+}
