@@ -103,7 +103,7 @@ def run(src,out):
     out.mkdir(parents=True,exist_ok=True)
     (out/'rows.jsonl').write_text(''.join(json.dumps(r,sort_keys=True,separators=(',',':'))+'\n' for r in rows))
     by={t:dict(count=sum(r['task']==t for r in rows),nominal=sum(r['task']==t and r['pred'][0]==r['truth'] for r in rows),fixed=sum(r['task']==t and r['pred']==[r['truth']]*3 for r in rows),dense_agree=sum(r['task']==t and r['dense_pred']==r['pred'][0] for r in rows)) for t in models}
-    result=dict(by_task=by,invalid_rejections=len(bad),max_abs_logit_delta=max(r['max_abs_logit_delta'] for r in rows),timings=timings,cpu_s=time.process_time()-cpu,wall_s=time.perf_counter()-began,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,weight_counts={n:dict(total=sum(x.size for x in ds.values()),nonzero=sum(np.count_nonzero(x) for x in ds.values()),packed_bytes=(src/'networks'/f'{n}.npz').stat().st_size) for n,ds in dense.items()})
+    result=dict(by_task=by,invalid_rejections=len(bad),max_abs_logit_delta=max(r['max_abs_logit_delta'] for r in rows),timings=timings,cpu_s=time.process_time()-cpu,wall_s=time.perf_counter()-began,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,weight_counts={n:dict(total=int(sum(x.size for x in ds.values())),nonzero=int(sum(np.count_nonzero(x) for x in ds.values())),packed_bytes=(src/'networks'/f'{n}.npz').stat().st_size) for n,ds in dense.items()})
     (out/'report.json').write_text(json.dumps(result,sort_keys=True,indent=2)+'\n')
     print(json.dumps(result,sort_keys=True))
 if __name__=='__main__':
