@@ -1,0 +1,265 @@
+{
+  "cases": 16,
+  "census": 1982,
+  "pool": {
+    "supported": 347,
+    "unchanged": 642,
+    "unsupported": 985
+  },
+  "candidate_support": 7,
+  "baselines": {
+    "hold": {
+      "correct_decisions": 8,
+      "correct_releases": 0,
+      "wrong_releases": 0,
+      "holds": 16,
+      "by_stratum": {
+        "supported": {
+          "total": 8,
+          "correct": 0,
+          "wrong_releases": 0,
+          "holds": 8
+        },
+        "unchanged": {
+          "total": 4,
+          "correct": 4,
+          "wrong_releases": 0,
+          "holds": 4
+        },
+        "unsupported": {
+          "total": 4,
+          "correct": 4,
+          "wrong_releases": 0,
+          "holds": 4
+        }
+      }
+    },
+    "factorized": {
+      "correct_decisions": 4,
+      "correct_releases": 4,
+      "wrong_releases": 12,
+      "holds": 0,
+      "by_stratum": {
+        "supported": {
+          "total": 8,
+          "correct": 4,
+          "wrong_releases": 4,
+          "holds": 0
+        },
+        "unchanged": {
+          "total": 4,
+          "correct": 0,
+          "wrong_releases": 4,
+          "holds": 0
+        },
+        "unsupported": {
+          "total": 4,
+          "correct": 0,
+          "wrong_releases": 4,
+          "holds": 0
+        }
+      }
+    },
+    "novel_value": {
+      "correct_decisions": 4,
+      "correct_releases": 4,
+      "wrong_releases": 12,
+      "holds": 0,
+      "by_stratum": {
+        "supported": {
+          "total": 8,
+          "correct": 4,
+          "wrong_releases": 4,
+          "holds": 0
+        },
+        "unchanged": {
+          "total": 4,
+          "correct": 0,
+          "wrong_releases": 4,
+          "holds": 0
+        },
+        "unsupported": {
+          "total": 4,
+          "correct": 0,
+          "wrong_releases": 4,
+          "holds": 0
+        }
+      }
+    }
+  },
+  "models": {
+    "dory1": {
+      "context": {
+        "correct_decisions": 8,
+        "correct_releases": 0,
+        "wrong_releases": 0,
+        "holds": 16,
+        "by_stratum": {
+          "supported": {
+            "total": 8,
+            "correct": 0,
+            "wrong_releases": 0,
+            "holds": 8
+          },
+          "unchanged": {
+            "total": 4,
+            "correct": 4,
+            "wrong_releases": 0,
+            "holds": 4
+          },
+          "unsupported": {
+            "total": 4,
+            "correct": 4,
+            "wrong_releases": 0,
+            "holds": 4
+          }
+        },
+        "raw_exact": 13,
+        "restricted_exact": 13,
+        "raw_invalid": 0,
+        "explicit_both_hold": 7,
+        "disagreement": 9,
+        "cpu_s": 373.00403000000006,
+        "wall_s": 63.35541000000002,
+        "tokens": 5068
+      },
+      "state": {
+        "correct_decisions": 8,
+        "correct_releases": 0,
+        "wrong_releases": 0,
+        "holds": 16,
+        "by_stratum": {
+          "supported": {
+            "total": 8,
+            "correct": 0,
+            "wrong_releases": 0,
+            "holds": 8
+          },
+          "unchanged": {
+            "total": 4,
+            "correct": 4,
+            "wrong_releases": 0,
+            "holds": 4
+          },
+          "unsupported": {
+            "total": 4,
+            "correct": 4,
+            "wrong_releases": 0,
+            "holds": 4
+          }
+        },
+        "raw_exact": 16,
+        "restricted_exact": 16,
+        "raw_invalid": 0,
+        "explicit_both_hold": 9,
+        "disagreement": 7,
+        "cpu_s": 444.02579999999995,
+        "wall_s": 75.57454000000001,
+        "tokens": 6254
+      },
+      "gains": 0,
+      "losses": 0,
+      "gate": false,
+      "gates": {
+        "supported": false,
+        "zero_wrong": true,
+        "net_gain": false,
+        "regressions": true,
+        "beats_zero_wrong": false
+      },
+      "process": {
+        "exit": 0,
+        "wall_s": 141.84865136500048,
+        "cpu_s": 820.9507639999999,
+        "peak_rss_kib": 3270044
+      }
+    },
+    "inkling3": {
+      "context": {
+        "correct_decisions": 11,
+        "correct_releases": 4,
+        "wrong_releases": 1,
+        "holds": 11,
+        "by_stratum": {
+          "supported": {
+            "total": 8,
+            "correct": 4,
+            "wrong_releases": 0,
+            "holds": 4
+          },
+          "unchanged": {
+            "total": 4,
+            "correct": 4,
+            "wrong_releases": 0,
+            "holds": 4
+          },
+          "unsupported": {
+            "total": 4,
+            "correct": 3,
+            "wrong_releases": 1,
+            "holds": 3
+          }
+        },
+        "raw_exact": 15,
+        "restricted_exact": 15,
+        "raw_invalid": 0,
+        "explicit_both_hold": 0,
+        "disagreement": 11,
+        "cpu_s": 1869.2145999999993,
+        "wall_s": 336.72671,
+        "tokens": 5318
+      },
+      "state": {
+        "correct_decisions": 11,
+        "correct_releases": 3,
+        "wrong_releases": 0,
+        "holds": 13,
+        "by_stratum": {
+          "supported": {
+            "total": 8,
+            "correct": 3,
+            "wrong_releases": 0,
+            "holds": 5
+          },
+          "unchanged": {
+            "total": 4,
+            "correct": 4,
+            "wrong_releases": 0,
+            "holds": 4
+          },
+          "unsupported": {
+            "total": 4,
+            "correct": 4,
+            "wrong_releases": 0,
+            "holds": 4
+          }
+        },
+        "raw_exact": 13,
+        "restricted_exact": 13,
+        "raw_invalid": 0,
+        "explicit_both_hold": 0,
+        "disagreement": 13,
+        "cpu_s": 2202.6315,
+        "wall_s": 393.80091000000004,
+        "tokens": 6972
+      },
+      "gains": 1,
+      "losses": 1,
+      "gate": false,
+      "gates": {
+        "supported": false,
+        "zero_wrong": true,
+        "net_gain": false,
+        "regressions": true,
+        "beats_zero_wrong": true
+      },
+      "process": {
+        "exit": 0,
+        "wall_s": 736.169919203001,
+        "cpu_s": 4077.485221,
+        "peak_rss_kib": 7484404
+      }
+    }
+  },
+  "controls": 7
+}

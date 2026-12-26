@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 202 |
-| `techniques` | 207 |
-| `results` | 184 |
-| `limitations` | 153 |
+| `papers` | 204 |
+| `techniques` | 209 |
+| `results` | 191 |
+| `limitations` | 159 |
 | `artifacts` | 113 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 294 |
+| `experiments` | 295 |
 | `discoveries` | 30 |
-| `runs` | 286 |
-| `preregistrations` | 294 |
+| `runs` | 287 |
+| `preregistrations` | 295 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 294 (9 planned, 60 development completed, 47 held-out completed). Runs: 286 (280 completed, 6 aborted).
+Experiments: 295 (9 planned, 60 development completed, 47 held-out completed). Runs: 287 (281 completed, 6 aborted).
 
 ## Negative and cautionary results
 
@@ -352,5 +352,6 @@ A negative result is retained; it is not a missing experiment.
 | X290 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Full topological exact re-evaluation; explicit version selection plus value-equality matching | Version-aware truth maintenance and incremental dependency relabeling | dev_completed | not recorded | [run](../runs/X290-dev-001/README.md) · [protocol](justification-ledger-proving-ground.md) |
 | X291 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same source span and candidate slot schema, target-only and history lexical policies | Source-span routing into one typed world-state slot | dev_completed | not recorded | [run](../runs/X291-dev-001/README.md) · [protocol](sgd-slot-routing.md) |
 | X292 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Matched learned span enumerator; lexical and learned factorized slot selection; no-span hold; frozen calibrated thresholds. | Joint source-grounded text memory mutation proposal | completed | not recorded | [run](../runs/X292-heldout-001/README.md) · [protocol](sgd-mutation-proposal.md) |
-| X293 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Always hold, factorized top proposal, deterministic same-prior-value hold, equal candidate model prompt without prior state. | Actual small-model mutation reranking with prior authoritative state | planned | — | planned; no run |
+| X293 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Always hold, factorized top proposal, deterministic same-prior-value hold, equal candidate model prompt without prior state. | Actual small-model mutation reranking with prior authoritative state | dev_completed | not recorded | [run](../runs/X293-dev-001/README.md) · [protocol](sgd-model-mutation-rerank.md) |
 | X294 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same X292 factorized proposals with confidence, same-prior-value rejection, supportedness head, all hold and hash-ranked review. | Out-of-fold correctness admission and budgeted review of memory proposals | planned | — | planned; no run |
+| X295 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Blind apply, verified updates with stale retention, global invalidation, candidate-only invalidation and privileged oracle changed-slot mas… | Rolling source-grounded memory projection under partial review | planned | — | planned; no run |

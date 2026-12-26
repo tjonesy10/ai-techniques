@@ -4,6 +4,8 @@ Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashbo
 
 - [Dialogue confidence review](dst-confidence-review.md): 2024 source tuned Llama3-8B combined ECE .018 vs .164 raw softmax, AUC .725 vs .722; GPT4 verbal ~.54. Self-probing can degrade; no operational admission test. Proposed same-forward logits then separately calibrated selective evaluation.
 
+- [X293 actual mutation proposals](../runs/X293-dev-001/README.md): candidate ceiling 7/8; dory1 8→8/16, state supported 0/8, wrong 0, gate False; inkling3 11→11/16, state supported 3/8, wrong 0, gate False. 128 actual forwards; seven controls; no power or authority. X294 learned admission and X295 rolling state next.
+
 - [StateGraph primary review](stategraph-review.md): author-reported 79.5 impact F1 vs 64.3 CUPMem, edge recall only 62.5%; full 12.5K tokens/92s per case, action evaluation omitted. Next distinguish learned dependency discovery from X290 exact propagation; no code found or local reproduction.
 
 - [Schema-Mem primary review](schema-mem-review.md): source-reported fact extraction86.4% supported, judged update correctness .75; Qwen3B LongMemEval .16. Ingest vs response costs trade off; derived token/time break-even depend on query/utterance ratio. No code found or local reproduction.
