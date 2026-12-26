@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 69 |
 | `architectures` | 65 |
 | `relationships` | 32 |
-| `experiments` | 108 |
+| `experiments` | 109 |
 | `discoveries` | 24 |
 | `runs` | 102 |
-| `preregistrations` | 108 |
+| `preregistrations` | 109 |
 | `replications` | 5 |
 | `frontier_points` | 145 |
 
-Experiments: 108 (7 planned, 60 development completed, 36 held-out completed). Runs: 102 (101 completed, 1 aborted).
+Experiments: 109 (8 planned, 60 development completed, 36 held-out completed). Runs: 102 (101 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -168,3 +168,4 @@ A negative result is retained; it is not a missing experiment.
 | X106 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Zero-shot, static five-shot, retrieval five-shot, logistic character TF-IDF, fixed lexical, same exact argument gate. | Few-label narrow task specialization: fixed LoRA versus prompts and simple baselines | Gate fails: at 50 labels LoRA 31/96 vs logistic 64/96 and zero-shot 35/96. OOS 0/16 vs 16/16, malformed 11/16 vs 12/16; batch throughput 49.6ms/request passes. At 200 LoRA 43/64 known vs logistic 36 but 39 vs 20 wrong a… | Candidate 229.619s internal, 234.103s shell, peak 3,048,168 KiB. Audit 0.124s, 50-label repeat 18.040s; download/install/pretraining/review/power unmeasured. | [run](../runs/X106-dev-001/README.md) · [protocol](few-label-specialization-experiment.md) |
 | X107 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Greedy checked/unverified, sample majority, uniform checked, exact scan first and ambiguity proof, equal allocated draws. | Budget-matched compact test-time search with independent verifier | Primary fails: model checked8 22 correct/10 wrong vs greedy 8/8, uniform 20/17; exact scan 107/21; proof 92/0, 36 abstain. Adaptive 852 draws vs fixed1024 (-16.8%, gate20% fails), matched random 21/9. Exact proof prefer… | Model setup+pool 50.837s, exact-safe 0.034416s; full candidate 56.022s shell peak 1207220 KiB; independent audit 0.228s internal (signature setup excluded), 8-task repeat 3.030s;… | [run](../runs/X107-dev-001/README.md) · [protocol](tiny-verified-search-experiment.md) |
 | X108 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Frozen student and teacher, direct gold, direct on student prefixes, teacher gold prefix, teacher on-policy prefix. | Small policy on-policy corrective distillation and stop behavior | Gate failed: teacher-on 0/72 vs teacher-off 0 and direct-on 2; stop 0/72. Teacher baseline 0/72 and stop 0/72; strict composition weak. Require teacher competence gate. | Full candidate 464.753s internal, 469.410s shell peak 2596620 KiB; 240 teacher contexts per soft arm; audit 0.101s; no watts or USD. | [run](../runs/X108-dev-001/README.md) · [protocol](tiny-token-distillation-experiment.md) |
+| X109 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Dense activations, PCA64, random projection64, frozen TopK, L1/top16, char TF-IDF; same support. | Sparse probes on real compact language-model activations under induced rare intents | planned | — | planned; no run |

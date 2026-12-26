@@ -8,7 +8,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
-- Latest completed work: [X100](../runs/X100-dev-001/README.md) synthetic sparse autoencoder rare-factor recovery. TopK skew recovered 13/48 rare vs uniform 44/48 even as EV improved .8713→.9003; L1 EV .9172 but 0 rare, 16.82 active vs TopK3. Skew rare balanced accuracy .621, gate fails. 55,296 independent code/recon rows and seven corruptions; all 216 arrays exact full repeat. Next controlled rare feature retention on real pinned text activations, active discriminating evidence from X107, or X77.
+- Latest completed work: [X100](../runs/X100-dev-001/README.md) synthetic sparse autoencoder rare-factor recovery. TopK skew recovered 13/48 rare vs uniform 44/48 even as EV improved .8713→.9003; L1 EV .9172 but 0 rare, 16.82 active vs TopK3. Skew rare balanced accuracy .621, gate fails. 55,296 independent code/recon rows and seven corruptions; all 216 arrays exact full repeat. Next [X109 preregistered](text-activation-sparse-probe-experiment.md): actual SmolLM2 layer15 embeddings and rare BANKING77 probes; active discriminating evidence from X107 or X77 also open.
 
 - Earlier completed work: [X108](../runs/X108-dev-001/README.md) actual compatible 360M→135M restricted-logit distillation, matched 240 teacher contexts per arm. Gate failed: teacher-on 0/72 vs teacher-off 0 and direct-on 2; stop 0/72. Teacher baseline 0/72 and stop 0/72; strict composition weak. Require teacher competence gate. Teacher is not competent here; direct supervision stopping does not yield robust composition. 432 held-out decisions and 480 teacher context receipts audited. X100 rare-factor recovery followed.
 
