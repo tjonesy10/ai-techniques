@@ -1,0 +1,23 @@
+# X197: compact quantized NLI over retrieved scientific rationales
+
+X196 retrieved complete annotated rationales for 133/188 positive claims within three abstract proposals × three sentence proposals, without predicting source stance. Test whether a local 6-layer cross-encoder can add useful semantic discrimination, while retaining an independent exact source-set check. This is a reused SciFact official dev census (new stance task, not an independent untouched dataset); no fine-tuning or threshold selection. Scientific claim-document relation not global truth, no clinical use. Model trained SNLI/MultiNLI per model card; unknown base pretraining exposure.
+
+## Model and source
+
+Use pinned Hugging Face cross-encoder/nli-MiniLM2-L6-H768, publisher Apache-2.0, ONNX quint8 AVX2 checkpoint, 6 layers × width768, trained SNLI/MultiNLI. Pin config, tokenizer.json, tokenizer config, README, ONNX bytes. Use ONNX Runtime CPU only (2 intra-op, 1 inter-op), tokenizers serialized fast tokenizer, right truncation only first sequence to max256; pad to batch longest (pad ID1), paired sequences premise then hypothesis, batch8 in lexical task-ID order. Export logits in official config order CONTRADICT/SUPPORT/NEI. Use stable softmax, argmax (smallest index tie), fixed confidence .90. Empty premise control: hypothesis alone as second sequence but same pair wrapper. Local weights only, no third-party code or external inference. Synthetic preflight does not evaluate target.
+
+## Inputs and measurements
+
+All 300 development claims. Known-source pairs = every unique annotated cited doc ID, including all gold evidence keys, assert gold keys subset of cited docs; labels are per claim/doc SUPPORT, CONTRADICT, otherwise NEI only for cited nonpositive doc; never assign NEI to a retrieved uncited document. Build tasks:
+- empty premise once per claim, shared over all known-source pairs; no title or evidence;
+- top3 selected local BM25 sentences in original source order, with title separated by spaces, for every known cited pair and every X196 full-document BM25 top3 retrieved pair (deduplicate same pair and mode);
+- full title+abstract in original order on known pairs only, max256; count truncation;
+- gold oracle shortest minimal complete rationale set (tie lexicographic sentence index tuple) on labeled positive known sources, title included, no model use for deciding correct rationale. Oracle only diagnostic.
+
+Use X196 exact receipt digest; for a known pair not among top5 union, compute sentence BM25 directly. All source inputs are model premises, claim is hypothesis. Record selected indices, exact input hashes, raw and effective input token counts, truncation, scores and timing, model resource, source text bytes. When any premise truncates, conservatively do not count complete rationale receipt (could contain sufficient text but unverified here). For each known-source arm report accuracy, macro recall, class confusion and selective non-neutral release count, correct signed stance count, and strictly verified annotation-backed stance = correct non-neutral relation + complete annotated rationale within untruncated premise. Empty control cannot count as rationale-backed. Majorities NEI/support/contradict simple no-evidence baselines. Report full and oracle outcome separately. For end-to-end top3 docs, report number of positive claims with at least one correct signed stance and complete untruncated rationale vs X196 133 upper bound, and gated counterpart; count unannotated uncited proposals separately (not labeled wrong). Do not treat model probability as verified truth.
+
+Primary: top3 known-source stance accuracy >=10pp above empty premise; top3 within 5pp of full, effective input tokens <=.60× full over matched known pairs; among top3 confidence>=.9 nonneutral proposals, >=80% strict annotation-backed precision and >=20% positive known pair coverage. Also report non-neutral label precision alone. Independent audit gate. If fails, report model usefulness and no autonomous publication. 240s/3GiB each run; no paid API, no power.
+
+## Verification
+
+Audit reconstructed source/modes without importing runner inference pipeline: verify source pins, X196 receipt hash, sentence ordering, source IDs, input hash, truncation and token counts independently with separate tokenizer instance, softmax and argmax from exported logits, all known/end-to-end labels and rationale set containment. Verify exact repeated logits and receipts at same batches and runtime; no independent neural implementation claim. Reject six deliberate corruptions (pair ID, indices, input hash, effective tokens, logits nonfinite or wrong mapping, selected result/stance). Source text and checkpoints remain local, aggregate only.
