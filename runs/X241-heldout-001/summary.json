@@ -1,0 +1,316 @@
+{
+  "audit": {
+    "anchors": 499,
+    "controls_rejected": 6,
+    "counts": {
+      "all": {
+        "missed": 0,
+        "tp": 991,
+        "wrong": 3654
+      },
+      "logistic_05": {
+        "missed": 214,
+        "tp": 777,
+        "wrong": 163
+      },
+      "logistic_09": {
+        "missed": 449,
+        "tp": 542,
+        "wrong": 38
+      },
+      "nearest": {
+        "missed": 167,
+        "tp": 824,
+        "wrong": 449
+      }
+    },
+    "excluded": 0,
+    "independent_pair_checks": 4645
+  },
+  "eval_articles": 54,
+  "eval_excluded_docs": 0,
+  "eval_pairs": 4645,
+  "gate_pass": false,
+  "gates": {
+    "audit": true,
+    "f1_gain": true,
+    "precision": false,
+    "recall": true,
+    "support": true
+  },
+  "iterations": 14,
+  "model_bytes": 322755,
+  "peak_rss_kib": 190316,
+  "receipt_sha256": "f2ee365d9338cdd9448df947669d3f3c75dbfc8b24312374675f2d89e41508fa",
+  "repeat_receipt_equal": true,
+  "results": {
+    "all": {
+      "all": {
+        "accepted": 4645,
+        "anchors": 499,
+        "exact_anchors": 35,
+        "f1": 0.3516678495386799,
+        "gold": 991,
+        "missed": 0,
+        "precision": 0.21334768568353069,
+        "recall": 1.0,
+        "tp": 991,
+        "wrong": 3654
+      },
+      "by_type": {
+        "MeasuredEntity": {
+          "accepted": 2256,
+          "anchors": 499,
+          "exact_anchors": 45,
+          "f1": 0.3622504537205082,
+          "gold": 499,
+          "missed": 0,
+          "precision": 0.22118794326241134,
+          "recall": 1.0,
+          "tp": 499,
+          "wrong": 1757
+        },
+        "MeasuredProperty": {
+          "accepted": 1619,
+          "anchors": 452,
+          "exact_anchors": 31,
+          "f1": 0.33863519753719856,
+          "gold": 330,
+          "missed": 0,
+          "precision": 0.2038295243977764,
+          "recall": 1.0,
+          "tp": 330,
+          "wrong": 1289
+        },
+        "Qualifier": {
+          "accepted": 770,
+          "anchors": 322,
+          "exact_anchors": 48,
+          "f1": 0.34763948497854075,
+          "gold": 162,
+          "missed": 0,
+          "precision": 0.21038961038961038,
+          "recall": 1.0,
+          "tp": 162,
+          "wrong": 608
+        }
+      },
+      "nonoverlap": {
+        "accepted": 882,
+        "anchors": 83,
+        "exact_anchors": 6,
+        "f1": 0.31679389312977096,
+        "gold": 166,
+        "missed": 0,
+        "precision": 0.18820861678004536,
+        "recall": 1.0,
+        "tp": 166,
+        "wrong": 716
+      }
+    },
+    "logistic_05": {
+      "all": {
+        "accepted": 940,
+        "anchors": 499,
+        "exact_anchors": 260,
+        "f1": 0.8047643707923355,
+        "gold": 991,
+        "missed": 214,
+        "precision": 0.8265957446808511,
+        "recall": 0.7840565085771948,
+        "tp": 777,
+        "wrong": 163
+      },
+      "by_type": {
+        "MeasuredEntity": {
+          "accepted": 476,
+          "anchors": 499,
+          "exact_anchors": 344,
+          "f1": 0.8041025641025641,
+          "gold": 499,
+          "missed": 107,
+          "precision": 0.8235294117647058,
+          "recall": 0.7855711422845691,
+          "tp": 392,
+          "wrong": 84
+        },
+        "MeasuredProperty": {
+          "accepted": 311,
+          "anchors": 452,
+          "exact_anchors": 361,
+          "f1": 0.8268330733229329,
+          "gold": 330,
+          "missed": 65,
+          "precision": 0.8520900321543409,
+          "recall": 0.803030303030303,
+          "tp": 265,
+          "wrong": 46
+        },
+        "Qualifier": {
+          "accepted": 153,
+          "anchors": 322,
+          "exact_anchors": 253,
+          "f1": 0.7619047619047619,
+          "gold": 162,
+          "missed": 42,
+          "precision": 0.7843137254901961,
+          "recall": 0.7407407407407407,
+          "tp": 120,
+          "wrong": 33
+        }
+      },
+      "nonoverlap": {
+        "accepted": 159,
+        "anchors": 83,
+        "exact_anchors": 43,
+        "f1": 0.8184615384615385,
+        "gold": 166,
+        "missed": 33,
+        "precision": 0.8364779874213837,
+        "recall": 0.8012048192771084,
+        "tp": 133,
+        "wrong": 26
+      }
+    },
+    "logistic_09": {
+      "all": {
+        "accepted": 580,
+        "anchors": 499,
+        "exact_anchors": 204,
+        "f1": 0.6900063653723743,
+        "gold": 991,
+        "missed": 449,
+        "precision": 0.9344827586206896,
+        "recall": 0.5469223007063572,
+        "tp": 542,
+        "wrong": 38
+      },
+      "by_type": {
+        "MeasuredEntity": {
+          "accepted": 317,
+          "anchors": 499,
+          "exact_anchors": 284,
+          "f1": 0.7156862745098039,
+          "gold": 499,
+          "missed": 207,
+          "precision": 0.9211356466876972,
+          "recall": 0.5851703406813628,
+          "tp": 292,
+          "wrong": 25
+        },
+        "MeasuredProperty": {
+          "accepted": 189,
+          "anchors": 452,
+          "exact_anchors": 299,
+          "f1": 0.6936416184971098,
+          "gold": 330,
+          "missed": 150,
+          "precision": 0.9523809523809523,
+          "recall": 0.5454545454545454,
+          "tp": 180,
+          "wrong": 9
+        },
+        "Qualifier": {
+          "accepted": 74,
+          "anchors": 322,
+          "exact_anchors": 234,
+          "f1": 0.5932203389830508,
+          "gold": 162,
+          "missed": 92,
+          "precision": 0.9459459459459459,
+          "recall": 0.43209876543209874,
+          "tp": 70,
+          "wrong": 4
+        }
+      },
+      "nonoverlap": {
+        "accepted": 92,
+        "anchors": 83,
+        "exact_anchors": 31,
+        "f1": 0.6666666666666666,
+        "gold": 166,
+        "missed": 80,
+        "precision": 0.9347826086956522,
+        "recall": 0.5180722891566265,
+        "tp": 86,
+        "wrong": 6
+      }
+    },
+    "nearest": {
+      "all": {
+        "accepted": 1273,
+        "anchors": 499,
+        "exact_anchors": 189,
+        "f1": 0.7279151943462897,
+        "gold": 991,
+        "missed": 167,
+        "precision": 0.6472898664571878,
+        "recall": 0.8314833501513622,
+        "tp": 824,
+        "wrong": 449
+      },
+      "by_type": {
+        "MeasuredEntity": {
+          "accepted": 499,
+          "anchors": 499,
+          "exact_anchors": 404,
+          "f1": 0.8096192384769539,
+          "gold": 499,
+          "missed": 95,
+          "precision": 0.8096192384769539,
+          "recall": 0.8096192384769539,
+          "tp": 404,
+          "wrong": 95
+        },
+        "MeasuredProperty": {
+          "accepted": 452,
+          "anchors": 452,
+          "exact_anchors": 278,
+          "f1": 0.710997442455243,
+          "gold": 330,
+          "missed": 52,
+          "precision": 0.6150442477876106,
+          "recall": 0.8424242424242424,
+          "tp": 278,
+          "wrong": 174
+        },
+        "Qualifier": {
+          "accepted": 322,
+          "anchors": 322,
+          "exact_anchors": 132,
+          "f1": 0.5867768595041323,
+          "gold": 162,
+          "missed": 20,
+          "precision": 0.4409937888198758,
+          "recall": 0.8765432098765432,
+          "tp": 142,
+          "wrong": 180
+        }
+      },
+      "nonoverlap": {
+        "accepted": 215,
+        "anchors": 83,
+        "exact_anchors": 27,
+        "f1": 0.7401574803149606,
+        "gold": 166,
+        "missed": 25,
+        "precision": 0.6558139534883721,
+        "recall": 0.8493975903614458,
+        "tp": 141,
+        "wrong": 74
+      }
+    }
+  },
+  "shared_articles": 44,
+  "timing_seconds": {
+    "eval_features": 0.25163177300055395,
+    "eval_scoring": 0.09751269199841772,
+    "train_features": 0.36052722900058143,
+    "train_fit": 0.39219602000048326
+  },
+  "train_anchors": 883,
+  "train_articles": 76,
+  "train_excluded_docs": 0,
+  "train_gold": 1648,
+  "train_pairs": 8134
+}

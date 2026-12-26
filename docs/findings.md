@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 183 |
-| `techniques` | 182 |
+| `papers` | 184 |
+| `techniques` | 183 |
 | `results` | 152 |
 | `limitations` | 129 |
-| `artifacts` | 95 |
+| `artifacts` | 96 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 240 |
+| `experiments` | 241 |
 | `discoveries` | 27 |
-| `runs` | 234 |
-| `preregistrations` | 240 |
+| `runs` | 235 |
+| `preregistrations` | 241 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 240 (7 planned, 60 development completed, 39 held-out completed). Runs: 234 (229 completed, 5 aborted).
+Experiments: 241 (7 planned, 60 development completed, 39 held-out completed). Runs: 235 (230 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -300,3 +300,4 @@ A negative result is retained; it is not a missing experiment.
 | X238 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q09 I… | Manually annotated explicit direct send text; distinguish source ID from actual receipt | Bounded semantic tuple extraction on fresh same-task model traces | 3/5 gates; 8/8 visible result IDs, but semantic direct tuple parser5/21 matched,1 extra,16 missing;83.33% precision,23.81% recall; do not adopt. | not recorded | [run](../runs/X238-heldout-001/README.md) · [protocol](cooperation-first-release-semantic-transfer.md) |
 | X239 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | X238 parser, first two amounts in unit span, frozen NLI top and gated | Compact frozen NLI numeric claim proposal versus cheap span baselines | 3/5 gates; candidate pool21/21, first-two16/21 5 wrong vs NLI5/21 16 wrong; gated1/21 zero wrong, adoption fails. | not recorded | [run](../runs/X239-dev-001/README.md) · [protocol](cooperation-nli-typed-proposal-protocol.md) |
 | X240 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Frozen X238 regex parser and X239 first-two amounts selection | Fresh explicit numeric role binding and conflict abstention | 4/5 gates; typed21/24,1 wrong,95.45% precision,87.5% recall vs regex10/24 zero wrong, first-two14/24 10 wrong. Fails zero incorrect. | not recorded | [run](../runs/X240-heldout-001/README.md) · [protocol](cooperation-typed-role-binding-transfer.md) |
+| X241 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | All source candidate pairs, nearest span per type, fixed logistic 0.5/0.9 | Scientific quantity-scope relation linking with supplied spans | 4/5 gates: F1 80.48 vs 72.79; high confidence precision 93.45 vs 95 target, recall 54.69. Ten article nonoverlap slice F1 81.85 vs 74.02. | not recorded | [run](../runs/X241-heldout-001/README.md) · [protocol](measeval-quantity-scope-protocol.md) |
