@@ -20,7 +20,7 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `experiments` | 105 |
 | `discoveries` | 23 |
 | `runs` | 97 |
-| `preregistrations` | 103 |
+| `preregistrations` | 104 |
 | `replications` | 5 |
 | `frontier_points` | 123 |
 

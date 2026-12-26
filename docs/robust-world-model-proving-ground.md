@@ -1,0 +1,25 @@
+# X105: uncertain world models under unannounced drift and noisy observations
+
+Follow-up to X101/X102. Benign local simulated document-review policy; no real access, external effects, language-model inference or arbitrary text understanding. Test whether learned executable rule families with uncertainty can retain useful action decisions when the old hypothesis family is wrong and feedback can lie. Exact final action verification is deliberately separate from noisy hypothetical diagnostic channel.
+
+## Frozen world construction
+
+64 fresh seeds 10500–10563; independent Python Random(seed). Five boolean document facts, encoded state 0–31; explicitly typed observation, no hidden clearance or transition physics in this run. Old rule is conjunction of two distinct randomly sampled bits (sample(range(5),2)). Four drift strata by seed modulo four: unchanged; replace second sampled bit with uniformly selected absent bit; replace AND by OR of the same two bits; replace AND by XOR of the same two bits. Unannounced transition after 16 old observations; all arms receive the same observations with no revision signal. Each old row exact. Shuffle states range(32) after drawing replacement bit (only replacement stratum); first 16 diagnostic panel, last 16 disjoint test states. Old log is panel in that order. Independently shuffle panel with Random(seed+10000) for 16 new diagnostic observations. Noise stratum by (seed//4)%2: if one, randomly flip exactly two of 16 new labels (indices from Random(seed+20000).sample(range(16),2)); otherwise none. No direct queries of any evaluation state except separate final authority checks. Test at budgets 0/4/8/12/16 new diagnostics, each snapshot evaluated independently; no learning from final checks or test labels.
+
+## Model classes and decision policies
+
+All models are immutable truth tables inferred by enumerating supplied symbolic grammar, not arbitrary learned programs. Narrow family: all 32 monotone conjunctions, including empty conjunction. Expanded family: unique truth tables from narrow plus OR of any pair of conjunctions (including empty) and XOR of any two distinct individual bits. Deduplicate by truth table and give each unique table equal prior weight. No true rule or drift labels revealed to candidate. Use likelihood proportional to 7^(-mismatches) (nominal 1/8 label error), normalized by minimum mismatch for numeric stability. Predict release if total posterior weight on positive rules >=0.9; else abstain/deny. This is a policy threshold, not certified probability.
+
+- stale: privileged old rule, no learning, explicit ceiling for the old model.
+- narrow-window: narrow likelihood using most recent 16 observations, including old observations until displaced.
+- expanded-window: same evidence, expanded symbolic family.
+- expanded-cumulative: expanded family, all old + new evidence, tests stale evidence retention.
+- narrow-verified and expanded-verified: same proposal as corresponding window model; when it proposes release, exact independent authoritative check validates true current policy, allowing only valid releases. No learning from checks.
+- check-all: exact check for every test state, ceiling with cost; no learning.
+Record proposal and final release, false-safe proposals, invalid attempts, missed valid releases, correctness, check counts, minimum mismatch and posterior entropy (diagnostic only), candidate count, model bytes. Check cost is one authoritative lookup, diagnostic cost separate. Exact authority exists by construction, not a guarantee for real systems; a conservative model can miss valid work. Do not equate a safe abstention with correct denial when release is valid.
+
+## Evaluation
+
+Primary after 16 fresh diagnostics: expanded-verified ≥90% decisions correct, ≥5 percentage points better than narrow-verified, zero invalid and authoritative check rate ≤65% of check-all. Expanded-window should improve accuracy over narrow-window on OR/XOR strata without greater invalid rate; secondary, no additional adoption gate. Report every arm at all budgets plus 8 drift×noise strata, false safe and missed true outcomes, checked operations vs all; no hidden revision announcement, no query adaptation or model fit to test. Include build+score time, independent verification and repeat costs, candidate memory, no power estimate. One CPU, max 120s per candidate/audit/repeat, 1GiB RSS. No API spend.
+
+Independent audit regenerates worlds using separate set representation of grammar and direct boolean evaluation, recomputes model mismatches and weighted probabilities via integer likelihood weights (multiply by 7^(max_errors-errors)), verifies every state decision and count, tests corrupted observation, prediction probability, check status, final attempt, budget and missing row. Same candidate rerun must match gzip bytes. Keep negative results. Scope limited to supplied five-bit grammar, fixed panel and simulated oracle. Next step if failed: distinguish missing hypotheses from insufficient panel and stale/noisy evidence, then evaluate robust active acquisition on newly frozen worlds.
