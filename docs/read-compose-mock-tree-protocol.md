@@ -1,0 +1,14 @@
+# X334: Reading path types versus composing policy decisions
+
+Inspired by [Loop or Ask?](https://arxiv.org/abs/2612.40766v1). Use pinned BFCL public simulated GorillaFileSystem initial snapshots (same file as X319, new source-derived synthetic decision queries; not a new BFCL task-score claim). Structural preflight only: choose eight unique small nested tree structures, salted deterministic source order; two cases each of ALLOW, SOURCE_NOT_FILE, DEST_NOT_DIRECTORY and BOTH_FAIL. Alternate existing wrong type and absent-path synthetic perturbation within failure categories. Replace all directory/file names with sibling-local aliases not encoding type; omit file contents and user requests. Source tree is stipulated complete. Policy allows a mock operation only when source exact path is a file and destination exact path is a directory; this is a deliberately simplified decision, not real filesystem move or authorization semantics. No tools executed or host filesystem effects.
+
+For each case, 3 actual one-token forwards per backend: direct four-way reason decision, independent source path type read, independent destination path type read, with rotated A–D options. Compose the two model facts in code, abstain on invalid/UNKNOWN. Compare exact text-parsing baseline against both; synthetic tree extraction allows exact parsing and is deliberately included to avoid claiming a neural reader is necessary. Record fact accuracy, both-facts-correct cases where direct answer fails, direct/composed correct decisions, wrong ALLOW, prompt tokens and case CPU (sum of both subqueries for composed), full process wall/CPU/RSS. Separate fact errors from direct composition diagnostics; correct answers from two wrong facts are possible and do not establish correct reasoning. Native/restricted from same logits, not independent calls. Eight cases are exploratory, not independent population estimate.
+
+Use pinned Dory and Inkling 1024 capacity-checked probe, source manifest frozen before inference. 48 total actual forwards, no model updates, paid compute or power. Per-model restricted gates: at least 14/16 fact reads correct; composed no lower correctness and at least two more correct than direct; zero composed wrong ALLOW; composed case CPU <=2x direct. Baseline exact parser must be reported (expected trivial on this representation). No adoption merely from beating direct. Recompute score from raw readouts; corrupted copy rejected.
+
+```sh
+python -m tools.x334_read_compose --source /tmp/bfcl-multi --workspace /path/to/models --output /tmp/x334 --backend dory1
+python -m tools.x334_read_compose --source /tmp/bfcl-multi --workspace /path/to/models --output /tmp/x334 --backend inkling3
+python -m tools.x334_read_compose --source /tmp/bfcl-multi --output /tmp/x334 --score
+python -m tools.x334_read_compose --source /tmp/bfcl-multi --output /tmp/x334 --audit
+```
