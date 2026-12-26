@@ -18,7 +18,7 @@ Current ledger counts are generated from the JSONL files. See [docs/findings.md]
 python3 tools/build_findings.py --summary
 ```
 
-Ledger counts are generated. After merging current `main`, the lab records 14 questions, 67 papers, 67 techniques, 87 experiments, 81 runs, 87 preregistrations, 5 replication audits and 16 frontier points. Those numbers go stale if the ledgers change; [docs/findings.md](docs/findings.md) is the checkable source.
+Do not maintain a second count here. The command above and the [generated scoreboard](docs/findings.md) report the current ledgers.
 
 ## What we have learned so far
 
@@ -32,6 +32,21 @@ The [findings scoreboard](docs/findings.md) lists every experiment with its base
 - Local CPU efficiency: X79 GGUF Q8_0 and Q4_K_M stayed within 1.05× FP16 WikiText perplexity and reduced model bytes; Q8_0 was fastest on this VM. X78 speculative decoding matched greedy outputs and was slower. Wall energy remains unknown.
 - Durability and verification harnesses have local positive results on synthetic fixtures (X08, X11, X14, X21). Those are cooperating local systems, not production exactly-once or 20 W evidence.
 - X80 retrospective off-policy evaluation on X55 receipts: doubly robust estimates reduced RMSE versus IPS under positive support, but a direct model was best for one target, and zero overlap required abstention. This is not a new holdout or an authorization result.
+
+### Current engineering conclusions
+
+These are the most relevant experiments for putting the pieces together. Each measures a specific workload, not general intelligence.
+
+| Design decision | Strongest bounded evidence | What is still missing |
+|---|---|---|
+| Keep a lossless, versioned record beneath neural memory. | [X117](runs/X117-dev-001/README.md): after repeated edits/rollback, exact archive retained 256/256 untouched facts; coupled neural memory retained 1/256. [X124](runs/X124-heldout-001/README.md): predicate-aware invalidation handled thousands of changing rules with 78.52% less reevaluation. | Accurate interpretation and recall of changing open-ended text; deletion and access control across all caches. |
+| Give the agent an explicit world state, durable actions and verifiable receipts. | [X215](runs/X215-heldout-001/README.md): exact vendor-policy decisions from controlled template text. [X229](runs/X229-heldout-001/README.md): 17,457 canonical receipts and 14,534 planned intents matched independent reference over two fresh 84-business-day synthetic histories. | Transfer to uncontrolled language, new policy families, independent real service effects and genuine human review. The histories are simulated. |
+| Evaluate specialist modules and the router separately. | [X300](runs/X300-heldout-001/README.md): three actual released weight-space-programmed neural modules composed correctly on 48 typed examples; final-only scoring missed 42/144 injected faults. Independent intermediate checks caught all 144. | Classical pipeline was roughly 196 times faster than neural forward on these tiny typed tasks. Neural modules must earn their place; text routing and candidate generation are unsolved. |
+| Use cheap rules before costly model inference, not after. | [X307](runs/X307-dev-001/README.md): 19/24 correct, zero observed wrong, five held, executing 38 instead of 48 enhanced Dory forwards; 37.19 CPU seconds per correct release including model load/setup. | Gold/swap candidates were supplied. End-to-end argument generation does not inherit the same coverage or correctness. |
+| Make missing candidates visible. | [X309](runs/X309-heldout-001/README.md): source-only literal candidate recall was 20/66 on live BFCL requests; 44/66 lacked at least one correct field value. | Better source-backed value generation, current intent, clarification and independent semantic verification. |
+| Treat actual runtime as part of architecture. | [X271](runs/X271-dev-001/README.md): Dory and Inkling ran through the same CPU harness, with different quality/cost tradeoffs. [X275](runs/X275-heldout-001/README.md): selective depth cut CPU against fixed four-loop Dory but did not beat one loop on CPU per correct. | Held-out quality across diverse long-running jobs, actual end-to-end resource use, and eventual whole-system watts. |
+
+The working integration hypothesis is an [evidence-first compound architecture](docs/evidence-first-compound-architecture.md). It is not a claim that the complete system works. The immediate bottleneck is translating natural language to the right typed candidate and obtaining evidence for it, not adding more layers to an exact solver. The research priority is to measure how well this bridge generalizes, then reassemble the verified parts into a durable text-first agent.
 
 No system has achieved the 20 W target. Wall-power measurement remains deferred. Public held-out slices are not secret tests. Source-reported paper numbers are not independent reproductions.
 
