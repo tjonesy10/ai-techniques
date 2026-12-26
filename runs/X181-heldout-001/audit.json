@@ -1,0 +1,36 @@
+{
+  "status": "aborted",
+  "corpus": "wiki",
+  "fits": 9,
+  "training_predictions": 1179648,
+  "corruptions_rejected": 6,
+  "pairs": [
+    {
+      "seed": 313,
+      "unique": 22059,
+      "dense_nll": 5.268396511673927,
+      "lazy_nll": 5.268396370112896,
+      "control_nll": 5.268396504223347,
+      "state_ratio": 1.1176466364364213,
+      "whole_ratio": 1.073258877619802,
+      "fit_ratio": 1.0781829992244545,
+      "grad_ratio": 0.016312390565872192,
+      "state_gate": false
+    },
+    {
+      "seed": 317,
+      "unique": 22011,
+      "dense_nll": 5.217246674001217,
+      "lazy_nll": 5.217246565967798,
+      "control_nll": 5.2172466814517975,
+      "state_ratio": 1.1176466364364213,
+      "whole_ratio": 1.073258877619802,
+      "fit_ratio": 1.346300769617013,
+      "grad_ratio": 0.01625727117061615,
+      "state_gate": false
+    }
+  ],
+  "exact_repeats": 3,
+  "full_gate": null,
+  "reason": "TinyShakespeare fourth disjoint evaluation requires 128 test windows; only 5 remain after three prior 128-window draws; no Shakespeare scored receipt."
+}

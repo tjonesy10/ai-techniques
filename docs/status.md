@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X181](../runs/X181-heldout-001/README.md): aborted two-corpus experiment; Shakespeare fourth disjoint test window impossible (only five left). Nine WikiText fits retain NLL, sparse gradients 1.63% dense, but lazy table state +11.8%, whole optimizer +7.3%, mean fit slower. Both state gates fail; capacity rounds to all rows. Six corruptions, three exact repeats, partial independent audit. Next preflight, larger matched table and bounded growth.
+
 - [X180](../runs/X180-dev-001/README.md): exact lazy rowwise AdamW synthetic sparse access, 16/16 mathematical+payload/time gates, max error 1.44e-15, 45.1–82.4% less state payload and 42.9–87.2% less measured active time incl final flush. Approx Python state <= dense only 8/16; naive skip changes weights .118–.147. 48 runs, 73,728 scalar replays, six corruptions, exact repeat. Next actual tiny neural model and compact state.
 
 - [X179](../runs/X179-dev-001/README.md): actual O_DIRECT extent reads virtual ext4, computed nominal deadline exposure; grouping 0/8 gates, ~2x packed direct reads. Partition 15/24 incl identical packed control noise; separate batch6 partition 4/4 reduces computed exposure, slightly more reads. Packed fastest overall read prep. 217,784 actual 4KiB reads, 18,432 step receipts, six corruptions, exact semantic repeat, no GPU/physical SSD claim. Next concurrent reads and compute overlap.

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X181: Actual sparse neural table training with exact lazy optimizer</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X181: Actual sparse neural table training with exact lazy optimizer</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade D — D single development run or weak verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Exact lazy zero-gradient rowwise AdamW with contiguous active-row state reduces real neural lookup training optimizer allocation while retaining heldout next-token quality.</p>
+<p><strong>Baseline.</strong> Dense rowwise AdamW, sparse gradient densified with same optimizer control</p>
+<p><strong>Acceptance.</strong> All lazy paired NLL &lt;=dense+.02; state &lt;=.75x in all four; whole optimizer lower, mean fit &lt;=1.25x/dense per corpus, causal &lt;=1e-6; exact repeats/independent audits</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q01: Can a useful continuously available system approach 20 W average wall power without outsourcing its work?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li><li>Q20: Which native low-bit, hybrid recurrent-attention, recurrent-depth, conditional/offloaded and mutable-memory architectures maximize verified useful text capability at measured complete inference RAM budgets?</li></ul></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>
