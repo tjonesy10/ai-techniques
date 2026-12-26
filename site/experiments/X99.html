@@ -19,11 +19,12 @@
   </nav>
 </header>
 <main>
-<p class='muted'>Grade — — ungraded planned work</p>
+<p class='muted'>Grade B — B held-out, independently recounted, single split</p>
 <div class='card'><h2>Hypothesis</h2><p>Local retrieval-trained encoders or fixed BM25+dense fusion improve macro nDCG and recall at bounded resource cost.</p>
 <p><strong>Baseline.</strong> BM25, equally weighted TF-IDF word and character cosine; MiniLM as lightweight dense comparator.</p>
 <p><strong>Acceptance.</strong> Each candidate &gt;=+0.05 nDCG@10 vs BM25, no worse recall@10, median single query &lt;=100ms, checkpoint plus raw vectors &lt;=256MiB, indexing &lt;=120s.</p></div>
 <div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X99-heldout-001</code></p><p>MiniLM + BM25 RRF passed the registered task-specific gate: nDCG@10 .86507 vs BM25 .81375 (+.05132), recall .92083 vs .88958, 74 vs 72 hit queries, build 18.796s, median 2.98ms. ModernBERT + BM25 has highest nDCG .87815 and recall .93333, 75/80 hits, but build148.49s exceeds 120s gate. Standalone MiniLM/ModernBERT gains .03770/.04619 miss +.05 gate. TF-IDF .85900 is competitive with the standalone models and cheaper to build. No broad claim; try full corpus and a new domain, and compare cheaper text-first hybrids.</p><p class='muted'>Report: runs/X99-heldout-001/README.md</p><p class='muted'>Protocol: docs/local-embedding-retrieval-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
 </main>
 <footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
 </body>

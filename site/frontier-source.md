@@ -172,3 +172,48 @@ Scope: X61 same 4000 eligible public rows, logical form correctness, rounded sco
 |---|---|---|---|---|---|---|
 | lexical | [X61](../runs/) / RUN-X61-heldout-001 | 2561 logical_correct | 0.248 seconds | measured | yes | — |
 | learned | [X61](../runs/) / RUN-X61-heldout-001 | 2846 logical_correct | 0.626 seconds | measured | yes | — |
+
+## x99-retrieval-build
+
+![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)
+
+Scope: Model load and 601-document index build, hybrid sum; same relevance-conditioned 80-query slice, no power..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| bm25 | [X99](../runs/) / RUN-X99-heldout-001 | 0.8137527399660112 ndcg_at_10 | 0.040304152999851794 seconds | measured | yes | — |
+| tfidf | [X99](../runs/) / RUN-X99-heldout-001 | 0.8589991177519124 ndcg_at_10 | 0.7474605029997292 seconds | measured | yes | — |
+| mini | [X99](../runs/) / RUN-X99-heldout-001 | 0.8514514897497671 ndcg_at_10 | 18.75575088000005 seconds | measured | no | FP-X99-x99-retrieval-build-tfidf |
+| modern | [X99](../runs/) / RUN-X99-heldout-001 | 0.8599443158933784 ndcg_at_10 | 148.44948401400006 seconds | measured | no | FP-X99-x99-retrieval-build-hybrid_mini |
+| hybrid_mini | [X99](../runs/) / RUN-X99-heldout-001 | 0.8650737957381784 ndcg_at_10 | 18.796055032999902 seconds | measured | yes | — |
+| hybrid_modern | [X99](../runs/) / RUN-X99-heldout-001 | 0.8781497087625937 ndcg_at_10 | 148.48978816699992 seconds | measured | yes | — |
+
+## x99-retrieval-payload
+
+![x99-retrieval-payload frontier](frontier/x99-retrieval-payload.svg)
+
+Scope: Checkpoint plus dense vectors, sparse arrays/vocabulary estimate; excludes tokenizer/runtime/corpus; same relevance-conditioned 80-query slice, no power..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| bm25 | [X99](../runs/) / RUN-X99-heldout-001 | 0.8137527399660112 ndcg_at_10 | 464792 bytes | estimated | yes | — |
+| tfidf | [X99](../runs/) / RUN-X99-heldout-001 | 0.8589991177519124 ndcg_at_10 | 11959490 bytes | estimated | yes | — |
+| mini | [X99](../runs/) / RUN-X99-heldout-001 | 0.8514514897497671 ndcg_at_10 | 23949189 bytes | estimated | no | FP-X99-x99-retrieval-payload-tfidf |
+| modern | [X99](../runs/) / RUN-X99-heldout-001 | 0.8599443158933784 ndcg_at_10 | 152182691 bytes | estimated | no | FP-X99-x99-retrieval-payload-hybrid_mini |
+| hybrid_mini | [X99](../runs/) / RUN-X99-heldout-001 | 0.8650737957381784 ndcg_at_10 | 24413981 bytes | estimated | yes | — |
+| hybrid_modern | [X99](../runs/) / RUN-X99-heldout-001 | 0.8781497087625937 ndcg_at_10 | 152647483 bytes | estimated | yes | — |
+
+## x99-retrieval-query-latency
+
+![x99-retrieval-query-latency frontier](frontier/x99-retrieval-query-latency.svg)
+
+Scope: First 20 fixed queries, warm encode/score/rank; excludes build; same relevance-conditioned 80-query slice, no power..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| bm25 | [X99](../runs/) / RUN-X99-heldout-001 | 0.8137527399660112 ndcg_at_10 | 0.00020924799991917098 seconds | measured | yes | — |
+| tfidf | [X99](../runs/) / RUN-X99-heldout-001 | 0.8589991177519124 ndcg_at_10 | 0.0126513170000635 seconds | measured | no | FP-X99-x99-retrieval-query-latency-hybrid_mini |
+| mini | [X99](../runs/) / RUN-X99-heldout-001 | 0.8514514897497671 ndcg_at_10 | 0.0027689129999544093 seconds | measured | yes | — |
+| modern | [X99](../runs/) / RUN-X99-heldout-001 | 0.8599443158933784 ndcg_at_10 | 0.020487234500023987 seconds | measured | no | FP-X99-x99-retrieval-query-latency-hybrid_mini, FP-X99-x99-retrieval-query-latency-hybrid_modern |
+| hybrid_mini | [X99](../runs/) / RUN-X99-heldout-001 | 0.8650737957381784 ndcg_at_10 | 0.002979083500122215 seconds | measured | yes | — |
+| hybrid_modern | [X99](../runs/) / RUN-X99-heldout-001 | 0.8781497087625937 ndcg_at_10 | 0.019814506000102483 seconds | measured | yes | — |
