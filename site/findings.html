@@ -126,7 +126,7 @@
 <tr><td><a href='experiments/X104.html'>X104</a></td><td class='grade'>C</td><td>heldout_completed</td><td>Both preregistered adoption gates fail: at 128 labels joint TFM .86062 AUC vs one-hop .86647; joint ExtraTrees .86006, TFM +.00057 but 7.8x median fit+cold. Prefer cheap SQL one-hop before extra complexity.</td></tr>
 <tr><td><a href='experiments/X105.html'>X105</a></td><td class='grade'>C</td><td>dev_completed</td><td>Gate fails: expanded verified 878/1024 (85.74%) vs narrow verified 740/1024, zero invalid, 305 checks vs 1024 check-all. 146 valid releases missed; check-all preferable when cheap. Cumulative stale evidence degrades results.</td></tr>
 <tr><td><a href='experiments/X106.html'>X106</a></td><td class='grade'>C</td><td>dev_completed</td><td>Gate fails: at 50 labels LoRA 31/96 vs logistic 64/96 and zero-shot 35/96. OOS 0/16 vs 16/16, malformed 11/16 vs 12/16; batch throughput 49.6ms/request passes. At 200 LoRA 43/64 known vs logistic 36 but 39 vs 20 wrong accepts. Prefer cheap candidate with independent semantic checks.</td></tr>
-<tr><td><a href='experiments/X107.html'>X107</a></td><td class='grade'>—</td><td>planned</td><td>planned</td></tr>
+<tr><td><a href='experiments/X107.html'>X107</a></td><td class='grade'>C</td><td>dev_completed</td><td>Primary fails: model checked8 22 correct/10 wrong vs greedy 8/8, uniform 20/17; exact scan 107/21; proof 92/0, 36 abstain. Adaptive 852 draws vs fixed1024 (-16.8%, gate20% fails), matched random 21/9. Exact proof preferred.</td></tr>
 <tr><td><a href='experiments/X108.html'>X108</a></td><td class='grade'>—</td><td>planned</td><td>planned</td></tr>
 </table>
 </main>

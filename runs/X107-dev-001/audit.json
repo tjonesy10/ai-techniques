@@ -1,0 +1,22 @@
+{
+  "tasks": 128,
+  "policy_decisions": 2304,
+  "logit_checks": 4416,
+  "logical_program_domain_pairs_covered": 1024000,
+  "unique_signature_input_evaluations": 8000,
+  "distinct_semantic_programs": 39,
+  "conditional_contexts": 424,
+  "scope": "independent public specification, sampling, full-domain semantic, proof and metric audit; not an independent transformer implementation",
+  "rejected": [
+    "example",
+    "sample",
+    "conditional",
+    "selection",
+    "proof",
+    "missing",
+    "resource-count",
+    "aggregate"
+  ],
+  "audit_s": 0.22794384100006937,
+  "receipt_sha256": "8c1b3a7ba48fa30b7d47fc4366b2f16fc528200818869a065ca19edcd105bc63"
+}

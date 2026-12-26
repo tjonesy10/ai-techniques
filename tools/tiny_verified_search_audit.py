@@ -101,7 +101,7 @@ def audit(data):
         need(math.isclose(totals[key],m['check_s'],rel_tol=1e-9,abs_tol=1e-12),'time totals')
     need(data['first_tokens']==ft and data['second_tokens']==tt and data['second_contexts']==contexts,'context totals')
     need(counts['all:model-verified/8']['draws']==counts['all:matched-random']['draws'],'draw equality')
-    return dict(tasks=128,policy_decisions=decisions,logit_checks=prob_checks,full_domain_program_checks=oracle_checks,
+    return dict(tasks=128,policy_decisions=decisions,logit_checks=prob_checks,logical_program_domain_pairs_covered=oracle_checks,unique_signature_input_evaluations=len(PROGRAMS)*len(D),
                 distinct_semantic_programs=len(set(SIGNATURE.values())),conditional_contexts=contexts,
                 scope='independent public specification, sampling, full-domain semantic, proof and metric audit; not an independent transformer implementation')
 def main():

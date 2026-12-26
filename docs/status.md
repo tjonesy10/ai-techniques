@@ -8,7 +8,9 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
-- Latest completed work: [X106](../runs/X106-dev-001/README.md) real local SmolLM2-135M LoRA label ladder. At 50 labels, exact typed 31/96 vs logistic 64/96 and frozen zero-shot 35/96; 0/16 unfamiliar rejection vs logistic 16/16, 45 vs 20 wrong accepts. At 200 LoRA 43/64 known vs logistic 36, but 39 wrong accepts. 2,208 decisions audited, eight controls, same-seed adapter and 96 logit vectors independently re-executed in separate process. Gate fails; favor cheap candidate plus independent semantic verification. X107 checked search and X108 corrective distillation remain planned.
+- Latest completed work: [X107](../runs/X107-dev-001/README.md) real 135M two-step constrained search, 128 finite program tasks. Checked model 8 guesses found 22 correct and 10 wrong vs uniform 20/17 and greedy 8/8; gate fails. Exact scan + identifiability 92 correct/0 wrong/36 abstain in .0344s (model pool 50.84s). Rich examples uniquely identified all 64 target pairs within finite grammar; narrow only 28. 2,304 decisions audited, eight controls, 272 repeated logits exact. Active disambiguation and X108 distillation next.
+
+- Latest completed work: [X106](../runs/X106-dev-001/README.md) real local SmolLM2-135M LoRA label ladder. At 50 labels, exact typed 31/96 vs logistic 64/96 and frozen zero-shot 35/96; 0/16 unfamiliar rejection vs logistic 16/16, 45 vs 20 wrong accepts. At 200 LoRA 43/64 known vs logistic 36, but 39 wrong accepts. 2,208 decisions audited, eight controls, same-seed adapter and 96 logit vectors independently re-executed in separate process. Gate fails; favor cheap candidate plus independent semantic verification. X107 checked search followed; X108 corrective distillation remains planned.
 
 - Maintainer added [relational/tabular foundation models](relational-tabular-foundation-models.md): 15 selected paper reviews, 40 discovery candidates, X103 local tabular context budget completed, X104 relational representation completed, X105 robust world-model learning completed. Check local checkpoint license and CPU readiness before testing.
 - Ledger counts: run `python3 tools/build_findings.py --summary` or read [findings.md](findings.md). Do not copy older narrative counts forward.
@@ -30,7 +32,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Next priorities
 
-- Maintainer supplied tiny model gain examples; [tiny model improvement](tiny-model-improvement.md) checks ten primary papers plus FunctionGemma model card, completed X106; X107–X108 planned. Prioritize narrow specialization, full tool trajectories, checked search and measured stopping; no model size alone as efficiency claim.
+- Maintainer supplied tiny model gain examples; [tiny model improvement](tiny-model-improvement.md) checks ten primary papers plus FunctionGemma model card, completed X106 and X107; X108 planned. Prioritize narrow specialization, full tool trajectories, checked search and measured stopping; no model size alone as efficiency claim.
 
 - Maintainer scope: text and code first across the whole lab; multimodal second. Deepen [world models](world-models.md) as a core track (six selected primary reviews, X101 and X102 complete; misspecification/noisy evidence next); [sparse autoencoders](sparse-autoencoders.md) X100 planned rare-factor recovery with random controls.
 

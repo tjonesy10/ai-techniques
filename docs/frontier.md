@@ -306,6 +306,18 @@ Scope: Same 96 authored unknown/malformed/known requests, 50-label comparison wi
 | retrieval (50 labels) | [X106](../runs/) / RUN-X106-dev-001 | 47 exact_typed_correct | 10.809978196000088 seconds | measured | no | FP-X106-logistic |
 | lora (50 labels) | [X106](../runs/) / RUN-X106-dev-001 | 31 exact_typed_correct | 4.761524680999969 seconds | measured | no | FP-X106-zero, FP-X106-lexical, FP-X106-always-x, FP-X106-logistic |
 
+## x107-finite-program-search
+
+![x107-finite-program-search frontier](frontier/x107-finite-program-search.svg)
+
+Scope: Same 128 finite program tasks. Model setup + full eight-pool generation + checker, exact scan/check/signatures measured; evaluation/audit and software/download excluded. See report for wrong releases and abstentions..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| Tiny model + checked 8 | [X107](../runs/) / RUN-X107-dev-001 | 22 semantic_correct_releases | 50.83799512800033 seconds | measured | no | FP-X107-exact-first, FP-X107-exact-safe |
+| Exact scan first | [X107](../runs/) / RUN-X107-dev-001 | 107 semantic_correct_releases | 0.002867209999294573 seconds | measured | yes | — |
+| Exact scan + identifiability | [X107](../runs/) / RUN-X107-dev-001 | 92 semantic_correct_releases | 0.03441585500013389 seconds | measured | no | FP-X107-exact-first |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)
