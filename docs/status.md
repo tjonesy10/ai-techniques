@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X164](../runs/X164-dev-001/README.md): persistent alias-aware text query cache, 864/864 correct vs selected-point cache 801/864 (27 wrong numeric, 70 stale). 70.6% fewer grammar evaluations, local measured time incl index 13.5% lower first, 19.9% repeat. 110/720 delayed receipts held; 3,312 checked, six corruptions, exact repeat, three new unit tests. Controlled simulated evidence updates, no live publication.
+
 - [X163](../runs/X163-dev-001/README.md): controlled typed text interface to the checked claim compiler, 144 actual-ledger synthetic requests. Strict 64/64 valid answers, 80/80 correctly held, 32 complete alias clarifications; greedy guessed 48 wrong numeric responses. All 288 receipts audited, six corruptions, exact repeat; 10 new unit tests. Next fresh paraphrases and persistent source-update integration.
 
 - [X162](../runs/X162-dev-001/README.md): reusable structured claim compiler accepts 64/64 valid, rejects 376/376 hard negatives; arithmetic-only accepts 240 invalid mostly scope/source/unit. Verified claim book generated from actual pinned ledger, Decimal audit, exact repeat, 6 corruptions, 8 new unit tests. No arbitrary prose interpretation. Next narrow text query adapter with explicit ambiguity.

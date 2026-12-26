@@ -1,0 +1,45 @@
+{
+  "corruptions_rejected": 6,
+  "gates": {
+    "baseline_failure": true,
+    "corruptions": true,
+    "exact": true,
+    "late": true,
+    "less_work": true,
+    "repeat": true,
+    "zero_stale": true
+  },
+  "metrics": {
+    "dependency": {
+      "correct": 864,
+      "evaluations": 254,
+      "hits": 610,
+      "n": 864,
+      "stale": 0,
+      "wrong_ready": 0
+    },
+    "exact": {
+      "correct": 864,
+      "evaluations": 864,
+      "hits": 0,
+      "n": 864,
+      "stale": 0,
+      "wrong_ready": 0
+    },
+    "late": {
+      "held": 110,
+      "n": 720,
+      "release": 610
+    },
+    "point": {
+      "correct": 801,
+      "evaluations": 199,
+      "hits": 665,
+      "n": 864,
+      "stale": 70,
+      "wrong_ready": 27
+    }
+  },
+  "passed": true,
+  "receipts": 3312
+}
