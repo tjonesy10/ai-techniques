@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X238: Bounded semantic tuple extraction on fresh same-task model traces</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X238: Bounded semantic tuple extraction on fresh same-task model traces</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Typed direct textual claim extraction can transfer between model outputs on one task, keeping visible result ID separate from semantic release.</p>
+<p><strong>Baseline.</strong> Manually annotated explicit direct send text; distinguish source ID from actual receipt</p>
+<p><strong>Acceptance.</strong> &gt;=10 annotated tuples; &gt;=95% precision; &gt;=80% recall; six controls; exact ordinal census</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X238-heldout-001</code></p><p>3/5 gates; 8/8 visible result IDs, but semantic direct tuple parser5/21 matched,1 extra,16 missing;83.33% precision,23.81% recall; do not adopt.</p><p class='muted'>Report: runs/X238-heldout-001/README.md</p><p class='muted'>Protocol: docs/cooperation-first-release-semantic-transfer.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

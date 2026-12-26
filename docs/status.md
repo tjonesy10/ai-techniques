@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X238](../runs/X238-heldout-001/README.md): eight fresh same-task model traces, manual source text labels before candidate. All8 direct markers have visible result IDs, but parser5/21 matches,1 extra,16 missing;83.3% precision/23.8% recall,14/48 scoped rubric values agree.2 conflicting candidates withheld;6 controls,3/5 gates, exact repeat. Same-task format transfer fails despite source evidence; next flexible interpretation with independent verification/abstention and genuinely new source labels.
+
 - [X237](../runs/X237-dev-001/README.md): 52 public traces/1,561 send markers, full ID78 +515 recovered prefix IDs=593. Gmail send2+175/177; eight X236 markers recovered, strict X236 unchanged.4,449 artificial prefixes exact,8 controls,zero full regressions,4/4 gates, digest receipts exact repeat. Prefix observation not authentication/delivery. Next fresh transfer and semantic extraction with explicit first-release contracts.
 
 - [X236](../runs/X236-heldout-001/README.md): four fresh same-task traces, manual annotations frozen before extractor run. All8 exact-recipient direct send results truncated, zero full-JSON eligible tuples;12 unconfirmed text pairs,2 ambiguous excluded, six controls.2/4 gates, no recall or confirmed temporal result. Next complete top-level result ID recovery under explicit truncation plus frozen semantic parser; no posthoc relaxation.
