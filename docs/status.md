@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X180](../runs/X180-dev-001/README.md): exact lazy rowwise AdamW synthetic sparse access, 16/16 mathematical+payload/time gates, max error 1.44e-15, 45.1–82.4% less state payload and 42.9–87.2% less measured active time incl final flush. Approx Python state <= dense only 8/16; naive skip changes weights .118–.147. 48 runs, 73,728 scalar replays, six corruptions, exact repeat. Next actual tiny neural model and compact state.
+
 - [X179](../runs/X179-dev-001/README.md): actual O_DIRECT extent reads virtual ext4, computed nominal deadline exposure; grouping 0/8 gates, ~2x packed direct reads. Partition 15/24 incl identical packed control noise; separate batch6 partition 4/4 reduces computed exposure, slightly more reads. Packed fastest overall read prep. 217,784 actual 4KiB reads, 18,432 step receipts, six corruptions, exact semantic repeat, no GPU/physical SSD claim. Next concurrent reads and compute overlap.
 
 - [X178](../runs/X178-heldout-001/README.md): negative end-to-end binary formula test on full 1584 HiTab census, no operator/pair oracle. Intent predicts 99/104 forced, actual rejects 98.92% OTHER; learned roles recover unordered 24/104 vs tree 19, but exact ordered only 7 vs 18 numeric baseline. Actual accepts 6 correct/72; stricter gate holds all. 11,088 policy outcomes, 9,001 formula checks, six corruptions, exact repeat. Joint pair semantics rather than independent ranks next.

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 86 |
 | `architectures` | 66 |
 | `relationships` | 48 |
-| `experiments` | 179 |
+| `experiments` | 180 |
 | `discoveries` | 26 |
-| `runs` | 173 |
-| `preregistrations` | 179 |
+| `runs` | 174 |
+| `preregistrations` | 180 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 179 (7 planned, 60 development completed, 39 held-out completed). Runs: 173 (170 completed, 3 aborted).
+Experiments: 180 (7 planned, 60 development completed, 39 held-out completed). Runs: 174 (171 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -239,3 +239,4 @@ A negative result is retained; it is not a missing experiment.
 | X177 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Canonical row-major, descending numeric, earliest exclusive path mention | HiTab noncommutative ordered source operand binding | completed | not recorded | [run](../runs/X177-heldout-001/README.md) · [protocol](hitab-ordered-binding-protocol.md) |
 | X178 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | TFIDF intent + native hierarchy BM25 top2 descending numeric or X177 orientation; same candidate set | End-to-end two-cell ordered formula proposal | completed | not recorded | [run](../runs/X178-heldout-001/README.md) · [protocol](hitab-end-to-end-binding-protocol.md) |
 | X179 | D | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Packed global LRU EDF; compare separate/grouped, partition LRU EDF, shuffled global LRU, no cache | Measured direct-block read layouts and deadline exposure | completed | not recorded | [run](../runs/X179-dev-001/README.md) · [protocol](direct-block-ngram-tiering-protocol.md) |
+| X180 | D | — | Q01 Energy; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Dense rowwise AdamW; approximate touched-only control | Exact lazy rowwise AdamW versus dense update | completed | not recorded | [run](../runs/X180-dev-001/README.md) · [protocol](lazy-row-optimizer-protocol.md) |
