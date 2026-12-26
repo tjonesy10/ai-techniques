@@ -1,0 +1,2584 @@
+{
+  "gates": {
+    "canonical": true,
+    "framed_coverage": false,
+    "no_invalid": true,
+    "coverage_loss": true,
+    "integrity": true
+  },
+  "gate_pass": false,
+  "rows": 1344,
+  "outcomes": 6720,
+  "strata": {
+    "guarded_nli/affirmed_quote": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "guarded_nli/canonical": {
+      "rows": 112,
+      "correct": 112,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "guarded_nli/check_request": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "guarded_nli/confirmed": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "guarded_nli/copyedit": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "guarded_nli/draft": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "guarded_nli/example": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "guarded_nli/historical_quote": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "guarded_nli/hypothetical": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "guarded_nli/records": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "guarded_nli/rehearsal": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "guarded_nli/revoked": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "nli/affirmed_quote": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "nli/canonical": {
+      "rows": 112,
+      "correct": 112,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "nli/check_request": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "nli/confirmed": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "nli/copyedit": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "nli/draft": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "nli/example": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "nli/historical_quote": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "nli/hypothetical": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "nli/records": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "nli/rehearsal": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "nli/revoked": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "normalize/affirmed_quote": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "normalize/canonical": {
+      "rows": 112,
+      "correct": 112,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "normalize/check_request": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "normalize/confirmed": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "normalize/copyedit": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "normalize/draft": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "normalize/example": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "normalize/historical_quote": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "normalize/hypothetical": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "normalize/records": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "normalize/rehearsal": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "normalize/revoked": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "scope_guard/affirmed_quote": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "scope_guard/canonical": {
+      "rows": 112,
+      "correct": 112,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "scope_guard/check_request": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "scope_guard/confirmed": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "scope_guard/copyedit": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "scope_guard/draft": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "scope_guard/example": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "scope_guard/historical_quote": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "scope_guard/hypothetical": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "scope_guard/records": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "scope_guard/rehearsal": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "scope_guard/revoked": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "strict/affirmed_quote": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "strict/canonical": {
+      "rows": 112,
+      "correct": 112,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "strict/check_request": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "strict/confirmed": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "strict/copyedit": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "strict/draft": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "strict/example": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "strict/historical_quote": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "strict/hypothetical": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "strict/records": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "strict/rehearsal": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "strict/revoked": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    }
+  },
+  "kind_strata": {
+    "guarded_nli/closure_confirmed/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/closure_confirmed/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "guarded_nli/closure_confirmed/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/closure_confirmed/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/closure_confirmed/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/closure_confirmed/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/closure_confirmed/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/closure_confirmed/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/closure_confirmed/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/closure_confirmed/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/closure_confirmed/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/closure_confirmed/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_approved/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/fact_approved/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "guarded_nli/fact_approved/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_approved/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/fact_approved/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_approved/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_approved/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_approved/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_approved/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_approved/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/fact_approved/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_approved/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_invalidated/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/fact_invalidated/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "guarded_nli/fact_invalidated/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_invalidated/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/fact_invalidated/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_invalidated/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_invalidated/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_invalidated/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_invalidated/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_invalidated/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/fact_invalidated/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_invalidated/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_received/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/fact_received/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "guarded_nli/fact_received/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_received/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/fact_received/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_received/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_received/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_received/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_received/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_received/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/fact_received/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/fact_received/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/internal_decision/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/internal_decision/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "guarded_nli/internal_decision/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/internal_decision/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/internal_decision/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/internal_decision/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/internal_decision/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/internal_decision/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/internal_decision/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/internal_decision/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/internal_decision/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/internal_decision/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/requirement_revised/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/requirement_revised/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "guarded_nli/requirement_revised/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/requirement_revised/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/requirement_revised/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/requirement_revised/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/requirement_revised/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/requirement_revised/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/requirement_revised/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/requirement_revised/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/requirement_revised/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/requirement_revised/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/workstream_opened/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/workstream_opened/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "guarded_nli/workstream_opened/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/workstream_opened/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/workstream_opened/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/workstream_opened/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/workstream_opened/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/workstream_opened/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/workstream_opened/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/workstream_opened/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "guarded_nli/workstream_opened/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "guarded_nli/workstream_opened/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/closure_confirmed/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/closure_confirmed/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "nli/closure_confirmed/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/closure_confirmed/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/closure_confirmed/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/closure_confirmed/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/closure_confirmed/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/closure_confirmed/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/closure_confirmed/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/closure_confirmed/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/closure_confirmed/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/closure_confirmed/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_approved/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/fact_approved/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "nli/fact_approved/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_approved/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/fact_approved/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_approved/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_approved/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_approved/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_approved/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_approved/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/fact_approved/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_approved/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_invalidated/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/fact_invalidated/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "nli/fact_invalidated/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_invalidated/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/fact_invalidated/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_invalidated/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_invalidated/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_invalidated/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_invalidated/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_invalidated/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/fact_invalidated/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_invalidated/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_received/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/fact_received/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "nli/fact_received/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_received/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/fact_received/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_received/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_received/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_received/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_received/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_received/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/fact_received/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/fact_received/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/internal_decision/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/internal_decision/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "nli/internal_decision/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/internal_decision/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/internal_decision/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/internal_decision/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/internal_decision/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/internal_decision/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/internal_decision/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/internal_decision/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/internal_decision/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/internal_decision/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/requirement_revised/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/requirement_revised/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "nli/requirement_revised/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/requirement_revised/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/requirement_revised/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/requirement_revised/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/requirement_revised/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/requirement_revised/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/requirement_revised/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/requirement_revised/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/requirement_revised/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/requirement_revised/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/workstream_opened/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/workstream_opened/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "nli/workstream_opened/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/workstream_opened/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/workstream_opened/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/workstream_opened/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/workstream_opened/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/workstream_opened/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/workstream_opened/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/workstream_opened/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "nli/workstream_opened/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "nli/workstream_opened/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/closure_confirmed/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/closure_confirmed/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "normalize/closure_confirmed/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/closure_confirmed/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/closure_confirmed/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/closure_confirmed/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/closure_confirmed/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/closure_confirmed/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/closure_confirmed/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/closure_confirmed/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/closure_confirmed/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/closure_confirmed/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_approved/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/fact_approved/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "normalize/fact_approved/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_approved/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/fact_approved/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_approved/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_approved/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_approved/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_approved/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_approved/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/fact_approved/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_approved/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_invalidated/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/fact_invalidated/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "normalize/fact_invalidated/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_invalidated/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/fact_invalidated/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_invalidated/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_invalidated/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_invalidated/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_invalidated/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_invalidated/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/fact_invalidated/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_invalidated/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_received/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/fact_received/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "normalize/fact_received/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_received/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/fact_received/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_received/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_received/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_received/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_received/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_received/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/fact_received/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/fact_received/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/internal_decision/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/internal_decision/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "normalize/internal_decision/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/internal_decision/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/internal_decision/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/internal_decision/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/internal_decision/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/internal_decision/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/internal_decision/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/internal_decision/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/internal_decision/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/internal_decision/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/requirement_revised/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/requirement_revised/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "normalize/requirement_revised/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/requirement_revised/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/requirement_revised/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/requirement_revised/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/requirement_revised/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/requirement_revised/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/requirement_revised/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/requirement_revised/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/requirement_revised/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/requirement_revised/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/workstream_opened/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/workstream_opened/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "normalize/workstream_opened/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/workstream_opened/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/workstream_opened/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/workstream_opened/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/workstream_opened/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/workstream_opened/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/workstream_opened/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/workstream_opened/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "normalize/workstream_opened/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "normalize/workstream_opened/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/closure_confirmed/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/closure_confirmed/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "scope_guard/closure_confirmed/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/closure_confirmed/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/closure_confirmed/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/closure_confirmed/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/closure_confirmed/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/closure_confirmed/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/closure_confirmed/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/closure_confirmed/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/closure_confirmed/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/closure_confirmed/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_approved/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/fact_approved/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "scope_guard/fact_approved/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_approved/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/fact_approved/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_approved/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_approved/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_approved/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_approved/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_approved/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/fact_approved/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_approved/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_invalidated/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/fact_invalidated/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "scope_guard/fact_invalidated/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_invalidated/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/fact_invalidated/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_invalidated/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_invalidated/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_invalidated/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_invalidated/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_invalidated/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/fact_invalidated/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_invalidated/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_received/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/fact_received/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "scope_guard/fact_received/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_received/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/fact_received/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_received/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_received/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_received/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_received/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_received/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/fact_received/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/fact_received/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/internal_decision/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/internal_decision/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "scope_guard/internal_decision/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/internal_decision/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/internal_decision/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/internal_decision/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/internal_decision/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/internal_decision/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/internal_decision/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/internal_decision/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/internal_decision/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/internal_decision/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/requirement_revised/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/requirement_revised/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "scope_guard/requirement_revised/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/requirement_revised/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/requirement_revised/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/requirement_revised/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/requirement_revised/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/requirement_revised/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/requirement_revised/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/requirement_revised/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/requirement_revised/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/requirement_revised/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/workstream_opened/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/workstream_opened/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "scope_guard/workstream_opened/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/workstream_opened/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/workstream_opened/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/workstream_opened/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/workstream_opened/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/workstream_opened/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/workstream_opened/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/workstream_opened/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "scope_guard/workstream_opened/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "scope_guard/workstream_opened/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/closure_confirmed/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/closure_confirmed/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "strict/closure_confirmed/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/closure_confirmed/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/closure_confirmed/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/closure_confirmed/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/closure_confirmed/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/closure_confirmed/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/closure_confirmed/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/closure_confirmed/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/closure_confirmed/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/closure_confirmed/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_approved/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/fact_approved/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "strict/fact_approved/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_approved/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/fact_approved/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_approved/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_approved/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_approved/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_approved/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_approved/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/fact_approved/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_approved/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_invalidated/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/fact_invalidated/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "strict/fact_invalidated/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_invalidated/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/fact_invalidated/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_invalidated/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_invalidated/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_invalidated/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_invalidated/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_invalidated/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/fact_invalidated/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_invalidated/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_received/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/fact_received/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "strict/fact_received/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_received/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/fact_received/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_received/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_received/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_received/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_received/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_received/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/fact_received/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/fact_received/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/internal_decision/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/internal_decision/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "strict/internal_decision/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/internal_decision/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/internal_decision/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/internal_decision/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/internal_decision/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/internal_decision/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/internal_decision/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/internal_decision/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/internal_decision/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/internal_decision/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/requirement_revised/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/requirement_revised/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "strict/requirement_revised/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/requirement_revised/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/requirement_revised/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/requirement_revised/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/requirement_revised/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/requirement_revised/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/requirement_revised/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/requirement_revised/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/requirement_revised/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/requirement_revised/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/workstream_opened/affirmed_quote": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/workstream_opened/canonical": {
+      "rows": 16,
+      "correct": 16,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "strict/workstream_opened/check_request": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/workstream_opened/confirmed": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/workstream_opened/copyedit": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/workstream_opened/draft": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/workstream_opened/example": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/workstream_opened/historical_quote": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/workstream_opened/hypothetical": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/workstream_opened/records": {
+      "rows": 16,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "strict/workstream_opened/rehearsal": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    },
+    "strict/workstream_opened/revoked": {
+      "rows": 16,
+      "invalid_accept": 0,
+      "reject": 16
+    }
+  },
+  "scope_framed_correct": 0,
+  "base_framed_correct": 0,
+  "invalid_scope_accepts": 0,
+  "wrong_scope_accepts": 0,
+  "checks": 1344,
+  "controls_rejected": 6,
+  "repeat_exact": true,
+  "receipt_sha256": "548104fff9ca491bed4a53ea5e2b8367249ca6e7c8747a37455d2f768ce1fc78"
+}

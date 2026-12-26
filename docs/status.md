@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X220](../runs/X220-dev-001/README.md): disjoint source positions, 1,344 scope variants; 4/5 gates failed valid coverage (0/336 framed current assertions), all896 nonassertions rejected. Exploratory one-way scores accept all896 invalid; bidirectionality abstains from every framed valid. Six controls and repeat exact. Prefer explicit typed authority rather than NLI as release gate. Next authenticated typed observation with freshness/replay checks.
+
 - [X219](../runs/X219-dev-001/README.md): actual guard-first NLI schedules, 672/672 guarded decisions and 768 logits identical; pairs 896→256 (−71.43%), median wall 12.366→3.817s (−69.13%), 4/4 gates, six controls. Reused X218 controlled fixture only. Next test unseen assertion vs quotation/scope and provenance.
 
 - [X218](../runs/X218-dev-001/README.md): 112 reused source emails ×6 synthetic variants, 672 rows/3,360 outcomes. Normalization recovers all224 canonical/format, actual FP32 bidirectional NLI adds89/112 paraphrases, all336 invalid rejected; header-only accepts336 invalid. Model-only/guarded same quality,4/4 gates,896 pairs/repeat and six controls. Whole worker19.016/10s; guard-first replay would skip640/896 pairs, next actual schedule/quality test. No external authority or general text claim.
