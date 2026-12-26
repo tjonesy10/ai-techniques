@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X177](../runs/X177-heldout-001/README.md): privileged exact unordered pair+operator diagnostic, 418 train/104 test simple binary formulas, disjoint tables. 2.9KB ranker 84/104 vs strongest numeric 78; selective 62/68 at 65.4% coverage, both registered gates pass but six wrong accepted. Descending numeric 42/42 subtraction vs learned 33/42, division learned 51/62 vs numeric 36; posthoc hybrid not independent. 9,001 census audits, six corruptions, exact repeat. Next remove oracle pair/operator, check ordered binding, correct result and unsupported rejection.
+
 - [X176](../runs/X176-heldout-001/README.md): independent corrected HiTab test, frozen TagOp ranker transfers 630→725/1244 complete @5 (+7.64pp), 12.23% fewer bytes; tree BM25 811 (+14.55pp), 30.26% more bytes. ToTTo learned regresses; arithmetic subgroup learned beats tree. Formula map metrics separate, 7,920 rank lists/56,380 coverage outcomes, six corruptions/exact repeat. One schema-crash correction preserved, no raw receipt redistribution. Next X177 ordered exact pairs.
 
 - [X175](../runs/X175-heldout-001/README.md): weak TagOp train, context-disjoint reused gold TAT-QA test: compact 1,560-byte cell ranker complete @5 954/1215 vs fill 776 (+14.65pp) with 10.59% fewer bytes. Non-year 114→188/351, learned @3 beats fill @5 with 40% fewer cells. 425,773 weak train candidates, 19,440 audited coverage outcomes, six corruptions and exact repeat. Next independent transfer and ordered binding.

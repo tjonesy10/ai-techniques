@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 48 |
 | `experiments` | 177 |
 | `discoveries` | 26 |
-| `runs` | 170 |
+| `runs` | 171 |
 | `preregistrations` | 177 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 177 (8 planned, 60 development completed, 39 held-out completed). Runs: 170 (167 completed, 3 aborted).
+Experiments: 177 (7 planned, 60 development completed, 39 held-out completed). Runs: 171 (168 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -236,4 +236,4 @@ A negative result is retained; it is not a missing experiment.
 | X174 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Flat cell BM25 with first-row header; exploratory forward-filled header context | Exact mapped table cell candidate retrieval with multi-row headers | completed | not recorded | [run](../runs/X174-heldout-001/README.md) · [protocol](tatqa-cell-binding-candidates-protocol.md) |
 | X175 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X174 flat/header/fill BM25; primary comparison against fill | Weak-supervised compact exact cell coordinate ranker | completed | not recorded | [run](../runs/X175-heldout-001/README.md) · [protocol](tatqa-learned-cell-candidates-protocol.md) |
 | X176 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X175 flat/header/fill BM25, primary fill; independent raw hierarchy BM25 exploratory | Independent hierarchical-table cell candidate transfer | completed | not recorded | [run](../runs/X176-heldout-001/README.md) · [protocol](hitab-transfer-protocol.md) |
-| X177 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Canonical row-major, descending numeric, earliest exclusive path mention | HiTab noncommutative ordered source operand binding | planned | — | planned; no run |
+| X177 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Canonical row-major, descending numeric, earliest exclusive path mention | HiTab noncommutative ordered source operand binding | completed | not recorded | [run](../runs/X177-heldout-001/README.md) · [protocol](hitab-ordered-binding-protocol.md) |
