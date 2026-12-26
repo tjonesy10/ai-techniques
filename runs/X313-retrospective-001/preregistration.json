@@ -2,7 +2,7 @@
   "id": "PRE-X313",
   "experiment_id": "X313",
   "registered_at": "2026-12-26T22:32:43.092909+00:00",
-  "registration_kind": "retrospective",
+  "registration_kind": "contemporaneous",
   "hypothesis": "Narrow legacy literal-envelope decoding recovers >=10 previously unreadable first-call annotations without changing model decisions or no-call rows.",
   "primary_metric": "Recovered reference calls, unchanged source/readouts/no-call outcomes, strict callable exact and candidate coverage, audit.",
   "baseline": "Archived X312 strict JSON reference decoder and unchanged readouts.",
@@ -10,5 +10,5 @@
   "success_threshold": ">=10 of12 prior unreadable recovered, all24 model readouts and12 no-call annotation rows unchanged, two envelope parsers agree.",
   "analysis_plan": "# X313: legacy reference-envelope repair, frozen readout replay\n\nPreserve X312 exactly. It produced 24 actual readouts but strict JSON reference parsing failed on 12 marker-bearing first assistant responses: the source encodes string arguments in a single-quoted outer envelope. Eleven of 12 outer payloads structurally parsed as Python literals, one did not. No new source labels or recovered correctness evaluated yet. Correct only the reference decoder, not model, prompts, schema validation, candidate ranking, generated text or counts of no-call annotation. Use existing strict decoder first; on unscorable marker-bearing responses only, accept an AST literal dict of exactly two different string keys name/arguments and two string values, payload <=4096 chars. No execution/eval of expressions. Parse inner argument string with existing strict JSON parser, exact function schema and primitive types; malformed stays unscorable. Independent alternate tokenize grammar validates the same narrow outer string-pair envelope; no fuzzy repair. Reuse X312 scorer only with reference decoder replaced, retain original generation costs as measured prior readouts and explicitly mark retrospective development replay. No new inference, no user-facing actions.\n\nPrimary repair gate >=10 of 12 previously unscorable recovered while preserving 24 source/model readout receipts and all 12 no-call annotation rows bit-for-bit. Report callable exact/combined coverage and unchanged no-call outcomes, not adoption success on prior 16-call minimum (cannot be attained by this 24-row set). Audit both decoders, reject corrupted copied label. No original answers in archive, no paid compute/power. Next fresh disjoint source cohort with corrected parser frozen before inference.\n\nRun python -m tools.x313_glaive_reference_replay --source /tmp/glaive --previous /tmp/x312 --output /tmp/x313 and python -m tools.x313_glaive_replay_audit --source /tmp/glaive --previous /tmp/x312 --output /tmp/x313.\n",
   "protocol_path": "docs/glaive-reference-repair-replay-protocol.md",
-  "frozen_hash": "8ce7f9cf37402f0351603bea36b5a70fb2cb1cecd75568cbd6972cc7fae37bdb"
+  "frozen_hash": "bc3d6b900812b0bd8ee5031c9938f2ded6c5bfcdf582863d474791e7313ccc2e"
 }

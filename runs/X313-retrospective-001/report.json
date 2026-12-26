@@ -1,0 +1,37 @@
+{
+  "baseline_cpu_s": 0.024316773999998098,
+  "cpu_per_correct": 58.476992434,
+  "gates": {
+    "cpu_budget": true,
+    "five_new": true,
+    "half": true,
+    "min_callable": false,
+    "no_loss": true,
+    "no_top1_loss": true
+  },
+  "model_cpu_s": 643.2226,
+  "process": {
+    "cpu_s": 645.864419,
+    "exit": 0,
+    "peak_rss_kib": 3284860,
+    "wall_s": 111.83529211799987
+  },
+  "totals": {
+    "baseline_top1": 6,
+    "baseline_top8": 6,
+    "call": 11,
+    "call_hold": 0,
+    "lost_baseline": 0,
+    "mixed_top1": 10,
+    "mixed_top8": 11,
+    "model_exact": 10,
+    "model_tool": 11,
+    "new_correct": 5,
+    "no_call": 12,
+    "no_call_baseline_candidate": 8,
+    "no_call_hold": 0,
+    "no_call_invalid": 1,
+    "no_call_proposed": 11,
+    "unscorable": 1
+  }
+}

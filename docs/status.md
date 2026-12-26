@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X313 reference-format repair](../runs/X313-retrospective-001/README.md): recovered11/12 calls; exact model10/11, baseline top8 6→combined11/11; 12 no-call annotations unchanged, valid proposals11/12, zero explicit hold. All24 model receipts unchanged, 168 calls rechecked, two parsers agree; retrospective only. Fresh source abstention test next.
+
 - [X312 independent Glaive transfer](../runs/X312-heldout-001/README.md): 24 actual attempts, 0 callable/12 no-call/12 unscorable; baseline top8 0→mixed 0/0, 2/6 gates, no-call explicit holds 0/12. Independent model parser, shared reference parser. Synthetic source, no actual actions or power.
 
 - [X311 fresh joint tool and argument generation](../runs/X311-heldout-001/README.md): 23/23 reference eligible (23 attempts), model tool 22/23, exact call 20/23, baseline top8 7 → mixed 20/23, new/lost 13/0, 6/6 gates. 360 calls audited. New BFCL split, not independent domain; no actual calls/power.
