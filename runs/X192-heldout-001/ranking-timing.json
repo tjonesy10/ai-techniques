@@ -1,0 +1,41 @@
+{
+  "train_retained": 6221,
+  "dev_retained": 882,
+  "calibration": {
+    "thresholds": null,
+    "dev_accepted": 0,
+    "dev_correct": 0,
+    "qualified": 0
+  },
+  "train_classes": {
+    "OTHER": 5798,
+    "/": 338,
+    "-": 85
+  },
+  "train_pairs": 62506,
+  "train_augmented": 6,
+  "feature_dims": 142,
+  "fit_s": 6.395131651999691,
+  "score_s": 11.051610545000585,
+  "score_components_s": {
+    "intent_load": 1.6880955380765954,
+    "features": 5.291758017994653,
+    "baselines": 1.2243364080313768,
+    "learned_ranking": 2.71319987496463
+  },
+  "total_s": 19.969890223999755,
+  "peak_rss_kib": 514004,
+  "model_bytes": {
+    "intent": 644922,
+    "orient": 2927,
+    "lr": 5615,
+    "boost": 196270
+  },
+  "model_sha256": {
+    "intent": "7bfb2bc8956b79cd9b7559471260a8236fd8df3a078766e13d432d7a891326a5",
+    "orient": "e9098dc29f64de053b7532cae3f8f846334ff79fd63b6357ad827eff5f73f63e",
+    "lr": "6325ac2de0361ee4d4c90f488441b0bc7280d39ac92eefb7a6df913833876aef",
+    "boost": "4b1889d1103a0ac87b794bb0865b8ec0f7284a7606b7366c318bb7ac875f5691"
+  },
+  "receipt_sha256": "869aaca562fa35f3087d62910a1e2f079da8c25f4a93b2fcf25fe90075f277c4"
+}

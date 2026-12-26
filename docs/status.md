@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X192](../runs/X192-heldout-001/README.md): reused FinQA simulated perfect confirmation, marginal29 vs ranked28/63 at cap6, +1.59pp fails +5pp, 4.62 vs4.75 modeled units/exact; three of four gates. 37,851 policy receipts, 5,984 responses independently audited; six corruptions, exact clarification repeat. Original X191 rank digest differs on rebuilt runtime, headline counts match. No human or real verification claim. Next fresh AIT-QA hierarchical source evidence.
+
 - [X191](../runs/X191-heldout-001/README.md): target FinQA training with exact-table overlap removed (6,221 train/882 dev), same 63 eligible reused test. Forced38 vs frozen17, intent32 vs3; actual24/51 exact, fixed selective5/5 at7.94% coverage. All 4 primary gates, 5/7 overall; no dev-qualified gate, hold-all. Exact repeat and independent replay, six corruptions. Next clarification budget and fresh external evidence.
 
 - [X190](../runs/X190-heldout-001/README.md): exact frozen X189 model hashes, FinQA full 1,147 target test, 63 strictly inferred operand targets. Forced boost17 vs union15 (3.17pp fails +5pp), selective1/1 at1.59% coverage; intent gate3/63, 3/5 gates. 122,648 pairs, 8,564 source checks, six controls/exact repeat. Domain adaptation needed; no direct coordinate annotations.
