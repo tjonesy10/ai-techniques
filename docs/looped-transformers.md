@@ -44,3 +44,5 @@ See [TALA and KV-cache research resources](kv-cache-research-resources.md) for t
 ## Elastic latent recurrence and Dory2.0 (December 2026)
 
 See [ELR primary review and released Dory2.0 candidate](elastic-latent-recurrence.md). Delayed mixed-depth training preserves near-baseline one-loop quality; extra loops improve aggregate scores, while last-loop KV may introduce timeout failures that score-only comparisons miss. Compare actual accepted-task cost, not token throughput alone.
+
+- [GLM-5.4 dual-bank architecture](glm-54-loop-transformer.md): fixed two-pass shared middle block, gated residual update, global first-pass latent KV and second-pass sliding window, first-pass sparse-index reuse. Source-reviewed flagship design, not local inference.

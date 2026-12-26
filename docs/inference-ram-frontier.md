@@ -55,3 +55,5 @@ The current X79/ARLoop/fast-weight results are groundwork, not validation of the
 - [Elastic latent recurrence](elastic-latent-recurrence.md): separate fixed weights, additional layer execution, approximate last-loop attention state and measured task completion. The released Dory2.0-4B checkpoint is an implementation lead, not a local benchmark.
 
 - [Muse Glimmer 1.5](muse-glimmer-resource-review.md): local/global attention, different KV precisions and a separate speculative drafter; estimated payload accounting is not measured memory.
+
+- [GLM-5.4 looped MoE](glm-54-loop-transformer.md): dual-bank KV with bounded second-pass window, sparse-index reuse, and large-model deployment resource accounting.
