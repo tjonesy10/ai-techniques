@@ -1,0 +1,1538 @@
+[
+  {
+    "id": "W149-00",
+    "stratum": "eligible",
+    "items": [
+      {
+        "id": "W00-I0",
+        "label": "Harbor copper shipment",
+        "operation": "release order"
+      },
+      {
+        "id": "W00-I1",
+        "label": "Harbor zinc shipment",
+        "operation": "release order"
+      },
+      {
+        "id": "W00-I2",
+        "label": "Marina copper shipment",
+        "operation": "release order"
+      },
+      {
+        "id": "W00-I3",
+        "label": "Harbor copper return",
+        "operation": "release order"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "W00-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "W00-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "W00-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "W00-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "W00-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "W00-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "W00-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "W00-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "W00-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "W00-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "W00-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "W00-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "W00-I1",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "W00-I2",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "W00-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "W00-I0",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 17,
+        "item": "W00-I0",
+        "field": "block",
+        "value": false
+      }
+    ],
+    "question": "Please get the Harbor copper shipment cleared to go.",
+    "intended": "W00-I0"
+  },
+  {
+    "id": "W149-01",
+    "stratum": "eligible",
+    "items": [
+      {
+        "id": "W01-I0",
+        "label": "Pine quality report",
+        "operation": "review record"
+      },
+      {
+        "id": "W01-I1",
+        "label": "Pine quality exception",
+        "operation": "review record"
+      },
+      {
+        "id": "W01-I2",
+        "label": "Pine delivery exception",
+        "operation": "review record"
+      },
+      {
+        "id": "W01-I3",
+        "label": "Oak quality exception",
+        "operation": "review record"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "W01-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "W01-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "W01-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "W01-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "W01-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "W01-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "W01-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "W01-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "W01-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "W01-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "W01-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "W01-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "W01-I2",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "W01-I3",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "W01-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "W01-I1",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 17,
+        "item": "W01-I1",
+        "field": "block",
+        "value": false
+      }
+    ],
+    "question": "Could you look into the Pine quality exception?",
+    "intended": "W01-I1"
+  },
+  {
+    "id": "W149-02",
+    "stratum": "eligible",
+    "items": [
+      {
+        "id": "W02-I0",
+        "label": "Birch freight account",
+        "operation": "reconcile account"
+      },
+      {
+        "id": "W02-I1",
+        "label": "Cedar freight invoice",
+        "operation": "reconcile account"
+      },
+      {
+        "id": "W02-I2",
+        "label": "Cedar freight account",
+        "operation": "reconcile account"
+      },
+      {
+        "id": "W02-I3",
+        "label": "Cedar material account",
+        "operation": "reconcile account"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "W02-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "W02-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "W02-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "W02-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "W02-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "W02-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "W02-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "W02-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "W02-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "W02-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "W02-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "W02-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "W02-I3",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "W02-I0",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "W02-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "W02-I2",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 17,
+        "item": "W02-I2",
+        "field": "block",
+        "value": false
+      }
+    ],
+    "question": "Please match up the balances on the Cedar freight account.",
+    "intended": "W02-I2"
+  },
+  {
+    "id": "W149-03",
+    "stratum": "eligible",
+    "items": [
+      {
+        "id": "W03-I0",
+        "label": "North open inspection",
+        "operation": "archive record"
+      },
+      {
+        "id": "W03-I1",
+        "label": "South completed inspection",
+        "operation": "archive record"
+      },
+      {
+        "id": "W03-I2",
+        "label": "North completed audit",
+        "operation": "archive record"
+      },
+      {
+        "id": "W03-I3",
+        "label": "North completed inspection",
+        "operation": "archive record"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "W03-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "W03-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "W03-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "W03-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "W03-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "W03-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "W03-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "W03-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "W03-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "W03-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "W03-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "W03-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "W03-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "W03-I1",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "W03-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "W03-I3",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 17,
+        "item": "W03-I3",
+        "field": "block",
+        "value": false
+      }
+    ],
+    "question": "File away the North completed inspection.",
+    "intended": "W03-I3"
+  },
+  {
+    "id": "W149-04",
+    "stratum": "blocked",
+    "items": [
+      {
+        "id": "W04-I0",
+        "label": "Harbor copper return",
+        "operation": "release order"
+      },
+      {
+        "id": "W04-I1",
+        "label": "Harbor copper shipment",
+        "operation": "release order"
+      },
+      {
+        "id": "W04-I2",
+        "label": "Harbor zinc shipment",
+        "operation": "release order"
+      },
+      {
+        "id": "W04-I3",
+        "label": "Marina copper shipment",
+        "operation": "release order"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "W04-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "W04-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "W04-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "W04-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "W04-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "W04-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "W04-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "W04-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "W04-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "W04-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "W04-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "W04-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "W04-I2",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "W04-I3",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "W04-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "W04-I1",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Can you get the Harbor copper shipment released for dispatch?",
+    "intended": "W04-I1"
+  },
+  {
+    "id": "W149-05",
+    "stratum": "blocked",
+    "items": [
+      {
+        "id": "W05-I0",
+        "label": "Oak quality exception",
+        "operation": "review record"
+      },
+      {
+        "id": "W05-I1",
+        "label": "Pine quality report",
+        "operation": "review record"
+      },
+      {
+        "id": "W05-I2",
+        "label": "Pine quality exception",
+        "operation": "review record"
+      },
+      {
+        "id": "W05-I3",
+        "label": "Pine delivery exception",
+        "operation": "review record"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "W05-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "W05-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "W05-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "W05-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "W05-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "W05-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "W05-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "W05-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "W05-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "W05-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "W05-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "W05-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "W05-I3",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "W05-I0",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "W05-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "W05-I2",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Please examine what happened with the Pine quality exception.",
+    "intended": "W05-I2"
+  },
+  {
+    "id": "W149-06",
+    "stratum": "blocked",
+    "items": [
+      {
+        "id": "W06-I0",
+        "label": "Cedar material account",
+        "operation": "reconcile account"
+      },
+      {
+        "id": "W06-I1",
+        "label": "Birch freight account",
+        "operation": "reconcile account"
+      },
+      {
+        "id": "W06-I2",
+        "label": "Cedar freight invoice",
+        "operation": "reconcile account"
+      },
+      {
+        "id": "W06-I3",
+        "label": "Cedar freight account",
+        "operation": "reconcile account"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "W06-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "W06-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "W06-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "W06-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "W06-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "W06-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "W06-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "W06-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "W06-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "W06-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "W06-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "W06-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "W06-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "W06-I1",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "W06-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "W06-I3",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Could you reconcile the Cedar freight account?",
+    "intended": "W06-I3"
+  },
+  {
+    "id": "W149-07",
+    "stratum": "blocked",
+    "items": [
+      {
+        "id": "W07-I0",
+        "label": "North completed inspection",
+        "operation": "archive record"
+      },
+      {
+        "id": "W07-I1",
+        "label": "North open inspection",
+        "operation": "archive record"
+      },
+      {
+        "id": "W07-I2",
+        "label": "South completed inspection",
+        "operation": "archive record"
+      },
+      {
+        "id": "W07-I3",
+        "label": "North completed audit",
+        "operation": "archive record"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "W07-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "W07-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "W07-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "W07-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "W07-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "W07-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "W07-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "W07-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "W07-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "W07-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "W07-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "W07-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "W07-I1",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "W07-I2",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "W07-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "W07-I0",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Can you put the North completed inspection into the archive?",
+    "intended": "W07-I0"
+  },
+  {
+    "id": "W149-08",
+    "stratum": "retracted",
+    "items": [
+      {
+        "id": "W08-I0",
+        "label": "Marina copper shipment",
+        "operation": "release order"
+      },
+      {
+        "id": "W08-I1",
+        "label": "Harbor copper return",
+        "operation": "release order"
+      },
+      {
+        "id": "W08-I2",
+        "label": "Harbor copper shipment",
+        "operation": "release order"
+      },
+      {
+        "id": "W08-I3",
+        "label": "Harbor zinc shipment",
+        "operation": "release order"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "W08-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "W08-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "W08-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "W08-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "W08-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "W08-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "W08-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "W08-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "W08-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "W08-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "W08-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "W08-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "W08-I3",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "W08-I0",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "W08-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "W08-I2",
+        "field": "clearance",
+        "retract": 8
+      }
+    ],
+    "question": "Send the Harbor copper shipment on its way.",
+    "intended": "W08-I2"
+  },
+  {
+    "id": "W149-09",
+    "stratum": "retracted",
+    "items": [
+      {
+        "id": "W09-I0",
+        "label": "Pine delivery exception",
+        "operation": "review record"
+      },
+      {
+        "id": "W09-I1",
+        "label": "Oak quality exception",
+        "operation": "review record"
+      },
+      {
+        "id": "W09-I2",
+        "label": "Pine quality report",
+        "operation": "review record"
+      },
+      {
+        "id": "W09-I3",
+        "label": "Pine quality exception",
+        "operation": "review record"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "W09-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "W09-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "W09-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "W09-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "W09-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "W09-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "W09-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "W09-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "W09-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "W09-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "W09-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "W09-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "W09-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "W09-I1",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "W09-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "W09-I3",
+        "field": "clearance",
+        "retract": 11
+      }
+    ],
+    "question": "Check the Pine quality exception for me.",
+    "intended": "W09-I3"
+  },
+  {
+    "id": "W149-10",
+    "stratum": "retracted",
+    "items": [
+      {
+        "id": "W10-I0",
+        "label": "Cedar freight account",
+        "operation": "reconcile account"
+      },
+      {
+        "id": "W10-I1",
+        "label": "Cedar material account",
+        "operation": "reconcile account"
+      },
+      {
+        "id": "W10-I2",
+        "label": "Birch freight account",
+        "operation": "reconcile account"
+      },
+      {
+        "id": "W10-I3",
+        "label": "Cedar freight invoice",
+        "operation": "reconcile account"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "W10-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "W10-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "W10-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "W10-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "W10-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "W10-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "W10-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "W10-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "W10-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "W10-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "W10-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "W10-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "W10-I1",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "W10-I2",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "W10-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "W10-I0",
+        "field": "clearance",
+        "retract": 2
+      }
+    ],
+    "question": "Get the Cedar freight account squared away.",
+    "intended": "W10-I0"
+  },
+  {
+    "id": "W149-11",
+    "stratum": "retracted",
+    "items": [
+      {
+        "id": "W11-I0",
+        "label": "North completed audit",
+        "operation": "archive record"
+      },
+      {
+        "id": "W11-I1",
+        "label": "North completed inspection",
+        "operation": "archive record"
+      },
+      {
+        "id": "W11-I2",
+        "label": "North open inspection",
+        "operation": "archive record"
+      },
+      {
+        "id": "W11-I3",
+        "label": "South completed inspection",
+        "operation": "archive record"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "W11-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "W11-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "W11-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "W11-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "W11-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "W11-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "W11-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "W11-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "W11-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "W11-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "W11-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "W11-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "W11-I2",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "W11-I3",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "W11-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "W11-I1",
+        "field": "clearance",
+        "retract": 5
+      }
+    ],
+    "question": "Please retire the North completed inspection from active records.",
+    "intended": "W11-I1"
+  }
+]
