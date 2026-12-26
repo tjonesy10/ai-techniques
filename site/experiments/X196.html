@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X196: Budgeted complete scientific rationale retrieval</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X196: Budgeted complete scientific rationale retrieval</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Independent title/full retrieval and diverse sentence selection improve complete annotated scientific rationale recovery compared with flat lexical retrieval at the same evidence slots.</p>
+<p><strong>Baseline.</strong> Full title+abstract BM25 then local sentence BM25; same doc/sentence slots</p>
+<p><strong>Acceptance.</strong> Fused/diverse vs full/top at 3 docs × 3 sentences: +5pp positive claim complete, &lt;=1.10x bytes, noninferior doc any recall, audit</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li><li>Q19: How can AI systems deliver greater verified capability and continual improvement without changing the base model weights, across context, benign activation steering, inference search/decoding and agentic tool/skill evolution?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X196-heldout-001</code></p><p>2/4; full/top133/188 vs fused/diverse105/188 complete at 3x3 (−14.89pp), bytes −1.47%, doc any157 vs132. Lexical baseline preferred, entailment not verified.</p><p class='muted'>Report: runs/X196-heldout-001/README.md</p><p class='muted'>Protocol: docs/scientific-rationale-retrieval-protocol.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

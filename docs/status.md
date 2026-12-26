@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X196](../runs/X196-heldout-001/README.md): fresh SciFact 300, 188 positive, 209 gold abstract pairs, 5,183 abstracts. Full/title+abstract then sentence BM25 133/188 complete rationale at 3×3 vs fused/diverse105, doc any157 vs132; −14.89pp, −1.47% bytes, 2/4 gates. Known-source top3 165/209 vs164. Two exact passes, 3.1M doc scores and all outcomes audited/six corruptions. Evidence retrieval not entailment; next disjoint training stance and claim-only artifact controls.
+
 - [X195](../runs/X195-heldout-001/README.md): 113 connected groups, 515 reused AIT-QA, 440 unique. Five target-trained rich models yield 244/440 vs source-only248, fixed axis243; both +5pp gates fail. Target-calibrated90/104 (86.54%), 20.45% coverage, +0.71% bytes; 3/6 gates. 8,240 heldout outcomes, ten scalers, six controls/exact repeat. Next fresh task and semantic evidence binding, not further tuning AIT-QA.
 
 - [X194](../runs/X194-heldout-001/README.md): source-disjoint HiTab 3,978 labels/486,730 cells, 944 dev, reused AIT-QA. Rich LR248/440 vs axis243, +1.14pp fails +5pp, bytes −3.55%; source-dev calibrated target115/145 (79.31% vs90% target), 26.14% exact coverage. 3/5 gates, 17,508 outcomes and manual logits/audit, six controls/exact repeat. Next table-group-disjoint target adaptation.
