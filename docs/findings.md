@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 43 |
 | `experiments` | 163 |
 | `discoveries` | 26 |
-| `runs` | 156 |
+| `runs` | 157 |
 | `preregistrations` | 163 |
 | `replications` | 5 |
 | `frontier_points` | 297 |
 
-Experiments: 163 (8 planned, 60 development completed, 39 held-out completed). Runs: 156 (153 completed, 3 aborted).
+Experiments: 163 (7 planned, 60 development completed, 39 held-out completed). Runs: 157 (154 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -222,4 +222,4 @@ A negative result is retained; it is not a missing experiment.
 | X160 | D | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Separate1024×3; shared1536; reserved768(shared1536); exploratory reserved1152 | Transfer collision-aware shared N-gram table to 1024-token BPE models | completed | not recorded | [run](../runs/X160-heldout-001/README.md) · [protocol](ngram-subword-transfer-protocol.md) |
 | X161 | D | — | Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initia… | Numeric-only, exact full recompute, and point-only cache | Persistent source-bound research claim board with family dependency invalidation | completed | not recorded | [run](../runs/X161-dev-001/README.md) · [protocol](research-claim-board-protocol.md) |
 | X162 | D | — | Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initia… | Numeric-only arithmetic evaluation with no scope, digest or unit gate | Source-bound typed research claim compiler with checked report rendering | completed | not recorded | [run](../runs/X162-dev-001/README.md) · [protocol](typed-research-claim-expression-protocol.md) |
-| X163 | — | — | Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initiative and coo… | Greedy first-match aliases and default value fallback using same checked numeric compiler | Controlled natural-language query adapter with exact source and scope ambiguity | planned | — | planned; no run |
+| X163 | D | — | Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initiative and coo… | Greedy first-match aliases and default value fallback using same checked numeric compiler | Controlled natural-language query adapter with exact source and scope ambiguity | completed | not recorded | [run](../runs/X163-dev-001/README.md) · [protocol](research-text-query-adapter-protocol.md) |

@@ -1,0 +1,92 @@
+{
+  "cases": 144,
+  "corruptions_rejected": 6,
+  "gates": {
+    "all_categories": true,
+    "corruptions_rejected": true,
+    "exact_repeat": true,
+    "nonready_zero": true,
+    "ready_accuracy": true,
+    "wrong_ready_zero": true
+  },
+  "metrics": {
+    "greedy": {
+      "ambiguous": {
+        "exact": 0,
+        "n": 32,
+        "ready": 32,
+        "wrong_ready": 32
+      },
+      "cross": {
+        "exact": 16,
+        "n": 16,
+        "ready": 0,
+        "wrong_ready": 0
+      },
+      "direct": {
+        "exact": 32,
+        "n": 32,
+        "ready": 32,
+        "wrong_ready": 0
+      },
+      "scoped": {
+        "exact": 32,
+        "n": 32,
+        "ready": 32,
+        "wrong_ready": 0
+      },
+      "unknown": {
+        "exact": 16,
+        "n": 16,
+        "ready": 0,
+        "wrong_ready": 0
+      },
+      "unsupported": {
+        "exact": 0,
+        "n": 16,
+        "ready": 16,
+        "wrong_ready": 16
+      }
+    },
+    "strict": {
+      "ambiguous": {
+        "exact": 32,
+        "n": 32,
+        "ready": 0,
+        "wrong_ready": 0
+      },
+      "cross": {
+        "exact": 16,
+        "n": 16,
+        "ready": 0,
+        "wrong_ready": 0
+      },
+      "direct": {
+        "exact": 32,
+        "n": 32,
+        "ready": 32,
+        "wrong_ready": 0
+      },
+      "scoped": {
+        "exact": 32,
+        "n": 32,
+        "ready": 32,
+        "wrong_ready": 0
+      },
+      "unknown": {
+        "exact": 16,
+        "n": 16,
+        "ready": 0,
+        "wrong_ready": 0
+      },
+      "unsupported": {
+        "exact": 16,
+        "n": 16,
+        "ready": 0,
+        "wrong_ready": 0
+      }
+    }
+  },
+  "passed": true,
+  "receipts": 288
+}
