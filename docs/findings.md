@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 85 |
 | `architectures` | 66 |
 | `relationships` | 43 |
-| `experiments` | 164 |
+| `experiments` | 165 |
 | `discoveries` | 26 |
 | `runs` | 158 |
-| `preregistrations` | 164 |
+| `preregistrations` | 165 |
 | `replications` | 5 |
 | `frontier_points` | 297 |
 
-Experiments: 164 (7 planned, 60 development completed, 39 held-out completed). Runs: 158 (155 completed, 3 aborted).
+Experiments: 165 (8 planned, 60 development completed, 39 held-out completed). Runs: 158 (155 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -224,3 +224,4 @@ A negative result is retained; it is not a missing experiment.
 | X162 | D | — | Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initia… | Numeric-only arithmetic evaluation with no scope, digest or unit gate | Source-bound typed research claim compiler with checked report rendering | completed | not recorded | [run](../runs/X162-dev-001/README.md) · [protocol](typed-research-claim-expression-protocol.md) |
 | X163 | D | — | Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initiative and coo… | Greedy first-match aliases and default value fallback using same checked numeric compiler | Controlled natural-language query adapter with exact source and scope ambiguity | completed | not recorded | [run](../runs/X163-dev-001/README.md) · [protocol](research-text-query-adapter-protocol.md) |
 | X164 | D | — | Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initiative and coo… | Full recomputation and point-only digest cache ignoring new reference matches | Persistent controlled text query board with alias membership invalidation | completed | not recorded | [run](../runs/X164-dev-001/README.md) · [protocol](persistent-text-query-board-protocol.md) |
+| X165 | — | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Separate per-layer tables and equal-capacity unreserved shared table | Independent TinyShakespeare BPE transfer of collision-aware shared N-gram memory | planned | — | planned; no run |

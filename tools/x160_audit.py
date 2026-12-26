@@ -84,11 +84,11 @@ def main():
     for arm in ARMS:
         p=d/f'{arm}-repeat.json'
         if p.exists():
-            r=json.loads(p.read_text());assert r['arm']==arm and r['seed']==101;assert r['derived_manifest_sha256']==sha(manifest.read_bytes());check(r,lens);repeat[arm]=r
+            r=json.loads(p.read_text());assert r['arm']==arm and r['seed']==SEEDS[0];assert r['derived_manifest_sha256']==sha(manifest.read_bytes());check(r,lens);repeat[arm]=r
     for s in SEEDS:
         assert len({r['initial_backbone_sha256'] for (a,ss),r in results.items() if ss==s})<=1
     complete=len(results)==12 and all(r['status']=='complete' for r in results.values())
-    repeat_ok=set(repeat)=={'shared_1536','reserved768'} and all(r['status']=='complete' and r['final_model_sha256']==results[(a,101)]['final_model_sha256'] and r['train_starts_sha256']==results[(a,101)]['train_starts_sha256'] and all(abs(r['eval'][s]['nll']-results[(a,101)]['eval'][s]['nll'])<=1e-6 for s in ['validation','test']) for a,r in repeat.items())
+    repeat_ok=set(repeat)=={'shared_1536','reserved768'} and all(r['status']=='complete' and r['final_model_sha256']==results[(a,SEEDS[0])]['final_model_sha256'] and r['train_starts_sha256']==results[(a,SEEDS[0])]['train_starts_sha256'] and all(abs(r['eval'][s]['nll']-results[(a,SEEDS[0])]['eval'][s]['nll'])<=1e-6 for s in ['validation','test']) for a,r in repeat.items())
     out=dict(complete=complete,repeat_ok=repeat_ok,arms={},receipts_checked=len(results)+len(repeat))
     for arm in ARMS:
         rows=[r for (a,_),r in results.items() if a==arm and r['status']=='complete']
