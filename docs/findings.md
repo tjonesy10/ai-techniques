@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 174 |
-| `techniques` | 173 |
-| `results` | 144 |
-| `limitations` | 125 |
-| `artifacts` | 92 |
+| `papers` | 175 |
+| `techniques` | 174 |
+| `results` | 145 |
+| `limitations` | 126 |
+| `artifacts` | 93 |
 | `architectures` | 66 |
-| `relationships` | 56 |
-| `experiments` | 198 |
+| `relationships` | 57 |
+| `experiments` | 199 |
 | `discoveries` | 27 |
 | `runs` | 191 |
-| `preregistrations` | 198 |
+| `preregistrations` | 199 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 198 (8 planned, 60 development completed, 39 held-out completed). Runs: 191 (187 completed, 4 aborted).
+Experiments: 199 (9 planned, 60 development completed, 39 held-out completed). Runs: 191 (187 completed, 4 aborted).
 
 ## Negative and cautionary results
 
@@ -258,3 +258,4 @@ A negative result is retained; it is not a missing experiment.
 | X196 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Full title+abstract BM25 then local sentence BM25; same doc/sentence slots | Budgeted complete scientific rationale retrieval | 2/4; full/top133/188 vs fused/diverse105/188 complete at 3x3 (−14.89pp), bytes −1.47%, doc any157 vs132. Lexical baseline preferred, entailment not verified. | not recorded | [run](../runs/X196-heldout-001/README.md) · [protocol](scientific-rationale-retrieval-protocol.md) |
 | X197 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Same frozen model on empty premise and full title/abstract; all known cited pairs; lexical baseline from X196 | Local quantized NLI over scientific source evidence | 3/6 gates; known top3 189/339 vs empty 135, full 141; strict selective 21/34, positive coverage 10.05%; end-to-end gated 19/188. Not proof of fact verification. | not recorded | [run](../runs/X197-heldout-001/README.md) · [protocol](scientific-stance-quantized-protocol.md) |
 | X198 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X197 original lexical task-ID batch8; same model and exact input tokens; fresh matched replays | Length-aware scheduling for quantized semantic inference | planned | — | planned; no run |
+| X199 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Fixed flat paragraph BM25, same serialized source units and byte budgets. | Hierarchical source paragraph retrieval under fixed bytes | planned | — | planned; no run |

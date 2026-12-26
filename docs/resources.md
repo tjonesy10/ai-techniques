@@ -108,3 +108,9 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 - **Resource ID:** R-scifact. [Official source](https://github.com/allenai/scifact/tree/68b98a56d93e0f9da0d2aab4e6c3294699a0f72e), [paper](https://arxiv.org/abs/2004.14974v2); dataset archive [official release](https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz) SHA256 11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be. 809 train, 300 labeled development, 5183 abstracts.
 - **License:** claims/annotations CC BY 4.0, abstracts S2ORC ODC-BY 1.0, code Apache-2.0. Local computational use only; no code run.
 - **Plan:** [X196](scientific-rationale-retrieval-protocol.md), evidence retrieval only; not a scientific truth or clinical classifier.
+
+## QASPER scientific paper evidence
+
+- **Resource ID:** R-qasper. [Publisher dataset](https://huggingface.co/datasets/allenai/qasper/tree/fdc9d8214fbab5dd782958601db4d678e6934a54); [paper](https://arxiv.org/abs/2105.03011v1). v0.3 test archive [S3 release](https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-test-and-evaluator-v0.3.tgz), SHA256 72a52a41193e2838b8074f80ac074b94f956b84886c36a61c58a7df4171bdd72. 416 papers, 1,451 questions.
+- **License:** CC BY 4.0 per publisher card. Local data only; no downloaded evaluator executed.
+- **Plan:** [X199](paper-hierarchical-retrieval-protocol.md), fixed policies on official test, exact text evidence mapping and byte budgets.
