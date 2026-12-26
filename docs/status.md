@@ -8,7 +8,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
-- Next bounded experiment: [X120](open-set-entity-clarification-experiment.md), convert disjoint WDC records into real catalog retrieval with open-set unknowns, simulated clarification, and review budget.
+- Latest completed work: [X120](../runs/X120-heldout-001/README.md) Unseen top-5 lexical/combined/dense 375/384/375 of400. Combined high-score simulated review 90/100 vs random 77/100, zero wrong links; no auto-link gate qualifies. Gates {'recall_5': True, 'auto_gate': False, 'review_gain': True}. Simulated review rather than real human evidence.
 
 - Latest completed work: [X119](../runs/X119-dev-001/README.md) Unseen lexical F1 0.5106, combined 0.5000, dense 0.3354; no calibrated positive gate qualifies. Source audit failed: seen 35 and half 1664 contaminated pairs; full-unseen zero. All gates fail. Diagnostic audit and exact full repeat; new identity validation work next.
 

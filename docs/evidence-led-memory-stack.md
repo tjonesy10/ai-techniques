@@ -1,0 +1,41 @@
+# Evidence-led text memory and persistent work: candidate architecture
+
+This is an implementation direction informed by the local experiments, not a claim that all parts work end-to-end or that the system runs at 20 W. Design the simplest working substrate first. Treat additional architectures as interchangeable, measured components.
+
+## One unit of useful work
+
+A durable task may ingest a statement, identify what entity/event it refers to, decide what changed, derive an answer or plan, and act only if the cited facts and authorization are still current. A fact can be retained losslessly yet be hard to retrieve, incorrectly interpreted or stale. A model can read something correctly but still apply it to the wrong entity.
+
+| Boundary | Owns | Required result |
+|---|---|---|
+| Observations | Exact append-only event archive | Original content hash, source, capture/effective time, stable event ID, supersession |
+| Identity | Catalog and candidate retrieval | Ranked reference IDs, unresolved/ambiguous status, reviewed or authoritative binding |
+| Interpretation | Small extractive/typed specialist or general model | Candidate typed assertions, precise evidence offsets, uncertainty |
+| World state | Versioned symbolic/relational state | Current value and revision, explicit contradictions and invalidation dependencies |
+| Decision | Rules, planner, decision model or larger model | Proposed action with preconditions, bound input version and expected consequence |
+| Authority | Independent validator and scoped transaction | Accept/reject/review, replayable receipt, exactly-once observable effect where supported |
+| Resource manager | Budget and durable scheduler | Reserved compute/review capacity, retry settlement, task checkpoint |
+| Learning | Separate evidence and promotion loop | Measured candidate improvement on held-out work; rollbackable releases |
+
+Neural representations are proposals, not the authoritative store. They may help find aliases, interpret text or compress predictable context. A cache/fast weight must not overwrite an exact fact or become its only copy. Even a perfect restoration of a learned matrix doesn't establish accurate recall at insertion.
+
+## Concrete evidence behind the interfaces
+
+- [X117](../runs/X117-dev-001/README.md): authoritative old-value difference preserved 253/256 untouched facts after rollback versus 1/256 coupled delta; exact archive 256/256. Known-vector alias assumptions made nearest lookup easy. This supports a versioned exact archive and a separate learned memory only if it earns value.
+- [X115](../runs/X115-heldout-001/README.md): six public conversation histories, matched modeled bytes. Recent context loss 1.415 vs full 1.413, tiny fast-weight hybrid 2.097. Do not pay to adapt weights when plain recent history is sufficient.
+- [X116](../runs/X116-dev-001/README.md): isolated frozen output-head objective, 128-row slicing at 1024 rows, lower peak CPU RSS and numerically matched gradient. Slicing is a candidate optimization, not a whole-model power claim.
+- [X113](../runs/X113-heldout-001/README.md), [X114](../runs/X114-heldout-001/README.md), [X118](../runs/X118-heldout-001/README.md): retrieval coverage, free generation and extractive QA are separate bottlenecks; the 65M specialist improved strict span extraction but did not meet release gate. Evidence occurrence is not proof of correct meaning or temporal truth.
+- [X119](../runs/X119-dev-001/README.md): real confusable product pair matching; embeddings did not beat cheap lexical F1 on disjoint unseen entities. Source split contamination found in two other variants. Treat identity uncertainty and data lineage as first-class.
+- [X120](../runs/X120-heldout-001/README.md): on a real 400-entity catalog, combined top-five retrieval recovered 384/400 known queries; choosing high-score queries for 100 simulated reviews recovered 90 vs 77 random, yet no automatic identity gate qualified. Separate shortlist, review and explicit authority.
+- [X65](../runs/X65-dev-001/README.md), [X66](../runs/X66-dev-001/README.md): atomic invalidation and semantic revalidation prevented stale releases in typed synthetic state; version check alone discarded valid unchanged answers. Use current dependency checks at release, not a stale success flag.
+- [X60](../runs/X60-dev-001/README.md): scheduled verified work under actual bounded search operations and injected process failures. A simple shortest-first policy matched a more complex adaptive policy in several cases. Keep scheduling replaceable and count retries.
+
+## Integration order and transfer gates
+
+1. Start with a real-text entity catalog and unresolved identities. Accept only authoritative or reviewed binding. Use a fixed synthetic typed world state paired to each real entity for initial tests; never claim correctness on real product facts. Compare forced top-1, review selectivity, and authority-bound update logging.
+2. Inject repeated revisions, corrections, ambiguous identities, stale goal versions, duplicate events and interrupted transactions. Measure correct end state AND intermediate wrong writes/releases, then compare with exact-id oracle.
+3. Replace synthetic values with source-grounded typed text and explicitly reviewed assertions. Split selection, extraction and temporal truth; independently judge evidence and state changes. Do not assume self-reported confidence is calibration.
+4. Train/route a small specialist only when it beats a cheap deterministic baseline on the same work. Evaluate actual batch/online cost, peak memory, valid outcomes and review requests, plus costs of invalidations. For open-ended reasoning or creative plans, proposal and verifier must each be evaluated separately.
+5. Scale from single workflow to many tasks and nested groups under bounded resources, substituting learned routing only where it produces more verified useful work. Measure end-to-end success under failure and changing goals before comparing energy.
+
+No system claims should aggregate incompatible tasks or resource boundaries. The first practical milestone is a self-contained executable text-work loop that is robust under ordinary corrections and restarts, exposes unknowns, and allows independent replay. The 20 W target needs a later authorized measured operating boundary.

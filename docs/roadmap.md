@@ -19,7 +19,7 @@ The most useful first question is not which model resembles the brain most. It i
 12. **Sparse autoencoders and feature discovery**: reconstruct text model activations, test true latent factor recovery against random controls and evaluate compression, causal fidelity and cost. See [sparse autoencoders](sparse-autoencoders.md).
 13. **Text-first world models**: compare executable symbolic, probabilistic belief, causal, neural latent, and language simulator approaches, including partial observability, action-conditioned transitions, counterfactuals and continual repair. See [world models](world-models.md).
 
-These systems are hypotheses, not implementation or benchmark claims. One cross-track candidate: an exact world-state and permissions layer, a decision model selecting specialist and effort, looped or non-autoregressive models proposing solutions, group-level coordinators handing off evidence, and a separate verifier authorizing only valid current-state outputs. Compare this full composition against simpler variants; components must earn their place.
+See [evidence-led text memory stack](evidence-led-memory-stack.md) for the current integration direction and experiment-linked boundary contracts. These systems are hypotheses, not implementation or benchmark claims. One cross-track candidate: an exact world-state and permissions layer, a decision model selecting specialist and effort, looped or non-autoregressive models proposing solutions, group-level coordinators handing off evidence, and a separate verifier authorizing only valid current-state outputs. Compare this full composition against simpler variants; components must earn their place.
 
 ## Run order
 
