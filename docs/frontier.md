@@ -1083,6 +1083,48 @@ Scope: Same 1663 TAT-QA gold test questions supplied context, all source types; 
 | fusion@8 | [X173](../runs/) / RUN-X173-heldout-001 | 1541 complete_mapped_evidence_count | 13160 items | measured | no | FP-X173-slots-learned-8 |
 | balanced@5 | [X173](../runs/) / RUN-X173-heldout-001 | 1378 complete_mapped_evidence_count | 8315 items | measured | no | FP-X173-slots-learned-5, FP-X173-slots-fusion-5 |
 
+## x174-bytes
+
+![x174-bytes frontier](frontier/x174-bytes.svg)
+
+Scope: Same 1215 TAT-QA mapped-table subset of reused test, gold coordinates audit-only; selected candidate representation bytes, not prompt tokens or semantic binding..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| flat@1 | [X174](../runs/) / RUN-X174-heldout-001 | 34 complete_mapped_table_cell_count | 62808 bytes | measured | yes | — |
+| flat@3 | [X174](../runs/) / RUN-X174-heldout-001 | 383 complete_mapped_table_cell_count | 171479 bytes | measured | yes | — |
+| flat@5 | [X174](../runs/) / RUN-X174-heldout-001 | 655 complete_mapped_table_cell_count | 281050 bytes | measured | yes | — |
+| flat@10 | [X174](../runs/) / RUN-X174-heldout-001 | 956 complete_mapped_table_cell_count | 560223 bytes | measured | yes | — |
+| header@1 | [X174](../runs/) / RUN-X174-heldout-001 | 56 complete_mapped_table_cell_count | 67887 bytes | measured | yes | — |
+| header@3 | [X174](../runs/) / RUN-X174-heldout-001 | 526 complete_mapped_table_cell_count | 187698 bytes | measured | yes | — |
+| header@5 | [X174](../runs/) / RUN-X174-heldout-001 | 759 complete_mapped_table_cell_count | 304941 bytes | measured | yes | — |
+| header@10 | [X174](../runs/) / RUN-X174-heldout-001 | 987 complete_mapped_table_cell_count | 596168 bytes | measured | yes | — |
+| fill@1 | [X174](../runs/) / RUN-X174-heldout-001 | 57 complete_mapped_table_cell_count | 69706 bytes | measured | yes | — |
+| fill@3 | [X174](../runs/) / RUN-X174-heldout-001 | 572 complete_mapped_table_cell_count | 200527 bytes | measured | yes | — |
+| fill@5 | [X174](../runs/) / RUN-X174-heldout-001 | 776 complete_mapped_table_cell_count | 330391 bytes | measured | yes | — |
+| fill@10 | [X174](../runs/) / RUN-X174-heldout-001 | 996 complete_mapped_table_cell_count | 646763 bytes | measured | yes | — |
+
+## x174-slots
+
+![x174-slots frontier](frontier/x174-slots.svg)
+
+Scope: Same 1215 TAT-QA mapped-table subset of reused test, gold coordinates audit-only; selected candidate representation bytes, not prompt tokens or semantic binding..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| flat@1 | [X174](../runs/) / RUN-X174-heldout-001 | 34 complete_mapped_table_cell_count | 1215 items | measured | no | FP-X174-slots-header-1, FP-X174-slots-fill-1 |
+| flat@3 | [X174](../runs/) / RUN-X174-heldout-001 | 383 complete_mapped_table_cell_count | 3645 items | measured | no | FP-X174-slots-header-3, FP-X174-slots-fill-3 |
+| flat@5 | [X174](../runs/) / RUN-X174-heldout-001 | 655 complete_mapped_table_cell_count | 6075 items | measured | no | FP-X174-slots-header-5, FP-X174-slots-fill-5 |
+| flat@10 | [X174](../runs/) / RUN-X174-heldout-001 | 956 complete_mapped_table_cell_count | 12150 items | measured | no | FP-X174-slots-header-10, FP-X174-slots-fill-10 |
+| header@1 | [X174](../runs/) / RUN-X174-heldout-001 | 56 complete_mapped_table_cell_count | 1215 items | measured | no | FP-X174-slots-fill-1 |
+| header@3 | [X174](../runs/) / RUN-X174-heldout-001 | 526 complete_mapped_table_cell_count | 3645 items | measured | no | FP-X174-slots-fill-3 |
+| header@5 | [X174](../runs/) / RUN-X174-heldout-001 | 759 complete_mapped_table_cell_count | 6075 items | measured | no | FP-X174-slots-fill-5 |
+| header@10 | [X174](../runs/) / RUN-X174-heldout-001 | 987 complete_mapped_table_cell_count | 12150 items | measured | no | FP-X174-slots-fill-10 |
+| fill@1 | [X174](../runs/) / RUN-X174-heldout-001 | 57 complete_mapped_table_cell_count | 1215 items | measured | yes | — |
+| fill@3 | [X174](../runs/) / RUN-X174-heldout-001 | 572 complete_mapped_table_cell_count | 3645 items | measured | yes | — |
+| fill@5 | [X174](../runs/) / RUN-X174-heldout-001 | 776 complete_mapped_table_cell_count | 6075 items | measured | yes | — |
+| fill@10 | [X174](../runs/) / RUN-X174-heldout-001 | 996 complete_mapped_table_cell_count | 12150 items | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

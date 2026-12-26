@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X174](../runs/X174-heldout-001/README.md): reused TAT-QA new exact cell metric, 1215 mapped-table questions. Second header BM25 complete @5 759 vs 655 flat (+8.56pp), +8.5% bytes same slots; forward-fill exploratory 776. Gains concentrate on explicit years; 14,580 audited coverage outcomes, six corruptions and exact repeat. No semantic roles or answer guarantees. Next exact role/period bindings and fresh transfer.
+
 - [X173](../runs/X173-heldout-001/README.md): direct frozen FinQA ranker transfers to 1663 independent TAT-QA questions; complete mapped @5 1442 vs BM25 1373 (+4.15pp), −36.1% bytes, equal slots. Prose-only regression persists; fusion partly recovers prose but loses overall gain; mapping only both sources on 9/546 mixed-labeled questions. 21,619 outcomes, 6 corruption rejects, exact repeat. No target adaptation or semantic binding claim.
 
 - [X172](../runs/X172-heldout-001/README.md): known-page mixed-source FinQA retrieval: 1.4 KB learned ranking model complete @5 888/1147 vs BM25 790/1147, 20% fewer selected bytes at equal slots, scoring ~2.3x. Table-only improves strongly, text-only worsens, mixed unchanged. Adaptive equal-budget 885 complete, negative on total completeness. All 18,270 dev/test policy outcomes audited, repeat exact, six corruptions. Next modality-safe hybrid and external transfer; no answer claims.

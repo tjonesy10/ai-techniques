@@ -1,0 +1,883 @@
+{
+  "counts": {
+    "all": 1663,
+    "no_table_mapping": 448,
+    "table_mapping_questions": 1215,
+    "header2_eligible_questions": 564
+  },
+  "header_contexts": 126,
+  "metrics": {
+    "flat@1": {
+      "all": {
+        "n": 1215,
+        "complete": 34,
+        "gold_items": 2263,
+        "retrieved_gold": 136,
+        "items": 1215,
+        "selected_bytes": 62808,
+        "complete_rate": 0.027983539094650206,
+        "micro_recall": 0.06009721608484313
+      },
+      "table-text": {
+        "n": 482,
+        "complete": 13,
+        "gold_items": 867,
+        "retrieved_gold": 41,
+        "items": 482,
+        "selected_bytes": 25387,
+        "complete_rate": 0.026970954356846474,
+        "micro_recall": 0.04728950403690888
+      },
+      "no_explicit_year": {
+        "n": 351,
+        "complete": 9,
+        "gold_items": 710,
+        "retrieved_gold": 34,
+        "items": 351,
+        "selected_bytes": 19988,
+        "complete_rate": 0.02564102564102564,
+        "micro_recall": 0.04788732394366197
+      },
+      "first_header_only": {
+        "n": 651,
+        "complete": 31,
+        "gold_items": 1202,
+        "retrieved_gold": 121,
+        "items": 651,
+        "selected_bytes": 37181,
+        "complete_rate": 0.047619047619047616,
+        "micro_recall": 0.10066555740432612
+      },
+      "explicit_year": {
+        "n": 864,
+        "complete": 25,
+        "gold_items": 1553,
+        "retrieved_gold": 102,
+        "items": 864,
+        "selected_bytes": 42820,
+        "complete_rate": 0.028935185185185185,
+        "micro_recall": 0.06567933032839665
+      },
+      "table": {
+        "n": 733,
+        "complete": 21,
+        "gold_items": 1396,
+        "retrieved_gold": 95,
+        "items": 733,
+        "selected_bytes": 37421,
+        "complete_rate": 0.0286493860845839,
+        "micro_recall": 0.0680515759312321
+      },
+      "second_header": {
+        "n": 564,
+        "complete": 3,
+        "gold_items": 1061,
+        "retrieved_gold": 15,
+        "items": 564,
+        "selected_bytes": 25627,
+        "complete_rate": 0.005319148936170213,
+        "micro_recall": 0.01413760603204524
+      }
+    },
+    "flat@3": {
+      "all": {
+        "n": 1215,
+        "complete": 383,
+        "gold_items": 2263,
+        "retrieved_gold": 891,
+        "items": 3645,
+        "selected_bytes": 171479,
+        "complete_rate": 0.31522633744855966,
+        "micro_recall": 0.3937251436146708
+      },
+      "table-text": {
+        "n": 482,
+        "complete": 150,
+        "gold_items": 867,
+        "retrieved_gold": 328,
+        "items": 1446,
+        "selected_bytes": 67891,
+        "complete_rate": 0.3112033195020747,
+        "micro_recall": 0.37831603229527105
+      },
+      "no_explicit_year": {
+        "n": 351,
+        "complete": 57,
+        "gold_items": 710,
+        "retrieved_gold": 165,
+        "items": 1053,
+        "selected_bytes": 52011,
+        "complete_rate": 0.1623931623931624,
+        "micro_recall": 0.2323943661971831
+      },
+      "first_header_only": {
+        "n": 651,
+        "complete": 270,
+        "gold_items": 1202,
+        "retrieved_gold": 577,
+        "items": 1953,
+        "selected_bytes": 102294,
+        "complete_rate": 0.4147465437788018,
+        "micro_recall": 0.4800332778702163
+      },
+      "explicit_year": {
+        "n": 864,
+        "complete": 326,
+        "gold_items": 1553,
+        "retrieved_gold": 726,
+        "items": 2592,
+        "selected_bytes": 119468,
+        "complete_rate": 0.3773148148148148,
+        "micro_recall": 0.46748229233741145
+      },
+      "table": {
+        "n": 733,
+        "complete": 233,
+        "gold_items": 1396,
+        "retrieved_gold": 563,
+        "items": 2199,
+        "selected_bytes": 103588,
+        "complete_rate": 0.3178717598908595,
+        "micro_recall": 0.4032951289398281
+      },
+      "second_header": {
+        "n": 564,
+        "complete": 113,
+        "gold_items": 1061,
+        "retrieved_gold": 314,
+        "items": 1692,
+        "selected_bytes": 69185,
+        "complete_rate": 0.20035460992907803,
+        "micro_recall": 0.29594721960414705
+      }
+    },
+    "flat@5": {
+      "all": {
+        "n": 1215,
+        "complete": 655,
+        "gold_items": 2263,
+        "retrieved_gold": 1372,
+        "items": 6075,
+        "selected_bytes": 281050,
+        "complete_rate": 0.5390946502057613,
+        "micro_recall": 0.6062748563853292
+      },
+      "table-text": {
+        "n": 482,
+        "complete": 281,
+        "gold_items": 867,
+        "retrieved_gold": 529,
+        "items": 2410,
+        "selected_bytes": 111272,
+        "complete_rate": 0.58298755186722,
+        "micro_recall": 0.6101499423298731
+      },
+      "no_explicit_year": {
+        "n": 351,
+        "complete": 109,
+        "gold_items": 710,
+        "retrieved_gold": 271,
+        "items": 1755,
+        "selected_bytes": 85054,
+        "complete_rate": 0.31054131054131057,
+        "micro_recall": 0.3816901408450704
+      },
+      "first_header_only": {
+        "n": 651,
+        "complete": 387,
+        "gold_items": 1202,
+        "retrieved_gold": 773,
+        "items": 3255,
+        "selected_bytes": 165366,
+        "complete_rate": 0.5944700460829493,
+        "micro_recall": 0.6430948419301165
+      },
+      "explicit_year": {
+        "n": 864,
+        "complete": 546,
+        "gold_items": 1553,
+        "retrieved_gold": 1101,
+        "items": 4320,
+        "selected_bytes": 195996,
+        "complete_rate": 0.6319444444444444,
+        "micro_recall": 0.708950418544752
+      },
+      "table": {
+        "n": 733,
+        "complete": 374,
+        "gold_items": 1396,
+        "retrieved_gold": 843,
+        "items": 3665,
+        "selected_bytes": 169778,
+        "complete_rate": 0.5102319236016372,
+        "micro_recall": 0.6038681948424068
+      },
+      "second_header": {
+        "n": 564,
+        "complete": 268,
+        "gold_items": 1061,
+        "retrieved_gold": 599,
+        "items": 2820,
+        "selected_bytes": 115684,
+        "complete_rate": 0.475177304964539,
+        "micro_recall": 0.5645617342130066
+      }
+    },
+    "flat@10": {
+      "all": {
+        "n": 1215,
+        "complete": 956,
+        "gold_items": 2263,
+        "retrieved_gold": 1839,
+        "items": 12150,
+        "selected_bytes": 560223,
+        "complete_rate": 0.7868312757201646,
+        "micro_recall": 0.8126380910296067
+      },
+      "table-text": {
+        "n": 482,
+        "complete": 385,
+        "gold_items": 867,
+        "retrieved_gold": 696,
+        "items": 4820,
+        "selected_bytes": 224459,
+        "complete_rate": 0.7987551867219918,
+        "micro_recall": 0.8027681660899654
+      },
+      "no_explicit_year": {
+        "n": 351,
+        "complete": 202,
+        "gold_items": 710,
+        "retrieved_gold": 433,
+        "items": 3510,
+        "selected_bytes": 164723,
+        "complete_rate": 0.5754985754985755,
+        "micro_recall": 0.6098591549295774
+      },
+      "first_header_only": {
+        "n": 651,
+        "complete": 523,
+        "gold_items": 1202,
+        "retrieved_gold": 986,
+        "items": 6510,
+        "selected_bytes": 319038,
+        "complete_rate": 0.8033794162826421,
+        "micro_recall": 0.8202995008319468
+      },
+      "explicit_year": {
+        "n": 864,
+        "complete": 754,
+        "gold_items": 1553,
+        "retrieved_gold": 1406,
+        "items": 8640,
+        "selected_bytes": 395500,
+        "complete_rate": 0.8726851851851852,
+        "micro_recall": 0.9053444945267225
+      },
+      "table": {
+        "n": 733,
+        "complete": 571,
+        "gold_items": 1396,
+        "retrieved_gold": 1143,
+        "items": 7330,
+        "selected_bytes": 335764,
+        "complete_rate": 0.7789904502046384,
+        "micro_recall": 0.8187679083094556
+      },
+      "second_header": {
+        "n": 564,
+        "complete": 433,
+        "gold_items": 1061,
+        "retrieved_gold": 853,
+        "items": 5640,
+        "selected_bytes": 241185,
+        "complete_rate": 0.7677304964539007,
+        "micro_recall": 0.8039585296889726
+      }
+    },
+    "header@1": {
+      "all": {
+        "n": 1215,
+        "complete": 56,
+        "gold_items": 2263,
+        "retrieved_gold": 243,
+        "items": 1215,
+        "selected_bytes": 67887,
+        "complete_rate": 0.04609053497942387,
+        "micro_recall": 0.10737958462218294
+      },
+      "table-text": {
+        "n": 482,
+        "complete": 31,
+        "gold_items": 867,
+        "retrieved_gold": 94,
+        "items": 482,
+        "selected_bytes": 27432,
+        "complete_rate": 0.06431535269709543,
+        "micro_recall": 0.10841983852364476
+      },
+      "no_explicit_year": {
+        "n": 351,
+        "complete": 9,
+        "gold_items": 710,
+        "retrieved_gold": 34,
+        "items": 351,
+        "selected_bytes": 20751,
+        "complete_rate": 0.02564102564102564,
+        "micro_recall": 0.04788732394366197
+      },
+      "first_header_only": {
+        "n": 651,
+        "complete": 31,
+        "gold_items": 1202,
+        "retrieved_gold": 121,
+        "items": 651,
+        "selected_bytes": 37181,
+        "complete_rate": 0.047619047619047616,
+        "micro_recall": 0.10066555740432612
+      },
+      "explicit_year": {
+        "n": 864,
+        "complete": 47,
+        "gold_items": 1553,
+        "retrieved_gold": 209,
+        "items": 864,
+        "selected_bytes": 47136,
+        "complete_rate": 0.05439814814814815,
+        "micro_recall": 0.13457823567289118
+      },
+      "table": {
+        "n": 733,
+        "complete": 25,
+        "gold_items": 1396,
+        "retrieved_gold": 149,
+        "items": 733,
+        "selected_bytes": 40455,
+        "complete_rate": 0.034106412005457026,
+        "micro_recall": 0.10673352435530085
+      },
+      "second_header": {
+        "n": 564,
+        "complete": 25,
+        "gold_items": 1061,
+        "retrieved_gold": 122,
+        "items": 564,
+        "selected_bytes": 30706,
+        "complete_rate": 0.044326241134751775,
+        "micro_recall": 0.11498586239396795
+      }
+    },
+    "header@3": {
+      "all": {
+        "n": 1215,
+        "complete": 526,
+        "gold_items": 2263,
+        "retrieved_gold": 1164,
+        "items": 3645,
+        "selected_bytes": 187698,
+        "complete_rate": 0.43292181069958846,
+        "micro_recall": 0.5143614670790986
+      },
+      "table-text": {
+        "n": 482,
+        "complete": 229,
+        "gold_items": 867,
+        "retrieved_gold": 457,
+        "items": 1446,
+        "selected_bytes": 75136,
+        "complete_rate": 0.475103734439834,
+        "micro_recall": 0.5271049596309112
+      },
+      "no_explicit_year": {
+        "n": 351,
+        "complete": 59,
+        "gold_items": 710,
+        "retrieved_gold": 170,
+        "items": 1053,
+        "selected_bytes": 54623,
+        "complete_rate": 0.16809116809116809,
+        "micro_recall": 0.23943661971830985
+      },
+      "first_header_only": {
+        "n": 651,
+        "complete": 270,
+        "gold_items": 1202,
+        "retrieved_gold": 577,
+        "items": 1953,
+        "selected_bytes": 102294,
+        "complete_rate": 0.4147465437788018,
+        "micro_recall": 0.4800332778702163
+      },
+      "explicit_year": {
+        "n": 864,
+        "complete": 467,
+        "gold_items": 1553,
+        "retrieved_gold": 994,
+        "items": 2592,
+        "selected_bytes": 133075,
+        "complete_rate": 0.5405092592592593,
+        "micro_recall": 0.6400515132002575
+      },
+      "table": {
+        "n": 733,
+        "complete": 297,
+        "gold_items": 1396,
+        "retrieved_gold": 707,
+        "items": 2199,
+        "selected_bytes": 112562,
+        "complete_rate": 0.4051841746248295,
+        "micro_recall": 0.5064469914040115
+      },
+      "second_header": {
+        "n": 564,
+        "complete": 256,
+        "gold_items": 1061,
+        "retrieved_gold": 587,
+        "items": 1692,
+        "selected_bytes": 85404,
+        "complete_rate": 0.45390070921985815,
+        "micro_recall": 0.5532516493873704
+      }
+    },
+    "header@5": {
+      "all": {
+        "n": 1215,
+        "complete": 759,
+        "gold_items": 2263,
+        "retrieved_gold": 1530,
+        "items": 6075,
+        "selected_bytes": 304941,
+        "complete_rate": 0.6246913580246913,
+        "micro_recall": 0.6760936809544852
+      },
+      "table-text": {
+        "n": 482,
+        "complete": 316,
+        "gold_items": 867,
+        "retrieved_gold": 581,
+        "items": 2410,
+        "selected_bytes": 121806,
+        "complete_rate": 0.6556016597510373,
+        "micro_recall": 0.6701268742791234
+      },
+      "no_explicit_year": {
+        "n": 351,
+        "complete": 111,
+        "gold_items": 710,
+        "retrieved_gold": 275,
+        "items": 1755,
+        "selected_bytes": 89568,
+        "complete_rate": 0.3162393162393162,
+        "micro_recall": 0.3873239436619718
+      },
+      "first_header_only": {
+        "n": 651,
+        "complete": 387,
+        "gold_items": 1202,
+        "retrieved_gold": 773,
+        "items": 3255,
+        "selected_bytes": 165366,
+        "complete_rate": 0.5944700460829493,
+        "micro_recall": 0.6430948419301165
+      },
+      "explicit_year": {
+        "n": 864,
+        "complete": 648,
+        "gold_items": 1553,
+        "retrieved_gold": 1255,
+        "items": 4320,
+        "selected_bytes": 215373,
+        "complete_rate": 0.75,
+        "micro_recall": 0.8081133290405667
+      },
+      "table": {
+        "n": 733,
+        "complete": 443,
+        "gold_items": 1396,
+        "retrieved_gold": 949,
+        "items": 3665,
+        "selected_bytes": 183135,
+        "complete_rate": 0.6043656207366985,
+        "micro_recall": 0.6797994269340975
+      },
+      "second_header": {
+        "n": 564,
+        "complete": 372,
+        "gold_items": 1061,
+        "retrieved_gold": 757,
+        "items": 2820,
+        "selected_bytes": 139575,
+        "complete_rate": 0.6595744680851063,
+        "micro_recall": 0.7134778510838832
+      }
+    },
+    "header@10": {
+      "all": {
+        "n": 1215,
+        "complete": 987,
+        "gold_items": 2263,
+        "retrieved_gold": 1882,
+        "items": 12150,
+        "selected_bytes": 596168,
+        "complete_rate": 0.8123456790123457,
+        "micro_recall": 0.831639416703491
+      },
+      "table-text": {
+        "n": 482,
+        "complete": 394,
+        "gold_items": 867,
+        "retrieved_gold": 711,
+        "items": 4820,
+        "selected_bytes": 239414,
+        "complete_rate": 0.8174273858921162,
+        "micro_recall": 0.8200692041522492
+      },
+      "no_explicit_year": {
+        "n": 351,
+        "complete": 202,
+        "gold_items": 710,
+        "retrieved_gold": 434,
+        "items": 3510,
+        "selected_bytes": 174079,
+        "complete_rate": 0.5754985754985755,
+        "micro_recall": 0.6112676056338028
+      },
+      "first_header_only": {
+        "n": 651,
+        "complete": 523,
+        "gold_items": 1202,
+        "retrieved_gold": 986,
+        "items": 6510,
+        "selected_bytes": 319038,
+        "complete_rate": 0.8033794162826421,
+        "micro_recall": 0.8202995008319468
+      },
+      "explicit_year": {
+        "n": 864,
+        "complete": 785,
+        "gold_items": 1553,
+        "retrieved_gold": 1448,
+        "items": 8640,
+        "selected_bytes": 422089,
+        "complete_rate": 0.9085648148148148,
+        "micro_recall": 0.9323889246619447
+      },
+      "table": {
+        "n": 733,
+        "complete": 593,
+        "gold_items": 1396,
+        "retrieved_gold": 1171,
+        "items": 7330,
+        "selected_bytes": 356754,
+        "complete_rate": 0.8090040927694406,
+        "micro_recall": 0.8388252148997135
+      },
+      "second_header": {
+        "n": 564,
+        "complete": 464,
+        "gold_items": 1061,
+        "retrieved_gold": 896,
+        "items": 5640,
+        "selected_bytes": 277130,
+        "complete_rate": 0.8226950354609929,
+        "micro_recall": 0.8444863336475024
+      }
+    },
+    "fill@1": {
+      "all": {
+        "n": 1215,
+        "complete": 57,
+        "gold_items": 2263,
+        "retrieved_gold": 212,
+        "items": 1215,
+        "selected_bytes": 69706,
+        "complete_rate": 0.04691358024691358,
+        "micro_recall": 0.09368095448519664
+      },
+      "table-text": {
+        "n": 482,
+        "complete": 31,
+        "gold_items": 867,
+        "retrieved_gold": 82,
+        "items": 482,
+        "selected_bytes": 28033,
+        "complete_rate": 0.06431535269709543,
+        "micro_recall": 0.09457900807381776
+      },
+      "no_explicit_year": {
+        "n": 351,
+        "complete": 10,
+        "gold_items": 710,
+        "retrieved_gold": 35,
+        "items": 351,
+        "selected_bytes": 20961,
+        "complete_rate": 0.02849002849002849,
+        "micro_recall": 0.04929577464788732
+      },
+      "first_header_only": {
+        "n": 651,
+        "complete": 32,
+        "gold_items": 1202,
+        "retrieved_gold": 118,
+        "items": 651,
+        "selected_bytes": 37756,
+        "complete_rate": 0.04915514592933948,
+        "micro_recall": 0.09816971713810316
+      },
+      "explicit_year": {
+        "n": 864,
+        "complete": 47,
+        "gold_items": 1553,
+        "retrieved_gold": 177,
+        "items": 864,
+        "selected_bytes": 48745,
+        "complete_rate": 0.05439814814814815,
+        "micro_recall": 0.11397295556986478
+      },
+      "table": {
+        "n": 733,
+        "complete": 26,
+        "gold_items": 1396,
+        "retrieved_gold": 130,
+        "items": 733,
+        "selected_bytes": 41673,
+        "complete_rate": 0.03547066848567531,
+        "micro_recall": 0.09312320916905444
+      },
+      "second_header": {
+        "n": 564,
+        "complete": 25,
+        "gold_items": 1061,
+        "retrieved_gold": 94,
+        "items": 564,
+        "selected_bytes": 31950,
+        "complete_rate": 0.044326241134751775,
+        "micro_recall": 0.0885956644674835
+      }
+    },
+    "fill@3": {
+      "all": {
+        "n": 1215,
+        "complete": 572,
+        "gold_items": 2263,
+        "retrieved_gold": 1213,
+        "items": 3645,
+        "selected_bytes": 200527,
+        "complete_rate": 0.4707818930041152,
+        "micro_recall": 0.5360141405214317
+      },
+      "table-text": {
+        "n": 482,
+        "complete": 247,
+        "gold_items": 867,
+        "retrieved_gold": 477,
+        "items": 1446,
+        "selected_bytes": 79704,
+        "complete_rate": 0.5124481327800829,
+        "micro_recall": 0.5501730103806228
+      },
+      "no_explicit_year": {
+        "n": 351,
+        "complete": 61,
+        "gold_items": 710,
+        "retrieved_gold": 176,
+        "items": 1053,
+        "selected_bytes": 57237,
+        "complete_rate": 0.1737891737891738,
+        "micro_recall": 0.24788732394366197
+      },
+      "first_header_only": {
+        "n": 651,
+        "complete": 287,
+        "gold_items": 1202,
+        "retrieved_gold": 604,
+        "items": 1953,
+        "selected_bytes": 106125,
+        "complete_rate": 0.44086021505376344,
+        "micro_recall": 0.502495840266223
+      },
+      "explicit_year": {
+        "n": 864,
+        "complete": 511,
+        "gold_items": 1553,
+        "retrieved_gold": 1037,
+        "items": 2592,
+        "selected_bytes": 143290,
+        "complete_rate": 0.5914351851851852,
+        "micro_recall": 0.6677398583386993
+      },
+      "table": {
+        "n": 733,
+        "complete": 325,
+        "gold_items": 1396,
+        "retrieved_gold": 736,
+        "items": 2199,
+        "selected_bytes": 120823,
+        "complete_rate": 0.4433833560709413,
+        "micro_recall": 0.5272206303724928
+      },
+      "second_header": {
+        "n": 564,
+        "complete": 285,
+        "gold_items": 1061,
+        "retrieved_gold": 609,
+        "items": 1692,
+        "selected_bytes": 94402,
+        "complete_rate": 0.5053191489361702,
+        "micro_recall": 0.5739868049010367
+      }
+    },
+    "fill@5": {
+      "all": {
+        "n": 1215,
+        "complete": 776,
+        "gold_items": 2263,
+        "retrieved_gold": 1546,
+        "items": 6075,
+        "selected_bytes": 330391,
+        "complete_rate": 0.6386831275720165,
+        "micro_recall": 0.6831639416703491
+      },
+      "table-text": {
+        "n": 482,
+        "complete": 318,
+        "gold_items": 867,
+        "retrieved_gold": 582,
+        "items": 2410,
+        "selected_bytes": 130685,
+        "complete_rate": 0.6597510373443983,
+        "micro_recall": 0.671280276816609
+      },
+      "no_explicit_year": {
+        "n": 351,
+        "complete": 114,
+        "gold_items": 710,
+        "retrieved_gold": 276,
+        "items": 1755,
+        "selected_bytes": 94805,
+        "complete_rate": 0.3247863247863248,
+        "micro_recall": 0.38873239436619716
+      },
+      "first_header_only": {
+        "n": 651,
+        "complete": 391,
+        "gold_items": 1202,
+        "retrieved_gold": 778,
+        "items": 3255,
+        "selected_bytes": 174008,
+        "complete_rate": 0.6006144393241167,
+        "micro_recall": 0.6472545757071547
+      },
+      "explicit_year": {
+        "n": 864,
+        "complete": 662,
+        "gold_items": 1553,
+        "retrieved_gold": 1270,
+        "items": 4320,
+        "selected_bytes": 235586,
+        "complete_rate": 0.7662037037037037,
+        "micro_recall": 0.8177720540888602
+      },
+      "table": {
+        "n": 733,
+        "complete": 458,
+        "gold_items": 1396,
+        "retrieved_gold": 964,
+        "items": 3665,
+        "selected_bytes": 199706,
+        "complete_rate": 0.6248294679399727,
+        "micro_recall": 0.6905444126074498
+      },
+      "second_header": {
+        "n": 564,
+        "complete": 385,
+        "gold_items": 1061,
+        "retrieved_gold": 768,
+        "items": 2820,
+        "selected_bytes": 156383,
+        "complete_rate": 0.6826241134751773,
+        "micro_recall": 0.7238454288407163
+      }
+    },
+    "fill@10": {
+      "all": {
+        "n": 1215,
+        "complete": 996,
+        "gold_items": 2263,
+        "retrieved_gold": 1895,
+        "items": 12150,
+        "selected_bytes": 646763,
+        "complete_rate": 0.8197530864197531,
+        "micro_recall": 0.8373840035351303
+      },
+      "table-text": {
+        "n": 482,
+        "complete": 392,
+        "gold_items": 867,
+        "retrieved_gold": 711,
+        "items": 4820,
+        "selected_bytes": 256895,
+        "complete_rate": 0.8132780082987552,
+        "micro_recall": 0.8200692041522492
+      },
+      "no_explicit_year": {
+        "n": 351,
+        "complete": 200,
+        "gold_items": 710,
+        "retrieved_gold": 434,
+        "items": 3510,
+        "selected_bytes": 184738,
+        "complete_rate": 0.5698005698005698,
+        "micro_recall": 0.6112676056338028
+      },
+      "first_header_only": {
+        "n": 651,
+        "complete": 525,
+        "gold_items": 1202,
+        "retrieved_gold": 988,
+        "items": 6510,
+        "selected_bytes": 336567,
+        "complete_rate": 0.8064516129032258,
+        "micro_recall": 0.8219633943427621
+      },
+      "explicit_year": {
+        "n": 864,
+        "complete": 796,
+        "gold_items": 1553,
+        "retrieved_gold": 1461,
+        "items": 8640,
+        "selected_bytes": 462025,
+        "complete_rate": 0.9212962962962963,
+        "micro_recall": 0.9407598197037991
+      },
+      "table": {
+        "n": 733,
+        "complete": 604,
+        "gold_items": 1396,
+        "retrieved_gold": 1184,
+        "items": 7330,
+        "selected_bytes": 389868,
+        "complete_rate": 0.8240109140518418,
+        "micro_recall": 0.8481375358166189
+      },
+      "second_header": {
+        "n": 564,
+        "complete": 471,
+        "gold_items": 1061,
+        "retrieved_gold": 907,
+        "items": 5640,
+        "selected_bytes": 310196,
+        "complete_rate": 0.8351063829787234,
+        "micro_recall": 0.8548539114043355
+      }
+    }
+  },
+  "gates": {
+    "gain": true,
+    "byte_budget": true,
+    "repeat": true,
+    "corruptions": true
+  },
+  "passed": true,
+  "corruptions_rejected": 6
+}
