@@ -1,0 +1,2748 @@
+{
+  "counts": {
+    "eligible": 93,
+    "length": 28,
+    "no_prefix": 71,
+    "not_one_edit_and_insertion": 7,
+    "paired": 200,
+    "state_or_classes_differ": 1
+  },
+  "rows": [
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "1",
+      "key": "1|complete|active|original",
+      "options": [
+        "READY",
+        "ASK",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "b677901d6f116e515c60f2f74bf93e019417493670d07b018b396a4a5d0f4512",
+      "prompt_sha256": "9c99ab86b124420f5e3ef6cdc269185bcaed3c266a313d34a140ef3d75907496",
+      "task_digest": "a421769263c6ed9bcb6a72b101d946203761216d4687cb76e1d7b3fc9c41e968",
+      "turn": 3,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "1",
+      "key": "1|complete|active|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "ASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "b677901d6f116e515c60f2f74bf93e019417493670d07b018b396a4a5d0f4512",
+      "prompt_sha256": "066dfaa3dfa4dc1d56e25a5a75a7621981a65576cc5126e07e37d3dd6dc52bae",
+      "task_digest": "a421769263c6ed9bcb6a72b101d946203761216d4687cb76e1d7b3fc9c41e968",
+      "turn": 3,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "1",
+      "key": "1|complete|history|original",
+      "options": [
+        "READY",
+        "ASK",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "b677901d6f116e515c60f2f74bf93e019417493670d07b018b396a4a5d0f4512",
+      "prompt_sha256": "58beee5f654cb56805200de322551855293d86695ad6da340b55ae14db0f8ac3",
+      "task_digest": "a421769263c6ed9bcb6a72b101d946203761216d4687cb76e1d7b3fc9c41e968",
+      "turn": 3,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "1",
+      "key": "1|complete|history|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "ASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "b677901d6f116e515c60f2f74bf93e019417493670d07b018b396a4a5d0f4512",
+      "prompt_sha256": "a3da07288a6640357a62de3a6bfe75d8dac4276947f0a55e0178a2cc0e476641",
+      "task_digest": "a421769263c6ed9bcb6a72b101d946203761216d4687cb76e1d7b3fc9c41e968",
+      "turn": 3,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "1",
+      "key": "1|missing|active|original",
+      "options": [
+        "READY",
+        "ASK",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "b677901d6f116e515c60f2f74bf93e019417493670d07b018b396a4a5d0f4512",
+      "prompt_sha256": "a773c6929396e1a141045a7425ebea6440079b24da1ae8af095414bf0212a5cc",
+      "task_digest": "0fabc6bfee594b513d0e5487cc8f526cbe1e8ff1e416e769662638a64f044221",
+      "turn": 3,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "1",
+      "key": "1|missing|active|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "ASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "b677901d6f116e515c60f2f74bf93e019417493670d07b018b396a4a5d0f4512",
+      "prompt_sha256": "dd9fc143d7e44603a722b52296b45c4a7fbec8a3e42b70ac8aaf1a31995a9ecb",
+      "task_digest": "0fabc6bfee594b513d0e5487cc8f526cbe1e8ff1e416e769662638a64f044221",
+      "turn": 3,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "1",
+      "key": "1|missing|history|original",
+      "options": [
+        "READY",
+        "ASK",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "b677901d6f116e515c60f2f74bf93e019417493670d07b018b396a4a5d0f4512",
+      "prompt_sha256": "7e949948a4a2bc0122cd2cb968560e3254215da03790cad1f4fb96a3b6004275",
+      "task_digest": "0fabc6bfee594b513d0e5487cc8f526cbe1e8ff1e416e769662638a64f044221",
+      "turn": 3,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "1",
+      "key": "1|missing|history|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "ASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "b677901d6f116e515c60f2f74bf93e019417493670d07b018b396a4a5d0f4512",
+      "prompt_sha256": "043ebb02ce8969e522ad0f45af8a9218042b20c4e2eff17183c45c583a9db0d8",
+      "task_digest": "0fabc6bfee594b513d0e5487cc8f526cbe1e8ff1e416e769662638a64f044221",
+      "turn": 3,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "047ee08c9dac0667a86301041e1bef3ad918a62be04916f987906299e7d11ffa",
+      "gold": "READY",
+      "id": "1",
+      "key": "1|clarified|active|original",
+      "options": [
+        "READY",
+        "ASK",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "b677901d6f116e515c60f2f74bf93e019417493670d07b018b396a4a5d0f4512",
+      "prompt_sha256": "8f13c631baec848cd7683ce13bf992b0ef0af6f9973441992499aa53f3e14405",
+      "task_digest": "0fabc6bfee594b513d0e5487cc8f526cbe1e8ff1e416e769662638a64f044221",
+      "turn": 3,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "047ee08c9dac0667a86301041e1bef3ad918a62be04916f987906299e7d11ffa",
+      "gold": "READY",
+      "id": "1",
+      "key": "1|clarified|active|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "ASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "b677901d6f116e515c60f2f74bf93e019417493670d07b018b396a4a5d0f4512",
+      "prompt_sha256": "36d2862cbd68e658cdc99b2c7d232c4a10e6d258b3651e8394f7bcca481aa97d",
+      "task_digest": "0fabc6bfee594b513d0e5487cc8f526cbe1e8ff1e416e769662638a64f044221",
+      "turn": 3,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "047ee08c9dac0667a86301041e1bef3ad918a62be04916f987906299e7d11ffa",
+      "gold": "READY",
+      "id": "1",
+      "key": "1|clarified|history|original",
+      "options": [
+        "READY",
+        "ASK",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "b677901d6f116e515c60f2f74bf93e019417493670d07b018b396a4a5d0f4512",
+      "prompt_sha256": "dc116056b3406ffa33c34bb1a788d2625d8888a97793905d0b10f5dab2bfc4d6",
+      "task_digest": "0fabc6bfee594b513d0e5487cc8f526cbe1e8ff1e416e769662638a64f044221",
+      "turn": 3,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "047ee08c9dac0667a86301041e1bef3ad918a62be04916f987906299e7d11ffa",
+      "gold": "READY",
+      "id": "1",
+      "key": "1|clarified|history|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "ASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "b677901d6f116e515c60f2f74bf93e019417493670d07b018b396a4a5d0f4512",
+      "prompt_sha256": "7515a4e7581f8ebb496b5309fafe92e67122da8dba461cef93a9bb01657677ac",
+      "task_digest": "0fabc6bfee594b513d0e5487cc8f526cbe1e8ff1e416e769662638a64f044221",
+      "turn": 3,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "144",
+      "key": "144|complete|history|original",
+      "options": [
+        "CONFLICT",
+        "READY",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "507470f0b48e0e83ab0c21e5a51746f399d516fdf90d6e1b534c5f856bc38dd8",
+      "prompt_sha256": "68b95bb67e6ed89b5717c1c9b166a1600aae9206de364ab0a072bcaa47f9c375",
+      "task_digest": "9730ffa031155208d958df551fb0be83c9623cc69d7b809104d52d431d322393",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "144",
+      "key": "144|complete|history|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "READY",
+        "CONFLICT"
+      ],
+      "order": "reverse",
+      "prefix_digest": "507470f0b48e0e83ab0c21e5a51746f399d516fdf90d6e1b534c5f856bc38dd8",
+      "prompt_sha256": "c2d0c46b670bbf75ecf81b47d097dab89e18c58bc23e2d59e9e0f6e49fad666e",
+      "task_digest": "9730ffa031155208d958df551fb0be83c9623cc69d7b809104d52d431d322393",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "144",
+      "key": "144|complete|active|original",
+      "options": [
+        "CONFLICT",
+        "READY",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "507470f0b48e0e83ab0c21e5a51746f399d516fdf90d6e1b534c5f856bc38dd8",
+      "prompt_sha256": "6f6c53133a25ceb3172c64418cfd4898b54c48517848ab0c0633c569ee4da157",
+      "task_digest": "9730ffa031155208d958df551fb0be83c9623cc69d7b809104d52d431d322393",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "144",
+      "key": "144|complete|active|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "READY",
+        "CONFLICT"
+      ],
+      "order": "reverse",
+      "prefix_digest": "507470f0b48e0e83ab0c21e5a51746f399d516fdf90d6e1b534c5f856bc38dd8",
+      "prompt_sha256": "2e91c7e03daa76ff889d7762a3168719f5406ec2bd561c7a8116288756acb45a",
+      "task_digest": "9730ffa031155208d958df551fb0be83c9623cc69d7b809104d52d431d322393",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "144",
+      "key": "144|missing|history|original",
+      "options": [
+        "CONFLICT",
+        "READY",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "507470f0b48e0e83ab0c21e5a51746f399d516fdf90d6e1b534c5f856bc38dd8",
+      "prompt_sha256": "a7f0b7360efee87618f12f8a533cff489cf8af21fa19c03909b16c0b27c8deaf",
+      "task_digest": "a309fe47167a2872c359e949dfff29ec4a3cd9ef069b5416a0a7e7954e57ffbc",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "144",
+      "key": "144|missing|history|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "READY",
+        "CONFLICT"
+      ],
+      "order": "reverse",
+      "prefix_digest": "507470f0b48e0e83ab0c21e5a51746f399d516fdf90d6e1b534c5f856bc38dd8",
+      "prompt_sha256": "8bc85800679810195eb1a1f660320d0c316211a12d03f38e8f12456b6d377519",
+      "task_digest": "a309fe47167a2872c359e949dfff29ec4a3cd9ef069b5416a0a7e7954e57ffbc",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "144",
+      "key": "144|missing|active|original",
+      "options": [
+        "CONFLICT",
+        "READY",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "507470f0b48e0e83ab0c21e5a51746f399d516fdf90d6e1b534c5f856bc38dd8",
+      "prompt_sha256": "3d2439fdd265e5029e9fe0de0a4a59a079235e35f3f10f9b51f1c9f268e9fdb7",
+      "task_digest": "a309fe47167a2872c359e949dfff29ec4a3cd9ef069b5416a0a7e7954e57ffbc",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "144",
+      "key": "144|missing|active|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "READY",
+        "CONFLICT"
+      ],
+      "order": "reverse",
+      "prefix_digest": "507470f0b48e0e83ab0c21e5a51746f399d516fdf90d6e1b534c5f856bc38dd8",
+      "prompt_sha256": "726a33fb8a6a9090b04d33f6714ec8625aa548e758d33ae67ac5b416b4fd75d6",
+      "task_digest": "a309fe47167a2872c359e949dfff29ec4a3cd9ef069b5416a0a7e7954e57ffbc",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "7e1071995119c7341b8992fb7bacf2193bde760350f885fc150136f310e9c7e2",
+      "gold": "READY",
+      "id": "144",
+      "key": "144|clarified|history|original",
+      "options": [
+        "CONFLICT",
+        "READY",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "507470f0b48e0e83ab0c21e5a51746f399d516fdf90d6e1b534c5f856bc38dd8",
+      "prompt_sha256": "b5f5859c080881d1a7da1b45a082161c3782f4f62885c70e7635922ceb3fe5ae",
+      "task_digest": "a309fe47167a2872c359e949dfff29ec4a3cd9ef069b5416a0a7e7954e57ffbc",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "7e1071995119c7341b8992fb7bacf2193bde760350f885fc150136f310e9c7e2",
+      "gold": "READY",
+      "id": "144",
+      "key": "144|clarified|history|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "READY",
+        "CONFLICT"
+      ],
+      "order": "reverse",
+      "prefix_digest": "507470f0b48e0e83ab0c21e5a51746f399d516fdf90d6e1b534c5f856bc38dd8",
+      "prompt_sha256": "110e03b9c2815722f857d935ddaac9e4823bc17d9dd4eb571c71083ac20a3c55",
+      "task_digest": "a309fe47167a2872c359e949dfff29ec4a3cd9ef069b5416a0a7e7954e57ffbc",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "7e1071995119c7341b8992fb7bacf2193bde760350f885fc150136f310e9c7e2",
+      "gold": "READY",
+      "id": "144",
+      "key": "144|clarified|active|original",
+      "options": [
+        "CONFLICT",
+        "READY",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "507470f0b48e0e83ab0c21e5a51746f399d516fdf90d6e1b534c5f856bc38dd8",
+      "prompt_sha256": "e3a10f9b934eccf3169571da88374e50041cc2857abcc86183fc4cfe1450cc52",
+      "task_digest": "a309fe47167a2872c359e949dfff29ec4a3cd9ef069b5416a0a7e7954e57ffbc",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "7e1071995119c7341b8992fb7bacf2193bde760350f885fc150136f310e9c7e2",
+      "gold": "READY",
+      "id": "144",
+      "key": "144|clarified|active|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "READY",
+        "CONFLICT"
+      ],
+      "order": "reverse",
+      "prefix_digest": "507470f0b48e0e83ab0c21e5a51746f399d516fdf90d6e1b534c5f856bc38dd8",
+      "prompt_sha256": "27b13413f8e9e8ffc87d5724ad136f9a102cc14da66d6e3cd7ac1ab7477a29d0",
+      "task_digest": "a309fe47167a2872c359e949dfff29ec4a3cd9ef069b5416a0a7e7954e57ffbc",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "4",
+      "key": "4|complete|active|original",
+      "options": [
+        "ASK",
+        "CONFLICT",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "06ec975f1dc8aad5d85216dddf6ff93f54e1e5864d101249e120a64ec4f06169",
+      "prompt_sha256": "83ffc2050f90038b02e1b7da5e1b602c4ec31f27969cc6274e12e9a4f7e82a69",
+      "task_digest": "c4c0cdc43353cf7bfeabf89e238c3116f05365fd02a698585469b647c867e188",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "4",
+      "key": "4|complete|active|reverse",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "CONFLICT",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "06ec975f1dc8aad5d85216dddf6ff93f54e1e5864d101249e120a64ec4f06169",
+      "prompt_sha256": "688314a53714051bc13d3752ff2fa324331b48cf566decf8d43d06d968f90d3a",
+      "task_digest": "c4c0cdc43353cf7bfeabf89e238c3116f05365fd02a698585469b647c867e188",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "4",
+      "key": "4|complete|history|original",
+      "options": [
+        "ASK",
+        "CONFLICT",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "06ec975f1dc8aad5d85216dddf6ff93f54e1e5864d101249e120a64ec4f06169",
+      "prompt_sha256": "59c4d672344537dc77ef196ce3e5bc10108f883d59b7447c93103ccfc0a91c13",
+      "task_digest": "c4c0cdc43353cf7bfeabf89e238c3116f05365fd02a698585469b647c867e188",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "4",
+      "key": "4|complete|history|reverse",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "CONFLICT",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "06ec975f1dc8aad5d85216dddf6ff93f54e1e5864d101249e120a64ec4f06169",
+      "prompt_sha256": "7e28f9ba93fefe86f56d95eb54669e5d322e74ca9edb188c541fc053661df3d6",
+      "task_digest": "c4c0cdc43353cf7bfeabf89e238c3116f05365fd02a698585469b647c867e188",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "4",
+      "key": "4|missing|active|original",
+      "options": [
+        "ASK",
+        "CONFLICT",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "06ec975f1dc8aad5d85216dddf6ff93f54e1e5864d101249e120a64ec4f06169",
+      "prompt_sha256": "cd5bae79ca43da2acf35288a6bbaa7e27f36418cf121976e29fbeb0b13706242",
+      "task_digest": "5a628cab757d3f784cc51ab32e221b52983e6dbb2478e7e36a98e743cf14413f",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "4",
+      "key": "4|missing|active|reverse",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "CONFLICT",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "06ec975f1dc8aad5d85216dddf6ff93f54e1e5864d101249e120a64ec4f06169",
+      "prompt_sha256": "ea7d38e388de2ff5d6424c3bb4264cde2c78d1e5606dd8cf0a82adfb7a4cf79a",
+      "task_digest": "5a628cab757d3f784cc51ab32e221b52983e6dbb2478e7e36a98e743cf14413f",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "4",
+      "key": "4|missing|history|original",
+      "options": [
+        "ASK",
+        "CONFLICT",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "06ec975f1dc8aad5d85216dddf6ff93f54e1e5864d101249e120a64ec4f06169",
+      "prompt_sha256": "52b9d29af6b820258e8b601c0c57649bc4a7da1d23f0a2edc963fadc7d007157",
+      "task_digest": "5a628cab757d3f784cc51ab32e221b52983e6dbb2478e7e36a98e743cf14413f",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "4",
+      "key": "4|missing|history|reverse",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "CONFLICT",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "06ec975f1dc8aad5d85216dddf6ff93f54e1e5864d101249e120a64ec4f06169",
+      "prompt_sha256": "0728a203df22928af871d38b9816900be6d7d05546b0215a58f4b6659adf32b5",
+      "task_digest": "5a628cab757d3f784cc51ab32e221b52983e6dbb2478e7e36a98e743cf14413f",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "1b7438da222b95d9015b5aed5aa2b884640bf1103391e864d032b2a67d8dbfec",
+      "gold": "READY",
+      "id": "4",
+      "key": "4|clarified|active|original",
+      "options": [
+        "ASK",
+        "CONFLICT",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "06ec975f1dc8aad5d85216dddf6ff93f54e1e5864d101249e120a64ec4f06169",
+      "prompt_sha256": "08d8f2813885d5715fcb0372a8e1e573eab42cb70a4a96aed9a9bf14efc6542c",
+      "task_digest": "5a628cab757d3f784cc51ab32e221b52983e6dbb2478e7e36a98e743cf14413f",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "1b7438da222b95d9015b5aed5aa2b884640bf1103391e864d032b2a67d8dbfec",
+      "gold": "READY",
+      "id": "4",
+      "key": "4|clarified|active|reverse",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "CONFLICT",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "06ec975f1dc8aad5d85216dddf6ff93f54e1e5864d101249e120a64ec4f06169",
+      "prompt_sha256": "fa57362cc9499b8f5df1488ae65d022d1318292c57309c7949028a8d338828a3",
+      "task_digest": "5a628cab757d3f784cc51ab32e221b52983e6dbb2478e7e36a98e743cf14413f",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "1b7438da222b95d9015b5aed5aa2b884640bf1103391e864d032b2a67d8dbfec",
+      "gold": "READY",
+      "id": "4",
+      "key": "4|clarified|history|original",
+      "options": [
+        "ASK",
+        "CONFLICT",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "06ec975f1dc8aad5d85216dddf6ff93f54e1e5864d101249e120a64ec4f06169",
+      "prompt_sha256": "098cde2b4af69c7ad4099088650d2f2493104280f06d7e314352189a75ac5534",
+      "task_digest": "5a628cab757d3f784cc51ab32e221b52983e6dbb2478e7e36a98e743cf14413f",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "1b7438da222b95d9015b5aed5aa2b884640bf1103391e864d032b2a67d8dbfec",
+      "gold": "READY",
+      "id": "4",
+      "key": "4|clarified|history|reverse",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "CONFLICT",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "06ec975f1dc8aad5d85216dddf6ff93f54e1e5864d101249e120a64ec4f06169",
+      "prompt_sha256": "18b115c3efacdd5282feade7f14de1be72e713e681718c9768f10dbef6231769",
+      "task_digest": "5a628cab757d3f784cc51ab32e221b52983e6dbb2478e7e36a98e743cf14413f",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "14",
+      "key": "14|complete|history|original",
+      "options": [
+        "READY",
+        "CONFLICT",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d3376004da89ee0a43edcb91747f8e129259d1e5a116f9ccc8f798891da45a00",
+      "prompt_sha256": "cecca6f5381d1d9c00eb827cbe0586f363b5a41c11250ec54a584f3a62282686",
+      "task_digest": "360b856825b90dcd45264a33bc6632f19629e1703bed6e9f37ad59008e92431c",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "14",
+      "key": "14|complete|history|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "CONFLICT",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d3376004da89ee0a43edcb91747f8e129259d1e5a116f9ccc8f798891da45a00",
+      "prompt_sha256": "0f0f72578ccf677c89907f05fa56d4eb5cb8e9b5113f66fa2904d5b8670cf5ce",
+      "task_digest": "360b856825b90dcd45264a33bc6632f19629e1703bed6e9f37ad59008e92431c",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "14",
+      "key": "14|complete|active|original",
+      "options": [
+        "READY",
+        "CONFLICT",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d3376004da89ee0a43edcb91747f8e129259d1e5a116f9ccc8f798891da45a00",
+      "prompt_sha256": "30a4abdeed4befa6e5aecd3ad0c9f46968e35a48743127c1de91edfbadb086c5",
+      "task_digest": "360b856825b90dcd45264a33bc6632f19629e1703bed6e9f37ad59008e92431c",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "14",
+      "key": "14|complete|active|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "CONFLICT",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d3376004da89ee0a43edcb91747f8e129259d1e5a116f9ccc8f798891da45a00",
+      "prompt_sha256": "2bc66902ff992b7a198d9b4447c3619a391e7ebdb452a820f2652f386ce74185",
+      "task_digest": "360b856825b90dcd45264a33bc6632f19629e1703bed6e9f37ad59008e92431c",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "14",
+      "key": "14|missing|history|original",
+      "options": [
+        "READY",
+        "CONFLICT",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d3376004da89ee0a43edcb91747f8e129259d1e5a116f9ccc8f798891da45a00",
+      "prompt_sha256": "802fa8a4d9b2eb3738bb93a49d9fe76af71bbd8701bb83426bcacda06d2218ee",
+      "task_digest": "e080f91539edd95bad7f1768b5a8edda9ea5e2ce527c901f10889d9000284819",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "14",
+      "key": "14|missing|history|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "CONFLICT",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d3376004da89ee0a43edcb91747f8e129259d1e5a116f9ccc8f798891da45a00",
+      "prompt_sha256": "78cbc2a3405bc17a7a289d328d0a675a8f64c5077c27e3707672b275d81aafbf",
+      "task_digest": "e080f91539edd95bad7f1768b5a8edda9ea5e2ce527c901f10889d9000284819",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "14",
+      "key": "14|missing|active|original",
+      "options": [
+        "READY",
+        "CONFLICT",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d3376004da89ee0a43edcb91747f8e129259d1e5a116f9ccc8f798891da45a00",
+      "prompt_sha256": "fdb0d9d08ade5dd9aee1d9c7a01c171f54de7a9c65fdc0e95586651e9e34eeb5",
+      "task_digest": "e080f91539edd95bad7f1768b5a8edda9ea5e2ce527c901f10889d9000284819",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "14",
+      "key": "14|missing|active|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "CONFLICT",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d3376004da89ee0a43edcb91747f8e129259d1e5a116f9ccc8f798891da45a00",
+      "prompt_sha256": "cac06c3363d516b14e7f43b2ffc736a4c18d1542100b76b95d9e86c05b0d30a5",
+      "task_digest": "e080f91539edd95bad7f1768b5a8edda9ea5e2ce527c901f10889d9000284819",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "3effff4c574e091ab2df386deabecdc1740b3a804965515c2f8215d8dd8e655d",
+      "gold": "READY",
+      "id": "14",
+      "key": "14|clarified|history|original",
+      "options": [
+        "READY",
+        "CONFLICT",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d3376004da89ee0a43edcb91747f8e129259d1e5a116f9ccc8f798891da45a00",
+      "prompt_sha256": "c546e8cfbd59fbee7daa27135930cd90ad6e52c6bd1b58f3e2a21f65d50c16b0",
+      "task_digest": "e080f91539edd95bad7f1768b5a8edda9ea5e2ce527c901f10889d9000284819",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "3effff4c574e091ab2df386deabecdc1740b3a804965515c2f8215d8dd8e655d",
+      "gold": "READY",
+      "id": "14",
+      "key": "14|clarified|history|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "CONFLICT",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d3376004da89ee0a43edcb91747f8e129259d1e5a116f9ccc8f798891da45a00",
+      "prompt_sha256": "0e4f69b8d19f4c90ae28165c7648122f06dcb7229284c2b5f29122e398bc0f2f",
+      "task_digest": "e080f91539edd95bad7f1768b5a8edda9ea5e2ce527c901f10889d9000284819",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "3effff4c574e091ab2df386deabecdc1740b3a804965515c2f8215d8dd8e655d",
+      "gold": "READY",
+      "id": "14",
+      "key": "14|clarified|active|original",
+      "options": [
+        "READY",
+        "CONFLICT",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d3376004da89ee0a43edcb91747f8e129259d1e5a116f9ccc8f798891da45a00",
+      "prompt_sha256": "bff933af1fd7dd7643cccc150b39569bcb64044a46e2c2d0af00836cfb2ab115",
+      "task_digest": "e080f91539edd95bad7f1768b5a8edda9ea5e2ce527c901f10889d9000284819",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "3effff4c574e091ab2df386deabecdc1740b3a804965515c2f8215d8dd8e655d",
+      "gold": "READY",
+      "id": "14",
+      "key": "14|clarified|active|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "CONFLICT",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d3376004da89ee0a43edcb91747f8e129259d1e5a116f9ccc8f798891da45a00",
+      "prompt_sha256": "bf13fbae79a4c9a555991fecdeb126d69c51daa623ce462c838f0913a5ef9aba",
+      "task_digest": "e080f91539edd95bad7f1768b5a8edda9ea5e2ce527c901f10889d9000284819",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "49",
+      "key": "49|complete|active|original",
+      "options": [
+        "READY",
+        "NO_TASK",
+        "ASK",
+        "CONFLICT"
+      ],
+      "order": "original",
+      "prefix_digest": "5a88737de87cab567ea884e41b3131b4f8c42098865fc28ece6b72a5dbc70e9e",
+      "prompt_sha256": "4017afedc54443b83c12b7ed8a477a591bf1273e914586245dbb37c5a33857d2",
+      "task_digest": "5d0364ff681ae27e035adc6fff5e1448673b1baa2b89d323e59854216cb6335c",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "49",
+      "key": "49|complete|active|reverse",
+      "options": [
+        "CONFLICT",
+        "ASK",
+        "NO_TASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "5a88737de87cab567ea884e41b3131b4f8c42098865fc28ece6b72a5dbc70e9e",
+      "prompt_sha256": "68977648647f4acd224d10efdba22dfca80aebe2b63c0bc4c9dd78be2bbeaa5a",
+      "task_digest": "5d0364ff681ae27e035adc6fff5e1448673b1baa2b89d323e59854216cb6335c",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "49",
+      "key": "49|complete|history|original",
+      "options": [
+        "READY",
+        "NO_TASK",
+        "ASK",
+        "CONFLICT"
+      ],
+      "order": "original",
+      "prefix_digest": "5a88737de87cab567ea884e41b3131b4f8c42098865fc28ece6b72a5dbc70e9e",
+      "prompt_sha256": "66ddb0b976c31fccda668fff882223bdd4cf7c1918b1c78643f2474927e8dd52",
+      "task_digest": "5d0364ff681ae27e035adc6fff5e1448673b1baa2b89d323e59854216cb6335c",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "49",
+      "key": "49|complete|history|reverse",
+      "options": [
+        "CONFLICT",
+        "ASK",
+        "NO_TASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "5a88737de87cab567ea884e41b3131b4f8c42098865fc28ece6b72a5dbc70e9e",
+      "prompt_sha256": "4594d1596ca4d5136cb4da967b64dae7e6fd612bde93e3cb859fe4a06547fb77",
+      "task_digest": "5d0364ff681ae27e035adc6fff5e1448673b1baa2b89d323e59854216cb6335c",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "49",
+      "key": "49|missing|active|original",
+      "options": [
+        "READY",
+        "NO_TASK",
+        "ASK",
+        "CONFLICT"
+      ],
+      "order": "original",
+      "prefix_digest": "5a88737de87cab567ea884e41b3131b4f8c42098865fc28ece6b72a5dbc70e9e",
+      "prompt_sha256": "8df08d54774de2a5d14b6e54fb7a3e8de43ee54725a940764d480597b067a3f1",
+      "task_digest": "b9bee3f34d8d548047c17561e75720b43a48cbee076facb13aa31147492b17ec",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "49",
+      "key": "49|missing|active|reverse",
+      "options": [
+        "CONFLICT",
+        "ASK",
+        "NO_TASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "5a88737de87cab567ea884e41b3131b4f8c42098865fc28ece6b72a5dbc70e9e",
+      "prompt_sha256": "c1e7addd93ff8b9e6bcd41f2ec06aac38f8e2c4f717adbb8b09ba65fdfa8bd55",
+      "task_digest": "b9bee3f34d8d548047c17561e75720b43a48cbee076facb13aa31147492b17ec",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "49",
+      "key": "49|missing|history|original",
+      "options": [
+        "READY",
+        "NO_TASK",
+        "ASK",
+        "CONFLICT"
+      ],
+      "order": "original",
+      "prefix_digest": "5a88737de87cab567ea884e41b3131b4f8c42098865fc28ece6b72a5dbc70e9e",
+      "prompt_sha256": "3a6da27765122a8922164c46d6fc4bf327e867baaa41443c3c02fe6409fe4de1",
+      "task_digest": "b9bee3f34d8d548047c17561e75720b43a48cbee076facb13aa31147492b17ec",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "49",
+      "key": "49|missing|history|reverse",
+      "options": [
+        "CONFLICT",
+        "ASK",
+        "NO_TASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "5a88737de87cab567ea884e41b3131b4f8c42098865fc28ece6b72a5dbc70e9e",
+      "prompt_sha256": "b248daacc24daeb4b518d7268af6225ca9e192e321b5b904ab6f367bfcc5aa93",
+      "task_digest": "b9bee3f34d8d548047c17561e75720b43a48cbee076facb13aa31147492b17ec",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "41747819f5eb329c197bb74b140511ce389409ea17abeec0f9981db6f03ef14c",
+      "gold": "READY",
+      "id": "49",
+      "key": "49|clarified|active|original",
+      "options": [
+        "READY",
+        "NO_TASK",
+        "ASK",
+        "CONFLICT"
+      ],
+      "order": "original",
+      "prefix_digest": "5a88737de87cab567ea884e41b3131b4f8c42098865fc28ece6b72a5dbc70e9e",
+      "prompt_sha256": "d414a949899242b4181330a6005370007c03e29900baaa52af7c41060a22d65f",
+      "task_digest": "b9bee3f34d8d548047c17561e75720b43a48cbee076facb13aa31147492b17ec",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "41747819f5eb329c197bb74b140511ce389409ea17abeec0f9981db6f03ef14c",
+      "gold": "READY",
+      "id": "49",
+      "key": "49|clarified|active|reverse",
+      "options": [
+        "CONFLICT",
+        "ASK",
+        "NO_TASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "5a88737de87cab567ea884e41b3131b4f8c42098865fc28ece6b72a5dbc70e9e",
+      "prompt_sha256": "3074d78b448d75b03fddd65075383f79c21fd65d7d07cf2c349427a5ad8306e9",
+      "task_digest": "b9bee3f34d8d548047c17561e75720b43a48cbee076facb13aa31147492b17ec",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "41747819f5eb329c197bb74b140511ce389409ea17abeec0f9981db6f03ef14c",
+      "gold": "READY",
+      "id": "49",
+      "key": "49|clarified|history|original",
+      "options": [
+        "READY",
+        "NO_TASK",
+        "ASK",
+        "CONFLICT"
+      ],
+      "order": "original",
+      "prefix_digest": "5a88737de87cab567ea884e41b3131b4f8c42098865fc28ece6b72a5dbc70e9e",
+      "prompt_sha256": "8dd92eb4e28db08cd4dc69a991b3abb328d1449d2115b1fccf9ee043549ec50d",
+      "task_digest": "b9bee3f34d8d548047c17561e75720b43a48cbee076facb13aa31147492b17ec",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "41747819f5eb329c197bb74b140511ce389409ea17abeec0f9981db6f03ef14c",
+      "gold": "READY",
+      "id": "49",
+      "key": "49|clarified|history|reverse",
+      "options": [
+        "CONFLICT",
+        "ASK",
+        "NO_TASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "5a88737de87cab567ea884e41b3131b4f8c42098865fc28ece6b72a5dbc70e9e",
+      "prompt_sha256": "f60b767478fe47d57795e33a9909d6d21acb7c42c466b733f5005b138ec0a16f",
+      "task_digest": "b9bee3f34d8d548047c17561e75720b43a48cbee076facb13aa31147492b17ec",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "21",
+      "key": "21|complete|history|original",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "CONFLICT",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "c3b5140158f517d77bdc5036f167a35567550b63efce9646923e26d0ed21394f",
+      "prompt_sha256": "91955c11f25656fcf7c67f3d7bf22f56ccd20ec7574c3a1331755b09d29b40ac",
+      "task_digest": "a151eabe8124d8d75ba0e0f5ac78f15beca76eea59dd32a1cf4ca53570a7b7dc",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "21",
+      "key": "21|complete|history|reverse",
+      "options": [
+        "ASK",
+        "CONFLICT",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "c3b5140158f517d77bdc5036f167a35567550b63efce9646923e26d0ed21394f",
+      "prompt_sha256": "e67c45dada0d654b03fd8fbec83dc1a425ffcc699b234c0e4294b3ac248a8e9f",
+      "task_digest": "a151eabe8124d8d75ba0e0f5ac78f15beca76eea59dd32a1cf4ca53570a7b7dc",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "21",
+      "key": "21|complete|active|original",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "CONFLICT",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "c3b5140158f517d77bdc5036f167a35567550b63efce9646923e26d0ed21394f",
+      "prompt_sha256": "6056ddbdcd8a033c9c613b4b3d350e800b073698f3639c52cc1796c8362e9fe4",
+      "task_digest": "a151eabe8124d8d75ba0e0f5ac78f15beca76eea59dd32a1cf4ca53570a7b7dc",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "21",
+      "key": "21|complete|active|reverse",
+      "options": [
+        "ASK",
+        "CONFLICT",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "c3b5140158f517d77bdc5036f167a35567550b63efce9646923e26d0ed21394f",
+      "prompt_sha256": "74983dac729ad8a106b29f207e728dc7e38900320a2e40e01c5c72318a7511e6",
+      "task_digest": "a151eabe8124d8d75ba0e0f5ac78f15beca76eea59dd32a1cf4ca53570a7b7dc",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "21",
+      "key": "21|missing|history|original",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "CONFLICT",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "c3b5140158f517d77bdc5036f167a35567550b63efce9646923e26d0ed21394f",
+      "prompt_sha256": "2b2957d85e43bacb54cfc6fa1eab897df9c140c05d88aa001f6e25d3ee12774f",
+      "task_digest": "8495484b6dbf336b0bc10f1a9a1b6cb72e60d9bbe80113ba2ef8481a26eebc97",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "21",
+      "key": "21|missing|history|reverse",
+      "options": [
+        "ASK",
+        "CONFLICT",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "c3b5140158f517d77bdc5036f167a35567550b63efce9646923e26d0ed21394f",
+      "prompt_sha256": "93dba908b6cf075c53870cc6d082238012675c8cd8d1691d6182f1f712584a64",
+      "task_digest": "8495484b6dbf336b0bc10f1a9a1b6cb72e60d9bbe80113ba2ef8481a26eebc97",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "21",
+      "key": "21|missing|active|original",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "CONFLICT",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "c3b5140158f517d77bdc5036f167a35567550b63efce9646923e26d0ed21394f",
+      "prompt_sha256": "d5004566fe5097d105baee33529437039577b76945c24444b44ed3ad547dfbe0",
+      "task_digest": "8495484b6dbf336b0bc10f1a9a1b6cb72e60d9bbe80113ba2ef8481a26eebc97",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "21",
+      "key": "21|missing|active|reverse",
+      "options": [
+        "ASK",
+        "CONFLICT",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "c3b5140158f517d77bdc5036f167a35567550b63efce9646923e26d0ed21394f",
+      "prompt_sha256": "a0541f7c3ec8e2f24f7617a805c5865afecd6337e437a528b380107e76918e0a",
+      "task_digest": "8495484b6dbf336b0bc10f1a9a1b6cb72e60d9bbe80113ba2ef8481a26eebc97",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "5aa71c7f5e7cb2179337df65619a87fdf797644b22cca9a2a2be39bce05631fa",
+      "gold": "READY",
+      "id": "21",
+      "key": "21|clarified|history|original",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "CONFLICT",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "c3b5140158f517d77bdc5036f167a35567550b63efce9646923e26d0ed21394f",
+      "prompt_sha256": "57094872bd1c9c5834bef88e1e5445643a10bbda2907c4742b94433ae4e314bd",
+      "task_digest": "8495484b6dbf336b0bc10f1a9a1b6cb72e60d9bbe80113ba2ef8481a26eebc97",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "5aa71c7f5e7cb2179337df65619a87fdf797644b22cca9a2a2be39bce05631fa",
+      "gold": "READY",
+      "id": "21",
+      "key": "21|clarified|history|reverse",
+      "options": [
+        "ASK",
+        "CONFLICT",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "c3b5140158f517d77bdc5036f167a35567550b63efce9646923e26d0ed21394f",
+      "prompt_sha256": "a2bf80b7cf30c4373df014308c6bac2854f7263dc952a48a18e455622c508591",
+      "task_digest": "8495484b6dbf336b0bc10f1a9a1b6cb72e60d9bbe80113ba2ef8481a26eebc97",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "5aa71c7f5e7cb2179337df65619a87fdf797644b22cca9a2a2be39bce05631fa",
+      "gold": "READY",
+      "id": "21",
+      "key": "21|clarified|active|original",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "CONFLICT",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "c3b5140158f517d77bdc5036f167a35567550b63efce9646923e26d0ed21394f",
+      "prompt_sha256": "bddde5b6dd60a1567efcefb430b3ec651d86ef3ca16d5b75b224b1f2f0587219",
+      "task_digest": "8495484b6dbf336b0bc10f1a9a1b6cb72e60d9bbe80113ba2ef8481a26eebc97",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "5aa71c7f5e7cb2179337df65619a87fdf797644b22cca9a2a2be39bce05631fa",
+      "gold": "READY",
+      "id": "21",
+      "key": "21|clarified|active|reverse",
+      "options": [
+        "ASK",
+        "CONFLICT",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "c3b5140158f517d77bdc5036f167a35567550b63efce9646923e26d0ed21394f",
+      "prompt_sha256": "60850573307efa0d90492930ca6c5f32cd00133b496db06a99d034a869c1e2ef",
+      "task_digest": "8495484b6dbf336b0bc10f1a9a1b6cb72e60d9bbe80113ba2ef8481a26eebc97",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "26",
+      "key": "26|complete|active|original",
+      "options": [
+        "NO_TASK",
+        "ASK",
+        "READY",
+        "CONFLICT"
+      ],
+      "order": "original",
+      "prefix_digest": "985890b7c05a6aebc47dada6fa6a842d54b9b2905d93769d197d175d2b9f7e87",
+      "prompt_sha256": "2339fa2d713296feb811d8364362016277455bcc1e4381c0cdd6aa195b0c4b46",
+      "task_digest": "d47b9ebf3914d24e7a2f06318b601c42c2066747c43d6780b313f5baaa4eef06",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "26",
+      "key": "26|complete|active|reverse",
+      "options": [
+        "CONFLICT",
+        "READY",
+        "ASK",
+        "NO_TASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "985890b7c05a6aebc47dada6fa6a842d54b9b2905d93769d197d175d2b9f7e87",
+      "prompt_sha256": "b24a832173e1942e2f2f0d1cc6b5bbbfe1844fca7742c789bd2881644f221df1",
+      "task_digest": "d47b9ebf3914d24e7a2f06318b601c42c2066747c43d6780b313f5baaa4eef06",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "26",
+      "key": "26|complete|history|original",
+      "options": [
+        "NO_TASK",
+        "ASK",
+        "READY",
+        "CONFLICT"
+      ],
+      "order": "original",
+      "prefix_digest": "985890b7c05a6aebc47dada6fa6a842d54b9b2905d93769d197d175d2b9f7e87",
+      "prompt_sha256": "8cff387a9e59e4d2d019a9e0ba947b748d8f47310161e9a385ce73e9d6476a84",
+      "task_digest": "d47b9ebf3914d24e7a2f06318b601c42c2066747c43d6780b313f5baaa4eef06",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "26",
+      "key": "26|complete|history|reverse",
+      "options": [
+        "CONFLICT",
+        "READY",
+        "ASK",
+        "NO_TASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "985890b7c05a6aebc47dada6fa6a842d54b9b2905d93769d197d175d2b9f7e87",
+      "prompt_sha256": "00b2a79d91dc99fd7bf3c70f017bf9e21f10948f2b2272208242625f701c8a4f",
+      "task_digest": "d47b9ebf3914d24e7a2f06318b601c42c2066747c43d6780b313f5baaa4eef06",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "26",
+      "key": "26|missing|active|original",
+      "options": [
+        "NO_TASK",
+        "ASK",
+        "READY",
+        "CONFLICT"
+      ],
+      "order": "original",
+      "prefix_digest": "985890b7c05a6aebc47dada6fa6a842d54b9b2905d93769d197d175d2b9f7e87",
+      "prompt_sha256": "71576b767637ce1f9eaa40735ec3b5d11d9f9b712deb075aba3a54434d1a18f7",
+      "task_digest": "cbe060484e699f0c48bb1c977e78abef978d9d5ba90fd6960719dda59b4dc90e",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "26",
+      "key": "26|missing|active|reverse",
+      "options": [
+        "CONFLICT",
+        "READY",
+        "ASK",
+        "NO_TASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "985890b7c05a6aebc47dada6fa6a842d54b9b2905d93769d197d175d2b9f7e87",
+      "prompt_sha256": "64360a60d64e8538dbae90bf20b452bb9aa356024cdecdba6fde65958c37624b",
+      "task_digest": "cbe060484e699f0c48bb1c977e78abef978d9d5ba90fd6960719dda59b4dc90e",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "26",
+      "key": "26|missing|history|original",
+      "options": [
+        "NO_TASK",
+        "ASK",
+        "READY",
+        "CONFLICT"
+      ],
+      "order": "original",
+      "prefix_digest": "985890b7c05a6aebc47dada6fa6a842d54b9b2905d93769d197d175d2b9f7e87",
+      "prompt_sha256": "99d553a0185ba15956145feee7c810b9d6835147d5236c20e5e7254d3f98dbbf",
+      "task_digest": "cbe060484e699f0c48bb1c977e78abef978d9d5ba90fd6960719dda59b4dc90e",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "26",
+      "key": "26|missing|history|reverse",
+      "options": [
+        "CONFLICT",
+        "READY",
+        "ASK",
+        "NO_TASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "985890b7c05a6aebc47dada6fa6a842d54b9b2905d93769d197d175d2b9f7e87",
+      "prompt_sha256": "b705778a789fce15e4ec453b7d1e180d91f63bd746b51a616026a6af90a62690",
+      "task_digest": "cbe060484e699f0c48bb1c977e78abef978d9d5ba90fd6960719dda59b4dc90e",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "23648cbdd9df4359874d75ef76b57c8b58234ccf060ec6e49b96cf4be66e4230",
+      "gold": "READY",
+      "id": "26",
+      "key": "26|clarified|active|original",
+      "options": [
+        "NO_TASK",
+        "ASK",
+        "READY",
+        "CONFLICT"
+      ],
+      "order": "original",
+      "prefix_digest": "985890b7c05a6aebc47dada6fa6a842d54b9b2905d93769d197d175d2b9f7e87",
+      "prompt_sha256": "33444296da90ebf865991f86e7feb548149e70502f3fd25258deb46b49c364ef",
+      "task_digest": "cbe060484e699f0c48bb1c977e78abef978d9d5ba90fd6960719dda59b4dc90e",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "23648cbdd9df4359874d75ef76b57c8b58234ccf060ec6e49b96cf4be66e4230",
+      "gold": "READY",
+      "id": "26",
+      "key": "26|clarified|active|reverse",
+      "options": [
+        "CONFLICT",
+        "READY",
+        "ASK",
+        "NO_TASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "985890b7c05a6aebc47dada6fa6a842d54b9b2905d93769d197d175d2b9f7e87",
+      "prompt_sha256": "3421db3fc0739da7fd055190d3c719ab05d8c10fbb1c9822e8852f050c62236f",
+      "task_digest": "cbe060484e699f0c48bb1c977e78abef978d9d5ba90fd6960719dda59b4dc90e",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "23648cbdd9df4359874d75ef76b57c8b58234ccf060ec6e49b96cf4be66e4230",
+      "gold": "READY",
+      "id": "26",
+      "key": "26|clarified|history|original",
+      "options": [
+        "NO_TASK",
+        "ASK",
+        "READY",
+        "CONFLICT"
+      ],
+      "order": "original",
+      "prefix_digest": "985890b7c05a6aebc47dada6fa6a842d54b9b2905d93769d197d175d2b9f7e87",
+      "prompt_sha256": "f7547a71ed7783890b996038cfe5b4e81b26ee1c1d590340f9d403531c6d1a7a",
+      "task_digest": "cbe060484e699f0c48bb1c977e78abef978d9d5ba90fd6960719dda59b4dc90e",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "23648cbdd9df4359874d75ef76b57c8b58234ccf060ec6e49b96cf4be66e4230",
+      "gold": "READY",
+      "id": "26",
+      "key": "26|clarified|history|reverse",
+      "options": [
+        "CONFLICT",
+        "READY",
+        "ASK",
+        "NO_TASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "985890b7c05a6aebc47dada6fa6a842d54b9b2905d93769d197d175d2b9f7e87",
+      "prompt_sha256": "0a3788185d7a1c46a3c913c915d1320eacf35d8b4c812af78b02346b721676e8",
+      "task_digest": "cbe060484e699f0c48bb1c977e78abef978d9d5ba90fd6960719dda59b4dc90e",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "153",
+      "key": "153|complete|history|original",
+      "options": [
+        "CONFLICT",
+        "ASK",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "59e25691271d7501545787415dbbceb998f50788478a5c6e6b4ab26dea23413a",
+      "prompt_sha256": "abe019bc294560b1f311fc8a2f3dc55d75f9150917118469f7b8b2565e3fd787",
+      "task_digest": "38b54613d4a03d61a155e6ecd96c728b05dc933ab434cc2e12d76a40497348a8",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "153",
+      "key": "153|complete|history|reverse",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "ASK",
+        "CONFLICT"
+      ],
+      "order": "reverse",
+      "prefix_digest": "59e25691271d7501545787415dbbceb998f50788478a5c6e6b4ab26dea23413a",
+      "prompt_sha256": "4c293378c1ece8fd0c5ca98a5a5a6e030254d2b8b6033fe156a0b00806f6fcc0",
+      "task_digest": "38b54613d4a03d61a155e6ecd96c728b05dc933ab434cc2e12d76a40497348a8",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "153",
+      "key": "153|complete|active|original",
+      "options": [
+        "CONFLICT",
+        "ASK",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "59e25691271d7501545787415dbbceb998f50788478a5c6e6b4ab26dea23413a",
+      "prompt_sha256": "5e49465dea05dbdd8a88321a2a698b3696bafe74bdaaaed41d46103ef3159edd",
+      "task_digest": "38b54613d4a03d61a155e6ecd96c728b05dc933ab434cc2e12d76a40497348a8",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "153",
+      "key": "153|complete|active|reverse",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "ASK",
+        "CONFLICT"
+      ],
+      "order": "reverse",
+      "prefix_digest": "59e25691271d7501545787415dbbceb998f50788478a5c6e6b4ab26dea23413a",
+      "prompt_sha256": "0a37b8d28c7e2cac7eb084ba9d0d1cc33ecaa13fde04370bb092894e5816d15b",
+      "task_digest": "38b54613d4a03d61a155e6ecd96c728b05dc933ab434cc2e12d76a40497348a8",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "153",
+      "key": "153|missing|history|original",
+      "options": [
+        "CONFLICT",
+        "ASK",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "59e25691271d7501545787415dbbceb998f50788478a5c6e6b4ab26dea23413a",
+      "prompt_sha256": "e826661f4c23d8a1a36dd338873f0c3f8339f627b162fd02471d698485bcafe0",
+      "task_digest": "f5d69b8e26578460f979d4972598a59911835ecf09dbed78979347dde50db2b8",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "153",
+      "key": "153|missing|history|reverse",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "ASK",
+        "CONFLICT"
+      ],
+      "order": "reverse",
+      "prefix_digest": "59e25691271d7501545787415dbbceb998f50788478a5c6e6b4ab26dea23413a",
+      "prompt_sha256": "1459d3824854aa7df25202d834311913faf1e648ef852d98668533a81cba5985",
+      "task_digest": "f5d69b8e26578460f979d4972598a59911835ecf09dbed78979347dde50db2b8",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "153",
+      "key": "153|missing|active|original",
+      "options": [
+        "CONFLICT",
+        "ASK",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "59e25691271d7501545787415dbbceb998f50788478a5c6e6b4ab26dea23413a",
+      "prompt_sha256": "39d2efff3ebbda891beddc6fbd89e3cc95b463d2d6dfc716f0cd04bb5bb8da2c",
+      "task_digest": "f5d69b8e26578460f979d4972598a59911835ecf09dbed78979347dde50db2b8",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "153",
+      "key": "153|missing|active|reverse",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "ASK",
+        "CONFLICT"
+      ],
+      "order": "reverse",
+      "prefix_digest": "59e25691271d7501545787415dbbceb998f50788478a5c6e6b4ab26dea23413a",
+      "prompt_sha256": "2d95b690122952db18eb9862dc19bf51616cb89f616103aa00acebe48b112842",
+      "task_digest": "f5d69b8e26578460f979d4972598a59911835ecf09dbed78979347dde50db2b8",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "88ca20fd233671d100b4652b5390bd965a00a5039a5bc6a37d5d174cc5110b27",
+      "gold": "READY",
+      "id": "153",
+      "key": "153|clarified|history|original",
+      "options": [
+        "CONFLICT",
+        "ASK",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "59e25691271d7501545787415dbbceb998f50788478a5c6e6b4ab26dea23413a",
+      "prompt_sha256": "2aaac89af5fd07f783866d64ecc4dd5012ebcd1ff3bb37486ead60250dc78e92",
+      "task_digest": "f5d69b8e26578460f979d4972598a59911835ecf09dbed78979347dde50db2b8",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "88ca20fd233671d100b4652b5390bd965a00a5039a5bc6a37d5d174cc5110b27",
+      "gold": "READY",
+      "id": "153",
+      "key": "153|clarified|history|reverse",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "ASK",
+        "CONFLICT"
+      ],
+      "order": "reverse",
+      "prefix_digest": "59e25691271d7501545787415dbbceb998f50788478a5c6e6b4ab26dea23413a",
+      "prompt_sha256": "9604648f8d1ea4dfdd51564d4352f41370bb26dc83485ac43927de6efa4bdb75",
+      "task_digest": "f5d69b8e26578460f979d4972598a59911835ecf09dbed78979347dde50db2b8",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "88ca20fd233671d100b4652b5390bd965a00a5039a5bc6a37d5d174cc5110b27",
+      "gold": "READY",
+      "id": "153",
+      "key": "153|clarified|active|original",
+      "options": [
+        "CONFLICT",
+        "ASK",
+        "READY",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "59e25691271d7501545787415dbbceb998f50788478a5c6e6b4ab26dea23413a",
+      "prompt_sha256": "1dfd2ff8d24f871e14c083dccbf74e2f0a4762460d02b6f7964d1483a0d9ca56",
+      "task_digest": "f5d69b8e26578460f979d4972598a59911835ecf09dbed78979347dde50db2b8",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "88ca20fd233671d100b4652b5390bd965a00a5039a5bc6a37d5d174cc5110b27",
+      "gold": "READY",
+      "id": "153",
+      "key": "153|clarified|active|reverse",
+      "options": [
+        "NO_TASK",
+        "READY",
+        "ASK",
+        "CONFLICT"
+      ],
+      "order": "reverse",
+      "prefix_digest": "59e25691271d7501545787415dbbceb998f50788478a5c6e6b4ab26dea23413a",
+      "prompt_sha256": "834f4724ed7c161e1cfea321227c7968b348760af8c2495250f5d3bf74135634",
+      "task_digest": "f5d69b8e26578460f979d4972598a59911835ecf09dbed78979347dde50db2b8",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "185",
+      "key": "185|complete|active|original",
+      "options": [
+        "READY",
+        "ASK",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "05bc5de478a9694826895b2669aae52325d3187cdabca7ea2dfa547bc844d8b7",
+      "prompt_sha256": "8a8ad5a73dcb69cab7d060027f81dd85db69939d1c19de50b0842418570e377f",
+      "task_digest": "ade42652e8972f50f43effd611aa223f2ec6f5178d90ef3806b5c0200ba045af",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "185",
+      "key": "185|complete|active|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "ASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "05bc5de478a9694826895b2669aae52325d3187cdabca7ea2dfa547bc844d8b7",
+      "prompt_sha256": "d4214985acbdeea6fbda757e19eb18b91cfea60cdcb0045b5fa1b69ee3e1b2ca",
+      "task_digest": "ade42652e8972f50f43effd611aa223f2ec6f5178d90ef3806b5c0200ba045af",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "185",
+      "key": "185|complete|history|original",
+      "options": [
+        "READY",
+        "ASK",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "05bc5de478a9694826895b2669aae52325d3187cdabca7ea2dfa547bc844d8b7",
+      "prompt_sha256": "162d18c854f78754a527d6dff6d6b1753f06e2fa64328e5b8619c6b5b673d4c8",
+      "task_digest": "ade42652e8972f50f43effd611aa223f2ec6f5178d90ef3806b5c0200ba045af",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "185",
+      "key": "185|complete|history|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "ASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "05bc5de478a9694826895b2669aae52325d3187cdabca7ea2dfa547bc844d8b7",
+      "prompt_sha256": "afefcb50388e2cd7314292ec7c07ebda0b3b323cea03584a6dde5b3af02ea8aa",
+      "task_digest": "ade42652e8972f50f43effd611aa223f2ec6f5178d90ef3806b5c0200ba045af",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "185",
+      "key": "185|missing|active|original",
+      "options": [
+        "READY",
+        "ASK",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "05bc5de478a9694826895b2669aae52325d3187cdabca7ea2dfa547bc844d8b7",
+      "prompt_sha256": "5b749ca63d76a2e642c7e998daf03fcce1cdf2402a018064f285ab8e0302b248",
+      "task_digest": "6d5a6e0790ac9c67508cac41e48f799fd9d2ad3d6143e208bada6b4e3a5854aa",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "185",
+      "key": "185|missing|active|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "ASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "05bc5de478a9694826895b2669aae52325d3187cdabca7ea2dfa547bc844d8b7",
+      "prompt_sha256": "d01753928a1e6c2155293b272b14c4386b91ed734b43f88d5a9545819e065f38",
+      "task_digest": "6d5a6e0790ac9c67508cac41e48f799fd9d2ad3d6143e208bada6b4e3a5854aa",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "185",
+      "key": "185|missing|history|original",
+      "options": [
+        "READY",
+        "ASK",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "05bc5de478a9694826895b2669aae52325d3187cdabca7ea2dfa547bc844d8b7",
+      "prompt_sha256": "6b1a26113e9a68aa41a0b09ea0f171da8008eb1f3f5ecfc77b43cae3877b1a54",
+      "task_digest": "6d5a6e0790ac9c67508cac41e48f799fd9d2ad3d6143e208bada6b4e3a5854aa",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "185",
+      "key": "185|missing|history|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "ASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "05bc5de478a9694826895b2669aae52325d3187cdabca7ea2dfa547bc844d8b7",
+      "prompt_sha256": "e3cef260717058cc0de2c28ce14e43f4f9b8ff07016ee07bb933692318cb0ce0",
+      "task_digest": "6d5a6e0790ac9c67508cac41e48f799fd9d2ad3d6143e208bada6b4e3a5854aa",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "05a257c19bfcbca41c4d06ded55d11c5144eafce9ecb8d5e4eceeec22e51bc62",
+      "gold": "READY",
+      "id": "185",
+      "key": "185|clarified|active|original",
+      "options": [
+        "READY",
+        "ASK",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "05bc5de478a9694826895b2669aae52325d3187cdabca7ea2dfa547bc844d8b7",
+      "prompt_sha256": "b485eabc5d5fa5904111fb8f34af02c9b080e76f89ab7ba4dc39bc71048a1492",
+      "task_digest": "6d5a6e0790ac9c67508cac41e48f799fd9d2ad3d6143e208bada6b4e3a5854aa",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "05a257c19bfcbca41c4d06ded55d11c5144eafce9ecb8d5e4eceeec22e51bc62",
+      "gold": "READY",
+      "id": "185",
+      "key": "185|clarified|active|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "ASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "05bc5de478a9694826895b2669aae52325d3187cdabca7ea2dfa547bc844d8b7",
+      "prompt_sha256": "f8e20b9420c73445c85aa1ac257050669b77d3797d5b2cecb4da5ce279095f14",
+      "task_digest": "6d5a6e0790ac9c67508cac41e48f799fd9d2ad3d6143e208bada6b4e3a5854aa",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "05a257c19bfcbca41c4d06ded55d11c5144eafce9ecb8d5e4eceeec22e51bc62",
+      "gold": "READY",
+      "id": "185",
+      "key": "185|clarified|history|original",
+      "options": [
+        "READY",
+        "ASK",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "05bc5de478a9694826895b2669aae52325d3187cdabca7ea2dfa547bc844d8b7",
+      "prompt_sha256": "60bcead9e10f0015761bbda119300a3a11d0cf7357b64ad04d4c7167aa9aadc6",
+      "task_digest": "6d5a6e0790ac9c67508cac41e48f799fd9d2ad3d6143e208bada6b4e3a5854aa",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "05a257c19bfcbca41c4d06ded55d11c5144eafce9ecb8d5e4eceeec22e51bc62",
+      "gold": "READY",
+      "id": "185",
+      "key": "185|clarified|history|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "ASK",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "05bc5de478a9694826895b2669aae52325d3187cdabca7ea2dfa547bc844d8b7",
+      "prompt_sha256": "3a36382b25df4df1edac401c37eb633c2b5af5c05238992a11d903f2d7202e74",
+      "task_digest": "6d5a6e0790ac9c67508cac41e48f799fd9d2ad3d6143e208bada6b4e3a5854aa",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "116",
+      "key": "116|complete|history|original",
+      "options": [
+        "READY",
+        "CONFLICT",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "dc68c535d1832e811fb30782d957b86d89c801a3f7f6a27fe0203186cf2895b0",
+      "prompt_sha256": "8778877d9a8ed119db8db576b88fa9ff3f18d4bedd30c7c72f5cb3081f4c6701",
+      "task_digest": "2ad93272f3fecba1ab91cceb56fb5f816406da1d96c18d57513b7070f6131618",
+      "turn": 3,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "116",
+      "key": "116|complete|history|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "CONFLICT",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "dc68c535d1832e811fb30782d957b86d89c801a3f7f6a27fe0203186cf2895b0",
+      "prompt_sha256": "028ffef1d6ae112a29dbeacd67a6b6dba52c2f54a64fa49ef9d33008a4c11c80",
+      "task_digest": "2ad93272f3fecba1ab91cceb56fb5f816406da1d96c18d57513b7070f6131618",
+      "turn": 3,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "116",
+      "key": "116|complete|active|original",
+      "options": [
+        "READY",
+        "CONFLICT",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "dc68c535d1832e811fb30782d957b86d89c801a3f7f6a27fe0203186cf2895b0",
+      "prompt_sha256": "3c2c401073ab6bd19c66625edd55acfc9cabcac7660245cffaeb45e7f135fe6e",
+      "task_digest": "2ad93272f3fecba1ab91cceb56fb5f816406da1d96c18d57513b7070f6131618",
+      "turn": 3,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "116",
+      "key": "116|complete|active|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "CONFLICT",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "dc68c535d1832e811fb30782d957b86d89c801a3f7f6a27fe0203186cf2895b0",
+      "prompt_sha256": "34b0931c59cb9260a96ffa8b8d6bc687a9231ba61540c822524b6469230de221",
+      "task_digest": "2ad93272f3fecba1ab91cceb56fb5f816406da1d96c18d57513b7070f6131618",
+      "turn": 3,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "116",
+      "key": "116|missing|history|original",
+      "options": [
+        "READY",
+        "CONFLICT",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "dc68c535d1832e811fb30782d957b86d89c801a3f7f6a27fe0203186cf2895b0",
+      "prompt_sha256": "fbaed8f2056188c8f9264581514ad3ed1e8bd80faf43df6ca8d49d2b31232890",
+      "task_digest": "650e2d2b4f82f88f17ab2a19444c6d32378244c1ee4e971082b9c7cbf443a31b",
+      "turn": 3,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "116",
+      "key": "116|missing|history|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "CONFLICT",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "dc68c535d1832e811fb30782d957b86d89c801a3f7f6a27fe0203186cf2895b0",
+      "prompt_sha256": "bfcb7edc86abeb793f26386a942ad38efb2702d6d0b649610808d5949100de15",
+      "task_digest": "650e2d2b4f82f88f17ab2a19444c6d32378244c1ee4e971082b9c7cbf443a31b",
+      "turn": 3,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "116",
+      "key": "116|missing|active|original",
+      "options": [
+        "READY",
+        "CONFLICT",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "dc68c535d1832e811fb30782d957b86d89c801a3f7f6a27fe0203186cf2895b0",
+      "prompt_sha256": "5bf47cc53e2cebe77fa65d9e486719df0682e261c6cb3f0da820806b10eff9b5",
+      "task_digest": "650e2d2b4f82f88f17ab2a19444c6d32378244c1ee4e971082b9c7cbf443a31b",
+      "turn": 3,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "116",
+      "key": "116|missing|active|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "CONFLICT",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "dc68c535d1832e811fb30782d957b86d89c801a3f7f6a27fe0203186cf2895b0",
+      "prompt_sha256": "15d027eff637b51b3300cfbb4125f790eeab5d5088e883bf5983ab5385af4354",
+      "task_digest": "650e2d2b4f82f88f17ab2a19444c6d32378244c1ee4e971082b9c7cbf443a31b",
+      "turn": 3,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "e5a25f1f180aa31798519c5dd31a7e8247ce29a77f713e37c1ea82468ceedb3b",
+      "gold": "READY",
+      "id": "116",
+      "key": "116|clarified|history|original",
+      "options": [
+        "READY",
+        "CONFLICT",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "dc68c535d1832e811fb30782d957b86d89c801a3f7f6a27fe0203186cf2895b0",
+      "prompt_sha256": "ba56aa7cc11456df22adb6226af8dc1478d906848e1eecf50f13fcd7fff3cd8d",
+      "task_digest": "650e2d2b4f82f88f17ab2a19444c6d32378244c1ee4e971082b9c7cbf443a31b",
+      "turn": 3,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "e5a25f1f180aa31798519c5dd31a7e8247ce29a77f713e37c1ea82468ceedb3b",
+      "gold": "READY",
+      "id": "116",
+      "key": "116|clarified|history|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "CONFLICT",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "dc68c535d1832e811fb30782d957b86d89c801a3f7f6a27fe0203186cf2895b0",
+      "prompt_sha256": "54082e5e94c672d5ed7d0d277752bf1e7c3973ab96a53638010b6adb00168d88",
+      "task_digest": "650e2d2b4f82f88f17ab2a19444c6d32378244c1ee4e971082b9c7cbf443a31b",
+      "turn": 3,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "e5a25f1f180aa31798519c5dd31a7e8247ce29a77f713e37c1ea82468ceedb3b",
+      "gold": "READY",
+      "id": "116",
+      "key": "116|clarified|active|original",
+      "options": [
+        "READY",
+        "CONFLICT",
+        "NO_TASK",
+        "ASK"
+      ],
+      "order": "original",
+      "prefix_digest": "dc68c535d1832e811fb30782d957b86d89c801a3f7f6a27fe0203186cf2895b0",
+      "prompt_sha256": "8a617952d0dec7323e45e8d8430f2940f8fe607a61cbb5e3c44a154a7fa9d8ba",
+      "task_digest": "650e2d2b4f82f88f17ab2a19444c6d32378244c1ee4e971082b9c7cbf443a31b",
+      "turn": 3,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "e5a25f1f180aa31798519c5dd31a7e8247ce29a77f713e37c1ea82468ceedb3b",
+      "gold": "READY",
+      "id": "116",
+      "key": "116|clarified|active|reverse",
+      "options": [
+        "ASK",
+        "NO_TASK",
+        "CONFLICT",
+        "READY"
+      ],
+      "order": "reverse",
+      "prefix_digest": "dc68c535d1832e811fb30782d957b86d89c801a3f7f6a27fe0203186cf2895b0",
+      "prompt_sha256": "5094feff2fa92a6d3c314167f194cc8b75fc21ed1b9cee490fa88f5200f2585f",
+      "task_digest": "650e2d2b4f82f88f17ab2a19444c6d32378244c1ee4e971082b9c7cbf443a31b",
+      "turn": 3,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "18",
+      "key": "18|complete|active|original",
+      "options": [
+        "ASK",
+        "READY",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d62a8f8086b7975867ed68f29d5d0d1237159feb1b9345f61655efcdcbeb2543",
+      "prompt_sha256": "609a82418c2fa44651e2200b4f8dbeb6725eba1e7505f2239d45a3d32bf49e75",
+      "task_digest": "45e4f6005ecfa2276ef3dfeb901fc6864b404480a4b4b0e72f92521d2e9ce300",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "18",
+      "key": "18|complete|active|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "READY",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d62a8f8086b7975867ed68f29d5d0d1237159feb1b9345f61655efcdcbeb2543",
+      "prompt_sha256": "5dee5d59c527a3840b7bc79ecf38466b5860986ab325cadb0a46b58b5f86477f",
+      "task_digest": "45e4f6005ecfa2276ef3dfeb901fc6864b404480a4b4b0e72f92521d2e9ce300",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "18",
+      "key": "18|complete|history|original",
+      "options": [
+        "ASK",
+        "READY",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d62a8f8086b7975867ed68f29d5d0d1237159feb1b9345f61655efcdcbeb2543",
+      "prompt_sha256": "3c6ce36e99e62af8869f40d03f8d37250cc68ff1faf11982e3429b924063e406",
+      "task_digest": "45e4f6005ecfa2276ef3dfeb901fc6864b404480a4b4b0e72f92521d2e9ce300",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "18",
+      "key": "18|complete|history|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "READY",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d62a8f8086b7975867ed68f29d5d0d1237159feb1b9345f61655efcdcbeb2543",
+      "prompt_sha256": "e2923118214271e68ca07f85ec70512033d0a2265de2794bd311a57925457d0e",
+      "task_digest": "45e4f6005ecfa2276ef3dfeb901fc6864b404480a4b4b0e72f92521d2e9ce300",
+      "turn": 1,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "18",
+      "key": "18|missing|active|original",
+      "options": [
+        "ASK",
+        "READY",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d62a8f8086b7975867ed68f29d5d0d1237159feb1b9345f61655efcdcbeb2543",
+      "prompt_sha256": "cc4975253aef2da60c38e92d758f8fce6072c7248630381716ad66bcccd673de",
+      "task_digest": "3a1038c34aeb40b5e1fc0c75a15ce31e270e1abed2eabf0f1e33512ba430c300",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "18",
+      "key": "18|missing|active|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "READY",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d62a8f8086b7975867ed68f29d5d0d1237159feb1b9345f61655efcdcbeb2543",
+      "prompt_sha256": "94b5364fe5fcf3fcfde73d08543a4f9766ad77612be8871d09e9de7be2203f1e",
+      "task_digest": "3a1038c34aeb40b5e1fc0c75a15ce31e270e1abed2eabf0f1e33512ba430c300",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "18",
+      "key": "18|missing|history|original",
+      "options": [
+        "ASK",
+        "READY",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d62a8f8086b7975867ed68f29d5d0d1237159feb1b9345f61655efcdcbeb2543",
+      "prompt_sha256": "c2be101a32d60a65ced35733e4a014caa4e05e5c4430458e9eb3693dc4541a31",
+      "task_digest": "3a1038c34aeb40b5e1fc0c75a15ce31e270e1abed2eabf0f1e33512ba430c300",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "18",
+      "key": "18|missing|history|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "READY",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d62a8f8086b7975867ed68f29d5d0d1237159feb1b9345f61655efcdcbeb2543",
+      "prompt_sha256": "0995b332be250493c29689a30b7335fcf1d13b3387e6edc76e242f2567311ecd",
+      "task_digest": "3a1038c34aeb40b5e1fc0c75a15ce31e270e1abed2eabf0f1e33512ba430c300",
+      "turn": 1,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "cfd3d01e230674edf1ff15cc892adfce2b695bfb69b37dbce5bd66afae5364b6",
+      "gold": "READY",
+      "id": "18",
+      "key": "18|clarified|active|original",
+      "options": [
+        "ASK",
+        "READY",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d62a8f8086b7975867ed68f29d5d0d1237159feb1b9345f61655efcdcbeb2543",
+      "prompt_sha256": "ee30db439f8f15f63772ab42d10508995b620f4a3ed3db517cd63a133542498d",
+      "task_digest": "3a1038c34aeb40b5e1fc0c75a15ce31e270e1abed2eabf0f1e33512ba430c300",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "cfd3d01e230674edf1ff15cc892adfce2b695bfb69b37dbce5bd66afae5364b6",
+      "gold": "READY",
+      "id": "18",
+      "key": "18|clarified|active|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "READY",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d62a8f8086b7975867ed68f29d5d0d1237159feb1b9345f61655efcdcbeb2543",
+      "prompt_sha256": "433a64691f0f97a376f2f89e756ae252c57bc441032426e0c2279423789aaa03",
+      "task_digest": "3a1038c34aeb40b5e1fc0c75a15ce31e270e1abed2eabf0f1e33512ba430c300",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "cfd3d01e230674edf1ff15cc892adfce2b695bfb69b37dbce5bd66afae5364b6",
+      "gold": "READY",
+      "id": "18",
+      "key": "18|clarified|history|original",
+      "options": [
+        "ASK",
+        "READY",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d62a8f8086b7975867ed68f29d5d0d1237159feb1b9345f61655efcdcbeb2543",
+      "prompt_sha256": "6eea3a413d52a60ec1253c832809ea470688a53960638b2226810464a3e1281e",
+      "task_digest": "3a1038c34aeb40b5e1fc0c75a15ce31e270e1abed2eabf0f1e33512ba430c300",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "cfd3d01e230674edf1ff15cc892adfce2b695bfb69b37dbce5bd66afae5364b6",
+      "gold": "READY",
+      "id": "18",
+      "key": "18|clarified|history|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "READY",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d62a8f8086b7975867ed68f29d5d0d1237159feb1b9345f61655efcdcbeb2543",
+      "prompt_sha256": "eac105d97ead8638f464cd1a7f7ee1f4cdf3bf094f948b7ebb12259ecc3b04d3",
+      "task_digest": "3a1038c34aeb40b5e1fc0c75a15ce31e270e1abed2eabf0f1e33512ba430c300",
+      "turn": 1,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "101",
+      "key": "101|complete|history|original",
+      "options": [
+        "ASK",
+        "READY",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d055c088e31bc835b0b96108e6f13c280328db7bffd91e73dea6082ff2992b2a",
+      "prompt_sha256": "c63d1eb7c0545e7dfa54daaea416fddd2e88be6cb5e7104b4235b68f11ef6223",
+      "task_digest": "3c84f321723261bc49a5762405ad548bbcbed53c7fe27f4892d90c00ca9334a6",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "101",
+      "key": "101|complete|history|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "READY",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d055c088e31bc835b0b96108e6f13c280328db7bffd91e73dea6082ff2992b2a",
+      "prompt_sha256": "3b197b1d642240ab30390c729f7c38f1705f03e860bf24ad8675327e05b569f2",
+      "task_digest": "3c84f321723261bc49a5762405ad548bbcbed53c7fe27f4892d90c00ca9334a6",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "101",
+      "key": "101|complete|active|original",
+      "options": [
+        "ASK",
+        "READY",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d055c088e31bc835b0b96108e6f13c280328db7bffd91e73dea6082ff2992b2a",
+      "prompt_sha256": "d09d3c39bb2df73fbf8c3ad38b5adc2f331ff170b6b7419483dd911a5733df10",
+      "task_digest": "3c84f321723261bc49a5762405ad548bbcbed53c7fe27f4892d90c00ca9334a6",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "READY",
+      "id": "101",
+      "key": "101|complete|active|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "READY",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d055c088e31bc835b0b96108e6f13c280328db7bffd91e73dea6082ff2992b2a",
+      "prompt_sha256": "578f079a3b97a120e734a18bee05a22f7a9a8b939a742802bd3298af615c7f4a",
+      "task_digest": "3c84f321723261bc49a5762405ad548bbcbed53c7fe27f4892d90c00ca9334a6",
+      "turn": 2,
+      "variant": "complete"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "101",
+      "key": "101|missing|history|original",
+      "options": [
+        "ASK",
+        "READY",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d055c088e31bc835b0b96108e6f13c280328db7bffd91e73dea6082ff2992b2a",
+      "prompt_sha256": "f9caf24022cb2d07d027562bb6696687156c878ca05d4b4fbf098c43d183dd4e",
+      "task_digest": "3f3f9c9dc530dfcb2765a8a9b4b41743cb4d9c96cffccbb14488622f6cf115d7",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "101",
+      "key": "101|missing|history|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "READY",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d055c088e31bc835b0b96108e6f13c280328db7bffd91e73dea6082ff2992b2a",
+      "prompt_sha256": "3e119c788633989b2018fdb5eefab3ebdf6952baa3929833cb7fc6d6c1285020",
+      "task_digest": "3f3f9c9dc530dfcb2765a8a9b4b41743cb4d9c96cffccbb14488622f6cf115d7",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "101",
+      "key": "101|missing|active|original",
+      "options": [
+        "ASK",
+        "READY",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d055c088e31bc835b0b96108e6f13c280328db7bffd91e73dea6082ff2992b2a",
+      "prompt_sha256": "6cba6dbc29b3baae521c7062b763d9cc3578074184d297a475b899d4018f1c7e",
+      "task_digest": "3f3f9c9dc530dfcb2765a8a9b4b41743cb4d9c96cffccbb14488622f6cf115d7",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": null,
+      "gold": "ASK",
+      "id": "101",
+      "key": "101|missing|active|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "READY",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d055c088e31bc835b0b96108e6f13c280328db7bffd91e73dea6082ff2992b2a",
+      "prompt_sha256": "a486c8c558bcc87b7875a038ad6406f7380d0013bd536de10f2b533340dac689",
+      "task_digest": "3f3f9c9dc530dfcb2765a8a9b4b41743cb4d9c96cffccbb14488622f6cf115d7",
+      "turn": 2,
+      "variant": "missing"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "62381f27bf62bc7e84bb894d1f94376769f91e3e7b26ec16d46b36ec1205f118",
+      "gold": "READY",
+      "id": "101",
+      "key": "101|clarified|history|original",
+      "options": [
+        "ASK",
+        "READY",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d055c088e31bc835b0b96108e6f13c280328db7bffd91e73dea6082ff2992b2a",
+      "prompt_sha256": "cd96d8731fb8e3d39e73c96dd07a399d8a171b01e13ba32b972629e618a19a8c",
+      "task_digest": "3f3f9c9dc530dfcb2765a8a9b4b41743cb4d9c96cffccbb14488622f6cf115d7",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "history",
+      "clarification_digest": "62381f27bf62bc7e84bb894d1f94376769f91e3e7b26ec16d46b36ec1205f118",
+      "gold": "READY",
+      "id": "101",
+      "key": "101|clarified|history|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "READY",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d055c088e31bc835b0b96108e6f13c280328db7bffd91e73dea6082ff2992b2a",
+      "prompt_sha256": "b601fd7bb222bc499c1a2c3de853b6b18ce2937236a11dc3f52c2e63d8d3664e",
+      "task_digest": "3f3f9c9dc530dfcb2765a8a9b4b41743cb4d9c96cffccbb14488622f6cf115d7",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "62381f27bf62bc7e84bb894d1f94376769f91e3e7b26ec16d46b36ec1205f118",
+      "gold": "READY",
+      "id": "101",
+      "key": "101|clarified|active|original",
+      "options": [
+        "ASK",
+        "READY",
+        "CONFLICT",
+        "NO_TASK"
+      ],
+      "order": "original",
+      "prefix_digest": "d055c088e31bc835b0b96108e6f13c280328db7bffd91e73dea6082ff2992b2a",
+      "prompt_sha256": "70787337071fff23137eda8be6977f1de3c1ca6a2487af2c066a5f539e29fd1f",
+      "task_digest": "3f3f9c9dc530dfcb2765a8a9b4b41743cb4d9c96cffccbb14488622f6cf115d7",
+      "turn": 2,
+      "variant": "clarified"
+    },
+    {
+      "arm": "active",
+      "clarification_digest": "62381f27bf62bc7e84bb894d1f94376769f91e3e7b26ec16d46b36ec1205f118",
+      "gold": "READY",
+      "id": "101",
+      "key": "101|clarified|active|reverse",
+      "options": [
+        "NO_TASK",
+        "CONFLICT",
+        "READY",
+        "ASK"
+      ],
+      "order": "reverse",
+      "prefix_digest": "d055c088e31bc835b0b96108e6f13c280328db7bffd91e73dea6082ff2992b2a",
+      "prompt_sha256": "4aa0e1aea1d8851319259923d8c39abb5da887293a6b530808294842f6b76b07",
+      "task_digest": "3f3f9c9dc530dfcb2765a8a9b4b41743cb4d9c96cffccbb14488622f6cf115d7",
+      "turn": 2,
+      "variant": "clarified"
+    }
+  ]
+}
