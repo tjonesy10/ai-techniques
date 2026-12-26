@@ -267,6 +267,30 @@
 </svg>
 
 <p>X61 same 4000 eligible public rows, logical form correctness, rounded scoring seconds only, excludes prep/fit/execution</p>
+<h2>x100-skew-rare-presence</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x100-skew-rare-presence: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (three_world_fit_score_seconds, seconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (skew_mean_rare_balanced_accuracy)</text>
+<path d="M70.0,360.0 L689.9,109.8 L690.0,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">random</text>
+<circle cx="689.9" cy="109.8" r="6" fill="#1f6f4a"/>
+<text x="697.9" y="101.8" font-size="11" font-family="sans-serif">topk</text>
+<circle cx="655.9" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="663.9" y="352.0" font-size="11" font-family="sans-serif">l1</text>
+<circle cx="656.1" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="664.1" y="352.0" font-size="11" font-family="sans-serif">l1-top3</text>
+<circle cx="70.1" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="78.1" y="352.0" font-size="11" font-family="sans-serif">random-pursuit</text>
+<circle cx="690.0" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="698.0" y="32.0" font-size="11" font-family="sans-serif">topk-pursuit</text>
+</svg>
+
+<p>Same three skew worlds 1024 held-out rows each; summed fit+score, fitting required per alternative, excludes generation/audit/dataset/setup. Privileged matched factor labels used for evaluation only.</p>
 <h2>x101-repair-actions</h2>
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
 <rect width="100%" height="100%" fill="#fbfaf7"/>

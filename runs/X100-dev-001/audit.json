@@ -1,0 +1,24 @@
+{
+  "worlds": 6,
+  "complete_code_reconstruction_rows": 55296,
+  "one_to_one_matches": 3072,
+  "controls_rejected": [
+    "direction",
+    "code",
+    "output",
+    "latent",
+    "duplicate_group",
+    "metric",
+    "coverage"
+  ],
+  "assets_sha256": {
+    "10000-uniform": "068ac0485fae1092aacc1754a18ed5b8882e932f54d82ae7519194b0ccb6d418",
+    "10000-skew": "46c15ced736bf5e8bc01335af042bf1581e4dd9cd866f2a2ecb276c5c4f3193a",
+    "10001-uniform": "d47af147af50847ab33090cf091dcd74545faaf020bc13de9d948eab7c2822b0",
+    "10001-skew": "8772da056e20dc8153d76b3257f51646385598528906bcc2b2239075cfa80be2",
+    "10002-uniform": "d0ce2af20f8571b770b13b8731c41855db9471386184e2912b3e819e57c68da0",
+    "10002-skew": "d2522302b0e2206057e077ec18d8791ba3241da7a6203431ffb56352e90803b2"
+  },
+  "audit_s": 3.0389977859999817,
+  "scope": "Independent data generation, numpy encoder/pursuit/PCA reconstruction, Hungarian transposed maximize objective and full support/rare metrics; no independent neural training"
+}

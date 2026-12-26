@@ -173,6 +173,21 @@ Scope: X61 same 4000 eligible public rows, logical form correctness, rounded sco
 | lexical | [X61](../runs/) / RUN-X61-heldout-001 | 2561 logical_correct | 0.248 seconds | measured | yes | — |
 | learned | [X61](../runs/) / RUN-X61-heldout-001 | 2846 logical_correct | 0.626 seconds | measured | yes | — |
 
+## x100-skew-rare-presence
+
+![x100-skew-rare-presence frontier](frontier/x100-skew-rare-presence.svg)
+
+Scope: Same three skew worlds 1024 held-out rows each; summed fit+score, fitting required per alternative, excludes generation/audit/dataset/setup. Privileged matched factor labels used for evaluation only..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| random | [X100](../runs/) / RUN-X100-dev-001 | 0.5 skew_mean_rare_balanced_accuracy | 0.0026361379996160395 seconds | measured | yes | — |
+| topk | [X100](../runs/) / RUN-X100-dev-001 | 0.6210223384843959 skew_mean_rare_balanced_accuracy | 3.837049172999741 seconds | measured | yes | — |
+| l1 | [X100](../runs/) / RUN-X100-dev-001 | 0.5 skew_mean_rare_balanced_accuracy | 3.626628101999586 seconds | measured | no | FP-X100-random, FP-X100-random-pursuit |
+| l1-top3 | [X100](../runs/) / RUN-X100-dev-001 | 0.5 skew_mean_rare_balanced_accuracy | 3.628247497000075 seconds | measured | no | FP-X100-random, FP-X100-l1, FP-X100-random-pursuit |
+| random-pursuit | [X100](../runs/) / RUN-X100-dev-001 | 0.5 skew_mean_rare_balanced_accuracy | 0.0030595250002534158 seconds | measured | no | FP-X100-random |
+| topk-pursuit | [X100](../runs/) / RUN-X100-dev-001 | 0.6547782298848485 skew_mean_rare_balanced_accuracy | 3.8377651999996942 seconds | measured | yes | — |
+
 ## x101-repair-actions
 
 ![x101-repair-actions frontier](frontier/x101-repair-actions.svg)
