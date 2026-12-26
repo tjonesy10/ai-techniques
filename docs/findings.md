@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 60 |
 | `experiments` | 283 |
 | `discoveries` | 30 |
-| `runs` | 276 |
+| `runs` | 277 |
 | `preregistrations` | 283 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 283 (8 planned, 60 development completed, 43 held-out completed). Runs: 276 (270 completed, 6 aborted).
+Experiments: 283 (7 planned, 60 development completed, 44 held-out completed). Runs: 277 (271 completed, 6 aborted).
 
 ## Negative and cautionary results
 
@@ -342,4 +342,4 @@ A negative result is retained; it is not a missing experiment.
 | X280 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Exact X278 three lexical candidates, extended lexical rank, learned and hybrid pools | Feasible balanced table-disjoint candidate-pool comparison using frozen specialist | heldout_completed | not recorded | [run](../runs/X280-heldout-001/README.md) · [protocol](wikisql-candidate-pool-x280.md) |
 | X281 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Frozen X280 learned top1, existing lexical rule, uniform choice, candidate oracle recall | Actual Dory/Inkling reranking with learned query candidate retrieval | heldout_completed | not recorded | [run](../runs/X281-heldout-001/README.md) · [protocol](small-model-learned-reranking.md) |
 | X282 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Same description-only prompt and paired ordering; lexical cosine on name and description | Actual Dory and Inkling BFCL tool routing with typed argument clues | heldout_completed | not recorded | [run](../runs/X282-heldout-001/README.md) · [protocol](small-model-bfcl-schema.md) |
-| X283 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Style-only supervised logistic classifier, always hold/answer, random expectation | Cheap paired missing-premise detection on human-verified MPB | planned | — | planned; no run |
+| X283 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Style-only supervised logistic classifier, always hold/answer, random expectation | Cheap paired missing-premise detection on human-verified MPB | heldout_completed | not recorded | [run](../runs/X283-heldout-001/README.md) · [protocol](missing-premise-detector.md) |
