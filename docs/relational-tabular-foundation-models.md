@@ -59,3 +59,5 @@ For every model, compare reliable predictions per unit cost, full cold+warm oper
 ## Learned language–table bridge
 
 [Tabular-Language Predictor](tabular-language-predictor.md) projects TFM query embeddings into a language backbone rather than serializing every row. Primary source reports strong small-context gains and narrower gains at large contexts, but training used eight 80 GB GPUs and real changed labeling rules were not evaluated. Test cheaper semantic interfaces before large alignment training.
+
+[Net-Reason](table-reasoning-cost.md) measures the trade-off between domain table reasoning and generated tokens; independent source/answer checks remain necessary.
