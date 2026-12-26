@@ -40,3 +40,7 @@ These are titles/IDs returned by discovery, not reviewed findings or claims of s
 Falsification: looped architecture fails the efficiency hypothesis if better scores require more effective compute than the credible fixed-depth alternative, or if extra loops drive confidence without raising independently accepted quality. Keep negative results. No broad capability or 20 W claim from these tests.
 
 See [TALA and KV-cache research resources](kv-cache-research-resources.md) for the primary review of shared token latents across recurrent depth and the serving/evaluation alternatives; no local TALA model execution has been established.
+
+## Elastic latent recurrence and Dory2.0 (December 2026)
+
+See [ELR primary review and released Dory2.0 candidate](elastic-latent-recurrence.md). Delayed mixed-depth training preserves near-baseline one-loop quality; extra loops improve aggregate scores, while last-loop KV may introduce timeout failures that score-only comparisons miss. Compare actual accepted-task cost, not token throughput alone.

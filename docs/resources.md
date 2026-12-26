@@ -145,3 +145,8 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 ## KV-cache research sources and tooling
 
 See [KV-cache research resources and validation plan](kv-cache-research-resources.md) for four maintainer-provided discovery and implementation resources, five primary-PDF reviews, pinned software revisions and a matched-quality experiment sequence.
+
+## Elastic recurrence and heterogeneous local inference
+
+- [ELR and released Dory2.0-4B](elastic-latent-recurrence.md): pinned related runtime/model leads for adjustable depth and same-checkpoint speculation.
+- [Muse Glimmer 1.5 resource review](muse-glimmer-resource-review.md): two pinned model-card sources; original hybrid local/global cache and quantization choices, modified variant recorded for provenance/safety rather than deployment.
