@@ -1,0 +1,311 @@
+{
+  "gates": {
+    "all_tables": true,
+    "crashes": true,
+    "acknowledgements": true,
+    "controls": true
+  },
+  "gate_pass": true,
+  "checks": {
+    "clean-1": {
+      "tables_exact": true,
+      "matched_crash_targets": true,
+      "crash_cursors": true,
+      "ack_cover": true,
+      "trace_counts": true
+    },
+    "crash-1": {
+      "tables_exact": true,
+      "matched_crash_targets": true,
+      "crash_cursors": true,
+      "ack_cover": true,
+      "trace_counts": true
+    },
+    "clean-8": {
+      "tables_exact": true,
+      "matched_crash_targets": true,
+      "crash_cursors": true,
+      "ack_cover": true,
+      "trace_counts": true
+    },
+    "crash-8": {
+      "tables_exact": true,
+      "matched_crash_targets": true,
+      "crash_cursors": true,
+      "ack_cover": true,
+      "trace_counts": true
+    },
+    "clean-32": {
+      "tables_exact": true,
+      "matched_crash_targets": true,
+      "crash_cursors": true,
+      "ack_cover": true,
+      "trace_counts": true
+    },
+    "crash-32": {
+      "tables_exact": true,
+      "matched_crash_targets": true,
+      "crash_cursors": true,
+      "ack_cover": true,
+      "trace_counts": true
+    },
+    "clean-128": {
+      "tables_exact": true,
+      "matched_crash_targets": true,
+      "crash_cursors": true,
+      "ack_cover": true,
+      "trace_counts": true
+    },
+    "crash-128": {
+      "tables_exact": true,
+      "matched_crash_targets": true,
+      "crash_cursors": true,
+      "ack_cover": true,
+      "trace_counts": true
+    }
+  },
+  "timing": {
+    "clean-1": {
+      "mode": "clean",
+      "batch": 1,
+      "wall_s": 3.1281856000005064,
+      "peak_parent_rss_kib": 108892,
+      "peak_child_rss_kib": 37892,
+      "worker_starts": 1,
+      "worker_source_bytes": 8471439,
+      "read_bytes": {
+        "index": 23142,
+        "block": 8448297,
+        "keys": 546
+      },
+      "read_calls": {
+        "index": 1,
+        "block": 172,
+        "keys": 1
+      },
+      "harness_source_bytes": 8448127,
+      "closed_db_bytes": 16060416,
+      "final_cursor": 10993,
+      "source_sha256": "0edb65a8176d644e979becb21645a193bfaa312a3b68d7c4cc05ebd076a74850",
+      "attempts": 10993,
+      "replayed_inputs": 0,
+      "max_crash_replay": 0,
+      "ack_ranges": 10993,
+      "recovered_ack_ranges": 0,
+      "max_ack_range": 1,
+      "forced_partial_flushes": 0
+    },
+    "crash-1": {
+      "mode": "crash",
+      "batch": 1,
+      "wall_s": 4.950733904000117,
+      "peak_parent_rss_kib": 109064,
+      "peak_child_rss_kib": 39940,
+      "worker_starts": 25,
+      "worker_source_bytes": 10208644,
+      "read_bytes": {
+        "index": 578550,
+        "block": 9630094,
+        "keys": 13650
+      },
+      "read_calls": {
+        "index": 25,
+        "block": 196,
+        "keys": 25
+      },
+      "harness_source_bytes": 8448127,
+      "closed_db_bytes": 16060416,
+      "final_cursor": 10993,
+      "source_sha256": "0edb65a8176d644e979becb21645a193bfaa312a3b68d7c4cc05ebd076a74850",
+      "attempts": 11011,
+      "replayed_inputs": 18,
+      "max_crash_replay": 1,
+      "ack_ranges": 10993,
+      "recovered_ack_ranges": 6,
+      "max_ack_range": 1,
+      "forced_partial_flushes": 0
+    },
+    "clean-8": {
+      "mode": "clean",
+      "batch": 8,
+      "wall_s": 2.7528399849998095,
+      "peak_parent_rss_kib": 108892,
+      "peak_child_rss_kib": 37892,
+      "worker_starts": 1,
+      "worker_source_bytes": 8471439,
+      "read_bytes": {
+        "index": 23142,
+        "block": 8448297,
+        "keys": 546
+      },
+      "read_calls": {
+        "index": 1,
+        "block": 172,
+        "keys": 1
+      },
+      "harness_source_bytes": 8448127,
+      "closed_db_bytes": 16060416,
+      "final_cursor": 10993,
+      "source_sha256": "0edb65a8176d644e979becb21645a193bfaa312a3b68d7c4cc05ebd076a74850",
+      "attempts": 10993,
+      "replayed_inputs": 0,
+      "max_crash_replay": 0,
+      "ack_ranges": 1375,
+      "recovered_ack_ranges": 0,
+      "max_ack_range": 8,
+      "forced_partial_flushes": 0
+    },
+    "crash-8": {
+      "mode": "crash",
+      "batch": 8,
+      "wall_s": 3.8286969130003854,
+      "peak_parent_rss_kib": 109060,
+      "peak_child_rss_kib": 39852,
+      "worker_starts": 25,
+      "worker_source_bytes": 10306731,
+      "read_bytes": {
+        "index": 578550,
+        "block": 9728181,
+        "keys": 13650
+      },
+      "read_calls": {
+        "index": 25,
+        "block": 198,
+        "keys": 25
+      },
+      "harness_source_bytes": 8448127,
+      "closed_db_bytes": 16060416,
+      "final_cursor": 10993,
+      "source_sha256": "0edb65a8176d644e979becb21645a193bfaa312a3b68d7c4cc05ebd076a74850",
+      "attempts": 11065,
+      "replayed_inputs": 72,
+      "max_crash_replay": 7,
+      "ack_ranges": 1377,
+      "recovered_ack_ranges": 6,
+      "max_ack_range": 8,
+      "forced_partial_flushes": 5
+    },
+    "clean-32": {
+      "mode": "clean",
+      "batch": 32,
+      "wall_s": 2.5148185150001154,
+      "peak_parent_rss_kib": 108924,
+      "peak_child_rss_kib": 38924,
+      "worker_starts": 1,
+      "worker_source_bytes": 8471439,
+      "read_bytes": {
+        "index": 23142,
+        "block": 8448297,
+        "keys": 546
+      },
+      "read_calls": {
+        "index": 1,
+        "block": 172,
+        "keys": 1
+      },
+      "harness_source_bytes": 8448127,
+      "closed_db_bytes": 16060416,
+      "final_cursor": 10993,
+      "source_sha256": "0edb65a8176d644e979becb21645a193bfaa312a3b68d7c4cc05ebd076a74850",
+      "attempts": 10993,
+      "replayed_inputs": 0,
+      "max_crash_replay": 0,
+      "ack_ranges": 344,
+      "recovered_ack_ranges": 0,
+      "max_ack_range": 32,
+      "forced_partial_flushes": 0
+    },
+    "crash-32": {
+      "mode": "crash",
+      "batch": 32,
+      "wall_s": 3.8536110089999056,
+      "peak_parent_rss_kib": 109060,
+      "peak_child_rss_kib": 39852,
+      "worker_starts": 25,
+      "worker_source_bytes": 10503326,
+      "read_bytes": {
+        "index": 578550,
+        "block": 9924776,
+        "keys": 13650
+      },
+      "read_calls": {
+        "index": 25,
+        "block": 202,
+        "keys": 25
+      },
+      "harness_source_bytes": 8448127,
+      "closed_db_bytes": 16060416,
+      "final_cursor": 10993,
+      "source_sha256": "0edb65a8176d644e979becb21645a193bfaa312a3b68d7c4cc05ebd076a74850",
+      "attempts": 11201,
+      "replayed_inputs": 208,
+      "max_crash_replay": 23,
+      "ack_ranges": 347,
+      "recovered_ack_ranges": 6,
+      "max_ack_range": 32,
+      "forced_partial_flushes": 6
+    },
+    "clean-128": {
+      "mode": "clean",
+      "batch": 128,
+      "wall_s": 2.2655814520003332,
+      "peak_parent_rss_kib": 108924,
+      "peak_child_rss_kib": 38820,
+      "worker_starts": 1,
+      "worker_source_bytes": 8471439,
+      "read_bytes": {
+        "index": 23142,
+        "block": 8448297,
+        "keys": 546
+      },
+      "read_calls": {
+        "index": 1,
+        "block": 172,
+        "keys": 1
+      },
+      "harness_source_bytes": 8448127,
+      "closed_db_bytes": 16060416,
+      "final_cursor": 10993,
+      "source_sha256": "0edb65a8176d644e979becb21645a193bfaa312a3b68d7c4cc05ebd076a74850",
+      "attempts": 10993,
+      "replayed_inputs": 0,
+      "max_crash_replay": 0,
+      "ack_ranges": 86,
+      "recovered_ack_ranges": 0,
+      "max_ack_range": 128,
+      "forced_partial_flushes": 0
+    },
+    "crash-128": {
+      "mode": "crash",
+      "batch": 128,
+      "wall_s": 5.0853147609996086,
+      "peak_parent_rss_kib": 109092,
+      "peak_child_rss_kib": 40524,
+      "worker_starts": 25,
+      "worker_source_bytes": 11044755,
+      "read_bytes": {
+        "index": 578550,
+        "block": 10466205,
+        "keys": 13650
+      },
+      "read_calls": {
+        "index": 25,
+        "block": 213,
+        "keys": 25
+      },
+      "harness_source_bytes": 8448127,
+      "closed_db_bytes": 16060416,
+      "final_cursor": 10993,
+      "source_sha256": "0edb65a8176d644e979becb21645a193bfaa312a3b68d7c4cc05ebd076a74850",
+      "attempts": 12001,
+      "replayed_inputs": 1008,
+      "max_crash_replay": 118,
+      "ack_ranges": 89,
+      "recovered_ack_ranges": 6,
+      "max_ack_range": 128,
+      "forced_partial_flushes": 6
+    }
+  },
+  "actual_exit_count": 96,
+  "controls_rejected": 6
+}

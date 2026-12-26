@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 226 |
+| `experiments` | 227 |
 | `discoveries` | 27 |
-| `runs` | 220 |
-| `preregistrations` | 226 |
+| `runs` | 221 |
+| `preregistrations` | 227 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 226 (7 planned, 60 development completed, 39 held-out completed). Runs: 220 (215 completed, 5 aborted).
+Experiments: 227 (7 planned, 60 development completed, 39 held-out completed). Runs: 221 (216 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -286,3 +286,4 @@ A negative result is retained; it is not a missing experiment.
 | X224 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Frozen X216 sequential text policy/independent author reference vs signed typed observation path through unchanged reducer | Authenticated observations integrated into 56-day business policy | 3/3 gates; all10,433 canonical receipts exact,448 invalids rejected,112 duplicate suppressed, zero extra actions. | not recorded | [run](../runs/X224-dev-001/README.md) · [protocol](vendor-authenticated-policy-integration-protocol.md) |
 | X225 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X224 in-memory exact baseline; atomic durable whole schedule uninterrupted vs 24 injected actual process exits | Durable authenticated business world model and planned-action outbox | 4/4 gates; clean and24-crash exact, no extra action; crash source rereads211MB vs8.45MB clean, actual2.907/5.188s. | not recorded | [run](../runs/X225-dev-001/README.md) · [protocol](vendor-durable-integrated-policy-protocol.md) |
 | X226 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Fresh X225 full source array clean/crash vs authenticated 64-row indexed block reader clean/crash | Authenticated indexed source recovery for durable long-horizon work | 3/3 gates; crash source211.2MB→10.21MB (−95.17%), wall5.093→3.618s (−28.96%), child RSS −39.3%; setup0.235s. | not recorded | [run](../runs/X226-dev-001/README.md) · [protocol](vendor-indexed-source-recovery-protocol.md) |
+| X227 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Indexed single-input commit K=1 vs K=8,32,128, clean and matched 24 crash cuts | Group commit and bounded durable acknowledgement recovery | 4/4 gates; K8 crash wall3.829 vs K1 4.951 (−22.7%); K128 clean2.266 vs3.128 (−27.6%) but crash5.085 slower; controlled tradeoff. | not recorded | [run](../runs/X227-dev-001/README.md) · [protocol](vendor-group-commit-ack-protocol.md) |
