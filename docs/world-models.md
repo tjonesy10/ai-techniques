@@ -62,6 +62,10 @@ Freeze training/repair/select/test trajectories, independent seeds and templates
 
 Use the same offline transition budget and compare online simulated planning in fresh worlds. Check one-step **and** horizon 2/4/8/16 state/action prediction, action validity, unseen counterfactual pairs, hidden-state calibration/coverage, exact goal satisfaction and wrong accepted actions. Report simulation savings and errors, end-to-end latency, training/indexing/model updates, memory and compute. Surface text similarity is diagnostic only. Independent true-engine oracle verifies every transition and plan; intentionally corrupt states/rules/receipts to test detection. Learn across sequential regime changes with frozen earlier holdout, track adaptation lag, false change alerts, regression and recovery after restart. Freeze precise budgets, seeds and metrics in a contemporaneous preregistration before collecting outcomes. This is first a controlled authored task, not a broad held-out agent test or a source replication.
 
+### X102 (completed): active diagnostics after rule changes
+
+[Results](../runs/X102-dev-001/README.md): 64 fresh worlds, four drift modes. Four balanced queries 992/1,024 correct versus uniform 871, zero invalid; soft prior for choosing queries, but not pruning rules, 1,008/1,024 at four, as good as eight balanced. Hard nearest-edit pruning causes 45 invalid attempts at four. Prefer safe information-gain diagnostics and keep competing hypotheses; next test misspecified rule families and noisy/contradictory observations.
+
 ### Follow-up experiments
 
 - External text environments: [ScienceWorld](https://github.com/allenai/ScienceWorld), [TextWorld](https://github.com/microsoft/TextWorld), [ALFWorld](https://github.com/alfworld/alfworld) and [Jericho](https://github.com/microsoft/jericho) are candidates. Review terms, benign task slices, simulator releases and artifacts before running. Prefer a small accessible environment with verifiable state; no third-party tool actions or arbitrary code execution. Measure transfer to held-out maps/workflows and observation wording.

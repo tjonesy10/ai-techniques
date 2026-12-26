@@ -218,6 +218,35 @@ Scope: 288 same authored initial situations, stale phase; common demonstrations 
 | versioned (102 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 186 correct_task_decisions | 584 actions | measured | no | FP-X101-stale-table |
 | oracle (0 invalid) | [X101](../runs/) / RUN-X101-dev-001 | 288 correct_task_decisions | 607 actions | measured | yes | — |
 
+## x102-diagnostic-budget
+
+![x102-diagnostic-budget frontier](frontier/x102-diagnostic-budget.svg)
+
+Scope: 1024 same authored held-out initial situations; diagnostic checks only; plan actions separately; safety not encoded by quality alone; no power..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| uniform 0 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 699 correct_task_decisions | 0 checks | measured | no | FP-X102-hard-0 |
+| uniform 1 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 748 correct_task_decisions | 64 checks | measured | no | FP-X102-balance-1, FP-X102-soft-1, FP-X102-hard-0, FP-X102-hard-1 |
+| uniform 2 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 810 correct_task_decisions | 128 checks | measured | no | FP-X102-balance-1, FP-X102-balance-2, FP-X102-soft-1, FP-X102-soft-2, FP-X102-hard-1, FP-X102-hard-2 |
+| uniform 4 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 871 correct_task_decisions | 256 checks | measured | no | FP-X102-balance-1, FP-X102-balance-2, FP-X102-balance-4, FP-X102-soft-1, FP-X102-soft-2, FP-X102-soft-4, FP-X102-hard-2, FP-X102-hard-4 |
+| uniform 8 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 950 correct_task_decisions | 512 checks | measured | no | FP-X102-balance-4, FP-X102-balance-8, FP-X102-soft-2, FP-X102-soft-4, FP-X102-soft-8, FP-X102-hard-4, FP-X102-hard-8 |
+| balance 0 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 699 correct_task_decisions | 0 checks | measured | no | FP-X102-hard-0 |
+| balance 1 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 899 correct_task_decisions | 64 checks | measured | yes | — |
+| balance 2 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 937 correct_task_decisions | 128 checks | measured | no | FP-X102-soft-2 |
+| balance 4 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 992 correct_task_decisions | 256 checks | measured | no | FP-X102-soft-4 |
+| balance 8 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 1008 correct_task_decisions | 512 checks | measured | no | FP-X102-soft-4, FP-X102-hard-8 |
+| soft 0 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 699 correct_task_decisions | 0 checks | measured | no | FP-X102-hard-0 |
+| soft 1 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 888 correct_task_decisions | 64 checks | measured | no | FP-X102-balance-1 |
+| soft 2 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 967 correct_task_decisions | 128 checks | measured | yes | — |
+| soft 4 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 1008 correct_task_decisions | 256 checks | measured | yes | — |
+| soft 8 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 1008 correct_task_decisions | 512 checks | measured | no | FP-X102-soft-4, FP-X102-hard-8 |
+| hard 0 (183 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 758 correct_task_decisions | 0 checks | measured | yes | — |
+| hard 1 (143 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 836 correct_task_decisions | 64 checks | measured | no | FP-X102-balance-1, FP-X102-soft-1 |
+| hard 2 (92 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 903 correct_task_decisions | 128 checks | measured | no | FP-X102-balance-2, FP-X102-soft-2 |
+| hard 4 (45 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 965 correct_task_decisions | 256 checks | measured | no | FP-X102-balance-4, FP-X102-soft-2, FP-X102-soft-4 |
+| hard 8 (0 invalid) | [X102](../runs/) / RUN-X102-dev-001 | 1017 correct_task_decisions | 512 checks | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

@@ -19,11 +19,12 @@
   </nav>
 </header>
 <main>
-<p class='muted'>Grade — — ungraded planned work</p>
+<p class='muted'>Grade C — C development with independent verification</p>
 <div class='card'><h2>Hypothesis</h2><p>Active disagreement queries restore reliable text world-model planning faster than random diagnostics without discarding plausible new rules.</p>
 <p><strong>Baseline.</strong> Uniform random, weighted soft prior, hard nearest-edit control, oracle ceiling</p>
 <p><strong>Acceptance.</strong> At four diagnostics balance &gt;=90% accuracy, &gt;=5pp over uniform, 0 invalid; at eight &gt;=95%, 0 invalid.</p></div>
 <div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q11: Can a system handle distribution shift, untrusted inputs, hardware constraints, and missing tools?</li><li>Q12: Can it identify and test improvements to its own components under controlled budgets?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X102-dev-001</code></p><p>Gate passes. Four balanced diagnostics 992/1024 correct vs uniform 871, zero invalid; eight balanced 1008/1024 zero invalid; four soft 1008/1024, zero invalid. Hard pruning 45 invalid at four; still excludes true rule in one world after eight.</p><p class='muted'>Report: runs/X102-dev-001/README.md</p><p class='muted'>Protocol: docs/active-world-model-repair-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
 </main>
 <footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
 </body>
