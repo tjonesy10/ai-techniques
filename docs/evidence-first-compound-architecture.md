@@ -174,3 +174,17 @@ wrong and invalid cases, to select the proposal engine and decide
 whether further inference is worthwhile. Test each interface on fresh
 text and independently checked end-to-end histories before combining
 it with a real execution boundary.
+
+## Integration checkpoint: read-to-publication, December 26
+
+The latest source-trace work supports one narrow but useful end-to-end contract. Retain an evidence receipt and its exact immutable dependency projection; separately bind the current resolved actor, the requested object, and the applicable authority. Then publish atomically, and re-evaluate the **current** badge at view time. Historical correctness is not current correctness, and neither implies authority to disclose.
+
+| Contract | Measured support | Remaining gap |
+|---|---|---|
+| Replay and retain source state | [X319](../runs/X319-dev-001/README.md): 223 matched mock filesystem transitions; 63/63 later reads with retained state vs 18/63 cold | Earlier tool actions supplied by source oracle, not chosen autonomously |
+| Propose a typed read | [X322](../runs/X322-heldout-001/README.md): cue ranker 9/18 top-one, 15/18 top-eight; [X323](../runs/X323-dev-001/README.md): actual Dory/Inkling selective rankings 5/18 each, both fail adoption | Better generation, calibrated abstention, order-robust decisions |
+| Validate freshness by dependency | [X324](../runs/X324-dev-001/README.md): 304 safe releases vs 134 full-state gating; [X325](../runs/X325-dev-001/README.md): 71 current, 50 historical, no wrong current labels | Scope discovery without oracle declarations, non-local effects |
+| Commit and resume publication | [X326](../runs/X326-dev-001/README.md): 242 forced process exits across two campaigns, no duplicate rows; live badges repaired stale labels | Real service transactions, multiple simultaneous writers, access revocation during publication |
+| Revalidate disclosure authority | [X327](../runs/X327-heldout-001/README.md): independent retail relational fixture, 298 allowed/773 denied correctly, 745 cached-scope false releases | Real authentication, session changes, ambiguous natural-language identity and scope |
+
+**Next joint test:** an actor-scoped shared board on the public synthetic retail fixture. Separate (1) requester identity candidates and current actor scope, (2) read proposal and source-verified result, (3) pending publication and its scoped authority, (4) committed receipt and live visibility. Exercise changed actor, changed ownership, missing authority, irrelevant state revision, duplicate attempts and process interruption. A receipt may survive a scope change while its data is no longer visible to the new actor; do not confuse hiding the content with deleting historical evidence. Compare cached grant, full-state invalidation, and current narrowly scoped verification; report safe visibility, unnecessary holds, exact recovery, and total resource cost. Use digest-only public artifacts. After a frozen deterministic baseline, evaluate actual Dory/Inkling on sanitized text requests, with and without explicit scope context, using a separate evaluation split; models may propose clarification or a read, never grant access. This is a planned experiment, not evidence that a production multi-agent board is secure.
