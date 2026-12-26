@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X134: Optimal advisory plan revalidation under policy and goal changes</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X134: Optimal advisory plan revalidation under policy and goal changes</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Monotone restriction permits safe reuse of a previously verified optimum; feasibility-only reuse can preserve a suboptimal result after domain expansion.</p>
+<p><strong>Baseline.</strong> Full fresh solve and feasibility-only prior plan reuse</p>
+<p><strong>Acceptance.</strong> All 1728 exact fresh/proof results, infeasible states, &gt;=25% fewer solves, at least one feasibility-only suboptimal, all controls</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X134-dev-001</code></p><p>All five gates pass. Proof/fresh exact 1728; feasibility-only 156 suboptimal, 192 unnecessary changes. 72 infeasible correctly held. 37.15% fewer solves, small wall savings.</p><p class='muted'>Report: runs/X134-dev-001/README.md</p><p class='muted'>Protocol: docs/dependency-plan-revalidation-protocol.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

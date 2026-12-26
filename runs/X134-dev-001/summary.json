@@ -1,0 +1,127 @@
+{
+  "stats": {
+    "fresh": {
+      "total": 1728,
+      "exact": 1728,
+      "suboptimal": 0,
+      "invalid": 0,
+      "solves": 1728,
+      "reuses": 0,
+      "nodes": 41802,
+      "leaves": 2094,
+      "unsatisfiable": 72,
+      "changes": 4452
+    },
+    "feasible": {
+      "total": 1728,
+      "exact": 1572,
+      "suboptimal": 156,
+      "invalid": 0,
+      "solves": 798,
+      "reuses": 930,
+      "nodes": 18462,
+      "leaves": 900,
+      "unsatisfiable": 72,
+      "changes": 4644
+    },
+    "proof": {
+      "total": 1728,
+      "exact": 1728,
+      "suboptimal": 0,
+      "invalid": 0,
+      "solves": 1086,
+      "reuses": 642,
+      "nodes": 26970,
+      "leaves": 1350,
+      "unsatisfiable": 72,
+      "changes": 4452
+    }
+  },
+  "by_stage": {
+    "1": {
+      "unsat": 0,
+      "proof_reused": 0,
+      "feasible_suboptimal": 0
+    },
+    "2": {
+      "unsat": 0,
+      "proof_reused": 138,
+      "feasible_suboptimal": 0
+    },
+    "3": {
+      "unsat": 0,
+      "proof_reused": 216,
+      "feasible_suboptimal": 0
+    },
+    "4": {
+      "unsat": 0,
+      "proof_reused": 0,
+      "feasible_suboptimal": 72
+    },
+    "5": {
+      "unsat": 72,
+      "proof_reused": 72,
+      "feasible_suboptimal": 0
+    },
+    "6": {
+      "unsat": 0,
+      "proof_reused": 0,
+      "feasible_suboptimal": 84
+    },
+    "7": {
+      "unsat": 0,
+      "proof_reused": 0,
+      "feasible_suboptimal": 0
+    },
+    "8": {
+      "unsat": 0,
+      "proof_reused": 216,
+      "feasible_suboptimal": 0
+    }
+  },
+  "enumerated_assignments": 126360,
+  "distinct_searches": 135,
+  "controls": {
+    "corrupt_source": true,
+    "excluded_version": true,
+    "forged_scope_hash": true,
+    "missing_source": true,
+    "wrong_before": true,
+    "wrong_goal": true,
+    "wrong_manifest": true
+  },
+  "gates": {
+    "exact": true,
+    "unsatisfiable": true,
+    "solve_reduction": true,
+    "feasibility_not_optimal": true,
+    "controls": true
+  },
+  "timing": {
+    "wall_s": 1.8401823540007172,
+    "peak_kib": 75160
+  },
+  "candidate_timing": {
+    "policies_s": {
+      "fresh": 2.707120300000497,
+      "feasible": 2.5074631489997046,
+      "proof": 2.5858745019995695
+    },
+    "wall_s": 8.006611618000534,
+    "peak_kib": 62132
+  },
+  "repeat_timing": {
+    "policies_s": {
+      "fresh": 3.3137737639999614,
+      "feasible": 2.5214784710005915,
+      "proof": 2.5831572549996054
+    },
+    "wall_s": 8.587066528999458,
+    "peak_kib": 62260
+  },
+  "repeat_exact": true,
+  "receipt_sha256": "5d8663bd21f882d168eacee096275b62d70c0017fb66cdc127587fa4dad7e404",
+  "runtime_sha256": "14c1daa95c994a41ab4542f3cbc99f1e2a4911e48a7c12ac85fcac99f0940dd7",
+  "planner_sha256": "c7b61de79fea7a45b1bcec11123df27da8b80706c7fd5f6f9a25d6fd0441173e",
+  "source_manifest_sha256": "d394883ef28ac492e6a0563510cabccb041cb9bbe0dc1bbbad47b22631269351"
+}
