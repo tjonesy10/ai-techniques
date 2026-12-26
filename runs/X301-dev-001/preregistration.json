@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X301",
+  "experiment_id": "X301",
+  "registered_at": "2026-12-26T20:34:12.026945+00:00",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Separating explicitly marked current task from obsolete history improves Dory specialist routing without reducing coverage or cost effectiveness.",
+  "primary_metric": "Both-order exact routes, wrong agreement, unsupported dispatch, lexical accuracy, tokens, cost per correct outcome.",
+  "baseline": "Full-history same-model proposal and lexical rule on matched current task.",
+  "heldout_split": "16 handcrafted dev cases, 4 per class x2 context variants x2 orders",
+  "success_threshold": "+2 both-order correct, no loss, zero wrong agreed, all 4 HOLD, beats lexical, nonincreasing CPU per correct.",
+  "analysis_plan": "# X301: Dory text routing with current-task context\n\nFreeze 16 handcrafted development requests, four for each of the three typed specialists from X300 and four unsupported requests (HOLD). Evaluate actual pinned Dory2.0-4B Q4 single-loop CPU with shared X271 restricted next-token choices, two opposite orderings of identical choice sets, full prompt with different earlier completed request vs explicit extraction of current request. The boundary is supplied, not inferred. No execution or permission from a route label. Compare simple regex keyword routing on each same text; no training or changes after scoring. Both-order exact correctness is primary, wrong agreed routes and false dispatch on unsupported requests count; missing/invalid answers fail. Measure token count, CPU/wall, load and process RSS. Gate for current-only vs full: +2 exact both-order cases, no regression, zero wrong agreed, all four HOLD cases held both orders, strictly better than current-only lexical, nonincreasing CPU per correct case. Independent frozen key and choice decoding, reverse-order audit, corrupted label control. 64 forwards; no paid compute, no power. Small development set, not broad NLP or external benchmark.\n\nRun `python -m tools.x301_wsp_route --workspace /path/to/models --output /tmp/x301`; audit `python -m tools.x301_wsp_route_audit --output /tmp/x301`.\n",
+  "protocol_path": "docs/wsp-text-routing-protocol.md",
+  "frozen_hash": "b87de8041c6f342e73807cbe9c4124de0ea502af0e63d242182d488fc0821030"
+}
