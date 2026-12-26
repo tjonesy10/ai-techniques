@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X116](../runs/X116-dev-001/README.md) 128-sliced at 1024 rows numerical=True, memory=True, latency=True; RSS reduction 59.10%, time ratio 0.690. Independent analytic FP64 gradient checks; isolated CPU mechanism, no whole-model or GPU claim.
+
 - Latest completed work: [X115](../runs/X115-heldout-001/README.md) Hybrid NLL 2.09734 vs same spans 2.09735, strongest equal-byte 1.41456; gate False. Six histories, 42 arms, 5,334 NLL values independently audited; separate repeat. Compare same-byte exact memory before adding online training.
 
 - Latest completed work: [X114](../runs/X114-heldout-001/README.md) 135M oracle/retrieved exact 0/0 of18, grounding gate None; 360M oracle/retrieved exact 0/0 of18, grounding gate None. 144 decisions independently audited. Distinguish retrieval coverage, reader competence and current truth. X115 independent fixed-budget fast-weight ablation preregistered.
