@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X185](../runs/X185-heldout-001/README.md): 48 actual model cases and 147,456 scores bit-exact. Train-frequency vs identity cuts reads 9.8/12.6% shared, 4.1/2.9% separate packed batch1/6; pinned incl prewarm 20/17.4% shared, ~9% separate. 0/4 both registered resource gates, all repeats fail. Six corruptions, exact reverse, 60,463 reads. Move to X186 active learning (registered).
+
 - [X184](../runs/X184-heldout-001/README.md): 48 actual learned model serving configurations, 147,456 token scores bit-exact, six corruptions, exact reverse output. **0/12 joint resource gates, 0/6 repeat**; packed async separate tables reduce reads 64% batch1, 49% batch6, payload ~46% resident but 7.7–8.75× slower; shared batch6 conservative bound exceeds table. RSS unchanged. X185 registered to test train-frequency physical packing and fixed hot cache including map/prewarm.
 
 - [X183](../runs/X183-dev-001/README.md): live concurrent virtual-block I/O + CPU work, partition EDF vs shuffled separate batch6 reduces observed median wait 61.9/69.2%, p90 step 14.3/8.0%, +1.24% reads, both registered gates pass. Global EDF nearly matches; packed shuffled beats both and reads ~65% less. 3,456 receipts, 39,044 reads, exact semantic repeat, six corruptions. Actual proxy consumer, not GPU latency or model quality.
