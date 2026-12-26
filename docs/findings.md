@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 113 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 281 |
+| `experiments` | 282 |
 | `discoveries` | 30 |
 | `runs` | 275 |
-| `preregistrations` | 281 |
+| `preregistrations` | 282 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 281 (7 planned, 60 development completed, 42 held-out completed). Runs: 275 (269 completed, 6 aborted).
+Experiments: 282 (8 planned, 60 development completed, 42 held-out completed). Runs: 275 (269 completed, 6 aborted).
 
 ## Negative and cautionary results
 
@@ -341,3 +341,4 @@ A negative result is retained; it is not a missing experiment.
 | X279 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | X278 exact three lexical candidates; lexical rank extension; fixed trained selectors and hybrid | Matched-budget cheap typed query candidate retrieval for later model reranking | aborted | not recorded | [run](../runs/X279-heldout-001/README.md) · [protocol](wikisql-candidate-pool.md) |
 | X280 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Exact X278 three lexical candidates, extended lexical rank, learned and hybrid pools | Feasible balanced table-disjoint candidate-pool comparison using frozen specialist | heldout_completed | not recorded | [run](../runs/X280-heldout-001/README.md) · [protocol](wikisql-candidate-pool-x280.md) |
 | X281 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Frozen X280 learned top1, existing lexical rule, uniform choice, candidate oracle recall | Actual Dory/Inkling reranking with learned query candidate retrieval | heldout_completed | not recorded | [run](../runs/X281-heldout-001/README.md) · [protocol](small-model-learned-reranking.md) |
+| X282 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Same description-only prompt and paired ordering; lexical cosine on name and description | Actual Dory and Inkling BFCL tool routing with typed argument clues | planned | — | planned; no run |
