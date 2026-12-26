@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X122: Authority-bound annotation revision and crash recovery</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X122: Authority-bound annotation revision and crash recovery</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade — — ungraded planned work</p>
+<div class='card'><h2>Hypothesis</h2><p>Source-scoped identity alone is insufficient for dependable long-running annotation work; binding source, goal, state revision and idempotence in one transactional update prevents incorrect intermediate effects and duplicate retry effects.</p>
+<p><strong>Baseline.</strong> Literal raw ID blind edits; verified canonical ID blind edits; verified canonical durable revision/goal/idempotence guard; split vs atomic receipt commit crash drill</p>
+<p><strong>Acceptance.</strong> Zero durable wrong/forbidden effects; all valid effects preserved and exact final states; unavailable no writes &lt;=1 request/source; 12/12 atomic crash scenarios exactly one effect and receipt</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>
