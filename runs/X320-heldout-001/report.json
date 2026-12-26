@@ -1,0 +1,43 @@
+{
+  "models": {
+    "history": {
+      "counts": {
+        "total": 12,
+        "valid": 10,
+        "hold": 0,
+        "exact_action": 4,
+        "exact_result_nonerror": 5,
+        "wrong_valid": 6,
+        "error_result": 1
+      },
+      "cpu_s": 348.4068,
+      "cpu_per_exact": 87.1017
+    },
+    "state": {
+      "counts": {
+        "total": 12,
+        "valid": 9,
+        "hold": 0,
+        "exact_action": 6,
+        "exact_result_nonerror": 6,
+        "wrong_valid": 3,
+        "error_result": 0
+      },
+      "cpu_s": 427.55160000000006,
+      "cpu_per_exact": 71.25860000000002
+    }
+  },
+  "gates": {
+    "minimum_exact": false,
+    "two_additional_exact": true,
+    "no_wrong_increase": true,
+    "nonerror_result_gain": false,
+    "cpu_per_correct_limit": true
+  },
+  "process": {
+    "exit": 0,
+    "wall_s": 134.38952120200065,
+    "cpu_s": 778.935305,
+    "peak_rss_kib": 3332300
+  }
+}

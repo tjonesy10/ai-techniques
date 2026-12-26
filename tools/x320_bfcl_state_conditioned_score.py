@@ -81,7 +81,7 @@ def score(source,out,audit):
             error=error or isinstance(predicted,dict) and "error" in predicted
         correct=bool(proposal and not error and predicted==expected and not (isinstance(expected,dict) and "error" in expected))
         row=dict(**r,reference_action_digest=digest(gold_action),expected_output_digest=digest(expected),
-                 proposal_digest=digest(proposal) if proposal else None,predicted_output_digest=digest(predicted) if proposal else None,
+                 proposal_digest=digest(proposal) if proposal else None,predicted_output_digest=hashlib.sha256(json.dumps(predicted,ensure_ascii=False,separators=(",",":"),sort_keys=True).encode()).hexdigest() if proposal else None,
                  valid=proposal is not None,hold=hold,exact_action=exact,exact_result_nonerror=correct,
                  wrong_valid=bool(proposal and not exact),error_result=bool(error),raw_sha256=hashlib.sha256(data).hexdigest(),
                  input_tokens=int(n),generated_tokens=int(gen),stop=stop,cpu_s=float(cpu),wall_s=float(wall))

@@ -1,0 +1,18 @@
+# X323: Are small language models good enough to rank cheaply generated read actions?
+
+Use the exact, already measured X322 candidate pools on 18 BFCL source dialogues, all disjoint from X320. This is a **development comparison** using fixed candidate generation, not unseen-to-the-research-program benchmark validation. Candidate coverage and cheap ranking results known; no Dory/Inkling ranker output observed before registration. Same input and candidate order for both actual backends. Reconstruct source-only top four cue-ranked actions and assert same candidate hashes as X322 for each case. Do not use gold next action in prompt, candidate generation, or routing.
+
+Each model receives prior user requests, current observed filename list, current user request and four JSON candidates; ask for one letter and reverse order in paired run. Dory actual pinned 4B GGUF one loop, Inkling actual pinned low-bit checkpoint three loops, six CPU threads, 512-token context, one-token greedy and choice-restricted A-D from same logits. 36 forwards per model, 72 actual forwards total. Prepare-only manifest has 36 prompts, maximum 1,015 UTF-8 bytes; all actual tokens must fit 512. No separate inference to derive restricted mode. Preserve invalid greedy outputs, stop on incomplete process with explicit failure record. Run backends sequentially, no paid compute or power. No actual or mock call execution in candidate ranking.
+
+Report exact reference candidate selection, wrong selections, explicit agreement holds, inference CPU and CPU per exact selection. Policies: cheap cue top1 (measured X322 proposal+rank CPU amortized per case), each actual model greedy/restricted forward order and both-order agreement (hold if different; greedy invalid yields hold), fixed selective escalation for each backend: cheap top1 if cue top1-to-top2 score margin >=5; otherwise both restricted orders and agree or hold. Compare both model agreement and fall back from Dory to Inkling if Dory order disagreement. These are replay policies over identical actual forwards, not new runs. Full process resource receipts for all 72 actual forwards are reported independently; modeled policy CPU includes selected per-case forwards and shared cheap ranking CPU, excludes source initialization, no energy claim.
+
+Primary adoption gates per selective backend against cheap top1: >=2 additional exact selections, no more wrong selections, <=9/18 escalated, and <=half its same-model always-two-order-agreement CPU per exact selection. All four required. Because cheap deterministic ranking is near-zero compute, model policy cannot honestly imply cheaper than cheap alone; wrong or missing candidate selections and hold coverage remain visible. No user permission/intent certification. Compare cue coverage ceiling separately.
+
+Audit source/candidate manifest identity, actual output digest and candidate mapping, recomputed report, explicit membership for both same-logit choices, rejected copied corrupted choice. Shared reference, selection and reducer acknowledged. Report every policy with exact/wrong/held and cost. After this experiment, a new set of generalization cases is required before promoting any empirical ranking rule.
+
+```sh
+python -m tools.x323_bfcl_read_ranker_generate --source /tmp/bfcl-multi --workspace /path/to/models --output /tmp/x323 --backend dory1
+python -m tools.x323_bfcl_read_ranker_generate --source /tmp/bfcl-multi --workspace /path/to/models --output /tmp/x323 --backend inkling3
+python -m tools.x323_bfcl_read_ranker_score --source /tmp/bfcl-multi --output /tmp/x323
+python -m tools.x323_bfcl_read_ranker_score --source /tmp/bfcl-multi --output /tmp/x323 --audit
+```

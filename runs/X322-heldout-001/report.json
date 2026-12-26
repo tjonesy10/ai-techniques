@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "lexical": {
+      "n": 18,
+      "cover": 16,
+      "top1": 5,
+      "top4": 9,
+      "top8": 12
+    },
+    "cue": {
+      "n": 18,
+      "cover": 16,
+      "top1": 9,
+      "top4": 13,
+      "top8": 15
+    }
+  },
+  "gates": {
+    "coverage": true,
+    "minimum_top4": true,
+    "top4_gain": true,
+    "top1_no_regression": true
+  },
+  "timing": {
+    "candidate_and_rank_cpu_s": 0.015619302000000002
+  }
+}
