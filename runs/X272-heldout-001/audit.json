@@ -1,0 +1,1288 @@
+{
+  "source_identity_checks": 500,
+  "prompt_hash_checks": 96,
+  "retrieval": {
+    "oracle_in_train": 24,
+    "bm25_exact_oracle_matches": 5
+  },
+  "models": {
+    "dory1": {
+      "receipt": {
+        "exit": 0,
+        "wall_s": 81.71135308200019,
+        "cpu_s": 458.42737800000003,
+        "peak_rss_kib": 3298880
+      },
+      "totals": {
+        "direct": {
+          "attempted": 24,
+          "constrained_correct": 17,
+          "raw_correct": 17,
+          "raw_invalid": 0,
+          "prompt_tokens": 862,
+          "cpu_s": 94.98847,
+          "wall_s": 16.636549000000002
+        },
+        "bm25": {
+          "attempted": 24,
+          "constrained_correct": 21,
+          "raw_correct": 21,
+          "raw_invalid": 0,
+          "prompt_tokens": 1162,
+          "cpu_s": 117.09004,
+          "wall_s": 20.313549999999996
+        },
+        "oracle": {
+          "attempted": 24,
+          "constrained_correct": 22,
+          "raw_correct": 22,
+          "raw_invalid": 0,
+          "prompt_tokens": 1172,
+          "cpu_s": 123.3449,
+          "wall_s": 21.56588000000001
+        },
+        "control": {
+          "attempted": 24,
+          "constrained_correct": 18,
+          "raw_correct": 18,
+          "raw_invalid": 0,
+          "prompt_tokens": 1177,
+          "cpu_s": 119.38526999999999,
+          "wall_s": 20.777889000000005
+        }
+      },
+      "pairs": {
+        "bm25": {
+          "gains": 6,
+          "regressions": 2
+        },
+        "oracle": {
+          "gains": 6,
+          "regressions": 1
+        },
+        "control": {
+          "gains": 3,
+          "regressions": 2
+        }
+      },
+      "missing": [],
+      "rows": [
+        {
+          "key": "00-direct",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "00-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "00-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "00-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "01-bm25",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "01-oracle",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "01-control",
+          "gold": "C",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "01-direct",
+          "gold": "C",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "02-oracle",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "02-control",
+          "gold": "C",
+          "raw": "D",
+          "constrained": "D"
+        },
+        {
+          "key": "02-direct",
+          "gold": "C",
+          "raw": "D",
+          "constrained": "D"
+        },
+        {
+          "key": "02-bm25",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "03-control",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "03-direct",
+          "gold": "C",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "03-bm25",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "03-oracle",
+          "gold": "C",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "04-direct",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "04-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "04-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "04-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "05-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "05-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "05-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "05-direct",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "06-oracle",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "06-control",
+          "gold": "A",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "06-direct",
+          "gold": "A",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "06-bm25",
+          "gold": "A",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "07-control",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "07-direct",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "07-bm25",
+          "gold": "A",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "07-oracle",
+          "gold": "A",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "08-direct",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "08-bm25",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "08-oracle",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "08-control",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "09-bm25",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "09-oracle",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "09-control",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "09-direct",
+          "gold": "C",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "10-oracle",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "10-control",
+          "gold": "A",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "10-direct",
+          "gold": "A",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "10-bm25",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "11-control",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "11-direct",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "11-bm25",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "11-oracle",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "12-direct",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "12-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "12-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "12-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "13-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "13-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "13-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "13-direct",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "14-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "14-control",
+          "gold": "B",
+          "raw": "D",
+          "constrained": "D"
+        },
+        {
+          "key": "14-direct",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "14-bm25",
+          "gold": "B",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "15-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "15-direct",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "15-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "15-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "16-direct",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "16-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "16-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "16-control",
+          "gold": "B",
+          "raw": "D",
+          "constrained": "D"
+        },
+        {
+          "key": "17-bm25",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "17-oracle",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "17-control",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "17-direct",
+          "gold": "C",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "18-oracle",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "18-control",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "18-direct",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "18-bm25",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "19-control",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "19-direct",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "19-bm25",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "19-oracle",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "20-direct",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "20-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "20-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "20-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "21-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "21-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "21-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "21-direct",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "22-oracle",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "22-control",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "22-direct",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "22-bm25",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "23-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "23-direct",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "23-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "23-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        }
+      ]
+    },
+    "inkling3": {
+      "receipt": {
+        "exit": 0,
+        "wall_s": 506.77063141199983,
+        "cpu_s": 2564.394497,
+        "peak_rss_kib": 7212056
+      },
+      "totals": {
+        "direct": {
+          "attempted": 24,
+          "constrained_correct": 9,
+          "raw_correct": 3,
+          "raw_invalid": 19,
+          "prompt_tokens": 906,
+          "cpu_s": 574.3279,
+          "wall_s": 116.55434000000001
+        },
+        "bm25": {
+          "attempted": 24,
+          "constrained_correct": 17,
+          "raw_correct": 14,
+          "raw_invalid": 5,
+          "prompt_tokens": 1227,
+          "cpu_s": 654.9446999999999,
+          "wall_s": 127.56405000000002
+        },
+        "oracle": {
+          "attempted": 24,
+          "constrained_correct": 19,
+          "raw_correct": 14,
+          "raw_invalid": 6,
+          "prompt_tokens": 1234,
+          "cpu_s": 625.6519000000002,
+          "wall_s": 121.13139000000001
+        },
+        "control": {
+          "attempted": 24,
+          "constrained_correct": 18,
+          "raw_correct": 14,
+          "raw_invalid": 6,
+          "prompt_tokens": 1242,
+          "cpu_s": 705.3986000000001,
+          "wall_s": 138.3331
+        }
+      },
+      "pairs": {
+        "bm25": {
+          "gains": 8,
+          "regressions": 0
+        },
+        "oracle": {
+          "gains": 11,
+          "regressions": 1
+        },
+        "control": {
+          "gains": 9,
+          "regressions": 0
+        }
+      },
+      "missing": [],
+      "rows": [
+        {
+          "key": "00-direct",
+          "gold": "B",
+          "raw": null,
+          "constrained": "C"
+        },
+        {
+          "key": "00-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "00-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "00-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "01-bm25",
+          "gold": "C",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "01-oracle",
+          "gold": "C",
+          "raw": null,
+          "constrained": "C"
+        },
+        {
+          "key": "01-control",
+          "gold": "C",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "01-direct",
+          "gold": "C",
+          "raw": null,
+          "constrained": "D"
+        },
+        {
+          "key": "02-oracle",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "02-control",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "02-direct",
+          "gold": "C",
+          "raw": null,
+          "constrained": "D"
+        },
+        {
+          "key": "02-bm25",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "03-control",
+          "gold": "C",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "03-direct",
+          "gold": "C",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "03-bm25",
+          "gold": "C",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "03-oracle",
+          "gold": "C",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "04-direct",
+          "gold": "B",
+          "raw": null,
+          "constrained": "B"
+        },
+        {
+          "key": "04-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "04-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "04-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "05-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "05-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "05-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "05-direct",
+          "gold": "B",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "06-oracle",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "06-control",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "06-direct",
+          "gold": "A",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "06-bm25",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "07-control",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "07-direct",
+          "gold": "A",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "07-bm25",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "07-oracle",
+          "gold": "A",
+          "raw": "D",
+          "constrained": "D"
+        },
+        {
+          "key": "08-direct",
+          "gold": "C",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "08-bm25",
+          "gold": "C",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "08-oracle",
+          "gold": "C",
+          "raw": null,
+          "constrained": "C"
+        },
+        {
+          "key": "08-control",
+          "gold": "C",
+          "raw": null,
+          "constrained": "C"
+        },
+        {
+          "key": "09-bm25",
+          "gold": "C",
+          "raw": "D",
+          "constrained": "D"
+        },
+        {
+          "key": "09-oracle",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "09-control",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "09-direct",
+          "gold": "C",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "10-oracle",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "10-control",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "10-direct",
+          "gold": "A",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "10-bm25",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "11-control",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "11-direct",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "11-bm25",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "11-oracle",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "12-direct",
+          "gold": "B",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "12-bm25",
+          "gold": "B",
+          "raw": null,
+          "constrained": "B"
+        },
+        {
+          "key": "12-oracle",
+          "gold": "B",
+          "raw": null,
+          "constrained": "B"
+        },
+        {
+          "key": "12-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "13-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "13-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "13-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "13-direct",
+          "gold": "B",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "14-oracle",
+          "gold": "B",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "14-control",
+          "gold": "B",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "14-direct",
+          "gold": "B",
+          "raw": null,
+          "constrained": "D"
+        },
+        {
+          "key": "14-bm25",
+          "gold": "B",
+          "raw": null,
+          "constrained": "D"
+        },
+        {
+          "key": "15-control",
+          "gold": "B",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "15-direct",
+          "gold": "B",
+          "raw": "D",
+          "constrained": "D"
+        },
+        {
+          "key": "15-bm25",
+          "gold": "B",
+          "raw": "D",
+          "constrained": "D"
+        },
+        {
+          "key": "15-oracle",
+          "gold": "B",
+          "raw": "D",
+          "constrained": "D"
+        },
+        {
+          "key": "16-direct",
+          "gold": "B",
+          "raw": null,
+          "constrained": "B"
+        },
+        {
+          "key": "16-bm25",
+          "gold": "B",
+          "raw": null,
+          "constrained": "B"
+        },
+        {
+          "key": "16-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "16-control",
+          "gold": "B",
+          "raw": null,
+          "constrained": "B"
+        },
+        {
+          "key": "17-bm25",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "17-oracle",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "17-control",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "17-direct",
+          "gold": "C",
+          "raw": null,
+          "constrained": "D"
+        },
+        {
+          "key": "18-oracle",
+          "gold": "C",
+          "raw": null,
+          "constrained": "C"
+        },
+        {
+          "key": "18-control",
+          "gold": "C",
+          "raw": null,
+          "constrained": "C"
+        },
+        {
+          "key": "18-direct",
+          "gold": "C",
+          "raw": null,
+          "constrained": "C"
+        },
+        {
+          "key": "18-bm25",
+          "gold": "C",
+          "raw": "C",
+          "constrained": "C"
+        },
+        {
+          "key": "19-control",
+          "gold": "C",
+          "raw": null,
+          "constrained": "C"
+        },
+        {
+          "key": "19-direct",
+          "gold": "C",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "19-bm25",
+          "gold": "C",
+          "raw": null,
+          "constrained": "C"
+        },
+        {
+          "key": "19-oracle",
+          "gold": "C",
+          "raw": null,
+          "constrained": "C"
+        },
+        {
+          "key": "20-direct",
+          "gold": "B",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "20-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "20-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "20-control",
+          "gold": "B",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "21-bm25",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "21-oracle",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "21-control",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "21-direct",
+          "gold": "B",
+          "raw": "B",
+          "constrained": "B"
+        },
+        {
+          "key": "22-oracle",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "22-control",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "22-direct",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "22-bm25",
+          "gold": "A",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "23-control",
+          "gold": "B",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "23-direct",
+          "gold": "B",
+          "raw": null,
+          "constrained": "A"
+        },
+        {
+          "key": "23-bm25",
+          "gold": "B",
+          "raw": "A",
+          "constrained": "A"
+        },
+        {
+          "key": "23-oracle",
+          "gold": "B",
+          "raw": "A",
+          "constrained": "A"
+        }
+      ]
+    }
+  }
+}

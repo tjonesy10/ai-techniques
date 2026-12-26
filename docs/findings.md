@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 108 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 271 |
+| `experiments` | 272 |
 | `discoveries` | 29 |
-| `runs` | 265 |
-| `preregistrations` | 271 |
+| `runs` | 266 |
+| `preregistrations` | 272 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 271 (7 planned, 60 development completed, 39 held-out completed). Runs: 265 (260 completed, 5 aborted).
+Experiments: 272 (7 planned, 60 development completed, 39 held-out completed). Runs: 266 (261 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -331,3 +331,4 @@ A negative result is retained; it is not a missing experiment.
 | X269 | C | — | Q03 Memory; Q08 World models; Q11 Robustness; Q13 Computational and operational… | Current observation and last-four occupancy facts; unversioned all-history on dynamic maps | Occupancy memory horizon and explicit revision invalidation | Stationary all-history 14883/16384 known and zero wrong vs last-four12131/current7636; dynamic unversioned all96 wrong, four13 wrong, epoch13790 known and zero wrong. All nine gates pass. Explicit revision notice requir… | not recorded | [run](../runs/X269-dev-001/README.md) · [protocol](patchworld-memory-horizon-protocol.md) |
 | X270 | C | — | Q03 Memory; Q08 World models; Q13 Computational and operational efficiency; Q18… | Current and last-four inclusive observation occupancy | External maze observation horizon | Both fresh cohort adoption gates fail: all-history improves four by only 1.48 and 0.21 percentage points; zero wrong across all policies. No test tuning. | not recorded | [run](../runs/X270-dev-001/README.md) · [protocol](patchworld-external-horizon.md) |
 | X271 | C | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q14… | Matched direct greedy single-token completion; Dory one loop | Shared tiny-model text probe | All example, restricted selection and deeper-loop adoption gates fail. Dory1 direct 7/12 at 6.51 case CPU seconds/correct; Inkling direct 9/12 at 16.76. Small synthetic development only. | not recorded | [run](../runs/X271-dev-001/README.md) · [protocol](shared-small-model-lab.md) |
+| X272 | C | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q14… | Direct no evidence; length-matched nonidentical fact control | OpenBookQA evidence context with Dory and Inkling | Dory direct17 BM2521 oracle22 control18/24; Inkling constrained9/17/19/18, direct raw3 with19 invalid. BM25 full gate fails both. Inkling control gain confounds evidence-specific effect. No general ranking. | not recorded | [run](../runs/X272-heldout-001/README.md) · [protocol](openbook-evidence-models.md) |
