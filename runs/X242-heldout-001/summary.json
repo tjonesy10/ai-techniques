@@ -1,0 +1,273 @@
+{
+  "audit": {
+    "anchors": 281,
+    "controls_rejected": 6,
+    "pair_counts": {
+      "missed": 345,
+      "tp": 206,
+      "wrong": 15
+    },
+    "pairs": 2880,
+    "set_counts": {
+      "calibrated": {
+        "abstained": 281,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0
+      },
+      "fixed_05": {
+        "abstained": 0,
+        "accepted": 281,
+        "correct": 130,
+        "wrong": 151
+      },
+      "fixed_09": {
+        "abstained": 206,
+        "accepted": 75,
+        "correct": 60,
+        "wrong": 15
+      }
+    }
+  },
+  "cal_anchors": 177,
+  "cal_articles": 15,
+  "cal_pairs": 1603,
+  "fit_articles": 48,
+  "gate_pass": false,
+  "gates": {
+    "audit": true,
+    "pair_precision": false,
+    "pair_recall": false,
+    "set_coverage": false,
+    "set_precision": false,
+    "support": true
+  },
+  "model_bytes": 219026,
+  "overlap": 0,
+  "pair_cal": [
+    {
+      "accepted": 358,
+      "correct": 282,
+      "precision": 0.7877094972067039,
+      "threshold": 0.5
+    },
+    {
+      "accepted": 345,
+      "correct": 277,
+      "precision": 0.8028985507246377,
+      "threshold": 0.55
+    },
+    {
+      "accepted": 333,
+      "correct": 273,
+      "precision": 0.8198198198198198,
+      "threshold": 0.6
+    },
+    {
+      "accepted": 323,
+      "correct": 268,
+      "precision": 0.8297213622291022,
+      "threshold": 0.65
+    },
+    {
+      "accepted": 304,
+      "correct": 258,
+      "precision": 0.8486842105263158,
+      "threshold": 0.7
+    },
+    {
+      "accepted": 288,
+      "correct": 249,
+      "precision": 0.8645833333333334,
+      "threshold": 0.75
+    },
+    {
+      "accepted": 268,
+      "correct": 236,
+      "precision": 0.8805970149253731,
+      "threshold": 0.8
+    },
+    {
+      "accepted": 249,
+      "correct": 223,
+      "precision": 0.8955823293172691,
+      "threshold": 0.85
+    },
+    {
+      "accepted": 218,
+      "correct": 200,
+      "precision": 0.9174311926605505,
+      "threshold": 0.9
+    },
+    {
+      "accepted": 159,
+      "correct": 152,
+      "precision": 0.9559748427672956,
+      "threshold": 0.95
+    },
+    {
+      "accepted": 48,
+      "correct": 46,
+      "precision": 0.9583333333333334,
+      "threshold": 0.99
+    }
+  ],
+  "pair_threshold": 0.95,
+  "pairs": {
+    "calibrated": {
+      "accepted": 221,
+      "anchors": 281,
+      "exact_anchors": 82,
+      "f1": 0.533678756476684,
+      "gold": 551,
+      "missed": 345,
+      "precision": 0.9321266968325792,
+      "recall": 0.3738656987295826,
+      "tp": 206,
+      "wrong": 15
+    },
+    "fixed_05": {
+      "accepted": 506,
+      "anchors": 281,
+      "exact_anchors": 130,
+      "f1": 0.7455061494796594,
+      "gold": 551,
+      "missed": 157,
+      "precision": 0.7786561264822134,
+      "recall": 0.7150635208711433,
+      "tp": 394,
+      "wrong": 112
+    },
+    "fixed_09": {
+      "accepted": 304,
+      "anchors": 281,
+      "exact_anchors": 111,
+      "f1": 0.6409356725146199,
+      "gold": 551,
+      "missed": 277,
+      "precision": 0.9013157894736842,
+      "recall": 0.49727767695099817,
+      "tp": 274,
+      "wrong": 30
+    },
+    "nearest": {
+      "accepted": 742,
+      "anchors": 281,
+      "exact_anchors": 64,
+      "f1": 0.6481051817478731,
+      "gold": 551,
+      "missed": 132,
+      "precision": 0.5646900269541779,
+      "recall": 0.7604355716878403,
+      "tp": 419,
+      "wrong": 323
+    }
+  },
+  "peak_rss_kib": 175680,
+  "receipt_sha256": "edb70211d3823fbe670e0ecfe7a2a841067fffbc247c1f7dc8be48a569e763d8",
+  "repeat_receipt_equal": true,
+  "set_cal": [
+    {
+      "accepted": 177,
+      "correct": 95,
+      "precision": 0.536723163841808,
+      "threshold": 0.5
+    },
+    {
+      "accepted": 154,
+      "correct": 90,
+      "precision": 0.5844155844155844,
+      "threshold": 0.55
+    },
+    {
+      "accepted": 139,
+      "correct": 87,
+      "precision": 0.6258992805755396,
+      "threshold": 0.6
+    },
+    {
+      "accepted": 121,
+      "correct": 79,
+      "precision": 0.6528925619834711,
+      "threshold": 0.65
+    },
+    {
+      "accepted": 104,
+      "correct": 72,
+      "precision": 0.6923076923076923,
+      "threshold": 0.7
+    },
+    {
+      "accepted": 84,
+      "correct": 63,
+      "precision": 0.75,
+      "threshold": 0.75
+    },
+    {
+      "accepted": 72,
+      "correct": 58,
+      "precision": 0.8055555555555556,
+      "threshold": 0.8
+    },
+    {
+      "accepted": 59,
+      "correct": 49,
+      "precision": 0.8305084745762712,
+      "threshold": 0.85
+    },
+    {
+      "accepted": 46,
+      "correct": 39,
+      "precision": 0.8478260869565217,
+      "threshold": 0.9
+    },
+    {
+      "accepted": 29,
+      "correct": 27,
+      "precision": 0.9310344827586207,
+      "threshold": 0.95
+    },
+    {
+      "accepted": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "threshold": 0.99
+    }
+  ],
+  "set_threshold": 2.0,
+  "sets": {
+    "calibrated": {
+      "abstained": 281,
+      "accepted": 0,
+      "correct": 0,
+      "coverage": 0.0,
+      "precision": null,
+      "wrong": 0
+    },
+    "fixed_05": {
+      "abstained": 0,
+      "accepted": 281,
+      "correct": 130,
+      "coverage": 1.0,
+      "precision": 0.4626334519572954,
+      "wrong": 151
+    },
+    "fixed_09": {
+      "abstained": 206,
+      "accepted": 75,
+      "correct": 60,
+      "coverage": 0.2669039145907473,
+      "precision": 0.8,
+      "wrong": 15
+    }
+  },
+  "timing_seconds": {
+    "fit_and_cal": 0.6623673409994808,
+    "trial": 0.16903031400033797
+  },
+  "train_pairs": 4798,
+  "trial_anchors": 281,
+  "trial_articles": 14,
+  "trial_excluded_docs": 0,
+  "trial_pairs": 2880
+}

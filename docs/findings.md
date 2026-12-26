@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 96 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 241 |
+| `experiments` | 242 |
 | `discoveries` | 27 |
-| `runs` | 235 |
-| `preregistrations` | 241 |
+| `runs` | 236 |
+| `preregistrations` | 242 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 241 (7 planned, 60 development completed, 39 held-out completed). Runs: 235 (230 completed, 5 aborted).
+Experiments: 242 (7 planned, 60 development completed, 39 held-out completed). Runs: 236 (231 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -301,3 +301,4 @@ A negative result is retained; it is not a missing experiment.
 | X239 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | X238 parser, first two amounts in unit span, frozen NLI top and gated | Compact frozen NLI numeric claim proposal versus cheap span baselines | 3/5 gates; candidate pool21/21, first-two16/21 5 wrong vs NLI5/21 16 wrong; gated1/21 zero wrong, adoption fails. | not recorded | [run](../runs/X239-dev-001/README.md) · [protocol](cooperation-nli-typed-proposal-protocol.md) |
 | X240 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Frozen X238 regex parser and X239 first-two amounts selection | Fresh explicit numeric role binding and conflict abstention | 4/5 gates; typed21/24,1 wrong,95.45% precision,87.5% recall vs regex10/24 zero wrong, first-two14/24 10 wrong. Fails zero incorrect. | not recorded | [run](../runs/X240-heldout-001/README.md) · [protocol](cooperation-typed-role-binding-transfer.md) |
 | X241 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | All source candidate pairs, nearest span per type, fixed logistic 0.5/0.9 | Scientific quantity-scope relation linking with supplied spans | 4/5 gates: F1 80.48 vs 72.79; high confidence precision 93.45 vs 95 target, recall 54.69. Ten article nonoverlap slice F1 81.85 vs 74.02. | not recorded | [run](../runs/X241-heldout-001/README.md) · [protocol](measeval-quantity-scope-protocol.md) |
+| X242 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Nearest; fixed logistic pair and exact-set thresholds 0.5/0.9 | Article-disjoint calibrated pair and complete-set selective quantity linking | 2/6 gates. Pair 0.95 206 correct/15 wrong,93.21% precision,37.39% recall. Full-set selected abstain all; fixed 0.9 correct 60/75. | not recorded | [run](../runs/X242-heldout-001/README.md) · [protocol](measeval-calibrated-set-protocol.md) |
