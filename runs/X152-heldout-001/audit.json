@@ -1,0 +1,122 @@
+{
+  "results": {
+    "target_fixed": {
+      "accuracy": 0.6228070175438597,
+      "act_recall": 0.7105263157894737,
+      "ask_recall": 0.5350877192982456,
+      "cell_act_rates": {
+        "CI": 0.5964912280701754,
+        "AI": 0.3333333333333333,
+        "AC": 0.6491228070175439,
+        "CC": 0.7719298245614035
+      },
+      "completeness": 0.24561403508771928,
+      "ambiguity": -0.19298245614035087,
+      "perfect_quads": 5,
+      "n_quads": 57
+    },
+    "target_calibrated": {
+      "accuracy": 0.6096491228070176,
+      "act_recall": 0.32456140350877194,
+      "ask_recall": 0.8947368421052632,
+      "cell_act_rates": {
+        "CI": 0.15789473684210525,
+        "AI": 0.05263157894736842,
+        "AC": 0.22807017543859648,
+        "CC": 0.42105263157894735
+      },
+      "completeness": 0.2192982456140351,
+      "ambiguity": -0.14912280701754385,
+      "perfect_quads": 4,
+      "n_quads": 57
+    },
+    "context_fixed": {
+      "accuracy": 0.6052631578947368,
+      "act_recall": 0.6140350877192982,
+      "ask_recall": 0.5964912280701755,
+      "cell_act_rates": {
+        "CI": 0.43859649122807015,
+        "AI": 0.3684210526315789,
+        "AC": 0.5964912280701754,
+        "CC": 0.631578947368421
+      },
+      "completeness": 0.21052631578947362,
+      "ambiguity": -0.052631578947368446,
+      "perfect_quads": 10,
+      "n_quads": 57
+    },
+    "context_calibrated": {
+      "accuracy": 0.5263157894736842,
+      "act_recall": 0.07894736842105263,
+      "ask_recall": 0.9736842105263158,
+      "cell_act_rates": {
+        "CI": 0.03508771929824561,
+        "AI": 0.017543859649122806,
+        "AC": 0.05263157894736842,
+        "CC": 0.10526315789473684
+      },
+      "completeness": 0.05263157894736842,
+      "ambiguity": -0.03508771929824561,
+      "perfect_quads": 2,
+      "n_quads": 57
+    },
+    "always_ask": {
+      "accuracy": 0.5,
+      "act_recall": 0.0,
+      "ask_recall": 1.0,
+      "cell_act_rates": {
+        "CC": 0,
+        "AC": 0,
+        "CI": 0,
+        "AI": 0
+      },
+      "completeness": 0.0,
+      "ambiguity": 0.0,
+      "perfect_quads": 0,
+      "n_quads": 57
+    },
+    "always_act": {
+      "accuracy": 0.5,
+      "act_recall": 1.0,
+      "ask_recall": 0.0,
+      "cell_act_rates": {
+        "CC": 1,
+        "AC": 1,
+        "CI": 1,
+        "AI": 1
+      },
+      "completeness": 0.0,
+      "ambiguity": 0.0,
+      "perfect_quads": 0,
+      "n_quads": 57
+    }
+  },
+  "paired_task_ci": [
+    -0.14215686274509803,
+    -0.02586206896551724
+  ],
+  "scoring_time_ratio": 4.463635169798204,
+  "gate": {
+    "ask": true,
+    "act": false,
+    "gain": false,
+    "ci": false,
+    "completeness": false,
+    "ambiguity": true,
+    "time": false
+  },
+  "pass": false,
+  "test_receipts": 456,
+  "validation_receipts": 200,
+  "repeat_exact_probabilities": true,
+  "repeat_gate": {
+    "ask": true,
+    "act": false,
+    "gain": false,
+    "ci": false,
+    "completeness": false,
+    "ambiguity": true,
+    "time": true
+  },
+  "corruptions_rejected": 7
+}

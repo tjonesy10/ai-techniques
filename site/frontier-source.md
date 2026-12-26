@@ -561,6 +561,17 @@ Scope: Same 24 interleaved cases, both orders; process startup through completio
 | binary | [X148](../runs/) / RUN-X148-heldout-001 | 13 both_order_correct_cases | 143.5141704230009 seconds | measured | no | FP-X148-ternary |
 | ternary | [X148](../runs/) / RUN-X148-heldout-001 | 20 both_order_correct_cases | 121.04547260400068 seconds | measured | yes | — |
 
+## x152-clarification-calibrated
+
+![x152-clarification-calibrated frontier](frontier/x152-clarification-calibrated.svg)
+
+Scope: Same 228 heldout queries. CPU transform and predict; excludes fit, validation, load, audit, downstream execution..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| target | [X152](../runs/) / RUN-X152-heldout-001 | 139 correct_first_decisions | 0.023213418000523234 seconds | measured | yes | — |
+| context | [X152](../runs/) / RUN-X152-heldout-001 | 120 correct_first_decisions | 0.1036162289983622 seconds | measured | no | FP-X152-target |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)
