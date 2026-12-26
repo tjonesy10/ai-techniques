@@ -440,6 +440,52 @@ Scope: Same 192 noisy target codes, expanded grammar, one-error tolerance and ze
 | uniform 16 | [X111](../runs/) / RUN-X111-dev-001 | 0.875 correct_release_fraction | 2127 units | estimated | no | FP-X111-balance-8, FP-X111-balance-16, FP-X111-balance-32, FP-X111-cost-aware-8, FP-X111-cost-aware-16, FP-X111-cost-aware-32 |
 | uniform 32 | [X111](../runs/) / RUN-X111-dev-001 | 1.0 correct_release_fraction | 2283 units | estimated | no | FP-X111-balance-16, FP-X111-balance-32, FP-X111-cost-aware-8, FP-X111-cost-aware-16, FP-X111-cost-aware-32 |
 
+## x112-plausible1-partition-intersections
+
+![x112-plausible1-partition-intersections frontier](frontier/x112-plausible1-partition-intersections.svg)
+
+Scope: Same 192 plausible1 target codes, budget32, matching error bound with expanded or guarded grammar and zero wrong; counted partition intersections, excludes setup and other decision work; actual CPU separately..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| expanded1-uniform | [X112](../runs/) / RUN-X112-dev-001 | 0.9791666666666666 correct_release_fraction | 0 intersections | measured | yes | — |
+| expanded1-cost | [X112](../runs/) / RUN-X112-dev-001 | 1.0 correct_release_fraction | 31310550 intersections | measured | no | FP-X112-plausible1-lazy1-guard-partition_intersections |
+| lazy1-guard | [X112](../runs/) / RUN-X112-dev-001 | 1.0 correct_release_fraction | 15181124 intersections | measured | yes | — |
+
+## x112-plausible1-query-cost
+
+![x112-plausible1-query-cost frontier](frontier/x112-plausible1-query-cost.svg)
+
+Scope: Same 192 plausible1 target codes, budget32, matching error bound with expanded or guarded grammar and zero wrong; simulated query-cost units, CPU separately..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| expanded1-uniform | [X112](../runs/) / RUN-X112-dev-001 | 0.9791666666666666 correct_release_fraction | 2646 units | estimated | no | FP-X112-plausible1-expanded1-cost-query_cost, FP-X112-plausible1-lazy1-guard-query_cost |
+| expanded1-cost | [X112](../runs/) / RUN-X112-dev-001 | 1.0 correct_release_fraction | 1403 units | estimated | no | FP-X112-plausible1-lazy1-guard-query_cost |
+| lazy1-guard | [X112](../runs/) / RUN-X112-dev-001 | 1.0 correct_release_fraction | 1387 units | estimated | yes | — |
+
+## x112-plausible2-partition-intersections
+
+![x112-plausible2-partition-intersections frontier](frontier/x112-plausible2-partition-intersections.svg)
+
+Scope: Same 192 plausible2 target codes, budget48, matching error bound with expanded or guarded grammar and zero wrong; counted partition intersections, excludes setup and other decision work; actual CPU separately..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| expanded2-cost | [X112](../runs/) / RUN-X112-dev-001 | 1.0 correct_release_fraction | 56367990 intersections | measured | no | FP-X112-plausible2-lazy2-guard-partition_intersections |
+| lazy2-guard | [X112](../runs/) / RUN-X112-dev-001 | 1.0 correct_release_fraction | 24501906 intersections | measured | yes | — |
+
+## x112-plausible2-query-cost
+
+![x112-plausible2-query-cost frontier](frontier/x112-plausible2-query-cost.svg)
+
+Scope: Same 192 plausible2 target codes, budget48, matching error bound with expanded or guarded grammar and zero wrong; simulated query-cost units, CPU separately..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| expanded2-cost | [X112](../runs/) / RUN-X112-dev-001 | 1.0 correct_release_fraction | 1715 units | estimated | no | FP-X112-plausible2-lazy2-guard-query_cost |
+| lazy2-guard | [X112](../runs/) / RUN-X112-dev-001 | 1.0 correct_release_fraction | 1660 units | estimated | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

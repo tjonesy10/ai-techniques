@@ -8,6 +8,9 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X112](../runs/X112-dev-001/README.md) plausible corrupt observations and guarded expansion. Both matching-bound expanded/lazy solved 192/192 with zero wrong; primary +2.08pp vs uniform and lazy query-evaluation reductions .9%/4.5% fail registered gates. Supplemental bitset intersections -51.5%/-56.5%, actual CPU faster; wrong releases under wrong grammar/error cap. 10,752 audit outcomes, nine corruption controls, byte-identical full repeat. X113 LongMemEval retrieval preregistered.
+
+
 - Latest completed work: [X111](../runs/X111-dev-001/README.md), cost-aware active questions. Noisy budget16 192/192 correct, zero wrong vs uniform 168, 46.3% fewer simulated query units; balance also192, cost-aware uses 6.2% fewer units but 646 vs365 questions. Clean gate not primary; narrow family wrong releases56/20. All 10,752 outcomes independently replayed; full repeat byte-identical. Corruption can be informative; next plausible in-family corrupted outputs and cross-domain embedding/memory test.
 
 
