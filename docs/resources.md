@@ -146,6 +146,10 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 
 See [KV-cache research resources and validation plan](kv-cache-research-resources.md) for four maintainer-provided discovery and implementation resources, five primary-PDF reviews, pinned software revisions and a matched-quality experiment sequence. Also see [HorizonKV: disk-backed virtual attention](horizonkv-review.md) for the source audit and test design.
 
+## Inference engineering education and labs
+
+[Inference Engineering, from Scratch](inference-engineering-curriculum.md) maps the pinned 126-chapter course to our CPU-first inference evaluation, cache, scheduling, decoding and cost agenda. Use as a discovery and implementation resource, not primary benchmark evidence.
+
 ## Neutrino-2 compressed Inkling candidate
 
 See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent aggregate arithmetic, license limits on distillation, runtime compatibility and paired evaluation design.
