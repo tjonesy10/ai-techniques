@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 43 |
 | `experiments` | 169 |
 | `discoveries` | 26 |
-| `runs` | 162 |
+| `runs` | 163 |
 | `preregistrations` | 169 |
 | `replications` | 5 |
-| `frontier_points` | 347 |
+| `frontier_points` | 353 |
 
-Experiments: 169 (8 planned, 60 development completed, 39 held-out completed). Runs: 162 (159 completed, 3 aborted).
+Experiments: 169 (7 planned, 60 development completed, 39 held-out completed). Runs: 163 (160 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -228,4 +228,4 @@ A negative result is retained; it is not a missing experiment.
 | X166 | D | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Separate three tables and naive shared1536; stronger single and dual hashes as exploratory matched table controls | Confirm larger frequency reservation against dictionary-free single and factorized dual hash | completed | not recorded | [run](../runs/X166-heldout-001/README.md) · [protocol](ngram-factorized-hash-confirmation-protocol.md) |
 | X167 | D | — | Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initiative and coo… | Prior-ready counterfactual ignoring source and goal changes | Current-source and goal-version atomic text research task publication | completed | not recorded | [run](../runs/X167-dev-001/README.md) · [protocol](atomic-research-task-board-protocol.md) |
 | X168 | D | — | Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initiative and coo… | Serial one-proposer/one-reviewer groups with identical task and failure schedule | Concurrent proposer and reviewer groups for durable verified research tasks | completed | not recorded | [run](../runs/X168-dev-001/README.md) · [protocol](concurrent-research-worker-groups-protocol.md) |
-| X169 | — | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q09 Initiative… | Fixed lexical cues and majority; richer word+character logistic exploratory | Question-only operator-sequence intent proposal on expert-authored FinQA | planned | — | planned; no run |
+| X169 | D | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q09 Initiative… | Fixed lexical cues and majority; richer word+character logistic exploratory | Question-only operator-sequence intent proposal on expert-authored FinQA | completed | not recorded | [run](../runs/X169-heldout-001/README.md) · [protocol](finqa-intent-proposal-protocol.md) |

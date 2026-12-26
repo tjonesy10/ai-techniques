@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X169](../runs/X169-heldout-001/README.md): independent expert-authored FinQA questions; compact word model 493/539 exact accepted (91.47%), 54.35% supported coverage, 89.58% OTHER rejection narrowly fails 90% gate. Rich 549/602, 88.02% OTHER rejection, ~5x scoring time. Top-3 supported 90.58/92.98%; 8,120 checked policy receipts, 8,281 parser parity checks, six corruptions and exact repeat. Proposals only; next binding and evidence verification.
+
 - [X168](../runs/X168-dev-001/README.md): actual 1+1 and 4+4 proposer/reviewer processes on shared SQLite, 144/144 correct in all four runs, 34 stale requeues each, 64 unique ready publications, eight observed process exits recovered. 2,864 ownership events independently audited, six corruptions, semantic repeat despite schedule variation. Nearly identical wall time, no reliable parallel speedup. Next semantic requests and source writer interleavings.
 
 - [X167](../runs/X167-dev-001/README.md): atomic SQLite research task board, 192/192 decisions correct; 48 stale source, 16 stale goal holds; unsafe previous-ready baseline 48 stale numerical releases. 64 current ready, all idempotent, 24 real process-exit crash/restarts each exactly one receipt. Exact repeat, six corruption controls, two unit tests. Next true multi-task writer contention and fresh semantic requests.

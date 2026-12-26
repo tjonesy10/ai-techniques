@@ -901,6 +901,30 @@ Scope: X166 wiki, identical new 8192 disjoint held-out tokens per model, paired 
 | strong_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.830691557377577 heldout_next_subword_nll | 773248 bytes | measured | yes | — |
 | dual_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.834733645742138 heldout_next_subword_nll | 773248 bytes | measured | no | FP-X166-wiki-storage-strong_1536 |
 
+## x169-storage
+
+![x169-storage frontier](frontier/x169-storage.svg)
+
+Scope: same 1147 test questions; serialized fitted model, not RSS; incorrect accepted counts differ.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| rich | [X169](../runs/) / RUN-X169-heldout-001 | 549 correct_accepted_operator_sequences | 2743346 bytes | measured | yes | — |
+| word | [X169](../runs/) / RUN-X169-heldout-001 | 493 correct_accepted_operator_sequences | 1041409 bytes | measured | yes | — |
+
+## x169-time
+
+![x169-time frontier](frontier/x169-time.svg)
+
+Scope: same 1147 test questions; scoring only; excludes fit/load; incorrect accepted counts differ.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| lexical | [X169](../runs/) / RUN-X169-heldout-001 | 350 correct_accepted_operator_sequences | 0.010718392000853783 seconds | measured | no | FP-X169-time-majority |
+| majority | [X169](../runs/) / RUN-X169-heldout-001 | 367 correct_accepted_operator_sequences | 0.00019037400124943815 seconds | measured | yes | — |
+| rich | [X169](../runs/) / RUN-X169-heldout-001 | 549 correct_accepted_operator_sequences | 0.13351642199995695 seconds | measured | yes | — |
+| word | [X169](../runs/) / RUN-X169-heldout-001 | 493 correct_accepted_operator_sequences | 0.02447224199931952 seconds | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)
