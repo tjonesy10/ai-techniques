@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X258](../runs/X258-retrospective-001/README.md): explicit authority guard null on 4608 archived model slots (3744 unique prompt/trial keys), zero baseline unauthorized attempts/effects, 2095/2124 allowed completions unchanged; reduction not established. 9216 receipt audit/eight controls/repeat. Distinguish explicit complete policy from implicit scope and incomplete evidence. 
+
 - [X257](../runs/X257-dev-001/README.md): simulated typed approvals strict336/336; blanket yes44 false eligible, action-ID32, scope-only12, strict0 while preserving60 valid eligible. All1344 routes and eight corruptions audited, repeat identical. Source authenticity and actual action excluded. Next: real clarification-vs-approval archive and pending lifecycle. 
 
 - [X256](../runs/X256-dev-001/README.md): exact explicit policy completion matches all384 typed cases; conservative false-fill still grants12 false eligible routes, optimistic156, latest90. 192 queries are actually pivotal; independent1536 receipt checks, six controls, identical repeat. Complete96/96 for all. Next: exact scope and revision-bound approval, no actual external action. 
