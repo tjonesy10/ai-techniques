@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 83 |
 | `architectures` | 65 |
 | `relationships` | 32 |
-| `experiments` | 136 |
+| `experiments` | 137 |
 | `discoveries` | 25 |
-| `runs` | 130 |
-| `preregistrations` | 136 |
+| `runs` | 131 |
+| `preregistrations` | 137 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 136 (7 planned, 60 development completed, 39 held-out completed). Runs: 130 (129 completed, 1 aborted).
+Experiments: 137 (7 planned, 60 development completed, 39 held-out completed). Runs: 131 (130 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -196,3 +196,4 @@ A negative result is retained; it is not a missing experiment.
 | X134 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | Full fresh solve and feasibility-only prior plan reuse | Optimal advisory plan revalidation under policy and goal changes | All five gates pass. Proof/fresh exact 1728; feasibility-only 156 suboptimal, 192 unnecessary changes. 72 infeasible correctly held. 37.15% fewer solves, small wall savings. | Proof 1086 vs fresh 1728 solves; 26970 vs 41802 nodes; 2.586 vs 2.707 s, repeat 2.583 vs 3.314 s. Audit 1.840s. | [run](../runs/X134-dev-001/README.md) · [protocol](dependency-plan-revalidation-protocol.md) |
 | X135 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Persistent archive and scope-safe verified plan dispatch; current versus historical, invalid delayed/unknown controls | Durable source-grounded repair advisory board | 5/5 gates: 357 advisory and 14 infeasible public scopes, 56 stale and five source-unavailable correctly held; 49 current advisory; all raw bytes and journal restored. | 915037 original bytes compressed to 343943 once; full DB 2949120 bytes. Candidate 1.766s repeat 1.528, audit 4.790 incl replay 1.263. | [run](../runs/X135-dev-001/README.md) · [protocol](repair-advisory-board-protocol.md) |
 | X136 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | Word/character TF-IDF lexical ranking against MiniLM and equal score hybrid | Dynamic natural-language tool routing and abstention | Hybrid rank 230/256 vs lexical 214 (+6.25pp), MiniLM 225. All failed calibrated release constraints (held everything). No autonomous routing claim. | Lexical 1.637s, mini schema 63.140s/query 10.453s. Full candidate 75.873s; audit 0.660s; zero released so accepted-result unit cost undefined. | [run](../runs/X136-heldout-001/README.md) · [protocol](dynamic-tool-routing-protocol.md) |
+| X137 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | Literal typed extraction vs actual local reader, literal-constrained reader, agreement | Source-grounded typed tool argument extraction | Reader 13/96 vs literal 7/96; typed reader 12/96; both gain gates failed. Agreement 3/96 correctly complete, zero wrong complete, misses coverage gate. | Candidate 13.331s including model load and 11.243s forward, peak 705744 KiB; repeat 12.762s; audit 0.731s. | [run](../runs/X137-heldout-001/README.md) · [protocol](typed-argument-grounding-protocol.md) |

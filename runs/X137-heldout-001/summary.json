@@ -1,0 +1,175 @@
+{
+  "stats": {
+    "literal": {
+      "slots_correct": 65,
+      "slots_wrong": 27,
+      "slots_held": 149,
+      "call_correct": 7,
+      "call_wrong": 14,
+      "call_incomplete": 75
+    },
+    "reader": {
+      "slots_correct": 77,
+      "slots_wrong": 142,
+      "slots_held": 22,
+      "call_correct": 13,
+      "call_wrong": 68,
+      "call_incomplete": 15
+    },
+    "typed_reader": {
+      "slots_correct": 73,
+      "slots_wrong": 18,
+      "slots_held": 150,
+      "call_correct": 12,
+      "call_wrong": 9,
+      "call_incomplete": 75
+    },
+    "agreement": {
+      "slots_correct": 39,
+      "slots_wrong": 2,
+      "slots_held": 200,
+      "call_correct": 3,
+      "call_wrong": 0,
+      "call_incomplete": 93
+    }
+  },
+  "types": {
+    "string": {
+      "literal": {
+        "slots_held": 138,
+        "slots_correct": 56,
+        "slots_wrong": 20
+      },
+      "reader": {
+        "slots_held": 0,
+        "slots_correct": 74,
+        "slots_wrong": 140
+      },
+      "typed_reader": {
+        "slots_held": 139,
+        "slots_correct": 64,
+        "slots_wrong": 11
+      },
+      "agreement": {
+        "slots_held": 177,
+        "slots_correct": 37,
+        "slots_wrong": 0
+      }
+    },
+    "integer": {
+      "literal": {
+        "slots_held": 0,
+        "slots_correct": 5,
+        "slots_wrong": 5
+      },
+      "reader": {
+        "slots_held": 5,
+        "slots_correct": 3,
+        "slots_wrong": 2
+      },
+      "typed_reader": {
+        "slots_held": 0,
+        "slots_correct": 5,
+        "slots_wrong": 5
+      },
+      "agreement": {
+        "slots_held": 6,
+        "slots_correct": 2,
+        "slots_wrong": 2
+      }
+    },
+    "boolean": {
+      "literal": {
+        "slots_held": 11,
+        "slots_correct": 0,
+        "slots_wrong": 0
+      },
+      "reader": {
+        "slots_held": 11,
+        "slots_correct": 0,
+        "slots_wrong": 0
+      },
+      "typed_reader": {
+        "slots_held": 11,
+        "slots_correct": 0,
+        "slots_wrong": 0
+      },
+      "agreement": {
+        "slots_held": 11,
+        "slots_correct": 0,
+        "slots_wrong": 0
+      }
+    },
+    "float": {
+      "literal": {
+        "slots_held": 0,
+        "slots_correct": 4,
+        "slots_wrong": 2
+      },
+      "reader": {
+        "slots_held": 6,
+        "slots_correct": 0,
+        "slots_wrong": 0
+      },
+      "typed_reader": {
+        "slots_held": 0,
+        "slots_correct": 4,
+        "slots_wrong": 2
+      },
+      "agreement": {
+        "slots_held": 6,
+        "slots_correct": 0,
+        "slots_wrong": 0
+      }
+    }
+  },
+  "oracle_slots": 149,
+  "oracle_calls": 42,
+  "slots": 241,
+  "cases": 96,
+  "counts": {
+    "raw": 1053,
+    "excluded_prior": 384,
+    "eligible": 238,
+    "excluded_other": 431
+  },
+  "gates": {
+    "reader_gain": false,
+    "typed_gain": false,
+    "agreement_coverage": false,
+    "agreement_precision": true
+  },
+  "controls": {
+    "wrong_offsets": true,
+    "wrong_slot": true,
+    "wrong_case": true,
+    "wrong_tool": true,
+    "missing_slot": true,
+    "altered_metric": true
+  },
+  "timing": {
+    "wall_s": 0.7305153739998786,
+    "peak_kib": 266032
+  },
+  "candidate_timing": {
+    "prep_s": 1.8324016309998115,
+    "model_load_s": 0.12054547700063267,
+    "forward_s": 11.243197264004266,
+    "post_s": 0.07983628699912515,
+    "tokens": 14897,
+    "wall_s": 13.331045433000327,
+    "peak_kib": 705744
+  },
+  "repeat_timing": {
+    "prep_s": 0.986851370000295,
+    "model_load_s": 0.11396989899913024,
+    "forward_s": 11.526980209997419,
+    "post_s": 0.07863480400010303,
+    "tokens": 14897,
+    "wall_s": 12.76236856200012,
+    "peak_kib": 709916
+  },
+  "repeat_exact": true,
+  "receipt_sha256": "7bf37123ff9eb8e78cb051d913987ab9aaa2d5862f390badf2fa746b4c7f5274",
+  "model_bytes": 260782156
+}
