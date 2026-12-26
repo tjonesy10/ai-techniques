@@ -1,0 +1,60 @@
+{
+  "hitab": {
+    "revision": "d179602662b490249baf068a76fbe4137029126e",
+    "repository": "https://github.com/microsoft/HiTab",
+    "license": "C-UDA v1.0 (computational use only)",
+    "hashes": {
+      "LICENSE": "c536073ff6d5f6317f7eef4163aa7cf01f7a5b0f0a7a38f4a5fd187c605bd38b",
+      "README.md": "05c935b1e8e12c42c5bd865030d763760e8bc8cba7224f3db0e071ff3594e788",
+      "quality_check.md": "d848f7c2294785700265fc16998292c772d29f3d8ba81576522b81cd26aff061",
+      "tables.zip": "c26f72f4a318c2a1a2c177f17d7cbc27db9e0bb4d30f0a7f53c037b0a15770b5",
+      "test_samples_qualitycheck.jsonl": "989ae7be8d949bef659644c713d5db61275dae09c7198819978fa02cb3251165",
+      "dev_samples.jsonl": "567530ce270422d1f1bde767a732f5cb44ef2c717eacdfe43cb3ca6f990c2475",
+      "train_samples.jsonl": "25a3d58025bbf69322b2caa0b28a565e9c2db6aa61a1541d97c5d3f2ecc1d0fd"
+    },
+    "registered_commit": "e82e467cd9fcc2f90ce51dcdfaa28b7f89882124",
+    "implementation_hashes": {
+      "tools/x189_run.py": "a139a64372e76c7df05d2e484971d253755e0e08182ba8ce22255cb0b6676e13",
+      "tools/x189_audit.py": "0cd2db862116420d2414a73d6b49d29fa855c60f7b8dad5f2c9907c7853e3098",
+      "tools/x178_run.py": "e9ad1d68b21fbe1c8f316e1c4642d648f00bbb031432ee2fcc1312a1f385613a",
+      "tools/x178_audit.py": "2f9f81fc5d61c7aa64d4dceef4c03d4f28e804a208afc8e71c7f022181843741",
+      "tools/x177_run.py": "67318d237b812b4aa021dc9c58c35f17bc7503b03f35d480b8aa42aa3af8741a",
+      "tools/x177_audit.py": "529ff676b8bb06e93490bfa9bc0d95ca366753945e491105423e15ca2b33f26a",
+      "tools/x176_run.py": "84afc17fdb96846425e539d0a44d6096a60a820d050157b94ce5a7b0599bd375",
+      "tools/x176_audit.py": "4c17f3de69cc1254991124e2b6c0ee364e0b30c103cf9329a87c1741df4f077e",
+      "tools/x175_run.py": "93abae841a28435a86bf8638fafbacf6ad4ecbe1642753e70deac75dd6ab9202",
+      "tools/x172_run.py": "c1b71891feb941856d32883e64c308d3f8fc828ef3990b83da6a1e626ff1f6be",
+      "docs/joint-table-binding-protocol.md": "f4b289611d919b00af1d19d8d1feabe10e63d6fa41a3268dc7494e501ccc2cc1"
+    }
+  },
+  "finqa": {
+    "repository": "czyssrs/FinQA",
+    "commit": "0f16e2867befa6840783e58be38c9efb9229d742",
+    "hashes": {
+      "train.json": "49f237eb9779b569473b26b08048867d04635a7cc39ad6a7a5664c55bb428db6",
+      "dev.json": "a847fb7e0d61a3125a1e2909852df6b89f1ee64d2c5ff1bf689e332214deee51",
+      "test.json": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
+      "LICENSE": "92c0e67bd762c15c07ba60de09558338315a8ebf99aac4f51f487179809ac087"
+    },
+    "declared_license": "MIT repo; original financial reports retain source provenance; aggregate outputs only",
+    "paper": "https://aclanthology.org/2021.emnlp-main.300/"
+  },
+  "x189_model_hashes": {
+    "intent": "46d10a5c0a28b065eda14eb41fffb6bf2411bcc0b0e181b2e8945b4c8974d531",
+    "orient": "ea5edec252494f5f63d8aa03257e472eca68accfc34674da243de3e6e7ce90c6",
+    "lr": "3057c892f2f2466c66da437a668836b9f9313d4051f1ed0116f707e1d4495003",
+    "boost": "bd5ea373130e0ce55ba996f628365639fea420ea5084db468ba107fcb7e9d31c"
+  },
+  "registered_commit": "c340c9199a6e65e8831197e494ece1f7ce082aab",
+  "implementation_hashes": {
+    "tools/x190_run.py": "9b3e2dc15710bbcfcb9650e8f855400b4a2a2ccd8c944927b3b1256cbf9d5d5d",
+    "tools/x190_audit.py": "df539f6281912249220113191109c7985b39b10c25892f684e44f8b19d60a228",
+    "tools/x189_run.py": "a139a64372e76c7df05d2e484971d253755e0e08182ba8ce22255cb0b6676e13",
+    "tools/x189_audit.py": "0cd2db862116420d2414a73d6b49d29fa855c60f7b8dad5f2c9907c7853e3098",
+    "tools/x178_run.py": "e9ad1d68b21fbe1c8f316e1c4642d648f00bbb031432ee2fcc1312a1f385613a",
+    "tools/x178_audit.py": "2f9f81fc5d61c7aa64d4dceef4c03d4f28e804a208afc8e71c7f022181843741",
+    "tools/x177_run.py": "67318d237b812b4aa021dc9c58c35f17bc7503b03f35d480b8aa42aa3af8741a",
+    "tools/x177_audit.py": "529ff676b8bb06e93490bfa9bc0d95ca366753945e491105423e15ca2b33f26a",
+    "docs/cross-domain-table-pair-transfer-protocol.md": "37ba8a343fb514a9704dcdd60e711a1489cd8603c26d99b80551bc8fdee9e867"
+  }
+}
