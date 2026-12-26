@@ -1,0 +1,23 @@
+{
+  "policy": "window64",
+  "total_s": 47.14846187400144,
+  "prepare_s": 0.08918073600034404,
+  "load_s": 0.4827530269994895,
+  "token_s": 0.7753463379995083,
+  "sort_s": 0.0005156250008440111,
+  "packing_s": 0.029058833009912632,
+  "inference_s": 45.45688585001153,
+  "steps": 1873,
+  "batches": 235,
+  "effective_tokens": 281216,
+  "padded_tokens": 306336,
+  "peak_rss_kib": 455576,
+  "model_bytes": 82823063,
+  "receipt_sha256": "3af6fe2c5852d68af6b525630ce9a42c17afbc42e744343867f0b9da5e178f0f",
+  "dispatch_sha256": "7c40dcbe55e062c2b68498f61fdf344fd7ff828cbef79e3711c45e01cfa3e133",
+  "runtime": {
+    "onnxruntime": "1.21.0",
+    "tokenizers": "0.21.1",
+    "numpy": "2.2.6"
+  }
+}

@@ -8,7 +8,9 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
-- [X198 planned](quantized-length-batching-protocol.md): exact X197 1,873 inputs, compare original lexical ID batches vs global length sort vs within-64 windows, all batch8. Matched repeat cost/quality and separate per-pair invariance gates; no measurement yet. Next implement and freeze, then run repeat/audit. If environment reset restore SciFact pinned archive, model/tokenizer files and X196/X197 receipts from protocols; no raw data is committed.
+- [X198](../runs/X198-heldout-001/README.md): global sorting reduces padded tokens 40.30%, total wall 44.07%/31.77%, top3 194 vs 189/339, 24/38 strict; but 202/1873 stance or gate decisions change. Window64 181/339, 186 flips. Global 5/6, window64 4/6; no deployment transparency. 11,238 receipts/1,410 batches, six controls, each exact repeat. Next qualify scheduling as part of model policy; no independent authority.
+
+- [X199 planned](paper-hierarchical-retrieval-protocol.md): official QASPER 416 papers/1,451 questions, paragraph/section BM25 under 4/8KB budgets; frozen code and independent audit under way.
 
 - [X197](../runs/X197-heldout-001/README.md): actual pinned quantized MiniLM2 NLI, 1,873 inputs, 75.61s CPU, model 82,823,063 B, 3/6 gates. Known top3 189/339 vs empty 135, full 141; strict selective 21/34, coverage 10.05%; end-to-end gated 19/188. Exact repeat, six controls, independent source/token/outcome audit. Source retrieval and entailment remain separate; no clinical release.
 

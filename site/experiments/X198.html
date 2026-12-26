@@ -19,11 +19,12 @@
   </nav>
 </header>
 <main>
-<p class='muted'>Grade — — ungraded planned work</p>
+<p class='muted'>Grade C — C development with independent verification</p>
 <div class='card'><h2>Hypothesis</h2><p>Length-aware batch scheduling reduces actual quantized CPU inference cost at fixed input set, without material loss of semantic quality; exact invariance tested separately.</p>
 <p><strong>Baseline.</strong> X197 original lexical task-ID batch8; same model and exact input tokens; fresh matched replays</p>
 <p><strong>Acceptance.</strong> Global: &gt;=25% less padding, &lt;=0.80x total wall both repeats, &gt;=baseline known stance-2pp, &gt;=0.98x baseline strict proposals; separate all stance/gate invariance; independent audit</p></div>
 <div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li><li>Q19: How can AI systems deliver greater verified capability and continual improvement without changing the base model weights, across context, benign activation steering, inference search/decoding and agentic tool/skill evolution?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X198-heldout-001</code></p><p>Global 5/6 incl audit, transparency fails: 40.3% fewer padded tokens and 44.1/31.8% lower wall; 194 vs 189/339 top3; 202/1873 stance or gate changes. Window64 4/6, stance and transparency fail.</p><p class='muted'>Report: runs/X198-heldout-001/README.md</p><p class='muted'>Protocol: docs/quantized-length-batching-protocol.md</p><p>Wall power: ; energy joules: </p></div>
 </main>
 <footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
 </body>
