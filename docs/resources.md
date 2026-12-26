@@ -137,3 +137,7 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 
 - [Author-linked dataset](https://huggingface.co/datasets/Bhawna/TempAmbiQA/tree/ba7839ca206d7b68d4d5322e8c286b649d8da587), [paper](https://aclanthology.org/2024.findings-emnlp.562/). 8,162 binary-labelled questions; MIT per dataset card; 8,161 exact normalized groups. JSON SHA256 e71fa96f389e45d73c61915461f9b0b3f6207e956fd5b3eb72d19c66cfee9942.
 - [X248](temporal-ambiguity-routing-protocol.md) uses question-only exact-group holdout with frozen calibration; no automatic scope authority, no raw redistribution.
+
+## PatchWorld trajectories
+
+- [Pinned v2 dataset](https://huggingface.co/datasets/HKBU-KnowComp/patchworld-trajectories/tree/a98456f1d6495246f2400933a827b56892183f02), declared MIT; ten environments, four task-disjoint author splits. Maze train download verified 64 trajectories/32 layouts, 1,011 transitions; locked test card 200 tasks/2,570 transitions. The full source code is not needed for a safe independent trajectory study. [X268 protocol](patchworld-partial-observation-protocol.md) freezes a partial wall-belief evaluation before reading test.
