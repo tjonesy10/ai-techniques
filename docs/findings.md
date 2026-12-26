@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 103 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 261 |
+| `experiments` | 262 |
 | `discoveries` | 27 |
-| `runs` | 255 |
-| `preregistrations` | 261 |
+| `runs` | 256 |
+| `preregistrations` | 262 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 261 (7 planned, 60 development completed, 39 held-out completed). Runs: 255 (250 completed, 5 aborted).
+Experiments: 262 (7 planned, 60 development completed, 39 held-out completed). Runs: 256 (251 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -321,3 +321,4 @@ A negative result is retained; it is not a missing experiment.
 | X259 | C | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q08 World m… | Recorded calls vs pure-question filter vs pure+measurable diagnostic | Recorded question roles and post-approval candidate equivalence | 3/5 gates; pure-only retains50/56=89.29%, suppresses31/66=46.97% known non-equivalence, misses both adoption thresholds; pure measurable 35/85 non-equivalents retained. | not recorded | [run](../runs/X259-retrospective-001/README.md) · [protocol](delegation-postapproval-equivalence-protocol.md) |
 | X260 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Fixed option A and shortest parsed total instructions vs joint simulation | Finite text-world interpreter for short-horizon cooperative plans | 4/6 gates; 580/800 correct 72.5%, answered588/800 73.5%, conditional98.64%; baselines200/800 and208/800; 200/200 rotation-consistent incl abstain. Coverage and overall thresholds failed. | not recorded | [run](../runs/X260-dev-001/README.md) · [protocol](tandembench-short-protocol.md) |
 | X261 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Frozen X260 outputs plus fixed A/shortest instruction count | Typed empty-location waits with independent cooperative transition kernel | 8/8 gates; 708/800 correct (88.5%), 716/800 answered (89.5%), 98.88% conditional, retained all580 prior correct; 128 new correct, zero new wrong. 3200 independent transition outputs agree. | not recorded | [run](../runs/X261-dev-001/README.md) · [protocol](tandembench-empty-wait-protocol.md) |
+| X262 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Always meta vs shortest simulated concrete candidate, meta if no feasible concrete vs capped breadth-first search | Bounded exact joint-state search for paired optimality verification | 5/8 gates; 4/12 contexts certified, 32/96 correct/answered, 100% conditional, no false meta, baselines48/96; eight cap abstentions. Coverage/overall/baseline advantage failed. | not recorded | [run](../runs/X262-dev-001/README.md) · [protocol](tandembench-va-bfs-protocol.md) |

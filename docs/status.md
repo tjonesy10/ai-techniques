@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X262](../runs/X262-dev-001/README.md): bounded BFS on 12 fresh VA contexts, 96 presentations; four solved, eight cap, 32/96 correct vs48 simple baselines; no false meta, 100% conditional, 4/12 full pairs. Independent kernel agrees all search/plan outcomes, 4 witnesses verified; 27,018 expanded. Fails coverage/accuracy/adoption. Next admissible goal-directed search at matched budget. 
+
 - Next: [bounded joint-state optimality search](tandembench-optimality-search.md) for fresh TandemBench VA task, source-only census1600 short-horizon slots/200 contexts×8; require witness and distinguish search lower bound, no more tuning on observed DA. Proposed only. 
 
 - [X261](../runs/X261-dev-001/README.md): development repeat with explicit empty-location wait 708/800 correct (88.5%), 716 answered (98.88% conditional), +128 correct and all580 retained. Independent separate transition kernel agrees on all3200 plan durations/statuses, shared parser; five controls/repeat, 8/8 gates. Freeze variant, fresh semantic perturbations and long-horizon global search next. 
