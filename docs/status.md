@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X304 matched external Dory](../runs/X304-heldout-001/README.md): 96 actual forwards, full/current/adaptive 5/3/4 of24 both-order vs lexical8/12/10, both gates 2/5. All-four Dory/Inkling agreement holds all cases, zero correct releases. 96 readouts, 72 scope pairs, 216 policy decisions audited; no power. Next disjoint typed argument applicability and provenance.
+
 - [X303 external Inkling API-Bank](../runs/X303-heldout-001/README.md): 96 actual forwards across 12 source dialogues; full/current/adaptive 0/1/0 of24 both-order vs lexical8/12/10, no absent both-order correct. Both gates fail. 96 source/readout checks, 72 scope pairs, corrupted label rejected. Next matched Dory on same frozen external fixture, then verify typed arguments and applicability. No power.
 
 - [X302 matched Inkling](../runs/X302-dev-001/README.md): 64 new forwards, 3→9/16 exact both-order; 3/6 context gates. Inkling-only agreement 9 correct/0 wrong, both-model agreement 6/0 at 209 vs 113 CPU s/correct; fails adoption. 128 readouts and 192 policy decisions audited. External API-Bank fixture frozen for X303. No power.

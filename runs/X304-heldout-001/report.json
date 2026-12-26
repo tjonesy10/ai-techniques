@@ -1,0 +1,120 @@
+{
+  "gates": {
+    "adaptive": {
+      "beats_lexical": false,
+      "cost_nonincrease": false,
+      "no_added_absent_false": true,
+      "no_present_regression": true,
+      "two_more": false
+    },
+    "current": {
+      "beats_lexical": false,
+      "cost_nonincrease": true,
+      "no_added_absent_false": true,
+      "no_present_regression": false,
+      "two_more": false
+    }
+  },
+  "lexical_cpu_s": 0.005592052000001679,
+  "variants": {
+    "adaptive": {
+      "lexical": {
+        "absent_held": 2,
+        "both_exact": 10,
+        "false_absent": 20,
+        "present_correct": 8,
+        "wrong_agreed": 14
+      },
+      "model": {
+        "absent_held": 0,
+        "both_exact": 4,
+        "cpu_s": 609.76318,
+        "false_absent": 19,
+        "present_correct": 4,
+        "tokens": 9108,
+        "wall_s": 104.201919,
+        "wrong_agreed": 3
+      },
+      "multi": {
+        "absent_held": 0,
+        "both_exact": 2,
+        "false_absent": 12,
+        "present_correct": 2,
+        "wrong_agreed": 3
+      },
+      "single": {
+        "absent_held": 0,
+        "both_exact": 2,
+        "false_absent": 7,
+        "present_correct": 2,
+        "wrong_agreed": 0
+      }
+    },
+    "current": {
+      "lexical": {
+        "absent_held": 5,
+        "both_exact": 12,
+        "false_absent": 14,
+        "present_correct": 7,
+        "wrong_agreed": 12
+      },
+      "model": {
+        "absent_held": 0,
+        "both_exact": 3,
+        "cpu_s": 358.44017,
+        "false_absent": 19,
+        "present_correct": 3,
+        "tokens": 5004,
+        "wall_s": 61.274754,
+        "wrong_agreed": 3
+      },
+      "multi": {
+        "absent_held": 0,
+        "both_exact": 1,
+        "false_absent": 12,
+        "present_correct": 1,
+        "wrong_agreed": 3
+      },
+      "single": {
+        "absent_held": 0,
+        "both_exact": 2,
+        "false_absent": 7,
+        "present_correct": 2,
+        "wrong_agreed": 0
+      }
+    },
+    "full": {
+      "lexical": {
+        "absent_held": 0,
+        "both_exact": 8,
+        "false_absent": 24,
+        "present_correct": 8,
+        "wrong_agreed": 16
+      },
+      "model": {
+        "absent_held": 1,
+        "both_exact": 5,
+        "cpu_s": 634.32859,
+        "false_absent": 20,
+        "present_correct": 4,
+        "tokens": 9360,
+        "wall_s": 108.92367,
+        "wrong_agreed": 3
+      },
+      "multi": {
+        "absent_held": 0,
+        "both_exact": 2,
+        "false_absent": 12,
+        "present_correct": 2,
+        "wrong_agreed": 3
+      },
+      "single": {
+        "absent_held": 1,
+        "both_exact": 3,
+        "false_absent": 8,
+        "present_correct": 2,
+        "wrong_agreed": 0
+      }
+    }
+  }
+}
