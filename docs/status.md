@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X160](../runs/X160-heldout-001/README.md): 1024-token BPE, two identical train-only derivations; primary reserved768 passes subword transfer, −.03488 NLL vs shared; −.02030 vs separate, 50% less table, 10.6% fewer model+dictionary bytes, fit+prep +7.4%, unchanged RSS. All seeds improve, 14 audited receipts, 10 corruptions, exact repeat. Same corpus not independent corpus; next external text/code.
+
 - [X159](../runs/X159-heldout-001/README.md): fresh SGD 64 quads, 512 privileged typed field cases. Context span ranker only 4/384 valid exact vs lexical target 40, 18/128 wrong missing-K releases despite 312/384 candidate coverage. Gate fails; exact repeat, seven corruptions. Next semantic source adapters and typed value normalization on separate cohorts.
 
 - [X158](../runs/X158-heldout-001/README.md): trained frequent-pair reservation beats equal-capacity shared hash by .01996 nats all fresh seeds, separate by .01739; table −50%, model+dictionary −9.7% vs separate; heldout input collision occurrence 45.35%→3.56%, fit+prep +7.4% vs shared. RSS slightly higher; all gates pass, 14 receipts, 10 corruptions, exact repeat.

@@ -678,6 +678,45 @@ Scope: X159 same fresh 512 SGD field cases, 384 applicable; privileged tool and 
 | learn_target | [X159](../runs/) / RUN-X159-heldout-001 | 4 exact_grounded_applicable_count | 55782 spans | measured | no | FP-X159-candidates-lex_target |
 | learn_context | [X159](../runs/) / RUN-X159-heldout-001 | 4 exact_grounded_applicable_count | 355958 spans | measured | no | FP-X159-candidates-lex_target, FP-X159-candidates-lex_context, FP-X159-candidates-learn_target |
 
+## x160-bpe-fit
+
+![x160-bpe-fit frontier](frontier/x160-bpe-fit.svg)
+
+Scope: X160 same 8192 heldout BPE tokens and 3 new paired seeds, observed fit+dictionary construction, excludes mandatory shared tokenizer derivation and scoring.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X160](../runs/) / RUN-X160-heldout-001 | 4.793930754686396 heldout_next_bpe_token_nll | 4.988384357333416 seconds | measured | no | FP-X160-fit-reserved1152 |
+| shared_1536 | [X160](../runs/) / RUN-X160-heldout-001 | 4.808513365065058 heldout_next_bpe_token_nll | 4.886979831999876 seconds | measured | no | FP-X160-fit-reserved1152 |
+| reserved768 | [X160](../runs/) / RUN-X160-heldout-001 | 4.773631319403648 heldout_next_bpe_token_nll | 5.247412925331446 seconds | measured | no | FP-X160-fit-reserved1152 |
+| reserved1152 | [X160](../runs/) / RUN-X160-heldout-001 | 4.769566571339965 heldout_next_bpe_token_nll | 4.739142015667312 seconds | measured | yes | — |
+
+## x160-bpe-forward
+
+![x160-bpe-forward frontier](frontier/x160-bpe-forward.svg)
+
+Scope: X160 same 8192 heldout BPE tokens and 3 new paired seeds, 64 warm batch-one full-context forward calls per seed; not cached autoregressive serving.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X160](../runs/) / RUN-X160-heldout-001 | 4.793930754686396 heldout_next_bpe_token_nll | 0.0008076193335000426 seconds | measured | no | FP-X160-forward-reserved1152 |
+| shared_1536 | [X160](../runs/) / RUN-X160-heldout-001 | 4.808513365065058 heldout_next_bpe_token_nll | 0.0008454560005096331 seconds | measured | no | FP-X160-forward-separate, FP-X160-forward-reserved1152 |
+| reserved768 | [X160](../runs/) / RUN-X160-heldout-001 | 4.773631319403648 heldout_next_bpe_token_nll | 0.0008548168334527873 seconds | measured | no | FP-X160-forward-reserved1152 |
+| reserved1152 | [X160](../runs/) / RUN-X160-heldout-001 | 4.769566571339965 heldout_next_bpe_token_nll | 0.0007967505007400177 seconds | measured | yes | — |
+
+## x160-bpe-storage
+
+![x160-bpe-storage frontier](frontier/x160-bpe-storage.svg)
+
+Scope: X160 same 8192 heldout BPE tokens and 3 new paired seeds, actual model tensor+dictionary bytes only, not resident RAM.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X160](../runs/) / RUN-X160-heldout-001 | 4.793930754686396 heldout_next_bpe_token_nll | 871552 bytes | measured | no | FP-X160-storage-reserved768, FP-X160-storage-reserved1152 |
+| shared_1536 | [X160](../runs/) / RUN-X160-heldout-001 | 4.808513365065058 heldout_next_bpe_token_nll | 773248 bytes | measured | yes | — |
+| reserved768 | [X160](../runs/) / RUN-X160-heldout-001 | 4.773631319403648 heldout_next_bpe_token_nll | 779392 bytes | measured | yes | — |
+| reserved1152 | [X160](../runs/) / RUN-X160-heldout-001 | 4.769566571339965 heldout_next_bpe_token_nll | 782464 bytes | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)
