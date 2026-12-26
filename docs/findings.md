@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 93 |
 | `architectures` | 66 |
 | `relationships` | 57 |
-| `experiments` | 199 |
+| `experiments` | 200 |
 | `discoveries` | 27 |
 | `runs` | 193 |
-| `preregistrations` | 199 |
+| `preregistrations` | 200 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 199 (7 planned, 60 development completed, 39 held-out completed). Runs: 193 (189 completed, 4 aborted).
+Experiments: 200 (8 planned, 60 development completed, 39 held-out completed). Runs: 193 (189 completed, 4 aborted).
 
 ## Negative and cautionary results
 
@@ -259,3 +259,4 @@ A negative result is retained; it is not a missing experiment.
 | X197 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Same frozen model on empty premise and full title/abstract; all known cited pairs; lexical baseline from X196 | Local quantized NLI over scientific source evidence | 3/6 gates; known top3 189/339 vs empty 135, full 141; strict selective 21/34, positive coverage 10.05%; end-to-end gated 19/188. Not proof of fact verification. | not recorded | [run](../runs/X197-heldout-001/README.md) · [protocol](scientific-stance-quantized-protocol.md) |
 | X198 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X197 original lexical task-ID batch8; same model and exact input tokens; fresh matched replays | Length-aware scheduling for quantized semantic inference | Global 5/6 incl audit, transparency fails: 40.3% fewer padded tokens and 44.1/31.8% lower wall; 194 vs 189/339 top3; 202/1873 stance or gate changes. Window64 4/6, stance and transparency fail. | not recorded | [run](../runs/X198-heldout-001/README.md) · [protocol](quantized-length-batching-protocol.md) |
 | X199 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Fixed flat paragraph BM25, same serialized source units and byte budgets. | Hierarchical source paragraph retrieval under fixed bytes | 3/4 gates. Hard 619 vs flat 662/1228 complete at 4KB, -3.50pp; 44.81% fewer score evaluations and 12.04% fewer bytes. Heading descriptive 690; soft 689. | not recorded | [run](../runs/X199-heldout-001/README.md) · [protocol](paper-hierarchical-retrieval-protocol.md) |
+| X200 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X199 methods: heading-enriched paragraph BM25 on unseen QASPER dev | Tiny learned scientific evidence ranker on disjoint papers | planned | — | planned; no run |
