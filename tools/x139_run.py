@@ -72,7 +72,7 @@ def report(rows):
         order=sorted(test,key=lambda r:-r['decision'][k])
         m['fixed_coverage']={str(n):{'correct':sum(r['correct'] for r in order[:n]),'risk':1-sum(r['correct'] for r in order[:n])/n} for n in (32,64,128)}
         if k in ('map','mean'):
-            y=np.array([r['correct'] for r in test]);p=np.clip([r['decision'][k] for r in test],1e-12,1-1e-12)
+            y=np.array([r['correct'] for r in test],dtype=float);p=np.clip([r['decision'][k] for r in test],1e-12,1-1e-12)
             m['nll']=float(np.mean(-y*np.log(p)-(1-y)*np.log(1-p)));m['brier']=float(np.mean((y-p)**2))
         novel=[r for r in test if r['novel']]
         m['novel']=dict(n=len(novel),**stats(novel,k,t))
