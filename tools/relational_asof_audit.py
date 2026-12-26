@@ -24,7 +24,7 @@ def raw(root):
     drivers={x["driverId"]:x["dob"].date() if x["dob"] is not None else None for x in d}
     assert len(races)==len(r) and len(drivers)==len(d)
     for row in q:
-        assert row["qualifyId"]>0 and row["constructorId"] in constructors and row["constructorId"]>0 and row["position"]>0
+        assert row["qualifyId"]>=0 and row["constructorId"] in constructors and row["constructorId"]>=0 and row["position"]>0
         assert row["driverId"] in drivers and row["raceId"] in races
         assert row["date"].date()==races[row["raceId"]]
     return q,drivers

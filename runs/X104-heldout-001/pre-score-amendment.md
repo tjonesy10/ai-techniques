@@ -1,0 +1,3 @@
+# Pre-score source-admission amendment
+
+The first frozen candidate exited at SQLite ingestion (3.625s wall, peak 424,136 KiB) on `CHECK(id>0)` for races. It produced no row features, labels, predictions or scores. Structural inspection showed the pinned RelBench catalog reindexes keys starting at zero: qualifying 0–9814, races 0–1100, drivers 0–856, constructors 0–210, all primary keys nonnull. Treat keys as nonnegative integers, not positive integers. Positions remain strictly positive. Require uniqueness and foreign-key validity exactly as registered. No row exclusions, dates, labels, features, sampling, model, metric or gate changes. Original preregistration retained; this repair frozen before any scoring. The failed setup cost is disclosed separately.

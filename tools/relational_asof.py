@@ -40,11 +40,11 @@ def db(q,r,d,k):
     c=sqlite3.connect(":memory:")
     c.execute("PRAGMA foreign_keys=ON")
     c.executescript("""
-    CREATE TABLE races(id INTEGER PRIMARY KEY CHECK(id>0), day INTEGER NOT NULL);
-    CREATE TABLE drivers(id INTEGER PRIMARY KEY CHECK(id>0), dob INTEGER);
-    CREATE TABLE constructors(id INTEGER PRIMARY KEY CHECK(id>0));
-    CREATE TABLE q(id INTEGER PRIMARY KEY CHECK(id>0), race INTEGER NOT NULL REFERENCES races(id),
-      driver INTEGER NOT NULL REFERENCES drivers(id), ctor INTEGER NOT NULL REFERENCES constructors(id) CHECK(ctor>0),
+    CREATE TABLE races(id INTEGER PRIMARY KEY CHECK(id>=0), day INTEGER NOT NULL);
+    CREATE TABLE drivers(id INTEGER PRIMARY KEY CHECK(id>=0), dob INTEGER);
+    CREATE TABLE constructors(id INTEGER PRIMARY KEY CHECK(id>=0));
+    CREATE TABLE q(id INTEGER PRIMARY KEY CHECK(id>=0), race INTEGER NOT NULL REFERENCES races(id),
+      driver INTEGER NOT NULL REFERENCES drivers(id), ctor INTEGER NOT NULL REFERENCES constructors(id) CHECK(ctor>=0),
       pos INTEGER NOT NULL CHECK(pos>0), day INTEGER NOT NULL, UNIQUE(race,driver));
     CREATE INDEX by_driver_day ON q(driver,day);
     CREATE INDEX by_ctor_day ON q(ctor,day);
