@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Maintainer added Q15–Q17: [Bayesian deep learning and uncertainty, generative and energy-based modeling](probabilistic-generative-energy-models.md). Five proposed experiment families, text-first, including uncertainty-aware tool planning and probabilistic world-state revision.
+
 - Latest completed work: [X137](../runs/X137-heldout-001/README.md), held-out tool argument grounding even with gold tool and explicit slots: 13/96 full calls correct with DistilBERT, 7/96 literal; all improvement/coverage gates failed. Agreement only 3/96, none wrong complete. Next investigate purpose-trained compact generators and explicit clarification.
 
 - Latest completed work: [X136](../runs/X136-heldout-001/README.md) fresh BFCL user-contributed schema routing: 256 calibration/512 test, lexical 214/256 relevant top1, MiniLM 225, hybrid 230; all policies fail calibrated release (hold every request). 7,386 score positions checked and exact repeat. Next separate argument grounding on unseen cases.
