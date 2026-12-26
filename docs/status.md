@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X300 three-specialist composition](../runs/X300-heldout-001/README.md): 48/48 exact full traces; 42/144 injected faults hidden by final-only scoring, 0/144 accepted by stage checks. Exact pipeline ~196× faster; independent audit and byte-identical repeat. Next actual model text-to-typed routing or planning, not further exact neural implementations. No power.
+
 - [X299 actual graph specialist](../runs/X299-heldout-001/README.md): 80/80 nominal/extended exact, all 34 unreachable and 40 input order pairs correct; dense agreement exact. Ordinary BFS ~294× faster; 6,966 weights/642 nonzero. Independent replay and byte-identical repeat. X298 parity/chains 112/112, ~531× slower than exact code. Next typed routing/composition and actual backend experiments. No power.
 
 - [Dialogue confidence review](dst-confidence-review.md): 2024 source tuned Llama3-8B combined ECE .018 vs .164 raw softmax, AUC .725 vs .722; GPT4 verbal ~.54. Self-probing can degrade; no operational admission test. Proposed same-forward logits then separately calibrated selective evaluation.
