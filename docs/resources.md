@@ -82,3 +82,5 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 ### Matched clarification decisions
 
 - [MuddleBench, pinned revision](https://huggingface.co/datasets/McmanusChen/MuddleBench/tree/f53ba57da979804858da42e600c3788646dc4d06): surface ambiguity vs missing action-critical values, matched four-way requests. Main 1,929 quadruples, task-disjoint splits declared. Mixed upstream license; use only permissive subsets and do not publish raw examples. [Review and experiment proposal](clarification-completeness.md).
+
+- **WikiText-2 raw** ([pinned Salesforce/wikitext](https://huggingface.co/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3)): 6.4 MB train and small validation/test files, LFS hashes verified. Local text-only shared-vs-site-specific N-gram table training diagnostics; card license metadata/body disagree on CC BY-SA version, no text or trained weight redistribution.
