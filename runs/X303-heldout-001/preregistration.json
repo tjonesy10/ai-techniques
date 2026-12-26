@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X303",
+  "experiment_id": "X303",
+  "registered_at": "2026-12-26T21:09:50.126482+00:00",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Scoped current-only or adaptive context may improve correct API proposal and abstention quality at lower cost vs full context.",
+  "primary_metric": "Both-order exact, present/absent, false proposals, wrong agreement, single/multi-turn strata, model CPU/latency/tokens/RSS.",
+  "baseline": "Matched full-history Inkling and lexical cosine name/description rankings.",
+  "heldout_split": "12 distinct API-Bank L1 dialogues, 2 scopes x2 target availability x2 order",
+  "success_threshold": "+2/24 both-order, no more absent false, no loss present correct, beats lexical, nonincrease CPU/correct.",
+  "analysis_plan": "# X303: external API-Bank context and target-availability routing\n\nUse [previously prepared frozen external fixture](../benchmarks/api-bank-routing/README.md), no earlier model scoring. Run pinned Inkling2 Mini IQ1_S CPU, shared X271 harness, 96 actual forwards across 12 distinct level-1 dialogues, two contexts, target-present/absent catalogs and opposing choice orders. Require frozen manifest byte match. Candidate removal is a synthetic counterfactual of annotated API availability, not proof none of the other tools is semantically suitable. Neither route selection nor NONE authorizes real tool calls.\n\nCompare full history, last marked user line, and fixed adaptive scope (last user line only when one marked user turn, otherwise full); adaptive reuses measured forward results and is not third inference. Compare cosine lexical ranking over identical source names/descriptions and context; deterministic tie by name, zero overlap NONE. Both-order exact annotated tool (positive) and NONE (negative) consensus are primary; count false absent tool proposals, wrong agreement, single/multi-turn performance, total model CPU, wall, tokens and process RSS, lexical scoring CPU. Gate separately for current and adaptive vs full: +2 both-order correct of24, no additional absent false proposals, no reduction present correct, beat matching lexical, nonincreasing CPU per both-order correct (undefined if zero). Attribute gains to supplied boundary, not learned memory or generalized API execution. Audit independent source IDs/labels, choices, all raw restricted readouts, 72 policy-scope pairs; corrupt a copied receipt's expected label and confirm rejection. No power or paid compute; 900s backend limit, stop on missing prereqs, no tuning after inference.\n\nRun `python -m tools.x303_api_bank_probe --source /tmp/api-bank/level-1-api.json --workspace /path/to/models --output /tmp/x303`; audit `python -m tools.x303_api_bank_audit --source /tmp/api-bank/level-1-api.json --output /tmp/x303`.\n",
+  "protocol_path": "docs/api-bank-scope-protocol.md",
+  "frozen_hash": "70de8d7e687107f4af49da9483bad6f56849b9087c77f868fdb64e4aec0d70b4"
+}
