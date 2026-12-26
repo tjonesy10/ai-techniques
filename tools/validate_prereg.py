@@ -93,6 +93,88 @@ def verified_transition_freeze(root: Path, row: dict, runs: list[dict]) -> bool:
     )
 
 
+# Only these fields are allowed to change in the Glaive reference-only replay;
+# all prompt, generation, proposal, token and timing fields must remain identical.
+Glaive_REFERENCE_FIELDS = frozenset({
+    "reference_digest", "reference_kind", "model_tool", "model_exact",
+    "mixed_flags", "baseline_flags",
+})
+
+
+def validate_replay_corrections(root: Path, preregs: list[dict], runs: list[dict]) -> tuple[dict, list[str]]:
+    """Return effective preregistrations for verified append-only corrections.
+
+    The archived frozen payload binds its original hash. X332 separately compared
+    it to Git history. This offline check also binds both receipt files and
+    independently compares readouts; it never changes the source ledger.
+    """
+    path = root / "data" / "preregistration_corrections.jsonl"
+    pmap = {r["id"]: r for r in preregs}
+    rmap = {r["id"]: r for r in runs}
+    resolved, errors, seen = {}, [], set()
+    corrections = load_jsonl(path) if path.exists() else []
+    for c in corrections:
+        label = str(c.get("id", "<missing id>"))
+        try:
+            def check(value, message):
+                if not value:
+                    raise ValueError(message)
+            check(label not in seen, "duplicate correction id")
+            seen.add(label)
+            check(c["kind"] == "retrospective_reference_replay" and
+                  c["schema"] == "glaive-first-read-v1" and
+                  c["effective_registration_kind"] == "retrospective", "unsupported correction")
+            current = pmap[c["preregistration_id"]]
+            check(current["experiment_id"] == c["experiment_id"] and
+                  current["id"] not in resolved, "wrong or repeated preregistration")
+            present, replay = rmap[c["source_run_id"]], rmap[c["replay_run_id"]]
+            check(present["id"] != replay["id"] and
+                  replay["experiment_id"] == c["experiment_id"] and
+                  replay["preregistration_id"] == current["id"], "wrong run lineage")
+            check(replay["registered_protocol_commit"] == c["frozen_protocol_commit"], "wrong freeze commit")
+            def safe_file(rel):
+                candidate = Path(rel)
+                check(not candidate.is_absolute() and ".." not in candidate.parts, "unsafe relative path")
+                check((root / candidate).resolve().is_relative_to(root.resolve()), "path escapes archive")
+                return root / candidate
+            archived = json.loads(safe_file(c["frozen_payload_path"]).read_text())
+            check(archived["registration_kind"] == "retrospective" and
+                  current["registration_kind"] == "contemporaneous", "wrong classifications")
+            check(payload_hash(archived) == archived["frozen_hash"] == c["historical_hash"] and
+                  payload_hash(current) == current["frozen_hash"] == c["current_hash"], "payload hash mismatch")
+            fields = set(archived) | set(current)
+            check({k for k in fields if archived.get(k) != current.get(k)} ==
+                  {"registration_kind", "frozen_hash"}, "non-classification change")
+            check(parse_time(present["completed_at"]) <= parse_time(archived["registered_at"]) <=
+                  parse_time(replay["started_at"]) <= parse_time(replay["completed_at"]) <=
+                  parse_time(c["recorded_at"]), "invalid replay chronology")
+            def receipts(run, expected):
+                f = safe_file(run["report"]).parent / "rows.jsonl"
+                raw = f.read_bytes()
+                check(hashlib.sha256(raw).hexdigest() == expected == run["metrics"]["receipt_sha256"],
+                      "receipt hash mismatch")
+                rows = [json.loads(x) for x in raw.splitlines()]
+                by_uid = {v["uid"]: v for v in rows}
+                check(bool(rows) and len(rows) == len(by_uid), "missing or duplicate readouts")
+                return by_uid
+            left = receipts(present, c["source_receipt_sha256"])
+            right = receipts(replay, c["replay_receipt_sha256"])
+            check(left.keys() == right.keys(), "readout membership changed")
+            check(present["metrics"]["audit"]["verified_rows"] == len(left) ==
+                  replay["metrics"]["audit"]["unchanged_readouts"], "inconsistent readout count")
+            for uid, row in left.items():
+                check({k:v for k,v in row.items() if k not in Glaive_REFERENCE_FIELDS} ==
+                      {k:v for k,v in right[uid].items() if k not in Glaive_REFERENCE_FIELDS}, "generation readout changed")
+            resolved[current["id"]] = archived
+        except (KeyError, ValueError, TypeError, OSError) as exc:
+            errors.append(f"{label}: {exc}")
+    # The known historical discrepancy must not silently disappear if its
+    # append-only correction file is removed or truncated.
+    if "PRE-X313" in pmap and rmap.get("RUN-X313-retrospective-001") and "PRE-X313" not in resolved:
+        errors.append("PRE-X313: verified retrospective replay correction required")
+    return resolved, errors
+
+
 def validate(root: Path) -> list[str]:
     errors = []
     experiments = {row["id"]: row for row in load_jsonl(root / "data" / "experiments.jsonl")}
@@ -130,13 +212,18 @@ def validate(root: Path) -> list[str]:
         except ValueError:
             errors.append(f"{loc}: registered_at is not an ISO timestamp")
 
+    corrected, correction_errors = validate_replay_corrections(root, preregs, runs)
+    errors.extend(correction_errors)
+
     for experiment_id, experiment in experiments.items():
         number = experiment_number(experiment_id)
         prereg = by_experiment.get(experiment_id)
+        if prereg:
+            prereg = corrected.get(prereg["id"], prereg)
         if number is not None and number >= NEW_EXPERIMENT_MIN and experiment.get("status") != "planned":
             if prereg is None:
                 errors.append(f"{experiment_id}: completed experiment after X81 needs a preregistration")
-            elif prereg.get("registration_kind") != "contemporaneous" and not verified_transition_freeze(root, prereg, runs):
+            elif prereg.get("registration_kind") != "contemporaneous" and prereg["id"] not in corrected and not verified_transition_freeze(root, prereg, runs):
                 errors.append(f"{experiment_id}: new experiments need a contemporaneous preregistration")
         if experiment_id in {"X78", "X79"} and experiment.get("status") != "planned" and prereg is None:
             errors.append(f"{experiment_id}: efficiency experiment needs a preregistration")

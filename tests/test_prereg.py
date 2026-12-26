@@ -17,9 +17,58 @@ class PreregTests(unittest.TestCase):
         self.root = Path(self.tmp.name)
         shutil.copytree(ROOT / "data", self.root / "data")
         shutil.copytree(ROOT / "docs", self.root / "docs")
+        for rel in (
+            "runs/X312-heldout-001/rows.jsonl",
+            "runs/X313-retrospective-001/rows.jsonl",
+            "runs/X313-retrospective-001/preregistration-frozen.json",
+        ):
+            dest = self.root / rel
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(ROOT / rel, dest)
 
     def test_published_preregistrations_validate(self):
         self.assertEqual(validate(self.root), [])
+
+    def test_retroactive_correction_binds_classification_and_readouts(self):
+        from tools.validate_prereg import validate_replay_corrections
+        p = lambda f: [json.loads(x) for x in (self.root / "data" / f).read_text().splitlines()]
+        corrected, errors = validate_replay_corrections(self.root, p("preregistrations.jsonl"), p("runs.jsonl"))
+        self.assertEqual(errors, [])
+        self.assertEqual(corrected["PRE-X313"]["registration_kind"], "retrospective")
+        self.assertEqual(next(x for x in p("preregistrations.jsonl") if x["id"]=="PRE-X313")["registration_kind"], "contemporaneous")
+
+    def test_delete_correction_fails_closed(self):
+        (self.root / "data" / "preregistration_corrections.jsonl").unlink()
+        self.assertTrue(any("PRE-X313: verified retrospective" in e for e in validate(self.root)))
+
+    def test_correction_tamper_rejected(self):
+        path = self.root / "data" / "preregistration_corrections.jsonl"
+        orig=json.loads(path.read_text())
+        for field, val in (("historical_hash", "0"*64), ("current_hash", "0"*64),
+                           ("replay_receipt_sha256", "0"*64), ("source_receipt_sha256", "0"*64),
+                           ("frozen_protocol_commit", "0"*40), ("recorded_at", "2000-01-01T00:00:00Z"),
+                           ("source_run_id", orig["replay_run_id"]), ("schema", "arbitrary"),
+                           ("frozen_payload_path", "../untrusted.json"), ("effective_registration_kind", "contemporaneous")):
+            with self.subTest(field=field):
+                path.write_text(json.dumps({**orig,field:val})+"\n")
+                self.assertTrue(any("PRE-CORR-X313-001" in e for e in validate(self.root)))
+        path.write_text(json.dumps(orig)+"\n"+json.dumps(orig)+"\n")
+        self.assertTrue(any("duplicate correction id" in e for e in validate(self.root)))
+
+    def test_changed_generation_rejected_even_if_receipt_rehashed(self):
+        import hashlib
+        path=self.root/"runs/X313-retrospective-001/rows.jsonl"
+        rows=[json.loads(x) for x in path.read_text().splitlines()]
+        rows[0]["raw_sha256"]="0"*64
+        path.write_text("".join(json.dumps(x)+"\n" for x in rows))
+        digest=hashlib.sha256(path.read_bytes()).hexdigest()
+        cp=self.root/"data/preregistration_corrections.jsonl"
+        c=json.loads(cp.read_text()); c["replay_receipt_sha256"]=digest;cp.write_text(json.dumps(c)+"\n")
+        rp=self.root/"data/runs.jsonl"
+        rr=[json.loads(x) for x in rp.read_text().splitlines()]
+        next(r for r in rr if r["id"]==c["replay_run_id"])["metrics"]["receipt_sha256"]=digest
+        rp.write_text("".join(json.dumps(x)+"\n" for x in rr))
+        self.assertTrue(any("generation readout changed" in e for e in validate(self.root)))
 
     def test_hash_mismatch(self):
         path = self.root / "data" / "preregistrations.jsonl"
