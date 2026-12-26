@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 321 |
+| `experiments` | 322 |
 | `discoveries` | 34 |
 | `runs` | 315 |
-| `preregistrations` | 321 |
+| `preregistrations` | 322 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 321 (8 planned, 60 development completed, 47 held-out completed). Runs: 315 (306 completed, 9 aborted).
+Experiments: 322 (9 planned, 60 development completed, 47 held-out completed). Runs: 315 (306 completed, 9 aborted).
 
 ## Negative and cautionary results
 
@@ -381,3 +381,4 @@ A negative result is retained; it is not a missing experiment.
 | X319 | D | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Cold initial configuration and full reconstruction from oracle prefix for each later read. | Exact public BFCL mock filesystem world-state replay | completed | not recorded | [run](../runs/X319-dev-001/README.md) · [protocol](bfcl-filesystem-world-model-protocol.md) |
 | X320 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Identical prior user requests and current task, without state projection. | Actual small-model read-tool proposals conditioned on verified preceding mock state | planned | — | planned; no run |
 | X321 | C | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Blind reapplication of identical mock action after committed state; compare output and state separately. | Durable transactional world-state receipts on public BFCL mock trajectories | completed | not recorded | [run](../runs/X321-dev-001/README.md) · [protocol](bfcl-durable-world-replay-protocol.md) |
+| X322 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Generic lexical overlap ranker over identical bounded source-only candidate pool. | Source-only structured read-tool candidates on disjoint public dialogues | planned | — | planned; no run |

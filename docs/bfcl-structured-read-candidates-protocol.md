@@ -1,0 +1,14 @@
+# X322: Cheap source-only candidate generation and cue ranking
+
+Separate generating a tool candidate, selecting it, and proving it can actually satisfy the task. X319 established exact state and X320 tests actual Dory proposals. Here build a small deterministic proposal layer using read-only catalog, current user request, earlier user requests and the projected current mock directory file names. No model calls, external tools, fine-tuning, or real filesystem effects. The aim is to cheaply ground candidate values before a later learned ranker or verifier; candidates are not authorized actions.
+
+Use pinned X319 BFCL public source and verified oracle prefixes. Exclude all 12 selected X320 dialogue IDs entirely. All remaining 18 distinct dialogues with a supported later turn containing one read call, one user message per preceding/current turn: one case per dialogue selected by fixed hash of id/turn; fixed ordering of all 18. Source structural eligibility and oracle prior state known, no gold next call or output used in generation/ranking. Only eight development prompt texts from X320 were inspected without gold labels; synthetic count-words example passed; held-out source pool size checked before registration, not ranked or scored.
+
+Enumerate fixed finite candidate actions from catalog, exact literal filenames in current request/history, known immediate directory files, quoted/unquoted pattern tokens and mentioned line counts. No assumed pattern if none extracted. At most eight candidate filenames, four patterns, three paths and four line counts. Defaults explicit. Two rankings of same source-only pool: generic lexical overlap of request with tool+argument values and a hand-authored semantic cue table with explicit current-name, state-presence, prior-name, unit, count and optional flag scores. Stable ties use deterministic enumeration order. No benchmark-derived labels in the rule table. Count whole-pool exact gold action coverage plus top1/4/8 per ranking. Gates: >=12/18 pool coverage, cue top4 >=10/18, gain >=3 over lexical top4, no top1 regression. All four required. No candidate execution; evaluate exact normalized reference call, not an official BFCL score or permission. Record proposal+ranking CPU only (not complete workflow), number of candidates, and hashed receipts. Audit recomputes pinned cases and candidate sets, checks independently using hashed candidate membership and copied altered flag rejection.
+
+```sh
+python -m tools.x322_bfcl_read_candidates --source /tmp/bfcl-multi --output /tmp/x322
+python -m tools.x322_bfcl_read_candidates --source /tmp/bfcl-multi --output /tmp/x322 --audit
+```
+
+If coverage is limited, identify missing slots/operation families without changing this frozen outcome. A later model ranker must use fixed candidates; compare exact results, abstention and full CPU per correct outcome against the cheap ranker.
