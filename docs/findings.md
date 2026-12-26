@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 69 |
 | `architectures` | 65 |
 | `relationships` | 32 |
-| `experiments` | 109 |
+| `experiments` | 110 |
 | `discoveries` | 24 |
 | `runs` | 103 |
-| `preregistrations` | 109 |
+| `preregistrations` | 110 |
 | `replications` | 5 |
 | `frontier_points` | 153 |
 
-Experiments: 109 (7 planned, 60 development completed, 37 held-out completed). Runs: 103 (102 completed, 1 aborted).
+Experiments: 110 (8 planned, 60 development completed, 37 held-out completed). Runs: 103 (102 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -169,3 +169,4 @@ A negative result is retained; it is not a missing experiment.
 | X107 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Greedy checked/unverified, sample majority, uniform checked, exact scan first and ambiguity proof, equal allocated draws. | Budget-matched compact test-time search with independent verifier | Primary fails: model checked8 22 correct/10 wrong vs greedy 8/8, uniform 20/17; exact scan 107/21; proof 92/0, 36 abstain. Adaptive 852 draws vs fixed1024 (-16.8%, gate20% fails), matched random 21/9. Exact proof prefer… | Model setup+pool 50.837s, exact-safe 0.034416s; full candidate 56.022s shell peak 1207220 KiB; independent audit 0.228s internal (signature setup excluded), 8-task repeat 3.030s;… | [run](../runs/X107-dev-001/README.md) · [protocol](tiny-verified-search-experiment.md) |
 | X108 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Frozen student and teacher, direct gold, direct on student prefixes, teacher gold prefix, teacher on-policy prefix. | Small policy on-policy corrective distillation and stop behavior | Gate failed: teacher-on 0/72 vs teacher-off 0 and direct-on 2; stop 0/72. Teacher baseline 0/72 and stop 0/72; strict composition weak. Require teacher competence gate. | Full candidate 464.753s internal, 469.410s shell peak 2596620 KiB; 240 teacher contexts per soft arm; audit 0.101s; no watts or USD. | [run](../runs/X108-dev-001/README.md) · [protocol](tiny-token-distillation-experiment.md) |
 | X109 | B | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Dense activations, PCA64, random projection64, frozen TopK, L1/top16, char TF-IDF; same support. | Sparse probes on real compact language-model activations under induced rare intents | Gate fails: TopK macro F1 .1045 vs dense .1504 and char .8437 despite EV .99874; rare recall .375 vs char .75. | All extraction 18.295s plus setup .694s, SAE fit 1.976s, entire candidate 28.473s shell; char probe fit .0565s at 136 labels; peak 1214724 KiB; power unmeasured. | [run](../runs/X109-heldout-001/README.md) · [protocol](text-activation-sparse-probe-experiment.md) |
+| X110 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Character TF-IDF, SmolLM2 layer8/15/final raw/centered/standardized, MiniLM, ModernBERT full768/prefix256/prefix128. | Few-label rare intent classification with dedicated encoders and activation normalization | planned | — | planned; no run |
