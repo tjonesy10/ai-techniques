@@ -1,0 +1,136 @@
+{
+  "corpora": {
+    "wiki": {
+      "means": {
+        "dense": {
+          "test_nll": 5.268507711589336,
+          "fit_s": 4.401073265000377,
+          "table_state_bytes": 4456456.0,
+          "whole_optimizer_bytes": 5806548.0,
+          "peak_rss_kib": 357014.0,
+          "mean_coalesced_or_dense_grad_bytes": 4194304.0
+        },
+        "geom": {
+          "test_nll": 5.2685076259076595,
+          "fit_s": 4.4404795419995935,
+          "table_state_bytes": 2621448.0,
+          "whole_optimizer_bytes": 3971540.0,
+          "peak_rss_kib": 346818.0,
+          "mean_coalesced_or_dense_grad_bytes": 34099.875
+        },
+        "block": {
+          "test_nll": 5.2685076259076595,
+          "fit_s": 4.485759794999467,
+          "table_state_bytes": 1847304.0,
+          "whole_optimizer_bytes": 3197396.0,
+          "peak_rss_kib": 345706.0,
+          "mean_coalesced_or_dense_grad_bytes": 34099.875
+        }
+      },
+      "paired": [
+        {
+          "seed": 331,
+          "nll_delta": -8.195638656616211e-08,
+          "geometric_delta": -8.195638656616211e-08,
+          "state_ratio": 0.4227951538172934,
+          "whole_ratio": 0.5570021982079542,
+          "fit_ratio": 0.9722683816213958,
+          "geom_state_ratio": 0.5882360332964132,
+          "geom_fit_ratio": 0.9847408490815266,
+          "active_rows": 21537,
+          "block_growth_calls": 22,
+          "block_growth_copy_bytes": 16922232,
+          "nll_pass": true,
+          "state_pass": true
+        },
+        {
+          "seed": 337,
+          "nll_delta": -8.940696716308594e-08,
+          "geometric_delta": -8.940696716308594e-08,
+          "state_ratio": 0.4062510658693814,
+          "whole_ratio": 0.5443048089846153,
+          "fit_ratio": 1.0713062670753886,
+          "geom_state_ratio": 0.5882360332964132,
+          "geom_fit_ratio": 1.035790477518294,
+          "active_rows": 21401,
+          "block_growth_calls": 21,
+          "block_growth_copy_bytes": 15350328,
+          "nll_pass": true,
+          "state_pass": true
+        }
+      ],
+      "fit_pass": true,
+      "gate_pass": true,
+      "exact_repeats": 3,
+      "corruptions_rejected": 6
+    },
+    "shakespeare": {
+      "means": {
+        "dense": {
+          "test_nll": 4.661129434494862,
+          "fit_s": 4.754604883501088,
+          "table_state_bytes": 4456456.0,
+          "whole_optimizer_bytes": 5806548.0,
+          "peak_rss_kib": 345686.0,
+          "mean_coalesced_or_dense_grad_bytes": 4194304.0
+        },
+        "geom": {
+          "test_nll": 4.661129273914739,
+          "fit_s": 4.085396586997376,
+          "table_state_bytes": 2621448.0,
+          "whole_optimizer_bytes": 3971540.0,
+          "peak_rss_kib": 335224.0,
+          "mean_coalesced_or_dense_grad_bytes": 32477.625
+        },
+        "block": {
+          "test_nll": 4.661129273914739,
+          "fit_s": 4.387818134999179,
+          "table_state_bytes": 1662984.0,
+          "whole_optimizer_bytes": 3013076.0,
+          "peak_rss_kib": 336658.0,
+          "mean_coalesced_or_dense_grad_bytes": 32477.625
+        }
+      },
+      "paired": [
+        {
+          "seed": 331,
+          "nll_delta": -2.4516049279554863e-07,
+          "geometric_delta": -2.4516049279554863e-07,
+          "state_ratio": 0.37316288997355745,
+          "whole_ratio": 0.5189100305379375,
+          "fit_ratio": 0.9923201916062053,
+          "geom_state_ratio": 0.5882360332964132,
+          "geom_fit_ratio": 0.805395367713095,
+          "active_rows": 19170,
+          "block_growth_calls": 19,
+          "block_growth_copy_bytes": 12510864,
+          "nll_pass": true,
+          "state_pass": true
+        },
+        {
+          "seed": 337,
+          "nll_delta": -7.599975226924016e-08,
+          "geometric_delta": -7.599975226924016e-08,
+          "state_ratio": 0.37316288997355745,
+          "whole_ratio": 0.5189100305379375,
+          "fit_ratio": 0.8610526312257964,
+          "geom_state_ratio": 0.5882360332964132,
+          "geom_fit_ratio": 0.9071669995563783,
+          "active_rows": 19220,
+          "block_growth_calls": 19,
+          "block_growth_copy_bytes": 12515904,
+          "nll_pass": true,
+          "state_pass": true
+        }
+      ],
+      "fit_pass": true,
+      "gate_pass": true,
+      "exact_repeats": 3,
+      "corruptions_rejected": 6
+    }
+  },
+  "fits": 18,
+  "training_predictions": 2359296,
+  "corruptions_rejected": 12,
+  "gate_pass": true
+}

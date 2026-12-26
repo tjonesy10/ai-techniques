@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X182: Matched larger neural memory table with bounded sparse optimizer allocation</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X182: Matched larger neural memory table with bounded sparse optimizer allocation</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade D — D single development run or weak verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Finer-grained allocation under genuinely sparse access reduces allocated table state while retaining text prediction loss and fit efficiency.</p>
+<p><strong>Baseline.</strong> Dense rowwise AdamW and geometric lazy state</p>
+<p><strong>Acceptance.</strong> Block &lt;=dense+.02 NLL, &lt;=.75x table state and lower whole state each pair, mean fit &lt;=1.25x per corpus; exact repeats and audit</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q01: Can a useful continuously available system approach 20 W average wall power without outsourcing its work?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li><li>Q20: Which native low-bit, hybrid recurrent-attention, recurrent-depth, conditional/offloaded and mutable-memory architectures maximize verified useful text capability at measured complete inference RAM budgets?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X182-heldout-001</code></p><p>All registered gates pass for block allocation at matched 65,536 rows, no general model claim</p><p class='muted'>Report: runs/X182-heldout-001/README.md</p><p class='muted'>Protocol: docs/sparse-neural-table-allocation-protocol.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

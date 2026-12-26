@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X183: Actual concurrent direct-read consumer waits for per-layer lookup placement</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X183: Actual concurrent direct-read consumer waits for per-layer lookup placement</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade D — D single development run or weak verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Deadline-aware prefetch and cache partition reduce observed dependency wait under shared virtual block I/O, at matched storage layout and cache capacity.</p>
+<p><strong>Baseline.</strong> Global LRU shuffled issue and EDF global control</p>
+<p><strong>Acceptance.</strong> Separate batch6 partition vs shuffled: median wait reduction &gt;=15%, p90 wall &lt;=1.05x, read bytes &lt;=1.10x in both repeats; audit exact</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li><li>Q20: Which native low-bit, hybrid recurrent-attention, recurrent-depth, conditional/offloaded and mutable-memory architectures maximize verified useful text capability at measured complete inference RAM budgets?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X183-dev-001</code></p><p>Both registered separate batch6 gates pass vs shuffled; EDF alone nearly matches and packed layout beats both separate EDF arms.</p><p class='muted'>Report: runs/X183-dev-001/README.md</p><p class='muted'>Protocol: docs/concurrent-deadline-placement-protocol.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

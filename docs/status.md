@@ -8,6 +8,10 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X183](../runs/X183-dev-001/README.md): live concurrent virtual-block I/O + CPU work, partition EDF vs shuffled separate batch6 reduces observed median wait 61.9/69.2%, p90 step 14.3/8.0%, +1.24% reads, both registered gates pass. Global EDF nearly matches; packed shuffled beats both and reads ~65% less. 3,456 receipts, 39,044 reads, exact semantic repeat, six corruptions. Actual proxy consumer, not GPU latency or model quality.
+
+- [X182](../runs/X182-heldout-001/README.md): actual matched 65,536-row neural table training, four quality/state and two corpus time gates pass. Block saves 57.7–62.7% table state, 44.3–48.1% whole optimizer, only ~3% RSS; NLL difference <2.5e-7; WikiText fit +1.9%, Shakespeare −7.7%, geometric faster than block on Shakespeare. 18 fits, 12 corruptions, six exact repeats. WikiText fresh, Shakespeare reused census. Conditional on sparse access, not Ember or energy proof.
+
 - [X181](../runs/X181-heldout-001/README.md): aborted two-corpus experiment; Shakespeare fourth disjoint test window impossible (only five left). Nine WikiText fits retain NLL, sparse gradients 1.63% dense, but lazy table state +11.8%, whole optimizer +7.3%, mean fit slower. Both state gates fail; capacity rounds to all rows. Six corruptions, three exact repeats, partial independent audit. Next preflight, larger matched table and bounded growth.
 
 - [X180](../runs/X180-dev-001/README.md): exact lazy rowwise AdamW synthetic sparse access, 16/16 mathematical+payload/time gates, max error 1.44e-15, 45.1–82.4% less state payload and 42.9–87.2% less measured active time incl final flush. Approx Python state <= dense only 8/16; naive skip changes weights .118–.147. 48 runs, 73,728 scalar replays, six corruptions, exact repeat. Next actual tiny neural model and compact state.
