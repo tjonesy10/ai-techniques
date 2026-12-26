@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X299",
+  "experiment_id": "X299",
+  "registered_at": "2026-12-26T20:01:23.214207+00:00",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Released graph checkpoint solves fresh directed graphs, maintains correctness across recurrence horizons and input order, and agrees with dense reconstruction.",
+  "primary_metric": "Exact graph distance including unreachable, order robustness, dense agreement, logit delta, CPU/wall/RSS and weights.",
+  "baseline": "Ordinary adjacency-list BFS; independent Bellman-Ford and dense tensor reconstruction.",
+  "heldout_split": "80 fresh seeded graph inputs, 40 distinct graph conditions x two orderings.",
+  "success_threshold": "80/80 nominal and R/2R/4R, dense agreement, 40/40 order agreement, five invalid controls and independent repeat/audit.",
+  "analysis_plan": "# X299: released LoopedWSP directed-graph specialist\n\nFreeze before inference. Pin the same MIT author runner and graph JSON/NPZ from faa5fa4f7fc5c0d82a7a47895ad7521d9cbc40dd, reviewed in X298. 80 prospective cases: five sizes (4, 8, 16, 24, 32 nodes), two seeds, four graph families (directed line, disconnected components, reverse cycle, seeded random edges), two input orderings of each graph. Random IDs in 0..63; source and target distinct. Each node provided exactly once; edges unique and no self loops. No official samples or tuning. Nominal R equals token count. Evaluate R, 2R, 4R, and independent dense nominal forward. Baseline adjacency-list BFS; independent Bellman-Ford audit checks every exact outcome. Count unreachable separately, order robustness and dense argmax agreement; record maximum logit divergence without a numeric tolerance criterion. Expected distance 64 for unreachable. Gate: all 80 correct at all recurrence horizons, all dense argmax agree, independently replayed labels and aggregate, identical repeat row bytes, and five invalid input controls rejected by explicit contract checker (not model). Report wall/CPU/RSS, packed weights, true nonzero count, and summed variant scoring time. No power/training or paid compute. 5 minute/run cap; preserve failures and do not tune R.\n\nRun `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m tools.x299_wsp_graph --source /tmp/looped-wsp-review --output /tmp/x299`, audit `python -m tools.x299_wsp_graph_audit --output /tmp/x299`.\n",
+  "protocol_path": "docs/looped-wsp-graph-protocol.md",
+  "frozen_hash": "2c82de90c151a3f611c9e4495fa20f47e97f3f1c9d26f9391abe3ee79729d878"
+}
