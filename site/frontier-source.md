@@ -925,6 +925,84 @@ Scope: same 1147 test questions; scoring only; excludes fit/load; incorrect acce
 | rich | [X169](../runs/) / RUN-X169-heldout-001 | 549 correct_accepted_operator_sequences | 0.13351642199995695 seconds | measured | yes | — |
 | word | [X169](../runs/) / RUN-X169-heldout-001 | 493 correct_accepted_operator_sequences | 0.02447224199931952 seconds | measured | yes | — |
 
+## x171-shakespeare-fit
+
+![x171-shakespeare-fit frontier](frontier/x171-shakespeare-fit.svg)
+
+Scope: X171 shakespeare, same disjoint heldout blocks, paired seeds 193/197/199; optimizer tensor bytes not RSS or checkpoint; fit+dictionary excludes scoring and loading; shared CPU variability.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| adamw | [X171](../runs/) / RUN-X171-heldout-001 | 4.330839230989416 heldout_next_subword_nll | 5.905596957999175 seconds | measured | no | FP-X171-shakespeare-fit-row_adamw |
+| row_adamw | [X171](../runs/) / RUN-X171-heldout-001 | 4.328462726126115 heldout_next_subword_nll | 5.399797706333629 seconds | measured | yes | — |
+| adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.352740018938978 heldout_next_subword_nll | 5.287918200666657 seconds | measured | yes | — |
+| row_adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.3537331850578385 heldout_next_subword_nll | 5.428851166335031 seconds | measured | no | FP-X171-shakespeare-fit-row_adamw, FP-X171-shakespeare-fit-adagrad |
+
+## x171-shakespeare-table-state
+
+![x171-shakespeare-table-state frontier](frontier/x171-shakespeare-table-state.svg)
+
+Scope: X171 shakespeare, same disjoint heldout blocks, paired seeds 193/197/199; optimizer tensor bytes not RSS or checkpoint; fit+dictionary excludes scoring and loading; shared CPU variability.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| adamw | [X171](../runs/) / RUN-X171-heldout-001 | 4.330839230989416 heldout_next_subword_nll | 196608 bytes | measured | no | FP-X171-shakespeare-table-state-row_adamw |
+| row_adamw | [X171](../runs/) / RUN-X171-heldout-001 | 4.328462726126115 heldout_next_subword_nll | 104448 bytes | measured | yes | — |
+| adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.352740018938978 heldout_next_subword_nll | 98304 bytes | measured | yes | — |
+| row_adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.3537331850578385 heldout_next_subword_nll | 6144 bytes | measured | yes | — |
+
+## x171-shakespeare-whole-state
+
+![x171-shakespeare-whole-state frontier](frontier/x171-shakespeare-whole-state.svg)
+
+Scope: X171 shakespeare, same disjoint heldout blocks, paired seeds 193/197/199; optimizer tensor bytes not RSS or checkpoint; fit+dictionary excludes scoring and loading; shared CPU variability.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| adamw | [X171](../runs/) / RUN-X171-heldout-001 | 4.330839230989416 heldout_next_subword_nll | 1546700 bytes | measured | no | FP-X171-shakespeare-whole-state-row_adamw |
+| row_adamw | [X171](../runs/) / RUN-X171-heldout-001 | 4.328462726126115 heldout_next_subword_nll | 1454540 bytes | measured | yes | — |
+| adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.352740018938978 heldout_next_subword_nll | 1448396 bytes | measured | yes | — |
+| row_adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.3537331850578385 heldout_next_subword_nll | 1356236 bytes | measured | yes | — |
+
+## x171-wiki-fit
+
+![x171-wiki-fit frontier](frontier/x171-wiki-fit.svg)
+
+Scope: X171 wiki, same disjoint heldout blocks, paired seeds 193/197/199; optimizer tensor bytes not RSS or checkpoint; fit+dictionary excludes scoring and loading; shared CPU variability.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| adamw | [X171](../runs/) / RUN-X171-heldout-001 | 4.797995235770941 heldout_next_subword_nll | 5.338797834997725 seconds | measured | yes | — |
+| row_adamw | [X171](../runs/) / RUN-X171-heldout-001 | 4.793770505736272 heldout_next_subword_nll | 5.923692746332866 seconds | measured | yes | — |
+| adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.863508633027474 heldout_next_subword_nll | 5.4610357950017105 seconds | measured | no | FP-X171-wiki-fit-adamw, FP-X171-wiki-fit-row_adagrad |
+| row_adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.859311528503895 heldout_next_subword_nll | 5.313279737667472 seconds | measured | yes | — |
+
+## x171-wiki-table-state
+
+![x171-wiki-table-state frontier](frontier/x171-wiki-table-state.svg)
+
+Scope: X171 wiki, same disjoint heldout blocks, paired seeds 193/197/199; optimizer tensor bytes not RSS or checkpoint; fit+dictionary excludes scoring and loading; shared CPU variability.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| adamw | [X171](../runs/) / RUN-X171-heldout-001 | 4.797995235770941 heldout_next_subword_nll | 196608 bytes | measured | no | FP-X171-wiki-table-state-row_adamw |
+| row_adamw | [X171](../runs/) / RUN-X171-heldout-001 | 4.793770505736272 heldout_next_subword_nll | 104448 bytes | measured | yes | — |
+| adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.863508633027474 heldout_next_subword_nll | 98304 bytes | measured | no | FP-X171-wiki-table-state-row_adagrad |
+| row_adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.859311528503895 heldout_next_subword_nll | 6144 bytes | measured | yes | — |
+
+## x171-wiki-whole-state
+
+![x171-wiki-whole-state frontier](frontier/x171-wiki-whole-state.svg)
+
+Scope: X171 wiki, same disjoint heldout blocks, paired seeds 193/197/199; optimizer tensor bytes not RSS or checkpoint; fit+dictionary excludes scoring and loading; shared CPU variability.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| adamw | [X171](../runs/) / RUN-X171-heldout-001 | 4.797995235770941 heldout_next_subword_nll | 1546700 bytes | measured | no | FP-X171-wiki-whole-state-row_adamw |
+| row_adamw | [X171](../runs/) / RUN-X171-heldout-001 | 4.793770505736272 heldout_next_subword_nll | 1454540 bytes | measured | yes | — |
+| adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.863508633027474 heldout_next_subword_nll | 1448396 bytes | measured | no | FP-X171-wiki-whole-state-row_adagrad |
+| row_adagrad | [X171](../runs/) / RUN-X171-heldout-001 | 4.859311528503895 heldout_next_subword_nll | 1356236 bytes | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

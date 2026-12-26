@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X171](../runs/X171-heldout-001/README.md): rowwise table AdamW second moment passes both reused corpora on fresh disjoint windows and seeds; mean NLL −.00422/−.00238, table optimizer tensor bytes −46.875%, whole optimizer −5.96%; all six within .02 margin, five improve. Adagrad worse at fixed LR, RSS unchanged, repeat timing unstable. 28 fits, 16 corruptions, four exact repeats. Not Ember or whole-system energy evidence.
+
 - [X170](../runs/X170-heldout-001/README.md): independent FinQA privileged gold-program membership/arithmetical audit retains 1061/1084 references, rejects all 1084 wrong claims and 1080 fabricated absent operands; accepts 1057/1076 incorrect-reference in-source operand mutations. Structural gate passes, semantic grounding fails. 4,324 candidate classes, four policies, exact repeat and six corruptions. Next typed argument binding by row/column, entity, date and role.
 
 - [X169](../runs/X169-heldout-001/README.md): independent expert-authored FinQA questions; compact word model 493/539 exact accepted (91.47%), 54.35% supported coverage, 89.58% OTHER rejection narrowly fails 90% gate. Rich 549/602, 88.02% OTHER rejection, ~5x scoring time. Top-3 supported 90.58/92.98%; 8,120 checked policy receipts, 8,281 parser parity checks, six corruptions and exact repeat. Proposals only; next binding and evidence verification.

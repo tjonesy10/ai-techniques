@@ -1,0 +1,85 @@
+{
+  "corpus": "wiki",
+  "arms": {
+    "adamw": {
+      "test_nll": 4.797995235770941,
+      "validation_nll": 4.759061519056559,
+      "seed_nll": {
+        "193": 4.790482023730874,
+        "197": 4.806729082018137,
+        "199": 4.796774601563811
+      },
+      "fit_s": 5.277192232665887,
+      "dictionary_s": 0.06160560233183787,
+      "peak_rss_kib": 335360,
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 9216,
+      "table_optimizer_bytes": 196608,
+      "optimizer_bytes": 1546700
+    },
+    "row_adamw": {
+      "test_nll": 4.793770505736272,
+      "validation_nll": 4.754762792338927,
+      "seed_nll": {
+        "193": 4.785809211432934,
+        "197": 4.803194809705019,
+        "199": 4.792307496070862
+      },
+      "fit_s": 5.870680948666025,
+      "dictionary_s": 0.05301179766684072,
+      "peak_rss_kib": 335336,
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 9216,
+      "table_optimizer_bytes": 104448,
+      "optimizer_bytes": 1454540
+    },
+    "adagrad": {
+      "test_nll": 4.863508633027474,
+      "validation_nll": 4.835510042806466,
+      "seed_nll": {
+        "193": 4.853850286453962,
+        "197": 4.876491855829954,
+        "199": 4.860183756798506
+      },
+      "fit_s": 5.407932920334133,
+      "dictionary_s": 0.05310287466757776,
+      "peak_rss_kib": 335460,
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 9216,
+      "table_optimizer_bytes": 98304,
+      "optimizer_bytes": 1448396
+    },
+    "row_adagrad": {
+      "test_nll": 4.859311528503895,
+      "validation_nll": 4.8312231712043285,
+      "seed_nll": {
+        "193": 4.850411780178547,
+        "197": 4.871797498315573,
+        "199": 4.855725307017565
+      },
+      "fit_s": 5.255447074666638,
+      "dictionary_s": 0.05783266300083293,
+      "peak_rss_kib": 334954.6666666667,
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 9216,
+      "table_optimizer_bytes": 6144,
+      "optimizer_bytes": 1356236
+    }
+  },
+  "paired_row_adamw_vs_adamw": [
+    -0.004672812297940254,
+    -0.003534272313117981,
+    -0.004467105492949486
+  ],
+  "gates": {
+    "mean_quality": true,
+    "seed_quality": true,
+    "table_bytes": true,
+    "whole_bytes": true,
+    "time": true,
+    "repeat": true
+  },
+  "passed": true,
+  "receipts_checked": 14,
+  "corruptions_rejected": 8
+}

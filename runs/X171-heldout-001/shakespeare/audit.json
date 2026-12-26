@@ -1,0 +1,85 @@
+{
+  "corpus": "shakespeare",
+  "arms": {
+    "adamw": {
+      "test_nll": 4.330839230989416,
+      "validation_nll": 4.327418897300959,
+      "seed_nll": {
+        "193": 4.373717131093144,
+        "197": 4.296710945665836,
+        "199": 4.322089616209269
+      },
+      "fit_s": 5.882073348332294,
+      "dictionary_s": 0.023523609666881384,
+      "peak_rss_kib": 326705.3333333333,
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 9216,
+      "table_optimizer_bytes": 196608,
+      "optimizer_bytes": 1546700
+    },
+    "row_adamw": {
+      "test_nll": 4.328462726126115,
+      "validation_nll": 4.325027335435152,
+      "seed_nll": {
+        "193": 4.367067286744714,
+        "197": 4.300583591684699,
+        "199": 4.317737299948931
+      },
+      "fit_s": 5.376530812999893,
+      "dictionary_s": 0.023266893333736032,
+      "peak_rss_kib": 327118.6666666667,
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 9216,
+      "table_optimizer_bytes": 104448,
+      "optimizer_bytes": 1454540
+    },
+    "adagrad": {
+      "test_nll": 4.352740018938978,
+      "validation_nll": 4.379137471318245,
+      "seed_nll": {
+        "193": 4.389739006757736,
+        "197": 4.3418282978236675,
+        "199": 4.326652752235532
+      },
+      "fit_s": 5.2631640623330895,
+      "dictionary_s": 0.024754138333567727,
+      "peak_rss_kib": 326716,
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 9216,
+      "table_optimizer_bytes": 98304,
+      "optimizer_bytes": 1448396
+    },
+    "row_adagrad": {
+      "test_nll": 4.3537331850578385,
+      "validation_nll": 4.375060302515824,
+      "seed_nll": {
+        "193": 4.390732055529952,
+        "197": 4.337468350306153,
+        "199": 4.332999149337411
+      },
+      "fit_s": 5.405332168001526,
+      "dictionary_s": 0.0235189983335052,
+      "peak_rss_kib": 325764,
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 9216,
+      "table_optimizer_bytes": 6144,
+      "optimizer_bytes": 1356236
+    }
+  },
+  "paired_row_adamw_vs_adamw": [
+    -0.0066498443484306335,
+    0.0038726460188627243,
+    -0.00435231626033783
+  ],
+  "gates": {
+    "mean_quality": true,
+    "seed_quality": true,
+    "table_bytes": true,
+    "whole_bytes": true,
+    "time": true,
+    "repeat": true
+  },
+  "passed": true,
+  "receipts_checked": 14,
+  "corruptions_rejected": 8
+}

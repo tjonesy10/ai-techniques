@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 163 |
-| `techniques` | 162 |
-| `results` | 129 |
-| `limitations` | 114 |
+| `papers` | 166 |
+| `techniques` | 165 |
+| `results` | 132 |
+| `limitations` | 117 |
 | `artifacts` | 85 |
 | `architectures` | 66 |
-| `relationships` | 43 |
-| `experiments` | 170 |
+| `relationships` | 46 |
+| `experiments` | 172 |
 | `discoveries` | 26 |
-| `runs` | 164 |
-| `preregistrations` | 170 |
+| `runs` | 165 |
+| `preregistrations` | 172 |
 | `replications` | 5 |
-| `frontier_points` | 353 |
+| `frontier_points` | 377 |
 
-Experiments: 170 (7 planned, 60 development completed, 39 held-out completed). Runs: 164 (161 completed, 3 aborted).
+Experiments: 172 (8 planned, 60 development completed, 39 held-out completed). Runs: 165 (162 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -230,3 +230,5 @@ A negative result is retained; it is not a missing experiment.
 | X168 | D | — | Q04 Critical thinking; Q05 Creativity; Q08 World models; Q09 Initiative and coo… | Serial one-proposer/one-reviewer groups with identical task and failure schedule | Concurrent proposer and reviewer groups for durable verified research tasks | completed | not recorded | [run](../runs/X168-dev-001/README.md) · [protocol](concurrent-research-worker-groups-protocol.md) |
 | X169 | D | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q09 Initiative… | Fixed lexical cues and majority; richer word+character logistic exploratory | Question-only operator-sequence intent proposal on expert-authored FinQA | completed | not recorded | [run](../runs/X169-heldout-001/README.md) · [protocol](finqa-intent-proposal-protocol.md) |
 | X170 | D | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q09 Initiative… | Arithmetic only, question-only membership and full-report membership; privileged gold-plus-question primary | Numeric evidence membership versus independently executed arithmetic on FinQA | completed | not recorded | [run](../runs/X170-heldout-001/README.md) · [protocol](finqa-evidence-binding-protocol.md) |
+| X171 | D | — | Q01 Energy; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Matched shared reserved table AdamW; exploratory matched elementwise and rowwise Adagrad | Rowwise table optimizer state compression on reserved shared N-gram tables | completed | not recorded | [run](../runs/X171-heldout-001/README.md) · [protocol](shared-table-optimizer-protocol.md) |
+| X172 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | BM25 page-local top5, fixed top1/3/8 and adaptive learned budget | Mixed text/table evidence retrieval under a fixed item budget on FinQA | planned | — | planned; no run |
