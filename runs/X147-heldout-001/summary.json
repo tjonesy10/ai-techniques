@@ -1,0 +1,122 @@
+{
+  "audit": {
+    "metrics": {
+      "binary": {
+        "checks": 75,
+        "counts": {
+          "relevant": {
+            "n": 24,
+            "both_correct": 6,
+            "flips": 9,
+            "wrong_agreed": 0,
+            "agreed_correct_tools": 6
+          },
+          "irrelevant": {
+            "n": 13,
+            "both_correct": 13,
+            "flips": 0,
+            "wrong_agreed": 0,
+            "agreed_correct_tools": 0
+          }
+        },
+        "median_request_s": 2.742888999999195,
+        "prompt_tokens": 13243
+      },
+      "ternary": {
+        "checks": 85,
+        "counts": {
+          "relevant": {
+            "n": 24,
+            "both_correct": 19,
+            "flips": 5,
+            "wrong_agreed": 0,
+            "agreed_correct_tools": 19
+          },
+          "irrelevant": {
+            "n": 18,
+            "both_correct": 15,
+            "flips": 0,
+            "wrong_agreed": 3,
+            "agreed_correct_tools": 0
+          }
+        },
+        "median_request_s": 2.389789902001212,
+        "prompt_tokens": 14888
+      }
+    },
+    "rejected": 12
+  },
+  "matched_prompts": 74,
+  "arms": {
+    "binary": {
+      "arm": "binary",
+      "asset_sha256": "3d7c6c90dd98717a203adb22d5eacd2581850e40aa5327e144b97766cae5f7e3",
+      "elapsed_s": 222.3133127350011,
+      "error": "TimeoutError: model run budget",
+      "file_bytes": 248302272,
+      "peak_server_kib": 1886660,
+      "startup_s": 1.6232597760008503,
+      "status": "failed",
+      "receipt_sha256": "d95dffeb2711b4b2acfcf47114f1f3690e74397830d33028a3a2a1940195b53a",
+      "prompt_count": 75,
+      "cache_reuse_count": 0,
+      "invalid_count": 0
+    },
+    "ternary": {
+      "arm": "ternary",
+      "asset_sha256": "6d0ecb3d9055969b5cde332b6fdb60e67ed3599e9f73e56b977731e1467e5c91",
+      "elapsed_s": 222.2971222690012,
+      "error": "TimeoutError: model run budget",
+      "file_bytes": 490163968,
+      "peak_server_kib": 2286688,
+      "startup_s": 1.2284340759997576,
+      "status": "failed",
+      "receipt_sha256": "21dafa06cf3732539b543ba98b7a0d0fbf8d0e9a3d537adbf9fff7e41c0a0c17",
+      "prompt_count": 85,
+      "cache_reuse_count": 0,
+      "invalid_count": 0
+    }
+  },
+  "matched": {
+    "binary": {
+      "request_s": 215.84081090199288,
+      "median_request_s": 2.7266967654995824,
+      "prompt_tokens": 12958,
+      "prompt_ms": 208488.295,
+      "generation_ms": 3710.833,
+      "relevant": {
+        "n": 24,
+        "both_correct": 6
+      },
+      "irrelevant": {
+        "n": 13,
+        "both_correct": 13
+      }
+    },
+    "ternary": {
+      "request_s": 191.9474234589943,
+      "median_request_s": 2.3928555605007205,
+      "prompt_tokens": 12958,
+      "prompt_ms": 184501.57,
+      "generation_ms": 3837.546,
+      "relevant": {
+        "n": 24,
+        "both_correct": 19
+      },
+      "irrelevant": {
+        "n": 13,
+        "both_correct": 11
+      }
+    }
+  },
+  "lexical": {
+    "relevant_correct": 15,
+    "irrelevant_reject": 8,
+    "n_each": 24
+  },
+  "full_gate": "not evaluated: both arms hit time budget; binary fails relevant absolute floor on completed relevant cohort",
+  "repeat": "not run, both arms timed out",
+  "binary_storage_reduction": 0.4934301821222403,
+  "binary_peak_rss_reduction": 0.17493772652849882,
+  "binary_matched_request_s_ratio": 1.1244788130646772
+}
