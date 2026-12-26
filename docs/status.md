@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- Next fresh primary-source proving grounds: [DelegationCheck / ClarifySDK / TandemBench](clarification-delegation-and-team-verification.md), pinned first/third data, explicit source gaps. Prioritize independent recorded-decision audit (no inference) or new typed action/plan verifier; do not optimize further on reused PACIFIC validation. Local 209-test suite includes nine new clarification regressions.
+
 - [X254](../runs/X254-dev-001/README.md): all183 strict numeric proposals considered (53 supported/3 wrong/127 unknown). Rich calibration12/13→9/12 (75%, retains16.98%) fails90%/25%; question-only holds all. 2/3 gates,1,281 decisions/856 scores/six controls/repeat. Move to structurally declared task applicability or fresh dataset, not more tuning here.
 
 - [X253](../runs/X253-heldout-001/README.md): numeric value+year on reused PACIFIC domain, 85/1,982 eligible. Pending65 correct vs current61/history50, 11 temporal cases9 vs5. Strict53/3/29 but127 unscored outputs; applicability not established. 5/5 gates,7,928 decisions/six controls/repeat. Next gate one-cell executor applicability.
