@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 60 |
 | `experiments` | 326 |
 | `discoveries` | 34 |
-| `runs` | 319 |
+| `runs` | 320 |
 | `preregistrations` | 326 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 326 (9 planned, 60 development completed, 47 held-out completed). Runs: 319 (310 completed, 9 aborted).
+Experiments: 326 (8 planned, 60 development completed, 47 held-out completed). Runs: 320 (311 completed, 9 aborted).
 
 ## Negative and cautionary results
 
@@ -385,4 +385,4 @@ A negative result is retained; it is not a missing experiment.
 | X323 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X322 cheap cue top1, fixed candidate pool. | Actual Dory and Inkling ranking with selective escalation over fixed read candidates | planned | — | planned; no run |
 | X324 | C | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Full snapshot digest equality before and after change. | Operation-scoped read certificates under counterfactual mock world changes | completed | not recorded | [run](../runs/X324-dev-001/README.md) · [protocol](bfcl-scoped-invalidation-protocol.md) |
 | X325 | D | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Blind, strict event revision and full mock state digest checks. | Scope-aware delayed agent read publication on subsequent public source states | completed | not recorded | [run](../runs/X325-dev-001/README.md) · [protocol](bfcl-delayed-read-publication-protocol.md) |
-| X326 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Cached eligibility decision before source update, and static current-at-publication status after later update. | Transactional mock agent-board publications and live revalidation | planned | — | planned; no run |
+| X326 | D | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Cached eligibility decision before source update, and static current-at-publication status after later update. | Transactional mock agent-board publications and live revalidation | completed | not recorded | [run](../runs/X326-dev-001/README.md) · [protocol](bfcl-transactional-agent-board-protocol.md) |

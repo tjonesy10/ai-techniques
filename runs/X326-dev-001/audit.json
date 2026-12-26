@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "cached_stale": 50,
+    "before_commit": 61,
+    "safe_current": 71,
+    "stale_historical": 50,
+    "duplicate_exact": 121,
+    "cases": 121,
+    "post_publication_views": 73,
+    "static_false_current": 11,
+    "static_needless_history": 2,
+    "live_safe_current": 27,
+    "live_historical": 46,
+    "exact_once_board": 121,
+    "after_commit": 60
+  },
+  "gates": {
+    "all_cases": true,
+    "all_extra_views": true,
+    "both_crash_windows": true,
+    "cached_stale_exposed": true,
+    "all_current_correct": true,
+    "exact_once": true,
+    "static_label_failure_exposed": true,
+    "all_live_view_classified": true
+  },
+  "database_bytes": 3469312,
+  "wall_s": 0.6996801570003299,
+  "cpu_s": 0.702855396
+}
