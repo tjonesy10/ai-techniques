@@ -1,0 +1,92 @@
+{
+  "anchor_cpu_s": 0.0006797510000000062,
+  "gates": {
+    "consensus": {
+      "lower_wrong": false,
+      "nonincrease_cpu_per_correct": false,
+      "preserve_best_correct": false
+    },
+    "dory_then_inkling": {
+      "no_added_wrong": true,
+      "nonincrease_cpu_per_correct": false,
+      "two_more": false
+    },
+    "fallback": {
+      "cpu_budget": false,
+      "eighteen_correct": false,
+      "no_added_wrong": true,
+      "no_wrong": true,
+      "preserve_anchor": true
+    },
+    "inkling_then_dory": {
+      "no_added_wrong": true,
+      "nonincrease_cpu_per_correct": true,
+      "two_more": true
+    }
+  },
+  "policies": {
+    "anchor": {
+      "correct": 5,
+      "cpu_per_correct": 0.00013595020000000123,
+      "cpu_s": 0.0006797510000000062,
+      "held": 19,
+      "tokens": 0,
+      "wrong": 0
+    },
+    "consensus": {
+      "correct": 15,
+      "cpu_per_correct": 263.1379519834,
+      "cpu_s": 3947.069279751,
+      "held": 9,
+      "tokens": 23620,
+      "wrong": 0
+    },
+    "dory_fallback": {
+      "correct": 19,
+      "cpu_per_correct": 44.861056829,
+      "cpu_s": 852.360079751,
+      "held": 5,
+      "tokens": 11632,
+      "wrong": 0
+    },
+    "dory_then_inkling": {
+      "correct": 19,
+      "cpu_per_correct": 81.05975682900001,
+      "cpu_s": 1540.135379751,
+      "held": 5,
+      "tokens": 14350,
+      "wrong": 0
+    },
+    "fallback": {
+      "correct": 15,
+      "cpu_per_correct": 206.31399198339997,
+      "cpu_s": 3094.709879751,
+      "held": 9,
+      "tokens": 11988,
+      "wrong": 0
+    },
+    "inkling": {
+      "correct": 11,
+      "cpu_per_correct": 336.40445454545454,
+      "cpu_s": 3700.449,
+      "held": 13,
+      "tokens": 14470,
+      "wrong": 0
+    },
+    "inkling_then_dory": {
+      "correct": 19,
+      "cpu_per_correct": 183.6688620921579,
+      "cpu_s": 3489.708379751,
+      "held": 5,
+      "tokens": 17122,
+      "wrong": 0
+    }
+  },
+  "process": {
+    "cpu_s": 3703.5802320000003,
+    "exit": 0,
+    "peak_rss_kib": 7987584,
+    "wall_s": 642.0936870619998
+  },
+  "setup_cpu_s": 0.08622486199999999
+}

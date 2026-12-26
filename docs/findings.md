@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 60 |
 | `experiments` | 310 |
 | `discoveries` | 34 |
-| `runs` | 302 |
+| `runs` | 303 |
 | `preregistrations` | 310 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 310 (9 planned, 60 development completed, 47 held-out completed). Runs: 302 (294 completed, 8 aborted).
+Experiments: 310 (8 planned, 60 development completed, 47 held-out completed). Runs: 303 (295 completed, 8 aborted).
 
 ## Negative and cautionary results
 
@@ -367,6 +367,6 @@ A negative result is retained; it is not a missing experiment.
 | X305 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Exact schema keys and primitive types alone. | Typed API argument source support with disjoint dialogues | completed | not recorded | [run](../runs/X305-heldout-001/README.md) · [protocol](api-bank-argument-support-protocol.md) |
 | X306 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Matched Dory without extra descriptions; X305 anchored literal rule. | Actual Dory role-binding with schema descriptions and deterministic fallback | completed | not recorded | [run](../runs/X306-heldout-001/README.md) · [protocol](api-bank-role-binding-protocol.md) |
 | X307 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X306 archived enhanced-only and replayed fallback, same 24 source groups. | Actual selective execution of Dory anchor-first fallback | completed | not recorded | [run](../runs/X307-dev-001/README.md) · [protocol](api-bank-actual-fallback-protocol.md) |
-| X308 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Matched enhanced schema Inkling, frozen Dory X306 fallback, X305 anchor. | Matched Inkling role binding and heterogeneous fallback cascades | planned | — | planned; no run |
+| X308 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Matched enhanced schema Inkling, frozen Dory X306 fallback, X305 anchor. | Matched Inkling role binding and heterogeneous fallback cascades | completed | not recorded | [run](../runs/X308-heldout-001/README.md) · [protocol](api-bank-inkling-role-protocol.md) |
 | X309 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Global evidence and source position ranking with the same bounded candidate pool and rank-sum beam. | Disjoint source-only primitive call candidate generation | completed | not recorded | [run](../runs/X309-heldout-001/README.md) · [protocol](bfcl-primitive-candidate-protocol.md) |
 | X310 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X309 fixed field-aware eight-call source-only beam. | Source-only model argument generation with bounded candidate fusion | planned | — | planned; no run |

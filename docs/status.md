@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X308 matched Inkling model cascades](../runs/X308-heldout-001/README.md): 48 actual forwards, anchor-first Inkling 15/24 correct/0 wrong/9 held vs Dory 19/0/5, Inkling fallback 3/5 gates; 1 of 4 complete policy gates passed. 168 policy decisions audited. Candidate generation remains bottleneck; X310 frozen. No power.
+
 - [X309 independent source-only call generation](../runs/X309-heldout-001/README.md): BFCL 100 simple/66 live, no gold injection; top8 11→17/100 and20→20/66, live top1 9→13. Field shortlist missing values in44/66, both cohorts 2/4 gates. 332 sets/2,038 candidates audited, exact repeat. Next model-assisted value proposal without gold injection. No power.
 
 - [X307 actual selective fallback](../runs/X307-dev-001/README.md): 38 actual forwards, 10 skipped; all24 exact replay decisions (19 correct/0 wrong/5 held), all6 gates pass, actual measured706.59 CPU s or37.19/correct including model load/setup/anchor. 38 readouts/24 decisions audited, corrupt decision rejected. Next matched Inkling on X306 frozen prompts, then disjoint candidate generation. No power.
