@@ -1,0 +1,176 @@
+{
+  "adjacent_clarification_total": 320,
+  "audit": {
+    "adjacent_clarification_total": 320,
+    "controls_rejected": 6,
+    "decisions": 910,
+    "policies": {
+      "all_union": {
+        "correct": 61,
+        "unknown_hold": 2,
+        "unknown_route": 8,
+        "wrong": 59
+      },
+      "date_fallback": {
+        "correct": 117,
+        "hold": 3,
+        "unknown_hold": 5,
+        "unknown_route": 5
+      },
+      "latest_prior": {
+        "correct": 13,
+        "hold": 45,
+        "unknown_hold": 2,
+        "unknown_route": 8,
+        "wrong": 62
+      },
+      "prior_question": {
+        "correct": 4,
+        "hold": 116,
+        "unknown_hold": 10
+      },
+      "question_reply_union": {
+        "correct": 120,
+        "unknown_hold": 5,
+        "unknown_route": 5
+      },
+      "reply": {
+        "correct": 117,
+        "hold": 3,
+        "unknown_hold": 5,
+        "unknown_route": 5
+      },
+      "source_guard": {
+        "correct": 116,
+        "hold": 4,
+        "unknown_hold": 5,
+        "unknown_route": 5
+      }
+    },
+    "rows": 130
+  },
+  "eligible_temporal_prompts": 130,
+  "gate_pass": true,
+  "gates": {
+    "guard_quality": true,
+    "independent_audit": true,
+    "minimum_known": true,
+    "repeat": true,
+    "reply_improvement": true
+  },
+  "known_gold": 120,
+  "peak_rss_kib": 17408,
+  "policies": {
+    "all_union": {
+      "correct": 61,
+      "unknown_hold": 2,
+      "unknown_route": 8,
+      "wrong": 59
+    },
+    "date_fallback": {
+      "correct": 117,
+      "hold": 3,
+      "unknown_hold": 5,
+      "unknown_route": 5
+    },
+    "latest_prior": {
+      "correct": 13,
+      "hold": 45,
+      "unknown_hold": 2,
+      "unknown_route": 8,
+      "wrong": 62
+    },
+    "prior_question": {
+      "correct": 4,
+      "hold": 116,
+      "unknown_hold": 10
+    },
+    "question_reply_union": {
+      "correct": 120,
+      "unknown_hold": 5,
+      "unknown_route": 5
+    },
+    "reply": {
+      "correct": 117,
+      "hold": 3,
+      "unknown_hold": 5,
+      "unknown_route": 5
+    },
+    "source_guard": {
+      "correct": 116,
+      "hold": 4,
+      "unknown_hold": 5,
+      "unknown_route": 5
+    }
+  },
+  "process_cpu_s": 0.019506351000000005,
+  "receipt_sha256": "d816b1ab08b7c5c2396124418c55742eff25bb9c3da4bdf890f026895b30253a",
+  "repeat_receipt_equal": true,
+  "strata": {
+    "gold_in_source": {
+      "all_union:correct": 60,
+      "all_union:wrong": 59,
+      "date_fallback:correct": 116,
+      "date_fallback:hold": 3,
+      "latest_prior:correct": 13,
+      "latest_prior:hold": 44,
+      "latest_prior:wrong": 62,
+      "prior_question:correct": 4,
+      "prior_question:hold": 115,
+      "question_reply_union:correct": 119,
+      "reply:correct": 116,
+      "reply:hold": 3,
+      "source_guard:correct": 116,
+      "source_guard:hold": 3
+    },
+    "multi_gold": {
+      "all_union:correct": 26,
+      "all_union:wrong": 31,
+      "date_fallback:correct": 56,
+      "date_fallback:hold": 1,
+      "latest_prior:correct": 3,
+      "latest_prior:hold": 15,
+      "latest_prior:wrong": 39,
+      "prior_question:correct": 2,
+      "prior_question:hold": 55,
+      "question_reply_union:correct": 57,
+      "reply:correct": 56,
+      "reply:hold": 1,
+      "source_guard:correct": 55,
+      "source_guard:hold": 2
+    },
+    "prior_reply_conflict": {
+      "all_union:correct": 9,
+      "all_union:unknown_route": 5,
+      "all_union:wrong": 53,
+      "date_fallback:correct": 62,
+      "date_fallback:unknown_route": 5,
+      "latest_prior:unknown_route": 5,
+      "latest_prior:wrong": 62,
+      "prior_question:hold": 62,
+      "prior_question:unknown_hold": 5,
+      "question_reply_union:correct": 62,
+      "question_reply_union:unknown_route": 5,
+      "reply:correct": 62,
+      "reply:unknown_route": 5,
+      "source_guard:correct": 62,
+      "source_guard:unknown_route": 5
+    },
+    "range_reply": {
+      "all_union:unknown_route": 5,
+      "all_union:wrong": 6,
+      "date_fallback:correct": 6,
+      "date_fallback:unknown_route": 5,
+      "latest_prior:unknown_route": 5,
+      "latest_prior:wrong": 6,
+      "prior_question:hold": 6,
+      "prior_question:unknown_hold": 5,
+      "question_reply_union:correct": 6,
+      "question_reply_union:unknown_route": 5,
+      "reply:correct": 6,
+      "reply:unknown_route": 5,
+      "source_guard:correct": 6,
+      "source_guard:unknown_route": 5
+    }
+  }
+}

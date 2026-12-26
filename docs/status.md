@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X252](../runs/X252-heldout-001/README.md): reused PACIFIC validation, new explicit year-set target. 130 temporal prompts/120 known; latest prior13/120, full history61, reply117, immediate question+reply120, source guard116 (zero wrong known; five unknown targets routed). 5/5 gates,910 decisions/six controls/exact repeat. Lexical scope only, next actual numeric source selection.
+
 - [X251](../runs/X251-heldout-001/README.md): official PACIFIC validation 1,982 turns. Question-only balanced82.36%, source-aware82.03% (64 vs74 wrong routes); source calibrated recall76.88% fails80%, transfer precision96.35%→82.04%. 2/4 gates,19,820 decisions/18,106 scores, six controls/exact repeat. Question detector provisional only, next reply-to-scope binding.
 
 - [X250](../runs/X250-heldout-001/README.md): distinct official Abg-CoQA validation, learned ranker36/104 branch and4/37 pairs vs polarity35/104 and5/37; top3 gains4.81pp below5pp. 3/5 gates,15,141 scores/798 rankings, six controls/repeat. Simpler focus preferred.
