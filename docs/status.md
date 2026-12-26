@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X197](../runs/X197-heldout-001/README.md): actual pinned quantized MiniLM2 NLI, 1,873 inputs, 75.61s CPU, model 82,823,063 B, 3/6 gates. Known top3 189/339 vs empty 135, full 141; strict selective 21/34, coverage 10.05%; end-to-end gated 19/188. Exact repeat, six controls, independent source/token/outcome audit. Source retrieval and entailment remain separate; no clinical release.
+
 - [X196](../runs/X196-heldout-001/README.md): fresh SciFact 300, 188 positive, 209 gold abstract pairs, 5,183 abstracts. Full/title+abstract then sentence BM25 133/188 complete rationale at 3×3 vs fused/diverse105, doc any157 vs132; −14.89pp, −1.47% bytes, 2/4 gates. Known-source top3 165/209 vs164. Two exact passes, 3.1M doc scores and all outcomes audited/six corruptions. Evidence retrieval not entailment; next disjoint training stance and claim-only artifact controls.
 
 - [X195](../runs/X195-heldout-001/README.md): 113 connected groups, 515 reused AIT-QA, 440 unique. Five target-trained rich models yield 244/440 vs source-only248, fixed axis243; both +5pp gates fail. Target-calibrated90/104 (86.54%), 20.45% coverage, +0.71% bytes; 3/6 gates. 8,240 heldout outcomes, ten scalers, six controls/exact repeat. Next fresh task and semantic evidence binding, not further tuning AIT-QA.

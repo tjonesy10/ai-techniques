@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 173 |
-| `techniques` | 172 |
-| `results` | 143 |
-| `limitations` | 124 |
-| `artifacts` | 91 |
+| `papers` | 174 |
+| `techniques` | 173 |
+| `results` | 144 |
+| `limitations` | 125 |
+| `artifacts` | 92 |
 | `architectures` | 66 |
-| `relationships` | 55 |
-| `experiments` | 196 |
+| `relationships` | 56 |
+| `experiments` | 197 |
 | `discoveries` | 27 |
-| `runs` | 190 |
-| `preregistrations` | 196 |
+| `runs` | 191 |
+| `preregistrations` | 197 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 196 (7 planned, 60 development completed, 39 held-out completed). Runs: 190 (186 completed, 4 aborted).
+Experiments: 197 (7 planned, 60 development completed, 39 held-out completed). Runs: 191 (187 completed, 4 aborted).
 
 ## Negative and cautionary results
 
@@ -256,3 +256,4 @@ A negative result is retained; it is not a missing experiment.
 | X194 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Fixed axis BM25 and full-path BM25, same candidates | Compact cross-domain hierarchical cell ranker | 3/5 gates: rich248/440 vs axis243 fails +5pp despite -3.55% bytes; source-selected target precision115/145=79.31% fails 90%, exact coverage26.14 passes. | not recorded | [run](../runs/X194-heldout-001/README.md) · [protocol](hierarchical-source-transfer-protocol.md) |
 | X195 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X194 frozen source-only rich LR and fixed axis BM25; same candidates | Group-disjoint compact target adaptation | 3/6 gates; target-rich 244/440 vs source248 and axis243, 90/104 selective=86.54%, 20.45% coverage, +0.71% bytes. Negative rank gain, precision target unmet. | not recorded | [run](../runs/X195-heldout-001/README.md) · [protocol](hierarchical-group-adaptation-protocol.md) |
 | X196 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Full title+abstract BM25 then local sentence BM25; same doc/sentence slots | Budgeted complete scientific rationale retrieval | 2/4; full/top133/188 vs fused/diverse105/188 complete at 3x3 (−14.89pp), bytes −1.47%, doc any157 vs132. Lexical baseline preferred, entailment not verified. | not recorded | [run](../runs/X196-heldout-001/README.md) · [protocol](scientific-rationale-retrieval-protocol.md) |
+| X197 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Same frozen model on empty premise and full title/abstract; all known cited pairs; lexical baseline from X196 | Local quantized NLI over scientific source evidence | 3/6 gates; known top3 189/339 vs empty 135, full 141; strict selective 21/34, positive coverage 10.05%; end-to-end gated 19/188. Not proof of fact verification. | not recorded | [run](../runs/X197-heldout-001/README.md) · [protocol](scientific-stance-quantized-protocol.md) |
