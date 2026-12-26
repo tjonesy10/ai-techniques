@@ -1,0 +1,62 @@
+{
+  "live_simple": {
+    "baseline_cpu_s": 0.013247690000000013,
+    "gates": {
+      "cpu_budget": true,
+      "fifty_percent": true,
+      "no_loss": true,
+      "no_top1_loss": true,
+      "two_more": true
+    },
+    "mixed_cpu_per_correct": 32.29222752111111,
+    "model_cpu_s": 290.61679999999996,
+    "totals": {
+      "base_top1": 2,
+      "base_top8": 4,
+      "lost_baseline": 0,
+      "mixed_top1": 9,
+      "mixed_top8": 9,
+      "model_correct": 9,
+      "n": 12,
+      "new_correct": 5,
+      "valid": 11
+    }
+  },
+  "process": {
+    "attempts": 6,
+    "cpu_s": 608.254369,
+    "execution_profile": "separate_shard_processes",
+    "exit": 0,
+    "failed_known_cpu_s": 0.0,
+    "failed_known_wall_s": 0.0,
+    "failed_unknown_cost_attempts": 0,
+    "peak_rss_kib": 3301212,
+    "shards": 6,
+    "timing_boundary": "Successful process sums; failed known cost separate; unknown interrupted attempts prevent full lifecycle accounting.",
+    "total_known_cpu_s": 608.254369,
+    "wall_s": 110.50370481799928
+  },
+  "simple": {
+    "baseline_cpu_s": 0.009964262000000002,
+    "gates": {
+      "cpu_budget": true,
+      "fifty_percent": true,
+      "no_loss": true,
+      "no_top1_loss": true,
+      "two_more": true
+    },
+    "mixed_cpu_per_correct": 28.116833114727275,
+    "model_cpu_s": 309.27520000000004,
+    "totals": {
+      "base_top1": 0,
+      "base_top8": 1,
+      "lost_baseline": 0,
+      "mixed_top1": 11,
+      "mixed_top8": 11,
+      "model_correct": 11,
+      "n": 12,
+      "new_correct": 10,
+      "valid": 12
+    }
+  }
+}

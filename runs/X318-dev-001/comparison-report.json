@@ -1,0 +1,51 @@
+{
+  "audit": {
+    "call_checks": 296,
+    "field_checks": 699,
+    "independent_object_parser": true,
+    "rows": 24,
+    "source_only_manifest": true
+  },
+  "equal_counts": {
+    "generated_tokens": 24,
+    "input_tokens": 24,
+    "mixed_digests": 24,
+    "mixed_flags": 24,
+    "model_correct": 24,
+    "model_digest": 24,
+    "prompt_sha256": 24,
+    "query_digest": 24,
+    "raw_sha256": 24,
+    "schema_digest": 24,
+    "stop": 24,
+    "valid": 24
+  },
+  "gates": {
+    "all_decisions": true,
+    "all_inputs": true,
+    "all_raw": true,
+    "all_shards": true,
+    "known_total_cost": true
+  },
+  "known_cpu_ratio": 0.9238964393001431,
+  "old_process": {
+    "cpu_s": 658.3577369999999,
+    "exit": 0,
+    "peak_rss_kib": 3301324,
+    "wall_s": 114.17118202999973
+  },
+  "sharded_process": {
+    "attempts": 6,
+    "cpu_s": 608.254369,
+    "execution_profile": "separate_shard_processes",
+    "exit": 0,
+    "failed_known_cpu_s": 0.0,
+    "failed_known_wall_s": 0.0,
+    "failed_unknown_cost_attempts": 0,
+    "peak_rss_kib": 3301212,
+    "shards": 6,
+    "timing_boundary": "Successful process sums; failed known cost separate; unknown interrupted attempts prevent full lifecycle accounting.",
+    "total_known_cpu_s": 608.254369,
+    "wall_s": 110.50370481799928
+  }
+}
