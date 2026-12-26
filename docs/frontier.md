@@ -743,6 +743,80 @@ Scope: X161 identical 4050 typed queries over simulated revisions to actual fron
 | point_cache | [X161](../runs/) / RUN-X161-dev-001 | 3741 correct_current_claim_count | 0.16439929000262055 seconds | measured | yes | — |
 | dependency_cache | [X161](../runs/) / RUN-X161-dev-001 | 4050 correct_current_claim_count | 0.19597778300521895 seconds | measured | no | FP-X161-time-exact |
 
+## x163-query-time
+
+![x163-query-time frontier](frontier/x163-query-time.svg)
+
+Scope: X163 same 144 controlled synthetic prompts over 297 actual ledger rows, including correct abstentions; observed local CPU query loop excluding load, audit and CLI; wrong numeric releases separately reported.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| greedy | [X163](../runs/) / RUN-X163-dev-001 | 96 exact_intent_outcomes | 0.014421612999285571 seconds | measured | no | FP-X163-query-time-strict |
+| strict | [X163](../runs/) / RUN-X163-dev-001 | 144 exact_intent_outcomes | 0.013754014002188342 seconds | measured | yes | — |
+
+## x164-query-evals
+
+![x164-query-evals frontier](frontier/x164-query-evals.svg)
+
+Scope: X164 same 144 controlled questions across six simulated source snapshots; actual grammar executions only, excludes index and cache work; stale releases separately reported.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| exact | [X164](../runs/) / RUN-X164-dev-001 | 864 correct_current_outcomes | 864 evaluations | measured | no | FP-X164-query-evals-dependency |
+| point | [X164](../runs/) / RUN-X164-dev-001 | 801 correct_current_outcomes | 199 evaluations | measured | yes | — |
+| dependency | [X164](../runs/) / RUN-X164-dev-001 | 864 correct_current_outcomes | 254 evaluations | measured | yes | — |
+
+## x164-query-time
+
+![x164-query-time frontier](frontier/x164-query-time.svg)
+
+Scope: X164 same 864 controlled questions and simulated source snapshots, local wall time includes policy plus full shared index cost, excludes source update and separate delayed guard/evaluator; stale releases separately reported.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| exact | [X164](../runs/) / RUN-X164-dev-001 | 864 correct_current_outcomes | 0.09639135100223939 seconds | measured | no | FP-X164-query-time-dependency |
+| point | [X164](../runs/) / RUN-X164-dev-001 | 801 correct_current_outcomes | 0.07579338400319102 seconds | measured | yes | — |
+| dependency | [X164](../runs/) / RUN-X164-dev-001 | 864 correct_current_outcomes | 0.07724261700059287 seconds | measured | yes | — |
+
+## x165-ngram-fit
+
+![x165-ngram-fit frontier](frontier/x165-ngram-fit.svg)
+
+Scope: X165 identical 8192 TinyShakespeare heldout tokens for each of three paired seeds, mean CPU model fit plus dictionary construction; excludes source/tokenizer prep, loading and evaluation.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X165](../runs/) / RUN-X165-heldout-001 | 4.30251270160079 heldout_next_subword_nll | 5.593080757332548 seconds | measured | yes | — |
+| shared_1536 | [X165](../runs/) / RUN-X165-heldout-001 | 4.340644046664238 heldout_next_subword_nll | 5.420407082336169 seconds | measured | no | FP-X165-ngram-fit-reserved768 |
+| reserved768 | [X165](../runs/) / RUN-X165-heldout-001 | 4.325289238244295 heldout_next_subword_nll | 4.930348671332467 seconds | measured | yes | — |
+| reserved1152 | [X165](../runs/) / RUN-X165-heldout-001 | 4.300018034254511 heldout_next_subword_nll | 5.766759024333927 seconds | measured | yes | — |
+
+## x165-ngram-forward
+
+![x165-ngram-forward frontier](frontier/x165-ngram-forward.svg)
+
+Scope: X165 identical 8192 TinyShakespeare heldout tokens for three paired seeds, seed mean median of 64 fixed full context batch-one forwards; not KV-cached decode or wall power.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X165](../runs/) / RUN-X165-heldout-001 | 4.30251270160079 heldout_next_subword_nll | 0.0008166359997024605 seconds | measured | yes | — |
+| shared_1536 | [X165](../runs/) / RUN-X165-heldout-001 | 4.340644046664238 heldout_next_subword_nll | 0.0007926586664931771 seconds | measured | yes | — |
+| reserved768 | [X165](../runs/) / RUN-X165-heldout-001 | 4.325289238244295 heldout_next_subword_nll | 0.0008282168334214172 seconds | measured | no | FP-X165-ngram-forward-separate |
+| reserved1152 | [X165](../runs/) / RUN-X165-heldout-001 | 4.300018034254511 heldout_next_subword_nll | 0.0009092813343158923 seconds | measured | yes | — |
+
+## x165-ngram-storage
+
+![x165-ngram-storage frontier](frontier/x165-ngram-storage.svg)
+
+Scope: X165 identical 8192 TinyShakespeare heldout tokens for each of three paired seeds, model tensor and dictionary bytes only; not optimizer, resident memory or wall power.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X165](../runs/) / RUN-X165-heldout-001 | 4.30251270160079 heldout_next_subword_nll | 871552 bytes | measured | no | FP-X165-ngram-storage-reserved1152 |
+| shared_1536 | [X165](../runs/) / RUN-X165-heldout-001 | 4.340644046664238 heldout_next_subword_nll | 773248 bytes | measured | yes | — |
+| reserved768 | [X165](../runs/) / RUN-X165-heldout-001 | 4.325289238244295 heldout_next_subword_nll | 779392 bytes | measured | yes | — |
+| reserved1152 | [X165](../runs/) / RUN-X165-heldout-001 | 4.300018034254511 heldout_next_subword_nll | 782464 bytes | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)
