@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X106](../runs/X106-dev-001/README.md) real local SmolLM2-135M LoRA label ladder. At 50 labels, exact typed 31/96 vs logistic 64/96 and frozen zero-shot 35/96; 0/16 unfamiliar rejection vs logistic 16/16, 45 vs 20 wrong accepts. At 200 LoRA 43/64 known vs logistic 36, but 39 wrong accepts. 2,208 decisions audited, eight controls, same-seed adapter and 96 logit vectors independently re-executed in separate process. Gate fails; favor cheap candidate plus independent semantic verification. X107 checked search and X108 corrective distillation remain planned.
+
 - Maintainer added [relational/tabular foundation models](relational-tabular-foundation-models.md): 15 selected paper reviews, 40 discovery candidates, X103 local tabular context budget completed, X104 relational representation completed, X105 robust world-model learning completed. Check local checkpoint license and CPU readiness before testing.
 - Ledger counts: run `python3 tools/build_findings.py --summary` or read [findings.md](findings.md). Do not copy older narrative counts forward.
 - Publication and replication work: X83–X87, local CPU X78 speculative decoding and X79 GGUF quantization. Earlier work includes [X82](../runs/X82-dev-001/README.md): sequential arithmetic policy gradient versus supervised exact teacher and enumeration. Supervised beam8 52.93%/46.09% versus REINFORCE 19.73%/32.42% and learned baseline 18.75%/34.38%; exact scan 100% and faster on small retrospective timing. Previous RL checkpoint [X81](../runs/X81-heldout-001/README.md) remains: adaptive training reward increased at matched quota, but held-out routes tied simple margin; prefer margin.
@@ -28,7 +30,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Next priorities
 
-- Maintainer supplied tiny model gain examples; [tiny model improvement](tiny-model-improvement.md) checks ten primary papers plus FunctionGemma model card, adds X106–X108 planned. Prioritize narrow specialization, full tool trajectories, checked search and measured stopping; no model size alone as efficiency claim.
+- Maintainer supplied tiny model gain examples; [tiny model improvement](tiny-model-improvement.md) checks ten primary papers plus FunctionGemma model card, completed X106; X107–X108 planned. Prioritize narrow specialization, full tool trajectories, checked search and measured stopping; no model size alone as efficiency claim.
 
 - Maintainer scope: text and code first across the whole lab; multimodal second. Deepen [world models](world-models.md) as a core track (six selected primary reviews, X101 and X102 complete; misspecification/noisy evidence next); [sparse autoencoders](sparse-autoencoders.md) X100 planned rare-factor recovery with random controls.
 

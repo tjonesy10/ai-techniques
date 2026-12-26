@@ -290,6 +290,22 @@ Scope: Two fixed public slices, 3 support seeds; label count only, separate CPU 
 | hist_gb 256 | [X103](../runs/) / RUN-X103-heldout-001 | 0.859368412078373 macro_roc_auc | 256 rows | measured | no | FP-X103-budget-256-tabicl |
 | tabicl 256 | [X103](../runs/) / RUN-X103-heldout-001 | 0.8928568348246082 macro_roc_auc | 256 rows | measured | yes | — |
 
+## x106-few-label-specialization
+
+![x106-few-label-specialization frontier](frontier/x106-few-label-specialization.svg)
+
+Scope: Same 96 authored unknown/malformed/known requests, 50-label comparison with no-label baselines; batch scoring only, fit/load/audit/review excluded; see report for wrong accepted proposals..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| zero (0 labels) | [X106](../runs/) / RUN-X106-dev-001 | 35 exact_typed_correct | 4.483524284000055 seconds | measured | no | FP-X106-logistic |
+| lexical (0 labels) | [X106](../runs/) / RUN-X106-dev-001 | 34 exact_typed_correct | 0.0011886390000199754 seconds | measured | yes | — |
+| always-x (0 labels) | [X106](../runs/) / RUN-X106-dev-001 | 32 exact_typed_correct | 1.5480000001844019e-06 seconds | measured | yes | — |
+| logistic (50 labels) | [X106](../runs/) / RUN-X106-dev-001 | 64 exact_typed_correct | 0.002817590000063319 seconds | measured | yes | — |
+| static (50 labels) | [X106](../runs/) / RUN-X106-dev-001 | 27 exact_typed_correct | 10.510710774000017 seconds | measured | no | FP-X106-zero, FP-X106-lexical, FP-X106-always-x, FP-X106-logistic, FP-X106-lora |
+| retrieval (50 labels) | [X106](../runs/) / RUN-X106-dev-001 | 47 exact_typed_correct | 10.809978196000088 seconds | measured | no | FP-X106-logistic |
+| lora (50 labels) | [X106](../runs/) / RUN-X106-dev-001 | 31 exact_typed_correct | 4.761524680999969 seconds | measured | no | FP-X106-zero, FP-X106-lexical, FP-X106-always-x, FP-X106-logistic |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

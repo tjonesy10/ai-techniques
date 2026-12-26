@@ -1,0 +1,26 @@
+{
+  "n": 96,
+  "same_raw": 96,
+  "same_logits": 96,
+  "same_adapter": true,
+  "same_frozen": true,
+  "same_tokens": true,
+  "elapsed_s": 18.040023097999892,
+  "peak_kib": 2421772,
+  "info": {
+    "setup_s": 0.24902218399984122,
+    "train_s": 10.665565487999856,
+    "batches": 14,
+    "train_tokens": 5606,
+    "trainable_params": 460800,
+    "frozen_params": 134515008,
+    "adapter_bytes": 1843200,
+    "frozen_sha256_before": "e36674524ecbcab718a85fa073286f13317caf23d13ed63ca0288ed50c95b46f",
+    "frozen_sha256_after": "e36674524ecbcab718a85fa073286f13317caf23d13ed63ca0288ed50c95b46f",
+    "adapter_sha256_before": "77ef4fa1bb9dbc7cb666d2927c4290d9c5430739bb5aa3f91767f82e9c75fab6",
+    "adapter_sha256_after": "d97051dc941192afb16d4db1b7dfcf83149a9c9caa91f3e447b19e58cee116bc",
+    "initial_batch_loss": 2.207308292388916,
+    "final_batch_loss": 1.8030028343200684
+  },
+  "scope": "same seed, same implementation, separate process"
+}

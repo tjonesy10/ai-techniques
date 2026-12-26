@@ -465,6 +465,32 @@
 </svg>
 
 <p>Two fixed public slices, 3 support seeds; label count only, separate CPU times; no watts.</p>
+<h2>x106-few-label-specialization</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x106-few-label-specialization: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (batch_scoring_seconds, seconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (exact_typed_correct)</text>
+<path d="M70.0,316.8 L70.1,299.5 L70.2,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="327.1" cy="290.8" r="6" fill="#b0aaa0"/>
+<text x="335.1" y="282.8" font-size="11" font-family="sans-serif">zero (0 labels)</text>
+<circle cx="70.1" cy="299.5" r="6" fill="#1f6f4a"/>
+<text x="78.1" y="291.5" font-size="11" font-family="sans-serif">lexical (0 labels)</text>
+<circle cx="70.0" cy="316.8" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="308.8" font-size="11" font-family="sans-serif">always-x (0 labels)</text>
+<circle cx="70.2" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="78.2" y="32.0" font-size="11" font-family="sans-serif">logistic (50 labels)</text>
+<circle cx="672.8" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="680.8" y="352.0" font-size="11" font-family="sans-serif">static (50 labels)</text>
+<circle cx="690.0" cy="187.0" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="179.0" font-size="11" font-family="sans-serif">retrieval (50 labels)</text>
+<circle cx="343.1" cy="325.4" r="6" fill="#b0aaa0"/>
+<text x="351.1" y="317.4" font-size="11" font-family="sans-serif">lora (50 labels)</text>
+</svg>
+
+<p>Same 96 authored unknown/malformed/known requests, 50-label comparison with no-label baselines; batch scoring only, fit/load/audit/review excluded; see report for wrong accepted proposals.</p>
 <h2>x99-retrieval-build</h2>
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
 <rect width="100%" height="100%" fill="#fbfaf7"/>

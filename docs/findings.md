@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 32 |
 | `experiments` | 108 |
 | `discoveries` | 24 |
-| `runs` | 98 |
+| `runs` | 99 |
 | `preregistrations` | 105 |
 | `replications` | 5 |
-| `frontier_points` | 123 |
+| `frontier_points` | 130 |
 
-Experiments: 108 (11 planned, 60 development completed, 36 held-out completed). Runs: 98 (97 completed, 1 aborted).
+Experiments: 108 (10 planned, 60 development completed, 36 held-out completed). Runs: 99 (98 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -165,6 +165,6 @@ A negative result is retained; it is not a missing experiment.
 | X103 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Prevalence, fitted logistic, ExtraTrees, HistGradientBoosting, same labels. | Frozen tabular foundation model CPU context budget versus fitted specialists | Gate passes: TabICLv2 macro AUC 0.8582 vs HistGB 0.8231 at 128 labels, both domains improve but median fit+cold ~9.6x slower. HistGB slightly wins at 32; no full benchmark/generalization claim. | 23.85s candidate, 1.20s audit, 26.17s repeat; cumulative peak child 613228 KiB; median TFM 128 context .465s fit+cold; no paid API or watts. | [run](../runs/X103-heldout-001/README.md) · [protocol](tabular-foundation-cpu-proving-ground.md) |
 | X104 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Entity-only, scoped SQL marginal features, interaction-aware joins/aggregates, same-feature traditional classifiers and regressors. | As-of relational representations versus native relational predictive models | Both preregistered adoption gates fail: at 128 labels joint TFM .86062 AUC vs one-hop .86647; joint ExtraTrees .86006, TFM +.00057 but 7.8x median fit+cold. Prefer cheap SQL one-hop before extra complexity. | 25.798s candidate, 3.774s audit, 25.236s repeat, 7.705s initial failed ingestion; 625028 KiB peak child, shared exact SQL 0.112s plus source setup 0.539s. No watts or paid API. | [run](../runs/X104-heldout-001/README.md) · [protocol](relational-asof-experiment.md) |
 | X105 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | X101/102 full version space, hard prior, noisy nearest history, oracle; silent stale model. | Continual world model learning under wrong rule family and unreliable observations | Gate fails: expanded verified 878/1024 (85.74%) vs narrow verified 740/1024, zero invalid, 305 checks vs 1024 check-all. 146 valid releases missed; check-all preferable when cheap. Cumulative stale evidence degrades res… | 2.324s candidate, 3.223s audit, 2.369s repeat, 78368 KiB peak child; separate simulated checks, actual authority costs unknown. | [run](../runs/X105-dev-001/README.md) · [protocol](robust-world-model-proving-ground.md) |
-| X106 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Zero-shot, static five-shot, retrieval five-shot, logistic character TF-IDF, fixed lexical, same exact argument gate. | Few-label narrow task specialization: fixed LoRA versus prompts and simple baselines | planned | — | planned; no run |
+| X106 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Zero-shot, static five-shot, retrieval five-shot, logistic character TF-IDF, fixed lexical, same exact argument gate. | Few-label narrow task specialization: fixed LoRA versus prompts and simple baselines | Gate fails: at 50 labels LoRA 31/96 vs logistic 64/96 and zero-shot 35/96. OOS 0/16 vs 16/16, malformed 11/16 vs 12/16; batch throughput 49.6ms/request passes. At 200 LoRA 43/64 known vs logistic 36 but 39 vs 20 wrong a… | Candidate 229.619s internal, 234.103s shell, peak 3,048,168 KiB. Audit 0.124s, 50-label repeat 18.040s; download/install/pretraining/review/power unmeasured. | [run](../runs/X106-dev-001/README.md) · [protocol](few-label-specialization-experiment.md) |
 | X107 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Greedy, majority, exact solve, random equal compute escalation | Budget-matched compact test-time search with independent verifier | planned | — | planned; no run |
 | X108 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Teacher-free direct labels, off-policy trace distill, matched teacher budget | Small policy on-policy corrective distillation and stop behavior | planned | — | planned; no run |

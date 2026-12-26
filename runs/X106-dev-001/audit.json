@@ -1,0 +1,20 @@
+{
+  "arms": 23,
+  "decisions": 2208,
+  "logit_checks": 7680,
+  "template_groups": 20,
+  "malformed": 16,
+  "scope": "independent label/split/typed proposal/aggregate/logit argmax audit; model re-training not independently reproduced",
+  "corruptions_rejected": [
+    "wrong-support",
+    "raw-action",
+    "wrong-argument",
+    "wrong-final",
+    "missing-row",
+    "aggregate",
+    "logit",
+    "frozen-weights"
+  ],
+  "audit_s": 0.12433465200001592,
+  "receipt_sha256": "047b0633ab821259419e9a439c20bfdfead933d3e4af92eaa0c4da7314b0f9ba"
+}
