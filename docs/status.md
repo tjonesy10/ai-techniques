@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X206 planned](../runs/X206-heldout-001/README.md): calibrated static QDQ, source-disjoint train claims, pinned ONNX wheel downloaded, build and independent diagnostic frozen. No model built or scored yet. Follow X205. Execution-profile receipts are now part of architecture guidance; see [RL trainer/sampler equivalence](reinforcement-learning.md#trainersampler-equivalence-and-replay).
+
 - [X205 planned](../runs/X205-heldout-001/README.md): full 1,873-pair FP32 lexical/global schedule audit with historical QUINT8 comparisons, registered and frozen, no outcomes yet.
 
 - [X204](../runs/X204-heldout-001/README.md): 24 fixed anchor control, FP32 peer/padding/reordering logits bit-exact, QUINT8 short-vs-long all24 changed/3 decision flips, median delta .340717. All3 gates, 480 batches/2,496 rows audited, six controls, exact repeats and X202 subset. FP32 total 53.39/71.46s vs quant24.67/25.36s; larger RSS. Matched exports, not individual operator isolation. Next X205 full task.
