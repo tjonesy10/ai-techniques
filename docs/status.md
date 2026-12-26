@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X240](../runs/X240-heldout-001/README.md): new eight same-task model traces,24 manual tuples. Typed role binding21/24,1 wrong (contract total vs tenant share),95.45% precision/87.5% recall vs regex10/24 zero wrong and first-two14/24 ten wrong.4/5 gates fail zero-wrong.42/48 scoped first/latest rubric matches,27 policy/event checks,8 controls,repeat exact;1.67ms component. Next independently verified quantity scope; arithmetic or retrieval alone insufficient.
+
 - [X239](../runs/X239-dev-001/README.md): actual frozen MiniLM2 NLI on X238 development reuse. Candidate pool21/21, cheap first-two16 correct/5 wrong vs model5/16 wrong, gated1 correct/0 wrong (1 output).3/5 gates fail;152 logits,16 model/32 policy-event checks,6 controls, repeat exact.4.927s incl load,82.8MB model; cheap span/job0.807ms component. Bottleneck role binding, not retrieval. Next fresh typed relation/abstention tests.
 
 - [X238](../runs/X238-heldout-001/README.md): eight fresh same-task model traces, manual source text labels before candidate. All8 direct markers have visible result IDs, but parser5/21 matches,1 extra,16 missing;83.3% precision/23.8% recall,14/48 scoped rubric values agree.2 conflicting candidates withheld;6 controls,3/5 gates, exact repeat. Same-task format transfer fails despite source evidence; next flexible interpretation with independent verification/abstention and genuinely new source labels.

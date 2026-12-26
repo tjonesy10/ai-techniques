@@ -1,0 +1,60 @@
+{
+  "gates": {
+    "support": true,
+    "precision": true,
+    "recall": true,
+    "zero_wrong": false,
+    "controls": true
+  },
+  "gate_pass": false,
+  "stats": {
+    "x238": {
+      "gold": 24,
+      "tp": 10,
+      "wrong": 0,
+      "missing": 14,
+      "ambiguous_pred": 0,
+      "exact_events": 3,
+      "precision": 1.0,
+      "recall": 0.4166666666666667
+    },
+    "first_two": {
+      "gold": 24,
+      "tp": 14,
+      "wrong": 10,
+      "missing": 10,
+      "ambiguous_pred": 0,
+      "exact_events": 2,
+      "precision": 0.5833333333333334,
+      "recall": 0.5833333333333334
+    },
+    "role_binding": {
+      "gold": 24,
+      "tp": 21,
+      "wrong": 1,
+      "missing": 3,
+      "ambiguous_pred": 0,
+      "exact_events": 6,
+      "precision": 0.9545454545454546,
+      "recall": 0.875
+    }
+  },
+  "direct_markers": 9,
+  "visible_id_markers": 8,
+  "rule_checks": {
+    "x238_total": 48,
+    "x238_match": 26,
+    "first_two_total": 48,
+    "first_two_match": 36,
+    "role_binding_total": 48,
+    "role_binding_match": 42
+  },
+  "controls_passed": 8,
+  "component_time_s": {
+    "x238": 0.0011811999993369682,
+    "first_two": 0.0007567040011053905,
+    "role_binding": 0.001672674003202701
+  },
+  "wall_s": 0.021809212999869487,
+  "peak_rss_kib": 42696
+}
