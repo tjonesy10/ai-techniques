@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X229",
+  "experiment_id": "X229",
+  "registered_at": "2026-12-26T11:13:08.131546+00:00",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Frozen typed/text workflow and group-commit recovery preserve exact author outcomes on two previously unseen 84-day tapes.",
+  "primary_metric": "Exact author receipts, dispositions, effects planned, state, nonce, cursor, ack, crash replay, source bytes and CPU elapsed/RSS",
+  "baseline": "Unchanged X215 text baseline; X227 indexed K1 and K8 clean; K8 crash",
+  "heldout_split": "New seeds 271828/314159, 84 days each, same author generator",
+  "success_threshold": "Full canonical equality, injected invalid/replay exact, durable tables and DB exact, 24 actual cuts and contiguous acknowledgement, six negative controls",
+  "analysis_plan": "# X229: frozen workflow durability on fresh 84-day tapes\n\nGenerate two previously unused seeds (271828 and 314159) from the same pinned MIT-licensed pure author generator, 84 business days each, same queue parameters as X216. Regenerate all three public 14-day tapes unchanged as a source-integrity control. No model or candidate retuning. Independently run author typed EFSM on fresh tapes. Synthetic typed signed observation preparation mirrors X224 but selects 16 email occurrences of every available event kind by a fixed X229 hash without historical exclusions (fresh seeds). Inject four invalid variants and one replay each. Freeze all candidate/auditor scripts first; after generation, separately pin all source, signed fixture and index hashes before candidate execution. Compare unchanged X215 text reducer, X227 indexed groups K1 and K8 clean and K8 crash (24 actual process cuts), full census exact source, canonical receipts, acceptance, nonce, per-case state and planned outbox. Independently compare author reference and reconstructed intents; compare actual SQLite row contents and count; verify contiguous postcommit acknowledgement, expected replay window <=8, exact 24 cuts and six deliberate mutations. Gates: full canonical equality; all invalid/replay dispositions; durable outputs and independently verified DB; all crash/ack checks and controls. If source contains new grammar or case type and candidate fails, preserve failure and do not tune this test. Report source generation, fixture, index, worker times and memory/storage; no power, actions or real credentials. Generalization is new authored workflow seeds/horizon, not unseen domains or arbitrary language. Cap each candidate at 120 seconds.\n",
+  "protocol_path": "docs/vendor-fresh-durable-transfer-protocol.md",
+  "frozen_hash": "3830b11352d0bb0e7456520a65cd4bbfe16687bc8c3cd772f802f8ed4e5ff038"
+}
