@@ -1,0 +1,251 @@
+{
+  "token_ids": [
+    330,
+    389,
+    340,
+    422,
+    414,
+    426,
+    452,
+    407,
+    334
+  ],
+  "parity_student": 0.0,
+  "parity_teacher": 0.0,
+  "student_collection_s": 10.440867013999878,
+  "teacher_off_s": 26.69471895699985,
+  "teacher_on_s": 25.267538266999964,
+  "teacher_setup_s": 0.9595369140001822,
+  "elapsed_s": 464.75305714,
+  "peak_kib": 2596620,
+  "arms": {
+    "student": {
+      "metrics": {
+        "n": 72,
+        "first": 8,
+        "second": 2,
+        "pair": 0,
+        "stop": 0,
+        "strict": 0
+      },
+      "info": {
+        "setup_s": 0.28383107800004836
+      },
+      "score_s": 15.885719429999881,
+      "attributed_cost_s": 16.16955050799993,
+      "cost_s_per_strict_correct": null,
+      "amortized_s_per_request": {
+        "100": 0.22347330286333217,
+        "10000": 0.2206633751911317
+      }
+    },
+    "teacher": {
+      "metrics": {
+        "n": 72,
+        "first": 9,
+        "second": 0,
+        "pair": 0,
+        "stop": 0,
+        "strict": 0
+      },
+      "info": {
+        "setup_s": 0.9595369140001822
+      },
+      "score_s": 30.70949606599993,
+      "attributed_cost_s": 31.66903298000011,
+      "cost_s_per_strict_correct": null,
+      "amortized_s_per_request": {
+        "100": 0.43611614783444524,
+        "10000": 0.42661673238584347
+      }
+    },
+    "direct-gold": {
+      "metrics": {
+        "n": 72,
+        "first": 14,
+        "second": 7,
+        "pair": 1,
+        "stop": 72,
+        "strict": 1
+      },
+      "info": {
+        "setup_s": 0.6394202250000944,
+        "train_s": 45.96254217900014,
+        "batches": 60,
+        "train_tokens": 35232,
+        "trainable_params": 460800,
+        "adapter_bytes": 1843200,
+        "frozen_before": "b236843f5533bde1cfa31474f71dc6fe3491e6a38f10644ab6b987453f9dc1ff",
+        "frozen_after": "b236843f5533bde1cfa31474f71dc6fe3491e6a38f10644ab6b987453f9dc1ff",
+        "adapter_before": "2c42050aba4f0c7bf5003d26010f0e024a15dd25d9e541ba711e29502193228c",
+        "adapter_after": "13c56e910e3cb2dc968c3b91c5c84b74b326532ea78f7a93590bc295b8cd9bc4",
+        "initial_batch_loss": 2.769285202026367,
+        "final_batch_loss": 0.615392804145813,
+        "repeat_s": 0.764671774000135,
+        "repeat_labels_equal": true,
+        "repeat_logit_max_abs": 7.62939453125e-06,
+        "teacher_contexts": 0,
+        "teacher_prefix_s": 0.0,
+        "student_collection_s": 0.0,
+        "teacher_setup_s": 0.0
+      },
+      "score_s": 8.568907717000002,
+      "attributed_cost_s": 55.170870121000235,
+      "cost_s_per_strict_correct": 55.170870121000235,
+      "amortized_s_per_request": {
+        "100": 0.5850322312205579,
+        "10000": 0.1236728034209556
+      }
+    },
+    "direct-on": {
+      "metrics": {
+        "n": 72,
+        "first": 16,
+        "second": 15,
+        "pair": 2,
+        "stop": 72,
+        "strict": 2
+      },
+      "info": {
+        "setup_s": 0.7532939819998319,
+        "train_s": 59.39287724299993,
+        "batches": 60,
+        "train_tokens": 35232,
+        "trainable_params": 460800,
+        "adapter_bytes": 1843200,
+        "frozen_before": "b236843f5533bde1cfa31474f71dc6fe3491e6a38f10644ab6b987453f9dc1ff",
+        "frozen_after": "b236843f5533bde1cfa31474f71dc6fe3491e6a38f10644ab6b987453f9dc1ff",
+        "adapter_before": "2c42050aba4f0c7bf5003d26010f0e024a15dd25d9e541ba711e29502193228c",
+        "adapter_after": "2114d3260854a27fcd54f8d395e3d6a15851e2b72b6f5dc0bd90304c6d3283e9",
+        "initial_batch_loss": 2.572282552719116,
+        "final_batch_loss": 1.0215880870819092,
+        "repeat_s": 1.318720889999895,
+        "repeat_labels_equal": true,
+        "repeat_logit_max_abs": 1.049041748046875e-05,
+        "teacher_contexts": 0,
+        "teacher_prefix_s": 0.0,
+        "student_collection_s": 10.440867013999878,
+        "teacher_setup_s": 0.0
+      },
+      "score_s": 14.495742658999916,
+      "attributed_cost_s": 85.08278089799956,
+      "cost_s_per_strict_correct": 42.54139044899978,
+      "amortized_s_per_request": {
+        "100": 0.9072001415427731,
+        "10000": 0.2083884629766766
+      }
+    },
+    "teacher-off": {
+      "metrics": {
+        "n": 72,
+        "first": 4,
+        "second": 4,
+        "pair": 0,
+        "stop": 0,
+        "strict": 0
+      },
+      "info": {
+        "setup_s": 0.5985835040000893,
+        "train_s": 103.05936368699986,
+        "batches": 60,
+        "train_tokens": 35232,
+        "trainable_params": 460800,
+        "adapter_bytes": 1843200,
+        "frozen_before": "b236843f5533bde1cfa31474f71dc6fe3491e6a38f10644ab6b987453f9dc1ff",
+        "frozen_after": "b236843f5533bde1cfa31474f71dc6fe3491e6a38f10644ab6b987453f9dc1ff",
+        "adapter_before": "2c42050aba4f0c7bf5003d26010f0e024a15dd25d9e541ba711e29502193228c",
+        "adapter_after": "f866609045f1de715780ba2fb29c45e138f1829569d696aa4b1820676cb74701",
+        "initial_batch_loss": 1.8987071514129639,
+        "final_batch_loss": 1.7443267107009888,
+        "repeat_s": 1.3936204080000607,
+        "repeat_labels_equal": true,
+        "repeat_logit_max_abs": 5.7220458984375e-06,
+        "teacher_contexts": 240,
+        "teacher_prefix_s": 26.69471895699985,
+        "student_collection_s": 0.0,
+        "teacher_setup_s": 0.9595369140001822
+      },
+      "score_s": 16.038970159999963,
+      "attributed_cost_s": 147.35117322199994,
+      "cost_s_per_strict_correct": null,
+      "amortized_s_per_request": {
+        "100": 1.5358855050644438,
+        "10000": 0.23589469475064392
+      }
+    },
+    "teacher-on": {
+      "metrics": {
+        "n": 72,
+        "first": 2,
+        "second": 4,
+        "pair": 0,
+        "stop": 0,
+        "strict": 0
+      },
+      "info": {
+        "setup_s": 0.6070548840000356,
+        "train_s": 79.8278148500001,
+        "batches": 60,
+        "train_tokens": 35232,
+        "trainable_params": 460800,
+        "adapter_bytes": 1843200,
+        "frozen_before": "b236843f5533bde1cfa31474f71dc6fe3491e6a38f10644ab6b987453f9dc1ff",
+        "frozen_after": "b236843f5533bde1cfa31474f71dc6fe3491e6a38f10644ab6b987453f9dc1ff",
+        "adapter_before": "2c42050aba4f0c7bf5003d26010f0e024a15dd25d9e541ba711e29502193228c",
+        "adapter_after": "c39c52079d98ec23d959e4f3ae52b05c07e9d1144d97be96ff680f85e9df509a",
+        "initial_batch_loss": 1.7850589752197266,
+        "final_batch_loss": 1.1830222606658936,
+        "repeat_s": 1.3590961129998504,
+        "repeat_labels_equal": true,
+        "repeat_logit_max_abs": 9.5367431640625e-06,
+        "teacher_contexts": 240,
+        "teacher_prefix_s": 25.267538266999964,
+        "student_collection_s": 10.440867013999878,
+        "teacher_setup_s": 0.9595369140001822
+      },
+      "score_s": 15.657430017000024,
+      "attributed_cost_s": 132.76024194600018,
+      "cost_s_per_strict_correct": null,
+      "amortized_s_per_request": {
+        "100": 1.3884924250816686,
+        "10000": 0.22917458698456702
+      }
+    }
+  },
+  "different_prefix_positions": 149,
+  "teacher_argmax_stop_support": {
+    "off": 11,
+    "on": 1
+  },
+  "gate": {
+    "on_minus_off": 0.0,
+    "on_minus_direct_on": -0.027777777777777776,
+    "stop_rate": 0.0,
+    "passed": false
+  },
+  "audit": {
+    "test_decisions": 432,
+    "teacher_contexts": 480,
+    "logical_train_contexts": 960,
+    "student_sampled_requests": 80,
+    "logit_values": 16080,
+    "teacher_prompt_tokens": {
+      "off": 17616,
+      "on": 17616
+    },
+    "scope": "independent split, teacher/student prefix provenance, logits dimensions, sampling and strict action/stop score; not independent neural training",
+    "audit_s": 0.10142008100001476,
+    "rejected": [
+      "sample",
+      "teacher-context",
+      "sequence",
+      "stop",
+      "support",
+      "nonfinite-logit",
+      "missing",
+      "metric"
+    ],
+    "receipt_sha256": "1339848b711466cf95e9deb964b82354c556de5364310274d81b85e8d66149d8"
+  },
+  "shell_elapsed_s": 469.40999999999997
+}

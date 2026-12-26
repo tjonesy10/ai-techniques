@@ -318,6 +318,21 @@ Scope: Same 128 finite program tasks. Model setup + full eight-pool generation +
 | Exact scan first | [X107](../runs/) / RUN-X107-dev-001 | 107 semantic_correct_releases | 0.002867209999294573 seconds | measured | yes | — |
 | Exact scan + identifiability | [X107](../runs/) / RUN-X107-dev-001 | 92 semantic_correct_releases | 0.03441585500013389 seconds | measured | no | FP-X107-exact-first |
 
+## x108-token-distillation
+
+![x108-token-distillation frontier](frontier/x108-token-distillation.svg)
+
+Scope: Same 72 held-out authored instructions. Attributed setup + train + score + teacher load/prefix scoring and student collection if applicable; audit/repeat/digest and download/install/pretraining excluded. See report for full total, stop and pair separately..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| student | [X108](../runs/) / RUN-X108-dev-001 | 0 strict_correct_sequences | 16.16955050799993 seconds | measured | yes | — |
+| teacher | [X108](../runs/) / RUN-X108-dev-001 | 0 strict_correct_sequences | 31.66903298000011 seconds | measured | no | FP-X108-student |
+| direct-gold | [X108](../runs/) / RUN-X108-dev-001 | 1 strict_correct_sequences | 55.170870121000235 seconds | measured | yes | — |
+| direct-on | [X108](../runs/) / RUN-X108-dev-001 | 2 strict_correct_sequences | 85.08278089799956 seconds | measured | yes | — |
+| teacher-off | [X108](../runs/) / RUN-X108-dev-001 | 0 strict_correct_sequences | 147.35117322199994 seconds | measured | no | FP-X108-student, FP-X108-teacher, FP-X108-direct-gold, FP-X108-direct-on, FP-X108-teacher-on |
+| teacher-on | [X108](../runs/) / RUN-X108-dev-001 | 0 strict_correct_sequences | 132.76024194600018 seconds | measured | no | FP-X108-student, FP-X108-teacher, FP-X108-direct-gold, FP-X108-direct-on |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

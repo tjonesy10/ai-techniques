@@ -1,0 +1,24 @@
+{
+  "test_decisions": 432,
+  "teacher_contexts": 480,
+  "logical_train_contexts": 960,
+  "student_sampled_requests": 80,
+  "logit_values": 16080,
+  "teacher_prompt_tokens": {
+    "off": 17616,
+    "on": 17616
+  },
+  "scope": "independent split, teacher/student prefix provenance, logits dimensions, sampling and strict action/stop score; not independent neural training",
+  "audit_s": 0.10142008100001476,
+  "rejected": [
+    "sample",
+    "teacher-context",
+    "sequence",
+    "stop",
+    "support",
+    "nonfinite-logit",
+    "missing",
+    "metric"
+  ],
+  "receipt_sha256": "1339848b711466cf95e9deb964b82354c556de5364310274d81b85e8d66149d8"
+}
