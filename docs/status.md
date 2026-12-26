@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X217](../runs/X217-dev-001/README.md): reused X216, four policies all10,433 receipts exact, SQL root/774 records/455 tombstones, six controls. 4/4 gates; compact logical checkpoint bytes −28.76% vs bulk, −17.43% vs full delta; WAL12.02MB, DB peak311KB vs199KB, wall2.676/2.842s vs bulk2.612s. Prefer bulk small workload, no physical I/O win demonstrated. Next text drift/verified fallback.
+
 - [X216](../runs/X216-heldout-001/README.md): two fresh56-day schedules, all10,321 inbound receipts/8,705 actions,99 follow-ups,13,487 reports,455 closures and8,095 later closed cutoffs zero leakage. All policies byte-exact,12 controls; 4/4 gates. Checkpoint vs cumulative replay source reads −95.76%, including snapshot traffic −55.64%, wall −62.39% (2.306s vs6.132s); sequential0.468s fastest. Next case-scoped checkpoint writes and text drift.
 
 - [X215](../runs/X215-heldout-001/README.md): independent closed-template text policy exactly matches official typed EFSM on three fresh seeds, all1,724 inbound receipts (1,543 actions/181 silence), 25 follow-ups, 2,356 report rows/42 cutoffs and296 attachment filenames; zero extra/wrong epochs, six controls/repeat, all4 gates. Worker 0.069/0.044s; no closure events or actual communications. Next longer horizon to expose closures and untrusted/prose variation with verified model/abstention fallback.

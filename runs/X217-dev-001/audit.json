@@ -1,0 +1,138 @@
+{
+  "gates": {
+    "exact": true,
+    "restore": true,
+    "resource": true,
+    "controls": true
+  },
+  "gate_pass": true,
+  "comparison": {
+    "bulk": {
+      "byte_exact": true,
+      "rows": 10433,
+      "exact_records": 10433
+    },
+    "full_delta": {
+      "byte_exact": true,
+      "rows": 10433,
+      "exact_records": 10433
+    },
+    "compact_delta": {
+      "byte_exact": true,
+      "rows": 10433,
+      "exact_records": 10433
+    },
+    "repeat": {
+      "byte_exact": true,
+      "rows": 10433,
+      "exact_records": 10433
+    }
+  },
+  "sql_final_census": {
+    "full_delta": {
+      "112358": {
+        "rows": 398,
+        "tombstones": 0,
+        "db_bytes": 311296
+      },
+      "999983": {
+        "rows": 376,
+        "tombstones": 0,
+        "db_bytes": 303104
+      }
+    },
+    "compact_delta": {
+      "112358": {
+        "rows": 398,
+        "tombstones": 226,
+        "db_bytes": 311296
+      },
+      "999983": {
+        "rows": 376,
+        "tombstones": 229,
+        "db_bytes": 294912
+      }
+    },
+    "repeat": {
+      "112358": {
+        "rows": 398,
+        "tombstones": 226,
+        "db_bytes": 311296
+      },
+      "999983": {
+        "rows": 376,
+        "tombstones": 229,
+        "db_bytes": 294912
+      }
+    }
+  },
+  "timing": {
+    "bulk": {
+      "source_rows": 10433,
+      "source_bytes": 2211741,
+      "checkpoint_written_bytes": 10472569,
+      "checkpoint_read_bytes": 10472569,
+      "daily_checkpoints": 112,
+      "peak_checkpoint_bytes": 198996,
+      "wall_s": 2.611734168000112,
+      "peak_rss_kib": 56340,
+      "receipt_sha256": "03369c290cc3b239fbb9172124899e687df5cbcd751acd87ef27ceb1a4760c77"
+    },
+    "full_delta": {
+      "source_rows": 10433,
+      "source_bytes": 2211741,
+      "checkpoint_written_bytes": 5771471,
+      "checkpoint_read_bytes": 12299875,
+      "checkpoint_row_updates": 10420,
+      "checkpoint_rows_read": 21582,
+      "daily_checkpoints": 112,
+      "wal_bytes_observed": 12042224,
+      "peak_db_bytes": 311296,
+      "schema_wal_bytes": 41264,
+      "max_tombstones": 0,
+      "checkpoint_reads": 112,
+      "wall_s": 3.711721124000178,
+      "peak_rss_kib": 59168,
+      "receipt_sha256": "03369c290cc3b239fbb9172124899e687df5cbcd751acd87ef27ceb1a4760c77"
+    },
+    "compact_delta": {
+      "source_rows": 10433,
+      "source_bytes": 2211741,
+      "checkpoint_written_bytes": 5603692,
+      "checkpoint_read_bytes": 9317049,
+      "checkpoint_row_updates": 10420,
+      "checkpoint_rows_read": 21582,
+      "daily_checkpoints": 112,
+      "wal_bytes_observed": 12017504,
+      "peak_db_bytes": 311296,
+      "schema_wal_bytes": 41264,
+      "max_tombstones": 229,
+      "checkpoint_reads": 112,
+      "wall_s": 2.6759601989997464,
+      "peak_rss_kib": 59008,
+      "receipt_sha256": "03369c290cc3b239fbb9172124899e687df5cbcd751acd87ef27ceb1a4760c77"
+    },
+    "repeat": {
+      "source_rows": 10433,
+      "source_bytes": 2211741,
+      "checkpoint_written_bytes": 5603692,
+      "checkpoint_read_bytes": 9317049,
+      "checkpoint_row_updates": 10420,
+      "checkpoint_rows_read": 21582,
+      "daily_checkpoints": 112,
+      "wal_bytes_observed": 12017504,
+      "peak_db_bytes": 311296,
+      "schema_wal_bytes": 41264,
+      "max_tombstones": 229,
+      "checkpoint_reads": 112,
+      "wall_s": 2.841517394999755,
+      "peak_rss_kib": 59044,
+      "receipt_sha256": "03369c290cc3b239fbb9172124899e687df5cbcd751acd87ef27ceb1a4760c77"
+    }
+  },
+  "logical_savings_vs_bulk": 0.2876274675296959,
+  "logical_savings_vs_full_delta": 0.17434257525698416,
+  "controls_rejected": 6,
+  "audit_s": 0.7374440049998157,
+  "peak_rss_kib": 121088
+}
