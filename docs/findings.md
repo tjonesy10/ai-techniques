@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 64 |
 | `architectures` | 64 |
 | `relationships` | 27 |
-| `experiments` | 97 |
+| `experiments` | 98 |
 | `discoveries` | 20 |
 | `runs` | 91 |
-| `preregistrations` | 97 |
+| `preregistrations` | 98 |
 | `replications` | 5 |
 | `frontier_points` | 34 |
 
-Experiments: 97 (7 planned, 57 development completed, 33 held-out completed). Runs: 91 (90 completed, 1 aborted).
+Experiments: 98 (8 planned, 57 development completed, 33 held-out completed). Runs: 91 (90 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -157,3 +157,4 @@ A negative result is retained; it is not a missing experiment.
 | X95 | C | — | Q02 Architecture; Q06 Continual learning; Q13 Computational and operational eff… | Nearest source, best whole source, empirical replanning, random; privileged true oracle. | Successor-feature goal transfer versus shared empirical replanning | Registered gate failed: stable GPI regret 0.06163 vs empirical replanner 0.02425 (required <=0.04668), although GPI improved nearest source by 0.30633 mean return and all eight seed means. GPI exceeded best whole source… | Candidate 0.332s; independent audit 10.309s incl corruption controls; repeat 0.323s; cumulative child peak 35664 KiB. GPI 21.4µs / 36864 bytes plus source policies; replanning 45.… | [run](../runs/X95-dev-001/README.md) · [protocol](successor-feature-proving-ground.md) |
 | X96 | B | — | Q02 Architecture; Q13 Computational and operational efficiency; Q14 Cost-effect… | Same small student hard labels and smoothing; richer teacher; majority ham. | Distilled sparse word specialist versus direct supervised text learning | Registered gate failed: clean balanced accuracy distilled 95.52% vs direct 95.17% (+0.35pp, <1pp required), smoothing 94.46%, teacher 95.91%. Exactly one additional correct test message, zero paired losses; digit-masked… | 3.351s candidate; 4.285s audit including corrupted controls; 3.630s repeat; cumulative child peak RSS 189112 KiB; direct/soft student 16392 bytes vs teacher 327688; 1181-row media… | [run](../runs/X96-heldout-001/README.md) · [protocol](sparse-text-distillation-proving-ground.md) |
 | X97 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Exact full overwrite memory; exact last-16 replay; width 8 vs 32 tanh RNN and state-reset diagnostic. | Learned recurrent memory versus exact overwrite and bounded replay | Gate failed. Width32 improved over last-16 replay at length256 (288/384 vs 230/384, +15.10pp), but exact full-state accuracy fell from 334/384 (86.98%) at training length16 to 288/384 (75.00%) at length256; width8 score… | 3.875s candidate incl training; 0.624s audit; 3.843s repeat; cumulative child peak 30340 KiB. No watts. | [run](../runs/X97-dev-001/README.md) · [protocol](recurrent-register-memory-proving-ground.md) |
+| X98 | — | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Matched width32 vanilla tanh RNN, exact overwrite, exact last-16 replay. | Gated recurrent memory under rare-write retention stress | planned | — | planned; no run |
