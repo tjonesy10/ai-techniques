@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [Schema-Mem primary review](schema-mem-review.md): source-reported fact extraction86.4% supported, judged update correctness .75; Qwen3B LongMemEval .16. Ingest vs response costs trade off; derived token/time break-even depend on query/utterance ratio. No code found or local reproduction.
+
 - [X292 joint mutation proposal](../runs/X292-heldout-001/README.md): 8,227 train/1,895 cal/1,962 fresh test; supported top3 span343/351, lexical250, factorized288, joint287 exact ungated; all calibration release thresholds null, adoption fails. 3,857 rows and 11,571 proposals audited, full exact repeat. No autonomous writes or power. Next independent gate and actual model choice.
 
 - [X291 known-span routing](../runs/X291-dev-001/README.md): lexical prior assistant context 81→123/169 (sample 7→11/16); Dory both-order0→1/16 gate False, Inkling11→13/16 gate True, no wrong agreement; 128 actual forwards, five controls. Privileged span, intent and gold-included fields. X292 removes span and gold injection. No power.
