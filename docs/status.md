@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X212](../runs/X212-dev-001/README.md): on three external VO tapes all16 hidden follow-up markers at correct case/day, zero false positives vs8 unnecessary silence-only, 3/3 gates. Worker saw only 1,568 typed real observations/42 cutoffs, no hidden timers/sequence gaps or causal IDs; 2,127 receipts/6,381 decisions audited, six controls/exact repeat. No actual email or general action score. Next source-bound durable revalidation before release.
+
 - [X211](../runs/X211-dev-001/README.md): three external public VO tapes, 2,127 observed case contexts. Verified source index 10,635/10,635 correct; all8,508 injected faults replay, clean bytes 2.24MB vs165.22MB (−98.64%). 31,905 audited policy outcomes/six controls, exact repeat. Initial out-of-order corrupt case audit failure corrected and retained. 4/4 gates. Next proactive policy-derived follow-up prediction, no hidden follow-up observations.
 
 - [X210](../runs/X210-heldout-001/README.md): full 1,873 pairs, 1,716/1,873 FP32 decision agreement; W4 schedule/repeats bit exact, padding −40.3%, W4 global wall −40.1/−44.8% vs W4 lexical; 178 vs188/339 stance, strict18 vs25, e2e17 vs22; 3/5 gates (quality and matched time fail). 11,238 rows/1,410 batches, six controls. Prefer FP32 global. Next [external vendor source replay](vendor-case-source-replay-protocol.md).

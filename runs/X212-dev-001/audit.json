@@ -1,0 +1,143 @@
+{
+  "audit_s": 0.053314733000206616,
+  "case_cutoffs": 2127,
+  "controls": 6,
+  "cutoffs": 42,
+  "errors": {
+    "pause_closed": {
+      "false_negative": [],
+      "false_positive": [
+        [
+          "1007",
+          11,
+          "OBL-00300"
+        ],
+        [
+          "1007",
+          13,
+          "OBL-00203"
+        ],
+        [
+          "4242",
+          9,
+          "OBL-00302"
+        ],
+        [
+          "4242",
+          10,
+          "OBL-00202"
+        ],
+        [
+          "4242",
+          11,
+          "OBL-00602"
+        ],
+        [
+          "4242",
+          13,
+          "OBL-00405"
+        ],
+        [
+          "9828",
+          8,
+          "OBL-00306"
+        ],
+        [
+          "9828",
+          12,
+          "OBL-00302"
+        ]
+      ]
+    },
+    "policy": {
+      "false_negative": [],
+      "false_positive": []
+    },
+    "silence_only": {
+      "false_negative": [],
+      "false_positive": [
+        [
+          "1007",
+          11,
+          "OBL-00300"
+        ],
+        [
+          "1007",
+          13,
+          "OBL-00203"
+        ],
+        [
+          "4242",
+          9,
+          "OBL-00302"
+        ],
+        [
+          "4242",
+          10,
+          "OBL-00202"
+        ],
+        [
+          "4242",
+          11,
+          "OBL-00602"
+        ],
+        [
+          "4242",
+          13,
+          "OBL-00405"
+        ],
+        [
+          "9828",
+          8,
+          "OBL-00306"
+        ],
+        [
+          "9828",
+          12,
+          "OBL-00302"
+        ]
+      ]
+    }
+  },
+  "gate_pass": true,
+  "gates": {
+    "audit": true,
+    "improvement": true,
+    "quality": true
+  },
+  "known_family_predicted": 9,
+  "observations": 1568,
+  "peak_rss_kib": 17660,
+  "receipt_sha256": "507f3c346329b04860a2bd472c820146c8bff5b97eed098e4e275e9965bfd9dd",
+  "repeat_exact": true,
+  "scores": {
+    "pause_closed": {
+      "fn": 0,
+      "fp": 8,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "tn": 2103,
+      "tp": 16
+    },
+    "policy": {
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 2111,
+      "tp": 16
+    },
+    "silence_only": {
+      "fn": 0,
+      "fp": 8,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "tn": 2103,
+      "tp": 16
+    }
+  },
+  "targets": 16,
+  "unknown_family": 479,
+  "unknown_family_predicted": 7,
+  "visible_sha256": "2865cd468a9b49bacf482a3b13f9fe6134e511747558f47b255636ba1eb9c886"
+}
