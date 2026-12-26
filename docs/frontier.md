@@ -572,6 +572,17 @@ Scope: Same 228 heldout queries. CPU transform and predict; excludes fit, valida
 | target | [X152](../runs/) / RUN-X152-heldout-001 | 139 correct_first_decisions | 0.023213418000523234 seconds | measured | yes | — |
 | context | [X152](../runs/) / RUN-X152-heldout-001 | 120 correct_first_decisions | 0.1036162289983622 seconds | measured | no | FP-X152-target |
 
+## x153-clarification-native
+
+![x153-clarification-native frontier](frontier/x153-clarification-native.svg)
+
+Scope: Same 24 external requests, process launch through shutdown in shared CPU environment. All failures included; no tool effects, audit, download..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| binary | [X153](../runs/) / RUN-X153-heldout-001 | 12 correct_first_decisions | 238.51561185100036 seconds | measured | no | FP-X153-ternary |
+| ternary | [X153](../runs/) / RUN-X153-heldout-001 | 12 correct_first_decisions | 195.8664718179989 seconds | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

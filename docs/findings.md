@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 160 |
-| `techniques` | 159 |
-| `results` | 126 |
+| `papers` | 163 |
+| `techniques` | 162 |
+| `results` | 129 |
 | `limitations` | 114 |
-| `artifacts` | 84 |
+| `artifacts` | 85 |
 | `architectures` | 65 |
 | `relationships` | 43 |
-| `experiments` | 152 |
-| `discoveries` | 25 |
-| `runs` | 146 |
-| `preregistrations` | 152 |
+| `experiments` | 155 |
+| `discoveries` | 26 |
+| `runs` | 148 |
+| `preregistrations` | 155 |
 | `replications` | 5 |
-| `frontier_points` | 243 |
+| `frontier_points` | 245 |
 
-Experiments: 152 (7 planned, 60 development completed, 39 held-out completed). Runs: 146 (143 completed, 3 aborted).
+Experiments: 155 (8 planned, 60 development completed, 39 held-out completed). Runs: 148 (145 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -212,3 +212,6 @@ A negative result is retained; it is not a missing experiment.
 | X150 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Raw all candidates with exact post-gate; lexical + gate and privileged typed-goal oracle. | Intent preservation under exact state compression | negative: both miss projected-all gate. Filtering harms both models in either evidence form; binary raw-all 11/12 versus ternary 6/12 reverses X149 ranking. | Original binary 215.161s peak 1,311,244 KiB; ternary 201.730s peak 1,546,828 KiB. Reverse repeat binary 230.009s peak 1,311,476; ternary 229.189s peak 1,547,700. Per condition sta… | [run](../runs/X150-heldout-001/README.md) · [protocol](intent-before-authority-protocol.md) |
 | X151 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Raw journal all candidates plus exact eligibility gate, fixed lexical overlap and privileged typed oracle. | State-independent intent recognition with ambiguity and missing targets | negative: intent-only primary fails both models; final holds hide mistaken intent, lexical baseline better on identity and wrong-accepted than either intent-only model. | Original binary 183.270s peak 1,250,680 KiB, ternary 124.254s peak 1,486,624 KiB; reverse-order repeat binary 133.544s peak 1,250,632, ternary 175.578s peak 1,486,772. Per arm sta… | [run](../runs/X151-heldout-001/README.md) · [protocol](intent-resolution-with-abstention-protocol.md) |
 | X152 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Always ask/act and frozen target-only TF-IDF logistic regression. | Task-disjoint clarification classification on MuddleBench | completed | not recorded | [run](../runs/X152-heldout-001/README.md) · [protocol](muddlebench-classification-protocol.md) |
+| X153 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Always ask/act and X152 fixed/calibrated target/context classifiers on frozen subset. | Native low-bit clarification decisions on matched external tasks | completed | not recorded | [run](../runs/X153-heldout-001/README.md) · [protocol](muddlebench-native-model-protocol.md) |
+| X154 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Lexical tool ranking, learned slot model on privileged gold tool, X152 calibrated classifiers, always ask/act. | Schema-conditioned tool and missing-argument localization | completed | not recorded | [run](../runs/X154-heldout-001/README.md) · [protocol](muddlebench-slot-grounding-protocol.md) |
+| X155 | — | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Plain three-block causal byte transformer, independent site tables and equal-capacity shared table. | Learned shared N-gram tables versus independent per-site tables | planned | — | planned; no run |

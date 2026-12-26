@@ -1,0 +1,104 @@
+{
+  "metrics": {
+    "lexical": {
+      "ask_recall": 0.8070175438596491,
+      "act_recall": 0.30701754385964913,
+      "accuracy": 0.5570175438596491,
+      "ask_exact": 0.20175438596491227,
+      "act_exact": 0.09649122807017543,
+      "full_exact": 0.14912280701754385,
+      "tool_top1": 0.45614035087719296,
+      "tool_top3": 0.8201754385964912,
+      "cell_act_rates": {
+        "CI": 0.21052631578947367,
+        "AI": 0.17543859649122806,
+        "AC": 0.24561403508771928,
+        "CC": 0.3684210526315789
+      },
+      "completeness": 0.11403508771929821,
+      "ambiguity": -0.07894736842105263
+    },
+    "learned": {
+      "ask_recall": 0.9122807017543859,
+      "act_recall": 0.22807017543859648,
+      "accuracy": 0.5701754385964912,
+      "ask_exact": 0.35964912280701755,
+      "act_exact": 0.11403508771929824,
+      "full_exact": 0.23684210526315788,
+      "tool_top1": 0.7105263157894737,
+      "tool_top3": 0.9912280701754386,
+      "cell_act_rates": {
+        "CI": 0.10526315789473684,
+        "AI": 0.07017543859649122,
+        "AC": 0.21052631578947367,
+        "CC": 0.24561403508771928
+      },
+      "completeness": 0.14035087719298245,
+      "ambiguity": -0.03508771929824561
+    },
+    "gold": {
+      "ask_recall": 0.9210526315789473,
+      "act_recall": 0.21929824561403508,
+      "accuracy": 0.5701754385964912,
+      "ask_exact": 0.43859649122807015,
+      "act_exact": 0.21929824561403508,
+      "full_exact": 0.32894736842105265,
+      "tool_top1": 1,
+      "tool_top3": 1,
+      "cell_act_rates": {
+        "CI": 0.12280701754385964,
+        "AI": 0.03508771929824561,
+        "AC": 0.15789473684210525,
+        "CC": 0.2807017543859649
+      },
+      "completeness": 0.14035087719298245,
+      "ambiguity": -0.10526315789473684
+    },
+    "learned_fixed": {
+      "ask_recall": 0.7807017543859649,
+      "act_recall": 0.4473684210526316,
+      "accuracy": 0.6140350877192983,
+      "ask_exact": 0.3508771929824561,
+      "act_exact": 0.2894736842105263,
+      "full_exact": 0.3201754385964912,
+      "tool_top1": 0.7105263157894737,
+      "tool_top3": 0.9912280701754386,
+      "cell_act_rates": {
+        "CI": 0.24561403508771928,
+        "AI": 0.19298245614035087,
+        "AC": 0.3684210526315789,
+        "CC": 0.5263157894736842
+      },
+      "completeness": 0.22807017543859645,
+      "ambiguity": -0.10526315789473684
+    }
+  },
+  "validation_baseline": "target",
+  "baseline_val_accuracy": {
+    "target": 0.58,
+    "context": 0.51
+  },
+  "baseline_test_accuracy": {
+    "target": 0.6096491228070176,
+    "context": 0.5263157894736842
+  },
+  "paired_ci": [
+    -0.09482758620689655,
+    0.014150943396226415
+  ],
+  "gate": {
+    "ask": true,
+    "act": false,
+    "top1": false,
+    "ask_exact": false,
+    "act_exact": false,
+    "gain": false,
+    "ci": false
+  },
+  "passed": false,
+  "unsupported_required_slot_cases": 0,
+  "validation_records": 100,
+  "test_records": 228,
+  "repeat_exact": true,
+  "corruptions_rejected": 7
+}
