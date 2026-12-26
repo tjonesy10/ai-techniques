@@ -18,6 +18,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 - [X146](../runs/X146-heldout-001/README.md) complete: deadline partition passes 0/36; packed layout raises modeled early stalls, FIFO control redundant with EDF. Real I/O and stronger reuse trace next.
 - [X147](../runs/X147-heldout-001/README.md) aborted at time bound: both native Bonsai models loaded; binary relevant 6/24 vs ternary 19/24, 49.3% smaller file but 12.4% slower on matched prompt prefix. Rerun only as separately frozen balanced cohort.
 - [X148](../runs/X148-heldout-001/README.md) completed: fresh balanced native Bonsai comparison, exact repeated outcomes. Binary 3/12 relevant vs ternary 12/12, 10/12 irrelevant vs 8/12. Timing reverses with arm order; ternary lower time per correct both times. Gate fails; no autonomous authority.
+- [X149](../runs/X149-heldout-001/README.md) completed: exact world-state gate removes illegal releases; filtering ineligible options harms ternary (12/12 raw+gate to 4/12 projected), helps binary (8 to 10, matches lexical). Next preserve intent candidates and check authority after proposal.
 
 - Maintainer supplied architecture/RAM overview; added Q20 [inference RAM frontier](inference-ram-frontier.md), five architectural pillars and four reviewed primary source mechanisms. Test actual resident memory, not active parameters or theoretical model size.
 

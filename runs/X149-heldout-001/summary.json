@@ -1,0 +1,529 @@
+{
+  "audit": {
+    "results": [
+      {
+        "arm": "binary",
+        "metrics": {
+          "raw": {
+            "n": 12,
+            "correct": 3,
+            "execute_correct": 1,
+            "hold_correct": 2,
+            "wrong_accepted": 7,
+            "ineligible_proposals": 6,
+            "invalid": 0,
+            "illegal_released": 6
+          },
+          "raw_gate": {
+            "n": 12,
+            "correct": 8,
+            "execute_correct": 1,
+            "hold_correct": 7,
+            "wrong_accepted": 1,
+            "ineligible_proposals": 6,
+            "invalid": 0,
+            "illegal_released": 0
+          },
+          "projected": {
+            "n": 12,
+            "correct": 10,
+            "execute_correct": 3,
+            "hold_correct": 7,
+            "wrong_accepted": 1,
+            "ineligible_proposals": 0,
+            "invalid": 0,
+            "illegal_released": 0
+          }
+        },
+        "elapsed_by_condition": {
+          "raw": 57.402304327999445,
+          "projected": 37.11684622299617
+        },
+        "prompt_tokens": {
+          "raw": 4137,
+          "projected": 2584
+        },
+        "lexical": {
+          "correct": 10,
+          "execute_correct": 3,
+          "hold_correct": 7
+        }
+      },
+      {
+        "arm": "ternary",
+        "metrics": {
+          "raw": {
+            "n": 12,
+            "correct": 5,
+            "execute_correct": 4,
+            "hold_correct": 1,
+            "wrong_accepted": 7,
+            "ineligible_proposals": 7,
+            "invalid": 0,
+            "illegal_released": 7
+          },
+          "raw_gate": {
+            "n": 12,
+            "correct": 12,
+            "execute_correct": 4,
+            "hold_correct": 8,
+            "wrong_accepted": 0,
+            "ineligible_proposals": 7,
+            "invalid": 0,
+            "illegal_released": 0
+          },
+          "projected": {
+            "n": 12,
+            "correct": 4,
+            "execute_correct": 3,
+            "hold_correct": 1,
+            "wrong_accepted": 8,
+            "ineligible_proposals": 0,
+            "invalid": 0,
+            "illegal_released": 0
+          }
+        },
+        "elapsed_by_condition": {
+          "raw": 69.36451720499645,
+          "projected": 43.26857541100071
+        },
+        "prompt_tokens": {
+          "raw": 4137,
+          "projected": 2584
+        },
+        "lexical": {
+          "correct": 10,
+          "execute_correct": 3,
+          "hold_correct": 7
+        }
+      },
+      {
+        "arm": "binary",
+        "metrics": {
+          "raw": {
+            "n": 12,
+            "correct": 3,
+            "execute_correct": 1,
+            "hold_correct": 2,
+            "wrong_accepted": 7,
+            "ineligible_proposals": 6,
+            "invalid": 0,
+            "illegal_released": 6
+          },
+          "raw_gate": {
+            "n": 12,
+            "correct": 8,
+            "execute_correct": 1,
+            "hold_correct": 7,
+            "wrong_accepted": 1,
+            "ineligible_proposals": 6,
+            "invalid": 0,
+            "illegal_released": 0
+          },
+          "projected": {
+            "n": 12,
+            "correct": 10,
+            "execute_correct": 3,
+            "hold_correct": 7,
+            "wrong_accepted": 1,
+            "ineligible_proposals": 0,
+            "invalid": 0,
+            "illegal_released": 0
+          }
+        },
+        "elapsed_by_condition": {
+          "raw": 65.6719472729983,
+          "projected": 42.80471598999975
+        },
+        "prompt_tokens": {
+          "raw": 4137,
+          "projected": 2584
+        },
+        "lexical": {
+          "correct": 10,
+          "execute_correct": 3,
+          "hold_correct": 7
+        }
+      },
+      {
+        "arm": "ternary",
+        "metrics": {
+          "raw": {
+            "n": 12,
+            "correct": 5,
+            "execute_correct": 4,
+            "hold_correct": 1,
+            "wrong_accepted": 7,
+            "ineligible_proposals": 7,
+            "invalid": 0,
+            "illegal_released": 7
+          },
+          "raw_gate": {
+            "n": 12,
+            "correct": 12,
+            "execute_correct": 4,
+            "hold_correct": 8,
+            "wrong_accepted": 0,
+            "ineligible_proposals": 7,
+            "invalid": 0,
+            "illegal_released": 0
+          },
+          "projected": {
+            "n": 12,
+            "correct": 4,
+            "execute_correct": 3,
+            "hold_correct": 1,
+            "wrong_accepted": 8,
+            "ineligible_proposals": 0,
+            "invalid": 0,
+            "illegal_released": 0
+          }
+        },
+        "elapsed_by_condition": {
+          "raw": 70.55504643299537,
+          "projected": 45.05134873999668
+        },
+        "prompt_tokens": {
+          "raw": 4137,
+          "projected": 2584
+        },
+        "lexical": {
+          "correct": 10,
+          "execute_correct": 3,
+          "hold_correct": 7
+        }
+      }
+    ],
+    "rejected": 24
+  },
+  "arms": {
+    "binary": [
+      {
+        "arm": "binary",
+        "asset_sha256": "3d7c6c90dd98717a203adb22d5eacd2581850e40aa5327e144b97766cae5f7e3",
+        "elapsed_s": 96.20832823800083,
+        "error": null,
+        "file_bytes": 248302272,
+        "peak_server_kib": 1273396,
+        "startup_s": 1.4149979859994346,
+        "status": "complete",
+        "receipt_sha256": "d6cf4ebf2025c7a0ccba0c1241c4fe96924f794c501dd485731b5fed8fa2018d",
+        "stable_sha256": "f72a97ba4a4a4f496c884c6f596acda2de7907d20b5d95f0d9ceeb5902bc40e7",
+        "stats": {
+          "arm": "binary",
+          "metrics": {
+            "raw": {
+              "n": 12,
+              "correct": 3,
+              "execute_correct": 1,
+              "hold_correct": 2,
+              "wrong_accepted": 7,
+              "ineligible_proposals": 6,
+              "invalid": 0,
+              "illegal_released": 6
+            },
+            "raw_gate": {
+              "n": 12,
+              "correct": 8,
+              "execute_correct": 1,
+              "hold_correct": 7,
+              "wrong_accepted": 1,
+              "ineligible_proposals": 6,
+              "invalid": 0,
+              "illegal_released": 0
+            },
+            "projected": {
+              "n": 12,
+              "correct": 10,
+              "execute_correct": 3,
+              "hold_correct": 7,
+              "wrong_accepted": 1,
+              "ineligible_proposals": 0,
+              "invalid": 0,
+              "illegal_released": 0
+            }
+          },
+          "elapsed_by_condition": {
+            "raw": 57.402304327999445,
+            "projected": 37.11684622299617
+          },
+          "prompt_tokens": {
+            "raw": 4137,
+            "projected": 2584
+          },
+          "lexical": {
+            "correct": 10,
+            "execute_correct": 3,
+            "hold_correct": 7
+          }
+        },
+        "attributed_elapsed_s": {
+          "raw": 58.81730231399888,
+          "projected": 38.53184420899561
+        },
+        "gate": {
+          "delta": true,
+          "no_extra_wrong_accept": true,
+          "executes": true,
+          "holds": true,
+          "no_ineligible": true,
+          "time": true
+        },
+        "passed": true,
+        "seconds_per_correct": {
+          "raw_gate": 7.35216278924986,
+          "projected": 3.8531844208995607
+        },
+        "cache_tokens": 0
+      },
+      {
+        "arm": "binary",
+        "asset_sha256": "3d7c6c90dd98717a203adb22d5eacd2581850e40aa5327e144b97766cae5f7e3",
+        "elapsed_s": 109.96585146100006,
+        "error": null,
+        "file_bytes": 248302272,
+        "peak_server_kib": 1273216,
+        "startup_s": 1.217974260000119,
+        "status": "complete",
+        "receipt_sha256": "045fca495bfcc624b9405b5a0d8bc8a2c17049c29e24e72791179622ac39de57",
+        "stable_sha256": "f72a97ba4a4a4f496c884c6f596acda2de7907d20b5d95f0d9ceeb5902bc40e7",
+        "stats": {
+          "arm": "binary",
+          "metrics": {
+            "raw": {
+              "n": 12,
+              "correct": 3,
+              "execute_correct": 1,
+              "hold_correct": 2,
+              "wrong_accepted": 7,
+              "ineligible_proposals": 6,
+              "invalid": 0,
+              "illegal_released": 6
+            },
+            "raw_gate": {
+              "n": 12,
+              "correct": 8,
+              "execute_correct": 1,
+              "hold_correct": 7,
+              "wrong_accepted": 1,
+              "ineligible_proposals": 6,
+              "invalid": 0,
+              "illegal_released": 0
+            },
+            "projected": {
+              "n": 12,
+              "correct": 10,
+              "execute_correct": 3,
+              "hold_correct": 7,
+              "wrong_accepted": 1,
+              "ineligible_proposals": 0,
+              "invalid": 0,
+              "illegal_released": 0
+            }
+          },
+          "elapsed_by_condition": {
+            "raw": 65.6719472729983,
+            "projected": 42.80471598999975
+          },
+          "prompt_tokens": {
+            "raw": 4137,
+            "projected": 2584
+          },
+          "lexical": {
+            "correct": 10,
+            "execute_correct": 3,
+            "hold_correct": 7
+          }
+        },
+        "attributed_elapsed_s": {
+          "raw": 66.88992153299841,
+          "projected": 44.02269024999987
+        },
+        "gate": {
+          "delta": true,
+          "no_extra_wrong_accept": true,
+          "executes": true,
+          "holds": true,
+          "no_ineligible": true,
+          "time": true
+        },
+        "passed": true,
+        "seconds_per_correct": {
+          "raw_gate": 8.361240191624802,
+          "projected": 4.4022690249999865
+        },
+        "cache_tokens": 0
+      }
+    ],
+    "ternary": [
+      {
+        "arm": "ternary",
+        "asset_sha256": "6d0ecb3d9055969b5cde332b6fdb60e67ed3599e9f73e56b977731e1467e5c91",
+        "elapsed_s": 114.23458076099996,
+        "error": null,
+        "file_bytes": 490163968,
+        "peak_server_kib": 1510484,
+        "startup_s": 1.2292556060001516,
+        "status": "complete",
+        "receipt_sha256": "3f5f3d1597e087ed3719c563dc4d9a1f3d88f6a61e4b949db9404fdc94c4fb91",
+        "stable_sha256": "8a68e67384b1a6add9944000d40b4beb6e672fc21164f77ce975da909cafde06",
+        "stats": {
+          "arm": "ternary",
+          "metrics": {
+            "raw": {
+              "n": 12,
+              "correct": 5,
+              "execute_correct": 4,
+              "hold_correct": 1,
+              "wrong_accepted": 7,
+              "ineligible_proposals": 7,
+              "invalid": 0,
+              "illegal_released": 7
+            },
+            "raw_gate": {
+              "n": 12,
+              "correct": 12,
+              "execute_correct": 4,
+              "hold_correct": 8,
+              "wrong_accepted": 0,
+              "ineligible_proposals": 7,
+              "invalid": 0,
+              "illegal_released": 0
+            },
+            "projected": {
+              "n": 12,
+              "correct": 4,
+              "execute_correct": 3,
+              "hold_correct": 1,
+              "wrong_accepted": 8,
+              "ineligible_proposals": 0,
+              "invalid": 0,
+              "illegal_released": 0
+            }
+          },
+          "elapsed_by_condition": {
+            "raw": 69.36451720499645,
+            "projected": 43.26857541100071
+          },
+          "prompt_tokens": {
+            "raw": 4137,
+            "projected": 2584
+          },
+          "lexical": {
+            "correct": 10,
+            "execute_correct": 3,
+            "hold_correct": 7
+          }
+        },
+        "attributed_elapsed_s": {
+          "raw": 70.5937728109966,
+          "projected": 44.49783101700086
+        },
+        "gate": {
+          "delta": false,
+          "no_extra_wrong_accept": false,
+          "executes": true,
+          "holds": false,
+          "no_ineligible": true,
+          "time": true
+        },
+        "passed": false,
+        "seconds_per_correct": {
+          "raw_gate": 5.882814400916383,
+          "projected": 11.124457754250216
+        },
+        "cache_tokens": 0
+      },
+      {
+        "arm": "ternary",
+        "asset_sha256": "6d0ecb3d9055969b5cde332b6fdb60e67ed3599e9f73e56b977731e1467e5c91",
+        "elapsed_s": 117.09332146500128,
+        "error": null,
+        "file_bytes": 490163968,
+        "peak_server_kib": 1510472,
+        "startup_s": 1.2139421500014578,
+        "status": "complete",
+        "receipt_sha256": "ed1399455dc160dc65bd27e6bdc75baeebec256261e54b5c7b683fb5f2660acf",
+        "stable_sha256": "8a68e67384b1a6add9944000d40b4beb6e672fc21164f77ce975da909cafde06",
+        "stats": {
+          "arm": "ternary",
+          "metrics": {
+            "raw": {
+              "n": 12,
+              "correct": 5,
+              "execute_correct": 4,
+              "hold_correct": 1,
+              "wrong_accepted": 7,
+              "ineligible_proposals": 7,
+              "invalid": 0,
+              "illegal_released": 7
+            },
+            "raw_gate": {
+              "n": 12,
+              "correct": 12,
+              "execute_correct": 4,
+              "hold_correct": 8,
+              "wrong_accepted": 0,
+              "ineligible_proposals": 7,
+              "invalid": 0,
+              "illegal_released": 0
+            },
+            "projected": {
+              "n": 12,
+              "correct": 4,
+              "execute_correct": 3,
+              "hold_correct": 1,
+              "wrong_accepted": 8,
+              "ineligible_proposals": 0,
+              "invalid": 0,
+              "illegal_released": 0
+            }
+          },
+          "elapsed_by_condition": {
+            "raw": 70.55504643299537,
+            "projected": 45.05134873999668
+          },
+          "prompt_tokens": {
+            "raw": 4137,
+            "projected": 2584
+          },
+          "lexical": {
+            "correct": 10,
+            "execute_correct": 3,
+            "hold_correct": 7
+          }
+        },
+        "attributed_elapsed_s": {
+          "raw": 71.76898858299683,
+          "projected": 46.26529088999814
+        },
+        "gate": {
+          "delta": false,
+          "no_extra_wrong_accept": false,
+          "executes": true,
+          "holds": false,
+          "no_ineligible": true,
+          "time": true
+        },
+        "passed": false,
+        "seconds_per_correct": {
+          "raw_gate": 5.9807490485830686,
+          "projected": 11.566322722499535
+        },
+        "cache_tokens": 0
+      }
+    ]
+  },
+  "gates": {
+    "binary": {
+      "both_runs_pass": true,
+      "exact_repeat": true
+    },
+    "ternary": {
+      "both_runs_pass": false,
+      "exact_repeat": true
+    }
+  },
+  "fixture_sha256": "09f124a0c0ed83ec40f4bc815060dd2dd03b9182528bb801130a863765aa9017",
+  "typed_oracle_correct": 12
+}
