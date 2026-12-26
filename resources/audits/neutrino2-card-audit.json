@@ -1,0 +1,30 @@
+{
+  "aggregate_h100_tokens_per_second_per_batch_slot_arithmetic_only": "7.198",
+  "card_sha256": "af9873ffa5edef3d6c7c04ce8fa7a9808debe7fca1aa0cb29485381414695658",
+  "count_weighted_approx_pct": [
+    "85.1751",
+    "85.1907"
+  ],
+  "count_weighted_ratio_pct": "99.9817",
+  "equal_benchmark_mean_pct": [
+    "86.9689",
+    "88.0144"
+  ],
+  "kv_cache_compression_reported_gb": "5.271",
+  "mac_main_plus_draft_bytes": 4979460352,
+  "macro_retention_pct": "98.8121",
+  "per_task_deltas_pp": {
+    "BFCL (single-turn, 3,641)": "1.93",
+    "GPQA-Diamond (396)": "-6.82",
+    "GSM8K (1,319)": "-0.08",
+    "HumanEval+ (164)": "0.61",
+    "IFEval (prompt-strict, 541)": "-3.33",
+    "MATH-500 (500)": "0.00",
+    "MBPP+ (378)": "-0.27",
+    "MGSM (11 languages, 2,750)": "0.40",
+    "MMLU-Pro (2,000)": "-1.85"
+  },
+  "prompts_listed": 11689,
+  "scope": "author model card rounded-score arithmetic; weighted figures illustrative, not per-prompt recomputation",
+  "server_effective_file_bits_per_nominal_parameter": "1.4532"
+}
