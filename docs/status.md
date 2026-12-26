@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X221](../runs/X221-dev-001/README.md): 112 further disjoint positions ×10 signed synthetic receipt variants; exact full224/224 valid, zero896 invalid, 4/4 gates. MAC-only accepts560 invalid; strict parser784. 1,120 receipts/4,480 outcomes, six controls/exact repeat, whole workers0.060/0.046s. Supplied state and synthetic keys, no actual authority. Next atomic persistent nonce/derived state and receipt recovery.
+
 - [X220](../runs/X220-dev-001/README.md): disjoint source positions, 1,344 scope variants; 4/5 gates failed valid coverage (0/336 framed current assertions), all896 nonassertions rejected. Exploratory one-way scores accept all896 invalid; bidirectionality abstains from every framed valid. Six controls and repeat exact. Prefer explicit typed authority rather than NLI as release gate. Next authenticated typed observation with freshness/replay checks.
 
 - [X219](../runs/X219-dev-001/README.md): actual guard-first NLI schedules, 672/672 guarded decisions and 768 logits identical; pairs 896→256 (−71.43%), median wall 12.366→3.817s (−69.13%), 4/4 gates, six controls. Reused X218 controlled fixture only. Next test unseen assertion vs quotation/scope and provenance.

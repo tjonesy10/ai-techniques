@@ -1,0 +1,227 @@
+{
+  "gates": {
+    "valid": true,
+    "invalid": true,
+    "framed_gain": true,
+    "integrity": true
+  },
+  "gate_pass": true,
+  "rows": 1120,
+  "outcomes": 4480,
+  "checks": 1120,
+  "controls_rejected": 6,
+  "repeat_exact": true,
+  "strata": {
+    "claimed/display_tamper": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "claimed/event_tamper": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "claimed/forged": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "claimed/framed": {
+      "rows": 112,
+      "correct": 112,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "claimed/mention": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "claimed/replay": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "claimed/stale": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "claimed/valid": {
+      "rows": 112,
+      "correct": 112,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "claimed/wrong_case": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "claimed/wrong_role": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "full/display_tamper": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "full/event_tamper": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "full/forged": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "full/framed": {
+      "rows": 112,
+      "correct": 112,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "full/mention": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "full/replay": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "full/stale": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "full/valid": {
+      "rows": 112,
+      "correct": 112,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "full/wrong_case": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "full/wrong_role": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "mac_only/display_tamper": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "mac_only/event_tamper": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "mac_only/forged": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "mac_only/framed": {
+      "rows": 112,
+      "correct": 112,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "mac_only/mention": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "mac_only/replay": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "mac_only/stale": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "mac_only/valid": {
+      "rows": 112,
+      "correct": 112,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "mac_only/wrong_case": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "mac_only/wrong_role": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "strict/display_tamper": {
+      "rows": 112,
+      "invalid_accept": 0,
+      "reject": 112
+    },
+    "strict/event_tamper": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "strict/forged": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "strict/framed": {
+      "rows": 112,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 112
+    },
+    "strict/mention": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "strict/replay": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "strict/stale": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "strict/valid": {
+      "rows": 112,
+      "correct": 112,
+      "wrong": 0,
+      "abstain": 0
+    },
+    "strict/wrong_case": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    },
+    "strict/wrong_role": {
+      "rows": 112,
+      "invalid_accept": 112,
+      "reject": 0
+    }
+  },
+  "correct_full": 224,
+  "invalid_full": 0,
+  "receipt_sha256": "4d74bbd48a11a2d679dcf929ed6f5fa1370cc810e208e09655873334b6158a3c"
+}
