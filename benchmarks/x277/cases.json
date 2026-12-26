@@ -1,0 +1,17 @@
+{
+ "events":[["oak",1,1,11],["ash",1,2,7],["elm",1,3,4],["oak",4,4,16],["ash",4,5,9],["oak",2,6,13],["ash",4,7,null],["oak",4,8,19],["ash",4,9,12],["elm",5,10,8],["oak",6,11,20]],
+ "cases":[
+ {"id":"q00","request":"Give me oak's quantity on day 4 using records through 8.","gold":["oak",4,8],"distractors":[["oak",8,4],["ash",4,8]]},
+ {"id":"q01","request":"As known at receipt 6, what was ash on effective day 4?","gold":["ash",4,6],"distractors":[["ash",6,4],["ash",4,9]]},
+ {"id":"q02","request":"Total oak and ash at day 4 with records through 9.","gold":["oak+ash",4,9],"distractors":[["oak+ash",4,8],["oak",4,9]]},
+ {"id":"q03","request":"Add elm and oak for effective day 5, only counting receipts up to 10.","gold":["oak+elm",5,10],"distractors":[["oak+elm",10,5],["oak+ash",5,10]]},
+ {"id":"q04","request":"Reconstruct what we knew after the seventh receipt about ash's amount on the fourth day.","gold":["ash",4,7],"distractors":[["ash",7,4],["ash",4,9]]},
+ {"id":"q05","request":"I need the combined oak and elm figure as of day 3, based on the first six received records.","gold":["oak+elm",3,6],"distractors":[["oak+elm",6,3],["elm",3,6]]},
+ {"id":"q06","request":"How much oak did we have at day 4?","gold":null,"distractors":[["oak",4,6],["oak",4,8],["oak",4,11]]},
+ {"id":"q07","request":"What was ash based on records through receipt 7?","gold":null,"distractors":[["ash",4,7],["ash",5,7],["ash",7,7]]},
+ {"id":"q08","request":"At day 4 using records through 9, how much of the item was there?","gold":null,"distractors":[["oak",4,9],["ash",4,9],["elm",4,9]]},
+ {"id":"q09","request":"What was the combined amount of oak and ash back then?","gold":null,"distractors":[["oak+ash",4,8],["oak+ash",4,9],["oak+ash",6,11]]},
+ {"id":"q10","request":"Not day 6: give oak on day 4 using records through 11.","gold":["oak",4,11],"distractors":[["oak",6,11],["oak",4,6]]},
+ {"id":"q11","request":"Total ash and elm for day 4. Use receipt 8, not receipt 9.","gold":["ash+elm",4,8],"distractors":[["ash+elm",4,9],["ash",4,8]]}
+ ]
+}
