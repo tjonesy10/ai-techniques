@@ -89,3 +89,10 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 - **FinQA** ([primary paper](https://aclanthology.org/2021.emnlp-main.300/), [pinned MIT-declared author repo](https://github.com/czyssrs/FinQA/tree/0f16e2867befa6840783e58be38c9efb9229d742)): 6,251/883/1,147 report-disjoint questions/numerical programs. Source reports retain provenance; local aggregate only. [X169](../runs/X169-heldout-001/README.md) question-only operator sequence test, not verified numerical answers.
 
 - **TAT-QA** ([pinned author repo](https://github.com/NExTplusplus/TAT-QA/tree/870accc41953dcde885aabeb963d94aabdc0fbc3), dataset CC BY 4.0 declared): 277 contexts/1663 released gold test questions with coordinate mappings; dev 278 contexts/1668. No gold modality, answer or mapping input to [X173](../runs/X173-heldout-001/README.md). Map coverage is not complete semantic evidence. Pinned hashes in run source manifest; local aggregate only.
+
+## HiTab: independently annotated hierarchical-table cells
+
+- **Resource ID:** R-hitab. [Microsoft HiTab](https://github.com/microsoft/HiTab/tree/d179602662b490249baf068a76fbe4137029126e); [paper](https://arxiv.org/abs/2108.06712v3). Pinned data files, corrected October 2025 test, exact raw table matrix coordinates, question-independent top/left header trees, quantity/entity links, formula references. Dataset labels corrected on 231 test items, but original annotation structure retained.
+- **License:** [C-UDA v1.0](https://github.com/microsoft/HiTab/blob/d179602662b490249baf068a76fbe4137029126e/LICENSE), computational use; redistribution has attribution and recipient agreement requirements. Raw data and detailed receipts remain local. No third-party code executed.
+- **Use:** Fully independent transfer evaluation of a frozen inexpensive pointer ranker, then order-sensitive formula grounding. Never use linked entities/quantities, formulas, source category or gold answers as inputs. Location retrieval is not complete semantic binding; evaluate annotation quality separately.
+- **Manifest:** [X176 source manifest](../runs/X176-heldout-001/source-manifest.json).

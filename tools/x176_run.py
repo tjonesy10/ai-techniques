@@ -32,6 +32,11 @@ def tree_cells(t,coords):
         out.append((i,j,' | '.join(row+col+[str(table[i][j])])))
     return out
 
+def question_text(value):
+    if isinstance(value,str):return value
+    assert isinstance(value,list) and len(value)==1 and isinstance(value[0],str)
+    return value[0]
+
 def train(src):
     xs=[]; ys=[]
     for x in json.loads(src.read_text()):
@@ -55,7 +60,7 @@ def main():
         rows=[];prep=score=tree_time=0.
         with zipfile.ZipFile(a.hitab/'tables.zip') as z:
             for line in (a.hitab/'test_samples_qualitycheck.jsonl').read_text().splitlines():
-                q=json.loads(line); t=json.loads(z.read('tables/raw/'+q['table_id']+'.json')); question=q['question']
+                q=json.loads(line); t=json.loads(z.read('tables/raw/'+q['table_id']+'.json')); question=question_text(q['question'])
                 start1=time.perf_counter();arms,scores,f=prev.features(question,t['texts']);coords=[x[:2] for x in arms['fill']]
                 ranks={k:prev.rank(coords,v) for k,v in scores.items()};prep+=time.perf_counter()-start1
                 start1=time.perf_counter(); ls=np.round(model.predict_proba(f)[:,1],8).tolist() if len(f) else [];ranks['learned']=prev.rank(coords,ls);score+=time.perf_counter()-start1

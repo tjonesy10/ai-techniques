@@ -57,7 +57,7 @@ def check(q,t,row):
         ranks=row['ranks'][arm]
         assert len(ranks)==min(10,len(coords)) and len({tuple(x[:2]) for x in ranks})==len(ranks)
         assert all(tuple(x[:2]) in set(coords) for x in ranks)
-        expect=bm25(q['question'],items[arm]) if arm!='learned' else sorted([[i,j,s] for (i,j),s in zip(coords,row['learned'])],key=lambda x:(-x[2],x[0],x[1]))[:10]
+        expect=bm25(run.question_text(q['question']),items[arm]) if arm!='learned' else sorted([[i,j,s] for (i,j),s in zip(coords,row['learned'])],key=lambda x:(-x[2],x[0],x[1]))[:10]
         assert ranks==expect
     return items,coords
 
@@ -92,7 +92,7 @@ def main():
                     texts={x[:2]:x[2] for x in items[arm]}
                     for k in (1,3,5,10):
                         chosen={tuple(x[:2]) for x in row['ranks'][arm][:k]}
-                        for group in ('all',q['table_source'],'year' if b.YEAR.search(q['question']) else 'no_year','arithmetic' if any(x not in ('none',) for x in q['aggregation']) else 'none'):
+                        for group in ('all',q['table_source'],'year' if b.YEAR.search(run.question_text(q['question'])) else 'no_year','arithmetic' if any(x not in ('none',) for x in q['aggregation']) else 'none'):
                             m=metrics[(kind,arm,k,group)]
                             m.update(dict(n=1,complete=int(g<=chosen),gold_items=len(g),retrieved_gold=len(g&chosen),items=len(chosen),selected_bytes=sum(len(texts[c].encode()) for c in chosen)))
     assert corruptions==6

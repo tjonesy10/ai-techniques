@@ -1,0 +1,3 @@
+# Execution deviations
+
+First frozen implementation crashed during feature extraction: one corrected-test question is a one-element list of strings instead of a string (1/1,584 total; 1,583 plain strings). No receipt or score file was written, no held-out aggregate outcomes observed. Fix: unwrap exact singleton string list, assert all other non-string types, preserve every case; evaluator uses same public-input type normalization. No changes to ranking, eligibility, thresholds, training, or source. Re-freeze implementation before rerunning. Initial failed training/feature extraction consumed elapsed time; report as failed setup, not a successful timing replicate.
