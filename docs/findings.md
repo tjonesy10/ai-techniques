@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 103 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 259 |
+| `experiments` | 260 |
 | `discoveries` | 27 |
-| `runs` | 253 |
-| `preregistrations` | 259 |
+| `runs` | 254 |
+| `preregistrations` | 260 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 259 (7 planned, 60 development completed, 39 held-out completed). Runs: 253 (248 completed, 5 aborted).
+Experiments: 260 (7 planned, 60 development completed, 39 held-out completed). Runs: 254 (249 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -319,3 +319,4 @@ A negative result is retained; it is not a missing experiment.
 | X257 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Blanket yes vs action identity vs full scope vs scope+issuer/revocation/expiry | Exact scoped approval and typed response boundary | 6/6 gates; strict 336/336 vs false eligible 44 blanket,32 action identity,12 scope-only; all retained 60 valid eligible, strict four exact approval releases. | not recorded | [run](../runs/X257-dev-001/README.md) · [protocol](delegation-scoped-approval-protocol.md) |
 | X258 | C | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q08 World m… | Recorded model attempts vs counterfactual typed policy gate | Counterfactual explicit policy gate on archived model attempts | 4/5 gates; baseline zero unauthorized attempts/effects, typed gate changes no outcomes, 2095/2124 author allowed completed. Reduction not established, no advantage demonstrated. | not recorded | [run](../runs/X258-retrospective-001/README.md) · [protocol](delegation-explicit-archive-protocol.md) |
 | X259 | C | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q08 World m… | Recorded calls vs pure-question filter vs pure+measurable diagnostic | Recorded question roles and post-approval candidate equivalence | 3/5 gates; pure-only retains50/56=89.29%, suppresses31/66=46.97% known non-equivalence, misses both adoption thresholds; pure measurable 35/85 non-equivalents retained. | not recorded | [run](../runs/X259-retrospective-001/README.md) · [protocol](delegation-postapproval-equivalence-protocol.md) |
+| X260 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Fixed option A and shortest parsed total instructions vs joint simulation | Finite text-world interpreter for short-horizon cooperative plans | 4/6 gates; 580/800 correct 72.5%, answered588/800 73.5%, conditional98.64%; baselines200/800 and208/800; 200/200 rotation-consistent incl abstain. Coverage and overall thresholds failed. | not recorded | [run](../runs/X260-dev-001/README.md) · [protocol](tandembench-short-protocol.md) |

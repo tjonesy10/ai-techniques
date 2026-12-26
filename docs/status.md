@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X260](../runs/X260-dev-001/README.md): first executable TandemBench short-horizon interpreter (800 presentations, 200 groups), 580/800 vs shortest208/fixed200; 588 answered (98.64% conditional), 100% rotation invariance incl abstentions. Misses 80% coverage and75% overall gates; alternate navigation agrees, physical engine shared. Fix empty wait grammar and independently replay transitions, not post hoc score. No model inference. 
+
 - Next fresh target: [TandemBench short-horizon interpreter](tandembench-short-horizon.md). Four public input/answer files pinned and downloaded; 800 finite no-continuation decision presentations, separate long-horizon and global-optimality tasks. Proposed design only; preregister before measuring. 
 
 - [X259](../runs/X259-retrospective-001/README.md): 227 recorded post-approval episodes; pure-role same-tool calls117/120 but only50/85 measurable candidate equivalent (35 non-equivalent,32 unmeasurable). Category filter retains50/56 (89.29%), suppresses31/66 (46.97%), fails both gates. 681 receipts,8 controls and exact repeat. Distinguish question role, scope and payload; next fresh decision collaboration benchmark. 

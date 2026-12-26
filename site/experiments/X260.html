@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X260: Finite text-world interpreter for short-horizon cooperative plans</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X260: Finite text-world interpreter for short-horizon cooperative plans</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade D — D single development run or weak verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Executable joint-state simulation improves author reference plan selection over superficial baselines without model inference.</p>
+<p><strong>Baseline.</strong> Fixed option A and shortest parsed total instructions vs joint simulation</p>
+<p><strong>Acceptance.</strong> &gt;=80% coverage, &gt;=75% overall, &gt;=15pp over both baselines, &gt;=90% rotation invariance; complete source/rotation and alternate-navigation audit, five corruptions and repeat</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q12: Can it identify and test improvements to its own components under controlled budgets?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X260-dev-001</code></p><p>4/6 gates; 580/800 correct 72.5%, answered588/800 73.5%, conditional98.64%; baselines200/800 and208/800; 200/200 rotation-consistent incl abstain. Coverage and overall thresholds failed.</p><p class='muted'>Report: runs/X260-dev-001/README.md</p><p class='muted'>Protocol: docs/tandembench-short-protocol.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

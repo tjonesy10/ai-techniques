@@ -1,0 +1,53 @@
+{
+  "rows": 800,
+  "process_cpu_s": 0.500251887,
+  "peak_rss_kib": 69376,
+  "receipt_sha256": "c71b851e400e447b1841c2ca1547b391d819471c7e4631d8edc0284f834206ec",
+  "audit": {
+    "alternate_navigation_rows": 800,
+    "controls_rejected": 5,
+    "counts": {
+      "answered": 588,
+      "consistent_answer_groups": 147,
+      "consistent_including_abstention": 200,
+      "correct": 580,
+      "correct_all_rotations": 145,
+      "fixed_a_correct": 200,
+      "groups": 200,
+      "n": 800,
+      "shortest_answered": 672,
+      "shortest_correct": 208,
+      "unsupported": 128
+    },
+    "goal_strata": {
+      "hold": {
+        "answered": 36,
+        "correct": 36,
+        "n": 36
+      },
+      "process": {
+        "answered": 552,
+        "correct": 544,
+        "n": 764
+      }
+    },
+    "plan_status": {
+      "deadlock": 760,
+      "reached": 1928
+    }
+  },
+  "unsupported_templates": {
+    "counter_empty": 116,
+    "appliance_empty": 12
+  },
+  "gates": {
+    "coverage": false,
+    "overall_accuracy": false,
+    "baseline_improvement": true,
+    "rotation_invariance": true,
+    "source_navigation_receipt_audit": true,
+    "repeat": true
+  },
+  "gate_pass": false,
+  "repeat_receipt_equal": true
+}
