@@ -73,6 +73,32 @@ Scope: X79 same pinned Qwen and eight WikiText-2 test chunks; PPL vs model file 
 | Q8_0 | [X79](../runs/) / RUN-X79-heldout-001 | 16.604 perplexity | 675710816 bytes | measured | yes | — |
 | Q4_K_M | [X79](../runs/) / RUN-X79-heldout-001 | 16.9996 perplexity | 491400032 bytes | measured | yes | — |
 
+## rare-write-retention-latency
+
+![rare-write-retention-latency frontier](frontier/rare-write-retention-latency.svg)
+
+Scope: X98 384 length256 sequences across three paired seeds, median seed median 128-row warm batch from supplied stream; excludes training and deployment; gate failed.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| exact | [X98](../runs/) / RUN-X98-dev-001 | 1.0 exact_final_vector_accuracy | 0.0009477830000150789 seconds | measured | yes | — |
+| window16 | [X98](../runs/) / RUN-X98-dev-001 | 0.0703125 exact_final_vector_accuracy | 5.425500000910688e-05 seconds | measured | yes | — |
+| vanilla | [X98](../runs/) / RUN-X98-dev-001 | 0.17708333333333334 exact_final_vector_accuracy | 0.005976185000008627 seconds | measured | no | FP-X98-rare-write-retention-latency-exact |
+| gated | [X98](../runs/) / RUN-X98-dev-001 | 0.08333333333333333 exact_final_vector_accuracy | 0.013103956999998445 seconds | measured | no | FP-X98-rare-write-retention-latency-exact, FP-X98-rare-write-retention-latency-vanilla |
+
+## rare-write-retention-payload
+
+![rare-write-retention-payload frontier](frontier/rare-write-retention-payload.svg)
+
+Scope: X98 length256 final exact-vector accuracy vs per-sequence array bytes parameters plus state; replay 16 event bytes excluding pointer/runtime/input buffers; gate failed.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| exact | [X98](../runs/) / RUN-X98-dev-001 | 1.0 exact_final_vector_accuracy | 8 bytes | estimated | yes | — |
+| window16 | [X98](../runs/) / RUN-X98-dev-001 | 0.0703125 exact_final_vector_accuracy | 16 bytes | estimated | no | FP-X98-rare-write-retention-payload-exact |
+| vanilla | [X98](../runs/) / RUN-X98-dev-001 | 0.17708333333333334 exact_final_vector_accuracy | 14912 bytes | estimated | no | FP-X98-rare-write-retention-payload-exact |
+| gated | [X98](../runs/) / RUN-X98-dev-001 | 0.08333333333333333 exact_final_vector_accuracy | 27456 bytes | estimated | no | FP-X98-rare-write-retention-payload-exact, FP-X98-rare-write-retention-payload-vanilla |
+
 ## register-stream-latency
 
 ![register-stream-latency frontier](frontier/register-stream-latency.svg)

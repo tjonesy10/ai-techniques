@@ -19,11 +19,12 @@
   </nav>
 </header>
 <main>
-<p class='muted'>Grade — — ungraded planned work</p>
+<p class='muted'>Grade C — C development with independent verification</p>
 <div class='card'><h2>Hypothesis</h2><p>Learned gating preserves dormant values over distractor streams much longer than training while maintaining volatile registers.</p>
 <p><strong>Baseline.</strong> Matched width32 vanilla tanh RNN, exact overwrite, exact last-16 replay.</p>
 <p><strong>Acceptance.</strong> Gated at length256 &gt;=95% dormant and full exact in every seed, &gt;=5pp higher mean full exact than vanilla, length16 &lt;=1pp loss.</p></div>
 <div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X98-dev-001</code></p><p>Gate failed. Rare-write length256 exact full state: exact overwrite 384/384 (100%), last16 replay 27/384 (7.03%), vanilla 68/384 (17.71%), gated 32/384 (8.33%). Dormant-only exact: exact384, window27, vanilla83 (21.61%), gated43 (11.20%). Gated worse than vanilla in every seed at length256 and lost 1.82pp at length16; extra gate nearly doubled payload and more than doubled warm latency (13.10 vs 5.98ms per 128 sequences). Learned models still managed volatile state better than dormant state. Prefer exact structured state for known write semantics; a longer sequence alone does not establish memory retention.</p><p class='muted'>Report: runs/X98-dev-001/README.md</p><p class='muted'>Protocol: docs/rare-write-retention-proving-ground.md</p><p>Wall power: ; energy joules: </p></div>
 </main>
 <footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
 </body>

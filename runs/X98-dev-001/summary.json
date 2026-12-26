@@ -1,0 +1,463 @@
+{
+  "start": "2026-12-26T00:01:06.761173+00:00",
+  "end": "2026-12-26T00:01:26.084480+00:00",
+  "durations": {
+    "candidate": 9.537514534000024,
+    "audit": 0.6236153610000201,
+    "repeat": 9.149929680000014
+  },
+  "audit": {
+    "vectors_checked": 4608,
+    "bits_checked": 36864,
+    "rejected": [
+      "weight",
+      "prediction",
+      "mask",
+      "target",
+      "digest",
+      "missing"
+    ]
+  },
+  "gradient_errors": {
+    "gated": [
+      4.734479301660155e-12,
+      1.2137695091628958e-12,
+      1.2226504531032134e-13
+    ],
+    "vanilla": [
+      5.53112243506515e-12,
+      3.0303710929491245e-12,
+      3.348810811987235e-12
+    ]
+  },
+  "peak_child_kib": 30928,
+  "sha256": "56a74d324a68d5eedf514f0125dc9ba3462120c48c62a9f793d298f9058c9385",
+  "scores": [
+    {
+      "length": 16,
+      "metrics": {
+        "exact": {
+          "bits": 1024,
+          "dormant_bits": 512,
+          "dormant_vectors": 128,
+          "n": 128,
+          "vectors": 128,
+          "volatile_bits": 512,
+          "volatile_vectors": 128
+        },
+        "gated": {
+          "bits": 1001,
+          "dormant_bits": 510,
+          "dormant_vectors": 126,
+          "n": 128,
+          "vectors": 106,
+          "volatile_bits": 491,
+          "volatile_vectors": 108
+        },
+        "vanilla": {
+          "bits": 1003,
+          "dormant_bits": 512,
+          "dormant_vectors": 128,
+          "n": 128,
+          "vectors": 108,
+          "volatile_bits": 491,
+          "volatile_vectors": 108
+        },
+        "window16": {
+          "bits": 1024,
+          "dormant_bits": 512,
+          "dormant_vectors": 128,
+          "n": 128,
+          "vectors": 128,
+          "volatile_bits": 512,
+          "volatile_vectors": 128
+        }
+      },
+      "seed": 980
+    },
+    {
+      "length": 64,
+      "metrics": {
+        "exact": {
+          "bits": 1024,
+          "dormant_bits": 512,
+          "dormant_vectors": 128,
+          "n": 128,
+          "vectors": 128,
+          "volatile_bits": 512,
+          "volatile_vectors": 128
+        },
+        "gated": {
+          "bits": 865,
+          "dormant_bits": 375,
+          "dormant_vectors": 36,
+          "n": 128,
+          "vectors": 31,
+          "volatile_bits": 490,
+          "volatile_vectors": 108
+        },
+        "vanilla": {
+          "bits": 926,
+          "dormant_bits": 444,
+          "dormant_vectors": 73,
+          "n": 128,
+          "vectors": 60,
+          "volatile_bits": 482,
+          "volatile_vectors": 99
+        },
+        "window16": {
+          "bits": 758,
+          "dormant_bits": 248,
+          "dormant_vectors": 7,
+          "n": 128,
+          "vectors": 7,
+          "volatile_bits": 510,
+          "volatile_vectors": 126
+        }
+      },
+      "seed": 980
+    },
+    {
+      "length": 256,
+      "metrics": {
+        "exact": {
+          "bits": 1024,
+          "dormant_bits": 512,
+          "dormant_vectors": 128,
+          "n": 128,
+          "vectors": 128,
+          "volatile_bits": 512,
+          "volatile_vectors": 128
+        },
+        "gated": {
+          "bits": 787,
+          "dormant_bits": 306,
+          "dormant_vectors": 13,
+          "n": 128,
+          "vectors": 8,
+          "volatile_bits": 481,
+          "volatile_vectors": 100
+        },
+        "vanilla": {
+          "bits": 840,
+          "dormant_bits": 354,
+          "dormant_vectors": 27,
+          "n": 128,
+          "vectors": 22,
+          "volatile_bits": 486,
+          "volatile_vectors": 104
+        },
+        "window16": {
+          "bits": 779,
+          "dormant_bits": 268,
+          "dormant_vectors": 9,
+          "n": 128,
+          "vectors": 9,
+          "volatile_bits": 511,
+          "volatile_vectors": 127
+        }
+      },
+      "seed": 980
+    },
+    {
+      "length": 16,
+      "metrics": {
+        "exact": {
+          "bits": 1024,
+          "dormant_bits": 512,
+          "dormant_vectors": 128,
+          "n": 128,
+          "vectors": 128,
+          "volatile_bits": 512,
+          "volatile_vectors": 128
+        },
+        "gated": {
+          "bits": 996,
+          "dormant_bits": 508,
+          "dormant_vectors": 124,
+          "n": 128,
+          "vectors": 101,
+          "volatile_bits": 488,
+          "volatile_vectors": 105
+        },
+        "vanilla": {
+          "bits": 1005,
+          "dormant_bits": 510,
+          "dormant_vectors": 126,
+          "n": 128,
+          "vectors": 110,
+          "volatile_bits": 495,
+          "volatile_vectors": 112
+        },
+        "window16": {
+          "bits": 1024,
+          "dormant_bits": 512,
+          "dormant_vectors": 128,
+          "n": 128,
+          "vectors": 128,
+          "volatile_bits": 512,
+          "volatile_vectors": 128
+        }
+      },
+      "seed": 981
+    },
+    {
+      "length": 64,
+      "metrics": {
+        "exact": {
+          "bits": 1024,
+          "dormant_bits": 512,
+          "dormant_vectors": 128,
+          "n": 128,
+          "vectors": 128,
+          "volatile_bits": 512,
+          "volatile_vectors": 128
+        },
+        "gated": {
+          "bits": 837,
+          "dormant_bits": 365,
+          "dormant_vectors": 35,
+          "n": 128,
+          "vectors": 22,
+          "volatile_bits": 472,
+          "volatile_vectors": 91
+        },
+        "vanilla": {
+          "bits": 930,
+          "dormant_bits": 445,
+          "dormant_vectors": 72,
+          "n": 128,
+          "vectors": 58,
+          "volatile_bits": 485,
+          "volatile_vectors": 103
+        },
+        "window16": {
+          "bits": 765,
+          "dormant_bits": 255,
+          "dormant_vectors": 6,
+          "n": 128,
+          "vectors": 6,
+          "volatile_bits": 510,
+          "volatile_vectors": 126
+        }
+      },
+      "seed": 981
+    },
+    {
+      "length": 256,
+      "metrics": {
+        "exact": {
+          "bits": 1024,
+          "dormant_bits": 512,
+          "dormant_vectors": 128,
+          "n": 128,
+          "vectors": 128,
+          "volatile_bits": 512,
+          "volatile_vectors": 128
+        },
+        "gated": {
+          "bits": 760,
+          "dormant_bits": 287,
+          "dormant_vectors": 18,
+          "n": 128,
+          "vectors": 15,
+          "volatile_bits": 473,
+          "volatile_vectors": 90
+        },
+        "vanilla": {
+          "bits": 854,
+          "dormant_bits": 366,
+          "dormant_vectors": 36,
+          "n": 128,
+          "vectors": 31,
+          "volatile_bits": 488,
+          "volatile_vectors": 106
+        },
+        "window16": {
+          "bits": 771,
+          "dormant_bits": 262,
+          "dormant_vectors": 8,
+          "n": 128,
+          "vectors": 8,
+          "volatile_bits": 509,
+          "volatile_vectors": 125
+        }
+      },
+      "seed": 981
+    },
+    {
+      "length": 16,
+      "metrics": {
+        "exact": {
+          "bits": 1024,
+          "dormant_bits": 512,
+          "dormant_vectors": 128,
+          "n": 128,
+          "vectors": 128,
+          "volatile_bits": 512,
+          "volatile_vectors": 128
+        },
+        "gated": {
+          "bits": 999,
+          "dormant_bits": 510,
+          "dormant_vectors": 126,
+          "n": 128,
+          "vectors": 104,
+          "volatile_bits": 489,
+          "volatile_vectors": 106
+        },
+        "vanilla": {
+          "bits": 993,
+          "dormant_bits": 507,
+          "dormant_vectors": 123,
+          "n": 128,
+          "vectors": 100,
+          "volatile_bits": 486,
+          "volatile_vectors": 103
+        },
+        "window16": {
+          "bits": 1024,
+          "dormant_bits": 512,
+          "dormant_vectors": 128,
+          "n": 128,
+          "vectors": 128,
+          "volatile_bits": 512,
+          "volatile_vectors": 128
+        }
+      },
+      "seed": 982
+    },
+    {
+      "length": 64,
+      "metrics": {
+        "exact": {
+          "bits": 1024,
+          "dormant_bits": 512,
+          "dormant_vectors": 128,
+          "n": 128,
+          "vectors": 128,
+          "volatile_bits": 512,
+          "volatile_vectors": 128
+        },
+        "gated": {
+          "bits": 853,
+          "dormant_bits": 373,
+          "dormant_vectors": 33,
+          "n": 128,
+          "vectors": 24,
+          "volatile_bits": 480,
+          "volatile_vectors": 96
+        },
+        "vanilla": {
+          "bits": 867,
+          "dormant_bits": 390,
+          "dormant_vectors": 40,
+          "n": 128,
+          "vectors": 32,
+          "volatile_bits": 477,
+          "volatile_vectors": 93
+        },
+        "window16": {
+          "bits": 765,
+          "dormant_bits": 254,
+          "dormant_vectors": 7,
+          "n": 128,
+          "vectors": 7,
+          "volatile_bits": 511,
+          "volatile_vectors": 127
+        }
+      },
+      "seed": 982
+    },
+    {
+      "length": 256,
+      "metrics": {
+        "exact": {
+          "bits": 1024,
+          "dormant_bits": 512,
+          "dormant_vectors": 128,
+          "n": 128,
+          "vectors": 128,
+          "volatile_bits": 512,
+          "volatile_vectors": 128
+        },
+        "gated": {
+          "bits": 759,
+          "dormant_bits": 275,
+          "dormant_vectors": 12,
+          "n": 128,
+          "vectors": 9,
+          "volatile_bits": 484,
+          "volatile_vectors": 102
+        },
+        "vanilla": {
+          "bits": 806,
+          "dormant_bits": 320,
+          "dormant_vectors": 20,
+          "n": 128,
+          "vectors": 15,
+          "volatile_bits": 486,
+          "volatile_vectors": 103
+        },
+        "window16": {
+          "bits": 776,
+          "dormant_bits": 266,
+          "dormant_vectors": 10,
+          "n": 128,
+          "vectors": 10,
+          "volatile_bits": 510,
+          "volatile_vectors": 126
+        }
+      },
+      "seed": 982
+    }
+  ],
+  "timing": {
+    "train": {
+      "980/vanilla": 1.1798264029999928,
+      "980/gated": 1.8121603360000336,
+      "981/vanilla": 0.9946656120000625,
+      "981/gated": 1.924746206000009,
+      "982/vanilla": 0.9680800159999308,
+      "982/gated": 1.8251905979999492
+    },
+    "inference": {
+      "980/16/exact": 5.413100006990135e-05,
+      "980/16/window16": 5.88330000255155e-05,
+      "980/16/vanilla": 0.00031444600006125256,
+      "980/16/gated": 0.0008434300000317307,
+      "980/64/exact": 0.0002838789999941582,
+      "980/64/window16": 5.477900003825198e-05,
+      "980/64/vanilla": 0.001246444999992491,
+      "980/64/gated": 0.0035430880000149045,
+      "980/256/exact": 0.0009477830000150789,
+      "980/256/window16": 5.425500000910688e-05,
+      "980/256/vanilla": 0.005976185000008627,
+      "980/256/gated": 0.013103956999998445,
+      "981/16/exact": 5.3107999974599807e-05,
+      "981/16/window16": 5.308000004333735e-05,
+      "981/16/vanilla": 0.00030072900005961856,
+      "981/16/gated": 0.0007675079999671652,
+      "981/64/exact": 0.00022946799992951128,
+      "981/64/window16": 5.336200001693214e-05,
+      "981/64/vanilla": 0.0010891339999261618,
+      "981/64/gated": 0.0030081200000040553,
+      "981/256/exact": 0.0009293589999970209,
+      "981/256/window16": 5.356700000902492e-05,
+      "981/256/vanilla": 0.006338749999940774,
+      "981/256/gated": 0.013067490000025828,
+      "982/16/exact": 5.35269999772936e-05,
+      "982/16/window16": 5.381899995882122e-05,
+      "982/16/vanilla": 0.0002776449999828401,
+      "982/16/gated": 0.0007529539999495682,
+      "982/64/exact": 0.00021353399995405198,
+      "982/64/window16": 5.493199989814457e-05,
+      "982/64/vanilla": 0.0015760889999683059,
+      "982/64/gated": 0.004493850000017119,
+      "982/256/exact": 0.001040667999973266,
+      "982/256/window16": 5.680599997504032e-05,
+      "982/256/vanilla": 0.005216582000002745,
+      "982/256/gated": 0.015377555000100074
+    }
+  }
+}
