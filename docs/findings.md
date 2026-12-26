@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 85 |
 | `architectures` | 65 |
 | `relationships` | 43 |
-| `experiments` | 157 |
+| `experiments` | 159 |
 | `discoveries` | 26 |
-| `runs` | 151 |
-| `preregistrations` | 157 |
+| `runs` | 152 |
+| `preregistrations` | 159 |
 | `replications` | 5 |
 | `frontier_points` | 249 |
 
-Experiments: 157 (7 planned, 60 development completed, 39 held-out completed). Runs: 151 (148 completed, 3 aborted).
+Experiments: 159 (8 planned, 60 development completed, 39 held-out completed). Runs: 152 (149 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -217,3 +217,5 @@ A negative result is retained; it is not a missing experiment.
 | X155 | D | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Plain three-block causal byte transformer, independent site tables and equal-capacity shared table. | Learned shared N-gram tables versus independent per-site tables | completed | not recorded | [run](../runs/X155-heldout-001/README.md) · [protocol](ngram-table-sharing-protocol.md) |
 | X156 | D | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Separate three 512x16 tables; shared 512/768/1536; packed 512x48 identical logical layout. | Shared N-gram capacity frontier with packing-only matched control | completed | not recorded | [run](../runs/X156-heldout-001/README.md) · [protocol](ngram-table-capacity-sweep-protocol.md) |
 | X157 | D | — | Q04 Critical thinking; Q09 Initiative and coordination; Q13 Computational and o… | Immediate ask, cost-ordered read, greedy effect-entropy per cost | Cost-bounded active evidence recovery before clarification | completed | not recorded | [run](../runs/X157-dev-001/README.md) · [protocol](active-argument-evidence-policy-protocol.md) |
+| X158 | D | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Separate512×3; shared768 original hash; reserved384 and reserved576 shared768 | Training-only frequent-pair reservation at matched shared table capacity | completed | not recorded | [run](../runs/X158-heldout-001/README.md) · [protocol](ngram-frequency-collision-protocol.md) |
+| X159 | — | — | Q04 Critical thinking; Q09 Initiative and coordination; Q13 Computational and o… | Fixed lexical and learned target-only vs context-aware under matched span candidate generation, privileged correct tool and slot | Typed argument source-span grounding on unseen external domains | planned | — | planned; no run |

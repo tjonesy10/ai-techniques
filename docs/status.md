@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X158](../runs/X158-heldout-001/README.md): trained frequent-pair reservation beats equal-capacity shared hash by .01996 nats all fresh seeds, separate by .01739; table −50%, model+dictionary −9.7% vs separate; heldout input collision occurrence 45.35%→3.56%, fit+prep +7.4% vs shared. RSS slightly higher; all gates pass, 14 receipts, 10 corruptions, exact repeat.
+
 - [X156](../runs/X156-heldout-001/README.md): primary shared-1024 passes fresh three-seed noninferiority with −.00478 nats mean NLL, 33.3% lower table bytes, 6.9% lower parameter bytes, fit +6.0%, no RSS reduction. Packed layout exactly matches separate logical table and losses; 20 receipts, 8 corruptions, repeat exact. Exploratory shared-768 passes quality but needs new registration; matched hash assignment / actual I/O next.
 - [X157](../runs/X157-dev-001/README.md): typed active evidence planning 432/576 no-reply accepted terminal outcomes vs greedy 359, 30.5% lower assumed weighted cost, no wrong/forbidden/budget effects; all 4,608 outcomes audited; exact repeat. No real-world observation model/semantic extraction. Next misspecified evidence and fresh text bridge.
 
