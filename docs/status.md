@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Next bounded experiment: [X120](open-set-entity-clarification-experiment.md), convert disjoint WDC records into real catalog retrieval with open-set unknowns, simulated clarification, and review budget.
+
 - Latest completed work: [X119](../runs/X119-dev-001/README.md) Unseen lexical F1 0.5106, combined 0.5000, dense 0.3354; no calibrated positive gate qualifies. Source audit failed: seen 35 and half 1664 contaminated pairs; full-unseen zero. All gates fail. Diagnostic audit and exact full repeat; new identity validation work next.
 
 - Latest completed work: [X118](../runs/X118-heldout-001/README.md) Old oracle 7/18 (both prior free generators 0/18); fresh oracle/retrieved 9/8 of20; gated retrieved 0 correct / 0 wrong / 20 abstain. Gates {'old_oracle': False, 'fresh_oracle': False, 'fresh_retrieved': True, 'fresh_gate': False}. Separate span proposal from current-state verification.
