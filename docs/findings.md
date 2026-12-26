@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 184 |
-| `techniques` | 183 |
+| `papers` | 185 |
+| `techniques` | 184 |
 | `results` | 152 |
 | `limitations` | 129 |
-| `artifacts` | 96 |
+| `artifacts` | 97 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 242 |
+| `experiments` | 243 |
 | `discoveries` | 27 |
-| `runs` | 236 |
-| `preregistrations` | 242 |
+| `runs` | 237 |
+| `preregistrations` | 243 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 242 (7 planned, 60 development completed, 39 held-out completed). Runs: 236 (231 completed, 5 aborted).
+Experiments: 243 (7 planned, 60 development completed, 39 held-out completed). Runs: 237 (232 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -302,3 +302,4 @@ A negative result is retained; it is not a missing experiment.
 | X240 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Frozen X238 regex parser and X239 first-two amounts selection | Fresh explicit numeric role binding and conflict abstention | 4/5 gates; typed21/24,1 wrong,95.45% precision,87.5% recall vs regex10/24 zero wrong, first-two14/24 10 wrong. Fails zero incorrect. | not recorded | [run](../runs/X240-heldout-001/README.md) · [protocol](cooperation-typed-role-binding-transfer.md) |
 | X241 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | All source candidate pairs, nearest span per type, fixed logistic 0.5/0.9 | Scientific quantity-scope relation linking with supplied spans | 4/5 gates: F1 80.48 vs 72.79; high confidence precision 93.45 vs 95 target, recall 54.69. Ten article nonoverlap slice F1 81.85 vs 74.02. | not recorded | [run](../runs/X241-heldout-001/README.md) · [protocol](measeval-quantity-scope-protocol.md) |
 | X242 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Nearest; fixed logistic pair and exact-set thresholds 0.5/0.9 | Article-disjoint calibrated pair and complete-set selective quantity linking | 2/6 gates. Pair 0.95 206 correct/15 wrong,93.21% precision,37.39% recall. Full-set selected abstain all; fixed 0.9 correct 60/75. | not recorded | [run](../runs/X242-heldout-001/README.md) · [protocol](measeval-calibrated-set-protocol.md) |
+| X243 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Numeric membership of supplied values; exact individual scope-link check; full request-inventory census | Explicit complete-scope certificate on pinned SEC companyfacts | 7/7 gates: 31 valid and 353 invalid exact; numeric membership321 wrong, scoped link65 wrong; 64 same-value wrong-scope controls. One genuine missing, no genuine conflict. | not recorded | [run](../runs/X243-heldout-001/README.md) · [protocol](sec-closed-scope-certificate-protocol.md) |

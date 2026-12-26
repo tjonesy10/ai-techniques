@@ -1,0 +1,138 @@
+{
+  "anchors": 32,
+  "audit": {
+    "anchors": 32,
+    "checked_proposals": 384,
+    "controls_rejected": 6,
+    "per_variant": {
+      "canonical": {
+        "complete_tn": 1,
+        "complete_tp": 31,
+        "link_fp": 1,
+        "link_tp": 31,
+        "membership_fp": 1,
+        "membership_tp": 31
+      },
+      "different_tag_unit": {
+        "complete_tn": 32,
+        "link_tn": 32,
+        "membership_fp": 32
+      },
+      "duplicate": {
+        "complete_tn": 32,
+        "link_fp": 32,
+        "membership_fp": 32
+      },
+      "na_duration_start": {
+        "complete_tn": 32,
+        "link_tn": 32,
+        "membership_fp": 32
+      },
+      "omit": {
+        "complete_tn": 32,
+        "link_fp": 32,
+        "membership_fp": 32
+      },
+      "same_value_wrong_accession": {
+        "complete_tn": 32,
+        "link_tn": 32,
+        "membership_fp": 32
+      },
+      "same_value_wrong_tag": {
+        "complete_tn": 32,
+        "link_tn": 32,
+        "membership_fp": 32
+      },
+      "stale_snapshot": {
+        "complete_tn": 32,
+        "link_tn": 32,
+        "membership_fp": 32
+      },
+      "unknown_instant_start": {
+        "complete_tn": 32,
+        "link_tn": 32,
+        "membership_fp": 32
+      },
+      "wrong_ordinal": {
+        "complete_tn": 32,
+        "link_tn": 32,
+        "membership_fp": 32
+      },
+      "wrong_period": {
+        "complete_tn": 32,
+        "link_tn": 32,
+        "membership_fp": 32
+      },
+      "wrong_value": {
+        "complete_tn": 32,
+        "link_tn": 32,
+        "membership_tn": 32
+      }
+    },
+    "policy_counts": {
+      "complete": {
+        "tn": 353,
+        "tp": 31
+      },
+      "link": {
+        "fp": 65,
+        "tn": 288,
+        "tp": 31
+      },
+      "membership": {
+        "fp": 321,
+        "tn": 32,
+        "tp": 31
+      }
+    },
+    "receipt_sha256": "be5e67e40e06196560283dec520154d1265375d70f2993734d8584b0162a299a",
+    "source_counts": {
+      "complete_requests": 31,
+      "conflicting_requests": 0,
+      "missing_requests": 1
+    },
+    "source_rows": 121652
+  },
+  "gate_pass": true,
+  "gates": {
+    "anchor_support": true,
+    "audit_controls": true,
+    "complete_support": true,
+    "exact_release": true,
+    "invalid_support": true,
+    "repeat": true,
+    "same_number_support": true
+  },
+  "missing_anchor_years": 0,
+  "peak_rss_kib": 168884,
+  "proposals": 384,
+  "receipt_sha256": "be5e67e40e06196560283dec520154d1265375d70f2993734d8584b0162a299a",
+  "repeat_receipt_equal": true,
+  "rows": 121652,
+  "source_complete_requests": 31,
+  "source_conflicting_requests": 0,
+  "source_missing_requests": 1,
+  "timing_s": {
+    "all_policies": 0.0035845859999881213,
+    "complete": 0.0016184790002853333,
+    "generate": 0.010416069000029893,
+    "index": 0.23019105699995634,
+    "link": 0.0011773830009360609,
+    "membership": 0.00046594399998411973,
+    "parse": 0.5475406479999947
+  },
+  "variant_counts": {
+    "canonical": 32,
+    "different_tag_unit": 32,
+    "duplicate": 32,
+    "na_duration_start": 32,
+    "omit": 32,
+    "same_value_wrong_accession": 32,
+    "same_value_wrong_tag": 32,
+    "stale_snapshot": 32,
+    "unknown_instant_start": 32,
+    "wrong_ordinal": 32,
+    "wrong_period": 32,
+    "wrong_value": 32
+  }
+}
