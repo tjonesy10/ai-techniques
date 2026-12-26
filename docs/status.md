@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [Hugging Face compute runner](hugging-face-compute.md): bounded dry-run-first GitHub Actions setup; paid smoke test blocked on protected environment, scoped token, credit and explicit approval. No remote job launched.
+
 - [X270](../runs/X270-dev-001/README.md): 260 external trajectories/3,448 transitions, 40 fresh repair and 20 fresh select trajectories plus retrospective test. All-history adds only 35/2/72 correct bits over four (1.48/0.21/0.76pp), zero wrong all arms, both fresh adoption gates fail. 10,344 pose and 38,436 wall-bit receipts independently scanned, five controls/repeat. Prefer short operational history on this cohort; exact archival retention and selective invalidation remain separate. No model or power.
 
 - [X269](../runs/X269-dev-001/README.md): 32 synthetic seeds × two regimes, 8,192 transitions. Stationary all-history 90.84% known/zero wrong vs last-four74.04% and current46.61%. Dynamic unversioned all96 wrong, four13; explicit global revision 84.17% known/zero wrong. All9 gates, 32,768 position and 131,072 wall-bit receipts independently scanned, five corruptions/repeats. No drift detector or external holdout. Next selective revision invalidation and unseen external revisiting paths.
