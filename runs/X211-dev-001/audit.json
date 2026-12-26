@@ -1,0 +1,142 @@
+{
+  "audit_s": 13.127323579999938,
+  "by_seed": {
+    "1007": 779,
+    "4242": 639,
+    "9828": 709
+  },
+  "controls": 6,
+  "cutoffs": 42,
+  "fallbacks": {
+    "alien": 2127,
+    "clean": 0,
+    "duplicate": 2127,
+    "mutated": 2127,
+    "stale": 2127
+  },
+  "gate_pass": true,
+  "gates": {
+    "audit": true,
+    "clean_cost": true,
+    "exact": true,
+    "faults": true
+  },
+  "overhead": {
+    "1007": {
+      "ingest_bytes": 157620,
+      "ingest_rows": 584,
+      "peak_head_digest_payload_bytes": 4182,
+      "peak_index_payload_bytes": 157620
+    },
+    "4242": {
+      "ingest_bytes": 126411,
+      "ingest_rows": 469,
+      "peak_head_digest_payload_bytes": 3772,
+      "peak_index_payload_bytes": 126411
+    },
+    "9828": {
+      "ingest_bytes": 138984,
+      "ingest_rows": 515,
+      "peak_head_digest_payload_bytes": 4059,
+      "peak_index_payload_bytes": 138984
+    }
+  },
+  "peak_rss_kib": 56512,
+  "policy_outcomes": 31905,
+  "queries": 2127,
+  "receipt_sha256": "9dfc9e118894c51cda71e4e9ad79e4d653313e8f1fd810add4586e970d878b4e",
+  "repeat_exact": true,
+  "totals": {
+    "alien/full": {
+      "bytes": 165219101,
+      "correct": 2127,
+      "queries": 2127,
+      "rows": 614338
+    },
+    "alien/unverified": {
+      "bytes": 2208994,
+      "correct": 0,
+      "queries": 2127,
+      "rows": 8344
+    },
+    "alien/verified": {
+      "bytes": 167428095,
+      "correct": 2127,
+      "queries": 2127,
+      "rows": 622682
+    },
+    "clean/full": {
+      "bytes": 165219101,
+      "correct": 2127,
+      "queries": 2127,
+      "rows": 614338
+    },
+    "clean/unverified": {
+      "bytes": 2240230,
+      "correct": 2127,
+      "queries": 2127,
+      "rows": 8344
+    },
+    "clean/verified": {
+      "bytes": 2240230,
+      "correct": 2127,
+      "queries": 2127,
+      "rows": 8344
+    },
+    "duplicate/full": {
+      "bytes": 165219101,
+      "correct": 2127,
+      "queries": 2127,
+      "rows": 614338
+    },
+    "duplicate/unverified": {
+      "bytes": 2813851,
+      "correct": 0,
+      "queries": 2127,
+      "rows": 10471
+    },
+    "duplicate/verified": {
+      "bytes": 168032952,
+      "correct": 2127,
+      "queries": 2127,
+      "rows": 624809
+    },
+    "mutated/full": {
+      "bytes": 165219101,
+      "correct": 2127,
+      "queries": 2127,
+      "rows": 614338
+    },
+    "mutated/unverified": {
+      "bytes": 2257246,
+      "correct": 0,
+      "queries": 2127,
+      "rows": 8344
+    },
+    "mutated/verified": {
+      "bytes": 167476347,
+      "correct": 2127,
+      "queries": 2127,
+      "rows": 622682
+    },
+    "stale/full": {
+      "bytes": 165219101,
+      "correct": 2127,
+      "queries": 2127,
+      "rows": 614338
+    },
+    "stale/unverified": {
+      "bytes": 1666609,
+      "correct": 0,
+      "queries": 2127,
+      "rows": 6217
+    },
+    "stale/verified": {
+      "bytes": 166885710,
+      "correct": 2127,
+      "queries": 2127,
+      "rows": 620555
+    }
+  },
+  "verified_rows": 10635
+}

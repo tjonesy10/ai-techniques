@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 60 |
 | `experiments` | 211 |
 | `discoveries` | 27 |
-| `runs` | 204 |
+| `runs` | 205 |
 | `preregistrations` | 211 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 211 (8 planned, 60 development completed, 39 held-out completed). Runs: 204 (199 completed, 5 aborted).
+Experiments: 211 (7 planned, 60 development completed, 39 held-out completed). Runs: 205 (200 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -270,4 +270,4 @@ A negative result is retained; it is not a missing experiment.
 | X208 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X206 aborted build, X204 matched publisher FP32 and QUINT8 diagnostic | Static QDQ calibration retry with accumulation limit disabled | 3/4 gates. Bit-exact padding/peer/order/repeat, model 25.22% FP32 bytes, 16/24 decisions agree with FP32; fails >=22/24 gate. No observed historical speed gain. | not recorded | [run](../runs/X208-heldout-001/README.md) · [protocol](static-qdq-calibrator-retry-protocol.md) |
 | X209 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X204 FP32/QUINT8 and X208 static S8S8 | Weight-only four-bit MatMul with FP32 activations | 4/4 gates: byte-exact interventions/repeat, 22/24 FP32 agreement, 55.18% FP32 model bytes; historical CPU slower. Next full census. | not recorded | [run](../runs/X209-heldout-001/README.md) · [protocol](weight-only-nbits-invariance-protocol.md) |
 | X210 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Contemporary FP32 global and W4 lexical | Full workload weight-only qualification | 3/5 gates: exact invariance and scheduling, but W4 quality and joint size/time fail. FP32 global preferred. | not recorded | [run](../runs/X210-heldout-001/README.md) · [protocol](weight-only-full-schedule-protocol.md) |
-| X211 | — | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Per-query raw full prefix scan and unverified case index | Source-bound case memory on external vendor work tapes | planned | — | planned; no run |
+| X211 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Per-query raw full prefix scan and unverified case index | Source-bound case memory on external vendor work tapes | 4/4 gates: zero wrong verified projections, all 8508 faults held/replayed; 98.64% fewer clean logical bytes. | not recorded | [run](../runs/X211-dev-001/README.md) · [protocol](vendor-case-source-replay-protocol.md) |

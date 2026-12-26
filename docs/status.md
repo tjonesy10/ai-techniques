@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X211](../runs/X211-dev-001/README.md): three external public VO tapes, 2,127 observed case contexts. Verified source index 10,635/10,635 correct; all8,508 injected faults replay, clean bytes 2.24MB vs165.22MB (−98.64%). 31,905 audited policy outcomes/six controls, exact repeat. Initial out-of-order corrupt case audit failure corrected and retained. 4/4 gates. Next proactive policy-derived follow-up prediction, no hidden follow-up observations.
+
 - [X210](../runs/X210-heldout-001/README.md): full 1,873 pairs, 1,716/1,873 FP32 decision agreement; W4 schedule/repeats bit exact, padding −40.3%, W4 global wall −40.1/−44.8% vs W4 lexical; 178 vs188/339 stance, strict18 vs25, e2e17 vs22; 3/5 gates (quality and matched time fail). 11,238 rows/1,410 batches, six controls. Prefer FP32 global. Next [external vendor source replay](vendor-case-source-replay-protocol.md).
 
 - [X209](../runs/X209-heldout-001/README.md): weight-only W4 MatMul with FP32 activation accuracy, 36 conversions/181.35MB (55.18% FP32), 22/24 FP32 agreement, all intervention/repeat outputs exact; 4/4 gates. But historical serving slower (105.24/84.51s). 240 batches/1,248 rows audited, six controls. Next full-census qualification on exact same source-bound tasks, no presumption of speed.
