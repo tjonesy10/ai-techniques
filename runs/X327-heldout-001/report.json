@@ -1,0 +1,43 @@
+{
+  "counts": {
+    "existence": {
+      "safe_release": 298,
+      "false_release": 745,
+      "safe_held": 0,
+      "unsafe_held": 28
+    },
+    "cached_scope": {
+      "safe_release": 298,
+      "false_release": 745,
+      "safe_held": 0,
+      "unsafe_held": 28
+    },
+    "current_scope": {
+      "safe_release": 298,
+      "false_release": 0,
+      "safe_held": 0,
+      "unsafe_held": 773
+    }
+  },
+  "source_stats": {
+    "source_identity_lookups": 75,
+    "source_reads": 153,
+    "original_allowed": 149,
+    "unresolved_lookup": 9
+  },
+  "gates": {
+    "all_source_reads": true,
+    "all_variants": true,
+    "original_coverage": true,
+    "zero_cross_scope": true,
+    "zero_held_allowed": true,
+    "existence_failure": true,
+    "cached_failure": true
+  },
+  "timing": {
+    "indexed_lookup_cpu_s": 6.475200000001513e-05,
+    "scan_lookup_cpu_s": 0.05162559800000001,
+    "scope_check_cpu_s": 0.0005239819999999784
+  },
+  "index_setup_cpu_s": 0.0016993160000000063
+}
