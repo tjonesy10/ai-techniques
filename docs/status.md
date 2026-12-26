@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X152](../runs/X152-heldout-001/README.md): frozen MuddleBench HammerBench task split (57 test quadruples). Context classifier calibration asks correctly on 111/114 missing-information cases but acts correctly on only 9/114 complete cases; baseline target-only 102/114 asks and 37/114 acts. Exact repeated probabilities and independent audit. See [argument-evidence contract](argument-evidence-contract.md) for the next typed verification milestone. X153 native model experiment preregistered and frozen; do not duplicate it if in progress.
+
 - Latest completed: [X142](../runs/X142-heldout-001/README.md), frozen 135M prompt selection. 5/96 to 48/96 both-order exact but all improvement from irrelevant cases, no correct relevant choices, selection collapsed to abstention. 33 wrong P0 agreed drafts; both held-out and dev exact repeats. Prefer explicit useful-coverage floors and stronger non-LLM baselines.
 
 - Added detailed [sub-4-bit weight frontier](sub-four-bit-weight-frontier.md) and [conditional memory/cache composition](conditional-memory-and-kv-compression.md), five further primary reviews. [X143](../runs/X143-heldout-001/README.md) completed: INT8 shrinks payload 73.4% but peak RSS increases, both repeats; exact recall baseline 0/12.

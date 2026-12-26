@@ -47,6 +47,11 @@ Neural representations are proposals, not the authoritative store. They may help
 
 - [X131](../runs/X131-dev-001/README.md): exact original source bytes and complete event envelopes atomically retained; 2,341 attempts replayed from archive alone, exact current/historical effects, all 12 exits. Logical dedup saves24.43% raw bytes but content-address SQLite archive is19.29% larger physically for short records. Separate retention and efficient encoding.
 
+- [X149–X151](../runs/X151-heldout-001/README.md): exact eligibility protects blocked or stale items but not user intent. Candidate filtering can cause an otherwise legal wrong action, and a correct final hold can hide wrong intent. Freeze an explicit intent binding before authority checks.
+- [X152](../runs/X152-heldout-001/README.md): external MuddleBench classifier missed calibrated coverage; 111/114 correct asks but only 9/114 correct acts. Target-only is a necessary shortcut baseline. Treat first-decision classification as a proxy, and independently verify the missing argument and ensuing trajectory.
+
+See the [argument-evidence contract](argument-evidence-contract.md) for a proposed bridge from text proposals to typed belief, evidence recovery, precise clarification and verified effects.
+
 ## Integration order and transfer gates
 
 1. Start with a real-text entity catalog and unresolved identities. Accept only authoritative or reviewed binding. Use a fixed synthetic typed world state paired to each real entity for initial tests; never claim correctness on real product facts. Compare forced top-1, review selectivity, and authority-bound update logging.
