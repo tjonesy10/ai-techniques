@@ -1,0 +1,40 @@
+{
+  "hitab": {
+    "revision": "d179602662b490249baf068a76fbe4137029126e",
+    "repository": "https://github.com/microsoft/HiTab",
+    "hashes": {
+      "LICENSE": "c536073ff6d5f6317f7eef4163aa7cf01f7a5b0f0a7a38f4a5fd187c605bd38b",
+      "data/tables.zip": "c26f72f4a318c2a1a2c177f17d7cbc27db9e0bb4d30f0a7f53c037b0a15770b5",
+      "data/train_samples.jsonl": "25a3d58025bbf69322b2caa0b28a565e9c2db6aa61a1541d97c5d3f2ecc1d0fd",
+      "data/dev_samples.jsonl": "567530ce270422d1f1bde767a732f5cb44ef2c717eacdfe43cb3ca6f990c2475"
+    },
+    "license": "C-UDA v1.0; local computational use only"
+  },
+  "aitqa": {
+    "repository": "https://github.com/IBM/AITQA",
+    "revision": "0efa4da837884479754f76c31202bd27142c2406",
+    "license": "CDLA-Sharing-1.0; aggregate results only",
+    "hashes": {
+      "LICENSE": "1a4f31f325819063af2366e34c076cb9af8a1dc6fa963346267f92fea23c92aa",
+      "raw_data/aitqa_questions.jsonl": "323cd1e19562481dc8952c1db3604d0a9c1753a930f9be473fdc3a329b7220c9",
+      "raw_data/aitqa_tables.jsonl": "9a8dbd4082fd2b547c3586fe87d1b9b52de4e1bf1fe9bd18595bc2210901bd77"
+    },
+    "paper": "https://arxiv.org/abs/2106.12944v1",
+    "registered_commit": "003d4fb01043486a0817c9406acb3c92f46bede3",
+    "implementation_hashes": {
+      "tools/x193_run.py": "b384bb44bb9d2c5897e1c26f6db74f8b0da78b6e9e9e4534620ea9ad039654cd",
+      "tools/x193_audit.py": "5f5079302b1523f343312de223b124ec2fd6e500accf38b1813fd070c29b1f47",
+      "tools/x172_run.py": "c1b71891feb941856d32883e64c308d3f8fc828ef3990b83da6a1e626ff1f6be",
+      "docs/airline-table-hierarchy-protocol.md": "4a1f8d29d8aacaca2fc5bcd819fd00b43468e19ca18531aec4634042be00b7a1"
+    }
+  },
+  "registered_commit": "dcce5049151fbf67f0df1827d67053a59e84b6bc",
+  "implementation_hashes": {
+    "tools/x194_run.py": "1cbcc008a8240e52494625043b5f1c3d96617ca4d80df344b1abc817386e9348",
+    "tools/x194_audit.py": "2a21c9b2fed2d06260c313807967d0b0c59029080489ddf2600bad56372f81d6",
+    "tools/x193_run.py": "b384bb44bb9d2c5897e1c26f6db74f8b0da78b6e9e9e4534620ea9ad039654cd",
+    "tools/x193_audit.py": "5f5079302b1523f343312de223b124ec2fd6e500accf38b1813fd070c29b1f47",
+    "tools/x176_run.py": "84afc17fdb96846425e539d0a44d6096a60a820d050157b94ce5a7b0599bd375",
+    "docs/hierarchical-source-transfer-protocol.md": "3d3e8579e5191563855e61e93985f9793d67a08028b345ca346c954e151d3f6d"
+  }
+}
