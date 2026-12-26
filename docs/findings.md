@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 298 |
+| `experiments` | 299 |
 | `discoveries` | 34 |
-| `runs` | 292 |
-| `preregistrations` | 298 |
+| `runs` | 293 |
+| `preregistrations` | 299 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 298 (7 planned, 60 development completed, 47 held-out completed). Runs: 292 (284 completed, 8 aborted).
+Experiments: 299 (7 planned, 60 development completed, 47 held-out completed). Runs: 293 (285 completed, 8 aborted).
 
 ## Negative and cautionary results
 
@@ -358,3 +358,4 @@ A negative result is retained; it is not a missing experiment.
 | X296 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same X292 factorized proposals with confidence, same-prior-value rejection, supportedness head, all hold and hash-ranked review. | Fresh-source out-of-fold memory proposal admission and review | completed | not recorded | [run](../runs/X296-heldout-001/README.md) · [protocol](sgd-mutation-admission-fresh.md) |
 | X297 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Blind apply, verified updates with stale retention, global invalidation, candidate-only invalidation and privileged oracle changed-slot mas… | Service-scoped rolling memory under partial review | completed | not recorded | [run](../runs/X297-heldout-001/README.md) · [protocol](sgd-service-stream-state.md) |
 | X298 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q13 C… | Ordinary exact XOR and chain evaluator; independent dense tensor reconstruction. | Independent LoopedWSP parity and chain specialist CPU check | completed | not recorded | [run](../runs/X298-heldout-001/README.md) · [protocol](looped-wsp-reference-protocol.md) |
+| X299 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q13 C… | Ordinary adjacency-list BFS; independent Bellman-Ford and dense tensor reconstruction. | Independent LoopedWSP graph specialist CPU check | completed | not recorded | [run](../runs/X299-heldout-001/README.md) · [protocol](looped-wsp-graph-protocol.md) |
