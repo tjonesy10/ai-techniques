@@ -1,0 +1,11 @@
+# X205: full-census FP32 scheduling qualification
+
+X198 length sorting changed QUINT8 outputs despite improving throughput; X204 tests controlled fixed shape peers. Extend to the complete reused 1,873-pair SciFact workload, to see whether ordinary FP32 scheduling can actually preserve individual decisions and save time, not merely have small drift in a selected diagnostic. No new quality holdout: all outcomes relate to an already used corpus, no fitting, no safety or generalization claim.
+
+## Fixed design
+
+Use X204's pinned publisher FP32 export, exact X197 tokenizer, X196 retrieval, same source hashes, 256 truncation, pad1 and batch8; ORT1.21.0, NumPy2.2.6, tokenizers0.21.1, CPU 2/1 thread settings. Compare original lexical ID order with global length sort (ties ID). Two separate process repeats per order; sequence lexical1, global1, global2, lexical2. Record the full 1,873 output vectors and decisions, each batch's IDs and size/padded lengths, source provenance and model SHA. Same stopping cap 600s/3GiB per process; retain partial/cap failure and do not change the schedule. Time includes source preparation, load+hash, tokenization, sorting, packing/forward, output; exclude prior retrieval generation. No power or dollars.
+
+## Gates and interpretation
+
+Primary deployment transparency: independently audited maximum abs logit delta <=1e-4 across all 1,873 pairs for each repeat, zero stance/gate flips, and within-policy repeat <=1e-4 and zero flips. Resource gates: global padding <=75% of lexical, total wall <=80% in both repeats; known-source top3 stance and strict accepted counts must match. Verify source tokens and all dispatch/outcome receipts separately and reject six corruptions. Report exact/nonexact floating repeat, not just rounded metrics. Measure model bytes, per-repeat RSS and total time, including fixed model hash/load. Historical X198 QUINT8 metrics and outputs are descriptive precision comparisons (different run times, not a contemporaneous timing comparison); compare decision discrepancies at equal schedule, known-source exact stance, strict accepted count, uncited gate and end-to-end complete evidence. If actual FP32 still unstable or globally sorted insufficiently faster, preserve the negative. Neither model's threshold implies independent factual authority.

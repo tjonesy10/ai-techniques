@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 59 |
-| `experiments` | 204 |
+| `experiments` | 205 |
 | `discoveries` | 27 |
 | `runs` | 197 |
-| `preregistrations` | 204 |
+| `preregistrations` | 205 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 204 (8 planned, 60 development completed, 39 held-out completed). Runs: 197 (193 completed, 4 aborted).
+Experiments: 205 (9 planned, 60 development completed, 39 held-out completed). Runs: 197 (193 completed, 4 aborted).
 
 ## Negative and cautionary results
 
@@ -264,3 +264,4 @@ A negative result is retained; it is not a missing experiment.
 | X202 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X197/X198 same exact model/input; singleton and fixed shape replicated control | Isolate dynamic quantized inference padding and peer composition | 1/2 gates. Primary short vs long peers 4/48 flips below5; padding only5, replicated vs short7, replicated vs long3; row permutation 384/384 bit-exact, padded singleton vs replica identical. | not recorded | [run](../runs/X202-heldout-001/README.md) · [protocol](quantized-peer-sensitivity-protocol.md) |
 | X203 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Strongest frozen numeric, one-hop graph and two-hop graph on fresh MuSiQue answerable dev | Frozen text specialist + bounded two-hop symbolic evidence graph | 3/4 gates: hybrid2 697 vs graph2658/2417 (+1.61pp fails +3), +0.353% bytes, 3+hop162vs146; descriptive 8192 hybrid21487 vs numeric1361. | not recorded | [run](../runs/X203-heldout-001/README.md) · [protocol](compositional-bridge-hybrid-protocol.md) |
 | X204 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Pinned QUINT8 export and X202 same-geometry subset of 24 deterministic anchors | FP32 control for quantized batch peer and padding drift | planned | — | planned; no run |
+| X205 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | FP32 lexical full 1873-pair workload; X198 historical QUINT8 lexical/global | Full-census FP32 batch scheduling qualification | planned | — | planned; no run |
