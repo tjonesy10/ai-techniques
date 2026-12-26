@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 60 |
 | `experiments` | 292 |
 | `discoveries` | 30 |
-| `runs` | 285 |
+| `runs` | 286 |
 | `preregistrations` | 292 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 292 (8 planned, 60 development completed, 47 held-out completed). Runs: 285 (279 completed, 6 aborted).
+Experiments: 292 (7 planned, 60 development completed, 47 held-out completed). Runs: 286 (280 completed, 6 aborted).
 
 ## Negative and cautionary results
 
@@ -351,4 +351,4 @@ A negative result is retained; it is not a missing experiment.
 | X289 | C | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Ordinary target and dialogue classifiers, paired target, style-only and always ACT/ASK | Contrastive paired training for clarification source transfer | heldout_completed | not recorded | [run](../runs/X289-heldout-001/README.md) · [protocol](muddlebench-paired-training.md) |
 | X290 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Full topological exact re-evaluation; explicit version selection plus value-equality matching | Version-aware truth maintenance and incremental dependency relabeling | dev_completed | not recorded | [run](../runs/X290-dev-001/README.md) · [protocol](justification-ledger-proving-ground.md) |
 | X291 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same source span and candidate slot schema, target-only and history lexical policies | Source-span routing into one typed world-state slot | dev_completed | not recorded | [run](../runs/X291-dev-001/README.md) · [protocol](sgd-slot-routing.md) |
-| X292 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Matched learned span enumerator; lexical and learned factorized slot selection; no-span hold; frozen calibrated thresholds. | Joint source-grounded text memory mutation proposal | planned | — | planned; no run |
+| X292 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Matched learned span enumerator; lexical and learned factorized slot selection; no-span hold; frozen calibrated thresholds. | Joint source-grounded text memory mutation proposal | completed | not recorded | [run](../runs/X292-heldout-001/README.md) · [protocol](sgd-mutation-proposal.md) |

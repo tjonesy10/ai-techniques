@@ -118,5 +118,5 @@ negative result: the authors' near-frontier comparison depends on a
 literal copy rule that generates their labels, and LLM-inferred edges
 perform substantially worse. Test version-specific support and
 incremental relabeling independently (X290), then test one-slot mutation
-routing on inspectable source spans (X291). These remain bounded proving
+routing on inspectable source spans (X291). Inkling passed 13/16 both-order with known source span and gold-included candidates. X292 removes the gold span and proposes 288/351 exact supported mutations using cheap factorized search, but no confidence threshold qualifies on calibration. Treat all proposals as unverified; add distinct mutation-necessity and semantic authority checks. These remain bounded proving
 grounds, not an end-to-end language agent or 20-watt result.
