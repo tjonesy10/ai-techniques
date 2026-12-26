@@ -17,3 +17,5 @@ Let H be normalized Walshâ€“Hadamard, d a power of two, I a random subset of m â
 3. Real same-model generation evaluation and peak working-set accounting before hardware-specific implementation. GPU claims require measured kernel and end-to-end latency, with the value cache held fixed or reported separately. A bias test must not be read as proof of reliable memory; protect exact source recall and reasoning with an external verifiable layer.
 
 No power measurement or CUDA benchmark in this review.
+
+Registered CPU estimator study: [X144 protocol](fast-qjl-protocol.md).
