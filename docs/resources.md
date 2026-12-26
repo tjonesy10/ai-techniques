@@ -132,3 +132,8 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 ## Cooperation Bench public agent transcripts
 
 - [Paper](https://arxiv.org/html/2612.15271v1), §1 and Appendix E; [pinned publisher release](https://huggingface.co/datasets/ScaleAI/cooperation-bench/tree/63b7a0ae359942b23df7a481ddcaa8a9f2db3133), CC BY 4.0 data and Apache-2.0 code. Fictional tasks, historical transcripts and judge outcome records; no original harness executed. [X230 source manifest](../runs/X230-heldout-001/source-manifest.json) pins 16 transcripts; local structural recovery result only, no semantic unanswered-question labels or task outcome score.
+
+## TempAmbiQA temporal intent ambiguity
+
+- [Author-linked dataset](https://huggingface.co/datasets/Bhawna/TempAmbiQA/tree/ba7839ca206d7b68d4d5322e8c286b649d8da587), [paper](https://aclanthology.org/2024.findings-emnlp.562/). 8,162 binary-labelled questions; MIT per dataset card; 8,161 exact normalized groups. JSON SHA256 e71fa96f389e45d73c61915461f9b0b3f6207e956fd5b3eb72d19c66cfee9942.
+- [X248](temporal-ambiguity-routing-protocol.md) uses question-only exact-group holdout with frozen calibration; no automatic scope authority, no raw redistribution.
