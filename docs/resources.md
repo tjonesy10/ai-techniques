@@ -72,3 +72,5 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 ## Text-first world model and continual learning evaluations
 
 [World models research track](world-models.md) lists executable simulation, TextWorld/ScienceWorld/ALFWorld/Jericho and API-oriented AutomationBench/ServeLearnBench as candidates; inspect licenses, safe local subset and scoring before pinning. Prefer text and structured workflow environments over video or visual tasks.
+
+- [Fast-weight memory primary-paper review](fast-weight-memory-evidence.md): five recent papers with mechanisms, source-reported ablations, explicit resource boundaries, and a proposed revision-capacity experiment.
