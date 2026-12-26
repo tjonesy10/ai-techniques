@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 60 |
 | `experiments` | 207 |
 | `discoveries` | 27 |
-| `runs` | 199 |
+| `runs` | 201 |
 | `preregistrations` | 207 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 207 (9 planned, 60 development completed, 39 held-out completed). Runs: 199 (195 completed, 4 aborted).
+Experiments: 207 (7 planned, 60 development completed, 39 held-out completed). Runs: 201 (196 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -265,5 +265,5 @@ A negative result is retained; it is not a missing experiment.
 | X203 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Strongest frozen numeric, one-hop graph and two-hop graph on fresh MuSiQue answerable dev | Frozen text specialist + bounded two-hop symbolic evidence graph | 3/4 gates: hybrid2 697 vs graph2658/2417 (+1.61pp fails +3), +0.353% bytes, 3+hop162vs146; descriptive 8192 hybrid21487 vs numeric1361. | not recorded | [run](../runs/X203-heldout-001/README.md) · [protocol](compositional-bridge-hybrid-protocol.md) |
 | X204 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Pinned QUINT8 export and X202 same-geometry subset of 24 deterministic anchors | FP32 control for quantized batch peer and padding drift | 3/3 gates. FP32 peer/padding/reordering logits exact; QUINT8 peer 24/24 logit changes, 3/24 decision flips, median delta .340717. FP32 2.16x/2.82x slower. | not recorded | [run](../runs/X204-heldout-001/README.md) · [protocol](fp32-quantized-invariance-protocol.md) |
 | X205 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | FP32 lexical full 1873-pair workload; X198 historical QUINT8 lexical/global | Full-census FP32 batch scheduling qualification | 5/5 gates. Global 40.30% fewer padded tokens, 27.03/47.16% faster, 1873/1873 vectors exact. FP32 vs QUINT8 quality mixed. | not recorded | [run](../runs/X205-heldout-001/README.md) · [protocol](fp32-full-schedule-protocol.md) |
-| X206 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Publisher FP32 and QUINT8 X204 exact diagnostic geometries, disjoint train-only calibration | Static QDQ calibrated fixed-geometry invariance | planned | — | planned; no run |
-| X207 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X198 actual QUINT8 global and independently verified X205 actual FP32 global, same 1873 pairs | Risk-ranked higher-precision fallback on frozen full workload | planned | — | planned; no run |
+| X206 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Publisher FP32 and QUINT8 X204 exact diagnostic geometries, disjoint train-only calibration | Static QDQ calibrated fixed-geometry invariance | Aborted before target inference. Independently rederived 96 calibration input receipts and 12 batches; no success gates evaluated. | not recorded | [run](../runs/X206-heldout-001/README.md) · [protocol](static-qdq-invariance-protocol.md) |
+| X207 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X198 actual QUINT8 global and independently verified X205 actual FP32 global, same 1873 pairs | Risk-ranked higher-precision fallback on frozen full workload | 4/5 gates: primary 25% 152/189 discrepancy recovery 80.42% vs random 25%, strict 26/42; stance187/339 vs194/339 −2.0649pp fails 2pp gate. 50% descriptive exact decision agreement. | not recorded | [run](../runs/X207-heldout-001/README.md) · [protocol](precision-cascade-protocol.md) |

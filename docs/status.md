@@ -8,7 +8,9 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
-- [X206 planned](../runs/X206-heldout-001/README.md): calibrated static QDQ, source-disjoint train claims, pinned ONNX wheel downloaded, build and independent diagnostic frozen. No model built or scored yet. Follow X205. Execution-profile receipts are now part of architecture guidance; see [RL trainer/sampler equivalence](reinforcement-learning.md#trainersampler-equivalence-and-replay).
+- [X207](../runs/X207-heldout-001/README.md): frozen combined risk 25% fallback corrects152/189 numerical discrepancies (80.42%) vs random25%; 187/339 stance vs194 misses 2pp gate by one, strict26/42, 4/5 gates. 50% descriptive all189 corrected. 172,316 routed receipts audited/six controls/exact repeat; replay only, both model files total411MB, no serving-cost claim.
+
+- [X206 aborted](../runs/X206-heldout-001/README.md): 96 calibration inputs/12 batches independently match; ORT1.21 MinMax collection limit1 clears each batch and raises No data is collected. 23.56s/3.87M KiB sampled RSS, no target inference. Next separate retry without optional collection limit; same sample and cap.
 
 - [X205](../runs/X205-heldout-001/README.md): all 1,873 FP32 output vectors exact across lexical/global and two repeats. Global padding −40.30%, wall −27.03%/−47.16%; 5/5 gates. Known stance188/339 vs historical quant global194, strict25/39 vs24/38. 7,492 FP32 and 3,746 historical quant receipts audited, six controls. Next X206 static and X207 frozen risk fallback.
 

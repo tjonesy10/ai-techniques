@@ -1,0 +1,22 @@
+{
+  "calibration_verified": true,
+  "rows": 96,
+  "batches": 12,
+  "eligible": 508,
+  "excluded_evaluation_docs": 837,
+  "calibration_sha256": "4bbcc2ea55bdbf4cfc30a1dea4f5bbba798487015f244978d003b8047b480bdf",
+  "preprocessed_sha256": "69950980c97725e5d3fcff5c3dd3fd7ae503745705c1bf2c039cc26b16ef1331",
+  "ort_calibrate_source_sha256": "f921d19172a52ebd32ff4bcd02b7a5c32502603092153160286253dc6f4c2c9a",
+  "failure": {
+    "status": "failed",
+    "reason": "builder_nonzero",
+    "exit_code": 1,
+    "total_s": 23.563295048999862,
+    "observed_peak_rss_kib": 3872724
+  },
+  "last_stage": {
+    "stage": "preprocessed",
+    "total_s": 6.846700663001684,
+    "peak_rss_kib": 1829320
+  }
+}
