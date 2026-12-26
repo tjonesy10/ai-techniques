@@ -8,6 +8,10 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X138 partial](../runs/X138-heldout-001/README.md): purpose-trained 135M tool generator exceeded registered CPU budget (180s); general same-size shared-prompt arm had 28 invalid results, eight overlength holds. No specialist correctness recorded; prefer a fresh constrained/quantized diagnostic rather than relaxing the cap.
+
+- Maintainer added Q19 [frozen-weight adaptation](frozen-weight-adaptation.md), four layers and five proving-ground families; include checkpoint hash and total adaptation cost.
+
 - Latest completed: [X139](../runs/X139-heldout-001/README.md), Bayesian Laplace last-layer head on 256 fresh BFCL requests. MAP and posterior mean both 59/67 correct selected (88.1%); posterior lower 54/61 (88.5%); no gates pass. Approximate posterior calibration alone does not authorize release.
 
 - Maintainer added Q18 [hierarchical memory](hierarchical-memory.md), with five paradigm families and proposed text-first retrieval, revision, timescale, procedural and controller experiments.

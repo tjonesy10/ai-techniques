@@ -24,6 +24,8 @@ The most useful first question is not which model resembles the brain most. It i
 
 16. **Hierarchical memory:** OS-style working context and paging, episodic and semantic graph/tree memory, neural continuum and procedural experience across multiple timescales (Q18). Test [hierarchical memory](hierarchical-memory.md) against flat retrieval, exact state and long context while counting maintenance, permission, and correction costs.
 
+17. **Frozen-weight improvement:** prompt/context optimization, benign activation steering, inference-time search and constrained decoding, plus agentic workflow and verified skill evolution (Q19). See [frozen-weight adaptation](frozen-weight-adaptation.md).
+
 See [evidence-led text memory stack](evidence-led-memory-stack.md) for the current integration direction and experiment-linked boundary contracts. These systems are hypotheses, not implementation or benchmark claims. One cross-track candidate: an exact world-state and permissions layer, a decision model selecting specialist and effort, looped or non-autoregressive models proposing solutions, group-level coordinators handing off evidence, and a separate verifier authorizing only valid current-state outputs. Compare this full composition against simpler variants; components must earn their place.
 
 ## Run order

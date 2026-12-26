@@ -12,6 +12,8 @@ Discover, construct, and test AI systems that can do increasingly capable cognit
 
 **Hierarchical memory (Q18):** [external, neural and procedural memory](docs/hierarchical-memory.md). Study OS-style paging, semantic trees and associative graphs, episodic-to-procedural consolidation, multi-timescale neural updates, and cost/permission-aware controllers. Exact evidence and revision remain authoritative.
 
+**Frozen-weight improvement (Q19):** [inference and system adaptation](docs/frozen-weight-adaptation.md). Study input/context, benign activation steering, search/decoding and agentic skill evolution; preserve checkpoint hashes, safety boundaries and independent evaluation.
+
 ## On arrival
 
 1. Read [the research charter](docs/charter.md), [current state and next work](docs/status.md), [roadmap](docs/roadmap.md), and [GOALS.md](GOALS.md). Consult [external research datasets and resources](docs/resources.md) when selecting evidence or training data. Merge `origin/main` into the working branch often; other agents push straight to main.

@@ -10,6 +10,8 @@ Prioritize language, code, structured data and simulated/real tool-mediated work
 
 **Q18:** [Hierarchical memory](docs/hierarchical-memory.md): compare working, episodic, semantic, procedural and neural tiers with flat retrieval at matched complete quality, compute, update and revision costs.
 
+**Q19:** [Frozen-weight model and system improvement](docs/frozen-weight-adaptation.md): maximize verified improvement with immutable base checkpoints, label external training and count complete adaptation/search/verification cost.
+
 ## Named baselines
 
 - **B-exact**: cheapest exact or deterministic method already recorded for the same frozen workload.
