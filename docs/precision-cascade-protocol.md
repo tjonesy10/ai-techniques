@@ -1,0 +1,16 @@
+# X207: risk-ranked higher-precision fallback at fixed candidate budget
+
+X198 and X204 show that a dynamic low-bit execution profile changes some stance and confidence decisions. X205 tests full FP32 scheduling; if it verifies exact decision invariance, use its full-census FP32 receipts as a practical reference for precision replication, **not** a truth oracle. Can one keep the cheaper QUINT8 global pass and selectively recompute risky candidates with FP32? This is a fixed-policy retrospective diagnostic on existing source pairs, not a new semantic holdout or measured deployment.
+
+## Fixed design
+
+Use X198 first global schedule and X205 first global schedule, exact 1,873 pair IDs/input hashes, compare only after X205 independent audit. If X205 fails its full-census transparency gate, report X207 blocked instead of substituting a reference. All methods choose fallback IDs from QUINT8 values alone, or fixed ID hash. No training, threshold fitting or model/answer labels for selection. Rank from most uncertain:
+1. smallest top-two logit margin (stance boundary);
+2. for nonneutral top label, smallest absolute log-odds distance from probability 0.9, i.e. abs(log(p/(1-p))-log(9)); for neutral assign +infinity (confidence gate irrelevant unless stance changes);
+3. combined min(0.5*margin, 0.5*gate_distance), since a difference of logits (or top logit minus the log-sum-exp of alternatives) can change by twice a uniform per-coordinate perturbation; when p has machine rounding to 1, gate distance is +infinity. Stable tie numeric score then ID. Rank-only separate policies unaffected by common scalar.
+
+Compare all QUINT8, all FP32, empty fallback, and exact budgets ceil(N*fraction) at 10%, 25%, 50% and 75% for the three risk rankings and eight fixed random/hash policies (SHA256("X207/random/"+seed+"/"+id), seeds 0–7). Primary candidate fixed combined risk at 25%. Keep original source ordering and all known/uncited pair IDs. A routed receipt uses the actual already-measured FP32 vector for its selected source ID, not a hypothetical improved label. Count exact stance/gate disagreement against FP32, disagreement on nonselected cases, correction rate of original drift, strict accepted count, known top3 accuracy and end-to-end evidence/stance separately. No forcing selection to particular modes.
+
+## Gates
+
+At 25% fallback, recover >=60% of QUINT8-vs-FP32 differing decisions and >=10 percentage points more recovery than mean of 8 matched random policies. If original disagreement is zero, declare primary test not applicable, not success. Known-source top3 stance accuracy no more than 2 percentage points below the better all-QUINT8/all-FP32 result; strict correct accepted count at least the smaller of all-QUINT8/all-FP32 counts. Independently reconstruct source semantic outcomes and selection from raw receipt pins, replay every routed row and six corrupted controls. A measured full-call cost is not established here. Report fallback rows, exact selected effective/padded tokens at fixed length-sorted batch8, and model storage (both checkpoints if both used), not invented latency or dollars. Prior full-batch model timings contextual only; if favorable, build a separate actual subset-inference run and examine accepted-outcome frontier. Preserve negative results and all 8 random seeds.

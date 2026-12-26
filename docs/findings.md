@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 206 |
+| `experiments` | 207 |
 | `discoveries` | 27 |
 | `runs` | 198 |
-| `preregistrations` | 206 |
+| `preregistrations` | 207 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 206 (9 planned, 60 development completed, 39 held-out completed). Runs: 198 (194 completed, 4 aborted).
+Experiments: 207 (10 planned, 60 development completed, 39 held-out completed). Runs: 198 (194 completed, 4 aborted).
 
 ## Negative and cautionary results
 
@@ -266,3 +266,4 @@ A negative result is retained; it is not a missing experiment.
 | X204 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Pinned QUINT8 export and X202 same-geometry subset of 24 deterministic anchors | FP32 control for quantized batch peer and padding drift | 3/3 gates. FP32 peer/padding/reordering logits exact; QUINT8 peer 24/24 logit changes, 3/24 decision flips, median delta .340717. FP32 2.16x/2.82x slower. | not recorded | [run](../runs/X204-heldout-001/README.md) · [protocol](fp32-quantized-invariance-protocol.md) |
 | X205 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | FP32 lexical full 1873-pair workload; X198 historical QUINT8 lexical/global | Full-census FP32 batch scheduling qualification | planned | — | planned; no run |
 | X206 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Publisher FP32 and QUINT8 X204 exact diagnostic geometries, disjoint train-only calibration | Static QDQ calibrated fixed-geometry invariance | planned | — | planned; no run |
+| X207 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X198 actual QUINT8 global and independently verified X205 actual FP32 global, same 1873 pairs | Risk-ranked higher-precision fallback on frozen full workload | planned | — | planned; no run |
