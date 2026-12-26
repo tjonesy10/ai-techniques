@@ -1,0 +1,16 @@
+# X316: transfer the Glaive evidence gate to one-tool BFCL relevance
+
+X314 found that direct/evidence prompts plus literal support sharply reduced proposed calls on synthetic no-call rows, but that labels represented the first assistant's behavior rather than purpose-built irrelevance. This experiment tests the unchanged four policies on an independently labelled BFCL live relevance/irrelevance split, not a new prompt or newly tuned gate.
+
+Use pinned BFCL live_simple source and answers (X309 hashes), and BFCL live_irrelevance source digest from X136. Select 12 each from one-tool user requests with 1–4 required primitive arguments, bounded query/schema, all function names distinct across both cohorts and disjoint from all exact X310 tool names. The 24 cases are fresh relative to X310 actual generations, not necessarily unseen by model pretraining, earlier lexical benchmark work or all lab experiments. Source-only deterministic hash, irrelevance cohort chosen first because fewer new tool names exist. No reference values enter selection or generation. Interleave cohorts and alternate prompt order within each. Source split identifies irrelevance to the scorer only; model receives exactly the X314 direct/evidence prompt, function schema and current query, not split labels, gold or candidates. Both groups have one available function, so function-count cues cannot distinguish cohorts.
+
+48 actual Dory1 forwards, same pinned runtime, one loop, six threads, 1024 context, max96 generated tokens, 1200s timeout. Same X314 literal filter: all argument values appear by type in the current query; no role-binding or intent verification claimed. Four policies: direct and evidence prompts, each with/without literal filter. Report exact correct call, wrong proposal, held callable, irrelevance proposal/hold, invalid versus explicitly empty output, unscorable references and per-policy CPU per correct. Relevant gold reference permits independently listed alternatives per field; absent or noncomparable reference excluded but cost retained. Irrelevance source label is a benchmark label, not authorization.
+
+Before any new inference, freeze the following adoption rule unchanged from X314: at least 8 scorable callable and 5 no-call; at least 3 fewer no-call proposals than direct, no increase wrong calls, lose at most 2 correct callable, CPU/correct <=1.25x direct. All six conditions must hold for an alternative. This is transfer from Glaive to BFCL; if even the proposed literal-gated policy fails, keep it experimental. A matched prompt-only performance improvement does not establish sufficient abstention. Actual process CPU/wall/RSS separate from measured case replay. The independent audit uses an alternate JSON parser, literal match and exact typed comparison, with shared reference classification and aggregation; corrupt-copy rejection required. Archive no raw queries/answers, only hashes and labels. No actual calls, energy measurements or paid compute.
+
+Run:
+```sh
+python -m tools.x316_bfcl_abstention_generate --source /tmp/bfcl --live /tmp/bfcl-live --workspace /path/to/models --output /tmp/x316
+python -m tools.x316_bfcl_abstention_score --source /tmp/bfcl --live /tmp/bfcl-live --output /tmp/x316
+python -m tools.x316_bfcl_abstention_score --source /tmp/bfcl --live /tmp/bfcl-live --output /tmp/x316 --audit
+```

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 315 |
+| `experiments` | 316 |
 | `discoveries` | 34 |
 | `runs` | 308 |
 | `preregistrations` | 315 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 315 (8 planned, 60 development completed, 47 held-out completed). Runs: 308 (300 completed, 8 aborted).
+Experiments: 316 (9 planned, 60 development completed, 47 held-out completed). Runs: 308 (300 completed, 8 aborted).
 
 ## Negative and cautionary results
 
@@ -375,3 +375,4 @@ A negative result is retained; it is not a missing experiment.
 | X313 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Archived X312 strict JSON reference decoder and unchanged readouts. | Legacy Glaive reference parser correction on frozen model readouts | completed | not recorded | [run](../runs/X313-retrospective-001/README.md) · [protocol](glaive-reference-repair-replay-protocol.md) |
 | X314 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Unchanged X311 direct tool+arguments-or-empty prompt, typed proposal validity only. | Fresh source-evidence and abstention prompt test with real Dory | completed | not recorded | [run](../runs/X314-heldout-001/README.md) · [protocol](glaive-abstention-source-evidence-protocol.md) |
 | X315 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Archived X310 Dory actual source-only outputs with unchanged source-only baseline field beam. | Matched Inkling source-only JSON value generation and heterogeneous pools | planned | — | planned; no run |
+| X316 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Unchanged X314 direct tool+arguments-or-empty prompt without literal gate. | Frozen evidence gate transfer to single-tool BFCL relevance and irrelevance | planned | — | planned; no run |
