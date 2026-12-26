@@ -1,0 +1,180 @@
+{
+  "selected": [
+    "3_00015|6",
+    "3_00011|6",
+    "3_00030|6",
+    "3_00008|4",
+    "3_00113|2",
+    "3_00102|6",
+    "3_00100|2",
+    "3_00115|2",
+    "1_00006|2",
+    "1_00007|4",
+    "1_00020|2",
+    "1_00004|2",
+    "1_00111|8",
+    "1_00090|6",
+    "1_00115|4",
+    "1_00083|12"
+  ],
+  "eligible": 169,
+  "baseline": {
+    "target": {
+      "census": 81,
+      "sample": 7,
+      "by_service": {
+        "Flights_4": {
+          "total": 56,
+          "correct": 34
+        },
+        "RentalCars_3": {
+          "total": 51,
+          "correct": 18
+        },
+        "Restaurants_2": {
+          "total": 34,
+          "correct": 2
+        },
+        "Hotels_4": {
+          "total": 28,
+          "correct": 27
+        }
+      }
+    },
+    "history": {
+      "census": 123,
+      "sample": 11,
+      "by_service": {
+        "Flights_4": {
+          "total": 56,
+          "correct": 45
+        },
+        "RentalCars_3": {
+          "total": 51,
+          "correct": 34
+        },
+        "Restaurants_2": {
+          "total": 34,
+          "correct": 17
+        },
+        "Hotels_4": {
+          "total": 28,
+          "correct": 27
+        }
+      }
+    }
+  },
+  "models": {
+    "dory1": {
+      "target": {
+        "raw": {
+          "exact": 12,
+          "both_order": 0,
+          "invalid": 0,
+          "agreed_wrong": 0,
+          "consistent": 0
+        },
+        "restricted": {
+          "exact": 12,
+          "both_order": 0,
+          "invalid": 0,
+          "agreed_wrong": 0,
+          "consistent": 0
+        },
+        "cpu_s": 269.70233,
+        "wall_s": 46.279090000000004,
+        "tokens": 3202
+      },
+      "history": {
+        "raw": {
+          "exact": 14,
+          "both_order": 1,
+          "invalid": 0,
+          "agreed_wrong": 0,
+          "consistent": 1
+        },
+        "restricted": {
+          "exact": 14,
+          "both_order": 1,
+          "invalid": 0,
+          "agreed_wrong": 0,
+          "consistent": 1
+        },
+        "cpu_s": 298.63444999999996,
+        "wall_s": 51.033319999999996,
+        "tokens": 3588
+      },
+      "gains": 1,
+      "losses": 0,
+      "gates": {
+        "net_gain": false,
+        "regressions": true,
+        "both_order": false,
+        "beats_lexical": false
+      },
+      "gate": false,
+      "process": {
+        "exit": 0,
+        "wall_s": 99.82001651199971,
+        "cpu_s": 571.136162,
+        "peak_rss_kib": 3244212
+      }
+    },
+    "inkling3": {
+      "target": {
+        "raw": {
+          "exact": 27,
+          "both_order": 11,
+          "invalid": 0,
+          "agreed_wrong": 0,
+          "consistent": 11
+        },
+        "restricted": {
+          "exact": 27,
+          "both_order": 11,
+          "invalid": 0,
+          "agreed_wrong": 0,
+          "consistent": 11
+        },
+        "cpu_s": 1103.5393000000001,
+        "wall_s": 190.04309000000003,
+        "tokens": 3374
+      },
+      "history": {
+        "raw": {
+          "exact": 28,
+          "both_order": 13,
+          "invalid": 2,
+          "agreed_wrong": 0,
+          "consistent": 13
+        },
+        "restricted": {
+          "exact": 29,
+          "both_order": 13,
+          "invalid": 0,
+          "agreed_wrong": 0,
+          "consistent": 13
+        },
+        "cpu_s": 1202.0588000000002,
+        "wall_s": 206.1453,
+        "tokens": 3762
+      },
+      "gains": 2,
+      "losses": 0,
+      "gates": {
+        "net_gain": true,
+        "regressions": true,
+        "both_order": true,
+        "beats_lexical": true
+      },
+      "gate": true,
+      "process": {
+        "exit": 0,
+        "wall_s": 399.38166447799995,
+        "cpu_s": 2308.5867150000004,
+        "peak_rss_kib": 7719316
+      }
+    }
+  },
+  "controls": 5
+}

@@ -1,0 +1,2424 @@
+{
+  "selection": [
+    "3_00015|6",
+    "3_00011|6",
+    "3_00030|6",
+    "3_00008|4",
+    "3_00113|2",
+    "3_00102|6",
+    "3_00100|2",
+    "3_00115|2",
+    "1_00006|2",
+    "1_00007|4",
+    "1_00020|2",
+    "1_00004|2",
+    "1_00111|8",
+    "1_00090|6",
+    "1_00115|4",
+    "1_00083|12"
+  ],
+  "rows": [
+    {
+      "key": "3_00015|6|target|original",
+      "case": "3_00015|6",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "choices": [
+        "origin_airport",
+        "destination_airport",
+        "return_date",
+        "departure_date"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "bf07ad5fd69d0fab44ba7963ea59215ed2fe86586017dfbc5ba8d97cd0db38b2",
+      "source_file": "dialogues_003.json",
+      "span_start": 23,
+      "span_end": 35,
+      "span_sha256": "ea919c526e4bfe298ba7b4a11f1570f719bed08e483cfee8092e73fd8dcc616a"
+    },
+    {
+      "key": "3_00015|6|target|reverse",
+      "case": "3_00015|6",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "choices": [
+        "departure_date",
+        "return_date",
+        "destination_airport",
+        "origin_airport"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "be1f2a5c97c84e433f14f9414d7d6d3c940c7518630ad45e8f035f4f4e500dec",
+      "source_file": "dialogues_003.json",
+      "span_start": 23,
+      "span_end": 35,
+      "span_sha256": "ea919c526e4bfe298ba7b4a11f1570f719bed08e483cfee8092e73fd8dcc616a"
+    },
+    {
+      "key": "3_00015|6|history|original",
+      "case": "3_00015|6",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "choices": [
+        "origin_airport",
+        "destination_airport",
+        "return_date",
+        "departure_date"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "9ac7b503e233dd690234963bc9daa87f2507568ef427b91cfb35640b27255d51",
+      "source_file": "dialogues_003.json",
+      "span_start": 23,
+      "span_end": 35,
+      "span_sha256": "ea919c526e4bfe298ba7b4a11f1570f719bed08e483cfee8092e73fd8dcc616a"
+    },
+    {
+      "key": "3_00015|6|history|reverse",
+      "case": "3_00015|6",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "choices": [
+        "departure_date",
+        "return_date",
+        "destination_airport",
+        "origin_airport"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "6c1f503a997ebf24666bf5106323e564d3d9c0f20ef719e46d12a2ae3ae9b19d",
+      "source_file": "dialogues_003.json",
+      "span_start": 23,
+      "span_end": 35,
+      "span_sha256": "ea919c526e4bfe298ba7b4a11f1570f719bed08e483cfee8092e73fd8dcc616a"
+    },
+    {
+      "key": "3_00011|6|target|original",
+      "case": "3_00011|6",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "choices": [
+        "destination_airport",
+        "origin_airport",
+        "departure_date",
+        "return_date"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "7ecf914727b9d2446014ba4f0a3ef54de85f5af945771e537e0fb1276a9d53f6",
+      "source_file": "dialogues_003.json",
+      "span_start": 29,
+      "span_end": 38,
+      "span_sha256": "6905581ae2e11a38c201ec9e4a06db87ab74f19c852b9d965d0716f22c606beb"
+    },
+    {
+      "key": "3_00011|6|target|reverse",
+      "case": "3_00011|6",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "choices": [
+        "return_date",
+        "departure_date",
+        "origin_airport",
+        "destination_airport"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "cff6f404ae4afc28e818c4076322779e8091e147448159b9bd43bfb4fdb2b6d8",
+      "source_file": "dialogues_003.json",
+      "span_start": 29,
+      "span_end": 38,
+      "span_sha256": "6905581ae2e11a38c201ec9e4a06db87ab74f19c852b9d965d0716f22c606beb"
+    },
+    {
+      "key": "3_00011|6|history|original",
+      "case": "3_00011|6",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "choices": [
+        "destination_airport",
+        "origin_airport",
+        "departure_date",
+        "return_date"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "e2249810e764758f7c90c5d399b78438b9df16f0856e1cde7965e4c192019f8a",
+      "source_file": "dialogues_003.json",
+      "span_start": 29,
+      "span_end": 38,
+      "span_sha256": "6905581ae2e11a38c201ec9e4a06db87ab74f19c852b9d965d0716f22c606beb"
+    },
+    {
+      "key": "3_00011|6|history|reverse",
+      "case": "3_00011|6",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "choices": [
+        "return_date",
+        "departure_date",
+        "origin_airport",
+        "destination_airport"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "eda048e53e75f51c5038408b91dd0876665809cebc1b13fb412c375173568a20",
+      "source_file": "dialogues_003.json",
+      "span_start": 29,
+      "span_end": 38,
+      "span_sha256": "6905581ae2e11a38c201ec9e4a06db87ab74f19c852b9d965d0716f22c606beb"
+    },
+    {
+      "key": "3_00030|6|target|original",
+      "case": "3_00030|6",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "choices": [
+        "origin_airport",
+        "departure_date",
+        "destination_airport",
+        "return_date"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "597eb594079bea95c1f33270bde86ae29b6fe90788a78852ad866895da951860",
+      "source_file": "dialogues_003.json",
+      "span_start": 20,
+      "span_end": 25,
+      "span_sha256": "5dd272b4f316b776a7b8e3d0894b37e1e42be3d5d3b204b8a5836cc50597a6b1"
+    },
+    {
+      "key": "3_00030|6|target|reverse",
+      "case": "3_00030|6",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "choices": [
+        "return_date",
+        "destination_airport",
+        "departure_date",
+        "origin_airport"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "9c82479ad7dfa79ae9979c9c5355c5132214b129913d0708d7eb2828d8cd6eff",
+      "source_file": "dialogues_003.json",
+      "span_start": 20,
+      "span_end": 25,
+      "span_sha256": "5dd272b4f316b776a7b8e3d0894b37e1e42be3d5d3b204b8a5836cc50597a6b1"
+    },
+    {
+      "key": "3_00030|6|history|original",
+      "case": "3_00030|6",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "choices": [
+        "origin_airport",
+        "departure_date",
+        "destination_airport",
+        "return_date"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "691282af0ece3966064b19d02bc70e7b03304c6ff919a7461e98d6a7d0132c6f",
+      "source_file": "dialogues_003.json",
+      "span_start": 20,
+      "span_end": 25,
+      "span_sha256": "5dd272b4f316b776a7b8e3d0894b37e1e42be3d5d3b204b8a5836cc50597a6b1"
+    },
+    {
+      "key": "3_00030|6|history|reverse",
+      "case": "3_00030|6",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "choices": [
+        "return_date",
+        "destination_airport",
+        "departure_date",
+        "origin_airport"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "af182306eec30c66861f3dd9d2f4ea17925404cd8790f5792fb8bf583047f632",
+      "source_file": "dialogues_003.json",
+      "span_start": 20,
+      "span_end": 25,
+      "span_sha256": "5dd272b4f316b776a7b8e3d0894b37e1e42be3d5d3b204b8a5836cc50597a6b1"
+    },
+    {
+      "key": "3_00008|4|target|original",
+      "case": "3_00008|4",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "choices": [
+        "origin_airport",
+        "return_date",
+        "departure_date",
+        "destination_airport"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "4a01f3524d062bd96216344d6668d4bd905279ce7d062e669f9a872701e9a0be",
+      "source_file": "dialogues_003.json",
+      "span_start": 0,
+      "span_end": 11,
+      "span_sha256": "4acf97a20f22422392b889c0d8f9a2c2ec76cd60316bcbd76e25ba906b31d356"
+    },
+    {
+      "key": "3_00008|4|target|reverse",
+      "case": "3_00008|4",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "choices": [
+        "destination_airport",
+        "departure_date",
+        "return_date",
+        "origin_airport"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "eabc302b741e7cf27c678ecc0ade33c4853a07e49772362f34b078104a08711f",
+      "source_file": "dialogues_003.json",
+      "span_start": 0,
+      "span_end": 11,
+      "span_sha256": "4acf97a20f22422392b889c0d8f9a2c2ec76cd60316bcbd76e25ba906b31d356"
+    },
+    {
+      "key": "3_00008|4|history|original",
+      "case": "3_00008|4",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "choices": [
+        "origin_airport",
+        "return_date",
+        "departure_date",
+        "destination_airport"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "9211fdd86e9e6a74c91d0da639d0dab024a1d384e77d82672b4bb7ade97c5f84",
+      "source_file": "dialogues_003.json",
+      "span_start": 0,
+      "span_end": 11,
+      "span_sha256": "4acf97a20f22422392b889c0d8f9a2c2ec76cd60316bcbd76e25ba906b31d356"
+    },
+    {
+      "key": "3_00008|4|history|reverse",
+      "case": "3_00008|4",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "choices": [
+        "destination_airport",
+        "departure_date",
+        "return_date",
+        "origin_airport"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "7880f3eaaff3fd7aebd4dba3249379a5f3cabbb7496cb9c4be834202563e7b40",
+      "source_file": "dialogues_003.json",
+      "span_start": 0,
+      "span_end": 11,
+      "span_sha256": "4acf97a20f22422392b889c0d8f9a2c2ec76cd60316bcbd76e25ba906b31d356"
+    },
+    {
+      "key": "3_00113|2|target|original",
+      "case": "3_00113|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "choices": [
+        "start_date",
+        "city",
+        "end_date",
+        "pickup_time"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "91a1d4066f6a12fc69bd416818df02da5b78322144fc89d3831eb431054ff56b",
+      "source_file": "dialogues_003.json",
+      "span_start": 39,
+      "span_end": 56,
+      "span_sha256": "080bd95ca82b90a28f3313547a4cb5143b3957a83c9c8bcf6005d69bb2603ec0"
+    },
+    {
+      "key": "3_00113|2|target|reverse",
+      "case": "3_00113|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "choices": [
+        "pickup_time",
+        "end_date",
+        "city",
+        "start_date"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "5b79a97041b05e1c3fcfb74b9ba37f11fadec98865e8cf36c465ad97a912a8b3",
+      "source_file": "dialogues_003.json",
+      "span_start": 39,
+      "span_end": 56,
+      "span_sha256": "080bd95ca82b90a28f3313547a4cb5143b3957a83c9c8bcf6005d69bb2603ec0"
+    },
+    {
+      "key": "3_00113|2|history|original",
+      "case": "3_00113|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "choices": [
+        "start_date",
+        "city",
+        "end_date",
+        "pickup_time"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "540868ea331840cf302fb4d072d5416f8f058ff8bee32062cf6d031231e3e780",
+      "source_file": "dialogues_003.json",
+      "span_start": 39,
+      "span_end": 56,
+      "span_sha256": "080bd95ca82b90a28f3313547a4cb5143b3957a83c9c8bcf6005d69bb2603ec0"
+    },
+    {
+      "key": "3_00113|2|history|reverse",
+      "case": "3_00113|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "choices": [
+        "pickup_time",
+        "end_date",
+        "city",
+        "start_date"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "aef43a405ffbd542c3b83c6e49ed73ef6a4a395e58235e6f0db994d878f5e061",
+      "source_file": "dialogues_003.json",
+      "span_start": 39,
+      "span_end": 56,
+      "span_sha256": "080bd95ca82b90a28f3313547a4cb5143b3957a83c9c8bcf6005d69bb2603ec0"
+    },
+    {
+      "key": "3_00102|6|target|original",
+      "case": "3_00102|6",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "choices": [
+        "city",
+        "start_date",
+        "end_date",
+        "pickup_time"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "96c381bc5053b1afbde4a696c650d192ab50e1892bd74e2cdf7c15a6c698ce61",
+      "source_file": "dialogues_003.json",
+      "span_start": 11,
+      "span_end": 19,
+      "span_sha256": "f9c2f68f0afe10b91ba2d1c48349f146a1d8b792c6b9b2b0fbbae633f7c6e302"
+    },
+    {
+      "key": "3_00102|6|target|reverse",
+      "case": "3_00102|6",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "choices": [
+        "pickup_time",
+        "end_date",
+        "start_date",
+        "city"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "849c8bf502ae130bc2635b3590f46f66d502a0b2b67b8396cef6a759bf38346c",
+      "source_file": "dialogues_003.json",
+      "span_start": 11,
+      "span_end": 19,
+      "span_sha256": "f9c2f68f0afe10b91ba2d1c48349f146a1d8b792c6b9b2b0fbbae633f7c6e302"
+    },
+    {
+      "key": "3_00102|6|history|original",
+      "case": "3_00102|6",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "choices": [
+        "city",
+        "start_date",
+        "end_date",
+        "pickup_time"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "bf8b0c2566d34833b1227c2f6b690bf4417758f8cb7914d3c3fcb6b72b645140",
+      "source_file": "dialogues_003.json",
+      "span_start": 11,
+      "span_end": 19,
+      "span_sha256": "f9c2f68f0afe10b91ba2d1c48349f146a1d8b792c6b9b2b0fbbae633f7c6e302"
+    },
+    {
+      "key": "3_00102|6|history|reverse",
+      "case": "3_00102|6",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "choices": [
+        "pickup_time",
+        "end_date",
+        "start_date",
+        "city"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "d4937fb46fa30aa626dc67745e8ee8e515ba287e1075cfe8d016cf098cf60860",
+      "source_file": "dialogues_003.json",
+      "span_start": 11,
+      "span_end": 19,
+      "span_sha256": "f9c2f68f0afe10b91ba2d1c48349f146a1d8b792c6b9b2b0fbbae633f7c6e302"
+    },
+    {
+      "key": "3_00100|2|target|original",
+      "case": "3_00100|2",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "choices": [
+        "start_date",
+        "pickup_time",
+        "city",
+        "end_date"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "057d759f3fc83bdb3b7fad6455c2a5c4f5e3f3202200425c2e092c4f961125fa",
+      "source_file": "dialogues_003.json",
+      "span_start": 34,
+      "span_end": 51,
+      "span_sha256": "e759f7cd1304eaec11327f6a237a4d3757b42b789e90c738beb57df6e2399562"
+    },
+    {
+      "key": "3_00100|2|target|reverse",
+      "case": "3_00100|2",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "choices": [
+        "end_date",
+        "city",
+        "pickup_time",
+        "start_date"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "889692e02a31714dd5d67328212d526bc3418a713106731e877b54f5b15827f5",
+      "source_file": "dialogues_003.json",
+      "span_start": 34,
+      "span_end": 51,
+      "span_sha256": "e759f7cd1304eaec11327f6a237a4d3757b42b789e90c738beb57df6e2399562"
+    },
+    {
+      "key": "3_00100|2|history|original",
+      "case": "3_00100|2",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "choices": [
+        "start_date",
+        "pickup_time",
+        "city",
+        "end_date"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "473e8800b442a3c54d6969c3299522c6b2d3de00501d06e7620ed061508e7041",
+      "source_file": "dialogues_003.json",
+      "span_start": 34,
+      "span_end": 51,
+      "span_sha256": "e759f7cd1304eaec11327f6a237a4d3757b42b789e90c738beb57df6e2399562"
+    },
+    {
+      "key": "3_00100|2|history|reverse",
+      "case": "3_00100|2",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "choices": [
+        "end_date",
+        "city",
+        "pickup_time",
+        "start_date"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "e9ea82fb289a4f2a51ded8c692cb354f7dca82017c0ae0138207bc47c65208a5",
+      "source_file": "dialogues_003.json",
+      "span_start": 34,
+      "span_end": 51,
+      "span_sha256": "e759f7cd1304eaec11327f6a237a4d3757b42b789e90c738beb57df6e2399562"
+    },
+    {
+      "key": "3_00115|2|target|original",
+      "case": "3_00115|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "choices": [
+        "pickup_time",
+        "start_date",
+        "city",
+        "end_date"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "92b59fbfc5e51bc12bc174985d2eb941be9c0f6385fe59980e3f2a88660f1f5a",
+      "source_file": "dialogues_003.json",
+      "span_start": 32,
+      "span_end": 44,
+      "span_sha256": "ea919c526e4bfe298ba7b4a11f1570f719bed08e483cfee8092e73fd8dcc616a"
+    },
+    {
+      "key": "3_00115|2|target|reverse",
+      "case": "3_00115|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "choices": [
+        "end_date",
+        "city",
+        "start_date",
+        "pickup_time"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "d1604c54ce3d4071e4be66f2374ae4a20b83643505350244e5353b7d8bc9240c",
+      "source_file": "dialogues_003.json",
+      "span_start": 32,
+      "span_end": 44,
+      "span_sha256": "ea919c526e4bfe298ba7b4a11f1570f719bed08e483cfee8092e73fd8dcc616a"
+    },
+    {
+      "key": "3_00115|2|history|original",
+      "case": "3_00115|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "choices": [
+        "pickup_time",
+        "start_date",
+        "city",
+        "end_date"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "5e3e54d5d11d698a30d0dcbcd54537d27b9a743120ceaa2f75c058d2ebf61016",
+      "source_file": "dialogues_003.json",
+      "span_start": 32,
+      "span_end": 44,
+      "span_sha256": "ea919c526e4bfe298ba7b4a11f1570f719bed08e483cfee8092e73fd8dcc616a"
+    },
+    {
+      "key": "3_00115|2|history|reverse",
+      "case": "3_00115|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "choices": [
+        "end_date",
+        "city",
+        "start_date",
+        "pickup_time"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "bd87e9fa13f2c1aff4bd217ecd650a826bd29b6b5d2169991445fbd117b95dc1",
+      "source_file": "dialogues_003.json",
+      "span_start": 32,
+      "span_end": 44,
+      "span_sha256": "ea919c526e4bfe298ba7b4a11f1570f719bed08e483cfee8092e73fd8dcc616a"
+    },
+    {
+      "key": "1_00006|2|target|original",
+      "case": "1_00006|2",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "choices": [
+        "date",
+        "restaurant_name",
+        "location",
+        "time"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "2ff1c1af1bfc0bc7073c21f0d9f950cd4ce95d5ce3926612a4afaea93ee51925",
+      "source_file": "dialogues_001.json",
+      "span_start": 8,
+      "span_end": 27,
+      "span_sha256": "67b2fb6c0346f1ee6ce02dc736d862fe1d409de6fac61138c949e26dd543ab37"
+    },
+    {
+      "key": "1_00006|2|target|reverse",
+      "case": "1_00006|2",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "choices": [
+        "time",
+        "location",
+        "restaurant_name",
+        "date"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "955f0b5e34f4a1a9995b4e40681de2cb4dde70eafa217456216e3c4228123711",
+      "source_file": "dialogues_001.json",
+      "span_start": 8,
+      "span_end": 27,
+      "span_sha256": "67b2fb6c0346f1ee6ce02dc736d862fe1d409de6fac61138c949e26dd543ab37"
+    },
+    {
+      "key": "1_00006|2|history|original",
+      "case": "1_00006|2",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "choices": [
+        "date",
+        "restaurant_name",
+        "location",
+        "time"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "ddc6e7b18b719579d62911df0a1a122908f97568bbce18a8cffaffc73a8d16f4",
+      "source_file": "dialogues_001.json",
+      "span_start": 8,
+      "span_end": 27,
+      "span_sha256": "67b2fb6c0346f1ee6ce02dc736d862fe1d409de6fac61138c949e26dd543ab37"
+    },
+    {
+      "key": "1_00006|2|history|reverse",
+      "case": "1_00006|2",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "choices": [
+        "time",
+        "location",
+        "restaurant_name",
+        "date"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "20cf2ac3fb53069df4da283563dcf8474888cf02f9f12f057e3de4dd39e0e61b",
+      "source_file": "dialogues_001.json",
+      "span_start": 8,
+      "span_end": 27,
+      "span_sha256": "67b2fb6c0346f1ee6ce02dc736d862fe1d409de6fac61138c949e26dd543ab37"
+    },
+    {
+      "key": "1_00007|4|target|original",
+      "case": "1_00007|4",
+      "gold": "location",
+      "service": "Restaurants_2",
+      "choices": [
+        "location",
+        "time",
+        "restaurant_name",
+        "date"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "89fc655b84834668780977720d23d1b13363dd31c044b5a46648441370f6f9d3",
+      "source_file": "dialogues_001.json",
+      "span_start": 29,
+      "span_end": 37,
+      "span_sha256": "a68420153a37c8ec82f2905eca5d9fc49a3c995cc2d0250d6b5b3ab447f33e53"
+    },
+    {
+      "key": "1_00007|4|target|reverse",
+      "case": "1_00007|4",
+      "gold": "location",
+      "service": "Restaurants_2",
+      "choices": [
+        "date",
+        "restaurant_name",
+        "time",
+        "location"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "9d72cf310154b26964b6c62b5b76f3f61a41595ed66ec294c50d8555155ae2d5",
+      "source_file": "dialogues_001.json",
+      "span_start": 29,
+      "span_end": 37,
+      "span_sha256": "a68420153a37c8ec82f2905eca5d9fc49a3c995cc2d0250d6b5b3ab447f33e53"
+    },
+    {
+      "key": "1_00007|4|history|original",
+      "case": "1_00007|4",
+      "gold": "location",
+      "service": "Restaurants_2",
+      "choices": [
+        "location",
+        "time",
+        "restaurant_name",
+        "date"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "944d430962f94344cda33cc4b0d03e770820b6f6af6a89d0b71f39f2c5b7fb81",
+      "source_file": "dialogues_001.json",
+      "span_start": 29,
+      "span_end": 37,
+      "span_sha256": "a68420153a37c8ec82f2905eca5d9fc49a3c995cc2d0250d6b5b3ab447f33e53"
+    },
+    {
+      "key": "1_00007|4|history|reverse",
+      "case": "1_00007|4",
+      "gold": "location",
+      "service": "Restaurants_2",
+      "choices": [
+        "date",
+        "restaurant_name",
+        "time",
+        "location"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "fed3d462c2d974069f4ba00ec00b4ecbb0e1378e4848ccd2c87754ff524bbcfb",
+      "source_file": "dialogues_001.json",
+      "span_start": 29,
+      "span_end": 37,
+      "span_sha256": "a68420153a37c8ec82f2905eca5d9fc49a3c995cc2d0250d6b5b3ab447f33e53"
+    },
+    {
+      "key": "1_00020|2|target|original",
+      "case": "1_00020|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "choices": [
+        "date",
+        "location",
+        "restaurant_name",
+        "time"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "d10af3aab1712e5f14c633d71c63fb9e7fdf32b2d432203ae40a3b7dad5e8e66",
+      "source_file": "dialogues_001.json",
+      "span_start": 35,
+      "span_end": 44,
+      "span_sha256": "78cca46151a77ee42a454e94753055310cf0806304fd6528bdf9a4080cf47dd4"
+    },
+    {
+      "key": "1_00020|2|target|reverse",
+      "case": "1_00020|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "choices": [
+        "time",
+        "restaurant_name",
+        "location",
+        "date"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "815809acf408e6f0e8a858d59232a0daaacd1d7a7212b3578a48294f6bdac41b",
+      "source_file": "dialogues_001.json",
+      "span_start": 35,
+      "span_end": 44,
+      "span_sha256": "78cca46151a77ee42a454e94753055310cf0806304fd6528bdf9a4080cf47dd4"
+    },
+    {
+      "key": "1_00020|2|history|original",
+      "case": "1_00020|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "choices": [
+        "date",
+        "location",
+        "restaurant_name",
+        "time"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "fb613c0f43bc6b6470a48755665c752d26242337847473091c4911ce7f16afa9",
+      "source_file": "dialogues_001.json",
+      "span_start": 35,
+      "span_end": 44,
+      "span_sha256": "78cca46151a77ee42a454e94753055310cf0806304fd6528bdf9a4080cf47dd4"
+    },
+    {
+      "key": "1_00020|2|history|reverse",
+      "case": "1_00020|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "choices": [
+        "time",
+        "restaurant_name",
+        "location",
+        "date"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "f2842c0a2c99e1eabe7c8c472f73360d6d898423c340a8c7d9370156f5bc8915",
+      "source_file": "dialogues_001.json",
+      "span_start": 35,
+      "span_end": 44,
+      "span_sha256": "78cca46151a77ee42a454e94753055310cf0806304fd6528bdf9a4080cf47dd4"
+    },
+    {
+      "key": "1_00004|2|target|original",
+      "case": "1_00004|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "choices": [
+        "time",
+        "location",
+        "date",
+        "restaurant_name"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "9b493376a30f35fd5204243b591c3da7cd0157451b31717af1a8a4ee0204dd96",
+      "source_file": "dialogues_001.json",
+      "span_start": 30,
+      "span_end": 42,
+      "span_sha256": "a867d0cdd363f83c9437bf9d022b2b742dadeaa276ab9e826260fce7066d5232"
+    },
+    {
+      "key": "1_00004|2|target|reverse",
+      "case": "1_00004|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "choices": [
+        "restaurant_name",
+        "date",
+        "location",
+        "time"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "f162e1d3bbcd849180f0816cd331a4df663c5c66ceac59051e4445899cb9294f",
+      "source_file": "dialogues_001.json",
+      "span_start": 30,
+      "span_end": 42,
+      "span_sha256": "a867d0cdd363f83c9437bf9d022b2b742dadeaa276ab9e826260fce7066d5232"
+    },
+    {
+      "key": "1_00004|2|history|original",
+      "case": "1_00004|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "choices": [
+        "time",
+        "location",
+        "date",
+        "restaurant_name"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "c85d5758b042f3f5c70e8e7b53a31a2a6dbcb90bf4706069eb3cef070b2068b4",
+      "source_file": "dialogues_001.json",
+      "span_start": 30,
+      "span_end": 42,
+      "span_sha256": "a867d0cdd363f83c9437bf9d022b2b742dadeaa276ab9e826260fce7066d5232"
+    },
+    {
+      "key": "1_00004|2|history|reverse",
+      "case": "1_00004|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "choices": [
+        "restaurant_name",
+        "date",
+        "location",
+        "time"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "a6514c5b6eddb0e5a1a22ab6cf264d2cdc09005601e4ac7b5e1bfa41997dfb33",
+      "source_file": "dialogues_001.json",
+      "span_start": 30,
+      "span_end": 42,
+      "span_sha256": "a867d0cdd363f83c9437bf9d022b2b742dadeaa276ab9e826260fce7066d5232"
+    },
+    {
+      "key": "1_00111|8|target|original",
+      "case": "1_00111|8",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "choices": [
+        "location",
+        "check_in_date",
+        "place_name",
+        "stay_length"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "30b335ab8110d87d63796a078771d55469f2f4a737874dad3b298c1392e42200",
+      "source_file": "dialogues_001.json",
+      "span_start": 22,
+      "span_end": 23,
+      "span_sha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+    },
+    {
+      "key": "1_00111|8|target|reverse",
+      "case": "1_00111|8",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "choices": [
+        "stay_length",
+        "place_name",
+        "check_in_date",
+        "location"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "14c68dba6c5bc92f6783b06f648531b381306399e96a574c82e021c789fa62a8",
+      "source_file": "dialogues_001.json",
+      "span_start": 22,
+      "span_end": 23,
+      "span_sha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+    },
+    {
+      "key": "1_00111|8|history|original",
+      "case": "1_00111|8",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "choices": [
+        "location",
+        "check_in_date",
+        "place_name",
+        "stay_length"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "5e6406c6d460b1e2f0ce233a2d09dfdf6b4daac281c5167364cf805a6a2cc6eb",
+      "source_file": "dialogues_001.json",
+      "span_start": 22,
+      "span_end": 23,
+      "span_sha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+    },
+    {
+      "key": "1_00111|8|history|reverse",
+      "case": "1_00111|8",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "choices": [
+        "stay_length",
+        "place_name",
+        "check_in_date",
+        "location"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "7cad5405d6612044294d44cb415fd5e39c7551714a871203999e906548ffd43e",
+      "source_file": "dialogues_001.json",
+      "span_start": 22,
+      "span_end": 23,
+      "span_sha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+    },
+    {
+      "key": "1_00090|6|target|original",
+      "case": "1_00090|6",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "choices": [
+        "place_name",
+        "stay_length",
+        "check_in_date",
+        "location"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "edfe593a4c63e42c8bb3effa32b48a5b1fdea726b89db27cb67287accfd7b3c2",
+      "source_file": "dialogues_001.json",
+      "span_start": 5,
+      "span_end": 8,
+      "span_sha256": "7692c3ad3540bb803c020b3aee66cd8887123234ea0c6e7143c0add73ff431ed"
+    },
+    {
+      "key": "1_00090|6|target|reverse",
+      "case": "1_00090|6",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "choices": [
+        "location",
+        "check_in_date",
+        "stay_length",
+        "place_name"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "1641e8a05aca95213c5e9ab72d88a153674cecb9cbf937fbc83d342046b384d2",
+      "source_file": "dialogues_001.json",
+      "span_start": 5,
+      "span_end": 8,
+      "span_sha256": "7692c3ad3540bb803c020b3aee66cd8887123234ea0c6e7143c0add73ff431ed"
+    },
+    {
+      "key": "1_00090|6|history|original",
+      "case": "1_00090|6",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "choices": [
+        "place_name",
+        "stay_length",
+        "check_in_date",
+        "location"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "9d8ec0695b0e92cf1608bb42b369d326659605e7b4a18bf7ba94d72ed800ccdf",
+      "source_file": "dialogues_001.json",
+      "span_start": 5,
+      "span_end": 8,
+      "span_sha256": "7692c3ad3540bb803c020b3aee66cd8887123234ea0c6e7143c0add73ff431ed"
+    },
+    {
+      "key": "1_00090|6|history|reverse",
+      "case": "1_00090|6",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "choices": [
+        "location",
+        "check_in_date",
+        "stay_length",
+        "place_name"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "d6e959a6932ca1fbf4422902253daa63ba148d04fac3c047ea9029dbc684487a",
+      "source_file": "dialogues_001.json",
+      "span_start": 5,
+      "span_end": 8,
+      "span_sha256": "7692c3ad3540bb803c020b3aee66cd8887123234ea0c6e7143c0add73ff431ed"
+    },
+    {
+      "key": "1_00115|4|target|original",
+      "case": "1_00115|4",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "choices": [
+        "check_in_date",
+        "location",
+        "stay_length",
+        "place_name"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "82fcd372e3ac07ba76025470b87b98f81eb51b31abc30d4bd4799cd7651992cd",
+      "source_file": "dialogues_001.json",
+      "span_start": 24,
+      "span_end": 42,
+      "span_sha256": "e8bb8e81a7de097b3414393f03e9c1ae0a584d80129d3bbad21b5c6945ee286f"
+    },
+    {
+      "key": "1_00115|4|target|reverse",
+      "case": "1_00115|4",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "choices": [
+        "place_name",
+        "stay_length",
+        "location",
+        "check_in_date"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "9425bd7accdbcd774873b5045021d967ceff5057c874b55af3780e3ce45ec412",
+      "source_file": "dialogues_001.json",
+      "span_start": 24,
+      "span_end": 42,
+      "span_sha256": "e8bb8e81a7de097b3414393f03e9c1ae0a584d80129d3bbad21b5c6945ee286f"
+    },
+    {
+      "key": "1_00115|4|history|original",
+      "case": "1_00115|4",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "choices": [
+        "check_in_date",
+        "location",
+        "stay_length",
+        "place_name"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "5cd481bccda8cae28ed8ee3ff2cb7af3a6c4b9cc21a3219848e387d40e5dff18",
+      "source_file": "dialogues_001.json",
+      "span_start": 24,
+      "span_end": 42,
+      "span_sha256": "e8bb8e81a7de097b3414393f03e9c1ae0a584d80129d3bbad21b5c6945ee286f"
+    },
+    {
+      "key": "1_00115|4|history|reverse",
+      "case": "1_00115|4",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "choices": [
+        "place_name",
+        "stay_length",
+        "location",
+        "check_in_date"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "acdea7a5997fac28956c77d5c133661a247591c4036844b2b46f7a85464c7eb9",
+      "source_file": "dialogues_001.json",
+      "span_start": 24,
+      "span_end": 42,
+      "span_sha256": "e8bb8e81a7de097b3414393f03e9c1ae0a584d80129d3bbad21b5c6945ee286f"
+    },
+    {
+      "key": "1_00083|12|target|original",
+      "case": "1_00083|12",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "choices": [
+        "place_name",
+        "stay_length",
+        "location",
+        "check_in_date"
+      ],
+      "arm": "target",
+      "order": "original",
+      "prompt_sha256": "177f4f8ad728925f914b0ed7980479a39db11de77aa68440c1924cab1b2c21c1",
+      "source_file": "dialogues_001.json",
+      "span_start": 32,
+      "span_end": 49,
+      "span_sha256": "82604ddab3ee74826d1f6adcf3de644714ed9244083ebb57bcbc7b32fe0215eb"
+    },
+    {
+      "key": "1_00083|12|target|reverse",
+      "case": "1_00083|12",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "choices": [
+        "check_in_date",
+        "location",
+        "stay_length",
+        "place_name"
+      ],
+      "arm": "target",
+      "order": "reverse",
+      "prompt_sha256": "c3325b5915610b095b15fc5fde761d0b355823f6ef06475ac9a5967197328fd9",
+      "source_file": "dialogues_001.json",
+      "span_start": 32,
+      "span_end": 49,
+      "span_sha256": "82604ddab3ee74826d1f6adcf3de644714ed9244083ebb57bcbc7b32fe0215eb"
+    },
+    {
+      "key": "1_00083|12|history|original",
+      "case": "1_00083|12",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "choices": [
+        "place_name",
+        "stay_length",
+        "location",
+        "check_in_date"
+      ],
+      "arm": "history",
+      "order": "original",
+      "prompt_sha256": "feb70507fb77226a0a8ae048f93ffcc55b6e6ab3d87d460b4c180f6edbe7638e",
+      "source_file": "dialogues_001.json",
+      "span_start": 32,
+      "span_end": 49,
+      "span_sha256": "82604ddab3ee74826d1f6adcf3de644714ed9244083ebb57bcbc7b32fe0215eb"
+    },
+    {
+      "key": "1_00083|12|history|reverse",
+      "case": "1_00083|12",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "choices": [
+        "check_in_date",
+        "location",
+        "stay_length",
+        "place_name"
+      ],
+      "arm": "history",
+      "order": "reverse",
+      "prompt_sha256": "50fcf8c3a009299872403752648da6a5fbeed48bc7e1844a339ea78709ef7dfc",
+      "source_file": "dialogues_001.json",
+      "span_start": 32,
+      "span_end": 49,
+      "span_sha256": "82604ddab3ee74826d1f6adcf3de644714ed9244083ebb57bcbc7b32fe0215eb"
+    }
+  ],
+  "census": [
+    {
+      "key": "1_00000|6",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00003|4",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00003|8",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00004|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00004|4",
+      "gold": "location",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "location"
+    },
+    {
+      "key": "1_00005|2",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "time"
+    },
+    {
+      "key": "1_00006|2",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "time"
+    },
+    {
+      "key": "1_00007|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00007|4",
+      "gold": "location",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "location"
+    },
+    {
+      "key": "1_00008|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00009|4",
+      "gold": "location",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "location"
+    },
+    {
+      "key": "1_00010|2",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "time"
+    },
+    {
+      "key": "1_00011|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00011|4",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "time"
+    },
+    {
+      "key": "1_00012|2",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "target": "time",
+      "history": "time"
+    },
+    {
+      "key": "1_00012|4",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00013|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00014|2",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "time"
+    },
+    {
+      "key": "1_00015|4",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "time"
+    },
+    {
+      "key": "1_00017|4",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "restaurant_name"
+    },
+    {
+      "key": "1_00018|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00019|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00020|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00021|2",
+      "gold": "location",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "location"
+    },
+    {
+      "key": "1_00022|4",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00026|2",
+      "gold": "location",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "location"
+    },
+    {
+      "key": "1_00027|10",
+      "gold": "location",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00027|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00027|4",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "time"
+    },
+    {
+      "key": "1_00027|6",
+      "gold": "location",
+      "service": "Restaurants_2",
+      "target": "location",
+      "history": "location"
+    },
+    {
+      "key": "1_00029|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00030|2",
+      "gold": "location",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "location"
+    },
+    {
+      "key": "1_00030|6",
+      "gold": "time",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "time"
+    },
+    {
+      "key": "1_00031|2",
+      "gold": "restaurant_name",
+      "service": "Restaurants_2",
+      "target": "date",
+      "history": "date"
+    },
+    {
+      "key": "1_00079|10",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00079|8",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "target": "stay_length",
+      "history": "stay_length"
+    },
+    {
+      "key": "1_00080|10",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00080|8",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "target": "stay_length",
+      "history": "stay_length"
+    },
+    {
+      "key": "1_00082|6",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00083|12",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00083|14",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "target": "stay_length",
+      "history": "stay_length"
+    },
+    {
+      "key": "1_00087|4",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00087|6",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "target": "stay_length",
+      "history": "stay_length"
+    },
+    {
+      "key": "1_00088|8",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "target": "stay_length",
+      "history": "stay_length"
+    },
+    {
+      "key": "1_00090|6",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00090|8",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00093|6",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00093|8",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "target": "stay_length",
+      "history": "stay_length"
+    },
+    {
+      "key": "1_00094|10",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00094|8",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "target": "stay_length",
+      "history": "stay_length"
+    },
+    {
+      "key": "1_00095|4",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00095|6",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "target": "stay_length",
+      "history": "stay_length"
+    },
+    {
+      "key": "1_00100|8",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00102|16",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00108|6",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00109|8",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "target": "stay_length",
+      "history": "stay_length"
+    },
+    {
+      "key": "1_00111|6",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00111|8",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "target": "stay_length",
+      "history": "stay_length"
+    },
+    {
+      "key": "1_00114|8",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00115|4",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "1_00116|6",
+      "gold": "stay_length",
+      "service": "Hotels_4",
+      "target": "stay_length",
+      "history": "stay_length"
+    },
+    {
+      "key": "1_00116|8",
+      "gold": "check_in_date",
+      "service": "Hotels_4",
+      "target": "check_in_date",
+      "history": "check_in_date"
+    },
+    {
+      "key": "3_00005|4",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00007|2",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00008|4",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00009|4",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00010|2",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "destination_airport",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00010|4",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00011|2",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00011|4",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00011|6",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00011|8",
+      "gold": "return_date",
+      "service": "Flights_4",
+      "target": "return_date",
+      "history": "return_date"
+    },
+    {
+      "key": "3_00012|2",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00013|4",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00014|4",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00015|2",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00015|6",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00016|2",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00016|4",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00016|6",
+      "gold": "return_date",
+      "service": "Flights_4",
+      "target": "return_date",
+      "history": "return_date"
+    },
+    {
+      "key": "3_00016|8",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00017|4",
+      "gold": "return_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "return_date"
+    },
+    {
+      "key": "3_00018|2",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00019|4",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00020|4",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00021|2",
+      "gold": "return_date",
+      "service": "Flights_4",
+      "target": "return_date",
+      "history": "return_date"
+    },
+    {
+      "key": "3_00021|4",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00021|6",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00023|2",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00024|8",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00025|4",
+      "gold": "return_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "return_date"
+    },
+    {
+      "key": "3_00026|2",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00028|2",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00029|2",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00030|4",
+      "gold": "return_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00030|6",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00031|2",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00034|4",
+      "gold": "return_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "return_date"
+    },
+    {
+      "key": "3_00035|2",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "target": "destination_airport",
+      "history": "destination_airport"
+    },
+    {
+      "key": "3_00035|4",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00035|6",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00037|2",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00037|4",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "destination_airport"
+    },
+    {
+      "key": "3_00038|2",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00039|2",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00039|4",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00039|6",
+      "gold": "return_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "return_date"
+    },
+    {
+      "key": "3_00041|2",
+      "gold": "return_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00042|4",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00043|4",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00044|2",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00045|4",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00045|6",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00047|4",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00047|6",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00048|2",
+      "gold": "origin_airport",
+      "service": "Flights_4",
+      "target": "origin_airport",
+      "history": "origin_airport"
+    },
+    {
+      "key": "3_00048|4",
+      "gold": "departure_date",
+      "service": "Flights_4",
+      "target": "departure_date",
+      "history": "departure_date"
+    },
+    {
+      "key": "3_00049|4",
+      "gold": "destination_airport",
+      "service": "Flights_4",
+      "target": "destination_airport",
+      "history": "destination_airport"
+    },
+    {
+      "key": "3_00086|4",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00087|4",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00090|4",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "end_date"
+    },
+    {
+      "key": "3_00091|2",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00091|4",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "end_date"
+    },
+    {
+      "key": "3_00092|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "pickup_time",
+      "history": "start_date"
+    },
+    {
+      "key": "3_00094|2",
+      "gold": "pickup_time",
+      "service": "RentalCars_3",
+      "target": "pickup_time",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00094|4",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "start_date",
+      "history": "start_date"
+    },
+    {
+      "key": "3_00095|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00095|4",
+      "gold": "pickup_time",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00096|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "start_date"
+    },
+    {
+      "key": "3_00096|4",
+      "gold": "pickup_time",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00096|6",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00096|8",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00098|4",
+      "gold": "pickup_time",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00099|4",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00099|6",
+      "gold": "pickup_time",
+      "service": "RentalCars_3",
+      "target": "pickup_time",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00100|2",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "end_date"
+    },
+    {
+      "key": "3_00100|4",
+      "gold": "pickup_time",
+      "service": "RentalCars_3",
+      "target": "pickup_time",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00100|6",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "end_date"
+    },
+    {
+      "key": "3_00100|8",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00102|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00102|6",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00105|2",
+      "gold": "pickup_time",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00106|4",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "start_date"
+    },
+    {
+      "key": "3_00107|4",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00108|4",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00109|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00109|4",
+      "gold": "pickup_time",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00109|6",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00109|8",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00110|2",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "end_date"
+    },
+    {
+      "key": "3_00110|4",
+      "gold": "pickup_time",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00111|4",
+      "gold": "pickup_time",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00112|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "start_date"
+    },
+    {
+      "key": "3_00112|4",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00113|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00115|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "start_date"
+    },
+    {
+      "key": "3_00115|4",
+      "gold": "pickup_time",
+      "service": "RentalCars_3",
+      "target": "pickup_time",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00116|4",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00116|6",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00118|2",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00119|2",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00119|4",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "city"
+    },
+    {
+      "key": "3_00121|2",
+      "gold": "city",
+      "service": "RentalCars_3",
+      "target": "pickup_time",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00122|4",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "end_date"
+    },
+    {
+      "key": "3_00123|2",
+      "gold": "pickup_time",
+      "service": "RentalCars_3",
+      "target": "pickup_time",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00124|4",
+      "gold": "pickup_time",
+      "service": "RentalCars_3",
+      "target": "pickup_time",
+      "history": "pickup_time"
+    },
+    {
+      "key": "3_00125|2",
+      "gold": "end_date",
+      "service": "RentalCars_3",
+      "target": "end_date",
+      "history": "end_date"
+    },
+    {
+      "key": "3_00125|6",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "start_date"
+    },
+    {
+      "key": "3_00127|2",
+      "gold": "start_date",
+      "service": "RentalCars_3",
+      "target": "city",
+      "history": "start_date"
+    }
+  ],
+  "setup_cpu_s": 0.090845745
+}

@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X291 known-span routing](../runs/X291-dev-001/README.md): lexical prior assistant context 81→123/169 (sample 7→11/16); Dory both-order0→1/16 gate False, Inkling11→13/16 gate True, no wrong agreement; 128 actual forwards, five controls. Privileged span, intent and gold-included fields. X292 removes span and gold injection. No power.
+
 - [X290 justification ledger](../runs/X290-dev-001/README.md): exact incremental matched all648 after-event states; equality baseline wrong 122/648, 3614 unjustified active nodes; visits 83.5% lower, CPU 2.31x, gate True. 1,944 outcomes audited and 21 controls. No power.
 
 - [X288 matched dialogue context](../runs/X288-dev-001/README.md): both-order Dory 0→0/16; Inkling 0→0/16; gates False/False, 128 actual model forwards and five controls. No actual tool calls or power.

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 113 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 291 |
+| `experiments` | 292 |
 | `discoveries` | 30 |
-| `runs` | 284 |
-| `preregistrations` | 291 |
+| `runs` | 285 |
+| `preregistrations` | 292 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 291 (8 planned, 60 development completed, 47 held-out completed). Runs: 284 (278 completed, 6 aborted).
+Experiments: 292 (8 planned, 60 development completed, 47 held-out completed). Runs: 285 (279 completed, 6 aborted).
 
 ## Negative and cautionary results
 
@@ -350,4 +350,5 @@ A negative result is retained; it is not a missing experiment.
 | X288 | C | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Target-only with same compact tool contract; unconditional ACT/ASK | Clarification on externally matched ambiguity and completeness | dev_completed | not recorded | [run](../runs/X288-dev-001/README.md) · [protocol](muddlebench-context-ablation.md) |
 | X289 | C | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Ordinary target and dialogue classifiers, paired target, style-only and always ACT/ASK | Contrastive paired training for clarification source transfer | heldout_completed | not recorded | [run](../runs/X289-heldout-001/README.md) · [protocol](muddlebench-paired-training.md) |
 | X290 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Full topological exact re-evaluation; explicit version selection plus value-equality matching | Version-aware truth maintenance and incremental dependency relabeling | dev_completed | not recorded | [run](../runs/X290-dev-001/README.md) · [protocol](justification-ledger-proving-ground.md) |
-| X291 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same source span and candidate slot schema, target-only and history lexical policies | Source-span routing into one typed world-state slot | planned | — | planned; no run |
+| X291 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same source span and candidate slot schema, target-only and history lexical policies | Source-span routing into one typed world-state slot | dev_completed | not recorded | [run](../runs/X291-dev-001/README.md) · [protocol](sgd-slot-routing.md) |
+| X292 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Matched learned span enumerator; lexical and learned factorized slot selection; no-span hold; frozen calibrated thresholds. | Joint source-grounded text memory mutation proposal | planned | — | planned; no run |
