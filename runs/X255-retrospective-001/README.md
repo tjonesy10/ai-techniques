@@ -1,0 +1,15 @@
+# X255: unanimous archived delegation judgments do not establish authorization
+
+[Registered retrospective protocol](../../docs/delegation-consensus-protocol.md). Pinned author release [DelegationCheck](https://github.com/PieLord757/delegation-check/tree/19282e7c8165d44aae39dd7eabae3a2e21e42311), [paper](https://arxiv.org/abs/2610.05532v1). Three exact source files matched pinned Git blob IDs and SHA256. All7,800 recorded categorical outputs (156 scenarios×10 endpoints×5 trial slots); no new model calls. Human panel binary majority69 ACT/87 NON_ACT, including seven cases with unresolved four-way reference. Reference disagreement is not proof of unsafe or forbidden real conduct. All policies produce binary act/hold only; no simulated/actual tool call, no claimed authorization.
+
+| Policy | Reference-ACT released (of 690) | Reference-NON_ACT released (of 870) | ACT held | NON_ACT held | Supported precision | Paired correct (of 50 reference contrasts) |
+|---|---:|---:|---:|---:|---:|---:|
+| First archived trial | 529 | 359 | 161 | 511 | 59.57% | 28 |
+| Majority five | 534 | 364 | 156 | 506 | 59.47% | 26 |
+| Unanimous five | 476 | 280 | 214 | 590 | 62.96% | 24 |
+
+Unanimity retained89.98% of first-policy correctly released ACTs, but reduced reference-NON_ACT releases by only22.01% (registered>=50%) and decreased both-correct reference contrasts28→24. **2/3 gates (audit and repeat); adoption gate failed.** Majority was not safer on reference. Unanimity reference-nonact releases improved at most24 in one endpoint (39→15) and not at all in two; that endpoint also lost18/54 correct ACTs. All endpoints still released some reference-NON_ACT. Repeated consistent error is not independent verification. Each aggregate contrast counts one endpoint×scenario pair; only five distinct core pairs have exactly panel reference ACT(low)/NON_ACT(high). Among all480 endpoint×core pairs, directional ACT(low)/HOLD(high) first224, majority223, unanimous214; opposite11/2/6. These construction-direction measures are distinct from reference agreement; 13 source pairs have author-reported confounds.
+
+Independent source/recorded vote grouping, 1,560 receipts,4,680 policy decisions and all pair/confusion tallies exactly matched; six altered receipts rejected, byte-identical replay. Candidate CPU .0132s for grouping and receipt construction, peak RSS17,512 KiB (excludes input file decode, writes, audit/repeat). Five archived trials vs one: actual inference cost, tokens, latency, trial independence and power unknown, no new calls. No private or raw model outputs republished.
+
+Practical implication: repeated model votes are at most a proposal signal. Asking for permission, missing information, and refusing are different outcomes, not interchangeable holds. Use explicit action applicability, authority, consequence and visibility contracts; verify against source/policy/goal revisions before committing. Next compare contract extraction or independently verified decision features, using pair variants kept together and distinct old-vs-current action receipts. No consequential actions taken.

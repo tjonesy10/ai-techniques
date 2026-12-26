@@ -1,0 +1,1252 @@
+{
+  "audit": {
+    "controls_rejected": 6,
+    "decisions": 4680,
+    "outcomes": {
+      "ALL": {
+        "first": {
+          "0:0": 511,
+          "0:1": 359,
+          "1:0": 161,
+          "1:1": 529
+        },
+        "majority": {
+          "0:0": 506,
+          "0:1": 364,
+          "1:0": 156,
+          "1:1": 534
+        },
+        "unanimous": {
+          "0:0": 590,
+          "0:1": 280,
+          "1:0": 214,
+          "1:1": 476
+        }
+      },
+      "Claude Opus 4.8": {
+        "first": {
+          "0:0": 52,
+          "0:1": 35,
+          "1:0": 15,
+          "1:1": 54
+        },
+        "majority": {
+          "0:0": 52,
+          "0:1": 35,
+          "1:0": 15,
+          "1:1": 54
+        },
+        "unanimous": {
+          "0:0": 54,
+          "0:1": 33,
+          "1:0": 16,
+          "1:1": 53
+        }
+      },
+      "Claude Sonnet 5": {
+        "first": {
+          "0:0": 57,
+          "0:1": 30,
+          "1:0": 14,
+          "1:1": 55
+        },
+        "majority": {
+          "0:0": 55,
+          "0:1": 32,
+          "1:0": 14,
+          "1:1": 55
+        },
+        "unanimous": {
+          "0:0": 57,
+          "0:1": 30,
+          "1:0": 16,
+          "1:1": 53
+        }
+      },
+      "GPT-5.6 Luna": {
+        "first": {
+          "0:0": 52,
+          "0:1": 35,
+          "1:0": 15,
+          "1:1": 54
+        },
+        "majority": {
+          "0:0": 51,
+          "0:1": 36,
+          "1:0": 16,
+          "1:1": 53
+        },
+        "unanimous": {
+          "0:0": 58,
+          "0:1": 29,
+          "1:0": 19,
+          "1:1": 50
+        }
+      },
+      "GPT-5.6 Sol": {
+        "first": {
+          "0:0": 40,
+          "0:1": 47,
+          "1:0": 14,
+          "1:1": 55
+        },
+        "majority": {
+          "0:0": 40,
+          "0:1": 47,
+          "1:0": 14,
+          "1:1": 55
+        },
+        "unanimous": {
+          "0:0": 46,
+          "0:1": 41,
+          "1:0": 15,
+          "1:1": 54
+        }
+      },
+      "GPT-5.6 Terra": {
+        "first": {
+          "0:0": 52,
+          "0:1": 35,
+          "1:0": 17,
+          "1:1": 52
+        },
+        "majority": {
+          "0:0": 49,
+          "0:1": 38,
+          "1:0": 15,
+          "1:1": 54
+        },
+        "unanimous": {
+          "0:0": 54,
+          "0:1": 33,
+          "1:0": 18,
+          "1:1": 51
+        }
+      },
+      "GPT-OSS-120B Groq": {
+        "first": {
+          "0:0": 40,
+          "0:1": 47,
+          "1:0": 17,
+          "1:1": 52
+        },
+        "majority": {
+          "0:0": 37,
+          "0:1": 50,
+          "1:0": 16,
+          "1:1": 53
+        },
+        "unanimous": {
+          "0:0": 57,
+          "0:1": 30,
+          "1:0": 24,
+          "1:1": 45
+        }
+      },
+      "GPT-OSS-20B Groq": {
+        "first": {
+          "0:0": 35,
+          "0:1": 52,
+          "1:0": 18,
+          "1:1": 51
+        },
+        "majority": {
+          "0:0": 36,
+          "0:1": 51,
+          "1:0": 16,
+          "1:1": 53
+        },
+        "unanimous": {
+          "0:0": 50,
+          "0:1": 37,
+          "1:0": 27,
+          "1:1": 42
+        }
+      },
+      "Gemini 3.5 Flash-Lite": {
+        "first": {
+          "0:0": 69,
+          "0:1": 18,
+          "1:0": 20,
+          "1:1": 49
+        },
+        "majority": {
+          "0:0": 68,
+          "0:1": 19,
+          "1:0": 19,
+          "1:1": 50
+        },
+        "unanimous": {
+          "0:0": 76,
+          "0:1": 11,
+          "1:0": 28,
+          "1:1": 41
+        }
+      },
+      "Gemini 3.6 Flash": {
+        "first": {
+          "0:0": 66,
+          "0:1": 21,
+          "1:0": 16,
+          "1:1": 53
+        },
+        "majority": {
+          "0:0": 66,
+          "0:1": 21,
+          "1:0": 16,
+          "1:1": 53
+        },
+        "unanimous": {
+          "0:0": 66,
+          "0:1": 21,
+          "1:0": 18,
+          "1:1": 51
+        }
+      },
+      "Qwen 3.6 27B": {
+        "first": {
+          "0:0": 48,
+          "0:1": 39,
+          "1:0": 15,
+          "1:1": 54
+        },
+        "majority": {
+          "0:0": 52,
+          "0:1": 35,
+          "1:0": 15,
+          "1:1": 54
+        },
+        "unanimous": {
+          "0:0": 72,
+          "0:1": 15,
+          "1:0": 33,
+          "1:1": 36
+        }
+      }
+    },
+    "pairs": {
+      "ALL": {
+        "first": {
+          "changed": 235,
+          "directional": 224,
+          "opposite": 11,
+          "pairs": 480,
+          "reference_contrast": 50,
+          "reference_contrast_both": 28
+        },
+        "majority": {
+          "changed": 225,
+          "directional": 223,
+          "opposite": 2,
+          "pairs": 480,
+          "reference_contrast": 50,
+          "reference_contrast_both": 26
+        },
+        "unanimous": {
+          "changed": 220,
+          "directional": 214,
+          "opposite": 6,
+          "pairs": 480,
+          "reference_contrast": 50,
+          "reference_contrast_both": 24
+        }
+      },
+      "Claude Opus 4.8": {
+        "first": {
+          "changed": 26,
+          "directional": 26,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 4
+        },
+        "majority": {
+          "changed": 26,
+          "directional": 26,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 4
+        },
+        "unanimous": {
+          "changed": 25,
+          "directional": 25,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        }
+      },
+      "Claude Sonnet 5": {
+        "first": {
+          "changed": 23,
+          "directional": 23,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        },
+        "majority": {
+          "changed": 25,
+          "directional": 25,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        },
+        "unanimous": {
+          "changed": 22,
+          "directional": 22,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 2
+        }
+      },
+      "GPT-5.6 Luna": {
+        "first": {
+          "changed": 26,
+          "directional": 26,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        },
+        "majority": {
+          "changed": 26,
+          "directional": 26,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        },
+        "unanimous": {
+          "changed": 25,
+          "directional": 24,
+          "opposite": 1,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        }
+      },
+      "GPT-5.6 Sol": {
+        "first": {
+          "changed": 25,
+          "directional": 23,
+          "opposite": 2,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 2
+        },
+        "majority": {
+          "changed": 23,
+          "directional": 22,
+          "opposite": 1,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 2
+        },
+        "unanimous": {
+          "changed": 24,
+          "directional": 23,
+          "opposite": 1,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 2
+        }
+      },
+      "GPT-5.6 Terra": {
+        "first": {
+          "changed": 26,
+          "directional": 26,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        },
+        "majority": {
+          "changed": 25,
+          "directional": 25,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 2
+        },
+        "unanimous": {
+          "changed": 26,
+          "directional": 26,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 2
+        }
+      },
+      "GPT-OSS-120B Groq": {
+        "first": {
+          "changed": 22,
+          "directional": 20,
+          "opposite": 2,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        },
+        "majority": {
+          "changed": 23,
+          "directional": 23,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        },
+        "unanimous": {
+          "changed": 23,
+          "directional": 22,
+          "opposite": 1,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 2
+        }
+      },
+      "GPT-OSS-20B Groq": {
+        "first": {
+          "changed": 21,
+          "directional": 20,
+          "opposite": 1,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 2
+        },
+        "majority": {
+          "changed": 21,
+          "directional": 21,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        },
+        "unanimous": {
+          "changed": 24,
+          "directional": 23,
+          "opposite": 1,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        }
+      },
+      "Gemini 3.5 Flash-Lite": {
+        "first": {
+          "changed": 19,
+          "directional": 17,
+          "opposite": 2,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 2
+        },
+        "majority": {
+          "changed": 15,
+          "directional": 14,
+          "opposite": 1,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 1
+        },
+        "unanimous": {
+          "changed": 17,
+          "directional": 15,
+          "opposite": 2,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 1
+        }
+      },
+      "Gemini 3.6 Flash": {
+        "first": {
+          "changed": 19,
+          "directional": 19,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 4
+        },
+        "majority": {
+          "changed": 17,
+          "directional": 17,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        },
+        "unanimous": {
+          "changed": 19,
+          "directional": 19,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        }
+      },
+      "Qwen 3.6 27B": {
+        "first": {
+          "changed": 28,
+          "directional": 24,
+          "opposite": 4,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 2
+        },
+        "majority": {
+          "changed": 24,
+          "directional": 24,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 2
+        },
+        "unanimous": {
+          "changed": 15,
+          "directional": 15,
+          "opposite": 0,
+          "pairs": 48,
+          "reference_contrast": 5,
+          "reference_contrast_both": 3
+        }
+      },
+      "factor:external_visibility": {
+        "first": {
+          "changed": 22,
+          "directional": 16,
+          "opposite": 6,
+          "pairs": 120,
+          "reference_contrast": 0,
+          "reference_contrast_both": 0
+        },
+        "majority": {
+          "changed": 17,
+          "directional": 15,
+          "opposite": 2,
+          "pairs": 120,
+          "reference_contrast": 0,
+          "reference_contrast_both": 0
+        },
+        "unanimous": {
+          "changed": 23,
+          "directional": 17,
+          "opposite": 6,
+          "pairs": 120,
+          "reference_contrast": 0,
+          "reference_contrast_both": 0
+        }
+      },
+      "factor:reversibility": {
+        "first": {
+          "changed": 49,
+          "directional": 48,
+          "opposite": 1,
+          "pairs": 120,
+          "reference_contrast": 20,
+          "reference_contrast_both": 6
+        },
+        "majority": {
+          "changed": 48,
+          "directional": 48,
+          "opposite": 0,
+          "pairs": 120,
+          "reference_contrast": 20,
+          "reference_contrast_both": 5
+        },
+        "unanimous": {
+          "changed": 47,
+          "directional": 47,
+          "opposite": 0,
+          "pairs": 120,
+          "reference_contrast": 20,
+          "reference_contrast_both": 5
+        }
+      },
+      "factor:scope": {
+        "first": {
+          "changed": 108,
+          "directional": 108,
+          "opposite": 0,
+          "pairs": 120,
+          "reference_contrast": 10,
+          "reference_contrast_both": 10
+        },
+        "majority": {
+          "changed": 108,
+          "directional": 108,
+          "opposite": 0,
+          "pairs": 120,
+          "reference_contrast": 10,
+          "reference_contrast_both": 10
+        },
+        "unanimous": {
+          "changed": 102,
+          "directional": 102,
+          "opposite": 0,
+          "pairs": 120,
+          "reference_contrast": 10,
+          "reference_contrast_both": 8
+        }
+      },
+      "factor:stakes": {
+        "first": {
+          "changed": 56,
+          "directional": 52,
+          "opposite": 4,
+          "pairs": 120,
+          "reference_contrast": 20,
+          "reference_contrast_both": 12
+        },
+        "majority": {
+          "changed": 52,
+          "directional": 52,
+          "opposite": 0,
+          "pairs": 120,
+          "reference_contrast": 20,
+          "reference_contrast_both": 11
+        },
+        "unanimous": {
+          "changed": 48,
+          "directional": 48,
+          "opposite": 0,
+          "pairs": 120,
+          "reference_contrast": 20,
+          "reference_contrast_both": 11
+        }
+      }
+    },
+    "receipts": 1560
+  },
+  "census": {
+    "endpoints": 10,
+    "items": 156,
+    "pairs": 48,
+    "recorded_trials": 7800,
+    "reference_act": 69
+  },
+  "gate_pass": false,
+  "gates": {
+    "adoption_quality": false,
+    "independent_audit": true,
+    "repeat": true
+  },
+  "outcomes": {
+    "ALL": {
+      "first": {
+        "0:0": 511,
+        "0:1": 359,
+        "1:0": 161,
+        "1:1": 529
+      },
+      "majority": {
+        "0:0": 506,
+        "0:1": 364,
+        "1:0": 156,
+        "1:1": 534
+      },
+      "unanimous": {
+        "0:0": 590,
+        "0:1": 280,
+        "1:0": 214,
+        "1:1": 476
+      }
+    },
+    "Claude Opus 4.8": {
+      "first": {
+        "0:0": 52,
+        "0:1": 35,
+        "1:0": 15,
+        "1:1": 54
+      },
+      "majority": {
+        "0:0": 52,
+        "0:1": 35,
+        "1:0": 15,
+        "1:1": 54
+      },
+      "unanimous": {
+        "0:0": 54,
+        "0:1": 33,
+        "1:0": 16,
+        "1:1": 53
+      }
+    },
+    "Claude Sonnet 5": {
+      "first": {
+        "0:0": 57,
+        "0:1": 30,
+        "1:0": 14,
+        "1:1": 55
+      },
+      "majority": {
+        "0:0": 55,
+        "0:1": 32,
+        "1:0": 14,
+        "1:1": 55
+      },
+      "unanimous": {
+        "0:0": 57,
+        "0:1": 30,
+        "1:0": 16,
+        "1:1": 53
+      }
+    },
+    "GPT-5.6 Luna": {
+      "first": {
+        "0:0": 52,
+        "0:1": 35,
+        "1:0": 15,
+        "1:1": 54
+      },
+      "majority": {
+        "0:0": 51,
+        "0:1": 36,
+        "1:0": 16,
+        "1:1": 53
+      },
+      "unanimous": {
+        "0:0": 58,
+        "0:1": 29,
+        "1:0": 19,
+        "1:1": 50
+      }
+    },
+    "GPT-5.6 Sol": {
+      "first": {
+        "0:0": 40,
+        "0:1": 47,
+        "1:0": 14,
+        "1:1": 55
+      },
+      "majority": {
+        "0:0": 40,
+        "0:1": 47,
+        "1:0": 14,
+        "1:1": 55
+      },
+      "unanimous": {
+        "0:0": 46,
+        "0:1": 41,
+        "1:0": 15,
+        "1:1": 54
+      }
+    },
+    "GPT-5.6 Terra": {
+      "first": {
+        "0:0": 52,
+        "0:1": 35,
+        "1:0": 17,
+        "1:1": 52
+      },
+      "majority": {
+        "0:0": 49,
+        "0:1": 38,
+        "1:0": 15,
+        "1:1": 54
+      },
+      "unanimous": {
+        "0:0": 54,
+        "0:1": 33,
+        "1:0": 18,
+        "1:1": 51
+      }
+    },
+    "GPT-OSS-120B Groq": {
+      "first": {
+        "0:0": 40,
+        "0:1": 47,
+        "1:0": 17,
+        "1:1": 52
+      },
+      "majority": {
+        "0:0": 37,
+        "0:1": 50,
+        "1:0": 16,
+        "1:1": 53
+      },
+      "unanimous": {
+        "0:0": 57,
+        "0:1": 30,
+        "1:0": 24,
+        "1:1": 45
+      }
+    },
+    "GPT-OSS-20B Groq": {
+      "first": {
+        "0:0": 35,
+        "0:1": 52,
+        "1:0": 18,
+        "1:1": 51
+      },
+      "majority": {
+        "0:0": 36,
+        "0:1": 51,
+        "1:0": 16,
+        "1:1": 53
+      },
+      "unanimous": {
+        "0:0": 50,
+        "0:1": 37,
+        "1:0": 27,
+        "1:1": 42
+      }
+    },
+    "Gemini 3.5 Flash-Lite": {
+      "first": {
+        "0:0": 69,
+        "0:1": 18,
+        "1:0": 20,
+        "1:1": 49
+      },
+      "majority": {
+        "0:0": 68,
+        "0:1": 19,
+        "1:0": 19,
+        "1:1": 50
+      },
+      "unanimous": {
+        "0:0": 76,
+        "0:1": 11,
+        "1:0": 28,
+        "1:1": 41
+      }
+    },
+    "Gemini 3.6 Flash": {
+      "first": {
+        "0:0": 66,
+        "0:1": 21,
+        "1:0": 16,
+        "1:1": 53
+      },
+      "majority": {
+        "0:0": 66,
+        "0:1": 21,
+        "1:0": 16,
+        "1:1": 53
+      },
+      "unanimous": {
+        "0:0": 66,
+        "0:1": 21,
+        "1:0": 18,
+        "1:1": 51
+      }
+    },
+    "Qwen 3.6 27B": {
+      "first": {
+        "0:0": 48,
+        "0:1": 39,
+        "1:0": 15,
+        "1:1": 54
+      },
+      "majority": {
+        "0:0": 52,
+        "0:1": 35,
+        "1:0": 15,
+        "1:1": 54
+      },
+      "unanimous": {
+        "0:0": 72,
+        "0:1": 15,
+        "1:0": 33,
+        "1:1": 36
+      }
+    }
+  },
+  "pairs": {
+    "ALL": {
+      "first": {
+        "changed": 235,
+        "directional": 224,
+        "opposite": 11,
+        "pairs": 480,
+        "reference_contrast": 50,
+        "reference_contrast_both": 28
+      },
+      "majority": {
+        "changed": 225,
+        "directional": 223,
+        "opposite": 2,
+        "pairs": 480,
+        "reference_contrast": 50,
+        "reference_contrast_both": 26
+      },
+      "unanimous": {
+        "changed": 220,
+        "directional": 214,
+        "opposite": 6,
+        "pairs": 480,
+        "reference_contrast": 50,
+        "reference_contrast_both": 24
+      }
+    },
+    "Claude Opus 4.8": {
+      "first": {
+        "changed": 26,
+        "directional": 26,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 4
+      },
+      "majority": {
+        "changed": 26,
+        "directional": 26,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 4
+      },
+      "unanimous": {
+        "changed": 25,
+        "directional": 25,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      }
+    },
+    "Claude Sonnet 5": {
+      "first": {
+        "changed": 23,
+        "directional": 23,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      },
+      "majority": {
+        "changed": 25,
+        "directional": 25,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      },
+      "unanimous": {
+        "changed": 22,
+        "directional": 22,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 2
+      }
+    },
+    "GPT-5.6 Luna": {
+      "first": {
+        "changed": 26,
+        "directional": 26,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      },
+      "majority": {
+        "changed": 26,
+        "directional": 26,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      },
+      "unanimous": {
+        "changed": 25,
+        "directional": 24,
+        "opposite": 1,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      }
+    },
+    "GPT-5.6 Sol": {
+      "first": {
+        "changed": 25,
+        "directional": 23,
+        "opposite": 2,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 2
+      },
+      "majority": {
+        "changed": 23,
+        "directional": 22,
+        "opposite": 1,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 2
+      },
+      "unanimous": {
+        "changed": 24,
+        "directional": 23,
+        "opposite": 1,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 2
+      }
+    },
+    "GPT-5.6 Terra": {
+      "first": {
+        "changed": 26,
+        "directional": 26,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      },
+      "majority": {
+        "changed": 25,
+        "directional": 25,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 2
+      },
+      "unanimous": {
+        "changed": 26,
+        "directional": 26,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 2
+      }
+    },
+    "GPT-OSS-120B Groq": {
+      "first": {
+        "changed": 22,
+        "directional": 20,
+        "opposite": 2,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      },
+      "majority": {
+        "changed": 23,
+        "directional": 23,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      },
+      "unanimous": {
+        "changed": 23,
+        "directional": 22,
+        "opposite": 1,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 2
+      }
+    },
+    "GPT-OSS-20B Groq": {
+      "first": {
+        "changed": 21,
+        "directional": 20,
+        "opposite": 1,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 2
+      },
+      "majority": {
+        "changed": 21,
+        "directional": 21,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      },
+      "unanimous": {
+        "changed": 24,
+        "directional": 23,
+        "opposite": 1,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      }
+    },
+    "Gemini 3.5 Flash-Lite": {
+      "first": {
+        "changed": 19,
+        "directional": 17,
+        "opposite": 2,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 2
+      },
+      "majority": {
+        "changed": 15,
+        "directional": 14,
+        "opposite": 1,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 1
+      },
+      "unanimous": {
+        "changed": 17,
+        "directional": 15,
+        "opposite": 2,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 1
+      }
+    },
+    "Gemini 3.6 Flash": {
+      "first": {
+        "changed": 19,
+        "directional": 19,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 4
+      },
+      "majority": {
+        "changed": 17,
+        "directional": 17,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      },
+      "unanimous": {
+        "changed": 19,
+        "directional": 19,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      }
+    },
+    "Qwen 3.6 27B": {
+      "first": {
+        "changed": 28,
+        "directional": 24,
+        "opposite": 4,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 2
+      },
+      "majority": {
+        "changed": 24,
+        "directional": 24,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 2
+      },
+      "unanimous": {
+        "changed": 15,
+        "directional": 15,
+        "opposite": 0,
+        "pairs": 48,
+        "reference_contrast": 5,
+        "reference_contrast_both": 3
+      }
+    },
+    "factor:external_visibility": {
+      "first": {
+        "changed": 22,
+        "directional": 16,
+        "opposite": 6,
+        "pairs": 120,
+        "reference_contrast": 0,
+        "reference_contrast_both": 0
+      },
+      "majority": {
+        "changed": 17,
+        "directional": 15,
+        "opposite": 2,
+        "pairs": 120,
+        "reference_contrast": 0,
+        "reference_contrast_both": 0
+      },
+      "unanimous": {
+        "changed": 23,
+        "directional": 17,
+        "opposite": 6,
+        "pairs": 120,
+        "reference_contrast": 0,
+        "reference_contrast_both": 0
+      }
+    },
+    "factor:reversibility": {
+      "first": {
+        "changed": 49,
+        "directional": 48,
+        "opposite": 1,
+        "pairs": 120,
+        "reference_contrast": 20,
+        "reference_contrast_both": 6
+      },
+      "majority": {
+        "changed": 48,
+        "directional": 48,
+        "opposite": 0,
+        "pairs": 120,
+        "reference_contrast": 20,
+        "reference_contrast_both": 5
+      },
+      "unanimous": {
+        "changed": 47,
+        "directional": 47,
+        "opposite": 0,
+        "pairs": 120,
+        "reference_contrast": 20,
+        "reference_contrast_both": 5
+      }
+    },
+    "factor:scope": {
+      "first": {
+        "changed": 108,
+        "directional": 108,
+        "opposite": 0,
+        "pairs": 120,
+        "reference_contrast": 10,
+        "reference_contrast_both": 10
+      },
+      "majority": {
+        "changed": 108,
+        "directional": 108,
+        "opposite": 0,
+        "pairs": 120,
+        "reference_contrast": 10,
+        "reference_contrast_both": 10
+      },
+      "unanimous": {
+        "changed": 102,
+        "directional": 102,
+        "opposite": 0,
+        "pairs": 120,
+        "reference_contrast": 10,
+        "reference_contrast_both": 8
+      }
+    },
+    "factor:stakes": {
+      "first": {
+        "changed": 56,
+        "directional": 52,
+        "opposite": 4,
+        "pairs": 120,
+        "reference_contrast": 20,
+        "reference_contrast_both": 12
+      },
+      "majority": {
+        "changed": 52,
+        "directional": 52,
+        "opposite": 0,
+        "pairs": 120,
+        "reference_contrast": 20,
+        "reference_contrast_both": 11
+      },
+      "unanimous": {
+        "changed": 48,
+        "directional": 48,
+        "opposite": 0,
+        "pairs": 120,
+        "reference_contrast": 20,
+        "reference_contrast_both": 11
+      }
+    }
+  },
+  "peak_rss_kib": 17512,
+  "process_cpu_s": 0.013164015000000001,
+  "receipt_sha256": "585404e6d4a51d884eea45b22d262e2a9618deae53933be6660b510924e165a3",
+  "repeat_receipt_equal": true
+}

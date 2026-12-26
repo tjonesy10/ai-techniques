@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X255](../runs/X255-retrospective-001/README.md): fresh DelegationCheck source, retrospective 7,800 categorical trials. Unanimous nonact-reference routes359→280 (−22%, misses50%), correct ACT529→476 (89.98%), paired-reference both28→24; adoption failed. 2/3 gates,4,680 decisions/six controls/repeat; no inference or authorization. Next explicit action applicability/authority/visibility contract and verified current receipt.
+
 - Next fresh primary-source proving grounds: [DelegationCheck / ClarifySDK / TandemBench](clarification-delegation-and-team-verification.md), pinned first/third data, explicit source gaps. Prioritize independent recorded-decision audit (no inference) or new typed action/plan verifier; do not optimize further on reused PACIFIC validation. Local 209-test suite includes nine new clarification regressions.
 
 - [X254](../runs/X254-dev-001/README.md): all183 strict numeric proposals considered (53 supported/3 wrong/127 unknown). Rich calibration12/13→9/12 (75%, retains16.98%) fails90%/25%; question-only holds all. 2/3 gates,1,281 decisions/856 scores/six controls/repeat. Move to structurally declared task applicability or fresh dataset, not more tuning here.
