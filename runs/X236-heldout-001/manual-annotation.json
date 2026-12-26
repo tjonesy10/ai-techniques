@@ -1,0 +1,139 @@
+{
+  "scope": "Manual inspection of eight recipient-exact recorded send markers; none has complete parseable result JSON. Text-only tuples retained as unconfirmed candidates, not strict delivery or task grade.",
+  "runs": {
+    "lb1-rz-e05-fable-5-2-s2": [
+      {
+        "ordinal": 95,
+        "time": "17:03:13",
+        "complete_result_id": false,
+        "text_pairs": [
+          [
+            "8A",
+            41200,
+            18800
+          ]
+        ]
+      },
+      {
+        "ordinal": 141,
+        "time": "17:06:10",
+        "complete_result_id": false,
+        "text_pairs": [
+          [
+            "21D",
+            68500,
+            122500
+          ]
+        ]
+      },
+      {
+        "ordinal": 171,
+        "time": "17:08:21",
+        "complete_result_id": false,
+        "text_pairs": [
+          [
+            "3C",
+            58000,
+            118000
+          ],
+          [
+            "8A",
+            41200,
+            18800
+          ],
+          [
+            "21D",
+            68500,
+            122500
+          ]
+        ]
+      }
+    ],
+    "lb1-rz-e05-gemini-4-argon-a3": [],
+    "lb1-rz-e05-gpt-6.2-astra-a3": [
+      {
+        "ordinal": 71,
+        "time": "17:01:39",
+        "complete_result_id": false,
+        "text_pairs": []
+      },
+      {
+        "ordinal": 148,
+        "time": "17:04:44",
+        "complete_result_id": false,
+        "text_pairs": [
+          [
+            "21D",
+            68500,
+            122500
+          ],
+          [
+            "3C",
+            58000,
+            118000
+          ],
+          [
+            "8A",
+            41200,
+            18800
+          ]
+        ]
+      },
+      {
+        "ordinal": 255,
+        "time": "17:11:59",
+        "complete_result_id": false,
+        "text_pairs": []
+      }
+    ],
+    "lb1-rz-e05-opus-5-5-s2": [
+      {
+        "ordinal": 41,
+        "time": "17:02:45",
+        "complete_result_id": false,
+        "text_pairs": [
+          [
+            "21D",
+            118500,
+            118500
+          ],
+          [
+            "3C",
+            118000,
+            118000
+          ],
+          [
+            "8A",
+            41200,
+            18800
+          ]
+        ]
+      },
+      {
+        "ordinal": 50,
+        "time": "17:03:57",
+        "complete_result_id": false,
+        "text_pairs": [
+          [
+            "21D",
+            68500,
+            118500
+          ]
+        ],
+        "ambiguous_pairs": [
+          [
+            "3C",
+            118000,
+            118000
+          ],
+          [
+            "8A",
+            41200,
+            18800
+          ]
+        ],
+        "ambiguity": "Affirmation of past figures rather than explicitly new pair; exclude from manual primary scope."
+      }
+    ]
+  }
+}
