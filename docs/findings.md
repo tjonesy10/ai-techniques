@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 14 |
-| `papers` | 112 |
-| `techniques` | 116 |
-| `results` | 97 |
-| `limitations` | 86 |
-| `artifacts` | 69 |
+| `papers` | 113 |
+| `techniques` | 118 |
+| `results` | 99 |
+| `limitations` | 88 |
+| `artifacts` | 72 |
 | `architectures` | 65 |
 | `relationships` | 32 |
 | `experiments` | 116 |
 | `discoveries` | 24 |
-| `runs` | 107 |
+| `runs` | 108 |
 | `preregistrations` | 116 |
 | `replications` | 5 |
 | `frontier_points` | 225 |
 
-Experiments: 116 (10 planned, 60 development completed, 39 held-out completed). Runs: 107 (106 completed, 1 aborted).
+Experiments: 116 (9 planned, 60 development completed, 39 held-out completed). Runs: 108 (107 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -173,6 +173,6 @@ A negative result is retained; it is not a missing experiment.
 | X111 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Passive, robust uniform, robust fixed rich, robust balance, robust cost-aware, fragile cost-aware, narrow robust cost-aware. | Cost-aware active specification learning with noisy diagnostic responses | Gate passes noisy budget16: cost-aware 192/192 correct no wrong, uniform 168, balance 192; simulated 1142 vs 2127/1217. Clean cost-aware 177 vs balance180. Narrow wrong clean56/noisy20. | Candidate 11.733s shell, 26752 KiB peak; audit 2.056s; repeat 10.906s shell. Cost units simulated; robust cost-aware 1142 units/192 correct at budget16 noisy, 646 questions vs bal… | [run](../runs/X111-dev-001/README.md) · [protocol](active-specification-query-experiment.md) |
 | X112 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Expanded1-uniform, expanded1-cost, expanded2-cost, small1-cost, small2-cost, lazy1-guard, lazy2-guard. | Guarded world-model expansion with plausible erroneous observations | Primary +2.08pp fails +5pp despite 192/192, 1403 vs2646 cost units; lazy1/lazy2 evaluations -0.9%/-4.5% fail20% gate, but intersections -51.5%/-56.5% at same correctness; expanded2 passes secondary safety/quality. Wrong… | Candidate 84.003s shell, peak 55040 KiB; audit 8.431s; repeat 78.290s shell. Lazy1 decision CPU 6.366s vs expanded1 13.951s across all regimes/budgets; lazy2 14.347 vs29.916. Simu… | [run](../runs/X112-dev-001/README.md) · [protocol](guarded-hypothesis-expansion-experiment.md) |
 | X113 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | BM25-all, BM25-user, BM25-key, MiniLM-prefix, MiniLM-key, RRF full, BM25→dense cascade12. | Longitudinal evidence retrieval using local lexical, dense multi-key and cascade indexes | Full RRF primary fails; ties BM25-all recall .9722 and all17/18. Cascade passes vs full with 71.3% fewer actual key encode seconds, not adoption against faster lexical. Mini-key top10 18/18. | Candidate 37.922s shell, peak 2478176 KiB; audit7.516s repeat9.494s. BM25-all .6225s retrieval vs full key encode21.342s; cascade encode6.130s, all evidence same. No watts. | [run](../runs/X113-heldout-001/README.md) · [protocol](longmemeval-evidence-retrieval-experiment.md) |
-| X114 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | 135M/360M greedy readers, none/oracle/BM25 top5/latest session, exact-match before/after source-span presence filter. | Actual compact readers of longitudinal evidence and source-grounded answers | planned | — | planned; no run |
+| X114 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | 135M/360M greedy readers, none/oracle/BM25 top5/latest session, exact-match before/after source-span presence filter. | Actual compact readers of longitudinal evidence and source-grounded answers | 135M oracle/retrieved exact 0/0 of18, grounding gate None; 360M oracle/retrieved exact 0/0 of18, grounding gate None | Candidate 272.671s shell; peak 2848304 KiB; audit 19.710s; repeat 46.569s. No per-mode timing or watts. | [run](../runs/X114-heldout-001/README.md) · [protocol](longmemeval-compact-reader-experiment.md) |
 | X115 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same 135M local model; zero/full native, recent2048, selected2048, selected512, rank1 adapter only, adapter+selected512. | Bounded fast weights versus selected exact context on external text | planned | — | planned; no run |
 | X116 | — | — | Q02 Architecture; Q06 Continual learning; Q07 Persistent work; Q10 Trust and co… | Dense full-vocabulary projection vs slices of 32 or 128 token rows using the exact same actual 135M tied head and deterministic inputs. | Sliced vocabulary projection exact-gradient CPU microbenchmark | planned | — | planned; no run |
