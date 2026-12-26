@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 89 |
 | `architectures` | 66 |
 | `relationships` | 53 |
-| `experiments` | 193 |
+| `experiments` | 194 |
 | `discoveries` | 27 |
 | `runs` | 187 |
-| `preregistrations` | 193 |
+| `preregistrations` | 194 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 193 (7 planned, 60 development completed, 39 held-out completed). Runs: 187 (183 completed, 4 aborted).
+Experiments: 194 (8 planned, 60 development completed, 39 held-out completed). Runs: 187 (183 completed, 4 aborted).
 
 ## Negative and cautionary results
 
@@ -253,3 +253,4 @@ A negative result is retained; it is not a missing experiment.
 | X191 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Frozen X190 HiTab trained models and same fixed target baseline rankers | Target-domain structured pair ranker and development-only selective calibration | 5/7 gates: all 4 primary pass, target boost38/63 vs frozen17/63, intent32/63 vs3/63; actual24/51, fixed selective5/5 low coverage; no eligible dev gate, calibrated hold-all and fails precision/coverage. Reused test. | not recorded | [run](../runs/X191-heldout-001/README.md) · [protocol](target-table-domain-adaptation-protocol.md) |
 | X192 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Ranked candidate pair with explicit atomic confirmations and memoization | Budgeted atomic clarification of ordered source pairs | 3/4 gates: marginal29 vs ranked28 at cap6 (+1.59pp fails +5pp), 134 vs 133 units, 4.62 vs4.75 per exact. Balanced same. Noisy diagnostic fewer releases; no robust claim. | not recorded | [run](../runs/X192-heldout-001/README.md) · [protocol](budgeted-source-clarification-protocol.md) |
 | X193 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Leaf-only BM25 on valid nonempty body coordinates | Independent airline report hierarchical source retrieval | 2/4 gates; primary adaptive232/440 vs leaf216 fails +5pp and bytes2.12x fails1.5x; secondary answer @3 372 vs339 passes. Axis243/440 and274/515 answer strings, 1.58x bytes, no learned model. | not recorded | [run](../runs/X193-heldout-001/README.md) · [protocol](airline-table-hierarchy-protocol.md) |
+| X194 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Fixed axis BM25 and full-path BM25, same candidates | Compact cross-domain hierarchical cell ranker | planned | — | planned; no run |
