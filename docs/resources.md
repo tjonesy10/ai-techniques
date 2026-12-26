@@ -64,3 +64,7 @@ At registration pin specific configs, source versions, source rights and split m
 ## Architecture and implementation resources
 
 - [Hybrid CLS-v2 source review](hybrid-cls-v2-review.md): constant-size adaptive memory, selected verbatim spans and exact fallback. Pinned static review identifies discrepancies between raw receipts and spill claims, and higher measured peak VRAM despite smaller register. Custom license; research reference only pending review. Prioritize independently measured cost and admission checks.
+
+## Embedding models and retrieval evaluations
+
+See the [embeddings research track](embeddings.md) for six pinned public model candidates, source reviews, and evaluation queue. [BEIR](https://github.com/beir-cellar/beir) and [MTEB](https://github.com/embeddings-benchmark/mteb) are candidate retrieval/embedding evaluations; review individual dataset terms, overlap and relevance judgements before pinning and running. Existing memory datasets above remain suitable for downstream tests.

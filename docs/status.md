@@ -21,6 +21,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Next priorities
 
+- Maintainer addition: [embeddings research track](embeddings.md), including ModernBERT, Gemini Embedding 2 and EmbeddingGemma 2. X99 planned first external retrieval comparison; pin data and runtime and register before measuring. Continue IDA and memory work on separate frozen tests.
+
 1. Apply accepted-outcome accounting to existing runs, then compare cheap exact or specialist baselines against any new model, retrieval or test-time compute candidate. Follow [efficiency and cost-effectiveness](efficiency-cost.md).
 2. Keep ARC work on training-only representation changes; do not tune against X70/X73 evaluation labels. Prefer a cheaper symbolic approximation before long CompressARC-style optimization.
 3. Distillation X77 remains unrun. Do not treat X78/X79 as GPTQ, AWQ, LLM.int8 or GPU speculative-decoding reproductions.

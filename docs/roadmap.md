@@ -14,6 +14,7 @@ The most useful first question is not which model resembles the brain most. It i
 8. **Neuralese recurrence and memory**: distinguish within-task latent reasoning from cross-segment recurrent working memory; require causal controls and exact external memory at authority boundaries. See [neuralese recurrence and memory](neuralese-recurrence-memory.md).
 9. **Iterated distillation and amplification**: test bounded, independently verified decomposition and repeated imitation on held-out benign tasks. See [iterated distillation and amplification](iterated-distillation-amplification.md).
 10. **Reinforcement learning families**: study classical, deep, model-based, offline, hierarchical, cooperative, preference/reward-model and hybrid methods across overlapping axes. See [reinforcement learning research map](reinforcement-learning.md).
+11. **Embeddings and representation learning**: compare efficient text and multimodal encoders, hybrid retrieval, compression and index lifecycle under independent task, memory and cost checks. See [embeddings research track](embeddings.md).
 
 These systems are hypotheses, not implementation or benchmark claims. One cross-track candidate: an exact world-state and permissions layer, a decision model selecting specialist and effort, looped or non-autoregressive models proposing solutions, group-level coordinators handing off evidence, and a separate verifier authorizing only valid current-state outputs. Compare this full composition against simpler variants; components must earn their place.
 
