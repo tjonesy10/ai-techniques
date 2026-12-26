@@ -10,5 +10,13 @@
   "license": "Apache-2.0 per upstream model card",
   "precision": "FP32",
   "selection": "First 16 sorted by SHA256(seed/day/visible ordinal) per email event kind; all seven classes, no user utterances",
-  "threshold": 0.9
+  "threshold": 0.9,
+  "registered_commit": "7a3c91a6bc1fd642dbc75fa381ee11e4ab232558",
+  "implementation_hashes": {
+    "tools/x214_run.py": "b1b0976fe5cc252c7163cb79e15d99c507661b49254dac34ced332d127ec29f6",
+    "tools/x218_prepare.py": "6a0dd33e24d0697e2c12e54b397f0e8bf50d37ef641a0412cf0269de9a85b821",
+    "tools/x218_run.py": "4d30d958f06d99fa30aad7468e4a03b77917183c11748c46e12cb68404959866",
+    "tools/x218_audit.py": "3e7a47ad05c70a70a6cdd0400c989d13ee1732b2857fdf98ad51840f7252f045",
+    "tests/test_x218_observation.py": "0e583438ca380b72aef5f8d5bf64cc6a65c3ae7629c83213c536b83722893404"
+  }
 }
