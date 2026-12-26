@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X136](../runs/X136-heldout-001/README.md) fresh BFCL user-contributed schema routing: 256 calibration/512 test, lexical 214/256 relevant top1, MiniLM 225, hybrid 230; all policies fail calibrated release (hold every request). 7,386 score positions checked and exact repeat. Next separate argument grounding on unseen cases.
+
 - Latest completed work: [X135](../runs/X135-dev-001/README.md) actual source metadata and verified repair drafts in persistent local advisory board. 432 exact scopes: 357 advisory and 14 infeasible published, 56 stale, five unavailable held; 49 current advisory. 59 original objects recover byte-exact; 1,329 attempts, two actual exits and exact repeat. Next fresh natural-language goal interpretation and real evidence acquisition, not more synthetic replay alone.
 
 - Latest completed work: [X134](../runs/X134-dev-001/README.md) optimality-aware policy replay, 1,728 scoped states with 72 correctly infeasible; proof reuse all exact with 37.15% fewer solves, feasibility-only 156 suboptimal and 192 unnecessary changes. First elapsed saving 4.48%; repeated constraint compilation dominates. 5,184 outcomes independently checked. Next durable advisory board.

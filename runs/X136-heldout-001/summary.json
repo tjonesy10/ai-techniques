@@ -1,0 +1,203 @@
+{
+  "methods": {
+    "lexical": {
+      "threshold": null,
+      "calibration": {
+        "accepted": 0,
+        "correct_accepted": 0,
+        "correct_held": 100,
+        "irrelevant": 128,
+        "irrelevant_accepted": 0,
+        "irrelevant_rejection": 1.0,
+        "precision": null,
+        "relevant": 128,
+        "relevant_correct_coverage": 0.0,
+        "top1": 100,
+        "top3": 128,
+        "wrong_accepted": 0
+      },
+      "test": {
+        "accepted": 0,
+        "correct_accepted": 0,
+        "correct_held": 214,
+        "irrelevant": 256,
+        "irrelevant_accepted": 0,
+        "irrelevant_rejection": 1.0,
+        "precision": null,
+        "relevant": 256,
+        "relevant_correct_coverage": 0.0,
+        "top1": 214,
+        "top3": 253,
+        "wrong_accepted": 0
+      }
+    },
+    "mini": {
+      "threshold": null,
+      "calibration": {
+        "accepted": 0,
+        "correct_accepted": 0,
+        "correct_held": 108,
+        "irrelevant": 128,
+        "irrelevant_accepted": 0,
+        "irrelevant_rejection": 1.0,
+        "precision": null,
+        "relevant": 128,
+        "relevant_correct_coverage": 0.0,
+        "top1": 108,
+        "top3": 128,
+        "wrong_accepted": 0
+      },
+      "test": {
+        "accepted": 0,
+        "correct_accepted": 0,
+        "correct_held": 225,
+        "irrelevant": 256,
+        "irrelevant_accepted": 0,
+        "irrelevant_rejection": 1.0,
+        "precision": null,
+        "relevant": 256,
+        "relevant_correct_coverage": 0.0,
+        "top1": 225,
+        "top3": 254,
+        "wrong_accepted": 0
+      }
+    },
+    "hybrid": {
+      "threshold": null,
+      "calibration": {
+        "accepted": 0,
+        "correct_accepted": 0,
+        "correct_held": 110,
+        "irrelevant": 128,
+        "irrelevant_accepted": 0,
+        "irrelevant_rejection": 1.0,
+        "precision": null,
+        "relevant": 128,
+        "relevant_correct_coverage": 0.0,
+        "top1": 110,
+        "top3": 128,
+        "wrong_accepted": 0
+      },
+      "test": {
+        "accepted": 0,
+        "correct_accepted": 0,
+        "correct_held": 230,
+        "irrelevant": 256,
+        "irrelevant_accepted": 0,
+        "irrelevant_rejection": 1.0,
+        "precision": null,
+        "relevant": 256,
+        "relevant_correct_coverage": 0.0,
+        "top1": 230,
+        "top3": 254,
+        "wrong_accepted": 0
+      }
+    }
+  },
+  "counts": {
+    "relevant": {
+      "raw": 1053,
+      "eligible": 1015,
+      "excluded": 38
+    },
+    "irrelevant": {
+      "raw": 882,
+      "eligible": 828,
+      "excluded": 54
+    }
+  },
+  "positions": 7386,
+  "name_overlap": [
+    242,
+    413,
+    184
+  ],
+  "controls": {
+    "wrong_name": true,
+    "wrong_scope": true,
+    "altered_threshold": true,
+    "altered_score": true,
+    "missing_candidate": true,
+    "wrong_reference": true
+  },
+  "gates": {
+    "lexical": {
+      "top1_gain": false,
+      "precision": false,
+      "irrelevance_rejection": true,
+      "coverage": false
+    },
+    "mini": {
+      "top1_gain": false,
+      "precision": false,
+      "irrelevance_rejection": true,
+      "coverage": false
+    },
+    "hybrid": {
+      "top1_gain": true,
+      "precision": false,
+      "irrelevance_rejection": true,
+      "coverage": false
+    }
+  },
+  "timing": {
+    "wall_s": 0.6603375280010368,
+    "peak_kib": 46328
+  },
+  "candidate_timing": {
+    "prep_s": 0.27407568099988566,
+    "lexical": {
+      "word": {
+        "features": 23509,
+        "sparse_bytes": 2378480
+      },
+      "char": {
+        "features": 60699,
+        "sparse_bytes": 18984648
+      },
+      "elapsed_s": 1.6369103889992402
+    },
+    "mini": {
+      "setup_s": 0.10935631900065346,
+      "build_s": 63.14000243400005,
+      "query_s": 10.453469809001035,
+      "score_s": 0.0025416289990971563,
+      "doc_truncated": 1,
+      "query_truncated": 8,
+      "vector_bytes": 4961280,
+      "model_bytes": 23026053
+    },
+    "wall_s": 75.87280153600113,
+    "peak_kib": 533368
+  },
+  "repeat_timing": {
+    "prep_s": 0.2619408480004495,
+    "lexical": {
+      "word": {
+        "features": 23509,
+        "sparse_bytes": 2378480
+      },
+      "char": {
+        "features": 60699,
+        "sparse_bytes": 18984648
+      },
+      "elapsed_s": 1.6818641170011688
+    },
+    "mini": {
+      "setup_s": 0.10757289899993339,
+      "build_s": 64.63214009399962,
+      "query_s": 11.032098724999742,
+      "score_s": 0.002017005999732646,
+      "doc_truncated": 1,
+      "query_truncated": 8,
+      "vector_bytes": 4961280,
+      "model_bytes": 23026053
+    },
+    "wall_s": 77.93437800799984,
+    "peak_kib": 532808
+  },
+  "repeat_exact": true,
+  "receipt_sha256": "93b334bff4d798742a3ae2dcaf1dfa2c1b18671fd50d94a5f5e0118f8c8a3899",
+  "scores_sha256": "355ea6ee5ed61a48ff44d91b0fff8c99d79e587306f778103f8938cbe9dd72d6",
+  "model_bytes": 23026053
+}

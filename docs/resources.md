@@ -76,3 +76,5 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 - [Fast-weight memory primary-paper review](fast-weight-memory-evidence.md): five recent papers with mechanisms, source-reported ablations, explicit resource boundaries, and a proposed revision-capacity experiment.
 
 - [stanjsx/llm-review-panels](https://huggingface.co/datasets/stanjsx/llm-review-panels/tree/caf4ddf98f6df9960cb2ed0b0d3e57787baefe31) (A, CC BY 4.0): multi-provider score traces and imperfect human references across six venues. Numeric projection acquired; [primary-paper review](review-agreement-and-audit-starvation.md).
+
+- [Berkeley Function Calling Leaderboard (BFCL)](https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/tree/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda) (A, Apache-2.0 declared): live single-turn schema/request selection, irrelevant requests, argument labels. Actual pinned documents acquired for [X136](../runs/X136-heldout-001/preregistration.json); no execution or raw text redistribution. [Primary ICML paper](https://proceedings.mlr.press/v267/patil25a.html).
