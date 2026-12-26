@@ -1,0 +1,87 @@
+{
+  "complete": true,
+  "repeat_ok": true,
+  "arms": {
+    "plain": {
+      "seeds": 3,
+      "test_nll": 2.484627758152783,
+      "val_nll": 2.481363066782554,
+      "seed_results": {
+        "17": 2.476162518374622,
+        "23": 2.4921274362131953,
+        "41": 2.4855933198705316
+      },
+      "fit_s": 2.7766399946673723,
+      "scoring_s": 0.045483462999982294,
+      "peak_rss_kib": 460768,
+      "parameter_bytes": 339520,
+      "table_bytes": 0,
+      "optimizer_bytes": 679208
+    },
+    "separate": {
+      "seeds": 3,
+      "test_nll": 2.2343805780013404,
+      "val_nll": 2.218761781230569,
+      "seed_results": {
+        "17": 2.2392672970891,
+        "23": 2.2324168728664517,
+        "41": 2.231457564048469
+      },
+      "fit_s": 4.380667904666552,
+      "scoring_s": 0.054805782332550734,
+      "peak_rss_kib": 464497.3333333333,
+      "parameter_bytes": 475264,
+      "table_bytes": 98304,
+      "optimizer_bytes": 950744
+    },
+    "shared_small": {
+      "seeds": 3,
+      "test_nll": 2.262539812363684,
+      "val_nll": 2.2435597920169434,
+      "seed_results": {
+        "17": 2.2718366468325257,
+        "23": 2.2558693569153547,
+        "41": 2.259913433343172
+      },
+      "fit_s": 3.1339532649999455,
+      "scoring_s": 0.04921164500046871,
+      "peak_rss_kib": 472037.3333333333,
+      "parameter_bytes": 409728,
+      "table_bytes": 32768,
+      "optimizer_bytes": 819664
+    },
+    "shared_equal": {
+      "seeds": 3,
+      "test_nll": 2.2194151896983385,
+      "val_nll": 2.2039923729995885,
+      "seed_results": {
+        "17": 2.2254416095092893,
+        "23": 2.2195455729961395,
+        "41": 2.2132583865895867
+      },
+      "fit_s": 3.2566410780000297,
+      "scoring_s": 0.05159605866598819,
+      "peak_rss_kib": 467837.3333333333,
+      "parameter_bytes": 475264,
+      "table_bytes": 98304,
+      "optimizer_bytes": 950736
+    }
+  },
+  "receipts_checked": 16,
+  "primary_gate": {
+    "noninferiority": false,
+    "seeds": false,
+    "table_bytes": true,
+    "time": true,
+    "plain_gain": true,
+    "repeat": true
+  },
+  "passed": false,
+  "paired_differences": [
+    0.032569349743425846,
+    0.02345248404890299,
+    0.028455869294703007
+  ],
+  "equal_capacity_gate": true,
+  "corruptions_rejected": 6
+}

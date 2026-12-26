@@ -19,3 +19,5 @@ If Chorus's shared vector is needed at input, the *earliest reader* controls its
 No 20 W measurement, no large GPU run and no deployment.
 
 Registered [X146](deadline-tiering-protocol.md) trace replay: earliest-reader placement, grouped layout, cache partition and device contention.
+
+**Local X155 result:** [tiny trained shared-vs-site-specific byte models](../runs/X155-heldout-001/README.md). Shared-small saves 66.7% table bytes but misses registered .02-nat noninferiority margin at all three seeds; shared-equal improves mean NLL by .01497 at matched parameters. Both shared variants faster mean training but slightly larger observed process RSS; not isolated inference, production scaling or exact Chorus reproduction.

@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 43 |
 | `experiments` | 155 |
 | `discoveries` | 26 |
-| `runs` | 148 |
+| `runs` | 149 |
 | `preregistrations` | 155 |
 | `replications` | 5 |
-| `frontier_points` | 245 |
+| `frontier_points` | 249 |
 
-Experiments: 155 (8 planned, 60 development completed, 39 held-out completed). Runs: 148 (145 completed, 3 aborted).
+Experiments: 155 (7 planned, 60 development completed, 39 held-out completed). Runs: 149 (146 completed, 3 aborted).
 
 ## Negative and cautionary results
 
@@ -214,4 +214,4 @@ A negative result is retained; it is not a missing experiment.
 | X152 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Always ask/act and frozen target-only TF-IDF logistic regression. | Task-disjoint clarification classification on MuddleBench | completed | not recorded | [run](../runs/X152-heldout-001/README.md) · [protocol](muddlebench-classification-protocol.md) |
 | X153 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Always ask/act and X152 fixed/calibrated target/context classifiers on frozen subset. | Native low-bit clarification decisions on matched external tasks | completed | not recorded | [run](../runs/X153-heldout-001/README.md) · [protocol](muddlebench-native-model-protocol.md) |
 | X154 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Lexical tool ranking, learned slot model on privileged gold tool, X152 calibrated classifiers, always ask/act. | Schema-conditioned tool and missing-argument localization | completed | not recorded | [run](../runs/X154-heldout-001/README.md) · [protocol](muddlebench-slot-grounding-protocol.md) |
-| X155 | — | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Plain three-block causal byte transformer, independent site tables and equal-capacity shared table. | Learned shared N-gram tables versus independent per-site tables | planned | — | planned; no run |
+| X155 | D | — | Q03 Memory; Q09 Initiative and coordination; Q13 Computational and operational… | Plain three-block causal byte transformer, independent site tables and equal-capacity shared table. | Learned shared N-gram tables versus independent per-site tables | completed | not recorded | [run](../runs/X155-heldout-001/README.md) · [protocol](ngram-table-sharing-protocol.md) |

@@ -583,6 +583,19 @@ Scope: Same 24 external requests, process launch through shutdown in shared CPU 
 | binary | [X153](../runs/) / RUN-X153-heldout-001 | 12 correct_first_decisions | 238.51561185100036 seconds | measured | no | FP-X153-ternary |
 | ternary | [X153](../runs/) / RUN-X153-heldout-001 | 12 correct_first_decisions | 195.8664718179989 seconds | measured | yes | — |
 
+## x155-shared-table-parameter
+
+![x155-shared-table-parameter frontier](frontier/x155-shared-table-parameter.svg)
+
+Scope: Same heldout 8192 bytes with 3 paired training seeds. Actual FP32 parameter tensor bytes only, not peak resident memory or full serving cost..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| plain | [X155](../runs/) / RUN-X155-heldout-001 | 2.484627758152783 heldout_next_byte_nll | 339520 bytes | measured | yes | — |
+| separate | [X155](../runs/) / RUN-X155-heldout-001 | 2.2343805780013404 heldout_next_byte_nll | 475264 bytes | measured | no | FP-X155-shared_equal |
+| shared_small | [X155](../runs/) / RUN-X155-heldout-001 | 2.262539812363684 heldout_next_byte_nll | 409728 bytes | measured | yes | — |
+| shared_equal | [X155](../runs/) / RUN-X155-heldout-001 | 2.2194151896983385 heldout_next_byte_nll | 475264 bytes | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)
