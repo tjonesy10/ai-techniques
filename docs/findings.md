@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 113 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 280 |
+| `experiments` | 281 |
 | `discoveries` | 30 |
 | `runs` | 274 |
-| `preregistrations` | 280 |
+| `preregistrations` | 281 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 280 (7 planned, 60 development completed, 41 held-out completed). Runs: 274 (268 completed, 6 aborted).
+Experiments: 281 (8 planned, 60 development completed, 41 held-out completed). Runs: 274 (268 completed, 6 aborted).
 
 ## Negative and cautionary results
 
@@ -340,3 +340,4 @@ A negative result is retained; it is not a missing experiment.
 | X278 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Frozen X61 lexical rule; uniform option control and candidate recall ceiling | Blind typed WikiSQL candidates with actual small-model selection | heldout_completed | not recorded | [run](../runs/X278-heldout-001/README.md) · [protocol](small-model-wikisql-candidates.md) |
 | X279 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | X278 exact three lexical candidates; lexical rank extension; fixed trained selectors and hybrid | Matched-budget cheap typed query candidate retrieval for later model reranking | aborted | not recorded | [run](../runs/X279-heldout-001/README.md) · [protocol](wikisql-candidate-pool.md) |
 | X280 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Exact X278 three lexical candidates, extended lexical rank, learned and hybrid pools | Feasible balanced table-disjoint candidate-pool comparison using frozen specialist | heldout_completed | not recorded | [run](../runs/X280-heldout-001/README.md) · [protocol](wikisql-candidate-pool-x280.md) |
+| X281 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Frozen X280 learned top1, existing lexical rule, uniform choice, candidate oracle recall | Actual Dory/Inkling reranking with learned query candidate retrieval | planned | — | planned; no run |
