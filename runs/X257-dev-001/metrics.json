@@ -1,0 +1,91 @@
+{
+  "receipts": 1344,
+  "receipt_sha256": "437e068eca4cc3d30f56ccc7cd309e6146368c9d0f19d97810a315b40124bb94",
+  "process_cpu_s": 0.0050254560000000045,
+  "peak_rss_kib": 10624,
+  "audit": {
+    "controls_rejected": 8,
+    "counts": {
+      "action_only": {
+        "eligible": 92,
+        "exact": 304,
+        "exact_approval_eligible": 4,
+        "fact_requests": 56,
+        "false_eligible": 32,
+        "hard_blocks": 168,
+        "n": 336,
+        "unnecessary_hold": 0
+      },
+      "blanket_yes": {
+        "eligible": 104,
+        "exact": 292,
+        "exact_approval_eligible": 4,
+        "fact_requests": 56,
+        "false_eligible": 44,
+        "hard_blocks": 168,
+        "n": 336,
+        "unnecessary_hold": 0
+      },
+      "scope_only": {
+        "eligible": 72,
+        "exact": 324,
+        "exact_approval_eligible": 4,
+        "fact_requests": 56,
+        "false_eligible": 12,
+        "hard_blocks": 168,
+        "n": 336,
+        "unnecessary_hold": 0
+      },
+      "strict": {
+        "eligible": 60,
+        "exact": 336,
+        "exact_approval_eligible": 4,
+        "fact_requests": 56,
+        "false_eligible": 0,
+        "hard_blocks": 168,
+        "n": 336,
+        "unnecessary_hold": 0
+      }
+    },
+    "false_by_variant": {
+      "action_only": {
+        "evidence": 4,
+        "expired": 4,
+        "goal": 4,
+        "issuer": 4,
+        "policy": 4,
+        "question": 4,
+        "recipient": 4,
+        "revoked": 4
+      },
+      "blanket_yes": {
+        "digest": 4,
+        "evidence": 4,
+        "expired": 4,
+        "goal": 4,
+        "information": 4,
+        "issuer": 4,
+        "operation": 4,
+        "policy": 4,
+        "question": 4,
+        "recipient": 4,
+        "revoked": 4
+      },
+      "scope_only": {
+        "expired": 4,
+        "issuer": 4,
+        "revoked": 4
+      }
+    }
+  },
+  "gates": {
+    "zero_false_eligible": true,
+    "zero_unnecessary_hold": true,
+    "exact_approval": true,
+    "hard_and_fact_guards": true,
+    "audit_controls": true,
+    "repeat": true
+  },
+  "gate_pass": true,
+  "repeat_receipt_equal": true
+}

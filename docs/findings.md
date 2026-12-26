@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 103 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 256 |
+| `experiments` | 257 |
 | `discoveries` | 27 |
-| `runs` | 250 |
-| `preregistrations` | 256 |
+| `runs` | 251 |
+| `preregistrations` | 257 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 256 (7 planned, 60 development completed, 39 held-out completed). Runs: 250 (245 completed, 5 aborted).
+Experiments: 257 (7 planned, 60 development completed, 39 held-out completed). Runs: 251 (246 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -316,3 +316,4 @@ A negative result is retained; it is not a missing experiment.
 | X254 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Strict accept all, hold all, question head rule, frozen in-domain question-only and source-aware logistic with raw/calibrated thresholds | Calibrated applicability gate for one-cell financial executor | 2/3 gates. Rich calibration12/13 correct on cal, trial9/12=75%, retains9/53=16.98%, misses90%/25%; unknown127→2 but one known wrong survives. Question holds all. | not recorded | [run](../runs/X254-dev-001/README.md) · [protocol](one-cell-applicability-protocol.md) |
 | X255 | C | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q08 World m… | First recorded trial vs majority of five vs unanimous ACT, others hold | Retrospective delegation consensus and contrast-pair responsiveness | 2/3 gates; unanimous nonact-reference releases359→280 (22.01% below50%), retains476/529=89.98%, both reference contrasts28→24; fails adoption. Majority364 nonact. | not recorded | [run](../runs/X255-retrospective-001/README.md) · [protocol](delegation-consensus-protocol.md) |
 | X256 | C | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q08 World m… | False-fill vs true-fill vs latest-conflict-true vs exact completion | Typed explicit policy under missing and conflicting facts | 6/6 gates; completion 384/384, zero false eligible vs 12/90/156 fill baselines, 192 unresolved questions. Complete 96/96 for all. | not recorded | [run](../runs/X256-dev-001/README.md) · [protocol](delegation-typed-policy-protocol.md) |
+| X257 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Blanket yes vs action identity vs full scope vs scope+issuer/revocation/expiry | Exact scoped approval and typed response boundary | 6/6 gates; strict 336/336 vs false eligible 44 blanket,32 action identity,12 scope-only; all retained 60 valid eligible, strict four exact approval releases. | not recorded | [run](../runs/X257-dev-001/README.md) · [protocol](delegation-scoped-approval-protocol.md) |
