@@ -1,0 +1,1924 @@
+{
+  "source_hashes": {
+    "train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+    "test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+    "categories.json": "53261da888122daf2d120d925458631d9619e15d82e56052e7a42e535ce32b63"
+  },
+  "group_counts": {
+    "cross_groups": 29,
+    "conflict_groups": 3
+  },
+  "train_counts": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    8,
+    8
+  ],
+  "test_counts": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "support_budgets": [
+    136,
+    496
+  ],
+  "total_tokens": 9469,
+  "model_setup_s": 0.6936061199999131,
+  "all_extraction_s": 18.2952180139996,
+  "candidate_internal_s": 23.980763960999866,
+  "candidate_shell_s": 28.473,
+  "peak_kib": 1214724,
+  "reps": {
+    "dense": {
+      "fit_s": 0.0,
+      "score_s": 0.0,
+      "bytes": 0,
+      "nnz": 576.0
+    },
+    "pca": {
+      "fit_s": 0.05882323300011194,
+      "score_s": 0.0005782960001852189,
+      "bytes": 149760,
+      "nnz": 64.0
+    },
+    "projection": {
+      "fit_s": 0.0,
+      "score_s": 0.0003418120004425873,
+      "bytes": 147456,
+      "nnz": 64.0
+    },
+    "random": {
+      "fit_s": 0.0,
+      "score_s": 0.006301892000010412,
+      "bytes": 3544320,
+      "encoder_bytes": 1772544,
+      "ev": 0.12790066003799438,
+      "nnz": 16.0
+    },
+    "topk": {
+      "fit_s": 1.976070647999677,
+      "score_s": 0.005014177999782987,
+      "bytes": 3544320,
+      "encoder_bytes": 1772544,
+      "ev": 0.998742792988196,
+      "nnz": 16.0
+    },
+    "l1": {
+      "fit_s": 1.4797493859996393,
+      "score_s": 0.003910173999884137,
+      "bytes": 3544320,
+      "encoder_bytes": 1772544,
+      "ev": 0.9990082927979529,
+      "nnz": 95.33125
+    },
+    "l1-top16": {
+      "fit_s": 1.4797493859996393,
+      "score_s": 0.007722840000042197,
+      "bytes": 3544320,
+      "encoder_bytes": 1772544,
+      "ev": 0.6469263136386871,
+      "nnz": 16.0
+    }
+  },
+  "results": {
+    "136": {
+      "dense": {
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            0,
+            14,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            4,
+            9,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            1,
+            0,
+            12,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            1,
+            14
+          ]
+        ],
+        "macro_f1": 0.15043123543123543,
+        "rare_recall": 0.35,
+        "common_recall": 0.16666666666666666,
+        "accuracy": 0.2125,
+        "fit_s": 0.009983842000110599,
+        "score_s": 0.00038832600012028706,
+        "probe_bytes": 36928,
+        "prediction_sha256": "ca4a30ecadb6104559308def409757642d96b17d078f7369fd3b77595b7c83ba",
+        "per_class_recall": {
+          "card_arrival": 0.0,
+          "card_delivery_estimate": 0.2,
+          "declined_card_payment": 0.2,
+          "pending_card_payment": 0.6,
+          "declined_cash_withdrawal": 0.0,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.7
+        },
+        "per_class_precision": {
+          "card_arrival": null,
+          "card_delivery_estimate": 0.8,
+          "declined_card_payment": 1.0,
+          "pending_card_payment": 0.1518987341772152,
+          "declined_cash_withdrawal": null,
+          "pending_cash_withdrawal": null,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.19718309859154928
+        }
+      },
+      "pca": {
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            0,
+            14,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            4,
+            9,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            1,
+            0,
+            12,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            1,
+            14
+          ]
+        ],
+        "macro_f1": 0.15043123543123543,
+        "rare_recall": 0.35,
+        "common_recall": 0.16666666666666666,
+        "accuracy": 0.2125,
+        "fit_s": 0.0032236620004368888,
+        "score_s": 0.00013277099969855044,
+        "probe_bytes": 4160,
+        "prediction_sha256": "ca4a30ecadb6104559308def409757642d96b17d078f7369fd3b77595b7c83ba",
+        "per_class_recall": {
+          "card_arrival": 0.0,
+          "card_delivery_estimate": 0.2,
+          "declined_card_payment": 0.2,
+          "pending_card_payment": 0.6,
+          "declined_cash_withdrawal": 0.0,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.7
+        },
+        "per_class_precision": {
+          "card_arrival": null,
+          "card_delivery_estimate": 0.8,
+          "declined_card_payment": 1.0,
+          "pending_card_payment": 0.1518987341772152,
+          "declined_cash_withdrawal": null,
+          "pending_cash_withdrawal": null,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.19718309859154928
+        }
+      },
+      "projection": {
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            4,
+            0,
+            14,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3,
+            10,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            1,
+            0,
+            12,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            1,
+            9,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            1,
+            4,
+            0,
+            0,
+            1,
+            14
+          ]
+        ],
+        "macro_f1": 0.13907378335949766,
+        "rare_recall": 0.35,
+        "common_recall": 0.15833333333333333,
+        "accuracy": 0.20625,
+        "fit_s": 0.002530488000047626,
+        "score_s": 0.00011156499977005296,
+        "probe_bytes": 4160,
+        "prediction_sha256": "32b1eeacd43c1bb1562cb0cda17797e983aceb1d47185fa4fb42b2bcd605c0dd",
+        "per_class_recall": {
+          "card_arrival": 0.0,
+          "card_delivery_estimate": 0.2,
+          "declined_card_payment": 0.15,
+          "pending_card_payment": 0.6,
+          "declined_cash_withdrawal": 0.0,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.7
+        },
+        "per_class_precision": {
+          "card_arrival": null,
+          "card_delivery_estimate": 0.8,
+          "declined_card_payment": 0.6,
+          "pending_card_payment": 0.15384615384615385,
+          "declined_cash_withdrawal": null,
+          "pending_cash_withdrawal": null,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.19718309859154928
+        }
+      },
+      "random": {
+        "confusion": [
+          [
+            2,
+            0,
+            6,
+            3,
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            2,
+            6,
+            7,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            3,
+            0,
+            4,
+            0,
+            7
+          ],
+          [
+            1,
+            1,
+            7,
+            5,
+            0,
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            5,
+            2,
+            3,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            3,
+            6,
+            0,
+            1,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            7,
+            3,
+            0,
+            0,
+            1,
+            9
+          ],
+          [
+            1,
+            2,
+            0,
+            3,
+            0,
+            1,
+            1,
+            12
+          ]
+        ],
+        "macro_f1": 0.21027736604067784,
+        "rare_recall": 0.325,
+        "common_recall": 0.19166666666666665,
+        "accuracy": 0.225,
+        "fit_s": 0.009857893000116746,
+        "score_s": 0.00025090899998758687,
+        "probe_bytes": 49216,
+        "prediction_sha256": "65f899df5d3480706b75227d4d3a3cd579dcedbd7d1c554d163c868bae95e969",
+        "per_class_recall": {
+          "card_arrival": 0.1,
+          "card_delivery_estimate": 0.3,
+          "declined_card_payment": 0.3,
+          "pending_card_payment": 0.25,
+          "declined_cash_withdrawal": 0.15,
+          "pending_cash_withdrawal": 0.05,
+          "card_payment_not_recognised": 0.05,
+          "cash_withdrawal_not_recognised": 0.6
+        },
+        "per_class_precision": {
+          "card_arrival": 0.3333333333333333,
+          "card_delivery_estimate": 0.6666666666666666,
+          "declined_card_payment": 0.14634146341463414,
+          "pending_card_payment": 0.16666666666666666,
+          "declined_cash_withdrawal": 1.0,
+          "pending_cash_withdrawal": 0.16666666666666666,
+          "card_payment_not_recognised": 0.5,
+          "cash_withdrawal_not_recognised": 0.19047619047619047
+        }
+      },
+      "topk": {
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            0,
+            16,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            12,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            1,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            0,
+            1,
+            0,
+            15
+          ]
+        ],
+        "macro_f1": 0.10451911778948504,
+        "rare_recall": 0.375,
+        "common_recall": 0.125,
+        "accuracy": 0.1875,
+        "fit_s": 0.009464094999657391,
+        "score_s": 0.0002497790001143585,
+        "probe_bytes": 49216,
+        "prediction_sha256": "14544aa99642ebb1a012dab0469db7eae7cdd015c3c28c8e20e2378d4088b0b0",
+        "per_class_recall": {
+          "card_arrival": 0.0,
+          "card_delivery_estimate": 0.1,
+          "declined_card_payment": 0.05,
+          "pending_card_payment": 0.6,
+          "declined_cash_withdrawal": 0.0,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.75
+        },
+        "per_class_precision": {
+          "card_arrival": null,
+          "card_delivery_estimate": 1.0,
+          "declined_card_payment": 1.0,
+          "pending_card_payment": 0.14457831325301204,
+          "declined_cash_withdrawal": null,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": null,
+          "cash_withdrawal_not_recognised": 0.20833333333333334
+        }
+      },
+      "l1": {
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            2,
+            0,
+            16,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            2,
+            11,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            1,
+            0,
+            12,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            15
+          ]
+        ],
+        "macro_f1": 0.11435348631950575,
+        "rare_recall": 0.375,
+        "common_recall": 0.13333333333333333,
+        "accuracy": 0.19375,
+        "fit_s": 0.009323371999926167,
+        "score_s": 0.00029035600027782493,
+        "probe_bytes": 49216,
+        "prediction_sha256": "eb79c9b1bc99ee413f137c7d00da777d0c7fcef3554451bf6365b5910b6c4ff8",
+        "per_class_recall": {
+          "card_arrival": 0.0,
+          "card_delivery_estimate": 0.1,
+          "declined_card_payment": 0.1,
+          "pending_card_payment": 0.6,
+          "declined_cash_withdrawal": 0.0,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.75
+        },
+        "per_class_precision": {
+          "card_arrival": null,
+          "card_delivery_estimate": 0.6666666666666666,
+          "declined_card_payment": 1.0,
+          "pending_card_payment": 0.14457831325301204,
+          "declined_cash_withdrawal": null,
+          "pending_cash_withdrawal": null,
+          "card_payment_not_recognised": null,
+          "cash_withdrawal_not_recognised": 0.20833333333333334
+        }
+      },
+      "l1-top16": {
+        "confusion": [
+          [
+            1,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            2,
+            0,
+            16,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            3,
+            10,
+            0,
+            0,
+            0,
+            6
+          ],
+          [
+            2,
+            0,
+            0,
+            12,
+            0,
+            1,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            1,
+            0,
+            5,
+            0,
+            0,
+            0,
+            14
+          ]
+        ],
+        "macro_f1": 0.1344061425169768,
+        "rare_recall": 0.35,
+        "common_recall": 0.15,
+        "accuracy": 0.2,
+        "fit_s": 0.009412456000063685,
+        "score_s": 0.00034098200012522284,
+        "probe_bytes": 49216,
+        "prediction_sha256": "3e8ad3d7169e443ba32dd34e85e5fd79ac5f0ca0aad417903c7f3855db2c5b84",
+        "per_class_recall": {
+          "card_arrival": 0.05,
+          "card_delivery_estimate": 0.1,
+          "declined_card_payment": 0.15,
+          "pending_card_payment": 0.6,
+          "declined_cash_withdrawal": 0.0,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.7
+        },
+        "per_class_precision": {
+          "card_arrival": 0.25,
+          "card_delivery_estimate": 0.6666666666666666,
+          "declined_card_payment": 1.0,
+          "pending_card_payment": 0.14634146341463414,
+          "declined_cash_withdrawal": null,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": null,
+          "cash_withdrawal_not_recognised": 0.208955223880597
+        }
+      },
+      "char": {
+        "confusion": [
+          [
+            15,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            19,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            16,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            19,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            2,
+            0,
+            0,
+            14,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            16
+          ]
+        ],
+        "macro_f1": 0.8437445108927542,
+        "rare_recall": 0.75,
+        "common_recall": 0.875,
+        "accuracy": 0.84375,
+        "fit_s": 0.05649487499977113,
+        "score_s": 0.00028077700017092866,
+        "probe_bytes": 413120,
+        "prediction_sha256": "eaf85389139811690e448138201d3adeb281c37d95dbc91a4f22ab2aaf0382fd",
+        "per_class_recall": {
+          "card_arrival": 0.75,
+          "card_delivery_estimate": 0.9,
+          "declined_card_payment": 0.95,
+          "pending_card_payment": 0.8,
+          "declined_cash_withdrawal": 0.9,
+          "pending_cash_withdrawal": 0.95,
+          "card_payment_not_recognised": 0.7,
+          "cash_withdrawal_not_recognised": 0.8
+        },
+        "per_class_precision": {
+          "card_arrival": 0.8823529411764706,
+          "card_delivery_estimate": 0.72,
+          "declined_card_payment": 0.76,
+          "pending_card_payment": 0.8421052631578947,
+          "declined_cash_withdrawal": 0.8571428571428571,
+          "pending_cash_withdrawal": 0.8260869565217391,
+          "card_payment_not_recognised": 1.0,
+          "cash_withdrawal_not_recognised": 1.0
+        }
+      }
+    },
+    "496": {
+      "dense": {
+        "confusion": [
+          [
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            9,
+            4,
+            0,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            13,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            9,
+            1,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            0,
+            1,
+            0,
+            10
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            3,
+            14
+          ]
+        ],
+        "macro_f1": 0.13536630036630037,
+        "rare_recall": 0.35,
+        "common_recall": 0.19166666666666668,
+        "accuracy": 0.23125,
+        "fit_s": 0.016869602000042505,
+        "score_s": 0.0002357459998165723,
+        "probe_bytes": 36928,
+        "prediction_sha256": "858d4655c9e622a140c5cf1d516cd0ec767bac62204f9fa60a858d743ea7eb22",
+        "per_class_recall": {
+          "card_arrival": 0.0,
+          "card_delivery_estimate": 0.9,
+          "declined_card_payment": 0.2,
+          "pending_card_payment": 0.0,
+          "declined_cash_withdrawal": 0.0,
+          "pending_cash_withdrawal": 0.05,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.7
+        },
+        "per_class_precision": {
+          "card_arrival": null,
+          "card_delivery_estimate": 0.225,
+          "declined_card_payment": 0.8,
+          "pending_card_payment": null,
+          "declined_cash_withdrawal": null,
+          "pending_cash_withdrawal": 1.0,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.19718309859154928
+        }
+      },
+      "pca": {
+        "confusion": [
+          [
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            9,
+            4,
+            0,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            13,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            9,
+            1,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            0,
+            1,
+            0,
+            10
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            3,
+            14
+          ]
+        ],
+        "macro_f1": 0.13536630036630037,
+        "rare_recall": 0.35,
+        "common_recall": 0.19166666666666668,
+        "accuracy": 0.23125,
+        "fit_s": 0.004620603999683226,
+        "score_s": 0.00011541000003489899,
+        "probe_bytes": 4160,
+        "prediction_sha256": "858d4655c9e622a140c5cf1d516cd0ec767bac62204f9fa60a858d743ea7eb22",
+        "per_class_recall": {
+          "card_arrival": 0.0,
+          "card_delivery_estimate": 0.9,
+          "declined_card_payment": 0.2,
+          "pending_card_payment": 0.0,
+          "declined_cash_withdrawal": 0.0,
+          "pending_cash_withdrawal": 0.05,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.7
+        },
+        "per_class_precision": {
+          "card_arrival": null,
+          "card_delivery_estimate": 0.225,
+          "declined_card_payment": 0.8,
+          "pending_card_payment": null,
+          "declined_cash_withdrawal": null,
+          "pending_cash_withdrawal": 1.0,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.19718309859154928
+        }
+      },
+      "projection": {
+        "confusion": [
+          [
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            9,
+            4,
+            0,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            1,
+            0,
+            7
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            9,
+            0,
+            1,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            9,
+            1,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            1,
+            2,
+            14
+          ]
+        ],
+        "macro_f1": 0.12391608391608391,
+        "rare_recall": 0.35,
+        "common_recall": 0.18333333333333335,
+        "accuracy": 0.225,
+        "fit_s": 0.004775405999680515,
+        "score_s": 0.0001181759998871712,
+        "probe_bytes": 4160,
+        "prediction_sha256": "95dda122691d235ec6be5c15a582be2fdebcfac6aafb0547c2bc30b4805e7e14",
+        "per_class_recall": {
+          "card_arrival": 0.0,
+          "card_delivery_estimate": 0.9,
+          "declined_card_payment": 0.2,
+          "pending_card_payment": 0.0,
+          "declined_cash_withdrawal": 0.0,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.7
+        },
+        "per_class_precision": {
+          "card_arrival": null,
+          "card_delivery_estimate": 0.22784810126582278,
+          "declined_card_payment": 0.8,
+          "pending_card_payment": 0.0,
+          "declined_cash_withdrawal": null,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.19718309859154928
+        }
+      },
+      "random": {
+        "confusion": [
+          [
+            2,
+            7,
+            0,
+            0,
+            2,
+            1,
+            0,
+            8
+          ],
+          [
+            1,
+            12,
+            5,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            8,
+            3,
+            1,
+            0,
+            1,
+            5
+          ],
+          [
+            1,
+            3,
+            7,
+            3,
+            1,
+            1,
+            0,
+            4
+          ],
+          [
+            1,
+            1,
+            2,
+            0,
+            5,
+            0,
+            2,
+            9
+          ],
+          [
+            0,
+            6,
+            2,
+            0,
+            1,
+            2,
+            0,
+            9
+          ],
+          [
+            0,
+            3,
+            7,
+            2,
+            0,
+            0,
+            2,
+            6
+          ],
+          [
+            1,
+            3,
+            0,
+            5,
+            0,
+            2,
+            2,
+            7
+          ]
+        ],
+        "macro_f1": 0.237626730854285,
+        "rare_recall": 0.22499999999999998,
+        "common_recall": 0.26666666666666666,
+        "accuracy": 0.25625,
+        "fit_s": 0.03317648599977474,
+        "score_s": 0.0003948589996980445,
+        "probe_bytes": 49216,
+        "prediction_sha256": "d8e5a3fb5b105f08c6a4ad6e94a1d2e322a44b7a1ab2e4733eb57241271724e9",
+        "per_class_recall": {
+          "card_arrival": 0.1,
+          "card_delivery_estimate": 0.6,
+          "declined_card_payment": 0.4,
+          "pending_card_payment": 0.15,
+          "declined_cash_withdrawal": 0.25,
+          "pending_cash_withdrawal": 0.1,
+          "card_payment_not_recognised": 0.1,
+          "cash_withdrawal_not_recognised": 0.35
+        },
+        "per_class_precision": {
+          "card_arrival": 0.3333333333333333,
+          "card_delivery_estimate": 0.32432432432432434,
+          "declined_card_payment": 0.25806451612903225,
+          "pending_card_payment": 0.21428571428571427,
+          "declined_cash_withdrawal": 0.5,
+          "pending_cash_withdrawal": 0.3333333333333333,
+          "card_payment_not_recognised": 0.25,
+          "cash_withdrawal_not_recognised": 0.14583333333333334
+        }
+      },
+      "topk": {
+        "confusion": [
+          [
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            12,
+            1,
+            0,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            1,
+            0,
+            7
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            15
+          ]
+        ],
+        "macro_f1": 0.09511846165865853,
+        "rare_recall": 0.375,
+        "common_recall": 0.15833333333333335,
+        "accuracy": 0.2125,
+        "fit_s": 0.02694719500004794,
+        "score_s": 0.0002450249999128573,
+        "probe_bytes": 49216,
+        "prediction_sha256": "6652aae4545f709dbb2f397f2b3e91079d117b66aaea4c0c30c0459152d8a696",
+        "per_class_recall": {
+          "card_arrival": 0.0,
+          "card_delivery_estimate": 0.9,
+          "declined_card_payment": 0.05,
+          "pending_card_payment": 0.0,
+          "declined_cash_withdrawal": 0.0,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.75
+        },
+        "per_class_precision": {
+          "card_arrival": null,
+          "card_delivery_estimate": 0.20930232558139536,
+          "declined_card_payment": 1.0,
+          "pending_card_payment": null,
+          "declined_cash_withdrawal": null,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": null,
+          "cash_withdrawal_not_recognised": 0.20833333333333334
+        }
+      },
+      "l1": {
+        "confusion": [
+          [
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            11,
+            2,
+            0,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            1,
+            0,
+            7
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            15
+          ]
+        ],
+        "macro_f1": 0.10634528514963297,
+        "rare_recall": 0.375,
+        "common_recall": 0.16666666666666666,
+        "accuracy": 0.21875,
+        "fit_s": 0.026901984999767592,
+        "score_s": 0.0002872559998650104,
+        "probe_bytes": 49216,
+        "prediction_sha256": "a0b48de4105654c71cee2037f36d8e64e69517334515c549301d9b314b5b6014",
+        "per_class_recall": {
+          "card_arrival": 0.0,
+          "card_delivery_estimate": 0.9,
+          "declined_card_payment": 0.1,
+          "pending_card_payment": 0.0,
+          "declined_cash_withdrawal": 0.0,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": 0.0,
+          "cash_withdrawal_not_recognised": 0.75
+        },
+        "per_class_precision": {
+          "card_arrival": null,
+          "card_delivery_estimate": 0.21176470588235294,
+          "declined_card_payment": 1.0,
+          "pending_card_payment": null,
+          "declined_cash_withdrawal": null,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": null,
+          "cash_withdrawal_not_recognised": 0.20833333333333334
+        }
+      },
+      "l1-top16": {
+        "confusion": [
+          [
+            1,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            11,
+            2,
+            0,
+            0,
+            1,
+            0,
+            6
+          ],
+          [
+            2,
+            12,
+            0,
+            1,
+            0,
+            1,
+            0,
+            4
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            1,
+            9
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            1,
+            1,
+            13
+          ]
+        ],
+        "macro_f1": 0.13841285526068137,
+        "rare_recall": 0.35000000000000003,
+        "common_recall": 0.18333333333333335,
+        "accuracy": 0.225,
+        "fit_s": 0.027607709000221803,
+        "score_s": 0.00024161600003935746,
+        "probe_bytes": 49216,
+        "prediction_sha256": "62e8121e622af57060f329f4da8b0b9d2244bd4d47a013b07f9690312acc6d78",
+        "per_class_recall": {
+          "card_arrival": 0.05,
+          "card_delivery_estimate": 0.9,
+          "declined_card_payment": 0.1,
+          "pending_card_payment": 0.05,
+          "declined_cash_withdrawal": 0.0,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": 0.05,
+          "cash_withdrawal_not_recognised": 0.65
+        },
+        "per_class_precision": {
+          "card_arrival": 0.3333333333333333,
+          "card_delivery_estimate": 0.21176470588235294,
+          "declined_card_payment": 1.0,
+          "pending_card_payment": 1.0,
+          "declined_cash_withdrawal": null,
+          "pending_cash_withdrawal": 0.0,
+          "card_payment_not_recognised": 0.5,
+          "cash_withdrawal_not_recognised": 0.203125
+        }
+      },
+      "char": {
+        "confusion": [
+          [
+            17,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            19,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            18,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            19,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            2,
+            3,
+            0,
+            0,
+            13,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            4,
+            4,
+            0,
+            11
+          ]
+        ],
+        "macro_f1": 0.8374329986717459,
+        "rare_recall": 0.6000000000000001,
+        "common_recall": 0.9249999999999999,
+        "accuracy": 0.84375,
+        "fit_s": 0.1557640689998152,
+        "score_s": 0.0005352919997676509,
+        "probe_bytes": 746432,
+        "prediction_sha256": "ab27dc134b6a7d3c88eabf635ad0b51c39b76003d8436ec678f1dd33c81ef851",
+        "per_class_recall": {
+          "card_arrival": 0.85,
+          "card_delivery_estimate": 0.9,
+          "declined_card_payment": 0.95,
+          "pending_card_payment": 0.9,
+          "declined_cash_withdrawal": 1.0,
+          "pending_cash_withdrawal": 0.95,
+          "card_payment_not_recognised": 0.65,
+          "cash_withdrawal_not_recognised": 0.55
+        },
+        "per_class_precision": {
+          "card_arrival": 0.85,
+          "card_delivery_estimate": 0.782608695652174,
+          "declined_card_payment": 0.8636363636363636,
+          "pending_card_payment": 0.782608695652174,
+          "declined_cash_withdrawal": 0.8333333333333334,
+          "pending_cash_withdrawal": 0.7916666666666666,
+          "card_payment_not_recognised": 1.0,
+          "cash_withdrawal_not_recognised": 1.0
+        }
+      }
+    }
+  },
+  "gate": {
+    "macro_f1_delta": -0.04591211764175039,
+    "rare_recall_delta_dense": 0.025000000000000022,
+    "rare_recall_delta_random": 0.04999999999999999,
+    "sparse_payload_bytes": 96,
+    "dense_payload_bytes": 2304,
+    "payload_fraction": 0.041666666666666664,
+    "passed": false
+  },
+  "audit": {
+    "source_rows": 656,
+    "mean_pool_spots": 8,
+    "representation_rows": 4592,
+    "replayed_predictions": 2560,
+    "controls_rejected": [
+      "group",
+      "label",
+      "prediction",
+      "rare_metric",
+      "nnz",
+      "missing_row"
+    ],
+    "arrays_sha256": "ea5a1a7355189122e3ae6e3b5d4b57d4ea71692ae13fa9125ed5c388549f0106",
+    "receipt_sha256": "e89548b9b2b4aa1954778a04b0b8bec69c80eba94f8e8657cfcbc66752853c6d"
+  },
+  "repeat": {
+    "rows": 16,
+    "max_abs": 0.0,
+    "exact": true,
+    "load_s": 0.7141537839997909,
+    "extract_s": 0.2350090239997371,
+    "elapsed_s": 1.0645109120000598
+  }
+}

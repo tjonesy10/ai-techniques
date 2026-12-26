@@ -348,6 +348,23 @@ Scope: Same 72 held-out authored instructions. Attributed setup + train + score 
 | teacher-off | [X108](../runs/) / RUN-X108-dev-001 | 0 strict_correct_sequences | 147.35117322199994 seconds | measured | no | FP-X108-student, FP-X108-teacher, FP-X108-direct-gold, FP-X108-direct-on, FP-X108-teacher-on |
 | teacher-on | [X108](../runs/) / RUN-X108-dev-001 | 0 strict_correct_sequences | 132.76024194600018 seconds | measured | no | FP-X108-student, FP-X108-teacher, FP-X108-direct-gold, FP-X108-direct-on |
 
+## x109-136-label-probe
+
+![x109-136-label-probe frontier](frontier/x109-136-label-probe.svg)
+
+Scope: Same 160 held-out intents and 136 labels; measured attributed setup/extraction of all 656 rows where required, representation fit/encode and probe fit/predict; excludes dataset fetch, audit and external model training..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| dense | [X109](../runs/) / RUN-X109-heldout-001 | 0.15043123543123543 macro_f1_136_labels | 18.999196301999746 seconds | measured | no | FP-X109-char |
+| pca | [X109](../runs/) / RUN-X109-heldout-001 | 0.15043123543123543 macro_f1_136_labels | 19.051582095999947 seconds | measured | no | FP-X109-dense, FP-X109-random, FP-X109-char |
+| projection | [X109](../runs/) / RUN-X109-heldout-001 | 0.13907378335949766 macro_f1_136_labels | 18.991807998999775 seconds | measured | no | FP-X109-char |
+| random | [X109](../runs/) / RUN-X109-heldout-001 | 0.21027736604067784 macro_f1_136_labels | 19.00523482799963 seconds | measured | no | FP-X109-char |
+| topk | [X109](../runs/) / RUN-X109-heldout-001 | 0.10451911778948504 macro_f1_136_labels | 20.979622833998747 seconds | measured | no | FP-X109-dense, FP-X109-pca, FP-X109-projection, FP-X109-random, FP-X109-l1, FP-X109-l1-top16, FP-X109-char |
+| l1 | [X109](../runs/) / RUN-X109-heldout-001 | 0.11435348631950575 macro_f1_136_labels | 20.482097421999242 seconds | measured | no | FP-X109-dense, FP-X109-pca, FP-X109-projection, FP-X109-random, FP-X109-char |
+| l1-top16 | [X109](../runs/) / RUN-X109-heldout-001 | 0.1344061425169768 macro_f1_136_labels | 20.486049797999385 seconds | measured | no | FP-X109-dense, FP-X109-pca, FP-X109-projection, FP-X109-random, FP-X109-char |
+| char | [X109](../runs/) / RUN-X109-heldout-001 | 0.8437445108927542 macro_f1_136_labels | 0.056775651999942056 seconds | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)
