@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 326 |
+| `experiments` | 327 |
 | `discoveries` | 34 |
-| `runs` | 320 |
-| `preregistrations` | 326 |
+| `runs` | 321 |
+| `preregistrations` | 327 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 326 (8 planned, 60 development completed, 47 held-out completed). Runs: 320 (311 completed, 9 aborted).
+Experiments: 327 (8 planned, 60 development completed, 47 held-out completed). Runs: 321 (312 completed, 9 aborted).
 
 ## Negative and cautionary results
 
@@ -382,7 +382,8 @@ A negative result is retained; it is not a missing experiment.
 | X320 | D | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Identical prior user requests and current task, without state projection. | Actual small-model read-tool proposals conditioned on verified preceding mock state | completed | not recorded | [run](../runs/X320-heldout-001/README.md) · [protocol](bfcl-state-conditioned-tool-protocol.md) |
 | X321 | C | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Blind reapplication of identical mock action after committed state; compare output and state separately. | Durable transactional world-state receipts on public BFCL mock trajectories | completed | not recorded | [run](../runs/X321-dev-001/README.md) · [protocol](bfcl-durable-world-replay-protocol.md) |
 | X322 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Generic lexical overlap ranker over identical bounded source-only candidate pool. | Source-only structured read-tool candidates on disjoint public dialogues | completed | not recorded | [run](../runs/X322-heldout-001/README.md) · [protocol](bfcl-structured-read-candidates-protocol.md) |
-| X323 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X322 cheap cue top1, fixed candidate pool. | Actual Dory and Inkling ranking with selective escalation over fixed read candidates | planned | — | planned; no run |
+| X323 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X322 cheap cue top1, fixed candidate pool. | Actual Dory and Inkling ranking with selective escalation over fixed read candidates | completed | not recorded | [run](../runs/X323-dev-001/README.md) · [protocol](bfcl-read-candidate-model-ranking-protocol.md) |
 | X324 | C | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Full snapshot digest equality before and after change. | Operation-scoped read certificates under counterfactual mock world changes | completed | not recorded | [run](../runs/X324-dev-001/README.md) · [protocol](bfcl-scoped-invalidation-protocol.md) |
 | X325 | D | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Blind, strict event revision and full mock state digest checks. | Scope-aware delayed agent read publication on subsequent public source states | completed | not recorded | [run](../runs/X325-dev-001/README.md) · [protocol](bfcl-delayed-read-publication-protocol.md) |
 | X326 | D | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Cached eligibility decision before source update, and static current-at-publication status after later update. | Transactional mock agent-board publications and live revalidation | completed | not recorded | [run](../runs/X326-dev-001/README.md) · [protocol](bfcl-transactional-agent-board-protocol.md) |
+| X327 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Existence-only and cached original scope decision. | Scoped read authority transfer to public synthetic retail order relationships | planned | — | planned; no run |
