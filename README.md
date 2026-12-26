@@ -10,7 +10,7 @@ Text, code and structured tool-mediated work are the primary workloads. [World m
 
 Architectures are treated as composable hypotheses. Dense attention, state-space and recurrent models, sparse experts, low-bit models, symbolic planning, retrieval, deterministic tools, specialist routing and persistent workflows are compared against the simplest credible alternative. No architecture is the presumed winner.
 
-The [research questions](data/questions.jsonl) cover energy, architecture, memory, critical and creative thinking, continual learning, long-running work, world models, initiative, trust, resilience and self-improvement. Perfect memory is a target with separate tests for record integrity, retrieval, temporal updates, abstention, access and deletion.
+The [research questions](data/questions.jsonl) cover energy, architecture, memory, critical and creative thinking, continual learning, long-running work, world models, initiative, trust, resilience and self-improvement. [Relational and tabular foundation models](docs/relational-tabular-foundation-models.md) are a core structured-data research track; compare their predictive value and efficiency with exact relational and language-based approaches. Perfect memory is a target with separate tests for record integrity, retrieval, temporal updates, abstention, access and deletion.
 
 Current ledger counts are generated from the JSONL files. See [docs/findings.md](docs/findings.md), or run:
 

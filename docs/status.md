@@ -8,6 +8,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Maintainer added [relational/tabular foundation models](relational-tabular-foundation-models.md): 15 selected paper reviews, 40 discovery candidates, X103 local tabular context budget, X104 relational representation, X105 robust world-model learning planned. Check local checkpoint license and CPU readiness before testing.
 - Ledger counts: run `python3 tools/build_findings.py --summary` or read [findings.md](findings.md). Do not copy older narrative counts forward.
 - Publication and replication work: X83–X87, local CPU X78 speculative decoding and X79 GGUF quantization. Earlier work includes [X82](../runs/X82-dev-001/README.md): sequential arithmetic policy gradient versus supervised exact teacher and enumeration. Supervised beam8 52.93%/46.09% versus REINFORCE 19.73%/32.42% and learned baseline 18.75%/34.38%; exact scan 100% and faster on small retrospective timing. Previous RL checkpoint [X81](../runs/X81-heldout-001/README.md) remains: adaptive training reward increased at matched quota, but held-out routes tied simple margin; prefer margin.
 - X80 retrospective contextual-bandit off-policy evaluation on X55 receipts. Doubly robust estimation reduced RMSE versus IPS under positive support; a direct model was best for one target; zero overlap required abstention. Not a new holdout or authorization result. See [X80](../runs/X80-dev-001/README.md). X76 and X75 are earlier authored RL MDP comparisons.

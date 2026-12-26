@@ -8,7 +8,7 @@ This is an engineering research target inspired by the human brain's energy effi
 
 ## Workload priority
 
-Prioritize text, code, structured data, and language-mediated work across all research questions. Multimodal models remain optional, not a primary proving ground. World models are a core mechanism: action-conditioned predictions, executable state and belief, uncertainty and continual verified correction.
+Prioritize text, code, structured data, and language-mediated work across all research questions. Multimodal models remain optional, not a primary proving ground. World models are a core mechanism: action-conditioned predictions, executable state and belief, uncertainty and continual verified correction. Relational and tabular foundation models are first-class structured-data mechanisms for uncertain predictions across tables and schemas, with exact SQL and symbolic state as authoritative components.
 
 ## Research questions
 

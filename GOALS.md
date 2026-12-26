@@ -4,7 +4,7 @@ These gates are measurable against named baselines in the ledgers. They are not 
 
 ## Workload priority
 
-Prioritize language, code, structured data and simulated/real tool-mediated work. Study action-conditioned world models, memory, reasoning, planning and continual learning on text-first workloads. Multimodal is a secondary extension; do not choose visual/audio benchmarks over useful text work merely because they are novel. Preserve prior results.
+Prioritize language, code, structured data and simulated/real tool-mediated work. Study action-conditioned world models, memory, reasoning, planning and continual learning on text-first workloads. Multimodal is a secondary extension; do not choose visual/audio benchmarks over useful text work merely because they are novel. Preserve prior results. Study [relational and tabular foundation models](docs/relational-tabular-foundation-models.md) as a predictive complement to language, exact symbolic/relational state and decision models; compare context efficiency, temporal/group/schema transfer and cost.
 
 ## Named baselines
 
