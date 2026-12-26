@@ -22,3 +22,5 @@ Proceed in steps:
 Source reviews are not local replications. No energy measurement or deployment yet.
 
 See [Fast QJL](fast-qjl.md) for the structured Gaussian–Hadamard alternatives to the dense QJL residual stage.
+
+See [per-layer memory](per-layer-memory.md) for PLE and N-gram PLE, including the dummy-weight serving caveat.

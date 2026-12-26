@@ -41,3 +41,5 @@ The current X79/ARLoop/fast-weight results are groundwork, not validation of the
 - [Conditional memory and KV compression](conditional-memory-and-kv-compression.md): Engram and TurboQuant have complementary resource targets; test interaction, shifted costs and real exact correctness.
 
 - [Fast QJL](fast-qjl.md): structured residual/key sketches; test estimator bias, variance and downstream softmax before fused-kernel claims.
+
+- [Per-layer memory](per-layer-memory.md): N-gram PLE versus Engram, unimodal learned lookup and external evidence; source-checked serving proxy limitations.

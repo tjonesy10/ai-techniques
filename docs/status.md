@@ -12,6 +12,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 - Added detailed [sub-4-bit weight frontier](sub-four-bit-weight-frontier.md) and [conditional memory/cache composition](conditional-memory-and-kv-compression.md), five further primary reviews. X143 preregistered and frozen for actual cache storage versus peak RAM.
 - Reviewed [Fast QJL](fast-qjl.md) and added D-FQJL/P-FQJL to Q20; theoretical guarantees distinguished from unmeasured CUDA claims. CPU estimator audit follows X143.
+- Added [per-layer memory](per-layer-memory.md), contrasting unigram and N-gram PLE, Engram and editable external retrieval. Kept reported serving costs distinct from trained quality.
 
 - Maintainer supplied architecture/RAM overview; added Q20 [inference RAM frontier](inference-ram-frontier.md), five architectural pillars and four reviewed primary source mechanisms. Test actual resident memory, not active parameters or theoretical model size.
 
