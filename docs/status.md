@@ -10,7 +10,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 - Latest completed: [X142](../runs/X142-heldout-001/README.md), frozen 135M prompt selection. 5/96 to 48/96 both-order exact but all improvement from irrelevant cases, no correct relevant choices, selection collapsed to abstention. 33 wrong P0 agreed drafts; both held-out and dev exact repeats. Prefer explicit useful-coverage floors and stronger non-LLM baselines.
 
-- Added detailed [sub-4-bit weight frontier](sub-four-bit-weight-frontier.md) and [conditional memory/cache composition](conditional-memory-and-kv-compression.md), five further primary reviews. X143 preregistered and frozen for actual cache storage versus peak RAM.
+- Added detailed [sub-4-bit weight frontier](sub-four-bit-weight-frontier.md) and [conditional memory/cache composition](conditional-memory-and-kv-compression.md), five further primary reviews. [X143](../runs/X143-heldout-001/README.md) completed: INT8 shrinks payload 73.4% but peak RSS increases, both repeats; exact recall baseline 0/12.
 - Reviewed [Fast QJL](fast-qjl.md) and added D-FQJL/P-FQJL to Q20; theoretical guarantees distinguished from unmeasured CUDA claims. CPU estimator audit follows X143.
 - Added [per-layer memory](per-layer-memory.md), contrasting unigram and N-gram PLE, Engram and editable external retrieval. Kept reported serving costs distinct from trained quality.
 - Added [Chorus, Ember and SlackTier](shared-table-deadline-placement.md) to Q20; next compare representation sharing, packed I/O and measured deadline scheduling. X144 Fast QJL registered.
