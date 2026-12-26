@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X184: Actual learned table offload with causal text-model parity and measured serving</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X184: Actual learned table offload with causal text-model parity and measured serving</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade D — D single development run or weak verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Exact physical table layout and concurrent prefetch preserve predictions while reducing resident table payload at a bounded serving cost.</p>
+<p><strong>Baseline.</strong> Resident trained-table forward, synchronous separate/packed offload</p>
+<p><strong>Acceptance.</strong> Offloaded parity max logit difference &lt;=1e-6 and identical argmax; payload &lt;.75x resident and median batch1 forward &lt;=2x; exact audit</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li><li>Q20: Which native low-bit, hybrid recurrent-attention, recurrent-depth, conditional/offloaded and mutable-memory architectures maximize verified useful text capability at measured complete inference RAM budgets?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X184-heldout-001</code></p><p>48 bit-exact model scoring configurations; 0/12 (0/6 repeat) combined gates, packed lowers reads but actual latency far above resident; peak process RSS unchanged.</p><p class='muted'>Report: runs/X184-heldout-001/README.md</p><p class='muted'>Protocol: docs/learned-table-serving-protocol.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

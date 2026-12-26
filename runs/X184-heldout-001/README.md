@@ -1,0 +1,22 @@
+# X184: actual learned-table direct-read serving (negative joint gate)
+
+[Registered protocol](../../docs/learned-table-serving-protocol.md) · [preregistration](preregistration.json) · [source](source-manifest.json). Four trained small causal language models, shared 16,384×16 row table (1 MiB) or three separately learned site tables (3 MiB), seeds347/349, 128 training steps and 65,536 predictions per fit. Same geometry and reserved dictionary, not matched total parameter count across architectures. Each checkpoint is frozen; the disk configurations load only the backbone checkpoint and reconstruct the exact requested rows with aligned 4KiB direct reads. The same 48 fresh disjoint WikiText windows scored as batch1 and batch6, with reverse window/scenario order for seed347.
+
+**All 48 scored configurations reproduce resident logits bit for bit. All 147,456 next-token scores and argmax decisions audited, with zero maximum delta, six rejected corruptions, and exact reverse-order output repeat. But zero of 12 registered combined latency/payload gates pass (and zero of six repeats).** An exact mathematical memory operation is not automatically an efficient serving architecture.
+
+| Arch / policy | Batch1 median ms, seed347 / 349 | Read pages batch1 / batch6, both seeds | Conservative peak lookup payload batch1 / batch6 |
+|---|---:|---:|---:|
+| Shared resident | 0.906 / 3.728 | 0 / 0 | 1,024 / 1,024 KiB |
+| Shared synchronous | 6.751 / 6.962 | 1,812 / 1,138 | 500 / 1,048 KiB |
+| Shared async | 6.307 / 6.056 | 1,812 / 1,138 | 512 / 1,060 KiB |
+| Separate resident | 1.021 / 0.862 | 0 / 0 | 3,072 / 3,072 KiB |
+| Separate sync sites | 23.272 / 20.631 | 6,898 / 4,058 | 972 / 2,576 KiB |
+| Separate async sites | 19.096 / 15.961 | 6,898 / 4,058 | 984 / 2,588 KiB |
+| Separate packed sync | 9.469 / 8.741 | 2,487 / 2,055 | 516 / 1,412 KiB |
+| Separate packed async | 7.869 / 7.550 | 2,487 / 2,055 | 528 / 1,424 KiB |
+
+Packing separate-site slices reduces actual reads 64.0% for batch1 and 49.4% batch6 compared with separate-site layout and is substantially faster. Packed async retains exact outputs and meets the payload gate at 46.35% of resident table size, but is 7.70–8.75× slower batch1. Shared async's conservative payload upper bound is 50% of table bytes batch1 and 103.5% batch6, failing the all-batch requirement. The bound includes cache-at-start, every staged page, up to four read buffers and one gathered tensor, possibly double-counting cached page references; it is not exact peak live allocated memory. Row-digest instrumentation is included in offloaded forward, page digests excluded from timed forward; see audit for row-hash times. Resident score is ordinary eager forward, with independent row digests outside timing. Seed349 shared resident timing is unusually high, reflecting host timing variability; both repeat results retain the negative gate. Process RSS remains about 289 MiB under all modes; no meaningful RSS reduction here. Actual direct reads total 110,764 (453,689,344 bytes) across scenarios; setup and resident source data load separately included. No physical SSD, GPU, KV-cached decode, accuracy improvement, or power claim.
+
+**Decision:** keep tiny frequently read tables resident. Do not swap RAM for disk merely because a parameter table is logically addressable. For genuinely larger static tables, try training-frequency row packing and hot-cache pinning while counting mapping and prewarm costs; [X185 preregistered](../../docs/learned-table-frequency-packing-protocol.md). This is an actual model check, not reproduction of production Chorus, N-gram PLE or SlackTier.
+
+[Aggregate independent audit](audit.json) · [local receipt digests](local-receipt-digests.json) · [training receipts](training/). Source text, model weights and raw logits remain local. Reproduction: `python -m tools.x184_train SOURCE MANIFEST CHECKPOINT ARCH SEED`, then `python -m tools.x184_serve SOURCE MANIFEST CHECKPOINT CHECKPOINT/forward/MODE-BATCH MODE BATCH` for modes in source and batch1/6; seed347 reverse modes/windows with `--reverse` and reverse directory; finally `python -m tools.x184_audit SOURCE MANIFEST CHECKPOINT_PARENT AUDIT_JSON`. The auditor independently checks training key census, all stored table weights and packed rows, page address/hash, LRU access and payload accounting, logits hashes/argmax/loss with independent stable arithmetic, causal receipt and repeated outputs.

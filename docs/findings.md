@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 86 |
 | `architectures` | 66 |
 | `relationships` | 48 |
-| `experiments` | 183 |
+| `experiments` | 185 |
 | `discoveries` | 26 |
-| `runs` | 177 |
-| `preregistrations` | 183 |
+| `runs` | 178 |
+| `preregistrations` | 185 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 183 (7 planned, 60 development completed, 39 held-out completed). Runs: 177 (173 completed, 4 aborted).
+Experiments: 185 (8 planned, 60 development completed, 39 held-out completed). Runs: 178 (174 completed, 4 aborted).
 
 ## Negative and cautionary results
 
@@ -243,3 +243,5 @@ A negative result is retained; it is not a missing experiment.
 | X181 | D | — | Q01 Energy; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Dense rowwise AdamW, sparse gradient densified with same optimizer control | Actual sparse neural table training with exact lazy optimizer | Aborted full gate; completed WikiText state gates both failed. No post-result changes. | not recorded | [run](../runs/X181-heldout-001/README.md) · [protocol](sparse-neural-table-optimizer-protocol.md) |
 | X182 | D | — | Q01 Energy; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Dense rowwise AdamW and geometric lazy state | Matched larger neural memory table with bounded sparse optimizer allocation | All registered gates pass for block allocation at matched 65,536 rows, no general model claim | not recorded | [run](../runs/X182-heldout-001/README.md) · [protocol](sparse-neural-table-allocation-protocol.md) |
 | X183 | D | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Global LRU shuffled issue and EDF global control | Actual concurrent direct-read consumer waits for per-layer lookup placement | Both registered separate batch6 gates pass vs shuffled; EDF alone nearly matches and packed layout beats both separate EDF arms. | not recorded | [run](../runs/X183-dev-001/README.md) · [protocol](concurrent-deadline-placement-protocol.md) |
+| X184 | D | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Resident trained-table forward, synchronous separate/packed offload | Actual learned table offload with causal text-model parity and measured serving | 48 bit-exact model scoring configurations; 0/12 (0/6 repeat) combined gates, packed lowers reads but actual latency far above resident; peak process RSS unchanged. | not recorded | [run](../runs/X184-heldout-001/README.md) · [protocol](learned-table-serving-protocol.md) |
+| X185 | — | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Identity shared/packed layout async 64-page LRU, same trained weights; resident oracle | Training-frequency physical row packing and bounded hot cache for learned tables | planned | — | planned; no run |
