@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 69 |
 | `architectures` | 65 |
 | `relationships` | 32 |
-| `experiments` | 111 |
+| `experiments` | 112 |
 | `discoveries` | 24 |
 | `runs` | 105 |
-| `preregistrations` | 111 |
+| `preregistrations` | 112 |
 | `replications` | 5 |
 | `frontier_points` | 201 |
 
-Experiments: 111 (7 planned, 60 development completed, 38 held-out completed). Runs: 105 (104 completed, 1 aborted).
+Experiments: 112 (8 planned, 60 development completed, 38 held-out completed). Runs: 105 (104 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -171,3 +171,4 @@ A negative result is retained; it is not a missing experiment.
 | X109 | B | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Dense activations, PCA64, random projection64, frozen TopK, L1/top16, char TF-IDF; same support. | Sparse probes on real compact language-model activations under induced rare intents | Gate fails: TopK macro F1 .1045 vs dense .1504 and char .8437 despite EV .99874; rare recall .375 vs char .75. | All extraction 18.295s plus setup .694s, SAE fit 1.976s, entire candidate 28.473s shell; char probe fit .0565s at 136 labels; peak 1214724 KiB; power unmeasured. | [run](../runs/X109-heldout-001/README.md) · [protocol](text-activation-sparse-probe-experiment.md) |
 | X110 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Character TF-IDF, SmolLM2 layer8/15/final raw/centered/standardized, MiniLM, ModernBERT full768/prefix256/prefix128. | Few-label rare intent classification with dedicated encoders and activation normalization | MiniLM passed: 136 labels F1 .9155 vs .8254, rare .95 vs .7833 at 1.205s. Layer15 standardization improves F1 .1962→.6413. Modern128 rare .8333 vs .90 fails. | MiniLM 1.205s attributed versus char .0717s; full candidate 40.445s shell, peak 1380824 KiB, audit 2.079s repeat 3.002s. Watts unknown. | [run](../runs/X110-heldout-001/README.md) · [protocol](embedding-intent-probe-experiment.md) |
 | X111 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Passive, robust uniform, robust fixed rich, robust balance, robust cost-aware, fragile cost-aware, narrow robust cost-aware. | Cost-aware active specification learning with noisy diagnostic responses | Gate passes noisy budget16: cost-aware 192/192 correct no wrong, uniform 168, balance 192; simulated 1142 vs 2127/1217. Clean cost-aware 177 vs balance180. Narrow wrong clean56/noisy20. | Candidate 11.733s shell, 26752 KiB peak; audit 2.056s; repeat 10.906s shell. Cost units simulated; robust cost-aware 1142 units/192 correct at budget16 noisy, 646 questions vs bal… | [run](../runs/X111-dev-001/README.md) · [protocol](active-specification-query-experiment.md) |
+| X112 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Expanded1-uniform, expanded1-cost, expanded2-cost, small1-cost, small2-cost, lazy1-guard, lazy2-guard. | Guarded world-model expansion with plausible erroneous observations | planned | — | planned; no run |
