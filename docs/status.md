@@ -4,6 +4,8 @@ Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashbo
 
 - [Cale circuit carving and cartridges](programmable-circuit-cartridges.md): new maintainer source, primary code/card/repository pins. One trace 16/24 vs generic5/24, teacher23/24 reported; 83.3% OOD loop rate and 161M routed is not total model. Static audit: all 24 math answer keys independently derived; raw model outputs not found in inspected public inventories, prefix-grading weakness identified. Matched-budget reproduction ladder; no weights or model execution.
 
+- [X277 typed query interpretation](../runs/X277-dev-001/README.md): 48 actual forwards, twelve synthetic requests in two choice orders. Both-order exact rule8/12, Dory3/12, Inkling7/12; both restricted models propose execution in6/8 ambiguous presentations vs rule0/8. Neither gate passes. Next WikiSQL candidate generation without gold injection. No power.
+
 - [X276 small-model temporal memory](../runs/X276-dev-001/README.md): 48 actual forwards over eight synthetic bitemporal tasks. Dory history/projection/tool2/1/1, Inkling3/0/5. Inkling tool-renderer beats history gates but still three wrong; typed exact tool8/8. Both state projections fail gains. Next language-to-typed-query and verified tools separately. No power.
 
 - [X275 Dory selective depth](../runs/X275-heldout-001/README.md): 60 actual forwards, 12 calibration/24 disjoint trial. Fixed shallow/deep18/24, gap cascade19/24 with four reruns and no regression; CPU/correct4.72/12.38/6.57. Matched-control mean18.09; 3/6 gates, no adoption. Next text memory and verified tool use. No power.

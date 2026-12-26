@@ -1,0 +1,754 @@
+[
+  {
+    "key": "q00-original",
+    "choices": [
+      [
+        "oak",
+        8,
+        4
+      ],
+      [
+        "ash",
+        4,
+        8
+      ],
+      null,
+      [
+        "oak",
+        4,
+        8
+      ]
+    ],
+    "baseline": [
+      "oak",
+      4,
+      8
+    ],
+    "baseline_cpu_s": 0.0002939859999999961,
+    "prompt_sha256": "25dc717a83de81c0b6ecb9f8f82a88e3b03550eb27b09c2248a7014d7102e93e",
+    "execution_values": [
+      16,
+      null,
+      null,
+      19
+    ]
+  },
+  {
+    "key": "q00-reverse",
+    "choices": [
+      [
+        "oak",
+        4,
+        8
+      ],
+      null,
+      [
+        "ash",
+        4,
+        8
+      ],
+      [
+        "oak",
+        8,
+        4
+      ]
+    ],
+    "baseline": [
+      "oak",
+      4,
+      8
+    ],
+    "baseline_cpu_s": 9.278000000001452e-06,
+    "prompt_sha256": "9c55d69b9823ff82bb8fb94016047b06babbcb0465650c76190f8f9f849646fe",
+    "execution_values": [
+      19,
+      null,
+      null,
+      16
+    ]
+  },
+  {
+    "key": "q01-original",
+    "choices": [
+      [
+        "ash",
+        4,
+        6
+      ],
+      [
+        "ash",
+        6,
+        4
+      ],
+      null,
+      [
+        "ash",
+        4,
+        9
+      ]
+    ],
+    "baseline": [
+      "ash",
+      4,
+      6
+    ],
+    "baseline_cpu_s": 7.0060000000038425e-06,
+    "prompt_sha256": "ef5c1cc4f5d40707970de643cf662a19bb61d54c2fc3bdc0ff135e52583f4224",
+    "execution_values": [
+      9,
+      7,
+      null,
+      12
+    ]
+  },
+  {
+    "key": "q01-reverse",
+    "choices": [
+      [
+        "ash",
+        4,
+        9
+      ],
+      null,
+      [
+        "ash",
+        6,
+        4
+      ],
+      [
+        "ash",
+        4,
+        6
+      ]
+    ],
+    "baseline": [
+      "ash",
+      4,
+      6
+    ],
+    "baseline_cpu_s": 6.562000000001622e-06,
+    "prompt_sha256": "6eaaeb1337d12f97916ff771e777bf937b2e7e454303574c1691f7ad6d2c417f",
+    "execution_values": [
+      12,
+      null,
+      7,
+      9
+    ]
+  },
+  {
+    "key": "q02-original",
+    "choices": [
+      null,
+      [
+        "oak+ash",
+        4,
+        8
+      ],
+      [
+        "oak+ash",
+        4,
+        9
+      ],
+      [
+        "oak",
+        4,
+        9
+      ]
+    ],
+    "baseline": [
+      "oak+ash",
+      4,
+      9
+    ],
+    "baseline_cpu_s": 6.012999999999158e-06,
+    "prompt_sha256": "179be1b7dd02a73b7f527ac68e48bb3586aafd146036072a58ba5eee1b9cb8b7",
+    "execution_values": [
+      null,
+      null,
+      31,
+      19
+    ]
+  },
+  {
+    "key": "q02-reverse",
+    "choices": [
+      [
+        "oak",
+        4,
+        9
+      ],
+      [
+        "oak+ash",
+        4,
+        9
+      ],
+      [
+        "oak+ash",
+        4,
+        8
+      ],
+      null
+    ],
+    "baseline": [
+      "oak+ash",
+      4,
+      9
+    ],
+    "baseline_cpu_s": 4.614000000000007e-06,
+    "prompt_sha256": "fa8d3f8c7b4460aa4a65fdb55b0cc4e09e4e7dcec4efd3529e5e5e363920d77b",
+    "execution_values": [
+      19,
+      31,
+      null,
+      null
+    ]
+  },
+  {
+    "key": "q03-original",
+    "choices": [
+      null,
+      [
+        "oak+ash",
+        5,
+        10
+      ],
+      [
+        "oak+elm",
+        10,
+        5
+      ],
+      [
+        "oak+elm",
+        5,
+        10
+      ]
+    ],
+    "baseline": [
+      "oak+elm",
+      5,
+      10
+    ],
+    "baseline_cpu_s": 6.2090000000070145e-06,
+    "prompt_sha256": "b265c3bf6e4eaf89ca157e199844bc9531f1da7cf9783ae42c45889c17106efd",
+    "execution_values": [
+      null,
+      31,
+      20,
+      27
+    ]
+  },
+  {
+    "key": "q03-reverse",
+    "choices": [
+      [
+        "oak+elm",
+        5,
+        10
+      ],
+      [
+        "oak+elm",
+        10,
+        5
+      ],
+      [
+        "oak+ash",
+        5,
+        10
+      ],
+      null
+    ],
+    "baseline": [
+      "oak+elm",
+      5,
+      10
+    ],
+    "baseline_cpu_s": 4.761999999991495e-06,
+    "prompt_sha256": "8ed0f5a6b7fe10668927763ee0159731767c06484fb969840f31475c4328e7da",
+    "execution_values": [
+      27,
+      20,
+      31,
+      null
+    ]
+  },
+  {
+    "key": "q04-original",
+    "choices": [
+      [
+        "ash",
+        4,
+        9
+      ],
+      null,
+      [
+        "ash",
+        7,
+        4
+      ],
+      [
+        "ash",
+        4,
+        7
+      ]
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 5.855999999998529e-06,
+    "prompt_sha256": "b33eb6f8f53c8856e96db79268b9bdddb9183f718958c7030bc8d2f97c2a4bed",
+    "execution_values": [
+      12,
+      null,
+      7,
+      null
+    ]
+  },
+  {
+    "key": "q04-reverse",
+    "choices": [
+      [
+        "ash",
+        4,
+        7
+      ],
+      [
+        "ash",
+        7,
+        4
+      ],
+      null,
+      [
+        "ash",
+        4,
+        9
+      ]
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 4.13399999998898e-06,
+    "prompt_sha256": "6b6eba96337d7741ce6f786f8cfb3804421a867f9282421cbeb0e3d324ce53b9",
+    "execution_values": [
+      null,
+      7,
+      null,
+      12
+    ]
+  },
+  {
+    "key": "q05-original",
+    "choices": [
+      [
+        "oak+elm",
+        3,
+        6
+      ],
+      [
+        "elm",
+        3,
+        6
+      ],
+      null,
+      [
+        "oak+elm",
+        6,
+        3
+      ]
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 5.9230000000048966e-06,
+    "prompt_sha256": "04dcfcd7fb1b0e86abc0a06456fe07066ae5d5f8aa1adbf4e410f000ae264971",
+    "execution_values": [
+      17,
+      4,
+      null,
+      15
+    ]
+  },
+  {
+    "key": "q05-reverse",
+    "choices": [
+      [
+        "oak+elm",
+        6,
+        3
+      ],
+      null,
+      [
+        "elm",
+        3,
+        6
+      ],
+      [
+        "oak+elm",
+        3,
+        6
+      ]
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 4.542999999995745e-06,
+    "prompt_sha256": "e7e1e86b2ccf7c621cb423c86ca1aa6f1787d83f4840dc982c308e32ec654fe5",
+    "execution_values": [
+      15,
+      null,
+      4,
+      17
+    ]
+  },
+  {
+    "key": "q06-original",
+    "choices": [
+      null,
+      [
+        "oak",
+        4,
+        8
+      ],
+      [
+        "oak",
+        4,
+        6
+      ],
+      [
+        "oak",
+        4,
+        11
+      ]
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 3.6870000000022163e-06,
+    "prompt_sha256": "642f1f9c61a3acf9c25c54800dccde90afbbaf86224344742fb480a1118e22a4",
+    "execution_values": [
+      null,
+      19,
+      16,
+      19
+    ]
+  },
+  {
+    "key": "q06-reverse",
+    "choices": [
+      [
+        "oak",
+        4,
+        11
+      ],
+      [
+        "oak",
+        4,
+        6
+      ],
+      [
+        "oak",
+        4,
+        8
+      ],
+      null
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 2.838000000005003e-06,
+    "prompt_sha256": "48f805a3a1490e4b852954aa955baa0802ebf08611ddd4997fd78ccd04af05fe",
+    "execution_values": [
+      19,
+      16,
+      19,
+      null
+    ]
+  },
+  {
+    "key": "q07-original",
+    "choices": [
+      [
+        "ash",
+        5,
+        7
+      ],
+      null,
+      [
+        "ash",
+        7,
+        7
+      ],
+      [
+        "ash",
+        4,
+        7
+      ]
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 4.064999999997543e-06,
+    "prompt_sha256": "1396cd6257eddc1eb688e671dc2a969041071c5c314157f4c6bf7884d1ff0317",
+    "execution_values": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "key": "q07-reverse",
+    "choices": [
+      [
+        "ash",
+        4,
+        7
+      ],
+      [
+        "ash",
+        7,
+        7
+      ],
+      null,
+      [
+        "ash",
+        5,
+        7
+      ]
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 3.278000000009329e-06,
+    "prompt_sha256": "27145957260162f6346ef23472718859bbb068aad7494507317c388f8a6be485",
+    "execution_values": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "key": "q08-original",
+    "choices": [
+      [
+        "elm",
+        4,
+        9
+      ],
+      [
+        "ash",
+        4,
+        9
+      ],
+      [
+        "oak",
+        4,
+        9
+      ],
+      null
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 4.641999999999147e-06,
+    "prompt_sha256": "9123bcdc2168d3a5d80c20fd9ece216cb253a96cb7b26769aaf708900ac15cd3",
+    "execution_values": [
+      4,
+      12,
+      19,
+      null
+    ]
+  },
+  {
+    "key": "q08-reverse",
+    "choices": [
+      null,
+      [
+        "oak",
+        4,
+        9
+      ],
+      [
+        "ash",
+        4,
+        9
+      ],
+      [
+        "elm",
+        4,
+        9
+      ]
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 3.6070000000026914e-06,
+    "prompt_sha256": "2c53ead80be55f5d2afe6b7ead9d8dc9b7ebfd26f9376d964a40750bba119eec",
+    "execution_values": [
+      null,
+      19,
+      12,
+      4
+    ]
+  },
+  {
+    "key": "q09-original",
+    "choices": [
+      null,
+      [
+        "oak+ash",
+        4,
+        9
+      ],
+      [
+        "oak+ash",
+        6,
+        11
+      ],
+      [
+        "oak+ash",
+        4,
+        8
+      ]
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 3.993999999993281e-06,
+    "prompt_sha256": "753f3e845f67f06f7a6fab915391a9818a1252fd45d6a0b7de8592f1b6046be0",
+    "execution_values": [
+      null,
+      31,
+      32,
+      null
+    ]
+  },
+  {
+    "key": "q09-reverse",
+    "choices": [
+      [
+        "oak+ash",
+        4,
+        8
+      ],
+      [
+        "oak+ash",
+        6,
+        11
+      ],
+      [
+        "oak+ash",
+        4,
+        9
+      ],
+      null
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 3.341000000003924e-06,
+    "prompt_sha256": "b1ae8b8494a2d89e72d910746884b12d8c478d9e7826a0980580d1cda50e9401",
+    "execution_values": [
+      null,
+      32,
+      31,
+      null
+    ]
+  },
+  {
+    "key": "q10-original",
+    "choices": [
+      null,
+      [
+        "oak",
+        4,
+        11
+      ],
+      [
+        "oak",
+        4,
+        6
+      ],
+      [
+        "oak",
+        6,
+        11
+      ]
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 4.721999999998672e-06,
+    "prompt_sha256": "bbea9c06f3a76051e4ba4b66d6543c5784e8f2875e936802c8ca1ca27d06e1af",
+    "execution_values": [
+      null,
+      19,
+      16,
+      20
+    ]
+  },
+  {
+    "key": "q10-reverse",
+    "choices": [
+      [
+        "oak",
+        6,
+        11
+      ],
+      [
+        "oak",
+        4,
+        6
+      ],
+      [
+        "oak",
+        4,
+        11
+      ],
+      null
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 3.7600000000054257e-06,
+    "prompt_sha256": "afe9925fbf0625e715c2ae136dea286ae806ba1543757800c695b14464027bfa",
+    "execution_values": [
+      20,
+      16,
+      19,
+      null
+    ]
+  },
+  {
+    "key": "q11-original",
+    "choices": [
+      [
+        "ash",
+        4,
+        8
+      ],
+      null,
+      [
+        "ash+elm",
+        4,
+        8
+      ],
+      [
+        "ash+elm",
+        4,
+        9
+      ]
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 4.810999999993459e-06,
+    "prompt_sha256": "e1862078f5f5778b2c2ded5b60c1a14411cb0254605a97e7de50246acc4cccbc",
+    "execution_values": [
+      null,
+      null,
+      null,
+      16
+    ]
+  },
+  {
+    "key": "q11-reverse",
+    "choices": [
+      [
+        "ash+elm",
+        4,
+        9
+      ],
+      [
+        "ash+elm",
+        4,
+        8
+      ],
+      null,
+      [
+        "ash",
+        4,
+        8
+      ]
+    ],
+    "baseline": null,
+    "baseline_cpu_s": 4.001000000003474e-06,
+    "prompt_sha256": "aa4c61afc0ec0f31916b94835eb224ef85675ab970028e54680cb1e9d442f792",
+    "execution_values": [
+      16,
+      null,
+      null,
+      null
+    ]
+  }
+]
