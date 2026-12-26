@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 69 |
 | `architectures` | 65 |
 | `relationships` | 32 |
-| `experiments` | 115 |
+| `experiments` | 116 |
 | `discoveries` | 24 |
 | `runs` | 107 |
-| `preregistrations` | 115 |
+| `preregistrations` | 116 |
 | `replications` | 5 |
 | `frontier_points` | 225 |
 
-Experiments: 115 (9 planned, 60 development completed, 39 held-out completed). Runs: 107 (106 completed, 1 aborted).
+Experiments: 116 (10 planned, 60 development completed, 39 held-out completed). Runs: 107 (106 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -175,3 +175,4 @@ A negative result is retained; it is not a missing experiment.
 | X113 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | BM25-all, BM25-user, BM25-key, MiniLM-prefix, MiniLM-key, RRF full, BM25→dense cascade12. | Longitudinal evidence retrieval using local lexical, dense multi-key and cascade indexes | Full RRF primary fails; ties BM25-all recall .9722 and all17/18. Cascade passes vs full with 71.3% fewer actual key encode seconds, not adoption against faster lexical. Mini-key top10 18/18. | Candidate 37.922s shell, peak 2478176 KiB; audit7.516s repeat9.494s. BM25-all .6225s retrieval vs full key encode21.342s; cascade encode6.130s, all evidence same. No watts. | [run](../runs/X113-heldout-001/README.md) · [protocol](longmemeval-evidence-retrieval-experiment.md) |
 | X114 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | 135M/360M greedy readers, none/oracle/BM25 top5/latest session, exact-match before/after source-span presence filter. | Actual compact readers of longitudinal evidence and source-grounded answers | planned | — | planned; no run |
 | X115 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same 135M local model; zero/full native, recent2048, selected2048, selected512, rank1 adapter only, adapter+selected512. | Bounded fast weights versus selected exact context on external text | planned | — | planned; no run |
+| X116 | — | — | Q02 Architecture; Q06 Continual learning; Q07 Persistent work; Q10 Trust and co… | Dense full-vocabulary projection vs slices of 32 or 128 token rows using the exact same actual 135M tied head and deterministic inputs. | Sliced vocabulary projection exact-gradient CPU microbenchmark | planned | — | planned; no run |

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X116: Sliced vocabulary projection exact-gradient CPU microbenchmark</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X116: Sliced vocabulary projection exact-gradient CPU microbenchmark</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade — — ungraded planned work</p>
+<div class='card'><h2>Hypothesis</h2><p>Chunking the frozen vocabulary projection by token rows preserves hidden gradients and loss while reducing peak host RAM without material latency penalty.</p>
+<p><strong>Baseline.</strong> Dense full-vocabulary projection vs slices of 32 or 128 token rows using the exact same actual 135M tied head and deterministic inputs.</p>
+<p><strong>Acceptance.</strong> At 1024 rows, 128-slice three reps loss abs &lt;=2e-5, gradient relative L2 &lt;=2e-5 vs dense, peak RSS &gt;=15% lower, median elapsed &lt;=1.10x dense.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>
