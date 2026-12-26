@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X228](../runs/X228-dev-001/README.md): 112 outbox intents across seven types, nine scenarios and three policies; 3,024 decisions,336 actual exits, six controls. Complete 1008/1008, no stale/duplicate/false completion; preflight896/1008,112 stale; blind336/1008,224 stale/224 duplicate/448 false completions. 4/4 gates. Local mock service, simulated epoch change across preflight and commit. Next fresh source schedules and cross-domain transfer.
+
 - [X227](../runs/X227-dev-001/README.md): group sizes1/8/32/128, clean/crash eight policies byte-exact,96 actual exits, exact postcommit ack coverage and six controls. K8 crash3.829s vs K1 4.951,72 retry vs18; K128 clean2.266 vs3.128 but crash5.085s,1008 retry. Tradeoff driven by failure rate/ack lag. Next mock external effect verification with idempotent receipts, stale intent suppression.
 
 - [X226](../runs/X226-dev-001/README.md): authenticated indexed source, 172 blocks, all X225 outputs/24 exit cuts byte-identical. 3/3 gates/six controls. Actual crash worker source211.2MB→10.21MB (−95.17%), wall5.093→3.618s (−28.96%), child peakRSS69,212→41,980KiB. Setup0.235s and 8.47MB extra index/blocks; clean source overhead retained. Next group commit and explicit acknowledgement boundary.
