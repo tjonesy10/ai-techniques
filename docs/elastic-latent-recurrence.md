@@ -31,3 +31,7 @@ NVIDIA's December 22 Dory2.0-4B release explicitly uses ELR with a 14/24/14 GDP/
 4. Only then test a bounded policy starting with one or two loops and escalating on calibrated uncertainty or independently detectable validation failure. Compare fixed loops and matched-budget randomized escalation. Record all spent compute, including retries and failed attempts. Select on accepted results per whole-task time and memory; preserve hard safety/authority constraints. Power measurement deferred.
 
 This track complements [TALA and cache sources](kv-cache-research-resources.md) and the [looped transformer track](looped-transformers.md). It is not proof of general intelligence, perfect memory or 20-watt operation.
+
+## Local execution follow-up (December 26, 2026)
+
+[Dory2.0 CPU smoke test](dory2-cpu-smoke.md): verified community Q4_K_M checkpoint loaded and decoded at one, two and four loops on Xeon CPU; 52/76/124 executed layers, ~3.05–3.10 GiB peak RSS. One prompt only, no claim of reasoning benefit. NVIDIA BF16 remains untested here.
