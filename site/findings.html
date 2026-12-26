@@ -124,7 +124,7 @@
 <tr><td><a href='experiments/X102.html'>X102</a></td><td class='grade'>C</td><td>development_completed</td><td>Gate passes. Four balanced diagnostics 992/1024 correct vs uniform 871, zero invalid; eight balanced 1008/1024 zero invalid; four soft 1008/1024, zero invalid. Hard pruning 45 invalid at four; still excludes true rule in one world after eight.</td></tr>
 <tr><td><a href='experiments/X103.html'>X103</a></td><td class='grade'>C</td><td>heldout_completed</td><td>Gate passes: TabICLv2 macro AUC 0.8582 vs HistGB 0.8231 at 128 labels, both domains improve but median fit+cold ~9.6x slower. HistGB slightly wins at 32; no full benchmark/generalization claim.</td></tr>
 <tr><td><a href='experiments/X104.html'>X104</a></td><td class='grade'>C</td><td>heldout_completed</td><td>Both preregistered adoption gates fail: at 128 labels joint TFM .86062 AUC vs one-hop .86647; joint ExtraTrees .86006, TFM +.00057 but 7.8x median fit+cold. Prefer cheap SQL one-hop before extra complexity.</td></tr>
-<tr><td><a href='experiments/X105.html'>X105</a></td><td class='grade'>—</td><td>planned</td><td>planned</td></tr>
+<tr><td><a href='experiments/X105.html'>X105</a></td><td class='grade'>C</td><td>dev_completed</td><td>Gate fails: expanded verified 878/1024 (85.74%) vs narrow verified 740/1024, zero invalid, 305 checks vs 1024 check-all. 146 valid releases missed; check-all preferable when cheap. Cumulative stale evidence degrades results.</td></tr>
 </table>
 </main>
 <footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
