@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 103 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 265 |
+| `experiments` | 266 |
 | `discoveries` | 27 |
-| `runs` | 259 |
-| `preregistrations` | 265 |
+| `runs` | 260 |
+| `preregistrations` | 266 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 265 (7 planned, 60 development completed, 39 held-out completed). Runs: 259 (254 completed, 5 aborted).
+Experiments: 266 (7 planned, 60 development completed, 39 held-out completed). Runs: 260 (255 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -325,3 +325,4 @@ A negative result is retained; it is not a missing experiment.
 | X263 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Frozen X262 BFS vs A* with optimistic recipe precedence and mandatory per-member action/movement bound | Matched-budget goal-directed A* for cooperative optimality verification | All registered gates pass on development repeat: 96/96 binary decisions vs BFS32/96; 83.1% fewer expansions and 69.9% less candidate CPU. Fresh verification required. | not recorded | [run](../runs/X263-dev-001/README.md) · [protocol](tandembench-va-astar-protocol.md) |
 | X264 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | X262 BFS vs frozen X263 A*, next12 hash contexts | Fresh matched-cap cooperative A* verification | 9/11 gates, coverage/overall fail at64/96 (66.7%) vs16/96 BFS; 100% conditional, zero false meta, 48.8% fewer expansions and34.8% less CPU. Four caps. | not recorded | [run](../runs/X264-heldout-001/README.md) · [protocol](tandembench-va-fresh-protocol.md) |
 | X265 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Frozen X263 A* exact-goal decisions, same cap and fresh contexts | Bounded cooperative decision certificates | No new correct decisions, 268/384 both, 33/48 complete pairs, 4 source-label false meta, 6.8% added CPU; 6/9 gates. Preserve negative. | not recorded | [run](../runs/X265-heldout-001/README.md) · [protocol](tandembench-va-bound-protocol.md) |
+| X266 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Frozen X263 exact-goal A* at cap3000 | Exact recipe input-to-output goal normalization | Fresh 876/1024 vs788, +88; all prior retained, 0 new wrong or false meta, 109 vs98 complete pairs, -18.61% expansions/-9.52% CPU, all11 gates. Dev +64/384. Four unchanged source-label false meta each split count as erro… | not recorded | [run](../runs/X266-heldout-001/README.md) · [protocol](tandembench-recipe-goal-protocol.md) |
