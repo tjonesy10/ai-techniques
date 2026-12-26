@@ -1,0 +1,63 @@
+{
+  "rows": 800,
+  "process_cpu_s": 0.6222066549999999,
+  "peak_rss_kib": 69504,
+  "receipt_sha256": "0e0d44a9fc57af7202263cb7e032fcac621a5c15bb7a8177a897cf9b6a3b6289",
+  "audit": {
+    "controls_rejected": 5,
+    "counts": {
+      "answered": 716,
+      "consistent_answer_groups": 179,
+      "consistent_including_abstention": 200,
+      "correct": 708,
+      "correct_all_rotations": 177,
+      "fixed_a_correct": 200,
+      "groups": 200,
+      "n": 800,
+      "shortest_answered": 800,
+      "shortest_correct": 238
+    },
+    "goal_strata": {
+      "hold": {
+        "answered": 36,
+        "correct": 36,
+        "n": 36
+      },
+      "process": {
+        "answered": 680,
+        "correct": 672,
+        "n": 764
+      }
+    },
+    "plan_status": {
+      "deadlock": 824,
+      "reached": 2376
+    },
+    "prior_retention": {
+      "old_correct": 580,
+      "old_correct_retained": 580,
+      "previously_abstained_new_correct": 128,
+      "previously_abstained_new_wrong": 0,
+      "previously_answered": 588
+    },
+    "transition_comparison": {
+      "plan_comparisons": 3200,
+      "plan_disagreements": 0
+    }
+  },
+  "independent_kernel_sha256": "57bc00d23665ff8379bc09795c9f43e04c5e69c74eaba31beea86c67010d747f",
+  "independent_audit_wall_s": 1.81,
+  "independent_audit_cpu_s": 1.809,
+  "gates": {
+    "coverage": true,
+    "overall_accuracy": true,
+    "conditional_accuracy": true,
+    "prior_correct_retention": true,
+    "rotation_invariance": true,
+    "independent_transition_agreement": true,
+    "audit_controls": true,
+    "repeat": true
+  },
+  "gate_pass": true,
+  "repeat_receipt_equal": true
+}

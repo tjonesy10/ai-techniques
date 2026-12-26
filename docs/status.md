@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X261](../runs/X261-dev-001/README.md): development repeat with explicit empty-location wait 708/800 correct (88.5%), 716 answered (98.88% conditional), +128 correct and all580 retained. Independent separate transition kernel agrees on all3200 plan durations/statuses, shared parser; five controls/repeat, 8/8 gates. Freeze variant, fresh semantic perturbations and long-horizon global search next. 
+
 - [X260](../runs/X260-dev-001/README.md): first executable TandemBench short-horizon interpreter (800 presentations, 200 groups), 580/800 vs shortest208/fixed200; 588 answered (98.64% conditional), 100% rotation invariance incl abstentions. Misses 80% coverage and75% overall gates; alternate navigation agrees, physical engine shared. Fix empty wait grammar and independently replay transitions, not post hoc score. No model inference. 
 
 - Next fresh target: [TandemBench short-horizon interpreter](tandembench-short-horizon.md). Four public input/answer files pinned and downloaded; 800 finite no-continuation decision presentations, separate long-horizon and global-optimality tasks. Proposed design only; preregister before measuring. 
