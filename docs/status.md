@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X133](../runs/X133-heldout-001/README.md) real package metadata planning: 29 API and wheel pairs, 216 exact minimum-change plans vs root-only 54 valid and newest 96 valid; 174 vs 642 changes on mutually valid newest cases. 5,904 partial nodes vs 52,488 exhaustive assignments. All seven controls and repeat pass; no actual installation/security inference. Next durable advisory workflow and source/goal change invalidation.
+
 - Latest completed work: [X132](../runs/X132-dev-001/README.md) runnable read-only evidence workbench, 933 exact scoped queries/311 histories; 67 current published,79 unavailable,155 unreviewed,10 insufficient; 16 stale tickets explicitly historical. Archive unchanged, corruption held. Direct .01435s vs decoded scan .02295s; 2x speed gate fails first, repeat passes.
 
 - Latest completed work: [X131](../runs/X131-dev-001/README.md) actual text source bytes plus full event history reconstruct working database without original corpus. All 2,341 attempts and 12 crashes verified, 24.43% logical raw byte savings but content-address SQLite archive 19.29% larger than inline. Next usable evidence workbench and adaptive archival boundary.

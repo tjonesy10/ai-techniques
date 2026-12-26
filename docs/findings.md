@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 82 |
 | `architectures` | 65 |
 | `relationships` | 32 |
-| `experiments` | 132 |
+| `experiments` | 133 |
 | `discoveries` | 25 |
-| `runs` | 126 |
-| `preregistrations` | 132 |
+| `runs` | 127 |
+| `preregistrations` | 133 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 132 (7 planned, 60 development completed, 39 held-out completed). Runs: 126 (125 completed, 1 aborted).
+Experiments: 133 (7 planned, 60 development completed, 39 held-out completed). Runs: 127 (126 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -192,3 +192,4 @@ A negative result is retained; it is not a missing experiment.
 | X130 | C | — | Q02 Architecture; Q06 Continual learning; Q07 Persistent work; Q08 World models… | Four common reviewer models, six pair means, single strongest calibration reviewer, best-other/complementary pair and exact half-budget ran… | Empirical multi-provider review panel and selective second opinions | Primary374/600, frozen pair384/600; misses +2pp. Margin383/600 and value377/600 vs hash average379.25/600 at900 calls, partial gate fails. Agreed331, wrong80. GLM397 and Gemini414 singles outperform selected pair but te… | Candidate .361s/42080KiB, repeat .332s/42084KiB, audit .298s/49244KiB; primary600/pair1200/partial900 hypothetical reviewer calls. | [run](../runs/X130-heldout-001/README.md) · [protocol](empirical-review-panel-protocol.md) |
 | X131 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | X129 hash-only authority extended with original content archive, inline raw storage baseline; source-independent replay and pure independen… | Content-addressed source-byte archive and standalone durable replay | All 5 gates pass. Exact retained bytes and reconstruction from archive alone, 126 correct historical and 67 current by annotation oracle, 16 stale held. Logical raw saving24.43%, actual CAS-only SQLite19.29% larger than… | 2.568s wall/2.014s parent CPU/27032KiB, repeat2.617s, audit .552s/44400KiB; inline archive1,380,352 bytes vs CAS1,646,592 bytes; full DB2,629,632 bytes. Child CPU/RSS excluded. | [run](../runs/X131-dev-001/README.md) · [protocol](source-byte-archive-protocol.md) |
 | X132 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Direct SQLite current/historical lookup vs journal-scan snapshot reconstruction; same bytes and authority scope | Scope-safe evidence workbench and reviewer inbox | Five correctness/operational gates pass; direct-time ratio .625 fails .5 first, .454 repeat. Correct 67 published,79 unavailable,155 unreviewed,10 insufficient; 16 stale tickets explicitly historical. No writes. | Direct .01435s vs scan .02295s + setup .00898; repeat .01127/.02481 + .00699; candidate .430s and audit .115s. | [run](../runs/X132-dev-001/README.md) · [protocol](evidence-workbench-protocol.md) |
+| X133 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | Root-only, newest inventory, independent exhaustive optimization | Source-grounded dependency repair planning | 5/5 gates pass; 216 valid vs root only 54 and newest 96; 174 vs 642 changes on 96 valid newest cases. All goals feasible; no actual install or security claim. | Candidate .0604s (repeat .0584s); independent audit .4156s; 5904 partial nodes vs 52488 full assignments. Network acquisition not timed. | [run](../runs/X133-heldout-001/README.md) · [protocol](dependency-repair-protocol.md) |
