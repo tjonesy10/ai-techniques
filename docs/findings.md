@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 319 |
+| `experiments` | 320 |
 | `discoveries` | 34 |
-| `runs` | 312 |
-| `preregistrations` | 319 |
+| `runs` | 313 |
+| `preregistrations` | 320 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 319 (9 planned, 60 development completed, 47 held-out completed). Runs: 312 (303 completed, 9 aborted).
+Experiments: 320 (9 planned, 60 development completed, 47 held-out completed). Runs: 313 (304 completed, 9 aborted).
 
 ## Negative and cautionary results
 
@@ -378,4 +378,5 @@ A negative result is retained; it is not a missing experiment.
 | X316 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Unchanged X314 direct tool+arguments-or-empty prompt without literal gate. | Frozen evidence gate transfer to single-tool BFCL relevance and irrelevance | completed | not recorded | [run](../runs/X316-heldout-001/README.md) · [protocol](bfcl-abstention-transfer-protocol.md) |
 | X317 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Current task and its clarification only, identical source pair, option order and model. | Paired complete, missing and clarified BFCL dialogue sufficiency | planned | — | planned; no run |
 | X318 | C | — | Q01 Energy; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Actual archived X310 full-batch Dory source-only JSON run, 24 prompts. | Actual sharded Dory inference restartability and full-batch equivalence | completed | not recorded | [run](../runs/X318-dev-001/README.md) · [protocol](sharded-model-replication-protocol.md) |
-| X319 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Cold initial configuration and full reconstruction from oracle prefix for each later read. | Exact public BFCL mock filesystem world-state replay | planned | — | planned; no run |
+| X319 | D | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Cold initial configuration and full reconstruction from oracle prefix for each later read. | Exact public BFCL mock filesystem world-state replay | completed | not recorded | [run](../runs/X319-dev-001/README.md) · [protocol](bfcl-filesystem-world-model-protocol.md) |
+| X320 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Identical prior user requests and current task, without state projection. | Actual small-model read-tool proposals conditioned on verified preceding mock state | planned | — | planned; no run |

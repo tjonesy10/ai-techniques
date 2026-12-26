@@ -1,0 +1,184 @@
+{
+  "counts": {
+    "dialogues": 50,
+    "calls": 223,
+    "mutations": 127,
+    "reads": 96,
+    "later_reads": 63,
+    "retained_correct": 63,
+    "cold_correct": 18,
+    "replayed_correct": 63,
+    "replay_prefix_steps": 221,
+    "retained_prefix_steps": 0
+  },
+  "gates": {
+    "all_matched": true,
+    "min_calls": true,
+    "min_later_reads": true,
+    "retained_and_replay_exact": true,
+    "cold_gap": true,
+    "prefix_reduction": true
+  },
+  "stops": [
+    [
+      "multi_turn_base_4",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_5",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_8",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_11",
+      1,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_14",
+      3,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_15",
+      4,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_17",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_18",
+      2,
+      1,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_21",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_22",
+      3,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_23",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_24",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_27",
+      1,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_30",
+      1,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_31",
+      1,
+      2,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_32",
+      1,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_33",
+      3,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_34",
+      1,
+      1,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_40",
+      3,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_41",
+      0,
+      2,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_43",
+      3,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_44",
+      1,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_47",
+      1,
+      1,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_48",
+      2,
+      0,
+      "Unsupported"
+    ],
+    [
+      "multi_turn_base_49",
+      3,
+      0,
+      "Unsupported"
+    ]
+  ],
+  "costs": {
+    "retained_read_cpu_s": 0.0003620150000001876,
+    "cold_read_cpu_s": 0.0010090080000000612,
+    "full_replay_cpu_s": 0.0014081189999998744
+  },
+  "source_sha256": {
+    "base.json": "edaea7666e0089062c30f3ac511914d5c27414dbe9b8214488191980d873b145",
+    "base-answers.json": "d03b360939e3ca7fe537016349f84868971340393c3d43c1dd9527b8e43102f2",
+    "gorilla_file_system.py": "f5a9dc073fdaa13a119244342c145d3da035a165718c1941ce68b1a08be671a3"
+  }
+}

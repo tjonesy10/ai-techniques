@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X319 verified mock world state](../runs/X319-dev-001/README.md): 223 oracle calls matched reference tree and independent path-map output/state across 50 BFCL dialogues; 25 prefixes truncated. Later-read exact 63/63 retained/rebuilt vs 18/63 cold, eliminating 221 redundant prefix transitions. Six gates passed; no model inference or autonomous task claim.
+
 - [X316 BFCL abstention transfer](../runs/X316-heldout-001/README.md): 12 callable/12 no-call/0 unscorable across24 cases; 48 actual Dory forwards. direct 11 correct/10 no-call proposals; direct_literal 7 correct/4 no-call proposals; evidence 11 correct/11 no-call proposals; evidence_literal 7 correct/5 no-call proposals. 0/3 alternatives met all gates; 96 decisions audited. No actual calls or power.
 
 - [X318 restartable Dory inference](../runs/X318-dev-001/README.md): 24/24 raw, 24/24 candidate decisions identical to X310; six shards, 6 attempts, known CPU ratio 0.924x; 5/5 gates. No actual tools or power.
