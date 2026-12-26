@@ -1,0 +1,116 @@
+{
+  "gates": {
+    "nonregression": true,
+    "prefix_exact": true,
+    "controls": true,
+    "newly_confirmed_10pct": true
+  },
+  "gate_pass": true,
+  "counts": {
+    "complete_preserved": 1014,
+    "synthetic_cases": 1016,
+    "synthetic_exact": 1016,
+    "synthetic_recovered_rows": 127,
+    "recovered_calls": 1163,
+    "recovered_rows": 1491,
+    "strict_regression": 0,
+    "new_confirmed": 54,
+    "earlier_exposure": 2,
+    "eligible": 164,
+    "old_strict": 66,
+    "new_strict": 120,
+    "new_text": 140,
+    "indexed_direct_agreement": 164
+  },
+  "per_run": {
+    "lb1-rz-w31-fable-5-2-a2": {
+      "eligible": 9,
+      "old_strict": 4,
+      "new_strict": 5
+    },
+    "lb1-rz-w31-gpt-6.2-astra-a2": {
+      "eligible": 10,
+      "old_strict": 0,
+      "new_strict": 8
+    },
+    "lb1-rz-w33-fable-5-2-a2": {
+      "eligible": 11,
+      "old_strict": 7,
+      "new_strict": 8
+    },
+    "lb1-rz-w33-gpt-6.2-astra-a2": {
+      "eligible": 9,
+      "old_strict": 0,
+      "new_strict": 8
+    },
+    "lb1-rz-w38-fable-5-2-a2": {
+      "eligible": 6,
+      "old_strict": 5,
+      "new_strict": 5
+    },
+    "lb1-rz-w38-gpt-6.2-astra-a2": {
+      "eligible": 7,
+      "old_strict": 0,
+      "new_strict": 6
+    },
+    "lb1-rz-w40-fable-5-2-a2": {
+      "eligible": 9,
+      "old_strict": 8,
+      "new_strict": 8
+    },
+    "lb1-rz-w40-gpt-6.2-astra-a2": {
+      "eligible": 8,
+      "old_strict": 3,
+      "new_strict": 8
+    },
+    "lb1-rz-w43-fable-5-2-a2": {
+      "eligible": 27,
+      "old_strict": 22,
+      "new_strict": 22
+    },
+    "lb1-rz-w43-gpt-6.2-astra-a3": {
+      "eligible": 15,
+      "old_strict": 5,
+      "new_strict": 13
+    },
+    "lb1-rz-w88-fable-5-2-s2": {
+      "eligible": 6,
+      "old_strict": 5,
+      "new_strict": 5
+    },
+    "lb1-rz-w88-gpt-6.2-astra-a2": {
+      "eligible": 4,
+      "old_strict": 0,
+      "new_strict": 4
+    },
+    "lb1-rz-x10-fable-5-2-a2": {
+      "eligible": 14,
+      "old_strict": 0,
+      "new_strict": 0
+    },
+    "lb1-rz-x10-gpt-6.2-astra-a2": {
+      "eligible": 13,
+      "old_strict": 0,
+      "new_strict": 8
+    },
+    "lb1-rz-y18-fable-5-2-a2": {
+      "eligible": 9,
+      "old_strict": 6,
+      "new_strict": 7
+    },
+    "lb1-rz-y18-gpt-6.2-astra-a3": {
+      "eligible": 7,
+      "old_strict": 1,
+      "new_strict": 5
+    }
+  },
+  "controls_rejected": 6,
+  "timing": {
+    "index_build_s": 0.07308264799939934,
+    "index_query_s": 0.001079447000847722,
+    "brute_query_s": 0.003824656006145233
+  },
+  "wall_s": 0.30051225399984105,
+  "peak_rss_kib": 22996,
+  "previously_unconfirmed": 98
+}

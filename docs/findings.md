@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 233 |
+| `experiments` | 234 |
 | `discoveries` | 27 |
-| `runs` | 227 |
-| `preregistrations` | 233 |
+| `runs` | 228 |
+| `preregistrations` | 234 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 233 (7 planned, 60 development completed, 39 held-out completed). Runs: 227 (222 completed, 5 aborted).
+Experiments: 234 (7 planned, 60 development completed, 39 held-out completed). Runs: 228 (223 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -293,3 +293,4 @@ A negative result is retained; it is not a missing experiment.
 | X231 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X230 full snapshot; delta-only and every-16 anchors, clean and same crash cuts | Compact source-bound delta receipts and periodic memory anchors | 4/4 gates; delta-only receipt bytes −83.87%, anchored −77.60% vs full, DB −76.44%/−70.51%; anchor max replay15 vs84, random read bytes −46.12% vs delta-only but 1.94× full. | not recorded | [run](../runs/X231-dev-001/README.md) · [protocol](cooperation-delta-receipt-protocol.md) |
 | X232 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Observer-all, subsequent text-only, strict brute-force and indexed strict | Agent-observable evidence boundary on fresh cooperation transcripts | 3/3 gates;131 inbound markers;49 strict source exposures,55 text-only,82 unconfirmed (not proof unseen). 1117/2314 result calls not parseable required schema; index overhead exceeds direct query cost in this small test. | not recorded | [run](../runs/X232-heldout-001/README.md) · [protocol](cooperation-observability-protocol.md) |
 | X233 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X232 complete JSON only; bounded top-level complete-member prefix recovery | Lossless complete-object recovery from truncated agent evidence traces | 3/3 gates; recovered1100 complete object rows in982 previously unparseable calls; strict demonstrable exposure49→104/131, no regression, all1154 synthetic prefixes exact. | not recorded | [run](../runs/X233-dev-001/README.md) · [protocol](cooperation-truncated-evidence-protocol.md) |
+| X234 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | X232 full JSON matcher vs unchanged X233 conservative recovery, paired fresh traces | Disjoint task transfer of conservative trace evidence recovery | 4/4 gates, strict exposure66→120/164, recovered54/98 previously unconfirmed, zero regression. | not recorded | [run](../runs/X234-heldout-001/README.md) · [protocol](cooperation-fresh-truncation-transfer-protocol.md) |

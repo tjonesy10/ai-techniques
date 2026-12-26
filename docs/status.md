@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X234](../runs/X234-heldout-001/README.md): fresh disjoint 16 traces, eight tasks. Strict66→120/164;54/98 previously unconfirmed recovered;2 earlier exposures, zero regression.1,163 calls/1,491 complete objects recovered;1,016 artificial cuts exact;164 index/direct agree;6+6 controls,4/4 recovery and3/3 baseline gates. Structural transfer only. Next semantic ask/wait/tell obligation annotation.
+
 - [X233](../runs/X233-dev-001/README.md): conservative complete top-level JSON object recovery from explicitly truncated X232 trace results. 982 previously unparseable calls/1,100 recovered objects; strict source exposures49→104/131, zero regression,1,154 synthetic prefixes exact (125 recovered rows),131 index/direct exact, six controls,3/3 gates. Remaining27 unconfirmed not unseen. Same-source development; next validate on disjoint traces then explicit ask/wait/tell obligations.
 
 - [X232](../runs/X232-heldout-001/README.md): sixteen new Cooperation Bench traces/eight new tasks. 131 eligible inbound Slack markers;49 confirmed subsequent exact sender/time/text result,55 text-only,82 unconfirmed;1117/2314 read calls incomplete required JSON shape. 131 index/direct exact, zero pre-event matches, six controls,3/3 gates. Index build18.9ms vs direct queries0.642ms; direct cheaper here. Unconfirmed is not unseen or a model failure. Next source evidence completeness and explicit obligations, not retrospective arrival-as-knowledge.
