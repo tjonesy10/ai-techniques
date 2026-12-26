@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 320 |
+| `experiments` | 321 |
 | `discoveries` | 34 |
 | `runs` | 313 |
-| `preregistrations` | 320 |
+| `preregistrations` | 321 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 320 (9 planned, 60 development completed, 47 held-out completed). Runs: 313 (304 completed, 9 aborted).
+Experiments: 321 (10 planned, 60 development completed, 47 held-out completed). Runs: 313 (304 completed, 9 aborted).
 
 ## Negative and cautionary results
 
@@ -380,3 +380,4 @@ A negative result is retained; it is not a missing experiment.
 | X318 | C | — | Q01 Energy; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Actual archived X310 full-batch Dory source-only JSON run, 24 prompts. | Actual sharded Dory inference restartability and full-batch equivalence | completed | not recorded | [run](../runs/X318-dev-001/README.md) · [protocol](sharded-model-replication-protocol.md) |
 | X319 | D | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Cold initial configuration and full reconstruction from oracle prefix for each later read. | Exact public BFCL mock filesystem world-state replay | completed | not recorded | [run](../runs/X319-dev-001/README.md) · [protocol](bfcl-filesystem-world-model-protocol.md) |
 | X320 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Identical prior user requests and current task, without state projection. | Actual small-model read-tool proposals conditioned on verified preceding mock state | planned | — | planned; no run |
+| X321 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Blind reapplication of identical mock action after committed state; compare output and state separately. | Durable transactional world-state receipts on public BFCL mock trajectories | planned | — | planned; no run |
