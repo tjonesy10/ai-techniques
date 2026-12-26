@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 95 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 228 |
+| `experiments` | 229 |
 | `discoveries` | 27 |
-| `runs` | 222 |
-| `preregistrations` | 228 |
+| `runs` | 223 |
+| `preregistrations` | 229 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 228 (7 planned, 60 development completed, 39 held-out completed). Runs: 222 (217 completed, 5 aborted).
+Experiments: 229 (7 planned, 60 development completed, 39 held-out completed). Runs: 223 (218 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -288,3 +288,4 @@ A negative result is retained; it is not a missing experiment.
 | X226 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Fresh X225 full source array clean/crash vs authenticated 64-row indexed block reader clean/crash | Authenticated indexed source recovery for durable long-horizon work | 3/3 gates; crash source211.2MB→10.21MB (−95.17%), wall5.093→3.618s (−28.96%), child RSS −39.3%; setup0.235s. | not recorded | [run](../runs/X226-dev-001/README.md) · [protocol](vendor-indexed-source-recovery-protocol.md) |
 | X227 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Indexed single-input commit K=1 vs K=8,32,128, clean and matched 24 crash cuts | Group commit and bounded durable acknowledgement recovery | 4/4 gates; K8 crash wall3.829 vs K1 4.951 (−22.7%); K128 clean2.266 vs3.128 (−27.6%) but crash5.085 slower; controlled tradeoff. | not recorded | [run](../runs/X227-dev-001/README.md) · [protocol](vendor-group-commit-ack-protocol.md) |
 | X228 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Blind new-key retry; stable key + preflight + verified readback; same plus commit-time epoch authority at mock service | Mock external execution evidence, ambiguous delivery and commit-time authority | 4/4 gates; complete 1008/1008, no stale/duplicate/false completion; preflight 896/1008 and 112 stale; blind 336/1008, 224 stale,224 duplicate,448 false completion. | not recorded | [run](../runs/X228-dev-001/README.md) · [protocol](vendor-mock-effect-receipt-protocol.md) |
+| X229 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Unchanged X215 text baseline; X227 indexed K1 and K8 clean; K8 crash | Frozen durable workflow transfer to fresh 84-day schedules | 4/4 gates; fresh 17457 canonical outputs,14401 actions,133 followups,22274 report rows,863 closures; all exact. K8 clean4.761 vs K1 5.319s, crash6.041s,83 rows replayed. | not recorded | [run](../runs/X229-heldout-001/README.md) · [protocol](vendor-fresh-durable-transfer-protocol.md) |

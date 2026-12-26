@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X229](../runs/X229-heldout-001/README.md): two new 84-day author tapes. Unchanged text and durable worker all17,457 canonical/17,849 acceptance/14,534 planned intents/1,175 cases/17,289 nonces byte-exact by outcome, including863 closures/22,274 report rows/133 followups; 448 invalid rejected112 repeats suppressed. 24 real exits, six controls,4/4 gates. K8 clean4.761 vs K1 5.319; crash6.041s/83 replays. Fresh same-domain templates, no real actions.
+
 - [X228](../runs/X228-dev-001/README.md): 112 outbox intents across seven types, nine scenarios and three policies; 3,024 decisions,336 actual exits, six controls. Complete 1008/1008, no stale/duplicate/false completion; preflight896/1008,112 stale; blind336/1008,224 stale/224 duplicate/448 false completions. 4/4 gates. Local mock service, simulated epoch change across preflight and commit. Next fresh source schedules and cross-domain transfer.
 
 - [X227](../runs/X227-dev-001/README.md): group sizes1/8/32/128, clean/crash eight policies byte-exact,96 actual exits, exact postcommit ack coverage and six controls. K8 crash3.829s vs K1 4.951,72 retry vs18; K128 clean2.266 vs3.128 but crash5.085s,1008 retry. Tradeoff driven by failure rate/ack lag. Next mock external effect verification with idempotent receipts, stale intent suppression.

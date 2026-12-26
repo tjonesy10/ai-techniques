@@ -1,0 +1,172 @@
+{
+  "gates": {
+    "canonical": true,
+    "acceptance": true,
+    "durable": true,
+    "crash_ack_control": true
+  },
+  "gate_pass": true,
+  "text_exact": true,
+  "text_misses": 0,
+  "checks": {
+    "clean-1": {
+      "canonical_exact": true,
+      "acceptance": true,
+      "durable_table_exact": true,
+      "crash_ack": true
+    },
+    "clean-8": {
+      "canonical_exact": true,
+      "acceptance": true,
+      "durable_table_exact": true,
+      "crash_ack": true
+    },
+    "crash-8": {
+      "canonical_exact": true,
+      "acceptance": true,
+      "durable_table_exact": true,
+      "crash_ack": true
+    }
+  },
+  "canonical": 17457,
+  "input_rows": 18017,
+  "acceptance": 17849,
+  "invalid": 448,
+  "duplicates": 112,
+  "counts": {
+    "observations": 17289,
+    "actions": 14401,
+    "closures": 863,
+    "attachments": 2762,
+    "cutoffs": 168,
+    "reports": 22274,
+    "followups": 133,
+    "paused_report_rows": 1510
+  },
+  "event_strata": {
+    "risk_audit/workstream_opened": 397,
+    "payment_cleanup/workstream_opened": 406,
+    "supplier_onboarding/workstream_opened": 372,
+    "risk_audit/requirement_revised": 688,
+    "risk_audit/fact_approved": 1357,
+    "risk_audit/fact_received": 1491,
+    "supplier_onboarding/fact_received": 1388,
+    "payment_cleanup/requirement_revised": 625,
+    "supplier_onboarding/requirement_revised": 661,
+    "payment_cleanup/pause_requested": 292,
+    "payment_cleanup/fact_received": 1798,
+    "risk_audit/internal_decision": 740,
+    "supplier_onboarding/fact_approved": 1275,
+    "payment_cleanup/resume_requested": 289,
+    "risk_audit/pause_requested": 313,
+    "risk_audit/fact_invalidated": 132,
+    "supplier_onboarding/internal_decision": 708,
+    "supplier_onboarding/pause_requested": 346,
+    "supplier_onboarding/resume_requested": 340,
+    "risk_audit/resume_requested": 307,
+    "payment_cleanup/fact_approved": 1691,
+    "supplier_onboarding/fact_invalidated": 107,
+    "payment_cleanup/fact_invalidated": 111,
+    "payment_cleanup/internal_decision": 592,
+    "risk_audit/closure_confirmed": 293,
+    "supplier_onboarding/closure_confirmed": 276,
+    "payment_cleanup/closure_confirmed": 294
+  },
+  "states": 1175,
+  "nonces": 17289,
+  "outbox": 14534,
+  "controls_rejected": 6,
+  "actual_exits": 24,
+  "timing": {
+    "clean-1": {
+      "mode": "clean",
+      "batch": 1,
+      "wall_s": 5.31943382999998,
+      "peak_parent_rss_kib": 163108,
+      "peak_child_rss_kib": 31312,
+      "worker_starts": 1,
+      "worker_source_bytes": 13864048,
+      "read_bytes": {
+        "index": 38070,
+        "block": 13825978,
+        "keys": 546
+      },
+      "read_calls": {
+        "index": 1,
+        "block": 282,
+        "keys": 1
+      },
+      "harness_source_bytes": 13825698,
+      "closed_db_bytes": 26398720,
+      "final_cursor": 18017,
+      "source_sha256": "1d6c9f8714d0f9565a3742d5888f1dd7e9ba5289a1a8c2736bb22a32ee99f332",
+      "attempts": 18017,
+      "replayed_inputs": 0,
+      "max_crash_replay": 0,
+      "ack_ranges": 18017,
+      "recovered_ack_ranges": 0,
+      "max_ack_range": 1,
+      "forced_partial_flushes": 0
+    },
+    "clean-8": {
+      "mode": "clean",
+      "batch": 8,
+      "wall_s": 4.761479185000098,
+      "peak_parent_rss_kib": 163120,
+      "peak_child_rss_kib": 31192,
+      "worker_starts": 1,
+      "worker_source_bytes": 13864048,
+      "read_bytes": {
+        "index": 38070,
+        "block": 13825978,
+        "keys": 546
+      },
+      "read_calls": {
+        "index": 1,
+        "block": 282,
+        "keys": 1
+      },
+      "harness_source_bytes": 13825698,
+      "closed_db_bytes": 26398720,
+      "final_cursor": 18017,
+      "source_sha256": "1d6c9f8714d0f9565a3742d5888f1dd7e9ba5289a1a8c2736bb22a32ee99f332",
+      "attempts": 18017,
+      "replayed_inputs": 0,
+      "max_crash_replay": 0,
+      "ack_ranges": 2253,
+      "recovered_ack_ranges": 0,
+      "max_ack_range": 8,
+      "forced_partial_flushes": 0
+    },
+    "crash-8": {
+      "mode": "crash",
+      "batch": 8,
+      "wall_s": 6.041482368000288,
+      "peak_parent_rss_kib": 163080,
+      "peak_child_rss_kib": 34868,
+      "worker_starts": 25,
+      "worker_source_bytes": 15932553,
+      "read_bytes": {
+        "index": 951750,
+        "block": 14980803,
+        "keys": 13650
+      },
+      "read_calls": {
+        "index": 25,
+        "block": 306,
+        "keys": 25
+      },
+      "harness_source_bytes": 13825698,
+      "closed_db_bytes": 26398720,
+      "final_cursor": 18017,
+      "source_sha256": "1d6c9f8714d0f9565a3742d5888f1dd7e9ba5289a1a8c2736bb22a32ee99f332",
+      "attempts": 18100,
+      "replayed_inputs": 83,
+      "max_crash_replay": 8,
+      "ack_ranges": 2255,
+      "recovered_ack_ranges": 6,
+      "max_ack_range": 8,
+      "forced_partial_flushes": 5
+    }
+  }
+}
