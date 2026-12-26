@@ -36,7 +36,7 @@ def score(x,features,m):
     assert m['features']==features
     x=x[:,features];z=x@np.array(m['coef'])+m['intercept']
     return 1/(1+np.exp(-z))
-def audit(src,out):
+def audit(src,out,diagnostic=False):
     st=time.perf_counter();rows=source_rows(src);models=json.loads((out/'models.json').read_text());summary=json.loads((out/'summary.json').read_text())
     saved=np.load(out/'vectors.npz');assert len(set(saved['ids']))==len(saved['ids'])
     vec=dict(zip(saved['ids'],saved['vectors'],strict=True));assert np.allclose(np.linalg.norm(saved['vectors'],axis=1),1.,atol=1e-5)
@@ -56,7 +56,9 @@ def audit(src,out):
         print('audited',s,flush=True)
     assert set(vec)==set.union(*ids.values())
     assert not ids['train']&ids['valid']
-    assert all(not ids[s]&(ids['train']|ids['valid']) for s in ('seen','half','unseen'))
+    contamination={s:{'train_offer_overlap':len(ids[s]&ids['train']),'valid_offer_overlap':len(ids[s]&ids['valid']),'train_pair_overlap':len(allpairs[s]&allpairs['train']),'valid_pair_overlap':len(allpairs[s]&allpairs['valid']),'affected_rows':sum(bool({r['id_left'],r['id_right']}&(ids['train']|ids['valid'])) for r in rows[s])} for s in ('seen','half','unseen')}
+    if not diagnostic:assert all(v['affected_rows']==0 for v in contamination.values()),contamination
+    assert contamination['unseen']['affected_rows']==0
     assert not clusters['unseen']&(clusters['train']|clusters['valid'])
     overlaps={s:{'offers':len(ids[s]),'clusters':len(clusters[s]),'seen_train_clusters':len(clusters[s]&clusters['train']),'seen_valid_clusters':len(clusters[s]&clusters['valid'])} for s in SPLITS}
     r=json.loads((out/'train.jsonl').open().readline());orig=rows['train'][0]
@@ -92,7 +94,11 @@ def audit(src,out):
                 assert summary[s]['code_guard']==metric(y[s],guard)
                 strata['|'.join((s,'code_guard'))]={k:{'n':int(mask.sum()),'gated_wrong':int(np.sum(mask&guard))} for k,mask in masks.items()}
     u=summary['unseen'];gates={'f1_gain':u['combined']['f1']['f1']>=u['lexical']['f1']['f1']+.05,'precision_and_coverage':u['combined']['gate']['ppv']>=.98 and u['combined']['gate']['tp']>=100}
-    receipt={'pairs':sum(len(v) for v in rows.values()),'features':feature_count,'unique_offers':len(vec),'split_overlap':overlaps,'controls':controls,'thresholds':thresholds,'strata':strata,'gates':gates,'audit_s':time.perf_counter()-st}
+    clean_diagnostic={}
+    for s in ('seen','half','unseen'):
+        mask=np.array([not bool({r['id_left'],r['id_right']}&(ids['train']|ids['valid'])) for r in rows[s]])
+        clean_diagnostic[s]={'n':int(mask.sum()),'metrics':{arm:metric(y[s][mask],probs[s][arm][mask]>=models[arm]['threshold']) for arm in FEATURES}}
+    receipt={'source_split_gate':all(v['affected_rows']==0 for v in contamination.values()),'contamination':contamination,'posthoc_clean_diagnostic':clean_diagnostic,'diagnostic_override':diagnostic,'pairs':sum(len(v) for v in rows.values()),'features':feature_count,'unique_offers':len(vec),'split_overlap':overlaps,'controls':controls,'thresholds':thresholds,'strata':strata,'gates':gates,'audit_s':time.perf_counter()-st}
     (out/'audit.json').write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps({'gates':gates,'pairs':receipt['pairs'],'features':feature_count,'audit_s':receipt['audit_s']}))
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('source',type=Path);p.add_argument('out',type=Path);a=p.parse_args();audit(a.source,a.out)
+    p=argparse.ArgumentParser();p.add_argument('source',type=Path);p.add_argument('out',type=Path);p.add_argument('--diagnostic-overlap',action='store_true');a=p.parse_args();audit(a.source,a.out,a.diagnostic_overlap)
