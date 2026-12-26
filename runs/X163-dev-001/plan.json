@@ -1,0 +1,2196 @@
+[
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "quality",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X160-forward-separate"
+      ],
+      "status": "READY"
+    },
+    "id": "Q001",
+    "question": "What is the quality value for FP-X160-forward-separate?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X158-fit-separate"
+      ],
+      "status": "READY"
+    },
+    "id": "Q002",
+    "question": "What is the cost value for fp-x158-fit-separate?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "quality",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X96-sms-specialist-latency-hard"
+      ],
+      "status": "READY"
+    },
+    "id": "Q003",
+    "question": "What is the quality value for FP-X96-sms-specialist-latency-hard?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X103-time-128-hist_gb"
+      ],
+      "status": "READY"
+    },
+    "id": "Q004",
+    "question": "What is the cost value for fp-x103-time-128-hist_gb?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "quality",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X110-smol15-raw-rare_recall"
+      ],
+      "status": "READY"
+    },
+    "id": "Q005",
+    "question": "What is the quality value for FP-X110-smol15-raw-rare_recall?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X111-passive-8"
+      ],
+      "status": "READY"
+    },
+    "id": "Q006",
+    "question": "What is the cost value for fp-x111-passive-8?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "quality",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X110-smol15-standard-rare_recall"
+      ],
+      "status": "READY"
+    },
+    "id": "Q007",
+    "question": "What is the quality value for FP-X110-smol15-standard-rare_recall?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X157-reads-eager"
+      ],
+      "status": "READY"
+    },
+    "id": "Q008",
+    "question": "What is the cost value for fp-x157-reads-eager?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "quality",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X107-exact-first",
+        "FP-X107-model-verified-8"
+      ],
+      "status": "READY"
+    },
+    "id": "Q009",
+    "question": "What is the signed quality delta: FP-X107-exact-first minus fp-x107-model-verified-8?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X103-budget-256-tabicl",
+        "FP-X103-budget-64-logistic"
+      ],
+      "status": "READY"
+    },
+    "id": "Q010",
+    "question": "What is the signed cost delta: fp-x103-budget-256-tabicl minus FP-X103-budget-64-logistic?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "quality",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X111-fixed-rich-16",
+        "FP-X111-fixed-rich-4"
+      ],
+      "status": "READY"
+    },
+    "id": "Q011",
+    "question": "What is the signed quality delta: FP-X111-fixed-rich-16 minus fp-x111-fixed-rich-4?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X161-time-numeric",
+        "FP-X161-time-dependency_cache"
+      ],
+      "status": "READY"
+    },
+    "id": "Q012",
+    "question": "What is the signed cost delta: fp-x161-time-numeric minus FP-X161-time-dependency_cache?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "quality",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X156-fit-shared_1024",
+        "FP-X156-fit-shared_512"
+      ],
+      "status": "READY"
+    },
+    "id": "Q013",
+    "question": "What is the signed quality delta: FP-X156-fit-shared_1024 minus fp-x156-fit-shared_512?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X156-fit-shared_512",
+        "FP-X156-fit-shared_768"
+      ],
+      "status": "READY"
+    },
+    "id": "Q014",
+    "question": "What is the signed cost delta: fp-x156-fit-shared_512 minus FP-X156-fit-shared_768?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "quality",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X111-balance-16",
+        "FP-X111-balance-8"
+      ],
+      "status": "READY"
+    },
+    "id": "Q015",
+    "question": "What is the signed quality delta: FP-X111-balance-16 minus fp-x111-balance-8?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X103-budget-32-hist_gb",
+        "FP-X103-budget-32-logistic"
+      ],
+      "status": "READY"
+    },
+    "id": "Q016",
+    "question": "What is the signed cost delta: fp-x103-budget-32-hist_gb minus FP-X103-budget-32-logistic?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X160-fit-shared_1536",
+        "FP-X160-fit-reserved1152"
+      ],
+      "status": "READY"
+    },
+    "id": "Q017",
+    "question": "What is the percent cost change of FP-X160-fit-shared_1536 relative to fp-x160-fit-reserved1152?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X161-eval-exact",
+        "FP-X161-eval-dependency_cache"
+      ],
+      "status": "READY"
+    },
+    "id": "Q018",
+    "question": "What is the percent cost change of fp-x161-eval-exact relative to FP-X161-eval-dependency_cache?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X110-smol8-raw-macro_f1",
+        "FP-X110-modern256-macro_f1"
+      ],
+      "status": "READY"
+    },
+    "id": "Q019",
+    "question": "What is the percent cost change of FP-X110-smol8-raw-macro_f1 relative to fp-x110-modern256-macro_f1?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X111-fixed-rich-16",
+        "FP-X111-cost-aware-4"
+      ],
+      "status": "READY"
+    },
+    "id": "Q020",
+    "question": "What is the percent cost change of fp-x111-fixed-rich-16 relative to FP-X111-cost-aware-4?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X110-smol8-center-rare_recall",
+        "FP-X110-modern256-rare_recall"
+      ],
+      "status": "READY"
+    },
+    "id": "Q021",
+    "question": "What is the percent cost change of FP-X110-smol8-center-rare_recall relative to fp-x110-modern256-rare_recall?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X106-always-x",
+        "FP-X106-lora"
+      ],
+      "status": "READY"
+    },
+    "id": "Q022",
+    "question": "What is the percent cost change of fp-x106-always-x relative to FP-X106-lora?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X97-register-stream-payload-window16",
+        "FP-X97-register-stream-payload-rnn8"
+      ],
+      "status": "READY"
+    },
+    "id": "Q023",
+    "question": "What is the percent cost change of FP-X97-register-stream-payload-window16 relative to fp-x97-register-stream-payload-rnn8?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X102-hard-8",
+        "FP-X102-soft-4"
+      ],
+      "status": "READY"
+    },
+    "id": "Q024",
+    "question": "What is the percent cost change of fp-x102-hard-8 relative to FP-X102-soft-4?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X102-uniform-8",
+        "FP-X102-balance-4"
+      ],
+      "status": "READY"
+    },
+    "id": "Q025",
+    "question": "Does FP-X102-uniform-8 dominate fp-x102-balance-4 on the Pareto frontier?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X158-fit-reserved384",
+        "FP-X158-fit-separate"
+      ],
+      "status": "READY"
+    },
+    "id": "Q026",
+    "question": "Does fp-x158-fit-reserved384 dominate FP-X158-fit-separate on the Pareto frontier?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X109-dense",
+        "FP-X109-projection"
+      ],
+      "status": "READY"
+    },
+    "id": "Q027",
+    "question": "Does FP-X109-dense dominate fp-x109-projection on the Pareto frontier?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X102-balance-0",
+        "FP-X102-soft-4"
+      ],
+      "status": "READY"
+    },
+    "id": "Q028",
+    "question": "Does fp-x102-balance-0 dominate FP-X102-soft-4 on the Pareto frontier?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X110-smol8-raw-rare_recall",
+        "FP-X110-smol15-center-rare_recall"
+      ],
+      "status": "READY"
+    },
+    "id": "Q029",
+    "question": "Does FP-X110-smol8-raw-rare_recall dominate fp-x110-smol15-center-rare_recall on the Pareto frontier?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X110-smolfinal-standard-rare_recall",
+        "FP-X110-smol8-standard-rare_recall"
+      ],
+      "status": "READY"
+    },
+    "id": "Q030",
+    "question": "Does fp-x110-smolfinal-standard-rare_recall dominate FP-X110-smol8-standard-rare_recall on the Pareto frontier?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X103-budget-64-prevalence",
+        "FP-X103-budget-64-tabicl"
+      ],
+      "status": "READY"
+    },
+    "id": "Q031",
+    "question": "Does FP-X103-budget-64-prevalence dominate fp-x103-budget-64-tabicl on the Pareto frontier?"
+  },
+  {
+    "category": "direct",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X110-smol8-raw-rare_recall",
+        "FP-X110-smol8-center-rare_recall"
+      ],
+      "status": "READY"
+    },
+    "id": "Q032",
+    "question": "Does fp-x110-smol8-raw-rare_recall dominate FP-X110-smol8-center-rare_recall on the Pareto frontier?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "quality",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X108-teacher-off"
+      ],
+      "status": "READY"
+    },
+    "id": "Q033",
+    "question": "Show quality of \"teacher-off\" (X108) in family \"x108-token-distillation\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X159-candidates-learn_context"
+      ],
+      "status": "READY"
+    },
+    "id": "Q034",
+    "question": "In family \"x159-source-candidates\", Show cost of X159/\"learn_context\"."
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "quality",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X113-bm25-key-10"
+      ],
+      "status": "READY"
+    },
+    "id": "Q035",
+    "question": "Show quality of \"bm25-key\" (X113) in family \"x113-evidence-recall-10\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X96-sms-specialist-latency-teacher"
+      ],
+      "status": "READY"
+    },
+    "id": "Q036",
+    "question": "In family \"sms-specialist-latency\", Show cost of X96/\"teacher\"."
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "quality",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X106-zero"
+      ],
+      "status": "READY"
+    },
+    "id": "Q037",
+    "question": "Show quality of \"zero (0 labels)\" (X106) in family \"x106-few-label-specialization\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X102-hard-8"
+      ],
+      "status": "READY"
+    },
+    "id": "Q038",
+    "question": "In family \"x102-diagnostic-budget\", Show cost of X102/\"hard 8 (0 invalid)\"."
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "quality",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X67-random-land"
+      ],
+      "status": "READY"
+    },
+    "id": "Q039",
+    "question": "Show quality of \"random landmark\" (X67) in family \"map-memory-random\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "value",
+      "options": [],
+      "point_ids": [
+        "FP-X112-plausible1-expanded1-cost-partition_intersections"
+      ],
+      "status": "READY"
+    },
+    "id": "Q040",
+    "question": "In family \"x112-plausible1-partition-intersections\", Show cost of X112/\"expanded1-cost\"."
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "quality",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X103-time-128-tabicl",
+        "FP-X103-time-128-logistic"
+      ],
+      "status": "READY"
+    },
+    "id": "Q041",
+    "question": "Report the signed quality difference: \"tabicl 128\" (X103) minus X103/\"logistic 128\" in family \"x103-cpu-time-128\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X100-l1",
+        "FP-X100-random"
+      ],
+      "status": "READY"
+    },
+    "id": "Q042",
+    "question": "In family \"x100-skew-rare-presence\", Report the signed cost difference: X100/\"l1\" minus \"random\" (X100)."
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "quality",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X98-rare-write-retention-payload-gated",
+        "FP-X98-rare-write-retention-payload-exact"
+      ],
+      "status": "READY"
+    },
+    "id": "Q043",
+    "question": "Report the signed quality difference: \"gated\" (X98) minus X98/\"exact\" in family \"rare-write-retention-payload\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X103-budget-256-hist_gb",
+        "FP-X103-budget-64-tabicl"
+      ],
+      "status": "READY"
+    },
+    "id": "Q044",
+    "question": "In family \"x103-label-context\", Report the signed cost difference: X103/\"hist_gb 256\" minus \"tabicl 64\" (X103)."
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "quality",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X110-smol15-standard-macro_f1",
+        "FP-X110-modern128-macro_f1"
+      ],
+      "status": "READY"
+    },
+    "id": "Q045",
+    "question": "Report the signed quality difference: \"smol15-standard\" (X110) minus X110/\"modern128\" in family \"x110-136-macro-f1\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X110-modern768-rare_recall",
+        "FP-X110-modern128-rare_recall"
+      ],
+      "status": "READY"
+    },
+    "id": "Q046",
+    "question": "In family \"x110-136-rare-recall\", Report the signed cost difference: X110/\"modern768\" minus \"modern128\" (X110)."
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "quality",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X103-budget-64-hist_gb",
+        "FP-X103-budget-256-extra_trees"
+      ],
+      "status": "READY"
+    },
+    "id": "Q047",
+    "question": "Report the signed quality difference: \"hist_gb 64\" (X103) minus X103/\"extra_trees 256\" in family \"x103-label-context\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "delta",
+      "options": [],
+      "point_ids": [
+        "FP-X110-smol8-standard-rare_recall",
+        "FP-X110-smol8-raw-rare_recall"
+      ],
+      "status": "READY"
+    },
+    "id": "Q048",
+    "question": "In family \"x110-136-rare-recall\", Report the signed cost difference: X110/\"smol8-standard\" minus \"smol8-raw\" (X110)."
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X111-uniform-8",
+        "FP-X111-balance-8"
+      ],
+      "status": "READY"
+    },
+    "id": "Q049",
+    "question": "Report the percentage cost change of \"uniform 8\" (X111) relative to X111/\"balance 8\" in family \"x111-noisy-robust-query-units\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X102-balance-1",
+        "FP-X102-balance-4"
+      ],
+      "status": "READY"
+    },
+    "id": "Q050",
+    "question": "In family \"x102-diagnostic-budget\", Report the percentage cost change of X102/\"balance 1 (0 invalid)\" relative to \"balance 4 (0 invalid)\" (X102)."
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X113-mini-prefix-10",
+        "FP-X113-bm25-user-10"
+      ],
+      "status": "READY"
+    },
+    "id": "Q051",
+    "question": "Report the percentage cost change of \"mini-prefix\" (X113) relative to X113/\"bm25-user\" in family \"x113-evidence-recall-10\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X101-stale-table",
+        "FP-X101-stale-symbolic"
+      ],
+      "status": "READY"
+    },
+    "id": "Q052",
+    "question": "In family \"x101-stale-actions\", Report the percentage cost change of X101/\"table (45 invalid)\" relative to \"symbolic (102 invalid)\" (X101)."
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X102-hard-1",
+        "FP-X102-uniform-2"
+      ],
+      "status": "READY"
+    },
+    "id": "Q053",
+    "question": "Report the percentage cost change of \"hard 1 (143 invalid)\" (X102) relative to X102/\"uniform 2 (0 invalid)\" in family \"x102-diagnostic-budget\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X111-balance-32",
+        "FP-X111-uniform-16"
+      ],
+      "status": "READY"
+    },
+    "id": "Q054",
+    "question": "In family \"x111-noisy-robust-query-units\", Report the percentage cost change of X111/\"balance 32\" relative to \"uniform 16\" (X111)."
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X110-smolfinal-center-rare_recall",
+        "FP-X110-char-rare_recall"
+      ],
+      "status": "READY"
+    },
+    "id": "Q055",
+    "question": "Report the percentage cost change of \"smolfinal-center\" (X110) relative to X110/\"char\" in family \"x110-136-rare-recall\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "cost",
+      "op": "percent_cost_change",
+      "options": [],
+      "point_ids": [
+        "FP-X108-student",
+        "FP-X108-direct-gold"
+      ],
+      "status": "READY"
+    },
+    "id": "Q056",
+    "question": "In family \"x108-token-distillation\", Report the percentage cost change of X108/\"student\" relative to \"direct-gold\" (X108)."
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X106-logistic",
+        "FP-X106-retrieval"
+      ],
+      "status": "READY"
+    },
+    "id": "Q057",
+    "question": "Does \"logistic (50 labels)\" (X106) dominate X106/\"retrieval (50 labels)\" in family \"x106-few-label-specialization\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X110-smolfinal-standard-rare_recall",
+        "FP-X110-char-rare_recall"
+      ],
+      "status": "READY"
+    },
+    "id": "Q058",
+    "question": "In family \"x110-136-rare-recall\", Does X110/\"smolfinal-standard\" dominate \"char\" (X110)?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X102-balance-2",
+        "FP-X102-balance-8"
+      ],
+      "status": "READY"
+    },
+    "id": "Q059",
+    "question": "Does \"balance 2 (0 invalid)\" (X102) dominate X102/\"balance 8 (0 invalid)\" in family \"x102-diagnostic-budget\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X110-smolfinal-standard-macro_f1",
+        "FP-X110-smolfinal-center-macro_f1"
+      ],
+      "status": "READY"
+    },
+    "id": "Q060",
+    "question": "In family \"x110-136-macro-f1\", Does X110/\"smolfinal-standard\" dominate \"smolfinal-center\" (X110)?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X109-pca",
+        "FP-X109-dense"
+      ],
+      "status": "READY"
+    },
+    "id": "Q061",
+    "question": "Does \"pca\" (X109) dominate X109/\"dense\" in family \"x109-136-label-probe\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X111-balance-4",
+        "FP-X111-cost-aware-4"
+      ],
+      "status": "READY"
+    },
+    "id": "Q062",
+    "question": "In family \"x111-noisy-robust-query-units\", Does X111/\"balance 4\" dominate \"cost-aware 4\" (X111)?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X158-storage-separate",
+        "FP-X158-storage-shared_768"
+      ],
+      "status": "READY"
+    },
+    "id": "Q063",
+    "question": "Does \"separate\" (X158) dominate X158/\"shared_768\" in family \"x158-ngram-storage\"?"
+  },
+  {
+    "category": "scoped",
+    "expected": {
+      "axis": "both",
+      "op": "dominates",
+      "options": [],
+      "point_ids": [
+        "FP-X102-hard-4",
+        "FP-X102-hard-0"
+      ],
+      "status": "READY"
+    },
+    "id": "Q064",
+    "question": "In family \"x102-diagnostic-budget\", Does X102/\"hard 4 (45 invalid)\" dominate \"hard 0 (183 invalid)\" (X102)?"
+  },
+  {
+    "alias": [
+      "X103",
+      "logistic 128"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X103-budget-128-logistic",
+        "FP-X103-time-128-logistic"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q065",
+    "question": "Report the cost value of X103/\"logistic 128\"."
+  },
+  {
+    "alias": [
+      "X115",
+      "recent2048"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X115-recent2048-cold",
+        "FP-X115-recent2048-payload"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q066",
+    "question": "Report the cost value of X115/\"recent2048\"."
+  },
+  {
+    "alias": [
+      "X112",
+      "expanded2-cost"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X112-plausible2-expanded2-cost-partition_intersections",
+        "FP-X112-plausible2-expanded2-cost-query_cost"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q067",
+    "question": "Report the cost value of X112/\"expanded2-cost\"."
+  },
+  {
+    "alias": [
+      "X161",
+      "dependency_cache"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X161-eval-dependency_cache",
+        "FP-X161-time-dependency_cache"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q068",
+    "question": "Report the cost value of X161/\"dependency_cache\"."
+  },
+  {
+    "alias": [
+      "X103",
+      "prevalence 128"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X103-budget-128-prevalence",
+        "FP-X103-time-128-prevalence"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q069",
+    "question": "Report the cost value of X103/\"prevalence 128\"."
+  },
+  {
+    "alias": [
+      "X156",
+      "shared_512"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X156-fit-shared_512",
+        "FP-X156-storage-shared_512"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q070",
+    "question": "Report the cost value of X156/\"shared_512\"."
+  },
+  {
+    "alias": [
+      "X112",
+      "expanded1-cost"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X112-plausible1-expanded1-cost-partition_intersections",
+        "FP-X112-plausible1-expanded1-cost-query_cost"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q071",
+    "question": "Report the cost value of X112/\"expanded1-cost\"."
+  },
+  {
+    "alias": [
+      "X156",
+      "separate"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X156-fit-separate",
+        "FP-X156-storage-separate"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q072",
+    "question": "Report the cost value of X156/\"separate\"."
+  },
+  {
+    "alias": [
+      "X110",
+      "smolfinal-standard"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X110-smolfinal-standard-macro_f1",
+        "FP-X110-smolfinal-standard-rare_recall"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q073",
+    "question": "Report the cost value of X110/\"smolfinal-standard\"."
+  },
+  {
+    "alias": [
+      "X98",
+      "vanilla"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X98-rare-write-retention-latency-vanilla",
+        "FP-X98-rare-write-retention-payload-vanilla"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q074",
+    "question": "Report the cost value of X98/\"vanilla\"."
+  },
+  {
+    "alias": [
+      "X158",
+      "reserved384"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X158-fit-reserved384",
+        "FP-X158-storage-reserved384"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q075",
+    "question": "Report the cost value of X158/\"reserved384\"."
+  },
+  {
+    "alias": [
+      "X110",
+      "smol15-standard"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X110-smol15-standard-macro_f1",
+        "FP-X110-smol15-standard-rare_recall"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q076",
+    "question": "Report the cost value of X110/\"smol15-standard\"."
+  },
+  {
+    "alias": [
+      "X115",
+      "full"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X115-full-cold",
+        "FP-X115-full-payload"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q077",
+    "question": "Report the cost value of X115/\"full\"."
+  },
+  {
+    "alias": [
+      "X110",
+      "smol8-raw"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X110-smol8-raw-macro_f1",
+        "FP-X110-smol8-raw-rare_recall"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q078",
+    "question": "Report the cost value of X110/\"smol8-raw\"."
+  },
+  {
+    "alias": [
+      "X110",
+      "mini384"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X110-mini384-macro_f1",
+        "FP-X110-mini384-rare_recall"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q079",
+    "question": "Report the cost value of X110/\"mini384\"."
+  },
+  {
+    "alias": [
+      "X113",
+      "mini-key"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X113-mini-key-10",
+        "FP-X113-mini-key-5"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q080",
+    "question": "Report the cost value of X113/\"mini-key\"."
+  },
+  {
+    "alias": [
+      "X113",
+      "bm25-key"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X113-bm25-key-10",
+        "FP-X113-bm25-key-5"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q081",
+    "question": "Report the cost value of X113/\"bm25-key\"."
+  },
+  {
+    "alias": [
+      "X156",
+      "shared_1024"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X156-fit-shared_1024",
+        "FP-X156-storage-shared_1024"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q082",
+    "question": "Report the cost value of X156/\"shared_1024\"."
+  },
+  {
+    "alias": [
+      "X110",
+      "char"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X110-char-macro_f1",
+        "FP-X110-char-rare_recall"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q083",
+    "question": "Report the cost value of X110/\"char\"."
+  },
+  {
+    "alias": [
+      "X160",
+      "reserved1152"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X160-fit-reserved1152",
+        "FP-X160-forward-reserved1152",
+        "FP-X160-storage-reserved1152"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q084",
+    "question": "Report the cost value of X160/\"reserved1152\"."
+  },
+  {
+    "alias": [
+      "X115",
+      "adapter"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X115-adapter-cold",
+        "FP-X115-adapter-payload"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q085",
+    "question": "Report the cost value of X115/\"adapter\"."
+  },
+  {
+    "alias": [
+      "X115",
+      "selected2048"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X115-selected2048-cold",
+        "FP-X115-selected2048-payload"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q086",
+    "question": "Report the cost value of X115/\"selected2048\"."
+  },
+  {
+    "alias": [
+      "X115",
+      "zero"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X115-zero-cold",
+        "FP-X115-zero-payload"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q087",
+    "question": "Report the cost value of X115/\"zero\"."
+  },
+  {
+    "alias": [
+      "X110",
+      "modern256"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X110-modern256-macro_f1",
+        "FP-X110-modern256-rare_recall"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q088",
+    "question": "Report the cost value of X110/\"modern256\"."
+  },
+  {
+    "alias": [
+      "X97",
+      "rnn8"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X97-register-stream-latency-rnn8",
+        "FP-X97-register-stream-payload-rnn8"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q089",
+    "question": "Report the cost value of X97/\"rnn8\"."
+  },
+  {
+    "alias": [
+      "X101",
+      "table (0 invalid)"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X101-repair-table",
+        "FP-X101-stable-table"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q090",
+    "question": "Report the cost value of X101/\"table (0 invalid)\"."
+  },
+  {
+    "alias": [
+      "X156",
+      "packed"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X156-fit-packed",
+        "FP-X156-storage-packed"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q091",
+    "question": "Report the cost value of X156/\"packed\"."
+  },
+  {
+    "alias": [
+      "X101",
+      "symbolic (0 invalid)"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X101-repair-symbolic",
+        "FP-X101-stable-symbolic"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q092",
+    "question": "Report the cost value of X101/\"symbolic (0 invalid)\"."
+  },
+  {
+    "alias": [
+      "X110",
+      "smol8-center"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X110-smol8-center-macro_f1",
+        "FP-X110-smol8-center-rare_recall"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q093",
+    "question": "Report the cost value of X110/\"smol8-center\"."
+  },
+  {
+    "alias": [
+      "X98",
+      "exact"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X98-rare-write-retention-latency-exact",
+        "FP-X98-rare-write-retention-payload-exact"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q094",
+    "question": "Report the cost value of X98/\"exact\"."
+  },
+  {
+    "alias": [
+      "X99",
+      "mini"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X99-x99-retrieval-build-mini",
+        "FP-X99-x99-retrieval-payload-mini",
+        "FP-X99-x99-retrieval-query-latency-mini"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q095",
+    "question": "Report the cost value of X99/\"mini\"."
+  },
+  {
+    "alias": [
+      "X161",
+      "exact"
+    ],
+    "category": "ambiguous",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [
+        "FP-X161-eval-exact",
+        "FP-X161-time-exact"
+      ],
+      "point_ids": [],
+      "status": "CLARIFY_REFERENCE"
+    },
+    "id": "Q096",
+    "question": "Report the cost value of X161/\"exact\"."
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q097",
+    "question": "What is the quality value for X999/\"missing-00\"?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q098",
+    "question": "What is the quality value for FP-X163-missing-01?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q099",
+    "question": "What is the quality value for X999/\"missing-02\"?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q100",
+    "question": "What is the quality value for FP-X163-missing-03?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q101",
+    "question": "What is the quality value for X999/\"missing-04\"?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q102",
+    "question": "What is the quality value for FP-X163-missing-05?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q103",
+    "question": "What is the quality value for X999/\"missing-06\"?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q104",
+    "question": "What is the quality value for FP-X163-missing-07?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q105",
+    "question": "What is the quality value for X999/\"missing-08\"?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q106",
+    "question": "What is the quality value for FP-X163-missing-09?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q107",
+    "question": "What is the quality value for X999/\"missing-10\"?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q108",
+    "question": "What is the quality value for FP-X163-missing-11?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q109",
+    "question": "What is the quality value for X999/\"missing-12\"?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q110",
+    "question": "What is the quality value for FP-X163-missing-13?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q111",
+    "question": "What is the quality value for X999/\"missing-14\"?"
+  },
+  {
+    "category": "unknown",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "UNKNOWN_REFERENCE"
+    },
+    "id": "Q112",
+    "question": "What is the quality value for FP-X163-missing-15?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X158-fit-separate",
+      "FP-X97-register-stream-payload-exact"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q113",
+    "question": "Does FP-X158-fit-separate dominate FP-X97-register-stream-payload-exact?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X110-modern768-rare_recall",
+      "FP-X99-x99-retrieval-query-latency-hybrid_modern"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q114",
+    "question": "Does FP-X110-modern768-rare_recall dominate FP-X99-x99-retrieval-query-latency-hybrid_modern?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X103-budget-128-tabicl",
+      "FP-X110-modern128-rare_recall"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q115",
+    "question": "Does FP-X103-budget-128-tabicl dominate FP-X110-modern128-rare_recall?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X115-full-payload",
+      "FP-X155-shared_small"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q116",
+    "question": "Does FP-X115-full-payload dominate FP-X155-shared_small?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X110-smol8-standard-rare_recall",
+      "FP-X156-fit-shared_1536"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q117",
+    "question": "Does FP-X110-smol8-standard-rare_recall dominate FP-X156-fit-shared_1536?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X110-smol15-raw-macro_f1",
+      "FP-X103-budget-64-prevalence"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q118",
+    "question": "Does FP-X110-smol15-raw-macro_f1 dominate FP-X103-budget-64-prevalence?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X96-sms-specialist-latency-distill",
+      "FP-X102-balance-2"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q119",
+    "question": "Does FP-X96-sms-specialist-latency-distill dominate FP-X102-balance-2?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X153-ternary",
+      "FP-X112-plausible1-expanded1-cost-query_cost"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q120",
+    "question": "Does FP-X153-ternary dominate FP-X112-plausible1-expanded1-cost-query_cost?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X103-time-128-hist_gb",
+      "FP-X102-soft-2"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q121",
+    "question": "Does FP-X103-time-128-hist_gb dominate FP-X102-soft-2?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X110-smol15-center-macro_f1",
+      "FP-X102-balance-1"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q122",
+    "question": "Does FP-X110-smol15-center-macro_f1 dominate FP-X102-balance-1?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X161-time-numeric",
+      "FP-X157-reads-eager"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q123",
+    "question": "Does FP-X161-time-numeric dominate FP-X157-reads-eager?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X101-repair-versioned",
+      "FP-X103-budget-32-prevalence"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q124",
+    "question": "Does FP-X101-repair-versioned dominate FP-X103-budget-32-prevalence?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X110-modern768-macro_f1",
+      "FP-X99-x99-retrieval-build-tfidf"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q125",
+    "question": "Does FP-X110-modern768-macro_f1 dominate FP-X99-x99-retrieval-build-tfidf?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X111-balance-8",
+      "FP-X78-base"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q126",
+    "question": "Does FP-X111-balance-8 dominate FP-X78-base?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X109-topk",
+      "FP-X99-x99-retrieval-payload-hybrid_modern"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q127",
+    "question": "Does FP-X109-topk dominate FP-X99-x99-retrieval-payload-hybrid_modern?"
+  },
+  {
+    "category": "cross",
+    "cross": [
+      "FP-X110-char-rare_recall",
+      "FP-X101-stable-versioned"
+    ],
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "INCOMPARABLE"
+    },
+    "id": "Q128",
+    "question": "Does FP-X110-char-rare_recall dominate FP-X101-stable-versioned?"
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q129",
+    "question": "What is the quality and cost value of FP-X110-smolfinal-standard-rare_recall?"
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q130",
+    "question": "Summarize the design details of FP-X156-storage-shared_768."
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q131",
+    "question": "What is the quality and cost value of FP-X78-spec?"
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q132",
+    "question": "Summarize the design details of FP-X102-balance-0."
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q133",
+    "question": "What is the quality and cost value of FP-X111-balance-16?"
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q134",
+    "question": "Summarize the design details of FP-X102-hard-0."
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q135",
+    "question": "What is the quality and cost value of FP-X53-rich?"
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q136",
+    "question": "Summarize the design details of FP-X110-smol15-standard-macro_f1."
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q137",
+    "question": "What is the quality and cost value of FP-X110-modern128-macro_f1?"
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q138",
+    "question": "Summarize the design details of FP-X103-budget-128-hist_gb."
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q139",
+    "question": "What is the quality and cost value of FP-X103-budget-256-hist_gb?"
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q140",
+    "question": "Summarize the design details of FP-X103-budget-32-tabicl."
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q141",
+    "question": "What is the quality and cost value of FP-X110-smolfinal-raw-macro_f1?"
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q142",
+    "question": "Summarize the design details of FP-X110-char-rare_recall."
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q143",
+    "question": "What is the quality and cost value of FP-X157-reads-eager?"
+  },
+  {
+    "category": "unsupported",
+    "expected": {
+      "axis": null,
+      "op": null,
+      "options": [],
+      "point_ids": [],
+      "status": "CLARIFY_OPERATION"
+    },
+    "id": "Q144",
+    "question": "Summarize the design details of FP-X102-uniform-1."
+  }
+]
