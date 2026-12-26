@@ -55,8 +55,8 @@ def db(q,r,d,k):
     c.executemany("INSERT INTO drivers VALUES (?,?)",d)
     c.executemany("INSERT INTO constructors VALUES (?)",k)
     c.executemany("INSERT INTO q VALUES (?,?,?,?,?,?)",q)
-    if c.execute("SELECT count(*) FROM q JOIN races ON race=races.id WHERE q.day!=races.day").fetchone()[0]:
-        raise ValueError("qualifying/race observation dates differ")
+    if c.execute("SELECT count(*) FROM q JOIN races ON race=races.id WHERE races.day-q.day!=1").fetchone()[0]:
+        raise ValueError("qualifying/race date offset is not one day")
     return c
 
 def extract(c,grid):

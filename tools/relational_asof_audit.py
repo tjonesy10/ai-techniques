@@ -26,7 +26,7 @@ def raw(root):
     for row in q:
         assert row["qualifyId"]>=0 and row["constructorId"] in constructors and row["constructorId"]>=0 and row["position"]>0
         assert row["driverId"] in drivers and row["raceId"] in races
-        assert row["date"].date()==races[row["raceId"]]
+        assert row["date"].date()+dt.timedelta(days=1)==races[row["raceId"]]
     return q,drivers
 
 def enumerate_rows(q,drivers,grid):
@@ -113,7 +113,7 @@ def controls(actual,expected,cases):
     day=dt.date(2000,1,1).toordinal()
     days=[day-4,day-3,day-2,day-1]
     # Each driver and constructor has equal top-three fractions; subject A's joint fraction differs.
-    r=[(i+1,d) for i,d in enumerate(days)];d=[(1,None),(2,None)];k=[(1,),(2,)]
+    r=[(i+1,d+1) for i,d in enumerate(days)];d=[(1,None),(2,None)];k=[(1,),(2,)]
     def fixture(invert):
         q=[]
         for i,dd in enumerate(days):
@@ -125,7 +125,7 @@ def controls(actual,expected,cases):
     assert a[0]["x"][7]==b[0]["x"][7]==.5 and a[0]["x"][15]!=b[0]["x"][15]
     # A future result changes label but never eligibility / historical features.
     future=fixture(True)+[(99,99,1,1,1,day+1)]
-    f=extract(db(future,r+[(99,day+1)],d,k),[day])
+    f=extract(db(future,r+[(99,day+2)],d,k),[day])
     assert [x["key"] for x in f]==[x["key"] for x in b]
     assert f[0]["x"]==b[0]["x"] and f[0]["y"]!=b[0]["y"]
     reject("duplicate_fk_key",lambda:db(fixture(False),r+[(1,day-4)],d,k))

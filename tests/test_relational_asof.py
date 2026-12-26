@@ -9,7 +9,7 @@ class RelationalTests(unittest.TestCase):
         t=dt.date(2005,1,1)
         n=t.toordinal()
         q=[(1,1,1,1,5,n-2),(2,1,2,1,2,n-2),(3,2,1,1,1,n),(4,2,3,1,1,n)]
-        r=[(1,n-2),(2,n)]
+        r=[(1,n-1),(2,n+1)]
         d=[(1,None),(2,None),(3,None)]
         k=[(1,)]
         a=extract(db(q,r,d,k),[n])
@@ -24,4 +24,4 @@ class RelationalTests(unittest.TestCase):
         q=[(1,1,1,1,5,1)]
         with self.assertRaises(sqlite3.IntegrityError):db(q,[(1,1),(1,1)],[(1,None)],[(1,)])
         with self.assertRaises(sqlite3.IntegrityError):db(q,[(1,1)],[(1,None)],[(2,)])
-        with self.assertRaises(ValueError):db(q,[(1,2)],[(1,None)],[(1,)])
+        with self.assertRaises(ValueError):db(q,[(1,3)],[(1,None)],[(1,)])
