@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed: [X139](../runs/X139-heldout-001/README.md), Bayesian Laplace last-layer head on 256 fresh BFCL requests. MAP and posterior mean both 59/67 correct selected (88.1%); posterior lower 54/61 (88.5%); no gates pass. Approximate posterior calibration alone does not authorize release.
+
 - Maintainer added Q18 [hierarchical memory](hierarchical-memory.md), with five paradigm families and proposed text-first retrieval, revision, timescale, procedural and controller experiments.
 
 - Maintainer added Q15–Q17: [Bayesian deep learning and uncertainty, generative and energy-based modeling](probabilistic-generative-energy-models.md). Five proposed experiment families, text-first, including uncertainty-aware tool planning and probabilistic world-state revision.

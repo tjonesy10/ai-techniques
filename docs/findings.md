@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 32 |
 | `experiments` | 139 |
 | `discoveries` | 25 |
-| `runs` | 131 |
+| `runs` | 132 |
 | `preregistrations` | 139 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 139 (9 planned, 60 development completed, 39 held-out completed). Runs: 131 (130 completed, 1 aborted).
+Experiments: 139 (8 planned, 60 development completed, 39 held-out completed). Runs: 132 (131 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -198,4 +198,4 @@ A negative result is retained; it is not a missing experiment.
 | X136 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | Word/character TF-IDF lexical ranking against MiniLM and equal score hybrid | Dynamic natural-language tool routing and abstention | Hybrid rank 230/256 vs lexical 214 (+6.25pp), MiniLM 225. All failed calibrated release constraints (held everything). No autonomous routing claim. | Lexical 1.637s, mini schema 63.140s/query 10.453s. Full candidate 75.873s; audit 0.660s; zero released so accepted-result unit cost undefined. | [run](../runs/X136-heldout-001/README.md) · [protocol](dynamic-tool-routing-protocol.md) |
 | X137 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | Literal typed extraction vs actual local reader, literal-constrained reader, agreement | Source-grounded typed tool argument extraction | Reader 13/96 vs literal 7/96; typed reader 12/96; both gain gates failed. Agreement 3/96 correctly complete, zero wrong complete, misses coverage gate. | Candidate 13.331s including model load and 11.243s forward, peak 705744 KiB; repeat 12.762s; audit 0.731s. | [run](../runs/X137-heldout-001/README.md) · [protocol](typed-argument-grounding-protocol.md) |
 | X138 | — | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | Same-size SmolLM2-135M-Instruct, shared publisher prompt vs trained specialist. | 135M purpose-trained tool generator vs general instruction model | planned | — | planned; no run |
-| X139 | — | — | Q02 Architecture; Q04 Critical thinking; Q09 Initiative and coordination; Q13 C… | Raw hybrid-score threshold, point MAP logistic vs Laplace mean/lower posterior. | Bayesian last-layer uncertainty on compact neural tool routing | planned | — | planned; no run |
+| X139 | C | — | Q02 Architecture; Q04 Critical thinking; Q09 Initiative and coordination; Q13 C… | Raw hybrid-score threshold, point MAP logistic vs Laplace mean/lower posterior. | Bayesian last-layer uncertainty on compact neural tool routing | All preregistered gates fail: Bayesian mean 59/67 same as MAP, lower 54/61, precision below 90%; NLL 0.442342 vs 0.451293 (1.983% improvement, below 2%). | Candidate 32.459s (26.903s schema embedding, 2.688s query; fit 0.00849s, prediction 0.00276s); failed attempt 28.802s; repeat 29.957s; audit 3.712s. | [run](../runs/X139-heldout-001/README.md) · [protocol](bayesian-tool-uncertainty-protocol.md) |
