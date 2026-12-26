@@ -51,3 +51,7 @@ Other discovery candidates, not yet reviewed: Relational Transformer, PluRel syn
 - X105 (world model): challenge the supplied conjunction model and perfect query assumptions from X101/102. Misspecified nonlinear rules, noise, inconsistent reports, unannounced drift, evidence provenance and safe backoff; use typed relation state when appropriate.
 
 For every model, compare reliable predictions per unit cost, full cold+warm operational cost, recorded context samples and label acquisition, memory/serialized/cache size, calibration and decision risk. Do not use test labels to select context or hyperparameters. Unseen rows are not necessarily unseen databases, and source-level train/test overlap may be unknown. Record every failure, including OOM and timeouts. Use regression MAE/RMSE and uncertainty scores, classification balanced accuracy/ROC AUC/log loss and decision-level harm separately. No analogies equating parameter count or GPU power ratings to 20 W.
+
+## Frozen tabular local execution policies (Dec. 2026)
+
+[TFM as Policy](tabular-execution-policies.md) links structured behavioral examples to frozen local action predictions plus event-triggered strategic planning; source reports matched successes on DoorKey/Catan but a large end-task quality gap on Slay the Spire 2. Count cost per complete successful outcome, not raw calls.
