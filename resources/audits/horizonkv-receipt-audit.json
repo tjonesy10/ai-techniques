@@ -1,0 +1,104 @@
+{
+  "author_offload_proxy": {
+    "horizonkv_nvme_box_bound_l4": {
+      "attn_output_cosine": 0.8637,
+      "bytes_read_per_query_mib": 280.5,
+      "gpu_kv_mib": 56.6,
+      "host_ram_mib": 0.0,
+      "io_reduction_vs_full_offload_x": 29.2,
+      "io_reduction_vs_shadowkv_x": 3.7,
+      "nvme_blocks_pruned_pct": 92.88,
+      "nvme_disk_mib": 2242.0,
+      "single_group_nvme_query_ms": 18.85,
+      "softmax_mass_captured_pct": 35.2,
+      "top32_exact_recall_pct": 86.04
+    },
+    "shadowkv_svd32_pre_rope": {
+      "attn_output_cosine": 0.89392,
+      "bytes_read_per_query_mib": 1024.0,
+      "gpu_kv_mib": 56.6,
+      "host_ram_mib": 3072.0,
+      "softmax_mass_captured_pct": 36.06,
+      "top32_exact_recall_pct": 94.09
+    }
+  },
+  "counterexample": {
+    "blocks": [
+      [
+        [
+          10,
+          -10
+        ],
+        [
+          -10,
+          10
+        ]
+      ],
+      [
+        [
+          7,
+          7
+        ],
+        [
+          -8,
+          -8
+        ]
+      ],
+      [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    ],
+    "query": [
+      1,
+      1
+    ],
+    "scores": [
+      {
+        "block": 0,
+        "midpoint_times_two": 0,
+        "true_max": 0,
+        "upper": 20
+      },
+      {
+        "block": 1,
+        "midpoint_times_two": -2,
+        "true_max": 14,
+        "upper": 14
+      },
+      {
+        "block": 2,
+        "midpoint_times_two": 24,
+        "true_max": 12,
+        "upper": 12
+      }
+    ],
+    "selected": [
+      0,
+      2
+    ],
+    "true_winner": 1
+  },
+  "decode_speed_ratio": 1.7032967032967035,
+  "disk_gib": 10.703,
+  "full_attention_kv_ratio": 2560.0,
+  "hkv_leading_hits": 8,
+  "hkv_ssm_plus_full_attention_mib": 71.55,
+  "identical_paired_probes": 8,
+  "peak_device_ratio": 1.8597029383274137,
+  "scope": "Author-receipt arithmetic and synthetic exact-integer counterexample only",
+  "source_sha256": {
+    "palimpsest/mlx_x0/l4_archive.py": "ccd001c445aa2741b0db69d6a0bb4fc371b6cccbfc765778503614d0090a2911",
+    "reports/phase8_qwen4_35b_1m_receipt.json": "186e698f511b67497ac1ca38158864dead29b14fc2a7453fbfaddbc07a1733ea",
+    "reports/phase8_qwen4_35b_stock_1m_receipt.json": "723efc103ffd6668f5e3a63a0a071400052d492d12f3333c882a6fdf348f5667",
+    "reports/phase9_groundbreaking_receipt.json": "202c250c25067c9484ab740e8d4862c46c09d2e4efb00facc034d1ef2f3993c0",
+    "scripts/44_eval_groundbreaking_proofs.py": "3a84a0fb5f75b42ca784d1945f73f5ce8484393750b33cf46ebf479c473813b6"
+  },
+  "stock_leading_hits": 8
+}

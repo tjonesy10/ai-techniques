@@ -144,7 +144,7 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 
 ## KV-cache research sources and tooling
 
-See [KV-cache research resources and validation plan](kv-cache-research-resources.md) for four maintainer-provided discovery and implementation resources, five primary-PDF reviews, pinned software revisions and a matched-quality experiment sequence.
+See [KV-cache research resources and validation plan](kv-cache-research-resources.md) for four maintainer-provided discovery and implementation resources, five primary-PDF reviews, pinned software revisions and a matched-quality experiment sequence. Also see [HorizonKV: disk-backed virtual attention](horizonkv-review.md) for the source audit and test design.
 
 ## Elastic recurrence and heterogeneous local inference
 

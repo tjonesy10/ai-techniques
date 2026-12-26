@@ -9,6 +9,8 @@ Maintainer supplied four complementary discovery and implementation resources on
 | [LMCache](https://github.com/LMCache/LMCache/tree/04f6f001c16428108db2de019562a505cfa61904) | Apache-2.0 source; standalone multiprocess cache serving, prefix and CacheBlend reuse, host/disk/remote tiers, transfers and instrumentation. Useful matched serving benchmark in [benchmark guide](https://github.com/LMCache/LMCache/blob/04f6f001c16428108db2de019562a505cfa61904/docs/source/getting_started/benchmarking.rst). | Example uses Qwen3-8B and substantial host RAM (66 GB L1), not a small CPU-ready system. Security design says authentication disabled without configured credentials, default insecure gRPC unencrypted; keep tests local with synthetic data. Tenant salt is not by itself proof of authorization. |
 | [Zefan Cai research](https://zefancai.com/research/) | Author-maintained catalog accessed Dec 26; useful for latent and looped computation, cache surgery, test-time learning and belief memory. | Publication labels include 2027 venues; verify primary version and publication status separately. Prefer text research to multimodal work. |
 
+An additional maintainer-provided implementation, [HorizonKV](horizonkv-review.md), explores query-dependent SSD-backed attention and persistent session reuse. Its reported hardware results have been inspected, and a static selection counterexample and receipt audit are included.
+
 ## Five primary paper reviews
 
 These are selected version-specific author findings, not independently reproduced.
