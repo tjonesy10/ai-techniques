@@ -1,0 +1,1668 @@
+{
+  "primary": "gpt-5.6-terra",
+  "strong_pair": "glm-5.2+gpt-5.6-terra",
+  "pair": "glm-5.2+gpt-5.6-terra",
+  "second": "glm-5.2",
+  "thresholds": {
+    "deepseek-v4-flash-0731": {
+      "accuracy": 0.6311787072243346,
+      "macro_balanced": 0.6252259499388243,
+      "threshold": 0.6
+    },
+    "deepseek-v4-flash-0731+gemini-3.1-pro": {
+      "accuracy": 0.7129277566539924,
+      "macro_balanced": 0.7067182840029398,
+      "threshold": 0.6
+    },
+    "deepseek-v4-flash-0731+glm-5.2": {
+      "accuracy": 0.7091254752851711,
+      "macro_balanced": 0.7152535751671287,
+      "threshold": 0.65
+    },
+    "deepseek-v4-flash-0731+gpt-5.6-terra": {
+      "accuracy": 0.7224334600760456,
+      "macro_balanced": 0.7259215235612272,
+      "threshold": 0.55
+    },
+    "gemini-3.1-pro": {
+      "accuracy": 0.7129277566539924,
+      "macro_balanced": 0.7063799204351845,
+      "threshold": 0.6
+    },
+    "gemini-3.1-pro+glm-5.2": {
+      "accuracy": 0.7281368821292775,
+      "macro_balanced": 0.7228224875075755,
+      "threshold": 0.6
+    },
+    "gemini-3.1-pro+gpt-5.6-terra": {
+      "accuracy": 0.7338403041825095,
+      "macro_balanced": 0.7329603381764542,
+      "threshold": 0.55
+    },
+    "glm-5.2": {
+      "accuracy": 0.7167300380228137,
+      "macro_balanced": 0.7160982106752406,
+      "threshold": 0.6
+    },
+    "glm-5.2+gpt-5.6-terra": {
+      "accuracy": 0.7490494296577946,
+      "macro_balanced": 0.752507804191966,
+      "threshold": 0.55
+    },
+    "gpt-5.6-terra": {
+      "accuracy": 0.7509505703422054,
+      "macro_balanced": 0.7506989208749012,
+      "threshold": 0.5
+    }
+  },
+  "utility": {
+    "0:0": -0.005847953216374269,
+    "0:1": -0.014598540145985401,
+    "0:2": 0.0,
+    "0:3": -0.005847953216374269,
+    "1:0": 0.005434782608695652,
+    "1:1": 0.007575757575757576,
+    "1:2": 0.0,
+    "1:3": 0.005434782608695652
+  },
+  "individual_pair": {
+    "deepseek-v4-flash-0731": {
+      "classification": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              80,
+              20
+            ],
+            [
+              57,
+              43
+            ]
+          ],
+          "accuracy": 0.615,
+          "balanced": 0.615
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              74,
+              26
+            ],
+            [
+              57,
+              43
+            ]
+          ],
+          "accuracy": 0.585,
+          "balanced": 0.585
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              81,
+              19
+            ],
+            [
+              62,
+              38
+            ]
+          ],
+          "accuracy": 0.595,
+          "balanced": 0.595
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              235,
+              65
+            ],
+            [
+              176,
+              124
+            ]
+          ],
+          "accuracy": 0.5983333333333334,
+          "balanced": 0.5983333333333334
+        },
+        "macro_balanced": 0.5983333333333333
+      },
+      "continuous": {
+        "iclr2025": {
+          "pearson": 0.2610245223262212,
+          "mae": 0.1419074074074074
+        },
+        "icml2025": {
+          "pearson": 0.4512246113122315,
+          "mae": 0.13414583333333333
+        },
+        "neurips2023": {
+          "pearson": 0.4708468830296558,
+          "mae": 0.09737962962962962
+        },
+        "pooled": {
+          "pearson": 0.4010607866717056,
+          "mae": 0.12447762345679014
+        }
+      }
+    },
+    "gemini-3.1-pro": {
+      "classification": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              67,
+              33
+            ],
+            [
+              29,
+              71
+            ]
+          ],
+          "accuracy": 0.69,
+          "balanced": 0.69
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              49,
+              51
+            ],
+            [
+              15,
+              85
+            ]
+          ],
+          "accuracy": 0.67,
+          "balanced": 0.6699999999999999
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              56,
+              44
+            ],
+            [
+              14,
+              86
+            ]
+          ],
+          "accuracy": 0.71,
+          "balanced": 0.71
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              172,
+              128
+            ],
+            [
+              58,
+              242
+            ]
+          ],
+          "accuracy": 0.69,
+          "balanced": 0.69
+        },
+        "macro_balanced": 0.69
+      },
+      "continuous": {
+        "iclr2025": {
+          "pearson": 0.39588073040071436,
+          "mae": 0.18846296296296297
+        },
+        "icml2025": {
+          "pearson": 0.46170823128990623,
+          "mae": 0.20089583333333338
+        },
+        "neurips2023": {
+          "pearson": 0.6098764609815318,
+          "mae": 0.16958333333333336
+        },
+        "pooled": {
+          "pearson": 0.4650079305808806,
+          "mae": 0.18631404320987655
+        }
+      }
+    },
+    "glm-5.2": {
+      "classification": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              61,
+              39
+            ],
+            [
+              25,
+              75
+            ]
+          ],
+          "accuracy": 0.68,
+          "balanced": 0.6799999999999999
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              50,
+              50
+            ],
+            [
+              25,
+              75
+            ]
+          ],
+          "accuracy": 0.625,
+          "balanced": 0.625
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              68,
+              32
+            ],
+            [
+              32,
+              68
+            ]
+          ],
+          "accuracy": 0.68,
+          "balanced": 0.68
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              179,
+              121
+            ],
+            [
+              82,
+              218
+            ]
+          ],
+          "accuracy": 0.6616666666666666,
+          "balanced": 0.6616666666666666
+        },
+        "macro_balanced": 0.6616666666666666
+      },
+      "continuous": {
+        "iclr2025": {
+          "pearson": 0.36657053814691504,
+          "mae": 0.1761296296296296
+        },
+        "icml2025": {
+          "pearson": 0.27663999358118396,
+          "mae": 0.1922291666666667
+        },
+        "neurips2023": {
+          "pearson": 0.4993039585694748,
+          "mae": 0.1386574074074074
+        },
+        "pooled": {
+          "pearson": 0.3654509703368874,
+          "mae": 0.1690054012345679
+        }
+      }
+    },
+    "gpt-5.6-terra": {
+      "classification": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              90,
+              10
+            ],
+            [
+              47,
+              53
+            ]
+          ],
+          "accuracy": 0.715,
+          "balanced": 0.7150000000000001
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              91,
+              9
+            ],
+            [
+              80,
+              20
+            ]
+          ],
+          "accuracy": 0.555,
+          "balanced": 0.555
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              91,
+              9
+            ],
+            [
+              71,
+              29
+            ]
+          ],
+          "accuracy": 0.6,
+          "balanced": 0.6
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              272,
+              28
+            ],
+            [
+              198,
+              102
+            ]
+          ],
+          "accuracy": 0.6233333333333333,
+          "balanced": 0.6233333333333333
+        },
+        "macro_balanced": 0.6233333333333334
+      },
+      "continuous": {
+        "iclr2025": {
+          "pearson": 0.40139787924637765,
+          "mae": 0.1195740740740741
+        },
+        "icml2025": {
+          "pearson": 0.3371678442980805,
+          "mae": 0.22239583333333335
+        },
+        "neurips2023": {
+          "pearson": 0.4596481753398831,
+          "mae": 0.13711243386243388
+        },
+        "pooled": {
+          "pearson": 0.37838366435786197,
+          "mae": 0.15969411375661374
+        }
+      }
+    },
+    "deepseek-v4-flash-0731+gemini-3.1-pro": {
+      "classification": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              62,
+              38
+            ],
+            [
+              24,
+              76
+            ]
+          ],
+          "accuracy": 0.69,
+          "balanced": 0.69
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              43,
+              57
+            ],
+            [
+              14,
+              86
+            ]
+          ],
+          "accuracy": 0.645,
+          "balanced": 0.645
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              56,
+              44
+            ],
+            [
+              17,
+              83
+            ]
+          ],
+          "accuracy": 0.695,
+          "balanced": 0.6950000000000001
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              161,
+              139
+            ],
+            [
+              55,
+              245
+            ]
+          ],
+          "accuracy": 0.6766666666666666,
+          "balanced": 0.6766666666666666
+        },
+        "macro_balanced": 0.6766666666666667
+      },
+      "continuous": {
+        "iclr2025": {
+          "pearson": 0.40035349580168267,
+          "mae": 0.14233333333333334
+        },
+        "icml2025": {
+          "pearson": 0.5581119227571467,
+          "mae": 0.14164583333333333
+        },
+        "neurips2023": {
+          "pearson": 0.6370790050222138,
+          "mae": 0.11350925925925927
+        },
+        "pooled": {
+          "pearson": 0.519168877312476,
+          "mae": 0.13249614197530865
+        }
+      }
+    },
+    "deepseek-v4-flash-0731+glm-5.2": {
+      "classification": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              64,
+              36
+            ],
+            [
+              22,
+              78
+            ]
+          ],
+          "accuracy": 0.71,
+          "balanced": 0.71
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              84,
+              16
+            ],
+            [
+              62,
+              38
+            ]
+          ],
+          "accuracy": 0.61,
+          "balanced": 0.61
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              81,
+              19
+            ],
+            [
+              55,
+              45
+            ]
+          ],
+          "accuracy": 0.63,
+          "balanced": 0.63
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              229,
+              71
+            ],
+            [
+              139,
+              161
+            ]
+          ],
+          "accuracy": 0.65,
+          "balanced": 0.6499999999999999
+        },
+        "macro_balanced": 0.65
+      },
+      "continuous": {
+        "iclr2025": {
+          "pearson": 0.3676245189567705,
+          "mae": 0.14764814814814817
+        },
+        "icml2025": {
+          "pearson": 0.45290586886617085,
+          "mae": 0.14539583333333334
+        },
+        "neurips2023": {
+          "pearson": 0.5617168756823666,
+          "mae": 0.10715740740740742
+        },
+        "pooled": {
+          "pearson": 0.4545728580953631,
+          "mae": 0.13340046296296298
+        }
+      }
+    },
+    "deepseek-v4-flash-0731+gpt-5.6-terra": {
+      "classification": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              76,
+              24
+            ],
+            [
+              35,
+              65
+            ]
+          ],
+          "accuracy": 0.705,
+          "balanced": 0.7050000000000001
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              94,
+              6
+            ],
+            [
+              89,
+              11
+            ]
+          ],
+          "accuracy": 0.525,
+          "balanced": 0.525
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              89,
+              11
+            ],
+            [
+              64,
+              36
+            ]
+          ],
+          "accuracy": 0.625,
+          "balanced": 0.625
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              259,
+              41
+            ],
+            [
+              188,
+              112
+            ]
+          ],
+          "accuracy": 0.6183333333333333,
+          "balanced": 0.6183333333333333
+        },
+        "macro_balanced": 0.6183333333333333
+      },
+      "continuous": {
+        "iclr2025": {
+          "pearson": 0.3838588618763426,
+          "mae": 0.10544444444444447
+        },
+        "icml2025": {
+          "pearson": 0.49511423715779185,
+          "mae": 0.11689583333333334
+        },
+        "neurips2023": {
+          "pearson": 0.5375977235957907,
+          "mae": 0.07856481481481482
+        },
+        "pooled": {
+          "pearson": 0.46430249041055544,
+          "mae": 0.10030169753086421
+        }
+      }
+    },
+    "gemini-3.1-pro+glm-5.2": {
+      "classification": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              55,
+              45
+            ],
+            [
+              16,
+              84
+            ]
+          ],
+          "accuracy": 0.695,
+          "balanced": 0.6950000000000001
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              39,
+              61
+            ],
+            [
+              11,
+              89
+            ]
+          ],
+          "accuracy": 0.64,
+          "balanced": 0.64
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              54,
+              46
+            ],
+            [
+              11,
+              89
+            ]
+          ],
+          "accuracy": 0.715,
+          "balanced": 0.7150000000000001
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              148,
+              152
+            ],
+            [
+              38,
+              262
+            ]
+          ],
+          "accuracy": 0.6833333333333333,
+          "balanced": 0.6833333333333333
+        },
+        "macro_balanced": 0.6833333333333335
+      },
+      "continuous": {
+        "iclr2025": {
+          "pearson": 0.43314499672421913,
+          "mae": 0.15875925925925927
+        },
+        "icml2025": {
+          "pearson": 0.4500805684133154,
+          "mae": 0.18047916666666666
+        },
+        "neurips2023": {
+          "pearson": 0.6160295425937853,
+          "mae": 0.1396388888888889
+        },
+        "pooled": {
+          "pearson": 0.48129076860788494,
+          "mae": 0.15962577160493827
+        }
+      }
+    },
+    "gemini-3.1-pro+gpt-5.6-terra": {
+      "classification": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              68,
+              32
+            ],
+            [
+              29,
+              71
+            ]
+          ],
+          "accuracy": 0.695,
+          "balanced": 0.6950000000000001
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              92,
+              8
+            ],
+            [
+              81,
+              19
+            ]
+          ],
+          "accuracy": 0.555,
+          "balanced": 0.555
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              75,
+              25
+            ],
+            [
+              40,
+              60
+            ]
+          ],
+          "accuracy": 0.675,
+          "balanced": 0.675
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              235,
+              65
+            ],
+            [
+              150,
+              150
+            ]
+          ],
+          "accuracy": 0.6416666666666667,
+          "balanced": 0.6416666666666666
+        },
+        "macro_balanced": 0.6416666666666667
+      },
+      "continuous": {
+        "iclr2025": {
+          "pearson": 0.44053961239978146,
+          "mae": 0.12276984126984129
+        },
+        "icml2025": {
+          "pearson": 0.4967234035778099,
+          "mae": 0.1110625
+        },
+        "neurips2023": {
+          "pearson": 0.6096442507368556,
+          "mae": 0.09100925925925928
+        },
+        "pooled": {
+          "pearson": 0.505702848881604,
+          "mae": 0.10828053350970018
+        }
+      }
+    },
+    "glm-5.2+gpt-5.6-terra": {
+      "classification": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              60,
+              40
+            ],
+            [
+              21,
+              79
+            ]
+          ],
+          "accuracy": 0.695,
+          "balanced": 0.6950000000000001
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              94,
+              6
+            ],
+            [
+              84,
+              16
+            ]
+          ],
+          "accuracy": 0.55,
+          "balanced": 0.5499999999999999
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              77,
+              23
+            ],
+            [
+              42,
+              58
+            ]
+          ],
+          "accuracy": 0.675,
+          "balanced": 0.675
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              231,
+              69
+            ],
+            [
+              147,
+              153
+            ]
+          ],
+          "accuracy": 0.64,
+          "balanced": 0.64
+        },
+        "macro_balanced": 0.64
+      },
+      "continuous": {
+        "iclr2025": {
+          "pearson": 0.43825555047322406,
+          "mae": 0.10862169312169315
+        },
+        "icml2025": {
+          "pearson": 0.38643197697558107,
+          "mae": 0.11143750000000001
+        },
+        "neurips2023": {
+          "pearson": 0.5664702805934494,
+          "mae": 0.07541666666666667
+        },
+        "pooled": {
+          "pearson": 0.45252843394879594,
+          "mae": 0.0984919532627866
+        }
+      }
+    }
+  },
+  "agreement": {
+    "iclr2025": {
+      "n": 200,
+      "agree": 129,
+      "agree_correct": 104,
+      "coverage": 0.645,
+      "agree_accuracy": 0.8062015503875969,
+      "both_wrong": 0.125,
+      "independent_product": 0.09119999999999999,
+      "phi": 0.1605135884120768
+    },
+    "icml2025": {
+      "n": 200,
+      "agree": 90,
+      "agree_correct": 63,
+      "coverage": 0.45,
+      "agree_accuracy": 0.7,
+      "both_wrong": 0.135,
+      "independent_product": 0.166875,
+      "phi": -0.1324854099307492
+    },
+    "neurips2023": {
+      "n": 200,
+      "agree": 112,
+      "agree_correct": 84,
+      "coverage": 0.56,
+      "agree_accuracy": 0.75,
+      "both_wrong": 0.14,
+      "independent_product": 0.128,
+      "phi": 0.05251050315105058
+    },
+    "pooled": {
+      "n": 600,
+      "agree": 331,
+      "agree_correct": 251,
+      "coverage": 0.5516666666666666,
+      "agree_accuracy": 0.7583081570996979,
+      "both_wrong": 0.13333333333333333,
+      "independent_product": 0.12743888888888888,
+      "phi": 0.02571059258814408
+    }
+  },
+  "partial": {
+    "margin": {
+      "metrics": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              71,
+              29
+            ],
+            [
+              28,
+              72
+            ]
+          ],
+          "accuracy": 0.715,
+          "balanced": 0.715
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              94,
+              6
+            ],
+            [
+              84,
+              16
+            ]
+          ],
+          "accuracy": 0.55,
+          "balanced": 0.5499999999999999
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              81,
+              19
+            ],
+            [
+              51,
+              49
+            ]
+          ],
+          "accuracy": 0.65,
+          "balanced": 0.65
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              246,
+              54
+            ],
+            [
+              163,
+              137
+            ]
+          ],
+          "accuracy": 0.6383333333333333,
+          "balanced": 0.6383333333333333
+        },
+        "macro_balanced": 0.6383333333333333
+      },
+      "calls": 900
+    },
+    "value": {
+      "metrics": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              89,
+              11
+            ],
+            [
+              48,
+              52
+            ]
+          ],
+          "accuracy": 0.705,
+          "balanced": 0.7050000000000001
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              94,
+              6
+            ],
+            [
+              84,
+              16
+            ]
+          ],
+          "accuracy": 0.55,
+          "balanced": 0.5499999999999999
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              88,
+              12
+            ],
+            [
+              62,
+              38
+            ]
+          ],
+          "accuracy": 0.63,
+          "balanced": 0.63
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              271,
+              29
+            ],
+            [
+              194,
+              106
+            ]
+          ],
+          "accuracy": 0.6283333333333333,
+          "balanced": 0.6283333333333333
+        },
+        "macro_balanced": 0.6283333333333333
+      },
+      "calls": 900
+    },
+    "hash-0": {
+      "metrics": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              74,
+              26
+            ],
+            [
+              31,
+              69
+            ]
+          ],
+          "accuracy": 0.715,
+          "balanced": 0.715
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              93,
+              7
+            ],
+            [
+              83,
+              17
+            ]
+          ],
+          "accuracy": 0.55,
+          "balanced": 0.55
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              82,
+              18
+            ],
+            [
+              55,
+              45
+            ]
+          ],
+          "accuracy": 0.635,
+          "balanced": 0.635
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              249,
+              51
+            ],
+            [
+              169,
+              131
+            ]
+          ],
+          "accuracy": 0.6333333333333333,
+          "balanced": 0.6333333333333333
+        },
+        "macro_balanced": 0.6333333333333333
+      },
+      "calls": 900
+    },
+    "hash-1": {
+      "metrics": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              75,
+              25
+            ],
+            [
+              36,
+              64
+            ]
+          ],
+          "accuracy": 0.695,
+          "balanced": 0.6950000000000001
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              91,
+              9
+            ],
+            [
+              81,
+              19
+            ]
+          ],
+          "accuracy": 0.55,
+          "balanced": 0.55
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              85,
+              15
+            ],
+            [
+              56,
+              44
+            ]
+          ],
+          "accuracy": 0.645,
+          "balanced": 0.645
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              251,
+              49
+            ],
+            [
+              173,
+              127
+            ]
+          ],
+          "accuracy": 0.63,
+          "balanced": 0.63
+        },
+        "macro_balanced": 0.63
+      },
+      "calls": 900
+    },
+    "hash-2": {
+      "metrics": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              77,
+              23
+            ],
+            [
+              30,
+              70
+            ]
+          ],
+          "accuracy": 0.735,
+          "balanced": 0.735
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              92,
+              8
+            ],
+            [
+              82,
+              18
+            ]
+          ],
+          "accuracy": 0.55,
+          "balanced": 0.55
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              83,
+              17
+            ],
+            [
+              57,
+              43
+            ]
+          ],
+          "accuracy": 0.63,
+          "balanced": 0.63
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              252,
+              48
+            ],
+            [
+              169,
+              131
+            ]
+          ],
+          "accuracy": 0.6383333333333333,
+          "balanced": 0.6383333333333333
+        },
+        "macro_balanced": 0.6383333333333333
+      },
+      "calls": 900
+    },
+    "hash-3": {
+      "metrics": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              72,
+              28
+            ],
+            [
+              38,
+              62
+            ]
+          ],
+          "accuracy": 0.67,
+          "balanced": 0.6699999999999999
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              93,
+              7
+            ],
+            [
+              82,
+              18
+            ]
+          ],
+          "accuracy": 0.555,
+          "balanced": 0.555
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              84,
+              16
+            ],
+            [
+              54,
+              46
+            ]
+          ],
+          "accuracy": 0.65,
+          "balanced": 0.65
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              249,
+              51
+            ],
+            [
+              174,
+              126
+            ]
+          ],
+          "accuracy": 0.625,
+          "balanced": 0.625
+        },
+        "macro_balanced": 0.625
+      },
+      "calls": 900
+    },
+    "hash-4": {
+      "metrics": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              76,
+              24
+            ],
+            [
+              32,
+              68
+            ]
+          ],
+          "accuracy": 0.72,
+          "balanced": 0.72
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              93,
+              7
+            ],
+            [
+              83,
+              17
+            ]
+          ],
+          "accuracy": 0.55,
+          "balanced": 0.55
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              86,
+              14
+            ],
+            [
+              57,
+              43
+            ]
+          ],
+          "accuracy": 0.645,
+          "balanced": 0.645
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              255,
+              45
+            ],
+            [
+              172,
+              128
+            ]
+          ],
+          "accuracy": 0.6383333333333333,
+          "balanced": 0.6383333333333333
+        },
+        "macro_balanced": 0.6383333333333333
+      },
+      "calls": 900
+    },
+    "hash-5": {
+      "metrics": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              79,
+              21
+            ],
+            [
+              34,
+              66
+            ]
+          ],
+          "accuracy": 0.725,
+          "balanced": 0.7250000000000001
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              92,
+              8
+            ],
+            [
+              82,
+              18
+            ]
+          ],
+          "accuracy": 0.55,
+          "balanced": 0.55
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              85,
+              15
+            ],
+            [
+              61,
+              39
+            ]
+          ],
+          "accuracy": 0.62,
+          "balanced": 0.62
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              256,
+              44
+            ],
+            [
+              177,
+              123
+            ]
+          ],
+          "accuracy": 0.6316666666666667,
+          "balanced": 0.6316666666666667
+        },
+        "macro_balanced": 0.6316666666666667
+      },
+      "calls": 900
+    },
+    "hash-6": {
+      "metrics": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              78,
+              22
+            ],
+            [
+              33,
+              67
+            ]
+          ],
+          "accuracy": 0.725,
+          "balanced": 0.7250000000000001
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              91,
+              9
+            ],
+            [
+              82,
+              18
+            ]
+          ],
+          "accuracy": 0.545,
+          "balanced": 0.545
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              85,
+              15
+            ],
+            [
+              56,
+              44
+            ]
+          ],
+          "accuracy": 0.645,
+          "balanced": 0.645
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              254,
+              46
+            ],
+            [
+              171,
+              129
+            ]
+          ],
+          "accuracy": 0.6383333333333333,
+          "balanced": 0.6383333333333333
+        },
+        "macro_balanced": 0.6383333333333333
+      },
+      "calls": 900
+    },
+    "hash-7": {
+      "metrics": {
+        "iclr2025": {
+          "n": 200,
+          "confusion": [
+            [
+              73,
+              27
+            ],
+            [
+              34,
+              66
+            ]
+          ],
+          "accuracy": 0.695,
+          "balanced": 0.6950000000000001
+        },
+        "icml2025": {
+          "n": 200,
+          "confusion": [
+            [
+              92,
+              8
+            ],
+            [
+              82,
+              18
+            ]
+          ],
+          "accuracy": 0.55,
+          "balanced": 0.55
+        },
+        "neurips2023": {
+          "n": 200,
+          "confusion": [
+            [
+              83,
+              17
+            ],
+            [
+              59,
+              41
+            ]
+          ],
+          "accuracy": 0.62,
+          "balanced": 0.62
+        },
+        "pooled": {
+          "n": 600,
+          "confusion": [
+            [
+              248,
+              52
+            ],
+            [
+              175,
+              125
+            ]
+          ],
+          "accuracy": 0.6216666666666667,
+          "balanced": 0.6216666666666667
+        },
+        "macro_balanced": 0.6216666666666667
+      },
+      "calls": 900
+    }
+  },
+  "cal_n": 526,
+  "test_n": 600,
+  "lineage": {
+    "iclr2021": {
+      "manifest": 296,
+      "coalesced_duplicate": 0,
+      "included": 200,
+      "withdraw": 96
+    },
+    "iclr2022": {
+      "manifest": 225,
+      "withdraw": 80,
+      "coalesced_duplicate": 0,
+      "included": 145
+    },
+    "neurips2022": {
+      "manifest": 183,
+      "coalesced_duplicate": 0,
+      "included": 181,
+      "missing": 2
+    },
+    "iclr2025": {
+      "manifest": 300,
+      "coalesced_duplicate": 0,
+      "included": 200,
+      "withdraw": 100
+    },
+    "neurips2023": {
+      "manifest": 200,
+      "coalesced_duplicate": 0,
+      "included": 200
+    },
+    "icml2025": {
+      "manifest": 200,
+      "coalesced_duplicate": 0,
+      "included": 200
+    }
+  },
+  "random_mean_balanced": 0.6320833333333333,
+  "gates": {
+    "full_gain": false,
+    "venue_retention": true,
+    "partial_gain": false,
+    "authority": true,
+    "repeat": true
+  },
+  "controls": {
+    "source-key": true,
+    "label": true,
+    "threshold": true,
+    "extra-call": true,
+    "decision": true,
+    "overlap": true
+  },
+  "timing": {
+    "seconds": 0.361088345999633,
+    "peak_kib": 42080
+  },
+  "repeat_timing": {
+    "seconds": 0.3318281149995528,
+    "peak_kib": 42084
+  },
+  "audit_s": 0.2975304159999723,
+  "audit_peak_kib": 49244
+}

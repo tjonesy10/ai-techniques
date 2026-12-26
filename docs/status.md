@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X130](../runs/X130-heldout-001/README.md) actual four-provider score traces, 526 earlier cal/600 contemporary heldout. Frozen primary374/600 vs pair384/600, margin383/600 at900 vs hash379.25 average; gain gates fail. 80/331 unanimous errors against venue label. Actual score ranking shifted on contemporary venues. Next raw evidence archival and replay.
+
 - Latest completed work: [X129](../runs/X129-dev-001/README.md) asynchronous dispatch budgets, independent/correlated simulated review error and delay. Independent timely single 962 correct/92 wrong vs dual412/5; throughput gate failed. Correlated timely dual wrong fraction 6.93% vs single8.44%; stale results always charged and blocked. 159,872 independent outcomes, 12/12 exits. Next actual published score traces.
 
 - Latest completed work: [X128](../runs/X128-dev-001/README.md) executable local evidence board, 622 scopes. Ranked 142 correct reviewed releases vs hash 116 at 156 simulated reviews each, zero wrong by annotation oracle; forced model 77 wrong. 151 unique source requests and 622 stale blocks per policy, 12/12 local process exits, 8,066 event outcomes verified. Next review error/delay and text-work integration.
