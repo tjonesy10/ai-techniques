@@ -102,3 +102,9 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 - **Resource ID:** R-aitqa. [IBM airline report table QA dataset, pinned](https://github.com/IBM/AITQA/tree/0efa4da837884479754f76c31202bd27142c2406), [paper](https://arxiv.org/abs/2106.12944v1). 515 questions, 113 released tables; explicit row/column paths. Paper lists 116 tables; source mismatch documented.
 - **License:** CDLA-Sharing-1.0; local computational use, aggregate results only. Questions provide answer strings, not cell coordinates. No third-party code run.
 - **Plan:** [X193](airline-table-hierarchy-protocol.md), full fresh census, data-shape errors held, no target fitting. Separate exact value retrieval and inferred unique source-cell matching.
+
+## SciFact scientific source evidence
+
+- **Resource ID:** R-scifact. [Official source](https://github.com/allenai/scifact/tree/68b98a56d93e0f9da0d2aab4e6c3294699a0f72e), [paper](https://arxiv.org/abs/2004.14974v2); dataset archive [official release](https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz) SHA256 11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be. 809 train, 300 labeled development, 5183 abstracts.
+- **License:** claims/annotations CC BY 4.0, abstracts S2ORC ODC-BY 1.0, code Apache-2.0. Local computational use only; no code run.
+- **Plan:** [X196](scientific-rationale-retrieval-protocol.md), evidence retrieval only; not a scientific truth or clinical classifier.
