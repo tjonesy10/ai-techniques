@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 59 |
 | `experiments` | 203 |
 | `discoveries` | 27 |
-| `runs` | 195 |
+| `runs` | 196 |
 | `preregistrations` | 203 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 203 (9 planned, 60 development completed, 39 held-out completed). Runs: 195 (191 completed, 4 aborted).
+Experiments: 203 (8 planned, 60 development completed, 39 held-out completed). Runs: 196 (192 completed, 4 aborted).
 
 ## Negative and cautionary results
 
@@ -261,5 +261,5 @@ A negative result is retained; it is not a missing experiment.
 | X199 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Fixed flat paragraph BM25, same serialized source units and byte budgets. | Hierarchical source paragraph retrieval under fixed bytes | 3/4 gates. Hard 619 vs flat 662/1228 complete at 4KB, -3.50pp; 44.81% fewer score evaluations and 12.04% fewer bytes. Heading descriptive 690; soft 689. | not recorded | [run](../runs/X199-heldout-001/README.md) · [protocol](paper-hierarchical-retrieval-protocol.md) |
 | X200 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X199 methods: heading-enriched paragraph BM25 on unseen QASPER dev | Tiny learned scientific evidence ranker on disjoint papers | 3/4 gates: rich 472 vs heading423/800 (+6.125pp), 44 vs35 multi; +10.11% bytes narrowly fails 10% gate. 16512 coefficient bytes; exact repeat. | not recorded | [run](../runs/X200-heldout-001/README.md) · [protocol](learned-paper-evidence-protocol.md) |
 | X201 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Title-enriched sentence BM25 on fresh full HotpotQA distractor dev; same exact source units | Frozen scientific evidence ranking and exact-title graph transfer | 4/4 gates: graph 4076 vs title3374/7404 at 1024B (+9.48pp), bytes +0.086%, bridge subset +10.63pp. Frozen numeric3719 vs rich3529 descriptive. | not recorded | [run](../runs/X201-heldout-001/README.md) · [protocol](bridge-evidence-transfer-protocol.md) |
-| X202 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X197/X198 same exact model/input; singleton and fixed shape replicated control | Isolate dynamic quantized inference padding and peer composition | planned | — | planned; no run |
+| X202 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | X197/X198 same exact model/input; singleton and fixed shape replicated control | Isolate dynamic quantized inference padding and peer composition | 1/2 gates. Primary short vs long peers 4/48 flips below5; padding only5, replicated vs short7, replicated vs long3; row permutation 384/384 bit-exact, padded singleton vs replica identical. | not recorded | [run](../runs/X202-heldout-001/README.md) · [protocol](quantized-peer-sensitivity-protocol.md) |
 | X203 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q1… | Strongest frozen numeric, one-hop graph and two-hop graph on fresh MuSiQue answerable dev | Frozen text specialist + bounded two-hop symbolic evidence graph | planned | — | planned; no run |

@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X202](../runs/X202-heldout-001/README.md): 48 fixed anchor inputs, padded singleton vs tight5 decision flips; fixed256 batch short vs long4 (primary >=5 fails), repeated same input vs short7; padded singleton vs replicated and 384/384 reordered peer rows exact. 576 batches/3,264 rows audited, six controls/exact repeat. Execution profiles must be qualified; compare actual FP/static quantization next if available.
+
 - [X201](../runs/X201-heldout-001/README.md): fresh HotpotQA distractor 7,405 questions/7,404 eligible; exact title bridge 4,076 vs title3,374 at 1024B (+9.48pp) with +0.086% bytes; 4/4 gates, 1.53M scores/88,860 outcomes audited, six corruptions/exact repeat. Frozen numeric3,719 beats rich3,529; no actual answer or fullwiki claim. Next causal quantized batching X202, and graph evidence transfer on distinct task.
 
 - [X200](../runs/X200-heldout-001/README.md): 888 train/281 fresh dev papers, 800 eligible; rich 16,512 B coefficients 472 vs heading423 complete (+6.125pp), multi 44 vs35, bytes +10.11% narrowly fails 10% threshold (3/4). Numeric433 at similar bytes. 100,744 training rows, 186,180 dev scores, 8,040 outcomes audited/six corruptions; exact repeat. Next frozen transfer and graph retrieval on fresh multi-document data.
