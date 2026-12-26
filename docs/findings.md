@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 43 |
 | `experiments` | 144 |
 | `discoveries` | 25 |
-| `runs` | 137 |
+| `runs` | 138 |
 | `preregistrations` | 144 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 144 (8 planned, 60 development completed, 39 held-out completed). Runs: 137 (135 completed, 2 aborted).
+Experiments: 144 (7 planned, 60 development completed, 39 held-out completed). Runs: 138 (136 completed, 2 aborted).
 
 ## Negative and cautionary results
 
@@ -203,4 +203,4 @@ A negative result is retained; it is not a missing experiment.
 | X141 | C | — | Q03 Memory; Q07 Persistent work; Q13 Computational and operational efficiency;… | Exact flat BM25 postings, flat dense, RRF, dense prefix top16, chrono centroid vs semantic groups and exact bounds. | Semantic embedding hierarchy vs chronological and flat text retrieval | Semantic grouping improves recall@5 .6667 vs chrono .5769 but loses to flat16 .9005 and postings .8972. Exact semantic bound preserves top10 but more lookups than scan. Three of five component gates pass; no hierarchy i… | Candidate 27.778s peak2493552KiB incl 20.434s session encoding; repeat 26.998s; audit 6.897s. Postings query 4.06ms vs flat dense+BM25 5.41ms plus embedding. | [run](../runs/X141-heldout-001/README.md) · [protocol](semantic-hierarchical-retrieval-protocol.md) |
 | X142 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Fixed short P0 prompt, development-selected one of four contexts, lexical match; both-order agreement. | Frozen 135M model development-only prompt selection and constrained proposals | P2 gains 43 both-order correct by near-universal abstention, 0/48 relevant; 2 of 4 gates pass, no utility or selective gate. P0 agrees on 33 wrong drafted choices. | Dev 82.408s; test 104.995s; dev/test repeats 80.840/92.272s; test peak 1253216 KiB. Actual prompt tokens recorded. | [run](../runs/X142-heldout-001/README.md) · [protocol](frozen-prompt-selection-protocol.md) |
 | X143 | D | — | Q03 Memory; Q05 Creativity; Q13 Computational and operational efficiency; Q14 C… | Same FP32 frozen checkpoint and cache; BF16 and symmetric INT8 reference cache storage with FP32 reconstruction. | Frozen 135M model persistent KV precision and whole-process memory | negative | Preparation 9.24s; initial scoring arms 39.07/38.93/34.43s; repeat 39.78/39.09/42.46s. Peak scoring RSS 1,260,560 KiB, preparation 2,873,744 KiB; failed preflight and audit includ… | [run](../runs/X143-heldout-001/README.md) · [protocol](kv-precision-ram-protocol.md) |
-| X144 | — | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Exact full precision, dense Gaussian QJL, single RHT and Gaussian-Hadamard prototype. | Paired Fast QJL estimator and attention distortion diagnostic | planned | — | planned; no run |
+| X144 | D | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Exact full precision, dense Gaussian QJL, single RHT and Gaussian-Hadamard prototype. | Paired Fast QJL estimator and attention distortion diagnostic | negative | Candidate 4.132s, repeat 3.935s, peak 26,696 KiB; independent audit completed; exact receipt checksum repeated. Arm timings exclude operator generation and JSON I/O, shared genera… | [run](../runs/X144-heldout-001/README.md) · [protocol](fast-qjl-protocol.md) |
