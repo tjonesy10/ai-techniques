@@ -86,7 +86,7 @@ def main():
             arm=(rec['scope'],rec['cap'],rec['policy'],rec['noisy']);assert arm in expected_arms and arm not in seen;seen.add(arm)
             gated=gate if rec['scope']=='fixed' else loose
             exact,released=verify(rec,q,row,candidates,gold,gated)
-            d=counts[arm];d.update(n=1,eligible=int(gold is not None),released=int(released),exact=int(exact),wrong=int(released and not exact),units=rec['units'],other_units=rec['units'] if gold is None else 0,eligible_units=rec['units'] if gold is not None else 0,other_released=int(released and gold is None),**{rec['status']:1})
+            d=counts[arm];d.update(n=1,eligible=int(gold is not None),released=int(released),exact=int(exact),wrong=int(released and not exact),units=rec['units'],other_units=rec['units'] if gold is None else 0,eligible_units=rec['units'] if gold is not None else 0,other_released=int(released and gold is None),**{'status_'+rec['status']:1})
             events+=rec['units']
             if not rec['noisy']:assert not released or exact
             if not corruptions and released and exact and rec['cap']>=6 and not rec['noisy']:

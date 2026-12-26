@@ -16,12 +16,13 @@
   "registered_commit": "257c7e35958c9cb5abc900aba6b893a3671882f9",
   "implementation_hashes": {
     "tools/x192_run.py": "dae9967d5ad078039fca56c99f4ef0279f7d835908cf501a25205b3aa63a74f7",
-    "tools/x192_audit.py": "bfc764a4ac6538efaf7387d35c9ce3d8733500e278e30667135e831a18d17548",
+    "tools/x192_audit.py": "adcdbd85eb9808435d6d841e73395f677d3b7c6f7c2581710614502e2ea67c83",
     "tools/x191_run.py": "a282ae6e6c73712867eef5f11f0487bbf38a63f18935613636ae333fc04169c4",
     "tools/x190_audit.py": "df539f6281912249220113191109c7985b39b10c25892f684e44f8b19d60a228",
     "tools/x189_audit.py": "0cd2db862116420d2414a73d6b49d29fa855c60f7b8dad5f2c9907c7853e3098",
     "docs/budgeted-source-clarification-protocol.md": "9afac6395c31371eba8caac53efdaea61e5a00f3342af7d5b52f40f0cb334179"
   },
   "initial_freeze": "1a2cff5141c13470fc3c38cac84f7a6538ffc92a",
-  "initial_audit_failure": "X189 audit expected actual dict without X191 calibrated field; assertion on first row. Adapter now separately verifies calibrated field, unchanged candidate policies and gates."
+  "initial_audit_failure": "X189 audit expected actual dict without X191 calibrated field; assertion on first row. Adapter now separately verifies calibrated field, unchanged candidate policies and gates.",
+  "second_audit_failure": "Counter keyword collision between released metric and released status; prefix status keys, no change to decisions or acceptance."
 }
