@@ -2,6 +2,10 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X287 scalable symbolic projection](../runs/X287-dev-001/README.md): all 72 outputs matched 3,093,832 independent assignments. Original/hidden DP transition reduction 90.7%/94.5%; CPU speedups 8.97x/17.43x; gates True/True. Five controls. No model calls or power.
+
+- [X286 query-aware clarification](../runs/X286-dev-001/README.md): 16 ambiguous-state/fixed-query cases; state heuristic 29/64, diversity 53/64, exact64/64. Both-order Dory 0→0/16; Inkling 0→0/16; gates False/False. Eight controls. Next scalable projection, external matched dialogue. No power.
+
 - [Cale circuit carving and cartridges](programmable-circuit-cartridges.md): new maintainer source, primary code/card/repository pins. One trace 16/24 vs generic5/24, teacher23/24 reported; 83.3% OOD loop rate and 161M routed is not total model. Static audit: all 24 math answer keys independently derived; raw model outputs not found in inspected public inventories, prefix-grading weakness identified. Matched-budget reproduction ladder; no weights or model execution.
 
 - [X285 independent transfer](../runs/X285-heldout-001/README.md): 2,600 UMWP pairs, no normalized overlap; frozen lexical83.61% MPB→53.69% UMWP, false answer2,056/2,600 vs style732. Three of four gates fail. 20,800 decisions audited, 452 MPB scores exactly reproduced. Next structural feasibility and cross-source validation, not threshold tuning. No power.

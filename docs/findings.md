@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 113 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 285 |
+| `experiments` | 289 |
 | `discoveries` | 30 |
-| `runs` | 279 |
-| `preregistrations` | 285 |
+| `runs` | 281 |
+| `preregistrations` | 289 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 285 (7 planned, 60 development completed, 46 held-out completed). Runs: 279 (273 completed, 6 aborted).
+Experiments: 289 (9 planned, 60 development completed, 46 held-out completed). Runs: 281 (275 completed, 6 aborted).
 
 ## Negative and cautionary results
 
@@ -345,3 +345,7 @@ A negative result is retained; it is not a missing experiment.
 | X283 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Style-only supervised logistic classifier, always hold/answer, random expectation | Cheap paired missing-premise detection on human-verified MPB | heldout_completed | not recorded | [run](../runs/X283-heldout-001/README.md) · [protocol](missing-premise-detector.md) |
 | X284 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Direct instruction and frozen X283 604KB lexical classifier; always allow/hold and random expectation | Actual Dory and Inkling paired missing-premise sufficiency decision | heldout_completed | not recorded | [run](../runs/X284-heldout-001/README.md) · [protocol](small-model-mpb.md) |
 | X285 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Frozen X283 style-only classifier, always hold/answer and random expectation | Frozen cheap missing-premise classification external domain transfer | heldout_completed | not recorded | [run](../runs/X285-heldout-001/README.md) · [protocol](missing-premise-transfer.md) |
+| X286 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | State-count and feasible-variable diversity policies; same models direct without extreme witnesses | Query-aware possible-world clarification versus frozen model choices | dev_completed | not recorded | [run](../runs/X286-dev-001/README.md) · [protocol](clarification-world-model.md) |
+| X287 | C | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Exact streaming pruned depth-first enumeration; alternate DP variable order | Exact world-state projection for scalable clarification | dev_completed | not recorded | [run](../runs/X287-dev-001/README.md) · [protocol](clarification-query-projection.md) |
+| X288 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Target-only with same compact tool contract; unconditional ACT/ASK | Clarification on externally matched ambiguity and completeness | planned | — | planned; no run |
+| X289 | — | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Ordinary target and dialogue classifiers, paired target, style-only and always ACT/ASK | Contrastive paired training for clarification source transfer | planned | — | planned; no run |

@@ -1,0 +1,150 @@
+{
+  "cases": 24,
+  "solver_outcomes": 72,
+  "enumerated_assignments": 3093832,
+  "totals": {
+    "dfs": {
+      "attempts": 1207626,
+      "retained": 523659,
+      "cpu_s": 1.12019202,
+      "wall_s": 1.125602234003054,
+      "max_frontier_or_stack": 11,
+      "max_projection_entries": 171
+    },
+    "dp": {
+      "attempts": 112317,
+      "retained": 49474,
+      "cpu_s": 0.12485459399999965,
+      "wall_s": 0.12974279499758268,
+      "max_frontier_or_stack": 6069,
+      "max_projection_entries": 171
+    },
+    "hidden_first": {
+      "attempts": 66546,
+      "retained": 23842,
+      "cpu_s": 0.06427332600000027,
+      "wall_s": 0.06427373799670022,
+      "max_frontier_or_stack": 3267,
+      "max_projection_entries": 171
+    }
+  },
+  "families": {
+    "symmetric": {
+      "dfs": {
+        "attempts": 562508,
+        "retained": 239849,
+        "cpu_s": 0.5002837259999999,
+        "wall_s": 0.5003416850013309,
+        "max_frontier_or_stack": 11,
+        "max_projection_entries": 93
+      },
+      "dp": {
+        "attempts": 24592,
+        "retained": 16598,
+        "cpu_s": 0.018797203999999956,
+        "wall_s": 0.018797704999997222,
+        "max_frontier_or_stack": 1306,
+        "max_projection_entries": 93
+      },
+      "hidden_first": {
+        "attempts": 4298,
+        "retained": 2824,
+        "cpu_s": 0.0033913630000000083,
+        "wall_s": 0.003391461999854073,
+        "max_frontier_or_stack": 224,
+        "max_projection_entries": 93
+      }
+    },
+    "sparse": {
+      "dfs": {
+        "attempts": 152042,
+        "retained": 151898,
+        "cpu_s": 0.16781737299999988,
+        "wall_s": 0.16802018900125404,
+        "max_frontier_or_stack": 11,
+        "max_projection_entries": 18
+      },
+      "dp": {
+        "attempts": 1130,
+        "retained": 986,
+        "cpu_s": 0.0016916279999998896,
+        "wall_s": 0.0016921279984671855,
+        "max_frontier_or_stack": 20,
+        "max_projection_entries": 18
+      },
+      "hidden_first": {
+        "attempts": 638,
+        "retained": 494,
+        "cpu_s": 0.0008538850000000542,
+        "wall_s": 0.0008539569998902152,
+        "max_frontier_or_stack": 20,
+        "max_projection_entries": 18
+      }
+    },
+    "dense": {
+      "dfs": {
+        "attempts": 92175,
+        "retained": 26333,
+        "cpu_s": 0.09348710799999993,
+        "wall_s": 0.09865262400035135,
+        "max_frontier_or_stack": 11,
+        "max_projection_entries": 171
+      },
+      "dp": {
+        "attempts": 76352,
+        "retained": 24635,
+        "cpu_s": 0.09471104699999999,
+        "wall_s": 0.09959763699953328,
+        "max_frontier_or_stack": 6069,
+        "max_projection_entries": 171
+      },
+      "hidden_first": {
+        "attempts": 60213,
+        "retained": 19563,
+        "cpu_s": 0.05863819100000023,
+        "wall_s": 0.058637840999836044,
+        "max_frontier_or_stack": 3267,
+        "max_projection_entries": 171
+      }
+    },
+    "conflict": {
+      "dfs": {
+        "attempts": 400901,
+        "retained": 105579,
+        "cpu_s": 0.3586038130000002,
+        "wall_s": 0.35858773600011773,
+        "max_frontier_or_stack": 10,
+        "max_projection_entries": 0
+      },
+      "dp": {
+        "attempts": 10243,
+        "retained": 7255,
+        "cpu_s": 0.009654714999999814,
+        "wall_s": 0.009655324999584991,
+        "max_frontier_or_stack": 294,
+        "max_projection_entries": 0
+      },
+      "hidden_first": {
+        "attempts": 1397,
+        "retained": 961,
+        "cpu_s": 0.0013898869999999786,
+        "wall_s": 0.0013904779971198877,
+        "max_frontier_or_stack": 25,
+        "max_projection_entries": 0
+      }
+    }
+  },
+  "gates": {
+    "dp": {
+      "exact": true,
+      "transition_reduction": true,
+      "cpu_speedup": true
+    },
+    "hidden_first": {
+      "exact": true,
+      "transition_reduction": true,
+      "cpu_speedup": true
+    }
+  },
+  "controls": 5
+}
