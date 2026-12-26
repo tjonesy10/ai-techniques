@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X166](../runs/X166-heldout-001/README.md): larger reservation confirmation on two reused corpora, disjoint new windows/seeds: wiki passes, NLL -0.03667 vs naive shared, -0.01860 vs separate; shakespeare passes, NLL -0.05259 vs naive shared, -0.00515 vs separate. 34 audited fits, four exact repeats, 20 corruptions. Dual near-disjoint full addresses retain high component interference; compare quality not collision alone. Model+dictionary ~10.2% lower than separate, not resident RAM.
+
 - [X165](../runs/X165-heldout-001/README.md): separate TinyShakespeare corpus. Primary reserved768 reduces mean NLL .01535 vs shared but improves only 1/3 seeds, +.02278 vs separate (margin .02); primary fails. Exploratory reserved1152 beats shared all seeds −.04063 and separate −.00249, half table, 10.2% model+dictionary reduction. 14 audited fits, exact repeats, ten corruptions. Next preregister 1152 fresh seeds/disjoint windows and stronger single/dual-hash controls.
 
 - [X164](../runs/X164-dev-001/README.md): persistent alias-aware text query cache, 864/864 correct vs selected-point cache 801/864 (27 wrong numeric, 70 stale). 70.6% fewer grammar evaluations, local measured time incl index 13.5% lower first, 19.9% repeat. 110/720 delayed receipts held; 3,312 checked, six corruptions, exact repeat, three new unit tests. Controlled simulated evidence updates, no live publication.

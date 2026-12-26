@@ -1285,6 +1285,136 @@
 </svg>
 
 <p>X165 identical 8192 TinyShakespeare heldout tokens for each of three paired seeds, model tensor and dictionary bytes only; not optimizer, resident memory or wall power</p>
+<h2>x166-shakespeare-fit</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x166-shakespeare-fit: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (mean_fit_and_dictionary_seconds, seconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (heldout_next_subword_nll)</text>
+<path d="M70.0,122.7 L143.3,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="690.0" cy="71.4" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="63.4" font-size="11" font-family="sans-serif">separate</text>
+<circle cx="326.4" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="334.4" y="352.0" font-size="11" font-family="sans-serif">shared_1536</text>
+<circle cx="143.3" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="151.3" y="32.0" font-size="11" font-family="sans-serif">reserved1152</text>
+<circle cx="116.0" cy="232.7" r="6" fill="#b0aaa0"/>
+<text x="124.0" y="224.7" font-size="11" font-family="sans-serif">strong_1536</text>
+<circle cx="70.0" cy="122.7" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="114.7" font-size="11" font-family="sans-serif">dual_1536</text>
+</svg>
+
+<p>X166 shakespeare, identical new 8192 disjoint held-out tokens per model, paired seeds 163/179/191; local shared CPU fit plus dictionary construction, excludes source/tokenizer preparation, load and scoring</p>
+<h2>x166-shakespeare-forward</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x166-shakespeare-forward: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (mean_seed_batch1_forward_median_seconds, seconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (heldout_next_subword_nll)</text>
+<path d="M70.0,360.0 L91.5,71.4 L219.2,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="91.5" cy="71.4" r="6" fill="#1f6f4a"/>
+<text x="99.5" y="63.4" font-size="11" font-family="sans-serif">separate</text>
+<circle cx="70.0" cy="360.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">shared_1536</text>
+<circle cx="219.2" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="227.2" y="32.0" font-size="11" font-family="sans-serif">reserved1152</text>
+<circle cx="690.0" cy="232.7" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="224.7" font-size="11" font-family="sans-serif">strong_1536</text>
+<circle cx="114.4" cy="122.7" r="6" fill="#b0aaa0"/>
+<text x="122.4" y="114.7" font-size="11" font-family="sans-serif">dual_1536</text>
+</svg>
+
+<p>X166 shakespeare, identical new 8192 disjoint held-out tokens per model, paired seeds 163/179/191; mean of seed medians of 64 full-context batch-one forwards, not KV-cached decode</p>
+<h2>x166-shakespeare-storage</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x166-shakespeare-storage: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (parameter_plus_dictionary_bytes, bytes)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (heldout_next_subword_nll)</text>
+<path d="M70.0,122.7 L128.1,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="690.0" cy="71.4" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="63.4" font-size="11" font-family="sans-serif">separate</text>
+<circle cx="70.0" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">shared_1536</text>
+<circle cx="128.1" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="136.1" y="32.0" font-size="11" font-family="sans-serif">reserved1152</text>
+<circle cx="70.0" cy="232.7" r="6" fill="#b0aaa0"/>
+<text x="78.0" y="224.7" font-size="11" font-family="sans-serif">strong_1536</text>
+<circle cx="70.0" cy="122.7" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="114.7" font-size="11" font-family="sans-serif">dual_1536</text>
+</svg>
+
+<p>X166 shakespeare, identical new 8192 disjoint held-out tokens per model, paired seeds 163/179/191; learned parameter and dictionary storage only, not optimizer/resident memory</p>
+<h2>x166-wiki-fit</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x166-wiki-fit: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (mean_fit_and_dictionary_seconds, seconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (heldout_next_subword_nll)</text>
+<circle cx="690.0" cy="202.3" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="194.3" font-size="11" font-family="sans-serif">separate</text>
+<circle cx="225.9" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="233.9" y="352.0" font-size="11" font-family="sans-serif">shared_1536</text>
+<circle cx="70.0" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="32.0" font-size="11" font-family="sans-serif">reserved1152</text>
+<circle cx="539.8" cy="277.5" r="6" fill="#b0aaa0"/>
+<text x="547.8" y="269.5" font-size="11" font-family="sans-serif">strong_1536</text>
+<circle cx="226.5" cy="312.8" r="6" fill="#b0aaa0"/>
+<text x="234.5" y="304.8" font-size="11" font-family="sans-serif">dual_1536</text>
+</svg>
+
+<p>X166 wiki, identical new 8192 disjoint held-out tokens per model, paired seeds 163/179/191; local shared CPU fit plus dictionary construction, excludes source/tokenizer preparation, load and scoring</p>
+<h2>x166-wiki-forward</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x166-wiki-forward: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (mean_seed_batch1_forward_median_seconds, seconds)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (heldout_next_subword_nll)</text>
+<circle cx="127.7" cy="202.3" r="6" fill="#b0aaa0"/>
+<text x="135.7" y="194.3" font-size="11" font-family="sans-serif">separate</text>
+<circle cx="390.7" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="398.7" y="352.0" font-size="11" font-family="sans-serif">shared_1536</text>
+<circle cx="70.0" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="32.0" font-size="11" font-family="sans-serif">reserved1152</text>
+<circle cx="535.9" cy="277.5" r="6" fill="#b0aaa0"/>
+<text x="543.9" y="269.5" font-size="11" font-family="sans-serif">strong_1536</text>
+<circle cx="690.0" cy="312.8" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="304.8" font-size="11" font-family="sans-serif">dual_1536</text>
+</svg>
+
+<p>X166 wiki, identical new 8192 disjoint held-out tokens per model, paired seeds 163/179/191; mean of seed medians of 64 full-context batch-one forwards, not KV-cached decode</p>
+<h2>x166-wiki-storage</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="70" y="24" font-family="Georgia, serif" font-size="16">x166-wiki-storage: quality vs cost</text>
+<line x1="70" y1="360" x2="690" y2="360" stroke="#333"/>
+<line x1="70" y1="40" x2="70" y2="360" stroke="#333"/>
+<text x="360.0" y="402" text-anchor="middle" font-size="12" font-family="sans-serif">cost (parameter_plus_dictionary_bytes, bytes)</text>
+<text x="18" y="210.0" transform="rotate(-90 18 210.0)" text-anchor="middle" font-size="12" font-family="sans-serif">quality (heldout_next_subword_nll)</text>
+<path d="M70.0,277.5 L128.1,40.0" fill="none" stroke="#1f6f4a" stroke-width="2"/>
+<circle cx="690.0" cy="202.3" r="6" fill="#b0aaa0"/>
+<text x="698.0" y="194.3" font-size="11" font-family="sans-serif">separate</text>
+<circle cx="70.0" cy="360.0" r="6" fill="#b0aaa0"/>
+<text x="78.0" y="352.0" font-size="11" font-family="sans-serif">shared_1536</text>
+<circle cx="128.1" cy="40.0" r="6" fill="#1f6f4a"/>
+<text x="136.1" y="32.0" font-size="11" font-family="sans-serif">reserved1152</text>
+<circle cx="70.0" cy="277.5" r="6" fill="#1f6f4a"/>
+<text x="78.0" y="269.5" font-size="11" font-family="sans-serif">strong_1536</text>
+<circle cx="70.0" cy="312.8" r="6" fill="#b0aaa0"/>
+<text x="78.0" y="304.8" font-size="11" font-family="sans-serif">dual_1536</text>
+</svg>
+
+<p>X166 wiki, identical new 8192 disjoint held-out tokens per model, paired seeds 163/179/191; learned parameter and dictionary storage only, not optimizer/resident memory</p>
 <h2>x99-retrieval-build</h2>
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
 <rect width="100%" height="100%" fill="#fbfaf7"/>

@@ -1,0 +1,142 @@
+{
+  "corpus": "wiki",
+  "arms": {
+    "separate": {
+      "seeds": 3,
+      "test_nll": 4.822069867824514,
+      "val_nll": 4.851528474440177,
+      "seed_nll": {
+        "163": 4.828311214223504,
+        "179": 4.840891312807798,
+        "191": 4.797007076442242
+      },
+      "parameter_bytes": 871552,
+      "dictionary_bytes": 0,
+      "table_bytes": 196608,
+      "optimizer_bytes": 1743320,
+      "fit_s": 5.48761827433312,
+      "dictionary_s": 1.2155000149505213e-05,
+      "peak_rss_kib": 339946.6666666667,
+      "batch1_median_s": 0.0008471679999881113,
+      "test_colliding_occurrence_fraction": 0.9967041015625
+    },
+    "shared_1536": {
+      "seeds": 3,
+      "test_nll": 4.840146776288748,
+      "val_nll": 4.86606136833628,
+      "seed_nll": {
+        "163": 4.8444920890033245,
+        "179": 4.86197204887867,
+        "191": 4.813976190984249
+      },
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 0,
+      "table_bytes": 98304,
+      "optimizer_bytes": 1546704,
+      "fit_s": 5.276065555666719,
+      "dictionary_s": 8.584000170230865e-06,
+      "peak_rss_kib": 339618.6666666667,
+      "batch1_median_s": 0.0008862114991643466,
+      "test_colliding_occurrence_fraction": 0.97802734375
+    },
+    "reserved1152": {
+      "seeds": 3,
+      "test_nll": 4.803472340727846,
+      "val_nll": 4.832464452832937,
+      "seed_nll": {
+        "163": 4.800143472850323,
+        "179": 4.827240724116564,
+        "191": 4.783032825216651
+      },
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 9216,
+      "table_bytes": 98304,
+      "optimizer_bytes": 1546704,
+      "fit_s": 5.15509869999975,
+      "dictionary_s": 0.049889577666666206,
+      "peak_rss_kib": 340426.6666666667,
+      "batch1_median_s": 0.0008386090000082428,
+      "test_colliding_occurrence_fraction": 0.741455078125
+    },
+    "strong_1536": {
+      "seeds": 3,
+      "test_nll": 4.830691557377577,
+      "val_nll": 4.867774384717147,
+      "seed_nll": {
+        "163": 4.832049708813429,
+        "179": 4.854484334588051,
+        "191": 4.805540628731251
+      },
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 0,
+      "table_bytes": 98304,
+      "optimizer_bytes": 1546704,
+      "fit_s": 5.419150117998167,
+      "dictionary_s": 8.783333517688638e-06,
+      "peak_rss_kib": 340257.3333333333,
+      "batch1_median_s": 0.00090775799981202,
+      "test_colliding_occurrence_fraction": 0.977783203125
+    },
+    "dual_1536": {
+      "seeds": 3,
+      "test_nll": 4.834733645742138,
+      "val_nll": 4.859207399189472,
+      "seed_nll": {
+        "163": 4.838336428627372,
+        "179": 4.861911881715059,
+        "191": 4.803952626883984
+      },
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 0,
+      "table_bytes": 98304,
+      "optimizer_bytes": 1546704,
+      "fit_s": 5.276306604666995,
+      "dictionary_s": 8.658999528658265e-06,
+      "peak_rss_kib": 340586.6666666667,
+      "batch1_median_s": 0.0009306319995327309,
+      "test_colliding_occurrence_fraction": 0.010498046875,
+      "component1_colliding_fraction": 0.9996337890625,
+      "component2_colliding_fraction": 0.9993896484375
+    }
+  },
+  "paired_vs_shared": {
+    "separate": [
+      -0.016180874779820442,
+      -0.021080736070871353,
+      -0.016969114542007446
+    ],
+    "reserved1152": [
+      -0.044348616153001785,
+      -0.03473132476210594,
+      -0.030943365767598152
+    ],
+    "strong_1536": [
+      -0.01244238018989563,
+      -0.0074877142906188965,
+      -0.008435562252998352
+    ],
+    "dual_1536": [
+      -0.006155660375952721,
+      -6.0167163610458374e-05,
+      -0.010023564100265503
+    ]
+  },
+  "primary_vs_separate": [
+    -0.028167741373181343,
+    -0.013650588691234589,
+    -0.013974251225590706
+  ],
+  "gates": {
+    "improvement": true,
+    "seeds": true,
+    "noninferior": true,
+    "noninferior_seeds": true,
+    "storage": true,
+    "same_table": true,
+    "time": true,
+    "repeat": true
+  },
+  "passed": true,
+  "receipts_checked": 17,
+  "corruptions_rejected": 10
+}

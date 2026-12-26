@@ -817,6 +817,90 @@ Scope: X165 identical 8192 TinyShakespeare heldout tokens for each of three pair
 | reserved768 | [X165](../runs/) / RUN-X165-heldout-001 | 4.325289238244295 heldout_next_subword_nll | 779392 bytes | measured | yes | — |
 | reserved1152 | [X165](../runs/) / RUN-X165-heldout-001 | 4.300018034254511 heldout_next_subword_nll | 782464 bytes | measured | yes | — |
 
+## x166-shakespeare-fit
+
+![x166-shakespeare-fit frontier](frontier/x166-shakespeare-fit.svg)
+
+Scope: X166 shakespeare, identical new 8192 disjoint held-out tokens per model, paired seeds 163/179/191; local shared CPU fit plus dictionary construction, excludes source/tokenizer preparation, load and scoring.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X166](../runs/) / RUN-X166-heldout-001 | 4.379329852759838 heldout_next_subword_nll | 11.090986837335851 seconds | measured | no | FP-X166-shakespeare-fit-reserved1152 |
+| shared_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.4267670052746935 heldout_next_subword_nll | 8.118951049336223 seconds | measured | no | FP-X166-shakespeare-fit-reserved1152, FP-X166-shakespeare-fit-strong_1536, FP-X166-shakespeare-fit-dual_1536 |
+| reserved1152 | [X166](../runs/) / RUN-X166-heldout-001 | 4.374177276467283 heldout_next_subword_nll | 6.6225675599998794 seconds | measured | yes | — |
+| strong_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.405844730014603 heldout_next_subword_nll | 6.399415809333732 seconds | measured | no | FP-X166-shakespeare-fit-dual_1536 |
+| dual_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.387774561842282 heldout_next_subword_nll | 6.023225081668594 seconds | measured | yes | — |
+
+## x166-shakespeare-forward
+
+![x166-shakespeare-forward frontier](frontier/x166-shakespeare-forward.svg)
+
+Scope: X166 shakespeare, identical new 8192 disjoint held-out tokens per model, paired seeds 163/179/191; mean of seed medians of 64 full-context batch-one forwards, not KV-cached decode.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X166](../runs/) / RUN-X166-heldout-001 | 4.379329852759838 heldout_next_subword_nll | 0.0009386261663166806 seconds | measured | yes | — |
+| shared_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.4267670052746935 heldout_next_subword_nll | 0.0008819439996538373 seconds | measured | yes | — |
+| reserved1152 | [X166](../runs/) / RUN-X166-heldout-001 | 4.374177276467283 heldout_next_subword_nll | 0.0012752816674037604 seconds | measured | yes | — |
+| strong_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.405844730014603 heldout_next_subword_nll | 0.0025166358336718986 seconds | measured | no | FP-X166-shakespeare-forward-separate, FP-X166-shakespeare-forward-reserved1152, FP-X166-shakespeare-forward-dual_1536 |
+| dual_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.387774561842282 heldout_next_subword_nll | 0.000999027166471933 seconds | measured | no | FP-X166-shakespeare-forward-separate |
+
+## x166-shakespeare-storage
+
+![x166-shakespeare-storage frontier](frontier/x166-shakespeare-storage.svg)
+
+Scope: X166 shakespeare, identical new 8192 disjoint held-out tokens per model, paired seeds 163/179/191; learned parameter and dictionary storage only, not optimizer/resident memory.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X166](../runs/) / RUN-X166-heldout-001 | 4.379329852759838 heldout_next_subword_nll | 871552 bytes | measured | no | FP-X166-shakespeare-storage-reserved1152 |
+| shared_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.4267670052746935 heldout_next_subword_nll | 773248 bytes | measured | no | FP-X166-shakespeare-storage-strong_1536, FP-X166-shakespeare-storage-dual_1536 |
+| reserved1152 | [X166](../runs/) / RUN-X166-heldout-001 | 4.374177276467283 heldout_next_subword_nll | 782464 bytes | measured | yes | — |
+| strong_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.405844730014603 heldout_next_subword_nll | 773248 bytes | measured | no | FP-X166-shakespeare-storage-dual_1536 |
+| dual_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.387774561842282 heldout_next_subword_nll | 773248 bytes | measured | yes | — |
+
+## x166-wiki-fit
+
+![x166-wiki-fit frontier](frontier/x166-wiki-fit.svg)
+
+Scope: X166 wiki, identical new 8192 disjoint held-out tokens per model, paired seeds 163/179/191; local shared CPU fit plus dictionary construction, excludes source/tokenizer preparation, load and scoring.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X166](../runs/) / RUN-X166-heldout-001 | 4.822069867824514 heldout_next_subword_nll | 5.48763042933327 seconds | measured | no | FP-X166-wiki-fit-reserved1152 |
+| shared_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.840146776288748 heldout_next_subword_nll | 5.276074139666889 seconds | measured | no | FP-X166-wiki-fit-reserved1152 |
+| reserved1152 | [X166](../runs/) / RUN-X166-heldout-001 | 4.803472340727846 heldout_next_subword_nll | 5.204988277666416 seconds | measured | yes | — |
+| strong_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.830691557377577 heldout_next_subword_nll | 5.419158901331684 seconds | measured | no | FP-X166-wiki-fit-reserved1152 |
+| dual_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.834733645742138 heldout_next_subword_nll | 5.276315263666524 seconds | measured | no | FP-X166-wiki-fit-reserved1152 |
+
+## x166-wiki-forward
+
+![x166-wiki-forward frontier](frontier/x166-wiki-forward.svg)
+
+Scope: X166 wiki, identical new 8192 disjoint held-out tokens per model, paired seeds 163/179/191; mean of seed medians of 64 full-context batch-one forwards, not KV-cached decode.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X166](../runs/) / RUN-X166-heldout-001 | 4.822069867824514 heldout_next_subword_nll | 0.0008471679999881113 seconds | measured | no | FP-X166-wiki-forward-reserved1152 |
+| shared_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.840146776288748 heldout_next_subword_nll | 0.0008862114991643466 seconds | measured | no | FP-X166-wiki-forward-separate, FP-X166-wiki-forward-reserved1152 |
+| reserved1152 | [X166](../runs/) / RUN-X166-heldout-001 | 4.803472340727846 heldout_next_subword_nll | 0.0008386090000082428 seconds | measured | yes | — |
+| strong_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.830691557377577 heldout_next_subword_nll | 0.00090775799981202 seconds | measured | no | FP-X166-wiki-forward-separate, FP-X166-wiki-forward-reserved1152 |
+| dual_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.834733645742138 heldout_next_subword_nll | 0.0009306319995327309 seconds | measured | no | FP-X166-wiki-forward-separate, FP-X166-wiki-forward-reserved1152, FP-X166-wiki-forward-strong_1536 |
+
+## x166-wiki-storage
+
+![x166-wiki-storage frontier](frontier/x166-wiki-storage.svg)
+
+Scope: X166 wiki, identical new 8192 disjoint held-out tokens per model, paired seeds 163/179/191; learned parameter and dictionary storage only, not optimizer/resident memory.
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| separate | [X166](../runs/) / RUN-X166-heldout-001 | 4.822069867824514 heldout_next_subword_nll | 871552 bytes | measured | no | FP-X166-wiki-storage-reserved1152 |
+| shared_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.840146776288748 heldout_next_subword_nll | 773248 bytes | measured | no | FP-X166-wiki-storage-strong_1536, FP-X166-wiki-storage-dual_1536 |
+| reserved1152 | [X166](../runs/) / RUN-X166-heldout-001 | 4.803472340727846 heldout_next_subword_nll | 782464 bytes | measured | yes | — |
+| strong_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.830691557377577 heldout_next_subword_nll | 773248 bytes | measured | yes | — |
+| dual_1536 | [X166](../runs/) / RUN-X166-heldout-001 | 4.834733645742138 heldout_next_subword_nll | 773248 bytes | measured | no | FP-X166-wiki-storage-strong_1536 |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

@@ -1,0 +1,142 @@
+{
+  "corpus": "shakespeare",
+  "arms": {
+    "separate": {
+      "seeds": 3,
+      "test_nll": 4.379329852759838,
+      "val_nll": 4.216942249486844,
+      "seed_nll": {
+        "163": 4.41569060459733,
+        "179": 4.347145600244403,
+        "191": 4.375153353437781
+      },
+      "parameter_bytes": 871552,
+      "dictionary_bytes": 0,
+      "table_bytes": 196608,
+      "optimizer_bytes": 1743320,
+      "fit_s": 11.090980828334674,
+      "dictionary_s": 6.009001178123678e-06,
+      "peak_rss_kib": 325445.3333333333,
+      "batch1_median_s": 0.0009386261663166806,
+      "test_colliding_occurrence_fraction": 0.9892578125
+    },
+    "shared_1536": {
+      "seeds": 3,
+      "test_nll": 4.4267670052746935,
+      "val_nll": 4.243521131575108,
+      "seed_nll": {
+        "163": 4.458181502297521,
+        "179": 4.407884657382965,
+        "191": 4.414234856143594
+      },
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 0,
+      "table_bytes": 98304,
+      "optimizer_bytes": 1546704,
+      "fit_s": 8.118946376334256,
+      "dictionary_s": 4.673001967603341e-06,
+      "peak_rss_kib": 324153.3333333333,
+      "batch1_median_s": 0.0008819439996538373,
+      "test_colliding_occurrence_fraction": 0.958251953125
+    },
+    "reserved1152": {
+      "seeds": 3,
+      "test_nll": 4.374177276467283,
+      "val_nll": 4.215375387420257,
+      "seed_nll": {
+        "163": 4.41059597581625,
+        "179": 4.3469240218400955,
+        "191": 4.365011831745505
+      },
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 9216,
+      "table_bytes": 98304,
+      "optimizer_bytes": 1546704,
+      "fit_s": 6.593646722332778,
+      "dictionary_s": 0.028920837667101296,
+      "peak_rss_kib": 327512,
+      "batch1_median_s": 0.0012752816674037604,
+      "test_colliding_occurrence_fraction": 0.662841796875
+    },
+    "strong_1536": {
+      "seeds": 3,
+      "test_nll": 4.405844730014603,
+      "val_nll": 4.23739584411184,
+      "seed_nll": {
+        "163": 4.44238661415875,
+        "179": 4.377701366320252,
+        "191": 4.397446209564805
+      },
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 0,
+      "table_bytes": 98304,
+      "optimizer_bytes": 1546704,
+      "fit_s": 6.399410931999834,
+      "dictionary_s": 4.877333897942056e-06,
+      "peak_rss_kib": 324750.6666666667,
+      "batch1_median_s": 0.0025166358336718986,
+      "test_colliding_occurrence_fraction": 0.9599609375
+    },
+    "dual_1536": {
+      "seeds": 3,
+      "test_nll": 4.387774561842282,
+      "val_nll": 4.224437969426314,
+      "seed_nll": {
+        "163": 4.411694683134556,
+        "179": 4.36275096796453,
+        "191": 4.388878034427762
+      },
+      "parameter_bytes": 773248,
+      "dictionary_bytes": 0,
+      "table_bytes": 98304,
+      "optimizer_bytes": 1546704,
+      "fit_s": 6.023220730000806,
+      "dictionary_s": 4.351667788190146e-06,
+      "peak_rss_kib": 324922.6666666667,
+      "batch1_median_s": 0.000999027166471933,
+      "test_colliding_occurrence_fraction": 0.002685546875,
+      "component1_colliding_fraction": 0.99853515625,
+      "component2_colliding_fraction": 0.9986572265625
+    }
+  },
+  "paired_vs_shared": {
+    "separate": [
+      -0.042490897700190544,
+      -0.0607390571385622,
+      -0.039081502705812454
+    ],
+    "reserved1152": [
+      -0.04758552648127079,
+      -0.06096063554286957,
+      -0.049223024398088455
+    ],
+    "strong_1536": [
+      -0.015794888138771057,
+      -0.03018329106271267,
+      -0.016788646578788757
+    ],
+    "dual_1536": [
+      -0.04648681916296482,
+      -0.0451336894184351,
+      -0.025356821715831757
+    ]
+  },
+  "primary_vs_separate": [
+    -0.005094628781080246,
+    -0.00022157840430736542,
+    -0.010141521692276001
+  ],
+  "gates": {
+    "improvement": true,
+    "seeds": true,
+    "noninferior": true,
+    "noninferior_seeds": true,
+    "storage": true,
+    "same_table": true,
+    "time": true,
+    "repeat": true
+  },
+  "passed": true,
+  "receipts_checked": 17,
+  "corruptions_rejected": 10
+}
