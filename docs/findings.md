@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 301 |
+| `experiments` | 303 |
 | `discoveries` | 34 |
-| `runs` | 295 |
-| `preregistrations` | 301 |
+| `runs` | 296 |
+| `preregistrations` | 303 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 301 (7 planned, 60 development completed, 47 held-out completed). Runs: 295 (287 completed, 8 aborted).
+Experiments: 303 (8 planned, 60 development completed, 47 held-out completed). Runs: 296 (288 completed, 8 aborted).
 
 ## Negative and cautionary results
 
@@ -361,3 +361,5 @@ A negative result is retained; it is not a missing experiment.
 | X299 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q13 C… | Ordinary adjacency-list BFS; independent Bellman-Ford and dense tensor reconstruction. | Independent LoopedWSP graph specialist CPU check | completed | not recorded | [run](../runs/X299-heldout-001/README.md) · [protocol](looped-wsp-graph-protocol.md) |
 | X300 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Ordinary chain resolution, BFS and XOR; separate topological and Bellman-Ford audit. | Typed composition of three released WSP specialists | completed | not recorded | [run](../runs/X300-heldout-001/README.md) · [protocol](wsp-composition-protocol.md) |
 | X301 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Full-history same-model proposal and lexical rule on matched current task. | Actual Dory current-task text routing to WSP specialists | completed | not recorded | [run](../runs/X301-dev-001/README.md) · [protocol](wsp-text-routing-protocol.md) |
+| X302 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Frozen X301 Dory and lexical routes, single model both-order agreement. | Matched Inkling WSP routing and cross-model agreement | completed | not recorded | [run](../runs/X302-dev-001/README.md) · [protocol](inkling-wsp-route-protocol.md) |
+| X303 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Matched full-history Inkling and lexical cosine name/description rankings. | External API-Bank context routing with actual Inkling | planned | — | planned; no run |

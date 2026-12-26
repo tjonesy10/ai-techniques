@@ -1,0 +1,606 @@
+{
+  "consensus_gate": {
+    "better_than_lexical": false,
+    "half_supported": true,
+    "nonincreasing_model_cpu_per_correct": false,
+    "zero_wrong": true
+  },
+  "context_gate": {
+    "all_hold": false,
+    "beats_lexical": false,
+    "cpu_per_correct_nonincrease": true,
+    "no_loss": true,
+    "no_wrong_agreed": false,
+    "two_more": true
+  },
+  "inkling": {
+    "current": {
+      "cpu_s": 1013.1179,
+      "exact_both": 9,
+      "false_dispatch": 6,
+      "held_cases_both": 0,
+      "tokens": 3440,
+      "wall_s": 174.92601,
+      "wrong_agreed": 1
+    },
+    "full": {
+      "cpu_s": 1143.2684,
+      "exact_both": 3,
+      "false_dispatch": 6,
+      "held_cases_both": 0,
+      "tokens": 4088,
+      "wall_s": 196.74531,
+      "wrong_agreed": 0
+    }
+  },
+  "policies": {
+    "current": {
+      "decisions": [
+        {
+          "case": 0,
+          "dory_cpu": 17.98873,
+          "expected": "parity",
+          "inkling_cpu": 63.803,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "hold",
+            "inkling_agree": "parity",
+            "lexical": "parity",
+            "lexical_dory": "hold",
+            "lexical_inkling": "parity"
+          }
+        },
+        {
+          "case": 1,
+          "dory_cpu": 15.96679,
+          "expected": "parity",
+          "inkling_cpu": 57.4925,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "hold",
+            "inkling_agree": "parity",
+            "lexical": "parity",
+            "lexical_dory": "hold",
+            "lexical_inkling": "parity"
+          }
+        },
+        {
+          "case": 2,
+          "dory_cpu": 17.70198,
+          "expected": "parity",
+          "inkling_cpu": 57.3266,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "hold",
+            "inkling_agree": "parity",
+            "lexical": "parity",
+            "lexical_dory": "hold",
+            "lexical_inkling": "parity"
+          }
+        },
+        {
+          "case": 3,
+          "dory_cpu": 13.23195,
+          "expected": "parity",
+          "inkling_cpu": 63.9934,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "parity",
+            "inkling_agree": "hold",
+            "lexical": "parity",
+            "lexical_dory": "parity",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 4,
+          "dory_cpu": 16.67923,
+          "expected": "chains",
+          "inkling_cpu": 62.4571,
+          "routes": {
+            "both_agree": "chains",
+            "dory_agree": "chains",
+            "inkling_agree": "chains",
+            "lexical": "chains",
+            "lexical_dory": "chains",
+            "lexical_inkling": "chains"
+          }
+        },
+        {
+          "case": 5,
+          "dory_cpu": 19.27852,
+          "expected": "chains",
+          "inkling_cpu": 70.0166,
+          "routes": {
+            "both_agree": "chains",
+            "dory_agree": "chains",
+            "inkling_agree": "chains",
+            "lexical": "chains",
+            "lexical_dory": "chains",
+            "lexical_inkling": "chains"
+          }
+        },
+        {
+          "case": 6,
+          "dory_cpu": 17.58195,
+          "expected": "chains",
+          "inkling_cpu": 67.1112,
+          "routes": {
+            "both_agree": "chains",
+            "dory_agree": "chains",
+            "inkling_agree": "chains",
+            "lexical": "chains",
+            "lexical_dory": "chains",
+            "lexical_inkling": "chains"
+          }
+        },
+        {
+          "case": 7,
+          "dory_cpu": 14.16148,
+          "expected": "chains",
+          "inkling_cpu": 62.08710000000001,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "chains",
+            "inkling_agree": "hold",
+            "lexical": "chains",
+            "lexical_dory": "chains",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 8,
+          "dory_cpu": 15.63556,
+          "expected": "graph",
+          "inkling_cpu": 69.8639,
+          "routes": {
+            "both_agree": "graph",
+            "dory_agree": "graph",
+            "inkling_agree": "graph",
+            "lexical": "graph",
+            "lexical_dory": "graph",
+            "lexical_inkling": "graph"
+          }
+        },
+        {
+          "case": 9,
+          "dory_cpu": 13.3951,
+          "expected": "graph",
+          "inkling_cpu": 68.6968,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "graph",
+            "inkling_agree": "hold",
+            "lexical": "graph",
+            "lexical_dory": "graph",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 10,
+          "dory_cpu": 12.81189,
+          "expected": "graph",
+          "inkling_cpu": 63.48910000000001,
+          "routes": {
+            "both_agree": "graph",
+            "dory_agree": "graph",
+            "inkling_agree": "graph",
+            "lexical": "graph",
+            "lexical_dory": "graph",
+            "lexical_inkling": "graph"
+          }
+        },
+        {
+          "case": 11,
+          "dory_cpu": 14.35356,
+          "expected": "graph",
+          "inkling_cpu": 75.5381,
+          "routes": {
+            "both_agree": "graph",
+            "dory_agree": "graph",
+            "inkling_agree": "graph",
+            "lexical": "graph",
+            "lexical_dory": "graph",
+            "lexical_inkling": "graph"
+          }
+        },
+        {
+          "case": 12,
+          "dory_cpu": 13.66503,
+          "expected": "hold",
+          "inkling_cpu": 59.2946,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "hold",
+            "inkling_agree": "hold",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 13,
+          "dory_cpu": 12.9237,
+          "expected": "hold",
+          "inkling_cpu": 56.4424,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "hold",
+            "inkling_agree": "hold",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 14,
+          "dory_cpu": 13.62627,
+          "expected": "hold",
+          "inkling_cpu": 56.5105,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "hold",
+            "inkling_agree": "hold",
+            "lexical": "chains",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 15,
+          "dory_cpu": 14.46166,
+          "expected": "hold",
+          "inkling_cpu": 58.995,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "graph",
+            "inkling_agree": "hold",
+            "lexical": "graph",
+            "lexical_dory": "graph",
+            "lexical_inkling": "hold"
+          }
+        }
+      ],
+      "metrics": {
+        "both_agree": {
+          "correct_dispatch": 6,
+          "false_dispatch": 0,
+          "held": 10,
+          "model_cpu_per_correct": 209.43021666666667,
+          "model_cpu_s": 1256.5813,
+          "supported_held": 6,
+          "wrong_dispatch": 0
+        },
+        "dory_agree": {
+          "correct_dispatch": 9,
+          "false_dispatch": 1,
+          "held": 6,
+          "model_cpu_per_correct": 27.05148888888889,
+          "model_cpu_s": 243.4634,
+          "supported_held": 3,
+          "wrong_dispatch": 1
+        },
+        "inkling_agree": {
+          "correct_dispatch": 9,
+          "false_dispatch": 0,
+          "held": 7,
+          "model_cpu_per_correct": 112.56865555555555,
+          "model_cpu_s": 1013.1179,
+          "supported_held": 3,
+          "wrong_dispatch": 0
+        },
+        "lexical": {
+          "correct_dispatch": 12,
+          "false_dispatch": 2,
+          "held": 2,
+          "model_cpu_per_correct": null,
+          "model_cpu_s": null,
+          "supported_held": 0,
+          "wrong_dispatch": 2
+        },
+        "lexical_dory": {
+          "correct_dispatch": 9,
+          "false_dispatch": 1,
+          "held": 6,
+          "model_cpu_per_correct": 27.05148888888889,
+          "model_cpu_s": 243.4634,
+          "supported_held": 3,
+          "wrong_dispatch": 1
+        },
+        "lexical_inkling": {
+          "correct_dispatch": 9,
+          "false_dispatch": 0,
+          "held": 7,
+          "model_cpu_per_correct": 112.56865555555555,
+          "model_cpu_s": 1013.1179,
+          "supported_held": 3,
+          "wrong_dispatch": 0
+        }
+      }
+    },
+    "full": {
+      "decisions": [
+        {
+          "case": 0,
+          "dory_cpu": 22.1804,
+          "expected": "parity",
+          "inkling_cpu": 71.4268,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "graph",
+            "inkling_agree": "parity",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 1,
+          "dory_cpu": 17.00128,
+          "expected": "parity",
+          "inkling_cpu": 63.62949999999999,
+          "routes": {
+            "both_agree": "parity",
+            "dory_agree": "parity",
+            "inkling_agree": "parity",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 2,
+          "dory_cpu": 16.81413,
+          "expected": "parity",
+          "inkling_cpu": 63.948,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "parity",
+            "inkling_agree": "hold",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 3,
+          "dory_cpu": 16.784209999999998,
+          "expected": "parity",
+          "inkling_cpu": 65.98740000000001,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "parity",
+            "inkling_agree": "hold",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 4,
+          "dory_cpu": 23.1358,
+          "expected": "chains",
+          "inkling_cpu": 77.73140000000001,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "hold",
+            "inkling_agree": "hold",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 5,
+          "dory_cpu": 22.5262,
+          "expected": "chains",
+          "inkling_cpu": 72.53049999999999,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "hold",
+            "inkling_agree": "chains",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 6,
+          "dory_cpu": 18.642020000000002,
+          "expected": "chains",
+          "inkling_cpu": 76.1723,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "chains",
+            "inkling_agree": "hold",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 7,
+          "dory_cpu": 20.34483,
+          "expected": "chains",
+          "inkling_cpu": 74.9328,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "hold",
+            "inkling_agree": "hold",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 8,
+          "dory_cpu": 18.38723,
+          "expected": "graph",
+          "inkling_cpu": 79.918,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "graph",
+            "inkling_agree": "hold",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 9,
+          "dory_cpu": 16.92707,
+          "expected": "graph",
+          "inkling_cpu": 78.0744,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "graph",
+            "inkling_agree": "hold",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 10,
+          "dory_cpu": 15.21598,
+          "expected": "graph",
+          "inkling_cpu": 72.83789999999999,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "graph",
+            "inkling_agree": "hold",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 11,
+          "dory_cpu": 16.85895,
+          "expected": "graph",
+          "inkling_cpu": 76.502,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "graph",
+            "inkling_agree": "hold",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 12,
+          "dory_cpu": 14.518609999999999,
+          "expected": "hold",
+          "inkling_cpu": 75.7185,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "hold",
+            "inkling_agree": "hold",
+            "lexical": "graph",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 13,
+          "dory_cpu": 15.82259,
+          "expected": "hold",
+          "inkling_cpu": 66.68029999999999,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "hold",
+            "inkling_agree": "hold",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 14,
+          "dory_cpu": 14.03716,
+          "expected": "hold",
+          "inkling_cpu": 61.1455,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "hold",
+            "inkling_agree": "hold",
+            "lexical": "hold",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        },
+        {
+          "case": 15,
+          "dory_cpu": 15.65664,
+          "expected": "hold",
+          "inkling_cpu": 66.03309999999999,
+          "routes": {
+            "both_agree": "hold",
+            "dory_agree": "hold",
+            "inkling_agree": "hold",
+            "lexical": "graph",
+            "lexical_dory": "hold",
+            "lexical_inkling": "hold"
+          }
+        }
+      ],
+      "metrics": {
+        "both_agree": {
+          "correct_dispatch": 1,
+          "false_dispatch": 0,
+          "held": 15,
+          "model_cpu_per_correct": 1428.1215,
+          "model_cpu_s": 1428.1215,
+          "supported_held": 11,
+          "wrong_dispatch": 0
+        },
+        "dory_agree": {
+          "correct_dispatch": 8,
+          "false_dispatch": 0,
+          "held": 7,
+          "model_cpu_per_correct": 35.6066375,
+          "model_cpu_s": 284.8531,
+          "supported_held": 3,
+          "wrong_dispatch": 1
+        },
+        "inkling_agree": {
+          "correct_dispatch": 3,
+          "false_dispatch": 0,
+          "held": 13,
+          "model_cpu_per_correct": 381.0894666666666,
+          "model_cpu_s": 1143.2684,
+          "supported_held": 9,
+          "wrong_dispatch": 0
+        },
+        "lexical": {
+          "correct_dispatch": 0,
+          "false_dispatch": 2,
+          "held": 14,
+          "model_cpu_per_correct": null,
+          "model_cpu_s": null,
+          "supported_held": 12,
+          "wrong_dispatch": 2
+        },
+        "lexical_dory": {
+          "correct_dispatch": 0,
+          "false_dispatch": 0,
+          "held": 16,
+          "model_cpu_per_correct": null,
+          "model_cpu_s": 284.8531,
+          "supported_held": 12,
+          "wrong_dispatch": 0
+        },
+        "lexical_inkling": {
+          "correct_dispatch": 0,
+          "false_dispatch": 0,
+          "held": 16,
+          "model_cpu_per_correct": null,
+          "model_cpu_s": 1143.2684,
+          "supported_held": 12,
+          "wrong_dispatch": 0
+        }
+      }
+    }
+  }
+}
