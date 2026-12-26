@@ -1,0 +1,2481 @@
+{
+  "timing": {
+    "target_codes": 192,
+    "target_unique": 90,
+    "expanded_classes": 148,
+    "narrow_classes": 39,
+    "prep_s": 0.07466687899977842,
+    "policy_s": {
+      "passive": 0.005614124001112941,
+      "uniform": 0.01884361401789647,
+      "fixed-rich": 0.01644136700178933,
+      "balance": 3.155956036991938,
+      "cost-aware": 4.983320182001535,
+      "fragile": 1.4280556619969502,
+      "narrow": 1.1996992739927919
+    },
+    "elapsed_s": 11.626777161000064,
+    "peak_kib": 26752
+  },
+  "candidate_shell_s": 11.733,
+  "gate": {
+    "robust_expanded_wrong_all": 0,
+    "cost_aware_noisy16_correct": 192,
+    "cost_aware_noisy16_cost": 1142,
+    "uniform_noisy16_correct": 168,
+    "uniform_noisy16_cost": 2127,
+    "balance_noisy16_correct": 192,
+    "balance_noisy16_cost": 1217,
+    "passed": true
+  },
+  "strata": {
+    "balance|4|clean|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 256,
+      "queries": 64,
+      "query_evaluations": 3584,
+      "corruption_seen": 0
+    },
+    "balance|4|clean|3": {
+      "n": 128,
+      "abstain": 108,
+      "query_cost": 512,
+      "queries": 128,
+      "query_evaluations": 7168,
+      "corruption_seen": 0,
+      "correct": 20
+    },
+    "balance|4|clean|all": {
+      "n": 192,
+      "abstain": 172,
+      "query_cost": 768,
+      "queries": 192,
+      "query_evaluations": 10752,
+      "corruption_seen": 0,
+      "correct": 20
+    },
+    "balance|4|clean|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 432,
+      "queries": 108,
+      "query_evaluations": 6048,
+      "corruption_seen": 0
+    },
+    "balance|4|clean|out-narrow": {
+      "n": 84,
+      "abstain": 64,
+      "query_cost": 336,
+      "queries": 84,
+      "query_evaluations": 4704,
+      "corruption_seen": 0,
+      "correct": 20
+    },
+    "balance|4|noisy|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 256,
+      "queries": 64,
+      "query_evaluations": 3584,
+      "corruption_seen": 0
+    },
+    "balance|4|noisy|3": {
+      "n": 128,
+      "abstain": 108,
+      "query_cost": 512,
+      "queries": 128,
+      "query_evaluations": 7168,
+      "corruption_seen": 0,
+      "correct": 20
+    },
+    "balance|4|noisy|all": {
+      "n": 192,
+      "abstain": 172,
+      "query_cost": 768,
+      "queries": 192,
+      "query_evaluations": 10752,
+      "corruption_seen": 0,
+      "correct": 20
+    },
+    "balance|4|noisy|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 432,
+      "queries": 108,
+      "query_evaluations": 6048,
+      "corruption_seen": 0
+    },
+    "balance|4|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 64,
+      "query_cost": 336,
+      "queries": 84,
+      "query_evaluations": 4704,
+      "corruption_seen": 0,
+      "correct": 20
+    },
+    "balance|8|clean|2": {
+      "n": 64,
+      "abstain": 46,
+      "query_cost": 458,
+      "queries": 169,
+      "query_evaluations": 11617,
+      "corruption_seen": 0,
+      "correct": 18
+    },
+    "balance|8|clean|3": {
+      "n": 128,
+      "abstain": 49,
+      "query_cost": 842,
+      "queries": 277,
+      "query_evaluations": 22018,
+      "corruption_seen": 0,
+      "correct": 79
+    },
+    "balance|8|clean|all": {
+      "n": 192,
+      "abstain": 95,
+      "query_cost": 1300,
+      "queries": 446,
+      "query_evaluations": 33635,
+      "corruption_seen": 0,
+      "correct": 97
+    },
+    "balance|8|clean|in-narrow": {
+      "n": 108,
+      "abstain": 68,
+      "query_cost": 778,
+      "queries": 272,
+      "query_evaluations": 19528,
+      "corruption_seen": 0,
+      "correct": 40
+    },
+    "balance|8|clean|out-narrow": {
+      "n": 84,
+      "abstain": 27,
+      "query_cost": 522,
+      "queries": 174,
+      "query_evaluations": 14107,
+      "corruption_seen": 0,
+      "correct": 57
+    },
+    "balance|8|noisy|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 417,
+      "queries": 128,
+      "query_evaluations": 11456,
+      "corruption_seen": 64
+    },
+    "balance|8|noisy|3": {
+      "n": 128,
+      "correct": 127,
+      "query_cost": 796,
+      "queries": 236,
+      "query_evaluations": 21812,
+      "corruption_seen": 108,
+      "abstain": 1
+    },
+    "balance|8|noisy|all": {
+      "n": 192,
+      "correct": 191,
+      "query_cost": 1213,
+      "queries": 364,
+      "query_evaluations": 33268,
+      "corruption_seen": 172,
+      "abstain": 1
+    },
+    "balance|8|noisy|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 722,
+      "queries": 216,
+      "query_evaluations": 19332,
+      "corruption_seen": 108
+    },
+    "balance|8|noisy|out-narrow": {
+      "n": 84,
+      "correct": 83,
+      "query_cost": 491,
+      "queries": 148,
+      "query_evaluations": 13936,
+      "corruption_seen": 64,
+      "abstain": 1
+    },
+    "balance|16|clean|2": {
+      "n": 64,
+      "correct": 54,
+      "query_cost": 651,
+      "queries": 268,
+      "query_evaluations": 30908,
+      "corruption_seen": 0,
+      "abstain": 10
+    },
+    "balance|16|clean|3": {
+      "n": 128,
+      "correct": 126,
+      "query_cost": 1024,
+      "queries": 372,
+      "query_evaluations": 44875,
+      "corruption_seen": 0,
+      "abstain": 2
+    },
+    "balance|16|clean|all": {
+      "n": 192,
+      "correct": 180,
+      "query_cost": 1675,
+      "queries": 640,
+      "query_evaluations": 75783,
+      "corruption_seen": 0,
+      "abstain": 12
+    },
+    "balance|16|clean|in-narrow": {
+      "n": 108,
+      "correct": 97,
+      "query_cost": 1062,
+      "queries": 420,
+      "query_evaluations": 49024,
+      "corruption_seen": 0,
+      "abstain": 11
+    },
+    "balance|16|clean|out-narrow": {
+      "n": 84,
+      "correct": 83,
+      "query_cost": 613,
+      "queries": 220,
+      "query_evaluations": 26759,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "balance|16|noisy|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 417,
+      "queries": 128,
+      "query_evaluations": 15808,
+      "corruption_seen": 64
+    },
+    "balance|16|noisy|3": {
+      "n": 128,
+      "correct": 128,
+      "query_cost": 800,
+      "queries": 237,
+      "query_evaluations": 29278,
+      "corruption_seen": 108
+    },
+    "balance|16|noisy|all": {
+      "n": 192,
+      "correct": 192,
+      "query_cost": 1217,
+      "queries": 365,
+      "query_evaluations": 45086,
+      "corruption_seen": 172
+    },
+    "balance|16|noisy|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 722,
+      "queries": 216,
+      "query_evaluations": 26676,
+      "corruption_seen": 108
+    },
+    "balance|16|noisy|out-narrow": {
+      "n": 84,
+      "correct": 84,
+      "query_cost": 495,
+      "queries": 149,
+      "query_evaluations": 18410,
+      "corruption_seen": 64
+    },
+    "balance|32|clean|2": {
+      "n": 64,
+      "correct": 63,
+      "query_cost": 721,
+      "queries": 296,
+      "query_evaluations": 35854,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "balance|32|clean|3": {
+      "n": 128,
+      "correct": 127,
+      "query_cost": 1046,
+      "queries": 381,
+      "query_evaluations": 46628,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "balance|32|clean|all": {
+      "n": 192,
+      "correct": 190,
+      "query_cost": 1767,
+      "queries": 677,
+      "query_evaluations": 82482,
+      "corruption_seen": 0,
+      "abstain": 2
+    },
+    "balance|32|clean|in-narrow": {
+      "n": 108,
+      "correct": 107,
+      "query_cost": 1139,
+      "queries": 451,
+      "query_evaluations": 54813,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "balance|32|clean|out-narrow": {
+      "n": 84,
+      "correct": 83,
+      "query_cost": 628,
+      "queries": 226,
+      "query_evaluations": 27669,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "balance|32|noisy|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 417,
+      "queries": 128,
+      "query_evaluations": 15808,
+      "corruption_seen": 64
+    },
+    "balance|32|noisy|3": {
+      "n": 128,
+      "correct": 128,
+      "query_cost": 800,
+      "queries": 237,
+      "query_evaluations": 29278,
+      "corruption_seen": 108
+    },
+    "balance|32|noisy|all": {
+      "n": 192,
+      "correct": 192,
+      "query_cost": 1217,
+      "queries": 365,
+      "query_evaluations": 45086,
+      "corruption_seen": 172
+    },
+    "balance|32|noisy|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 722,
+      "queries": 216,
+      "query_evaluations": 26676,
+      "corruption_seen": 108
+    },
+    "balance|32|noisy|out-narrow": {
+      "n": 84,
+      "correct": 84,
+      "query_cost": 495,
+      "queries": 149,
+      "query_evaluations": 18410,
+      "corruption_seen": 64
+    },
+    "cost-aware|4|clean|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 196,
+      "queries": 128,
+      "query_evaluations": 5048,
+      "corruption_seen": 0
+    },
+    "cost-aware|4|clean|3": {
+      "n": 128,
+      "abstain": 123,
+      "query_cost": 394,
+      "queries": 256,
+      "query_evaluations": 10060,
+      "corruption_seen": 0,
+      "correct": 5
+    },
+    "cost-aware|4|clean|all": {
+      "n": 192,
+      "abstain": 187,
+      "query_cost": 590,
+      "queries": 384,
+      "query_evaluations": 15108,
+      "corruption_seen": 0,
+      "correct": 5
+    },
+    "cost-aware|4|clean|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 335,
+      "queries": 216,
+      "query_evaluations": 8442,
+      "corruption_seen": 0
+    },
+    "cost-aware|4|clean|out-narrow": {
+      "n": 84,
+      "abstain": 79,
+      "query_cost": 255,
+      "queries": 168,
+      "query_evaluations": 6666,
+      "corruption_seen": 0,
+      "correct": 5
+    },
+    "cost-aware|4|noisy|2": {
+      "n": 64,
+      "abstain": 63,
+      "query_cost": 196,
+      "queries": 128,
+      "query_evaluations": 5048,
+      "corruption_seen": 64,
+      "correct": 1
+    },
+    "cost-aware|4|noisy|3": {
+      "n": 128,
+      "abstain": 111,
+      "query_cost": 394,
+      "queries": 256,
+      "query_evaluations": 10060,
+      "corruption_seen": 128,
+      "correct": 17
+    },
+    "cost-aware|4|noisy|all": {
+      "n": 192,
+      "abstain": 174,
+      "query_cost": 590,
+      "queries": 384,
+      "query_evaluations": 15108,
+      "corruption_seen": 192,
+      "correct": 18
+    },
+    "cost-aware|4|noisy|in-narrow": {
+      "n": 108,
+      "abstain": 105,
+      "query_cost": 335,
+      "queries": 216,
+      "query_evaluations": 8442,
+      "corruption_seen": 108,
+      "correct": 3
+    },
+    "cost-aware|4|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 69,
+      "query_cost": 255,
+      "queries": 168,
+      "query_evaluations": 6666,
+      "corruption_seen": 84,
+      "correct": 15
+    },
+    "cost-aware|8|clean|2": {
+      "n": 64,
+      "abstain": 37,
+      "query_cost": 461,
+      "queries": 255,
+      "query_evaluations": 22715,
+      "corruption_seen": 0,
+      "correct": 27
+    },
+    "cost-aware|8|clean|3": {
+      "n": 128,
+      "abstain": 67,
+      "query_cost": 870,
+      "queries": 490,
+      "query_evaluations": 44502,
+      "corruption_seen": 0,
+      "correct": 61
+    },
+    "cost-aware|8|clean|all": {
+      "n": 192,
+      "abstain": 104,
+      "query_cost": 1331,
+      "queries": 745,
+      "query_evaluations": 67217,
+      "corruption_seen": 0,
+      "correct": 88
+    },
+    "cost-aware|8|clean|in-narrow": {
+      "n": 108,
+      "abstain": 61,
+      "query_cost": 777,
+      "queries": 431,
+      "query_evaluations": 38056,
+      "corruption_seen": 0,
+      "correct": 47
+    },
+    "cost-aware|8|clean|out-narrow": {
+      "n": 84,
+      "abstain": 43,
+      "query_cost": 554,
+      "queries": 314,
+      "query_evaluations": 29161,
+      "corruption_seen": 0,
+      "correct": 41
+    },
+    "cost-aware|8|noisy|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 428,
+      "queries": 237,
+      "query_evaluations": 22350,
+      "corruption_seen": 64
+    },
+    "cost-aware|8|noisy|3": {
+      "n": 128,
+      "correct": 128,
+      "query_cost": 714,
+      "queries": 409,
+      "query_evaluations": 42198,
+      "corruption_seen": 128
+    },
+    "cost-aware|8|noisy|all": {
+      "n": 192,
+      "correct": 192,
+      "query_cost": 1142,
+      "queries": 646,
+      "query_evaluations": 64548,
+      "corruption_seen": 192
+    },
+    "cost-aware|8|noisy|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 720,
+      "queries": 396,
+      "query_evaluations": 37400,
+      "corruption_seen": 108
+    },
+    "cost-aware|8|noisy|out-narrow": {
+      "n": 84,
+      "correct": 84,
+      "query_cost": 422,
+      "queries": 250,
+      "query_evaluations": 27148,
+      "corruption_seen": 84
+    },
+    "cost-aware|16|clean|2": {
+      "n": 64,
+      "correct": 53,
+      "query_cost": 607,
+      "queries": 325,
+      "query_evaluations": 37588,
+      "corruption_seen": 0,
+      "abstain": 11
+    },
+    "cost-aware|16|clean|3": {
+      "n": 128,
+      "correct": 124,
+      "query_cost": 1049,
+      "queries": 571,
+      "query_evaluations": 69055,
+      "corruption_seen": 0,
+      "abstain": 4
+    },
+    "cost-aware|16|clean|all": {
+      "n": 192,
+      "correct": 177,
+      "query_cost": 1656,
+      "queries": 896,
+      "query_evaluations": 106643,
+      "corruption_seen": 0,
+      "abstain": 15
+    },
+    "cost-aware|16|clean|in-narrow": {
+      "n": 108,
+      "correct": 96,
+      "query_cost": 992,
+      "queries": 528,
+      "query_evaluations": 62190,
+      "corruption_seen": 0,
+      "abstain": 12
+    },
+    "cost-aware|16|clean|out-narrow": {
+      "n": 84,
+      "correct": 81,
+      "query_cost": 664,
+      "queries": 368,
+      "query_evaluations": 44453,
+      "corruption_seen": 0,
+      "abstain": 3
+    },
+    "cost-aware|16|noisy|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 428,
+      "queries": 237,
+      "query_evaluations": 29060,
+      "corruption_seen": 64
+    },
+    "cost-aware|16|noisy|3": {
+      "n": 128,
+      "correct": 128,
+      "query_cost": 714,
+      "queries": 409,
+      "query_evaluations": 50240,
+      "corruption_seen": 128
+    },
+    "cost-aware|16|noisy|all": {
+      "n": 192,
+      "correct": 192,
+      "query_cost": 1142,
+      "queries": 646,
+      "query_evaluations": 79300,
+      "corruption_seen": 192
+    },
+    "cost-aware|16|noisy|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 720,
+      "queries": 396,
+      "query_evaluations": 48561,
+      "corruption_seen": 108
+    },
+    "cost-aware|16|noisy|out-narrow": {
+      "n": 84,
+      "correct": 84,
+      "query_cost": 422,
+      "queries": 250,
+      "query_evaluations": 30739,
+      "corruption_seen": 84
+    },
+    "cost-aware|32|clean|2": {
+      "n": 64,
+      "correct": 63,
+      "query_cost": 762,
+      "queries": 377,
+      "query_evaluations": 44830,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "cost-aware|32|clean|3": {
+      "n": 128,
+      "correct": 127,
+      "query_cost": 1088,
+      "queries": 585,
+      "query_evaluations": 71185,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "cost-aware|32|clean|all": {
+      "n": 192,
+      "correct": 190,
+      "query_cost": 1850,
+      "queries": 962,
+      "query_evaluations": 116015,
+      "corruption_seen": 0,
+      "abstain": 2
+    },
+    "cost-aware|32|clean|in-narrow": {
+      "n": 108,
+      "correct": 107,
+      "query_cost": 1162,
+      "queries": 585,
+      "query_evaluations": 70126,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "cost-aware|32|clean|out-narrow": {
+      "n": 84,
+      "correct": 83,
+      "query_cost": 688,
+      "queries": 377,
+      "query_evaluations": 45889,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "cost-aware|32|noisy|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 428,
+      "queries": 237,
+      "query_evaluations": 29060,
+      "corruption_seen": 64
+    },
+    "cost-aware|32|noisy|3": {
+      "n": 128,
+      "correct": 128,
+      "query_cost": 714,
+      "queries": 409,
+      "query_evaluations": 50240,
+      "corruption_seen": 128
+    },
+    "cost-aware|32|noisy|all": {
+      "n": 192,
+      "correct": 192,
+      "query_cost": 1142,
+      "queries": 646,
+      "query_evaluations": 79300,
+      "corruption_seen": 192
+    },
+    "cost-aware|32|noisy|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 720,
+      "queries": 396,
+      "query_evaluations": 48561,
+      "corruption_seen": 108
+    },
+    "cost-aware|32|noisy|out-narrow": {
+      "n": 84,
+      "correct": 84,
+      "query_cost": 422,
+      "queries": 250,
+      "query_evaluations": 30739,
+      "corruption_seen": 84
+    },
+    "fixed-rich|4|clean|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 256,
+      "queries": 64,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "fixed-rich|4|clean|3": {
+      "n": 128,
+      "abstain": 108,
+      "query_cost": 512,
+      "queries": 128,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 20
+    },
+    "fixed-rich|4|clean|all": {
+      "n": 192,
+      "abstain": 172,
+      "query_cost": 768,
+      "queries": 192,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 20
+    },
+    "fixed-rich|4|clean|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 432,
+      "queries": 108,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "fixed-rich|4|clean|out-narrow": {
+      "n": 84,
+      "abstain": 64,
+      "query_cost": 336,
+      "queries": 84,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 20
+    },
+    "fixed-rich|4|noisy|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 256,
+      "queries": 64,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "fixed-rich|4|noisy|3": {
+      "n": 128,
+      "abstain": 108,
+      "query_cost": 512,
+      "queries": 128,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 20
+    },
+    "fixed-rich|4|noisy|all": {
+      "n": 192,
+      "abstain": 172,
+      "query_cost": 768,
+      "queries": 192,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 20
+    },
+    "fixed-rich|4|noisy|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 432,
+      "queries": 108,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "fixed-rich|4|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 64,
+      "query_cost": 336,
+      "queries": 84,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 20
+    },
+    "fixed-rich|8|clean|2": {
+      "n": 64,
+      "abstain": 63,
+      "query_cost": 512,
+      "queries": 128,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 1
+    },
+    "fixed-rich|8|clean|3": {
+      "n": 128,
+      "abstain": 81,
+      "query_cost": 944,
+      "queries": 236,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 47
+    },
+    "fixed-rich|8|clean|all": {
+      "n": 192,
+      "abstain": 144,
+      "query_cost": 1456,
+      "queries": 364,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 48
+    },
+    "fixed-rich|8|clean|in-narrow": {
+      "n": 108,
+      "abstain": 102,
+      "query_cost": 864,
+      "queries": 216,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 6
+    },
+    "fixed-rich|8|clean|out-narrow": {
+      "n": 84,
+      "abstain": 42,
+      "query_cost": 592,
+      "queries": 148,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 42
+    },
+    "fixed-rich|8|noisy|2": {
+      "n": 64,
+      "abstain": 63,
+      "query_cost": 512,
+      "queries": 128,
+      "query_evaluations": 0,
+      "corruption_seen": 64,
+      "correct": 1
+    },
+    "fixed-rich|8|noisy|3": {
+      "n": 128,
+      "abstain": 81,
+      "query_cost": 944,
+      "queries": 236,
+      "query_evaluations": 0,
+      "corruption_seen": 108,
+      "correct": 47
+    },
+    "fixed-rich|8|noisy|all": {
+      "n": 192,
+      "abstain": 144,
+      "query_cost": 1456,
+      "queries": 364,
+      "query_evaluations": 0,
+      "corruption_seen": 172,
+      "correct": 48
+    },
+    "fixed-rich|8|noisy|in-narrow": {
+      "n": 108,
+      "abstain": 102,
+      "query_cost": 864,
+      "queries": 216,
+      "query_evaluations": 0,
+      "corruption_seen": 108,
+      "correct": 6
+    },
+    "fixed-rich|8|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 42,
+      "query_cost": 592,
+      "queries": 148,
+      "query_evaluations": 0,
+      "corruption_seen": 64,
+      "correct": 42
+    },
+    "fixed-rich|16|clean|2": {
+      "n": 64,
+      "abstain": 63,
+      "query_cost": 1016,
+      "queries": 254,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 1
+    },
+    "fixed-rich|16|clean|3": {
+      "n": 128,
+      "abstain": 81,
+      "query_cost": 1592,
+      "queries": 398,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 47
+    },
+    "fixed-rich|16|clean|all": {
+      "n": 192,
+      "abstain": 144,
+      "query_cost": 2608,
+      "queries": 652,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 48
+    },
+    "fixed-rich|16|clean|in-narrow": {
+      "n": 108,
+      "abstain": 102,
+      "query_cost": 1680,
+      "queries": 420,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 6
+    },
+    "fixed-rich|16|clean|out-narrow": {
+      "n": 84,
+      "abstain": 42,
+      "query_cost": 928,
+      "queries": 232,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 42
+    },
+    "fixed-rich|16|noisy|2": {
+      "n": 64,
+      "abstain": 63,
+      "query_cost": 1016,
+      "queries": 254,
+      "query_evaluations": 0,
+      "corruption_seen": 64,
+      "correct": 1
+    },
+    "fixed-rich|16|noisy|3": {
+      "n": 128,
+      "abstain": 81,
+      "query_cost": 1592,
+      "queries": 398,
+      "query_evaluations": 0,
+      "corruption_seen": 108,
+      "correct": 47
+    },
+    "fixed-rich|16|noisy|all": {
+      "n": 192,
+      "abstain": 144,
+      "query_cost": 2608,
+      "queries": 652,
+      "query_evaluations": 0,
+      "corruption_seen": 172,
+      "correct": 48
+    },
+    "fixed-rich|16|noisy|in-narrow": {
+      "n": 108,
+      "abstain": 102,
+      "query_cost": 1680,
+      "queries": 420,
+      "query_evaluations": 0,
+      "corruption_seen": 108,
+      "correct": 6
+    },
+    "fixed-rich|16|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 42,
+      "query_cost": 928,
+      "queries": 232,
+      "query_evaluations": 0,
+      "corruption_seen": 64,
+      "correct": 42
+    },
+    "fixed-rich|32|clean|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 1268,
+      "queries": 380,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "fixed-rich|32|clean|3": {
+      "n": 128,
+      "correct": 127,
+      "query_cost": 1927,
+      "queries": 565,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "fixed-rich|32|clean|all": {
+      "n": 192,
+      "correct": 191,
+      "query_cost": 3195,
+      "queries": 945,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "fixed-rich|32|clean|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 2088,
+      "queries": 624,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "fixed-rich|32|clean|out-narrow": {
+      "n": 84,
+      "correct": 83,
+      "query_cost": 1107,
+      "queries": 321,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "fixed-rich|32|noisy|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 1268,
+      "queries": 380,
+      "query_evaluations": 0,
+      "corruption_seen": 64
+    },
+    "fixed-rich|32|noisy|3": {
+      "n": 128,
+      "correct": 127,
+      "query_cost": 1927,
+      "queries": 565,
+      "query_evaluations": 0,
+      "corruption_seen": 108,
+      "abstain": 1
+    },
+    "fixed-rich|32|noisy|all": {
+      "n": 192,
+      "correct": 191,
+      "query_cost": 3195,
+      "queries": 945,
+      "query_evaluations": 0,
+      "corruption_seen": 172,
+      "abstain": 1
+    },
+    "fixed-rich|32|noisy|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 2088,
+      "queries": 624,
+      "query_evaluations": 0,
+      "corruption_seen": 108
+    },
+    "fixed-rich|32|noisy|out-narrow": {
+      "n": 84,
+      "correct": 83,
+      "query_cost": 1107,
+      "queries": 321,
+      "query_evaluations": 0,
+      "corruption_seen": 64,
+      "abstain": 1
+    },
+    "fragile|4|clean|2": {
+      "n": 64,
+      "correct": 52,
+      "query_cost": 140,
+      "queries": 76,
+      "query_evaluations": 3656,
+      "corruption_seen": 0,
+      "abstain": 12
+    },
+    "fragile|4|clean|3": {
+      "n": 128,
+      "correct": 120,
+      "query_cost": 226,
+      "queries": 118,
+      "query_evaluations": 6144,
+      "corruption_seen": 0,
+      "abstain": 8
+    },
+    "fragile|4|clean|all": {
+      "n": 192,
+      "correct": 172,
+      "query_cost": 366,
+      "queries": 194,
+      "query_evaluations": 9800,
+      "corruption_seen": 0,
+      "abstain": 20
+    },
+    "fragile|4|clean|in-narrow": {
+      "n": 108,
+      "correct": 90,
+      "query_cost": 234,
+      "queries": 126,
+      "query_evaluations": 6156,
+      "corruption_seen": 0,
+      "abstain": 18
+    },
+    "fragile|4|clean|out-narrow": {
+      "n": 84,
+      "correct": 82,
+      "query_cost": 132,
+      "queries": 68,
+      "query_evaluations": 3644,
+      "corruption_seen": 0,
+      "abstain": 2
+    },
+    "fragile|4|noisy|2": {
+      "n": 64,
+      "correct": 52,
+      "query_cost": 140,
+      "queries": 76,
+      "query_evaluations": 3656,
+      "corruption_seen": 12,
+      "abstain": 12
+    },
+    "fragile|4|noisy|3": {
+      "n": 128,
+      "correct": 118,
+      "query_cost": 226,
+      "queries": 118,
+      "query_evaluations": 6144,
+      "corruption_seen": 10,
+      "abstain": 10
+    },
+    "fragile|4|noisy|all": {
+      "n": 192,
+      "correct": 170,
+      "query_cost": 366,
+      "queries": 194,
+      "query_evaluations": 9800,
+      "corruption_seen": 22,
+      "abstain": 22
+    },
+    "fragile|4|noisy|in-narrow": {
+      "n": 108,
+      "correct": 90,
+      "query_cost": 234,
+      "queries": 126,
+      "query_evaluations": 6156,
+      "corruption_seen": 18,
+      "abstain": 18
+    },
+    "fragile|4|noisy|out-narrow": {
+      "n": 84,
+      "correct": 80,
+      "query_cost": 132,
+      "queries": 68,
+      "query_evaluations": 3644,
+      "corruption_seen": 4,
+      "abstain": 4
+    },
+    "fragile|8|clean|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 166,
+      "queries": 76,
+      "query_evaluations": 9316,
+      "corruption_seen": 0
+    },
+    "fragile|8|clean|3": {
+      "n": 128,
+      "correct": 128,
+      "query_cost": 248,
+      "queries": 118,
+      "query_evaluations": 14558,
+      "corruption_seen": 0
+    },
+    "fragile|8|clean|all": {
+      "n": 192,
+      "correct": 192,
+      "query_cost": 414,
+      "queries": 194,
+      "query_evaluations": 23874,
+      "corruption_seen": 0
+    },
+    "fragile|8|clean|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 277,
+      "queries": 126,
+      "query_evaluations": 15462,
+      "corruption_seen": 0
+    },
+    "fragile|8|clean|out-narrow": {
+      "n": 84,
+      "correct": 84,
+      "query_cost": 137,
+      "queries": 68,
+      "query_evaluations": 8412,
+      "corruption_seen": 0
+    },
+    "fragile|8|noisy|2": {
+      "n": 64,
+      "correct": 52,
+      "query_cost": 166,
+      "queries": 76,
+      "query_evaluations": 9316,
+      "corruption_seen": 12,
+      "abstain": 12
+    },
+    "fragile|8|noisy|3": {
+      "n": 128,
+      "correct": 118,
+      "query_cost": 248,
+      "queries": 118,
+      "query_evaluations": 14558,
+      "corruption_seen": 10,
+      "abstain": 10
+    },
+    "fragile|8|noisy|all": {
+      "n": 192,
+      "correct": 170,
+      "query_cost": 414,
+      "queries": 194,
+      "query_evaluations": 23874,
+      "corruption_seen": 22,
+      "abstain": 22
+    },
+    "fragile|8|noisy|in-narrow": {
+      "n": 108,
+      "correct": 90,
+      "query_cost": 277,
+      "queries": 126,
+      "query_evaluations": 15462,
+      "corruption_seen": 18,
+      "abstain": 18
+    },
+    "fragile|8|noisy|out-narrow": {
+      "n": 84,
+      "correct": 80,
+      "query_cost": 137,
+      "queries": 68,
+      "query_evaluations": 8412,
+      "corruption_seen": 4,
+      "abstain": 4
+    },
+    "fragile|16|clean|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 166,
+      "queries": 76,
+      "query_evaluations": 9412,
+      "corruption_seen": 0
+    },
+    "fragile|16|clean|3": {
+      "n": 128,
+      "correct": 128,
+      "query_cost": 248,
+      "queries": 118,
+      "query_evaluations": 14622,
+      "corruption_seen": 0
+    },
+    "fragile|16|clean|all": {
+      "n": 192,
+      "correct": 192,
+      "query_cost": 414,
+      "queries": 194,
+      "query_evaluations": 24034,
+      "corruption_seen": 0
+    },
+    "fragile|16|clean|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 277,
+      "queries": 126,
+      "query_evaluations": 15606,
+      "corruption_seen": 0
+    },
+    "fragile|16|clean|out-narrow": {
+      "n": 84,
+      "correct": 84,
+      "query_cost": 137,
+      "queries": 68,
+      "query_evaluations": 8428,
+      "corruption_seen": 0
+    },
+    "fragile|16|noisy|2": {
+      "n": 64,
+      "correct": 52,
+      "query_cost": 166,
+      "queries": 76,
+      "query_evaluations": 9412,
+      "corruption_seen": 12,
+      "abstain": 12
+    },
+    "fragile|16|noisy|3": {
+      "n": 128,
+      "correct": 118,
+      "query_cost": 248,
+      "queries": 118,
+      "query_evaluations": 14622,
+      "corruption_seen": 10,
+      "abstain": 10
+    },
+    "fragile|16|noisy|all": {
+      "n": 192,
+      "correct": 170,
+      "query_cost": 414,
+      "queries": 194,
+      "query_evaluations": 24034,
+      "corruption_seen": 22,
+      "abstain": 22
+    },
+    "fragile|16|noisy|in-narrow": {
+      "n": 108,
+      "correct": 90,
+      "query_cost": 277,
+      "queries": 126,
+      "query_evaluations": 15606,
+      "corruption_seen": 18,
+      "abstain": 18
+    },
+    "fragile|16|noisy|out-narrow": {
+      "n": 84,
+      "correct": 80,
+      "query_cost": 137,
+      "queries": 68,
+      "query_evaluations": 8428,
+      "corruption_seen": 4,
+      "abstain": 4
+    },
+    "fragile|32|clean|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 166,
+      "queries": 76,
+      "query_evaluations": 9412,
+      "corruption_seen": 0
+    },
+    "fragile|32|clean|3": {
+      "n": 128,
+      "correct": 128,
+      "query_cost": 248,
+      "queries": 118,
+      "query_evaluations": 14622,
+      "corruption_seen": 0
+    },
+    "fragile|32|clean|all": {
+      "n": 192,
+      "correct": 192,
+      "query_cost": 414,
+      "queries": 194,
+      "query_evaluations": 24034,
+      "corruption_seen": 0
+    },
+    "fragile|32|clean|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 277,
+      "queries": 126,
+      "query_evaluations": 15606,
+      "corruption_seen": 0
+    },
+    "fragile|32|clean|out-narrow": {
+      "n": 84,
+      "correct": 84,
+      "query_cost": 137,
+      "queries": 68,
+      "query_evaluations": 8428,
+      "corruption_seen": 0
+    },
+    "fragile|32|noisy|2": {
+      "n": 64,
+      "correct": 52,
+      "query_cost": 166,
+      "queries": 76,
+      "query_evaluations": 9412,
+      "corruption_seen": 12,
+      "abstain": 12
+    },
+    "fragile|32|noisy|3": {
+      "n": 128,
+      "correct": 118,
+      "query_cost": 248,
+      "queries": 118,
+      "query_evaluations": 14622,
+      "corruption_seen": 10,
+      "abstain": 10
+    },
+    "fragile|32|noisy|all": {
+      "n": 192,
+      "correct": 170,
+      "query_cost": 414,
+      "queries": 194,
+      "query_evaluations": 24034,
+      "corruption_seen": 22,
+      "abstain": 22
+    },
+    "fragile|32|noisy|in-narrow": {
+      "n": 108,
+      "correct": 90,
+      "query_cost": 277,
+      "queries": 126,
+      "query_evaluations": 15606,
+      "corruption_seen": 18,
+      "abstain": 18
+    },
+    "fragile|32|noisy|out-narrow": {
+      "n": 84,
+      "correct": 80,
+      "query_cost": 137,
+      "queries": 68,
+      "query_evaluations": 8428,
+      "corruption_seen": 4,
+      "abstain": 4
+    },
+    "narrow|4|clean|2": {
+      "n": 64,
+      "abstain": 46,
+      "query_cost": 225,
+      "queries": 117,
+      "query_evaluations": 3902,
+      "corruption_seen": 0,
+      "correct": 18
+    },
+    "narrow|4|clean|3": {
+      "n": 128,
+      "abstain": 72,
+      "query_cost": 447,
+      "queries": 224,
+      "query_evaluations": 7744,
+      "corruption_seen": 0,
+      "wrong": 50,
+      "correct": 6
+    },
+    "narrow|4|clean|all": {
+      "n": 192,
+      "abstain": 118,
+      "query_cost": 672,
+      "queries": 341,
+      "query_evaluations": 11646,
+      "corruption_seen": 0,
+      "correct": 24,
+      "wrong": 50
+    },
+    "narrow|4|clean|in-narrow": {
+      "n": 108,
+      "abstain": 84,
+      "query_cost": 396,
+      "queries": 203,
+      "query_evaluations": 6618,
+      "corruption_seen": 0,
+      "correct": 24
+    },
+    "narrow|4|clean|out-narrow": {
+      "n": 84,
+      "wrong": 50,
+      "query_cost": 276,
+      "queries": 138,
+      "query_evaluations": 5028,
+      "corruption_seen": 0,
+      "abstain": 34
+    },
+    "narrow|4|noisy|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 225,
+      "queries": 117,
+      "query_evaluations": 3902,
+      "corruption_seen": 53
+    },
+    "narrow|4|noisy|3": {
+      "n": 128,
+      "correct": 44,
+      "query_cost": 447,
+      "queries": 224,
+      "query_evaluations": 7744,
+      "corruption_seen": 96,
+      "abstain": 64,
+      "wrong": 20
+    },
+    "narrow|4|noisy|all": {
+      "n": 192,
+      "correct": 108,
+      "query_cost": 672,
+      "queries": 341,
+      "query_evaluations": 11646,
+      "corruption_seen": 149,
+      "abstain": 64,
+      "wrong": 20
+    },
+    "narrow|4|noisy|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 396,
+      "queries": 203,
+      "query_evaluations": 6618,
+      "corruption_seen": 95
+    },
+    "narrow|4|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 64,
+      "query_cost": 276,
+      "queries": 138,
+      "query_evaluations": 5028,
+      "corruption_seen": 54,
+      "wrong": 20
+    },
+    "narrow|8|clean|2": {
+      "n": 64,
+      "abstain": 19,
+      "query_cost": 362,
+      "queries": 203,
+      "query_evaluations": 17533,
+      "corruption_seen": 0,
+      "correct": 45
+    },
+    "narrow|8|clean|3": {
+      "n": 128,
+      "correct": 31,
+      "query_cost": 577,
+      "queries": 308,
+      "query_evaluations": 30170,
+      "corruption_seen": 0,
+      "wrong": 56,
+      "abstain": 41
+    },
+    "narrow|8|clean|all": {
+      "n": 192,
+      "abstain": 60,
+      "query_cost": 939,
+      "queries": 511,
+      "query_evaluations": 47703,
+      "corruption_seen": 0,
+      "correct": 76,
+      "wrong": 56
+    },
+    "narrow|8|clean|in-narrow": {
+      "n": 108,
+      "abstain": 32,
+      "query_cost": 647,
+      "queries": 364,
+      "query_evaluations": 30655,
+      "corruption_seen": 0,
+      "correct": 76
+    },
+    "narrow|8|clean|out-narrow": {
+      "n": 84,
+      "wrong": 56,
+      "query_cost": 292,
+      "queries": 147,
+      "query_evaluations": 17048,
+      "corruption_seen": 0,
+      "abstain": 28
+    },
+    "narrow|8|noisy|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 227,
+      "queries": 117,
+      "query_evaluations": 14031,
+      "corruption_seen": 53
+    },
+    "narrow|8|noisy|3": {
+      "n": 128,
+      "correct": 44,
+      "query_cost": 448,
+      "queries": 224,
+      "query_evaluations": 26912,
+      "corruption_seen": 96,
+      "abstain": 64,
+      "wrong": 20
+    },
+    "narrow|8|noisy|all": {
+      "n": 192,
+      "correct": 108,
+      "query_cost": 675,
+      "queries": 341,
+      "query_evaluations": 40943,
+      "corruption_seen": 149,
+      "abstain": 64,
+      "wrong": 20
+    },
+    "narrow|8|noisy|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 399,
+      "queries": 203,
+      "query_evaluations": 24317,
+      "corruption_seen": 95
+    },
+    "narrow|8|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 64,
+      "query_cost": 276,
+      "queries": 138,
+      "query_evaluations": 16626,
+      "corruption_seen": 54,
+      "wrong": 20
+    },
+    "narrow|16|clean|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 400,
+      "queries": 222,
+      "query_evaluations": 27187,
+      "corruption_seen": 0
+    },
+    "narrow|16|clean|3": {
+      "n": 128,
+      "correct": 44,
+      "query_cost": 603,
+      "queries": 321,
+      "query_evaluations": 39449,
+      "corruption_seen": 0,
+      "wrong": 56,
+      "abstain": 28
+    },
+    "narrow|16|clean|all": {
+      "n": 192,
+      "correct": 108,
+      "query_cost": 1003,
+      "queries": 543,
+      "query_evaluations": 66636,
+      "corruption_seen": 0,
+      "wrong": 56,
+      "abstain": 28
+    },
+    "narrow|16|clean|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 711,
+      "queries": 396,
+      "query_evaluations": 48482,
+      "corruption_seen": 0
+    },
+    "narrow|16|clean|out-narrow": {
+      "n": 84,
+      "wrong": 56,
+      "query_cost": 292,
+      "queries": 147,
+      "query_evaluations": 18154,
+      "corruption_seen": 0,
+      "abstain": 28
+    },
+    "narrow|16|noisy|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 227,
+      "queries": 117,
+      "query_evaluations": 14455,
+      "corruption_seen": 53
+    },
+    "narrow|16|noisy|3": {
+      "n": 128,
+      "correct": 44,
+      "query_cost": 448,
+      "queries": 224,
+      "query_evaluations": 27680,
+      "corruption_seen": 96,
+      "abstain": 64,
+      "wrong": 20
+    },
+    "narrow|16|noisy|all": {
+      "n": 192,
+      "correct": 108,
+      "query_cost": 675,
+      "queries": 341,
+      "query_evaluations": 42135,
+      "corruption_seen": 149,
+      "abstain": 64,
+      "wrong": 20
+    },
+    "narrow|16|noisy|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 399,
+      "queries": 203,
+      "query_evaluations": 25077,
+      "corruption_seen": 95
+    },
+    "narrow|16|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 64,
+      "query_cost": 276,
+      "queries": 138,
+      "query_evaluations": 17058,
+      "corruption_seen": 54,
+      "wrong": 20
+    },
+    "narrow|32|clean|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 400,
+      "queries": 222,
+      "query_evaluations": 27187,
+      "corruption_seen": 0
+    },
+    "narrow|32|clean|3": {
+      "n": 128,
+      "correct": 44,
+      "query_cost": 603,
+      "queries": 321,
+      "query_evaluations": 39449,
+      "corruption_seen": 0,
+      "wrong": 56,
+      "abstain": 28
+    },
+    "narrow|32|clean|all": {
+      "n": 192,
+      "correct": 108,
+      "query_cost": 1003,
+      "queries": 543,
+      "query_evaluations": 66636,
+      "corruption_seen": 0,
+      "wrong": 56,
+      "abstain": 28
+    },
+    "narrow|32|clean|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 711,
+      "queries": 396,
+      "query_evaluations": 48482,
+      "corruption_seen": 0
+    },
+    "narrow|32|clean|out-narrow": {
+      "n": 84,
+      "wrong": 56,
+      "query_cost": 292,
+      "queries": 147,
+      "query_evaluations": 18154,
+      "corruption_seen": 0,
+      "abstain": 28
+    },
+    "narrow|32|noisy|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 227,
+      "queries": 117,
+      "query_evaluations": 14455,
+      "corruption_seen": 53
+    },
+    "narrow|32|noisy|3": {
+      "n": 128,
+      "correct": 44,
+      "query_cost": 448,
+      "queries": 224,
+      "query_evaluations": 27680,
+      "corruption_seen": 96,
+      "abstain": 64,
+      "wrong": 20
+    },
+    "narrow|32|noisy|all": {
+      "n": 192,
+      "correct": 108,
+      "query_cost": 675,
+      "queries": 341,
+      "query_evaluations": 42135,
+      "corruption_seen": 149,
+      "abstain": 64,
+      "wrong": 20
+    },
+    "narrow|32|noisy|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 399,
+      "queries": 203,
+      "query_evaluations": 25077,
+      "corruption_seen": 95
+    },
+    "narrow|32|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 64,
+      "query_cost": 276,
+      "queries": 138,
+      "query_evaluations": 17058,
+      "corruption_seen": 54,
+      "wrong": 20
+    },
+    "passive|4|clean|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|4|clean|3": {
+      "n": 128,
+      "abstain": 128,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|4|clean|all": {
+      "n": 192,
+      "abstain": 192,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|4|clean|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|4|clean|out-narrow": {
+      "n": 84,
+      "abstain": 84,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|4|noisy|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|4|noisy|3": {
+      "n": 128,
+      "abstain": 128,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|4|noisy|all": {
+      "n": 192,
+      "abstain": 192,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|4|noisy|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|4|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 84,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|8|clean|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|8|clean|3": {
+      "n": 128,
+      "abstain": 128,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|8|clean|all": {
+      "n": 192,
+      "abstain": 192,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|8|clean|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|8|clean|out-narrow": {
+      "n": 84,
+      "abstain": 84,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|8|noisy|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|8|noisy|3": {
+      "n": 128,
+      "abstain": 128,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|8|noisy|all": {
+      "n": 192,
+      "abstain": 192,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|8|noisy|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|8|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 84,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|16|clean|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|16|clean|3": {
+      "n": 128,
+      "abstain": 128,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|16|clean|all": {
+      "n": 192,
+      "abstain": 192,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|16|clean|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|16|clean|out-narrow": {
+      "n": 84,
+      "abstain": 84,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|16|noisy|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|16|noisy|3": {
+      "n": 128,
+      "abstain": 128,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|16|noisy|all": {
+      "n": 192,
+      "abstain": 192,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|16|noisy|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|16|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 84,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|32|clean|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|32|clean|3": {
+      "n": 128,
+      "abstain": 128,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|32|clean|all": {
+      "n": 192,
+      "abstain": 192,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|32|clean|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|32|clean|out-narrow": {
+      "n": 84,
+      "abstain": 84,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|32|noisy|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|32|noisy|3": {
+      "n": 128,
+      "abstain": 128,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|32|noisy|all": {
+      "n": 192,
+      "abstain": 192,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|32|noisy|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "passive|32|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 84,
+      "query_cost": 0,
+      "queries": 0,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "uniform|4|clean|2": {
+      "n": 64,
+      "abstain": 64,
+      "query_cost": 256,
+      "queries": 96,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "uniform|4|clean|3": {
+      "n": 128,
+      "abstain": 116,
+      "query_cost": 505,
+      "queries": 181,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 12
+    },
+    "uniform|4|clean|all": {
+      "n": 192,
+      "abstain": 180,
+      "query_cost": 761,
+      "queries": 277,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 12
+    },
+    "uniform|4|clean|in-narrow": {
+      "n": 108,
+      "abstain": 108,
+      "query_cost": 430,
+      "queries": 159,
+      "query_evaluations": 0,
+      "corruption_seen": 0
+    },
+    "uniform|4|clean|out-narrow": {
+      "n": 84,
+      "abstain": 72,
+      "query_cost": 331,
+      "queries": 118,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 12
+    },
+    "uniform|4|noisy|2": {
+      "n": 64,
+      "abstain": 57,
+      "query_cost": 256,
+      "queries": 96,
+      "query_evaluations": 0,
+      "corruption_seen": 32,
+      "correct": 7
+    },
+    "uniform|4|noisy|3": {
+      "n": 128,
+      "abstain": 92,
+      "query_cost": 505,
+      "queries": 181,
+      "query_evaluations": 0,
+      "corruption_seen": 53,
+      "correct": 36
+    },
+    "uniform|4|noisy|all": {
+      "n": 192,
+      "abstain": 149,
+      "query_cost": 761,
+      "queries": 277,
+      "query_evaluations": 0,
+      "corruption_seen": 85,
+      "correct": 43
+    },
+    "uniform|4|noisy|in-narrow": {
+      "n": 108,
+      "abstain": 95,
+      "query_cost": 430,
+      "queries": 159,
+      "query_evaluations": 0,
+      "corruption_seen": 51,
+      "correct": 13
+    },
+    "uniform|4|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 54,
+      "query_cost": 331,
+      "queries": 118,
+      "query_evaluations": 0,
+      "corruption_seen": 34,
+      "correct": 30
+    },
+    "uniform|8|clean|2": {
+      "n": 64,
+      "abstain": 56,
+      "query_cost": 504,
+      "queries": 152,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 8
+    },
+    "uniform|8|clean|3": {
+      "n": 128,
+      "abstain": 96,
+      "query_cost": 984,
+      "queries": 280,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 32
+    },
+    "uniform|8|clean|all": {
+      "n": 192,
+      "abstain": 152,
+      "query_cost": 1488,
+      "queries": 432,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 40
+    },
+    "uniform|8|clean|in-narrow": {
+      "n": 108,
+      "abstain": 95,
+      "query_cost": 853,
+      "queries": 251,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 13
+    },
+    "uniform|8|clean|out-narrow": {
+      "n": 84,
+      "abstain": 57,
+      "query_cost": 635,
+      "queries": 181,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 27
+    },
+    "uniform|8|noisy|2": {
+      "n": 64,
+      "correct": 32,
+      "query_cost": 490,
+      "queries": 142,
+      "query_evaluations": 0,
+      "corruption_seen": 64,
+      "abstain": 32
+    },
+    "uniform|8|noisy|3": {
+      "n": 128,
+      "correct": 88,
+      "query_cost": 955,
+      "queries": 260,
+      "query_evaluations": 0,
+      "corruption_seen": 117,
+      "abstain": 40
+    },
+    "uniform|8|noisy|all": {
+      "n": 192,
+      "correct": 120,
+      "query_cost": 1445,
+      "queries": 402,
+      "query_evaluations": 0,
+      "corruption_seen": 181,
+      "abstain": 72
+    },
+    "uniform|8|noisy|in-narrow": {
+      "n": 108,
+      "correct": 55,
+      "query_cost": 831,
+      "queries": 235,
+      "query_evaluations": 0,
+      "corruption_seen": 108,
+      "abstain": 53
+    },
+    "uniform|8|noisy|out-narrow": {
+      "n": 84,
+      "abstain": 19,
+      "query_cost": 614,
+      "queries": 167,
+      "query_evaluations": 0,
+      "corruption_seen": 73,
+      "correct": 65
+    },
+    "uniform|16|clean|2": {
+      "n": 64,
+      "correct": 41,
+      "query_cost": 891,
+      "queries": 215,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "abstain": 23
+    },
+    "uniform|16|clean|3": {
+      "n": 128,
+      "correct": 103,
+      "query_cost": 1620,
+      "queries": 375,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "abstain": 25
+    },
+    "uniform|16|clean|all": {
+      "n": 192,
+      "correct": 144,
+      "query_cost": 2511,
+      "queries": 590,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "abstain": 48
+    },
+    "uniform|16|clean|in-narrow": {
+      "n": 108,
+      "correct": 74,
+      "query_cost": 1500,
+      "queries": 358,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "abstain": 34
+    },
+    "uniform|16|clean|out-narrow": {
+      "n": 84,
+      "abstain": 14,
+      "query_cost": 1011,
+      "queries": 232,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "correct": 70
+    },
+    "uniform|16|noisy|2": {
+      "n": 64,
+      "correct": 52,
+      "query_cost": 760,
+      "queries": 179,
+      "query_evaluations": 0,
+      "corruption_seen": 64,
+      "abstain": 12
+    },
+    "uniform|16|noisy|3": {
+      "n": 128,
+      "correct": 116,
+      "query_cost": 1367,
+      "queries": 306,
+      "query_evaluations": 0,
+      "corruption_seen": 117,
+      "abstain": 12
+    },
+    "uniform|16|noisy|all": {
+      "n": 192,
+      "correct": 168,
+      "query_cost": 2127,
+      "queries": 485,
+      "query_evaluations": 0,
+      "corruption_seen": 181,
+      "abstain": 24
+    },
+    "uniform|16|noisy|in-narrow": {
+      "n": 108,
+      "correct": 88,
+      "query_cost": 1285,
+      "queries": 298,
+      "query_evaluations": 0,
+      "corruption_seen": 108,
+      "abstain": 20
+    },
+    "uniform|16|noisy|out-narrow": {
+      "n": 84,
+      "correct": 80,
+      "query_cost": 842,
+      "queries": 187,
+      "query_evaluations": 0,
+      "corruption_seen": 73,
+      "abstain": 4
+    },
+    "uniform|32|clean|2": {
+      "n": 64,
+      "correct": 63,
+      "query_cost": 1085,
+      "queries": 242,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "uniform|32|clean|3": {
+      "n": 128,
+      "correct": 126,
+      "query_cost": 1839,
+      "queries": 399,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "abstain": 2
+    },
+    "uniform|32|clean|all": {
+      "n": 192,
+      "correct": 189,
+      "query_cost": 2924,
+      "queries": 641,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "abstain": 3
+    },
+    "uniform|32|clean|in-narrow": {
+      "n": 108,
+      "correct": 106,
+      "query_cost": 1810,
+      "queries": 401,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "abstain": 2
+    },
+    "uniform|32|clean|out-narrow": {
+      "n": 84,
+      "correct": 83,
+      "query_cost": 1114,
+      "queries": 240,
+      "query_evaluations": 0,
+      "corruption_seen": 0,
+      "abstain": 1
+    },
+    "uniform|32|noisy|2": {
+      "n": 64,
+      "correct": 64,
+      "query_cost": 837,
+      "queries": 188,
+      "query_evaluations": 0,
+      "corruption_seen": 64
+    },
+    "uniform|32|noisy|3": {
+      "n": 128,
+      "correct": 128,
+      "query_cost": 1446,
+      "queries": 313,
+      "query_evaluations": 0,
+      "corruption_seen": 117
+    },
+    "uniform|32|noisy|all": {
+      "n": 192,
+      "correct": 192,
+      "query_cost": 2283,
+      "queries": 501,
+      "query_evaluations": 0,
+      "corruption_seen": 181
+    },
+    "uniform|32|noisy|in-narrow": {
+      "n": 108,
+      "correct": 108,
+      "query_cost": 1398,
+      "queries": 310,
+      "query_evaluations": 0,
+      "corruption_seen": 108
+    },
+    "uniform|32|noisy|out-narrow": {
+      "n": 84,
+      "correct": 84,
+      "query_cost": 885,
+      "queries": 191,
+      "query_evaluations": 0,
+      "corruption_seen": 73
+    }
+  },
+  "audit": {
+    "outcomes": 10752,
+    "queries": 21315,
+    "query_evaluations": 1373047,
+    "expanded_classes": 148,
+    "narrow_classes": 39,
+    "target_unique": 90,
+    "controls_rejected": [
+      "query",
+      "answer",
+      "candidate_count",
+      "selection",
+      "cost",
+      "outcome",
+      "missing_row"
+    ],
+    "receipt_sha256": "8af7a1a70f157b377c2c0b01e79c886672b8333c183c8ed3fc7f6ea70608f14a",
+    "elapsed_s": 2.0558955619999324
+  },
+  "repeat": {
+    "receipt_sha256": "8af7a1a70f157b377c2c0b01e79c886672b8333c183c8ed3fc7f6ea70608f14a",
+    "byte_exact": true,
+    "outcomes": 10752,
+    "elapsed_s": 10.82147126100017,
+    "shell_s": 10.906,
+    "peak_kib": 26752
+  }
+}

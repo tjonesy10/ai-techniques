@@ -411,6 +411,35 @@ Scope: Same 240 balanced held-out intents and 136 labels, all 736 rows extracted
 | modern128 | [X110](../runs/) / RUN-X110-heldout-001 | 0.8333333333333333 rare_recall_136_labels | 11.44610546199965 seconds | measured | no | FP-X110-mini384-rare_recall, FP-X110-modern256-rare_recall |
 | char | [X110](../runs/) / RUN-X110-heldout-001 | 0.7833333333333333 rare_recall_136_labels | 0.07169768399990062 seconds | measured | yes | — |
 
+## x111-noisy-robust-query-units
+
+![x111-noisy-robust-query-units frontier](frontier/x111-noisy-robust-query-units.svg)
+
+Scope: Same 192 noisy target codes, expanded grammar, one-error tolerance and zero wrong release; simulated query units only, CPU decision work separately reported..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| balance 4 | [X111](../runs/) / RUN-X111-dev-001 | 0.10416666666666667 correct_release_fraction | 768 units | estimated | no | FP-X111-uniform-4 |
+| balance 8 | [X111](../runs/) / RUN-X111-dev-001 | 0.9947916666666666 correct_release_fraction | 1213 units | estimated | no | FP-X111-cost-aware-8, FP-X111-cost-aware-16, FP-X111-cost-aware-32 |
+| balance 16 | [X111](../runs/) / RUN-X111-dev-001 | 1.0 correct_release_fraction | 1217 units | estimated | no | FP-X111-cost-aware-8, FP-X111-cost-aware-16, FP-X111-cost-aware-32 |
+| balance 32 | [X111](../runs/) / RUN-X111-dev-001 | 1.0 correct_release_fraction | 1217 units | estimated | no | FP-X111-cost-aware-8, FP-X111-cost-aware-16, FP-X111-cost-aware-32 |
+| cost-aware 4 | [X111](../runs/) / RUN-X111-dev-001 | 0.09375 correct_release_fraction | 590 units | estimated | yes | — |
+| cost-aware 8 | [X111](../runs/) / RUN-X111-dev-001 | 1.0 correct_release_fraction | 1142 units | estimated | yes | — |
+| cost-aware 16 | [X111](../runs/) / RUN-X111-dev-001 | 1.0 correct_release_fraction | 1142 units | estimated | yes | — |
+| cost-aware 32 | [X111](../runs/) / RUN-X111-dev-001 | 1.0 correct_release_fraction | 1142 units | estimated | yes | — |
+| fixed-rich 4 | [X111](../runs/) / RUN-X111-dev-001 | 0.10416666666666667 correct_release_fraction | 768 units | estimated | no | FP-X111-uniform-4 |
+| fixed-rich 8 | [X111](../runs/) / RUN-X111-dev-001 | 0.25 correct_release_fraction | 1456 units | estimated | no | FP-X111-balance-8, FP-X111-balance-16, FP-X111-balance-32, FP-X111-cost-aware-8, FP-X111-cost-aware-16, FP-X111-cost-aware-32, FP-X111-uniform-8 |
+| fixed-rich 16 | [X111](../runs/) / RUN-X111-dev-001 | 0.25 correct_release_fraction | 2608 units | estimated | no | FP-X111-balance-8, FP-X111-balance-16, FP-X111-balance-32, FP-X111-cost-aware-8, FP-X111-cost-aware-16, FP-X111-cost-aware-32, FP-X111-fixed-rich-8, FP-X111-uniform-8, FP-X111-uniform-16, FP-X111-uniform-32 |
+| fixed-rich 32 | [X111](../runs/) / RUN-X111-dev-001 | 0.9947916666666666 correct_release_fraction | 3195 units | estimated | no | FP-X111-balance-8, FP-X111-balance-16, FP-X111-balance-32, FP-X111-cost-aware-8, FP-X111-cost-aware-16, FP-X111-cost-aware-32, FP-X111-uniform-32 |
+| passive 4 | [X111](../runs/) / RUN-X111-dev-001 | 0.0 correct_release_fraction | 0 units | estimated | yes | — |
+| passive 8 | [X111](../runs/) / RUN-X111-dev-001 | 0.0 correct_release_fraction | 0 units | estimated | yes | — |
+| passive 16 | [X111](../runs/) / RUN-X111-dev-001 | 0.0 correct_release_fraction | 0 units | estimated | yes | — |
+| passive 32 | [X111](../runs/) / RUN-X111-dev-001 | 0.0 correct_release_fraction | 0 units | estimated | yes | — |
+| uniform 4 | [X111](../runs/) / RUN-X111-dev-001 | 0.22395833333333334 correct_release_fraction | 761 units | estimated | yes | — |
+| uniform 8 | [X111](../runs/) / RUN-X111-dev-001 | 0.625 correct_release_fraction | 1445 units | estimated | no | FP-X111-balance-8, FP-X111-balance-16, FP-X111-balance-32, FP-X111-cost-aware-8, FP-X111-cost-aware-16, FP-X111-cost-aware-32 |
+| uniform 16 | [X111](../runs/) / RUN-X111-dev-001 | 0.875 correct_release_fraction | 2127 units | estimated | no | FP-X111-balance-8, FP-X111-balance-16, FP-X111-balance-32, FP-X111-cost-aware-8, FP-X111-cost-aware-16, FP-X111-cost-aware-32 |
+| uniform 32 | [X111](../runs/) / RUN-X111-dev-001 | 1.0 correct_release_fraction | 2283 units | estimated | no | FP-X111-balance-16, FP-X111-balance-32, FP-X111-cost-aware-8, FP-X111-cost-aware-16, FP-X111-cost-aware-32 |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

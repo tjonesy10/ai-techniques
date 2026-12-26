@@ -8,6 +8,9 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed work: [X111](../runs/X111-dev-001/README.md), cost-aware active questions. Noisy budget16 192/192 correct, zero wrong vs uniform 168, 46.3% fewer simulated query units; balance also192, cost-aware uses 6.2% fewer units but 646 vs365 questions. Clean gate not primary; narrow family wrong releases56/20. All 10,752 outcomes independently replayed; full repeat byte-identical. Corruption can be informative; next plausible in-family corrupted outputs and cross-domain embedding/memory test.
+
+
 - Latest completed work: [X110](../runs/X110-heldout-001/README.md) actual MiniLM, ModernBERT and normalized decoder probes on 240 held-out new BANKING77 class examples. MiniLM passes at 136 labels: F1 .9155 vs char .8254, rare recall .95 vs .7833, 1.205s attributed vs .0717s; layer15 standardization .1962→.6413 F1; Modern128 rare decline fails. 6,720 decisions independently replayed; 80 repeated vectors exact. [X109](../runs/X109-heldout-001/README.md) TopK SAE F1 .1045 despite EV .99874; lexical .8437. Next: active discriminating evidence and robustness to noisy specification, cross-domain embedding/memory evaluation.
 
 
