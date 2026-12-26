@@ -43,3 +43,5 @@ The current X79/ARLoop/fast-weight results are groundwork, not validation of the
 - [Fast QJL](fast-qjl.md): structured residual/key sketches; test estimator bias, variance and downstream softmax before fused-kernel claims.
 
 - [Per-layer memory](per-layer-memory.md): N-gram PLE versus Engram, unimodal learned lookup and external evidence; source-checked serving proxy limitations.
+
+- [Shared table and deadline placement](shared-table-deadline-placement.md): Chorus versus per-layer PLE, plus SlackTier runtime scheduling.

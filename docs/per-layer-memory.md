@@ -21,3 +21,5 @@ Keep local syntactic/static learned knowledge in the backbone or learned lookup 
 2. A tiny trainable controlled reference: fixed synthetic token composition and verified labels, equal total learned capacity, compare no lookup, singleton, sparse multi-token, and per-layer gating; separately evaluate unseen combinations and edited facts. For genuine language tasks test independent public sequences. Measure training, inference and verification rather than just active parameter count.
 3. Factorial experiment on compatible checkpoints only: backbone lookup on/off, external evidence on/off, compressed KV on/off. Allow abstention and explicit unknown, test fixed pretraining facts separately from later revisions, account for retrieval misses, storage, context tokens and peak working set. No high-cost training, new hardware or remote inference approved.
 
+
+See also [shared-table and deadline placement](shared-table-deadline-placement.md) for Chorus and SlackTier, including earliest-reader deadlines.
