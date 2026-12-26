@@ -1,0 +1,93 @@
+{
+  "actual_exits": 10,
+  "audit": {
+    "actual_db_checks": 11,
+    "actual_process_exits": 10,
+    "checked_stage_snapshots": 99,
+    "clean": {
+      "final_held": 28,
+      "final_verified": 68,
+      "history_rows": 96,
+      "intermediate_held": 28,
+      "intermediate_pending": 60,
+      "intermediate_verified": 8,
+      "old_current_reuse": 8,
+      "old_historical_only": 55,
+      "root_transitions": 3,
+      "stage_history_checkpoints": 96,
+      "unique_publications": 60
+    },
+    "controls_rejected": 6,
+    "counterfactual_cache": {
+      "false_hold": 1,
+      "hold": 2,
+      "invalid": 58,
+      "valid": 35
+    },
+    "overwrite_only_lost_historical_revisions": 55,
+    "receipt_sha256": "d700b09752b12c3f9e104d6a766569014b95f1d654780aa507954760674abd76",
+    "totals": {
+      "final_held": 308,
+      "final_verified": 748,
+      "history_rows": 1056,
+      "intermediate_held": 308,
+      "intermediate_pending": 660,
+      "intermediate_verified": 88,
+      "old_current_reuse": 88,
+      "old_historical_only": 605,
+      "root_transitions": 33,
+      "stage_history_checkpoints": 1056,
+      "unique_publications": 660
+    }
+  },
+  "child_cpu_s": 0.040297,
+  "db_bytes": 1216512,
+  "gate_pass": true,
+  "gates": {
+    "actual_process_exits": true,
+    "attested_scopes": true,
+    "current_history_exact": true,
+    "independent_audit_controls": true,
+    "repeat": true,
+    "schedule_checks": true
+  },
+  "independent_attestation": {
+    "attestation_sha256": "8fa53ef296a96f7c82f4c77f70c688d0aa84bb63b91cca50f4dca882b5bafe59",
+    "audit_wall_s": 0.9250622299998668,
+    "peak_rss_kib": 123628,
+    "roots": [
+      {
+        "horizon": "initial",
+        "registry_root": "08a94e25cef9659c402434f36bfbfb2c32d84e420017bd2c5486eb7478c5f73f",
+        "root": "34ded949be93b5fa3312c27b11088ef953326a7a4ce6dd527b61a3505b812d39"
+      },
+      {
+        "horizon": "plus370",
+        "registry_root": "36cae5e6d336d62746ac026c520b7e7ce1792bbfcc89e490ab0279d0cc5cdbd9",
+        "root": "b820af34f63392367a4eaf830edc577fa256df557babbb9fd7fdd4425b39376c"
+      },
+      {
+        "horizon": "final",
+        "registry_root": "82aef25a0f6e1e31615877aaf98f200b2aff7d80d03b969d2172c03fb5e67ba4",
+        "root": "7e5b6b36d21e8356198f8d6f012c2ed5ac43353e5719e64e08b2141be820786c"
+      }
+    ],
+    "scope_checks": 96
+  },
+  "parent_cpu_s": 0.760622907,
+  "peak_rss_kib": 29720,
+  "plan": {
+    "all_envelope_bytes": 270005,
+    "peak_rss_kib": 171224,
+    "plan_sha256": "eca687e2ff8430f5834ebef22ef038e4b86b707f3d07ff13fb4418c09dab481a",
+    "prepare_wall_s": 1.1001026139999794,
+    "stages": 3,
+    "task_checkpoints": 96,
+    "unique_envelope_bytes": 245182,
+    "unique_envelopes": 88
+  },
+  "receipt_sha256": "d700b09752b12c3f9e104d6a766569014b95f1d654780aa507954760674abd76",
+  "repeat_receipt_equal": true,
+  "schedules": 11,
+  "wall_s": 0.8017550570000367
+}

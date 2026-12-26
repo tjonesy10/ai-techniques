@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 97 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 246 |
+| `experiments` | 247 |
 | `discoveries` | 27 |
-| `runs` | 240 |
-| `preregistrations` | 246 |
+| `runs` | 241 |
+| `preregistrations` | 247 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 246 (7 planned, 60 development completed, 39 held-out completed). Runs: 240 (235 completed, 5 aborted).
+Experiments: 247 (7 planned, 60 development completed, 39 held-out completed). Runs: 241 (236 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -306,3 +306,4 @@ A negative result is retained; it is not a missing experiment.
 | X244 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q09 I… | Unchanged X243 full indexed verifier; authenticated projection with trusted registry root | Authenticated complete-scope projection versus full source indexing | 5/5 gates. 105277 vs 18336877 runtime source bytes (0.574%); 17292 vs 172648 KiB median RSS; 16.7% lower warm score time; builder/audit 2.162s, estimated ~3 comparable workers to amortize. | not recorded | [run](../runs/X244-dev-001/README.md) · [protocol](sec-attested-scope-projection-protocol.md) |
 | X245 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Cached verified approval; strict global generation plus exact leaf; atomic current leaf digest and active completeness | Durable scoped authority under registry revision and actual process loss | 6/6 gates: atomic scope 140 correct/0 stale/0 false holds; cached194 stale; strict global epoch62 false holds; 39 historical retries and31 stale CAS rejections each mode. | not recorded | [run](../runs/X245-dev-001/README.md) · [protocol](sec-scope-authority-transition-protocol.md) |
 | X246 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Cached original full set; independent newest role; latest complete filing fallback; coherent latest target | Retrospective as-of filing coherence on actual historical financial observations | 6/6 gates. Coherent latest 68 valid,28 holds,0 invalid. Cached58 invalid, latest-per-role27 mixed, older complete fallback27 invalid. 60 changed target, 33 complete changed; 23 same-value stale +370 days. | not recorded | [run](../runs/X246-dev-001/README.md) · [protocol](sec-asof-filing-scope-protocol.md) |
+| X247 | C | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | Counterfactual cached original as current; overwrite-only latest; integrated durable scope projection and current/history ledger | Attested current and historical world-model state across actual observed filing revisions | 6/6 gates. Clean68 verified/28 hold,60 unique pubs,8 unchanged reused,55 historical-only; all 11 schedules exact. Counterfactual cache58 invalid and overwrite loses55 historical revisions. | not recorded | [run](../runs/X247-dev-001/README.md) · [protocol](sec-persistent-current-history-protocol.md) |
