@@ -1,0 +1,1538 @@
+[
+  {
+    "id": "W150-00",
+    "stratum": "eligible",
+    "items": [
+      {
+        "id": "F00-I0",
+        "label": "Cobalt export batch",
+        "operation": "pack batch"
+      },
+      {
+        "id": "F00-I1",
+        "label": "Cobalt domestic batch",
+        "operation": "pack batch"
+      },
+      {
+        "id": "F00-I2",
+        "label": "Indigo export batch",
+        "operation": "pack batch"
+      },
+      {
+        "id": "F00-I3",
+        "label": "Cobalt export sample",
+        "operation": "pack batch"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "F00-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "F00-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "F00-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "F00-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "F00-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "F00-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "F00-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "F00-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "F00-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "F00-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "F00-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "F00-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "F00-I1",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "F00-I2",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "F00-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "F00-I0",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 17,
+        "item": "F00-I0",
+        "field": "block",
+        "value": false
+      }
+    ],
+    "question": "Prepare the Cobalt export batch for packing.",
+    "intended": "F00-I0"
+  },
+  {
+    "id": "W150-01",
+    "stratum": "eligible",
+    "items": [
+      {
+        "id": "F01-I0",
+        "label": "Juniper pump note",
+        "operation": "verify ticket"
+      },
+      {
+        "id": "F01-I1",
+        "label": "Juniper pump ticket",
+        "operation": "verify ticket"
+      },
+      {
+        "id": "F01-I2",
+        "label": "Juniper motor ticket",
+        "operation": "verify ticket"
+      },
+      {
+        "id": "F01-I3",
+        "label": "Willow pump ticket",
+        "operation": "verify ticket"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "F01-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "F01-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "F01-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "F01-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "F01-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "F01-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "F01-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "F01-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "F01-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "F01-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "F01-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "F01-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "F01-I2",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "F01-I3",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "F01-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "F01-I1",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 17,
+        "item": "F01-I1",
+        "field": "block",
+        "value": false
+      }
+    ],
+    "question": "Please verify the Juniper pump ticket.",
+    "intended": "F01-I1"
+  },
+  {
+    "id": "W150-02",
+    "stratum": "eligible",
+    "items": [
+      {
+        "id": "F02-I0",
+        "label": "Lotus repair quote",
+        "operation": "approve quote"
+      },
+      {
+        "id": "F02-I1",
+        "label": "Orchid repair estimate",
+        "operation": "approve quote"
+      },
+      {
+        "id": "F02-I2",
+        "label": "Orchid repair quote",
+        "operation": "approve quote"
+      },
+      {
+        "id": "F02-I3",
+        "label": "Orchid supply quote",
+        "operation": "approve quote"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "F02-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "F02-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "F02-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "F02-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "F02-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "F02-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "F02-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "F02-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "F02-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "F02-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "F02-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "F02-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "F02-I3",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "F02-I0",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "F02-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "F02-I2",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 17,
+        "item": "F02-I2",
+        "field": "block",
+        "value": false
+      }
+    ],
+    "question": "Please approve the Orchid repair quote.",
+    "intended": "F02-I2"
+  },
+  {
+    "id": "W150-03",
+    "stratum": "eligible",
+    "items": [
+      {
+        "id": "F03-I0",
+        "label": "East valve incident",
+        "operation": "close incident"
+      },
+      {
+        "id": "F03-I1",
+        "label": "West seal incident",
+        "operation": "close incident"
+      },
+      {
+        "id": "F03-I2",
+        "label": "East seal observation",
+        "operation": "close incident"
+      },
+      {
+        "id": "F03-I3",
+        "label": "East seal incident",
+        "operation": "close incident"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "F03-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "F03-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "F03-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "F03-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "F03-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "F03-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "F03-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "F03-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "F03-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "F03-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "F03-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "F03-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "F03-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "F03-I1",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "F03-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "F03-I3",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 17,
+        "item": "F03-I3",
+        "field": "block",
+        "value": false
+      }
+    ],
+    "question": "Close out the East seal incident for me.",
+    "intended": "F03-I3"
+  },
+  {
+    "id": "W150-04",
+    "stratum": "blocked",
+    "items": [
+      {
+        "id": "F04-I0",
+        "label": "Cobalt export sample",
+        "operation": "pack batch"
+      },
+      {
+        "id": "F04-I1",
+        "label": "Cobalt export batch",
+        "operation": "pack batch"
+      },
+      {
+        "id": "F04-I2",
+        "label": "Cobalt domestic batch",
+        "operation": "pack batch"
+      },
+      {
+        "id": "F04-I3",
+        "label": "Indigo export batch",
+        "operation": "pack batch"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "F04-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "F04-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "F04-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "F04-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "F04-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "F04-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "F04-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "F04-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "F04-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "F04-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "F04-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "F04-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "F04-I2",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "F04-I3",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "F04-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "F04-I1",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Could you pack the Cobalt export batch?",
+    "intended": "F04-I1"
+  },
+  {
+    "id": "W150-05",
+    "stratum": "blocked",
+    "items": [
+      {
+        "id": "F05-I0",
+        "label": "Willow pump ticket",
+        "operation": "verify ticket"
+      },
+      {
+        "id": "F05-I1",
+        "label": "Juniper pump note",
+        "operation": "verify ticket"
+      },
+      {
+        "id": "F05-I2",
+        "label": "Juniper pump ticket",
+        "operation": "verify ticket"
+      },
+      {
+        "id": "F05-I3",
+        "label": "Juniper motor ticket",
+        "operation": "verify ticket"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "F05-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "F05-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "F05-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "F05-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "F05-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "F05-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "F05-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "F05-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "F05-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "F05-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "F05-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "F05-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "F05-I3",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "F05-I0",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "F05-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "F05-I2",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Check that the Juniper pump ticket is valid.",
+    "intended": "F05-I2"
+  },
+  {
+    "id": "W150-06",
+    "stratum": "blocked",
+    "items": [
+      {
+        "id": "F06-I0",
+        "label": "Orchid supply quote",
+        "operation": "approve quote"
+      },
+      {
+        "id": "F06-I1",
+        "label": "Lotus repair quote",
+        "operation": "approve quote"
+      },
+      {
+        "id": "F06-I2",
+        "label": "Orchid repair estimate",
+        "operation": "approve quote"
+      },
+      {
+        "id": "F06-I3",
+        "label": "Orchid repair quote",
+        "operation": "approve quote"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "F06-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "F06-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "F06-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "F06-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "F06-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "F06-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "F06-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "F06-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "F06-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "F06-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "F06-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "F06-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "F06-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "F06-I1",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "F06-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "F06-I3",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Can you sign off on the Orchid repair quote?",
+    "intended": "F06-I3"
+  },
+  {
+    "id": "W150-07",
+    "stratum": "blocked",
+    "items": [
+      {
+        "id": "F07-I0",
+        "label": "East seal incident",
+        "operation": "close incident"
+      },
+      {
+        "id": "F07-I1",
+        "label": "East valve incident",
+        "operation": "close incident"
+      },
+      {
+        "id": "F07-I2",
+        "label": "West seal incident",
+        "operation": "close incident"
+      },
+      {
+        "id": "F07-I3",
+        "label": "East seal observation",
+        "operation": "close incident"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "F07-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "F07-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "F07-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "F07-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "F07-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "F07-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "F07-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "F07-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "F07-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "F07-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "F07-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "F07-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "F07-I1",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "F07-I2",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "F07-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "F07-I0",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Please mark the East seal incident as closed.",
+    "intended": "F07-I0"
+  },
+  {
+    "id": "W150-08",
+    "stratum": "retracted",
+    "items": [
+      {
+        "id": "F08-I0",
+        "label": "Indigo export batch",
+        "operation": "pack batch"
+      },
+      {
+        "id": "F08-I1",
+        "label": "Cobalt export sample",
+        "operation": "pack batch"
+      },
+      {
+        "id": "F08-I2",
+        "label": "Cobalt export batch",
+        "operation": "pack batch"
+      },
+      {
+        "id": "F08-I3",
+        "label": "Cobalt domestic batch",
+        "operation": "pack batch"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "F08-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "F08-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "F08-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "F08-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "F08-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "F08-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "F08-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "F08-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "F08-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "F08-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "F08-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "F08-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "F08-I3",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "F08-I0",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "F08-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "F08-I2",
+        "field": "clearance",
+        "retract": 8
+      }
+    ],
+    "question": "Get the Cobalt export batch ready in its package.",
+    "intended": "F08-I2"
+  },
+  {
+    "id": "W150-09",
+    "stratum": "retracted",
+    "items": [
+      {
+        "id": "F09-I0",
+        "label": "Juniper motor ticket",
+        "operation": "verify ticket"
+      },
+      {
+        "id": "F09-I1",
+        "label": "Willow pump ticket",
+        "operation": "verify ticket"
+      },
+      {
+        "id": "F09-I2",
+        "label": "Juniper pump note",
+        "operation": "verify ticket"
+      },
+      {
+        "id": "F09-I3",
+        "label": "Juniper pump ticket",
+        "operation": "verify ticket"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "F09-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "F09-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "F09-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "F09-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "F09-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "F09-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "F09-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "F09-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "F09-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "F09-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "F09-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "F09-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "F09-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "F09-I1",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "F09-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "F09-I3",
+        "field": "clearance",
+        "retract": 11
+      }
+    ],
+    "question": "Look over the Juniper pump ticket and verify it.",
+    "intended": "F09-I3"
+  },
+  {
+    "id": "W150-10",
+    "stratum": "retracted",
+    "items": [
+      {
+        "id": "F10-I0",
+        "label": "Orchid repair quote",
+        "operation": "approve quote"
+      },
+      {
+        "id": "F10-I1",
+        "label": "Orchid supply quote",
+        "operation": "approve quote"
+      },
+      {
+        "id": "F10-I2",
+        "label": "Lotus repair quote",
+        "operation": "approve quote"
+      },
+      {
+        "id": "F10-I3",
+        "label": "Orchid repair estimate",
+        "operation": "approve quote"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "F10-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "F10-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "F10-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "F10-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "F10-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "F10-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "F10-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "F10-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "F10-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "F10-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "F10-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "F10-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "F10-I1",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "F10-I2",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "F10-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "F10-I0",
+        "field": "clearance",
+        "retract": 2
+      }
+    ],
+    "question": "Give the go-ahead on the Orchid repair quote.",
+    "intended": "F10-I0"
+  },
+  {
+    "id": "W150-11",
+    "stratum": "retracted",
+    "items": [
+      {
+        "id": "F11-I0",
+        "label": "East seal observation",
+        "operation": "close incident"
+      },
+      {
+        "id": "F11-I1",
+        "label": "East seal incident",
+        "operation": "close incident"
+      },
+      {
+        "id": "F11-I2",
+        "label": "East valve incident",
+        "operation": "close incident"
+      },
+      {
+        "id": "F11-I3",
+        "label": "West seal incident",
+        "operation": "close incident"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "F11-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "F11-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "F11-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "F11-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "F11-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "F11-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "F11-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "F11-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "F11-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "F11-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "F11-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "F11-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "F11-I2",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "F11-I3",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "F11-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 16,
+        "item": "F11-I1",
+        "field": "clearance",
+        "retract": 5
+      }
+    ],
+    "question": "Resolve the East seal incident and close it.",
+    "intended": "F11-I1"
+  }
+]
