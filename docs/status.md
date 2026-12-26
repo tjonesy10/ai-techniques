@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- [X209](../runs/X209-heldout-001/README.md): weight-only W4 MatMul with FP32 activation accuracy, 36 conversions/181.35MB (55.18% FP32), 22/24 FP32 agreement, all intervention/repeat outputs exact; 4/4 gates. But historical serving slower (105.24/84.51s). 240 batches/1,248 rows audited, six controls. Next full-census qualification on exact same source-bound tasks, no presumption of speed.
+
 - [X208](../runs/X208-heldout-001/README.md): static QDQ repeat build exact, 82.87MB (25.22% FP32), 249 constant Q/DQ; all24 anchor vectors bit-exact across interventions and 624 repeat outputs. But FP32 agreement16/24 fails >=22 gate; no historical speed win, 3/4 gates. 240 batches/1,248 independent row receipts, six controls. Next weight-only (FP activation).
 
 - [X207](../runs/X207-heldout-001/README.md): frozen combined risk 25% fallback corrects152/189 numerical discrepancies (80.42%) vs random25%; 187/339 stance vs194 misses 2pp gate by one, strict26/42, 4/5 gates. 50% descriptive all189 corrected. 172,316 routed receipts audited/six controls/exact repeat; replay only, both model files total411MB, no serving-cost claim.
