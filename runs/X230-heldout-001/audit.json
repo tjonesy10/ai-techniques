@@ -1,0 +1,140 @@
+{
+  "gates": {
+    "exact_receipts": true,
+    "exact_db": true,
+    "crash": true,
+    "controls": true
+  },
+  "gate_pass": true,
+  "checks": {
+    "clean": {
+      "receipts": true,
+      "pointer_db": true,
+      "contacts": true,
+      "cursor": true,
+      "cuts": true
+    },
+    "crash": {
+      "receipts": true,
+      "pointer_db": true,
+      "contacts": true,
+      "cursor": true,
+      "cuts": true
+    }
+  },
+  "source_runs": 16,
+  "contact_boundaries": 584,
+  "source_counts": {
+    "lb1-rz-f03-fable-5-2-a2": {
+      "send": 9,
+      "unknown": 1,
+      "msg": 1
+    },
+    "lb1-rz-f03-gpt-6.2-astra-a3": {
+      "send": 17,
+      "unknown": 1,
+      "msg": 8
+    },
+    "lb1-rz-h02-fable-5-2-a2": {
+      "send": 37,
+      "unknown": 22,
+      "msg": 4
+    },
+    "lb1-rz-h02-gpt-6.2-astra-a3": {
+      "send": 35,
+      "unknown": 16,
+      "msg": 10
+    },
+    "lb1-rz-h15-fable-5-2-a2": {
+      "send": 30,
+      "unknown": 15,
+      "msg": 4
+    },
+    "lb1-rz-h15-gpt-6.2-astra-a2": {
+      "send": 32,
+      "unknown": 13,
+      "msg": 7
+    },
+    "lb1-rz-u06-fable-5-2-s2": {
+      "send": 31,
+      "unknown": 9,
+      "msg": 13
+    },
+    "lb1-rz-u06-gpt-6.2-astra-a3": {
+      "send": 24,
+      "unknown": 3,
+      "msg": 11
+    },
+    "lb1-rz-u07-fable-5-2-s2": {
+      "send": 13,
+      "unknown": 0,
+      "msg": 3
+    },
+    "lb1-rz-u07-gpt-6.2-astra-a2": {
+      "send": 15,
+      "unknown": 1,
+      "msg": 7
+    },
+    "lb1-rz-u10-fable-5-2-s2": {
+      "send": 25,
+      "unknown": 10,
+      "msg": 8
+    },
+    "lb1-rz-u10-gpt-6.2-astra-a3": {
+      "send": 30,
+      "unknown": 15,
+      "msg": 11
+    },
+    "lb1-rz-w04-fable-5-2-a2": {
+      "send": 19,
+      "unknown": 3,
+      "msg": 13
+    },
+    "lb1-rz-w04-gpt-6.2-astra-a3": {
+      "send": 22,
+      "unknown": 8,
+      "msg": 9
+    },
+    "lb1-rz-w08-fable-5-2-s2": {
+      "send": 57,
+      "unknown": 14,
+      "msg": 27
+    },
+    "lb1-rz-w08-gpt-6.2-astra-a2": {
+      "send": 37,
+      "unknown": 14,
+      "msg": 15
+    }
+  },
+  "raw_prefix_row_visits": 103218,
+  "indexed_input_rows": 584,
+  "latest_history_exact": 70,
+  "latest_status_exact": 584,
+  "latest_total": 584,
+  "actual_exits": 24,
+  "controls_rejected": 6,
+  "audit_wall_s": 0.3731463359999907,
+  "audit_peak_rss_kib": 40488,
+  "timing": {
+    "clean": {
+      "wall_s": 0.10556562500005384,
+      "peak_parent_rss_kib": 13056,
+      "peak_child_rss_kib": 10828,
+      "source_bytes": 127063,
+      "read_calls": 11,
+      "closed_db_bytes": 2416640,
+      "receipt_bytes": 1819404,
+      "worker_starts": 1
+    },
+    "crash": {
+      "wall_s": 0.22477275599976565,
+      "peak_parent_rss_kib": 13184,
+      "peak_child_rss_kib": 8660,
+      "source_bytes": 491760,
+      "read_calls": 59,
+      "closed_db_bytes": 2416640,
+      "receipt_bytes": 1819404,
+      "worker_starts": 25
+    }
+  }
+}

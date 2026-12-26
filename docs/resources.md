@@ -128,3 +128,7 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 ## Vendor Onboarding long-horizon typed event tapes
 
 - **Resource ID:** R-vendor-onboarding. [Publisher dataset](https://huggingface.co/datasets/R0k1e/vendor-onboarding/tree/7f857193416eaddc5783a312c421a3589bb52441), [code](https://github.com/R0k1e/vendor-onboarding/tree/7f22e787933645f949a47539e99744948ed842f4), [paper](https://arxiv.org/abs/2612.11030v1). MIT. Three 14-day tapes (1,668 total events), acquired and pinned; [source hashes and information boundary](long-horizon-work-benchmarks.md). No third-party execution or paid model access; external fixture for source reconstruction, not full-agent performance yet.
+
+## Cooperation Bench public agent transcripts
+
+- [Paper](https://arxiv.org/html/2612.15271v1), §1 and Appendix E; [pinned publisher release](https://huggingface.co/datasets/ScaleAI/cooperation-bench/tree/63b7a0ae359942b23df7a481ddcaa8a9f2db3133), CC BY 4.0 data and Apache-2.0 code. Fictional tasks, historical transcripts and judge outcome records; no original harness executed. [X230 source manifest](../runs/X230-heldout-001/source-manifest.json) pins 16 transcripts; local structural recovery result only, no semantic unanswered-question labels or task outcome score.
