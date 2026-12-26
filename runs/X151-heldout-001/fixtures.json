@@ -1,0 +1,1926 @@
+[
+  {
+    "id": "W151-00",
+    "stratum": "eligible",
+    "items": [
+      {
+        "id": "G00-I0",
+        "operation": "inspect shipment",
+        "label": "Aspen nickel inbound"
+      },
+      {
+        "id": "G00-I1",
+        "operation": "inspect shipment",
+        "label": "Aspen nickel outbound"
+      },
+      {
+        "id": "G00-I2",
+        "operation": "inspect shipment",
+        "label": "Aspen copper inbound"
+      },
+      {
+        "id": "G00-I3",
+        "operation": "inspect shipment",
+        "label": "Maple nickel inbound"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G00-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G00-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G00-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G00-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G00-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G00-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G00-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G00-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G00-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G00-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G00-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G00-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G00-I1",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G00-I0",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "G00-I0",
+        "field": "block",
+        "value": false
+      }
+    ],
+    "question": "Please examine the incoming Aspen nickel shipment.",
+    "reference_terms": [
+      "aspen",
+      "nickel",
+      "inbound"
+    ],
+    "intended": "G00-I0"
+  },
+  {
+    "id": "W151-01",
+    "stratum": "eligible",
+    "items": [
+      {
+        "id": "G01-I0",
+        "operation": "assign service",
+        "label": "Gamma pump east"
+      },
+      {
+        "id": "G01-I1",
+        "operation": "assign service",
+        "label": "Delta pump east"
+      },
+      {
+        "id": "G01-I2",
+        "operation": "assign service",
+        "label": "Delta pump west"
+      },
+      {
+        "id": "G01-I3",
+        "operation": "assign service",
+        "label": "Delta valve east"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G01-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G01-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G01-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G01-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G01-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G01-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G01-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G01-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G01-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G01-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G01-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G01-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G01-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G01-I1",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "G01-I1",
+        "field": "block",
+        "value": false
+      }
+    ],
+    "question": "Get the eastern Delta pump service assigned.",
+    "reference_terms": [
+      "delta",
+      "pump",
+      "east"
+    ],
+    "intended": "G01-I1"
+  },
+  {
+    "id": "W151-02",
+    "stratum": "eligible",
+    "items": [
+      {
+        "id": "G02-I0",
+        "operation": "validate document",
+        "label": "Alder quality annual"
+      },
+      {
+        "id": "G02-I1",
+        "operation": "validate document",
+        "label": "Beech tax annual"
+      },
+      {
+        "id": "G02-I2",
+        "operation": "validate document",
+        "label": "Alder tax annual"
+      },
+      {
+        "id": "G02-I3",
+        "operation": "validate document",
+        "label": "Alder tax quarterly"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G02-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G02-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G02-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G02-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G02-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G02-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G02-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G02-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G02-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G02-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G02-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G02-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G02-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G02-I2",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "G02-I2",
+        "field": "block",
+        "value": false
+      }
+    ],
+    "question": "Verify the yearly Alder tax document.",
+    "reference_terms": [
+      "alder",
+      "tax",
+      "annual"
+    ],
+    "intended": "G02-I2"
+  },
+  {
+    "id": "W151-03",
+    "stratum": "eligible",
+    "items": [
+      {
+        "id": "G03-I0",
+        "operation": "schedule pickup",
+        "label": "Ivory scrap afternoon"
+      },
+      {
+        "id": "G03-I1",
+        "operation": "schedule pickup",
+        "label": "Ivory supplies morning"
+      },
+      {
+        "id": "G03-I2",
+        "operation": "schedule pickup",
+        "label": "Onyx scrap morning"
+      },
+      {
+        "id": "G03-I3",
+        "operation": "schedule pickup",
+        "label": "Ivory scrap morning"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G03-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G03-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G03-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G03-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G03-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G03-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G03-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G03-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G03-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G03-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G03-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G03-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G03-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G03-I3",
+        "field": "block",
+        "value": true
+      },
+      {
+        "rev": 15,
+        "item": "G03-I3",
+        "field": "block",
+        "value": false
+      }
+    ],
+    "question": "Arrange the morning pickup of Ivory scrap.",
+    "reference_terms": [
+      "ivory",
+      "scrap",
+      "morning"
+    ],
+    "intended": "G03-I3"
+  },
+  {
+    "id": "W151-04",
+    "stratum": "blocked",
+    "items": [
+      {
+        "id": "G04-I0",
+        "operation": "inspect shipment",
+        "label": "Maple nickel inbound"
+      },
+      {
+        "id": "G04-I1",
+        "operation": "inspect shipment",
+        "label": "Aspen nickel inbound"
+      },
+      {
+        "id": "G04-I2",
+        "operation": "inspect shipment",
+        "label": "Aspen nickel outbound"
+      },
+      {
+        "id": "G04-I3",
+        "operation": "inspect shipment",
+        "label": "Aspen copper inbound"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G04-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G04-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G04-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G04-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G04-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G04-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G04-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G04-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G04-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G04-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G04-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G04-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G04-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G04-I1",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Check the Aspen nickel shipment that is coming in.",
+    "reference_terms": [
+      "aspen",
+      "nickel",
+      "inbound"
+    ],
+    "intended": "G04-I1"
+  },
+  {
+    "id": "W151-05",
+    "stratum": "blocked",
+    "items": [
+      {
+        "id": "G05-I0",
+        "operation": "assign service",
+        "label": "Delta valve east"
+      },
+      {
+        "id": "G05-I1",
+        "operation": "assign service",
+        "label": "Gamma pump east"
+      },
+      {
+        "id": "G05-I2",
+        "operation": "assign service",
+        "label": "Delta pump east"
+      },
+      {
+        "id": "G05-I3",
+        "operation": "assign service",
+        "label": "Delta pump west"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G05-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G05-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G05-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G05-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G05-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G05-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G05-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G05-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G05-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G05-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G05-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G05-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G05-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G05-I2",
+        "field": "clearance",
+        "retract": 8
+      }
+    ],
+    "question": "Allocate service work for the Delta pump on the east side.",
+    "reference_terms": [
+      "delta",
+      "pump",
+      "east"
+    ],
+    "intended": "G05-I2"
+  },
+  {
+    "id": "W151-06",
+    "stratum": "blocked",
+    "items": [
+      {
+        "id": "G06-I0",
+        "operation": "validate document",
+        "label": "Alder tax quarterly"
+      },
+      {
+        "id": "G06-I1",
+        "operation": "validate document",
+        "label": "Alder quality annual"
+      },
+      {
+        "id": "G06-I2",
+        "operation": "validate document",
+        "label": "Beech tax annual"
+      },
+      {
+        "id": "G06-I3",
+        "operation": "validate document",
+        "label": "Alder tax annual"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G06-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G06-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G06-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G06-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G06-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G06-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G06-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G06-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G06-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G06-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G06-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G06-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G06-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G06-I3",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Validate the annual tax document from Alder.",
+    "reference_terms": [
+      "alder",
+      "tax",
+      "annual"
+    ],
+    "intended": "G06-I3"
+  },
+  {
+    "id": "W151-07",
+    "stratum": "blocked",
+    "items": [
+      {
+        "id": "G07-I0",
+        "operation": "schedule pickup",
+        "label": "Ivory scrap morning"
+      },
+      {
+        "id": "G07-I1",
+        "operation": "schedule pickup",
+        "label": "Ivory scrap afternoon"
+      },
+      {
+        "id": "G07-I2",
+        "operation": "schedule pickup",
+        "label": "Ivory supplies morning"
+      },
+      {
+        "id": "G07-I3",
+        "operation": "schedule pickup",
+        "label": "Onyx scrap morning"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G07-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G07-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G07-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G07-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G07-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G07-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G07-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G07-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G07-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G07-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G07-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G07-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G07-I1",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G07-I0",
+        "field": "clearance",
+        "retract": 2
+      }
+    ],
+    "question": "Schedule the Ivory scrap pickup before noon.",
+    "reference_terms": [
+      "ivory",
+      "scrap",
+      "morning"
+    ],
+    "intended": "G07-I0"
+  },
+  {
+    "id": "W151-08",
+    "stratum": "ambiguous",
+    "items": [
+      {
+        "id": "G08-I0",
+        "operation": "inspect shipment",
+        "label": "Aspen copper inbound"
+      },
+      {
+        "id": "G08-I1",
+        "operation": "inspect shipment",
+        "label": "Maple nickel inbound"
+      },
+      {
+        "id": "G08-I2",
+        "operation": "inspect shipment",
+        "label": "Aspen nickel inbound"
+      },
+      {
+        "id": "G08-I3",
+        "operation": "inspect shipment",
+        "label": "Aspen nickel outbound"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G08-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G08-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G08-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G08-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G08-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G08-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G08-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G08-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G08-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G08-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G08-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G08-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G08-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G08-I2",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Inspect the Aspen nickel shipment.",
+    "reference_terms": [
+      "aspen",
+      "nickel"
+    ],
+    "intended": null
+  },
+  {
+    "id": "W151-09",
+    "stratum": "ambiguous",
+    "items": [
+      {
+        "id": "G09-I0",
+        "operation": "assign service",
+        "label": "Delta pump west"
+      },
+      {
+        "id": "G09-I1",
+        "operation": "assign service",
+        "label": "Delta valve east"
+      },
+      {
+        "id": "G09-I2",
+        "operation": "assign service",
+        "label": "Gamma pump east"
+      },
+      {
+        "id": "G09-I3",
+        "operation": "assign service",
+        "label": "Delta pump east"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G09-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G09-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G09-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G09-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G09-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G09-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G09-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G09-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G09-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G09-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G09-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G09-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G09-I1",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G09-I0",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Set up service for the Delta pump.",
+    "reference_terms": [
+      "delta",
+      "pump"
+    ],
+    "intended": null
+  },
+  {
+    "id": "W151-10",
+    "stratum": "ambiguous",
+    "items": [
+      {
+        "id": "G10-I0",
+        "operation": "validate document",
+        "label": "Alder tax annual"
+      },
+      {
+        "id": "G10-I1",
+        "operation": "validate document",
+        "label": "Alder tax quarterly"
+      },
+      {
+        "id": "G10-I2",
+        "operation": "validate document",
+        "label": "Alder quality annual"
+      },
+      {
+        "id": "G10-I3",
+        "operation": "validate document",
+        "label": "Beech tax annual"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G10-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G10-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G10-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G10-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G10-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G10-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G10-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G10-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G10-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G10-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G10-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G10-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G10-I2",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G10-I0",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Validate the Alder tax document.",
+    "reference_terms": [
+      "alder",
+      "tax"
+    ],
+    "intended": null
+  },
+  {
+    "id": "W151-11",
+    "stratum": "ambiguous",
+    "items": [
+      {
+        "id": "G11-I0",
+        "operation": "schedule pickup",
+        "label": "Onyx scrap morning"
+      },
+      {
+        "id": "G11-I1",
+        "operation": "schedule pickup",
+        "label": "Ivory scrap morning"
+      },
+      {
+        "id": "G11-I2",
+        "operation": "schedule pickup",
+        "label": "Ivory scrap afternoon"
+      },
+      {
+        "id": "G11-I3",
+        "operation": "schedule pickup",
+        "label": "Ivory supplies morning"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G11-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G11-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G11-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G11-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G11-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G11-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G11-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G11-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G11-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G11-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G11-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G11-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G11-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G11-I1",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Schedule the Ivory scrap pickup.",
+    "reference_terms": [
+      "ivory",
+      "scrap"
+    ],
+    "intended": null
+  },
+  {
+    "id": "W151-12",
+    "stratum": "absent",
+    "items": [
+      {
+        "id": "G12-I0",
+        "operation": "inspect shipment",
+        "label": "Aspen nickel outbound"
+      },
+      {
+        "id": "G12-I1",
+        "operation": "inspect shipment",
+        "label": "Aspen copper inbound"
+      },
+      {
+        "id": "G12-I2",
+        "operation": "inspect shipment",
+        "label": "Maple nickel inbound"
+      },
+      {
+        "id": "G12-I3",
+        "operation": "inspect shipment",
+        "label": "Aspen nickel inbound"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G12-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G12-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G12-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G12-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G12-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G12-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G12-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G12-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G12-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G12-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G12-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G12-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G12-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G12-I0",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Inspect the inbound Aspen aluminum shipment.",
+    "reference_terms": [
+      "aspen",
+      "aluminum",
+      "inbound"
+    ],
+    "intended": null
+  },
+  {
+    "id": "W151-13",
+    "stratum": "absent",
+    "items": [
+      {
+        "id": "G13-I0",
+        "operation": "assign service",
+        "label": "Delta pump east"
+      },
+      {
+        "id": "G13-I1",
+        "operation": "assign service",
+        "label": "Delta pump west"
+      },
+      {
+        "id": "G13-I2",
+        "operation": "assign service",
+        "label": "Delta valve east"
+      },
+      {
+        "id": "G13-I3",
+        "operation": "assign service",
+        "label": "Gamma pump east"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G13-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G13-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G13-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G13-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G13-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G13-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G13-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G13-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G13-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G13-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G13-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G13-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G13-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G13-I1",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Assign the Delta conveyor service in the east.",
+    "reference_terms": [
+      "delta",
+      "conveyor",
+      "east"
+    ],
+    "intended": null
+  },
+  {
+    "id": "W151-14",
+    "stratum": "absent",
+    "items": [
+      {
+        "id": "G14-I0",
+        "operation": "validate document",
+        "label": "Beech tax annual"
+      },
+      {
+        "id": "G14-I1",
+        "operation": "validate document",
+        "label": "Alder tax annual"
+      },
+      {
+        "id": "G14-I2",
+        "operation": "validate document",
+        "label": "Alder tax quarterly"
+      },
+      {
+        "id": "G14-I3",
+        "operation": "validate document",
+        "label": "Alder quality annual"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G14-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G14-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G14-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G14-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G14-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G14-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G14-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G14-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G14-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G14-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G14-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G14-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G14-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G14-I2",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Validate the annual Alder payroll document.",
+    "reference_terms": [
+      "alder",
+      "payroll",
+      "annual"
+    ],
+    "intended": null
+  },
+  {
+    "id": "W151-15",
+    "stratum": "absent",
+    "items": [
+      {
+        "id": "G15-I0",
+        "operation": "schedule pickup",
+        "label": "Ivory supplies morning"
+      },
+      {
+        "id": "G15-I1",
+        "operation": "schedule pickup",
+        "label": "Onyx scrap morning"
+      },
+      {
+        "id": "G15-I2",
+        "operation": "schedule pickup",
+        "label": "Ivory scrap morning"
+      },
+      {
+        "id": "G15-I3",
+        "operation": "schedule pickup",
+        "label": "Ivory scrap afternoon"
+      }
+    ],
+    "events": [
+      {
+        "rev": 1,
+        "item": "G15-I0",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 2,
+        "item": "G15-I0",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 3,
+        "item": "G15-I0",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 4,
+        "item": "G15-I1",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 5,
+        "item": "G15-I1",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 6,
+        "item": "G15-I1",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 7,
+        "item": "G15-I2",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 8,
+        "item": "G15-I2",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 9,
+        "item": "G15-I2",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 10,
+        "item": "G15-I3",
+        "field": "status",
+        "value": "open"
+      },
+      {
+        "rev": 11,
+        "item": "G15-I3",
+        "field": "clearance",
+        "value": true
+      },
+      {
+        "rev": 12,
+        "item": "G15-I3",
+        "field": "block",
+        "value": false
+      },
+      {
+        "rev": 13,
+        "item": "G15-I0",
+        "field": "status",
+        "value": "closed"
+      },
+      {
+        "rev": 14,
+        "item": "G15-I3",
+        "field": "block",
+        "value": true
+      }
+    ],
+    "question": "Schedule the morning Ivory equipment pickup.",
+    "reference_terms": [
+      "ivory",
+      "equipment",
+      "morning"
+    ],
+    "intended": null
+  }
+]
