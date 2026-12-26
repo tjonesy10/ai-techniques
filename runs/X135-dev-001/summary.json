@@ -1,0 +1,133 @@
+{
+  "scopes": 432,
+  "source_files": 59,
+  "raw_bytes": 915037,
+  "states": {
+    "historical-stale": 56,
+    "published-advisory": 357,
+    "published-infeasible": 14,
+    "source-unavailable": 5
+  },
+  "current": {
+    "published-advisory": 49,
+    "source-unavailable": 5
+  },
+  "tickets": 427,
+  "requests": 11,
+  "publications": 371,
+  "stale": 56,
+  "journal": 1329,
+  "cached_ack": 17,
+  "budgets": [
+    [
+      1,
+      54,
+      54,
+      1
+    ],
+    [
+      2,
+      54,
+      54,
+      1
+    ],
+    [
+      3,
+      54,
+      54,
+      1
+    ],
+    [
+      4,
+      54,
+      54,
+      1
+    ],
+    [
+      5,
+      54,
+      54,
+      1
+    ],
+    [
+      6,
+      54,
+      54,
+      1
+    ],
+    [
+      7,
+      54,
+      54,
+      1
+    ],
+    [
+      8,
+      54,
+      49,
+      1
+    ]
+  ],
+  "gates": {
+    "scopes": true,
+    "source_replay": true,
+    "delayed": true,
+    "controls": true,
+    "crashes": true
+  },
+  "timing": {
+    "wall_s": 4.790053729000647,
+    "replay_s": 1.2628948559995479,
+    "peak_kib": 77440
+  },
+  "candidate_receipt": {
+    "archive_manifest_sha256": "b371b2e264a1d1d8a67486e86c5f8c9569505eb5e6ff74de1f4d74b532e20c62",
+    "authority_sha256": "639c3a5aada0d93c1aef723e325c92d584211b771db360cb16257c192d37c482",
+    "bundle_bytes": 343943,
+    "bundle_hash": "4c8a84d348bf3c579a997241c3c6099569f0e9e8cc9a7ecb6c1b234f18145772",
+    "cli": {
+      "current": true,
+      "historical": true
+    },
+    "controls": {
+      "altered_bundle": true,
+      "delete": true,
+      "direct_publish": true,
+      "mutate": true,
+      "unknown_case": true,
+      "wrong_goal": true,
+      "wrong_plan": true,
+      "wrong_scope_digest": true
+    },
+    "exit_codes": [
+      73,
+      74
+    ],
+    "journal_attempts": 1329,
+    "objects": 1745,
+    "outcomes": {
+      "assigned": 435,
+      "configured": 8,
+      "invalid-op": 1,
+      "observed-unavailable": 11,
+      "observed-verified": 427,
+      "published": 379,
+      "requested": 11,
+      "stale-result": 56
+    },
+    "source_bytes": 915037
+  },
+  "candidate_timing": {
+    "wall_s": 1.7658367950007232,
+    "peak_kib": 81824,
+    "db_bytes": 2949120
+  },
+  "repeat_timing": {
+    "wall_s": 1.5284671509998589,
+    "peak_kib": 81820,
+    "db_bytes": 2949120
+  },
+  "repeat_exact": true,
+  "receipt_sha256": "8739047fcc0247c701661f5d22b3d780a1e61464c983ab33f728eccab7c99f43",
+  "runtime_sha256": "6a3f700ac259d625ceb5c167ca4a2bb46794593ecb3f009ed9528c1a76f57fc5"
+}
