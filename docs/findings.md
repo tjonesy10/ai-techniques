@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 63 |
-| `experiments` | 329 |
+| `experiments` | 330 |
 | `discoveries` | 35 |
 | `runs` | 323 |
-| `preregistrations` | 329 |
+| `preregistrations` | 330 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 329 (8 planned, 60 development completed, 47 held-out completed). Runs: 323 (314 completed, 9 aborted).
+Experiments: 330 (9 planned, 60 development completed, 47 held-out completed). Runs: 323 (314 completed, 9 aborted).
 
 ## Negative and cautionary results
 
@@ -389,3 +389,4 @@ A negative result is retained; it is not a missing experiment.
 | X327 | C | — | Q01 Energy; Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Existence-only and cached original scope decision. | Scoped read authority transfer to public synthetic retail order relationships | completed | not recorded | [run](../runs/X327-heldout-001/README.md) · [protocol](tau-retail-scoped-read-protocol.md) |
 | X328 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Cached original grant, entire snapshot equality, static publication classification. | Transactional actor-scoped board with live disclosure and historical evidence | completed | not recorded | [run](../runs/X328-dev-001/README.md) · [protocol](tau-retail-actor-board-protocol.md) |
 | X329 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Same model with text only; cheap typed field and conflict rule. | Actual Dory and Inkling identity-routing context intervention on public retail tasks | planned | — | planned; no run |
+| X330 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Naive per-field union, global scope intersection, cached exact initial grant, full DNF live evaluation. | Alternative complete support proofs with live non-amplifying authority and incremental invalidation | planned | — | planned; no run |
