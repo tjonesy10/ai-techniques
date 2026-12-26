@@ -1,6 +1,9 @@
 """Guard the registered static-QDQ build against time and resident-memory caps."""
 import json,pathlib,subprocess,sys,time
 
+def peak_sample(peak,lines):
+    return max([peak]+[int(s.split()[1]) for s in lines if s.startswith(('VmHWM:','VmRSS:'))])
+
 def main():
     assert len(sys.argv)==7
     output=pathlib.Path(sys.argv[-1]);output.mkdir(parents=True,exist_ok=True)
@@ -10,7 +13,7 @@ def main():
         while p.poll() is None:
             try:
                 lines=pathlib.Path(f'/proc/{p.pid}/status').read_text().splitlines()
-                peak=max(peak,*[int(s.split()[1]) for s in lines if s.startswith(('VmHWM:','VmRSS:'))])
+                peak=peak_sample(peak,lines)
             except (FileNotFoundError,ProcessLookupError):pass
             if time.monotonic()-start>=300:reason='time_cap'
             if peak>=4*1024**2:reason='rss_cap'
