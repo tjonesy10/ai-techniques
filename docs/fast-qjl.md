@@ -19,3 +19,5 @@ Let H be normalized Walshâ€“Hadamard, d a power of two, I a random subset of m â
 No power measurement or CUDA benchmark in this review.
 
 Registered CPU estimator study: [X144 protocol](fast-qjl-protocol.md).
+
+Next registered study: [X145 residual key sketches on real attention traces](residual-key-sketch-protocol.md).
