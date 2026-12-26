@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 60 |
 | `experiments` | 279 |
 | `discoveries` | 30 |
-| `runs` | 272 |
+| `runs` | 273 |
 | `preregistrations` | 279 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 279 (8 planned, 60 development completed, 40 held-out completed). Runs: 272 (267 completed, 5 aborted).
+Experiments: 279 (7 planned, 60 development completed, 40 held-out completed). Runs: 273 (267 completed, 6 aborted).
 
 ## Negative and cautionary results
 
@@ -338,4 +338,4 @@ A negative result is retained; it is not a missing experiment.
 | X276 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Flat history; exact typed tool release without model | Actual small-model temporal memory with state projection and verified tool output | Dory history/projection/tool 2/1/1; Inkling3 3/0/5. Tool rendering only Inkling passes vs history but still 3 wrong; exact direct typed release 8/8. Projection fails both. | not recorded | [run](../runs/X276-dev-001/README.md) · [protocol](small-model-temporal-memory.md) |
 | X277 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Conservative lexical typed-field rule; separate exact SQL executor, clarification on missing fields | Small models interpreting natural language into typed bitemporal queries | completed | not recorded | [run](../runs/X277-dev-001/README.md) · [protocol](small-model-query-interpretation.md) |
 | X278 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Frozen X61 lexical rule; uniform option control and candidate recall ceiling | Blind typed WikiSQL candidates with actual small-model selection | heldout_completed | not recorded | [run](../runs/X278-heldout-001/README.md) · [protocol](small-model-wikisql-candidates.md) |
-| X279 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | X278 exact three lexical candidates; lexical rank extension; fixed trained selectors and hybrid | Matched-budget cheap typed query candidate retrieval for later model reranking | planned | — | planned; no run |
+| X279 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | X278 exact three lexical candidates; lexical rank extension; fixed trained selectors and hybrid | Matched-budget cheap typed query candidate retrieval for later model reranking | aborted | not recorded | [run](../runs/X279-heldout-001/README.md) · [protocol](wikisql-candidate-pool.md) |

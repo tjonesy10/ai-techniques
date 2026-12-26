@@ -4,6 +4,8 @@ Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashbo
 
 - [Cale circuit carving and cartridges](programmable-circuit-cartridges.md): new maintainer source, primary code/card/repository pins. One trace 16/24 vs generic5/24, teacher23/24 reported; 83.3% OOD loop rate and 161M routed is not total model. Static audit: all 24 math answer keys independently derived; raw model outputs not found in inspected public inventories, prefix-grading weakness identified. Matched-budget reproduction ladder; no weights or model execution.
 
+- [X279 matched candidate pool](../runs/X279-heldout-001/README.md): aborted before test scoring, because no-filter eligible scope contains only119 distinct tables vs prereg minimum200. Fixed X61 fit completed, hash pinned. Separate next X280 with 100 tables per stratum; no selection by outcome.
+
 - [X278 real table candidate selection](../runs/X278-heldout-001/README.md): 64 forwards, 16 distinct WikiSQL test tables, no gold-injected choices. Candidate recall11/16; both-order exact released rule9, Dory4, Inkling1; both model gates fail. Inkling raw32/32 invalid newline; no power. Next improve cheap candidate pool recall before model reranking.
 
 - [X277 typed query interpretation](../runs/X277-dev-001/README.md): 48 actual forwards, twelve synthetic requests in two choice orders. Both-order exact rule8/12, Dory3/12, Inkling7/12; both restricted models propose execution in6/8 ambiguous presentations vs rule0/8. Neither gate passes. Next WikiSQL candidate generation without gold injection. No power.
