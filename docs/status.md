@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X312 independent Glaive transfer](../runs/X312-heldout-001/README.md): 24 actual attempts, 0 callable/12 no-call/12 unscorable; baseline top8 0→mixed 0/0, 2/6 gates, no-call explicit holds 0/12. Independent model parser, shared reference parser. Synthetic source, no actual actions or power.
+
 - [X311 fresh joint tool and argument generation](../runs/X311-heldout-001/README.md): 23/23 reference eligible (23 attempts), model tool 22/23, exact call 20/23, baseline top8 7 → mixed 20/23, new/lost 13/0, 6/6 gates. 360 calls audited. New BFCL split, not independent domain; no actual calls/power.
 
 - [X310 source-only Dory generation](../runs/X310-dev-001/README.md): 24 actual bounded JSON generations, live valid 11/12, baseline top8 4 → mixed 9/12, new/lost 5/0; 5/5 gates, matched development replay. Independent parse and 296 calls audited. Next new source and matched Inkling. No actual calls or power.

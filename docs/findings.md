@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 60 |
 | `experiments` | 312 |
 | `discoveries` | 34 |
-| `runs` | 305 |
+| `runs` | 306 |
 | `preregistrations` | 312 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 312 (8 planned, 60 development completed, 47 held-out completed). Runs: 305 (297 completed, 8 aborted).
+Experiments: 312 (7 planned, 60 development completed, 47 held-out completed). Runs: 306 (298 completed, 8 aborted).
 
 ## Negative and cautionary results
 
@@ -371,4 +371,4 @@ A negative result is retained; it is not a missing experiment.
 | X309 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Global evidence and source position ranking with the same bounded candidate pool and rank-sum beam. | Disjoint source-only primitive call candidate generation | completed | not recorded | [run](../runs/X309-heldout-001/README.md) · [protocol](bfcl-primitive-candidate-protocol.md) |
 | X310 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X309 fixed field-aware eight-call source-only beam. | Source-only model argument generation with bounded candidate fusion | completed | not recorded | [run](../runs/X310-dev-001/README.md) · [protocol](bfcl-model-value-proposal-protocol.md) |
 | X311 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Lexical tool ordering and round-robin source-only field-aware argument beams. | Fresh BFCL multiple joint tool and argument generation | completed | not recorded | [run](../runs/X311-heldout-001/README.md) · [protocol](bfcl-joint-tool-value-protocol.md) |
-| X312 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X311 lexical tool rank and eight-call round-robin field-aware source-only beam. | Independent Glaive first-turn joint tool and argument transfer | planned | — | planned; no run |
+| X312 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X311 lexical tool rank and eight-call round-robin field-aware source-only beam. | Independent Glaive first-turn joint tool and argument transfer | completed | not recorded | [run](../runs/X312-heldout-001/README.md) · [protocol](glaive-source-only-transfer-protocol.md) |
