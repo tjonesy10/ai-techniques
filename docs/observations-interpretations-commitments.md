@@ -37,6 +37,8 @@ Key design principle: an interpretation never overwrites its observation, and a 
 - [X246](../runs/X246-dev-001/README.md): retrospective coherent latest-accession contract correctly held missing roles (68 complete/28 incomplete), unlike cached, mixed-accession and latest-complete substitutions. Same numeric values frequently survived a real accession change; semantic scope and revision cannot be inferred from equality.
 - [X247](../runs/X247-dev-001/README.md): the integrated independently attested source→current/history lifecycle persisted all96 cutoff states under11 schedules. Current holds did not delete previously valid receipts, and old receipts did not authorize current work. This is an exact local subsystem, not a full natural-language agent.
 
+- [X248](../runs/X248-heldout-001/README.md): a new author-labelled temporal-ambiguity benchmark yielded70.11% held-out classification accuracy for a 470KB combined text specialist, but 265 wrong routes at its ordinary decision threshold. Neither calibration-selected policy could release any question at the registered precision/coverage gate. Detection alone cannot resolve intended cutoff or authority; use explicit alternatives or clarification, then exact source verification.
+
 ## Minimal implementation contract
 
 Start with portable records, no compulsory graph database, model family, or agent framework.
