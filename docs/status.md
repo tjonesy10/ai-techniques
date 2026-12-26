@@ -8,6 +8,10 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed: [X142](../runs/X142-heldout-001/README.md), frozen 135M prompt selection. 5/96 to 48/96 both-order exact but all improvement from irrelevant cases, no correct relevant choices, selection collapsed to abstention. 33 wrong P0 agreed drafts; both held-out and dev exact repeats. Prefer explicit useful-coverage floors and stronger non-LLM baselines.
+
+- Added detailed [sub-4-bit weight frontier](sub-four-bit-weight-frontier.md) and [conditional memory/cache composition](conditional-memory-and-kv-compression.md), five further primary reviews. X143 preregistered and frozen for actual cache storage versus peak RAM.
+
 - Maintainer supplied architecture/RAM overview; added Q20 [inference RAM frontier](inference-ram-frontier.md), five architectural pillars and four reviewed primary source mechanisms. Test actual resident memory, not active parameters or theoretical model size.
 
 - Latest completed: [X141](../runs/X141-heldout-001/README.md), actual 23MB semantic embedding groupings on 36 fresh LongMemEval questions. Semantic centroid .667 recall@5 vs chrono .577 but flat dense shortlist .900 and BM25 .897; equal leaf budget. Exact bound all top10, search work gate fails. No reason to add this hierarchy on this workload.

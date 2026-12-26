@@ -34,3 +34,8 @@ Report a Pareto set, not a single capability/GB ratio that rewards low coverage.
 5. **Composition:** independently compare each mechanism, then combined arm; measure if whole system outperforms a simpler small specialist+exact tool and whether each contribution survives adversarial stale/evidence/copy cases. Keep perfect retention external even if a compact learned cache helps.
 
 The current X79/ARLoop/fast-weight results are groundwork, not validation of these five frontier claims. Power measurement remains deferred. The user-provided shared overview and paper leads are not a license to install arbitrary code or spend money.
+
+## Follow-on source comparisons
+
+- [Sub-4-bit weight frontier](sub-four-bit-weight-frontier.md): Bonsai, BitNet and ParetoQ are distinct deployment/training routes, not interchangeable nominal bit widths.
+- [Conditional memory and KV compression](conditional-memory-and-kv-compression.md): Engram and TurboQuant have complementary resource targets; test interaction, shifted costs and real exact correctness.

@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 150 |
-| `techniques` | 146 |
+| `papers` | 155 |
+| `techniques` | 151 |
 | `results` | 121 |
 | `limitations` | 110 |
 | `artifacts` | 83 |
 | `architectures` | 65 |
 | `relationships` | 32 |
-| `experiments` | 142 |
+| `experiments` | 143 |
 | `discoveries` | 25 |
-| `runs` | 135 |
-| `preregistrations` | 142 |
+| `runs` | 136 |
+| `preregistrations` | 143 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 142 (8 planned, 60 development completed, 39 held-out completed). Runs: 135 (133 completed, 2 aborted).
+Experiments: 143 (8 planned, 60 development completed, 39 held-out completed). Runs: 136 (134 completed, 2 aborted).
 
 ## Negative and cautionary results
 
@@ -201,4 +201,5 @@ A negative result is retained; it is not a missing experiment.
 | X139 | C | — | Q02 Architecture; Q04 Critical thinking; Q09 Initiative and coordination; Q13 C… | Raw hybrid-score threshold, point MAP logistic vs Laplace mean/lower posterior. | Bayesian last-layer uncertainty on compact neural tool routing | All preregistered gates fail: Bayesian mean 59/67 same as MAP, lower 54/61, precision below 90%; NLL 0.442342 vs 0.451293 (1.983% improvement, below 2%). | Candidate 32.459s (26.903s schema embedding, 2.688s query; fit 0.00849s, prediction 0.00276s); failed attempt 28.802s; repeat 29.957s; audit 3.712s. | [run](../runs/X139-heldout-001/README.md) · [protocol](bayesian-tool-uncertainty-protocol.md) |
 | X140 | C | — | Q03 Memory; Q07 Persistent work; Q13 Computational and operational efficiency;… | Flat direct BM25 and flat sparse postings vs lossy hierarchy, exact bounded hierarchy, and source fallback. | Source-backed hierarchical retrieval versus flat postings | Exact bounds preserve all 36 top10 but fail lookup savings (25568 vs scan 22866); sparse postings 10548. Gist recall@5 .3852 vs flat .8824; fallback .8259 misses tolerance and lookup gate. | Candidate 7.378s including 5.755s source parse; independent 6.284s; repeat 5.957s. 2464052 KiB candidate peak dominated by full source file. Sparse postings query 0.00359s, combin… | [run](../runs/X140-heldout-001/README.md) · [protocol](hierarchical-retrieval-protocol.md) |
 | X141 | C | — | Q03 Memory; Q07 Persistent work; Q13 Computational and operational efficiency;… | Exact flat BM25 postings, flat dense, RRF, dense prefix top16, chrono centroid vs semantic groups and exact bounds. | Semantic embedding hierarchy vs chronological and flat text retrieval | Semantic grouping improves recall@5 .6667 vs chrono .5769 but loses to flat16 .9005 and postings .8972. Exact semantic bound preserves top10 but more lookups than scan. Three of five component gates pass; no hierarchy i… | Candidate 27.778s peak2493552KiB incl 20.434s session encoding; repeat 26.998s; audit 6.897s. Postings query 4.06ms vs flat dense+BM25 5.41ms plus embedding. | [run](../runs/X141-heldout-001/README.md) · [protocol](semantic-hierarchical-retrieval-protocol.md) |
-| X142 | — | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Fixed short P0 prompt, development-selected one of four contexts, lexical match; both-order agreement. | Frozen 135M model development-only prompt selection and constrained proposals | planned | — | planned; no run |
+| X142 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Fixed short P0 prompt, development-selected one of four contexts, lexical match; both-order agreement. | Frozen 135M model development-only prompt selection and constrained proposals | P2 gains 43 both-order correct by near-universal abstention, 0/48 relevant; 2 of 4 gates pass, no utility or selective gate. P0 agrees on 33 wrong drafted choices. | Dev 82.408s; test 104.995s; dev/test repeats 80.840/92.272s; test peak 1253216 KiB. Actual prompt tokens recorded. | [run](../runs/X142-heldout-001/README.md) · [protocol](frozen-prompt-selection-protocol.md) |
+| X143 | — | — | Q03 Memory; Q05 Creativity; Q13 Computational and operational efficiency; Q14 C… | Same FP32 frozen checkpoint and cache; BF16 and symmetric INT8 reference cache storage with FP32 reconstruction. | Frozen 135M model persistent KV precision and whole-process memory | planned | — | planned; no run |

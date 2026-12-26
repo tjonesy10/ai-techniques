@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X143: Frozen 135M model persistent KV precision and whole-process memory</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X143: Frozen 135M model persistent KV precision and whole-process memory</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade — — ungraded planned work</p>
+<div class='card'><h2>Hypothesis</h2><p>Actual compressed persistent KV may preserve text prediction while lowering memory; dense reconstruction can erase whole-process gains.</p>
+<p><strong>Baseline.</strong> Same FP32 frozen checkpoint and cache; BF16 and symmetric INT8 reference cache storage with FP32 reconstruction.</p>
+<p><strong>Acceptance.</strong> &gt;=40% payload savings, &lt;=1.05 PPL, &gt;=95% top1, exact recall floor and no &gt;1 loss, &gt;=10% median warm RSS reduction, no peak increase, &lt;=1.5x time.</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q05: Can AI discover genuinely new useful solutions across domains, rather than paraphrase known ones?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li><li>Q20: Which native low-bit, hybrid recurrent-attention, recurrent-depth, conditional/offloaded and mutable-memory architectures maximize verified useful text capability at measured complete inference RAM budgets?</li></ul></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>
