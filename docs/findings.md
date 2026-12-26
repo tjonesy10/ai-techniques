@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 297 |
+| `experiments` | 298 |
 | `discoveries` | 34 |
 | `runs` | 291 |
-| `preregistrations` | 297 |
+| `preregistrations` | 298 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 297 (7 planned, 60 development completed, 47 held-out completed). Runs: 291 (283 completed, 8 aborted).
+Experiments: 298 (8 planned, 60 development completed, 47 held-out completed). Runs: 291 (283 completed, 8 aborted).
 
 ## Negative and cautionary results
 
@@ -357,3 +357,4 @@ A negative result is retained; it is not a missing experiment.
 | X295 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Blind apply, verified updates with stale retention, global invalidation, candidate-only invalidation and privileged oracle changed-slot mas… | Rolling source-grounded memory projection under partial review | aborted | not recorded | [run](../runs/X295-heldout-001/README.md) · [protocol](sgd-long-horizon-state.md) |
 | X296 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Same X292 factorized proposals with confidence, same-prior-value rejection, supportedness head, all hold and hash-ranked review. | Fresh-source out-of-fold memory proposal admission and review | completed | not recorded | [run](../runs/X296-heldout-001/README.md) · [protocol](sgd-mutation-admission-fresh.md) |
 | X297 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Blind apply, verified updates with stale retention, global invalidation, candidate-only invalidation and privileged oracle changed-slot mas… | Service-scoped rolling memory under partial review | completed | not recorded | [run](../runs/X297-heldout-001/README.md) · [protocol](sgd-service-stream-state.md) |
+| X298 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q13 C… | Ordinary exact XOR and chain evaluator; independent dense tensor reconstruction. | Independent LoopedWSP parity and chain specialist CPU check | planned | — | planned; no run |
