@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X219",
+  "experiment_id": "X219",
+  "registered_at": "2026-12-26T10:44:57.416255+00:00",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Reject structurally invalid candidate observations before inference to preserve guarded decisions while reducing actual work.",
+  "primary_metric": "Paired exact decisions, invalid accepts, model pairs/tokens, end-to-end and inference wall, peak RSS",
+  "baseline": "X218 full NLI fallback then structural guard vs identical guard-first worker",
+  "heldout_split": "Exact reused X218 development inputs; paired efficiency only",
+  "success_threshold": "Exact 672 guarded decisions and repeats; zero invalid/wrong accepted; >=60% fewer pairs; >=40% lower median wall; six controls",
+  "analysis_plan": "# X219: schedule structural validation before model inference\n\nX218 computed NLI for all non-normalized proposals and then applied a structural guard. Test whether the same guard can prevent unnecessary actual inference without altering the guarded policy. Reuse the exact 672 opaque observations, truth and model pins from X218; this is a paired implementation efficiency test, not a new holdout or new quality claim. Freeze source hashes and model, threshold, bidirectional pair encoding, batch size 8 and CPU thread counts before running. Compare two fresh full-baseline workers and two guard-first workers, alternating order. The guard-first worker differs only in the job scheduling condition: also require the existing structural guard. Length-sort each policy independently. This eliminates work instead of post-hoc discarding it. Compare all final typed guarded decisions with full baseline and truth; check every scored pair binding, finite logits and threshold consistency, omitted rows are exactly the rejected/non-proposed/normalized rows. Report actual logit drift from different batches; bit-exact logits across schedules not required, but decisions and within-policy repeat receipts must be exact. Independently reject six altered receipts (missing required score, extra skipped score, changed pair binding, altered final decision, false guard, altered candidate). Gates: all 672 decisions agree; zero wrong/invalid accepted and valid paraphrases recovered unchanged; at least 60% fewer actual model pairs; >=40% lower median end-to-end wall time (both fresh workers, includes model load and tokenization); exact repeats and all controls. Report all gates individually, resource usage and inference timing, failures retained; no energy, spend, data download or external effect. 120s/2GiB per worker. No general natural-language or authentication claim. Next test unseen ambiguity/quotation scope and origin authority.\n",
+  "protocol_path": "docs/vendor-observation-guard-scheduling-protocol.md",
+  "frozen_hash": "7e9d791766d238df1cb01aaf0eef2156fda3fc41d5af5a384b5d366dfb27d013"
+}
