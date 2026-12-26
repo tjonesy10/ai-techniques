@@ -10,7 +10,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 - [X198](../runs/X198-heldout-001/README.md): global sorting reduces padded tokens 40.30%, total wall 44.07%/31.77%, top3 194 vs 189/339, 24/38 strict; but 202/1873 stance or gate decisions change. Window64 181/339, 186 flips. Global 5/6, window64 4/6; no deployment transparency. 11,238 receipts/1,410 batches, six controls, each exact repeat. Next qualify scheduling as part of model policy; no independent authority.
 
-- [X199 planned](paper-hierarchical-retrieval-protocol.md): official QASPER 416 papers/1,451 questions, paragraph/section BM25 under 4/8KB budgets; frozen code and independent audit under way.
+- [X199](../runs/X199-heldout-001/README.md): fresh QASPER 416 papers/1,451 questions, 1,228 eligible. Hard top3 sections 619 vs flat662 complete at 4KB, −3.50pp fails noninferiority, −44.81% score evaluations/−12.04% bytes. Heading690, soft689 descriptive; 3/4 gates, exact repeat, 11,608 audited outcomes/six corruptions. Next separate train→fresh dev lightweight evidence ranker; no test tuning.
 
 - [X197](../runs/X197-heldout-001/README.md): actual pinned quantized MiniLM2 NLI, 1,873 inputs, 75.61s CPU, model 82,823,063 B, 3/6 gates. Known top3 189/339 vs empty 135, full 141; strict selective 21/34, coverage 10.05%; end-to-end gated 19/188. Exact repeat, six controls, independent source/token/outcome audit. Source retrieval and entailment remain separate; no clinical release.
 
