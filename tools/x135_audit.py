@@ -56,7 +56,11 @@ def audit(assets,prior,summary,out):
     budgets=list(conn.execute("SELECT stage,cap,used,required FROM dispatch_budget ORDER BY stage"))
     assert budgets==[(i,54,54 if i<8 else 49,1) for i in range(1,9)]
     journal=list(conn.execute("SELECT seq,event_id,envelope,outcome,replay FROM journal ORDER BY seq"))
-    outcomes=collections.Counter(row[3] for row in journal);assert outcomes==collections.Counter(receipt["outcomes"])
+    outcomes=collections.Counter(row[3] for row in journal)
+    # After-commit child exit has no caller acknowledgment; the committed event
+    # appears in the journal in addition to its counted retry acknowledgment.
+    assert outcomes==collections.Counter(receipt["outcomes"])+collections.Counter({"observed-verified":1})
+    assert [(r[3],r[4]) for r in journal if r[1]=="1-1-observe"]==[("observed-verified",0),("observed-verified",1)]
     assert len(journal)==receipt["journal_attempts"]
     assert sum(row[4] for row in journal)==17 # one recovered after-commit observation, 8 repeated assign + result
     assert sum(v[3]=="stale" for v in tickets.values())==56
