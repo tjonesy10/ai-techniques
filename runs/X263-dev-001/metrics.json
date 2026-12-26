@@ -1,0 +1,177 @@
+{
+  "contexts": 12,
+  "presentations": 96,
+  "process_cpu_s": 1.563389147,
+  "peak_rss_kib": 103680,
+  "receipt_sha256": "7af0067740451764939e0d27cc083e10af6073d0597c129529e149d16c87c138",
+  "audit": {
+    "audit_cpu_s": 2.136011624,
+    "audit_peak_rss_kib": 107408,
+    "condition": {
+      "removed": {
+        "answered": 48,
+        "correct": 48,
+        "false_meta": 0,
+        "n": 48,
+        "prior_correct": 16,
+        "prior_correct_retained": 16
+      },
+      "retained": {
+        "answered": 48,
+        "correct": 48,
+        "false_meta": 0,
+        "n": 48,
+        "prior_correct": 16,
+        "prior_correct_retained": 16
+      }
+    },
+    "counts": {
+      "answered": 96,
+      "correct": 96,
+      "false_meta": 0,
+      "goal_contexts": 12,
+      "n": 96,
+      "pair_all8_correct": 12,
+      "prior_bfs_goal": 4,
+      "prior_bfs_optimum_matched": 4,
+      "prior_correct": 32,
+      "prior_correct_retained": 32,
+      "witness_replayed": 12
+    },
+    "disagreement": {}
+  },
+  "audit_wall_s": 2.202,
+  "search_work": {
+    "expanded": 4560,
+    "discovered": 10389,
+    "joint_checked": 166277,
+    "legal_joint": 126394,
+    "reopened": 0
+  },
+  "search_status": {
+    "goal": 12
+  },
+  "context_results": [
+    {
+      "context": "003ba12a60199a9f1905007f1ff8d395b4a04d775b7f449989266a2aacd16a2c",
+      "status": "goal",
+      "steps": 13,
+      "expanded": 2387,
+      "discovered": 4417,
+      "initial_bound": 9,
+      "frontier_bound": 13
+    },
+    {
+      "context": "0366be3b57dbfe628a57e32e91fbc6a325eee139ae92933ffc952c1a8b270bca",
+      "status": "goal",
+      "steps": 7,
+      "expanded": 264,
+      "discovered": 750,
+      "initial_bound": 5,
+      "frontier_bound": 7
+    },
+    {
+      "context": "04d8225c137b1639885116ef24c475cc9f6fe3abc0f02219b43a716c4f839b56",
+      "status": "goal",
+      "steps": 12,
+      "expanded": 445,
+      "discovered": 1239,
+      "initial_bound": 8,
+      "frontier_bound": 12
+    },
+    {
+      "context": "051d68461354c7b58e6f50bc908dae0a9e984eec304082969492e0d0ec41693d",
+      "status": "goal",
+      "steps": 7,
+      "expanded": 140,
+      "discovered": 421,
+      "initial_bound": 4,
+      "frontier_bound": 7
+    },
+    {
+      "context": "0543ed71474f228010da1dfe4cb7a34d67164e086f8104901a22cab5d1e4b16f",
+      "status": "goal",
+      "steps": 7,
+      "expanded": 463,
+      "discovered": 1185,
+      "initial_bound": 4,
+      "frontier_bound": 7
+    },
+    {
+      "context": "05bdf7908d429115844195b87846d2cb9e186b56199cd0ec27c9038b2f4c47d2",
+      "status": "goal",
+      "steps": 3,
+      "expanded": 43,
+      "discovered": 224,
+      "initial_bound": 1,
+      "frontier_bound": 3
+    },
+    {
+      "context": "07a06f797ab688248dd30644847b215dace9826f5ca4b3f9dd1e96c49680e1c9",
+      "status": "goal",
+      "steps": 6,
+      "expanded": 30,
+      "discovered": 120,
+      "initial_bound": 5,
+      "frontier_bound": 6
+    },
+    {
+      "context": "07f3ebf151e358f8c5a31e7770919de76698000dc69fdedfef1e46af9bbfe16e",
+      "status": "goal",
+      "steps": 7,
+      "expanded": 60,
+      "discovered": 261,
+      "initial_bound": 5,
+      "frontier_bound": 7
+    },
+    {
+      "context": "0851b5dc52f4dcda72b618d2aff62f643a1f5555c4b9d97a23c3e6b36ae173d8",
+      "status": "goal",
+      "steps": 5,
+      "expanded": 20,
+      "discovered": 127,
+      "initial_bound": 3,
+      "frontier_bound": 5
+    },
+    {
+      "context": "08c3c753c20b0f50fc5105f484dd23789f03fdcb66b6639fc374e5d230da7975",
+      "status": "goal",
+      "steps": 10,
+      "expanded": 385,
+      "discovered": 669,
+      "initial_bound": 7,
+      "frontier_bound": 10
+    },
+    {
+      "context": "0a5e7a3e219b5c689bd63300933b3972f0492e90270db2c856ec09dd1c2e6c2f",
+      "status": "goal",
+      "steps": 7,
+      "expanded": 263,
+      "discovered": 715,
+      "initial_bound": 4,
+      "frontier_bound": 7
+    },
+    {
+      "context": "0a81e712b0e146eb439d8927d345415878ab9e4137ccd4eda242cc62be5b773a",
+      "status": "goal",
+      "steps": 7,
+      "expanded": 60,
+      "discovered": 261,
+      "initial_bound": 5,
+      "frontier_bound": 7
+    }
+  ],
+  "gates": {
+    "coverage": true,
+    "overall_accuracy": true,
+    "conditional_accuracy": true,
+    "zero_false_meta": true,
+    "paired_correct": true,
+    "prior_retention_and_optima": true,
+    "witness_audit": true,
+    "cross_kernel": true,
+    "repeat": true
+  },
+  "gate_pass": true,
+  "repeat_receipt_equal": true
+}

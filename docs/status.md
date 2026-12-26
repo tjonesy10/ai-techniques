@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X263](../runs/X263-dev-001/README.md): recipe-guided A* development repeat, same12 contexts×8 and same3,000 expansion cap. 96/96 vs32/96 BFS, 12/12 full pairs, no false meta; all four known optima matched. 4,560 vs27,018 expansions, CPU1.563 vs5.195s; two physical kernels agree, 12 witnesses replayed, five controls/exact repeat. All gates pass; fresh disjoint VA contexts next, no heuristic tuning.
+
 - [X262](../runs/X262-dev-001/README.md): bounded BFS on 12 fresh VA contexts, 96 presentations; four solved, eight cap, 32/96 correct vs48 simple baselines; no false meta, 100% conditional, 4/12 full pairs. Independent kernel agrees all search/plan outcomes, 4 witnesses verified; 27,018 expanded. Fails coverage/accuracy/adoption. Next admissible goal-directed search at matched budget. 
 
 - Next: [bounded joint-state optimality search](tandembench-optimality-search.md) for fresh TandemBench VA task, source-only census1600 short-horizon slots/200 contexts×8; require witness and distinguish search lower bound, no more tuning on observed DA. Proposed only. 

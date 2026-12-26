@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X263: Matched-budget goal-directed A* for cooperative optimality verification</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X263: Matched-budget goal-directed A* for cooperative optimality verification</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Recipe/agent lower bounds raise certified coverage under the same expansion cap without losing prior exact results.</p>
+<p><strong>Baseline.</strong> Frozen X262 BFS vs A* with optimistic recipe precedence and mandatory per-member action/movement bound</p>
+<p><strong>Acceptance.</strong> &gt;=75% coverage, &gt;=70% overall, &gt;=90% conditional, zero false meta, &gt;=8/12 pairs, retain32 prior correct and4 exact optima; all witnesses, zero cross-kernel disagreement, repeat</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q08: Can learned or symbolic models predict consequences, update from evidence and support planning?</li><li>Q09: When should a system act, delegate, ask, wait, or stop?</li><li>Q12: Can it identify and test improvements to its own components under controlled budgets?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X263-dev-001</code></p><p>All registered gates pass on development repeat: 96/96 binary decisions vs BFS32/96; 83.1% fewer expansions and 69.9% less candidate CPU. Fresh verification required.</p><p class='muted'>Report: runs/X263-dev-001/README.md</p><p class='muted'>Protocol: docs/tandembench-va-astar-protocol.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

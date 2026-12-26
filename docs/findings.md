@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 103 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 262 |
+| `experiments` | 263 |
 | `discoveries` | 27 |
-| `runs` | 256 |
-| `preregistrations` | 262 |
+| `runs` | 257 |
+| `preregistrations` | 263 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 262 (7 planned, 60 development completed, 39 held-out completed). Runs: 256 (251 completed, 5 aborted).
+Experiments: 263 (7 planned, 60 development completed, 39 held-out completed). Runs: 257 (252 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -322,3 +322,4 @@ A negative result is retained; it is not a missing experiment.
 | X260 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Fixed option A and shortest parsed total instructions vs joint simulation | Finite text-world interpreter for short-horizon cooperative plans | 4/6 gates; 580/800 correct 72.5%, answered588/800 73.5%, conditional98.64%; baselines200/800 and208/800; 200/200 rotation-consistent incl abstain. Coverage and overall thresholds failed. | not recorded | [run](../runs/X260-dev-001/README.md) · [protocol](tandembench-short-protocol.md) |
 | X261 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Frozen X260 outputs plus fixed A/shortest instruction count | Typed empty-location waits with independent cooperative transition kernel | 8/8 gates; 708/800 correct (88.5%), 716/800 answered (89.5%), 98.88% conditional, retained all580 prior correct; 128 new correct, zero new wrong. 3200 independent transition outputs agree. | not recorded | [run](../runs/X261-dev-001/README.md) · [protocol](tandembench-empty-wait-protocol.md) |
 | X262 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Always meta vs shortest simulated concrete candidate, meta if no feasible concrete vs capped breadth-first search | Bounded exact joint-state search for paired optimality verification | 5/8 gates; 4/12 contexts certified, 32/96 correct/answered, 100% conditional, no false meta, baselines48/96; eight cap abstentions. Coverage/overall/baseline advantage failed. | not recorded | [run](../runs/X262-dev-001/README.md) · [protocol](tandembench-va-bfs-protocol.md) |
+| X263 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Frozen X262 BFS vs A* with optimistic recipe precedence and mandatory per-member action/movement bound | Matched-budget goal-directed A* for cooperative optimality verification | All registered gates pass on development repeat: 96/96 binary decisions vs BFS32/96; 83.1% fewer expansions and 69.9% less candidate CPU. Fresh verification required. | not recorded | [run](../runs/X263-dev-001/README.md) · [protocol](tandembench-va-astar-protocol.md) |
