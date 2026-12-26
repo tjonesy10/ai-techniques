@@ -1,0 +1,190 @@
+{
+  "eligible": {
+    "knowledge-update": 46,
+    "multi-session": 115,
+    "temporal-reasoning": 103
+  },
+  "metrics": {
+    "bounded": {
+      "candidate_recall": 1.0,
+      "groups": 219,
+      "leaves": 1675,
+      "lookup": 25568,
+      "metrics": {
+        "10": {
+          "all": 30,
+          "recall": 0.924074074074074
+        },
+        "5": {
+          "all": 27,
+          "recall": 0.8824074074074074
+        }
+      }
+    },
+    "fallback": {
+      "candidate_recall": 0.8638888888888889,
+      "groups": 72,
+      "leaves": 652,
+      "lookup": 34606,
+      "metrics": {
+        "10": {
+          "all": 28,
+          "recall": 0.8638888888888889
+        },
+        "5": {
+          "all": 26,
+          "recall": 0.825925925925926
+        }
+      }
+    },
+    "gist": {
+      "candidate_recall": 0.4,
+      "groups": 72,
+      "leaves": 565,
+      "lookup": 10629,
+      "metrics": {
+        "10": {
+          "all": 5,
+          "recall": 0.4
+        },
+        "5": {
+          "all": 5,
+          "recall": 0.3851851851851852
+        }
+      }
+    },
+    "postings": {
+      "candidate_recall": 1.0,
+      "groups": 0,
+      "leaves": 1707,
+      "lookup": 10548,
+      "metrics": {
+        "10": {
+          "all": 30,
+          "recall": 0.924074074074074
+        },
+        "5": {
+          "all": 27,
+          "recall": 0.8824074074074074
+        }
+      }
+    },
+    "scan": {
+      "candidate_recall": 1.0,
+      "groups": 0,
+      "leaves": 1707,
+      "lookup": 22866,
+      "metrics": {
+        "10": {
+          "all": 30,
+          "recall": 0.924074074074074
+        },
+        "5": {
+          "all": 27,
+          "recall": 0.8824074074074074
+        }
+      }
+    }
+  },
+  "gates": {
+    "bounded_exact": true,
+    "bounded_lookup": false,
+    "fallback": false,
+    "gist": false
+  },
+  "prior_hashes": [
+    "73b019488edb9e2407096a158e29564652b8160f6b296d886213121cc212a31c",
+    "03ede04a01db140a45ac59f3c802e2626081540bf168f728894d2cc4a2c60b4c",
+    "b193a9f4ec1f59aa591f44e321ec769f3895afe3c0b70a44488df111ba939ddc"
+  ],
+  "index_entries": {
+    "bound": 513139,
+    "gist": 10980,
+    "leaf": 792239,
+    "postings": 792239,
+    "prefix": 109691
+  },
+  "modeled_reuse_seconds": {
+    "scan": {
+      "1": 0.8348967760030064,
+      "10": 0.9801819309595885,
+      "100": 2.4330334805254097
+    },
+    "postings": {
+      "1": 0.9848082920143497,
+      "10": 1.0171223600555095,
+      "100": 1.3402630404671072
+    },
+    "gist": {
+      "1": 1.1904247570109874,
+      "10": 1.216384249019029,
+      "100": 1.4759791690994462
+    },
+    "bounded": {
+      "1": 1.1943927750126022,
+      "10": 1.2560644290351775,
+      "100": 1.8727809692609299
+    },
+    "fallback": {
+      "1": 1.3562225340101577,
+      "10": 1.4066123550273915,
+      "100": 1.9105105651997292
+    }
+  },
+  "reuse_model_note": "Measured aggregate setup plus N times measured query across 36 histories; not measured repeated requests, excludes shared data parse, charges combined group index build to each hierarchical arm.",
+  "audit": {
+    "cases": 36,
+    "gates": {
+      "bounded_exact": true,
+      "bounded_lookup": false,
+      "gist": false,
+      "fallback": false
+    },
+    "controls": {
+      "wrong_id": true,
+      "altered_bound": true,
+      "missing_candidate": true,
+      "incorrect_rank": true,
+      "wrong_lookup": true,
+      "altered_aggregate": true
+    },
+    "timing": {
+      "wall_s": 6.284378833999654,
+      "peak_kib": 2464176
+    }
+  },
+  "candidate_timing": {
+    "prep_s": 5.755105211999762,
+    "components": {
+      "base_build_s": 0.8187539810078306,
+      "scan_s": 0.01614279499517579,
+      "postings_build_s": 0.16246385900194582,
+      "postings_s": 0.003590452004573308,
+      "group_build_s": 0.36878638800226327,
+      "gist_s": 0.002884388000893523,
+      "bounded_s": 0.00685240600250836,
+      "prefix_build_s": 0.16308329599814897,
+      "fallback_s": 0.0055988690019148635
+    },
+    "wall_s": 7.378395461999389,
+    "peak_kib": 2464052
+  },
+  "repeat_timing": {
+    "prep_s": 4.27701455100032,
+    "components": {
+      "base_build_s": 0.8697042260046146,
+      "scan_s": 0.0068564440043701325,
+      "postings_build_s": 0.16073486800451064,
+      "postings_s": 0.0036489890026132343,
+      "group_build_s": 0.37968489099694125,
+      "gist_s": 0.0029466519990819506,
+      "bounded_s": 0.0071372429993061814,
+      "prefix_build_s": 0.16477916999792797,
+      "fallback_s": 0.00570398400304839
+    },
+    "wall_s": 5.957151434999105,
+    "peak_kib": 2463992
+  },
+  "repeat_exact": true,
+  "receipt_sha256": "6c485b95481f3b1d358d65e849ebb436864b173323988118cc2e9e469a84edb9"
+}

@@ -8,6 +8,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Current state
 
+- Latest completed: [X140](../runs/X140-heldout-001/README.md) source-backed hierarchical retrieval vs flat exact BM25 on 36 fresh LongMemEval questions. Exact hierarchy preserves all top10 but incurs 11.8% more term lookups than scan; sparse postings uses 53.9% fewer. Gist loses most gold evidence; prefix fallback recovers much but misses quality/cost gates. Next semantic grouping or procedural context optimization.
+
 - [X138 partial](../runs/X138-heldout-001/README.md): purpose-trained 135M tool generator exceeded registered CPU budget (180s); general same-size shared-prompt arm had 28 invalid results, eight overlength holds. No specialist correctness recorded; prefer a fresh constrained/quantized diagnostic rather than relaxing the cap.
 
 - Maintainer added Q19 [frozen-weight adaptation](frozen-weight-adaptation.md), four layers and five proving-ground families; include checkpoint hash and total adaptation cost.

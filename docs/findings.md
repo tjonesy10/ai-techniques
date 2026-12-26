@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 19 |
-| `papers` | 141 |
-| `techniques` | 137 |
-| `results` | 116 |
-| `limitations` | 105 |
+| `papers` | 146 |
+| `techniques` | 142 |
+| `results` | 121 |
+| `limitations` | 110 |
 | `artifacts` | 83 |
 | `architectures` | 65 |
 | `relationships` | 32 |
 | `experiments` | 140 |
 | `discoveries` | 25 |
-| `runs` | 133 |
+| `runs` | 134 |
 | `preregistrations` | 140 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 140 (8 planned, 60 development completed, 39 held-out completed). Runs: 133 (131 completed, 2 aborted).
+Experiments: 140 (7 planned, 60 development completed, 39 held-out completed). Runs: 134 (132 completed, 2 aborted).
 
 ## Negative and cautionary results
 
@@ -199,4 +199,4 @@ A negative result is retained; it is not a missing experiment.
 | X137 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | Literal typed extraction vs actual local reader, literal-constrained reader, agreement | Source-grounded typed tool argument extraction | Reader 13/96 vs literal 7/96; typed reader 12/96; both gain gates failed. Agreement 3/96 correctly complete, zero wrong complete, misses coverage gate. | Candidate 13.331s including model load and 11.243s forward, peak 705744 KiB; repeat 12.762s; audit 0.731s. | [run](../runs/X137-heldout-001/README.md) · [protocol](typed-argument-grounding-protocol.md) |
 | X138 | D | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | Same-size SmolLM2-135M-Instruct, shared publisher prompt vs trained specialist. | 135M purpose-trained tool generator vs general instruction model | Aborted, no comparison claim. General 28 generated cases invalid, 8 held overlength. Specialist timeout is a compute result, not accuracy result. | General 162.545s peak1345332KiB; specialist timeout 180s; initial preflight stopped prior to inference (~5.73s); complete comparison not available. | [run](../runs/X138-heldout-001/README.md) · [protocol](tiny-tool-generator-protocol.md) |
 | X139 | C | — | Q02 Architecture; Q04 Critical thinking; Q09 Initiative and coordination; Q13 C… | Raw hybrid-score threshold, point MAP logistic vs Laplace mean/lower posterior. | Bayesian last-layer uncertainty on compact neural tool routing | All preregistered gates fail: Bayesian mean 59/67 same as MAP, lower 54/61, precision below 90%; NLL 0.442342 vs 0.451293 (1.983% improvement, below 2%). | Candidate 32.459s (26.903s schema embedding, 2.688s query; fit 0.00849s, prediction 0.00276s); failed attempt 28.802s; repeat 29.957s; audit 3.712s. | [run](../runs/X139-heldout-001/README.md) · [protocol](bayesian-tool-uncertainty-protocol.md) |
-| X140 | — | — | Q03 Memory; Q07 Persistent work; Q13 Computational and operational efficiency;… | Flat direct BM25 and flat sparse postings vs lossy hierarchy, exact bounded hierarchy, and source fallback. | Source-backed hierarchical retrieval versus flat postings | planned | — | planned; no run |
+| X140 | C | — | Q03 Memory; Q07 Persistent work; Q13 Computational and operational efficiency;… | Flat direct BM25 and flat sparse postings vs lossy hierarchy, exact bounded hierarchy, and source fallback. | Source-backed hierarchical retrieval versus flat postings | Exact bounds preserve all 36 top10 but fail lookup savings (25568 vs scan 22866); sparse postings 10548. Gist recall@5 .3852 vs flat .8824; fallback .8259 misses tolerance and lookup gate. | Candidate 7.378s including 5.755s source parse; independent 6.284s; repeat 5.957s. 2464052 KiB candidate peak dominated by full source file. Sparse postings query 0.00359s, combin… | [run](../runs/X140-heldout-001/README.md) · [protocol](hierarchical-retrieval-protocol.md) |
