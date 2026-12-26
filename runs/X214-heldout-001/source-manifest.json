@@ -1,0 +1,44 @@
+{
+  "upstream": "https://github.com/R0k1e/vendor-onboarding/tree/7f22e787933645f949a47539e99744948ed842f4",
+  "revision": "7f22e787933645f949a47539e99744948ed842f4",
+  "license": "MIT",
+  "modules": {
+    "eval_framework/benchmarks/onboarding/kernel/expressions.py": "91225ae930dc90f00856d341b7c7daa204d8eaebecd0abbfb6354b642a5f2633",
+    "eval_framework/benchmarks/onboarding/kernel/queueing.py": "a0226cb934b0e69a2dfcdd1e1795ca83eeed6a2badab9d4e546e6eb1f5049261",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/actions.py": "459baf52ee49de9b98317fef819e2e52a76d2799c52bdca7acb773243f123564",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/event_stream.py": "8e9548147b830f56e83209cc223773735f108e06b7b4d424cb2e4237bf63cfd0",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/generate.py": "c0350a2163d0fb39897bfadefcc5c2ab24c2173064981de8c89ba62e8a2aa1c2",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/machines/action_expressions.py": "2bb69d0f2128d112e837572f7a5cbedf8538a551d1aa81cf7141bae652c1c3b2",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/machines/candidates.py": "2446191c4d082eaf75f717ea83f486befb775d52089cf9dc856c940b2cd5de27",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/machines/closure_expressions.py": "c09f8a8952c704e86755a8aee30a3481b88c6ef58a4cad9e57e499b8805172d2",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/machines/engine.py": "a1129d0a3a17384b45930e2ddda1f86091ea678724cd452fd21e22ab27ddbe65",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/machines/events.py": "c23bc7a35eef8ae16fff726efd278ecc4715d804f7685c806cda46ba9ac644e4",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/machines/location_expressions.py": "6536f98de745ede8e683553434e02696acd67d24092ec76c6a8aa32718ad6219",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/machines/model.py": "5eac9357070c2f37060b49f57625e418d6eef98a7caf2c65c79eab0d1b842b49",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/machines/payment.py": "6eb931065fea80da9fe32f4cf4a201c08a9bd29ff7aa1755f9a6df59a9748198",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/machines/registry.py": "8ea4970c1c54b54944d50d80b3729876a069413f4cebce188473a8b8db68cce0",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/machines/risk.py": "053b6c0e5937f45a4bce33f5857e85b51e7e836dc47ce4588b58e0f6aae3a937",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/machines/supplier.py": "449698c2e49426a410d36ed65bf4059e17afd38ee3e1391758c03a989c5043d4",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/report_view.py": "0393b8aeb8d78de1ef65fbac27393a0b7fd2f39a71ac0f6e530ddb5bd8c90053",
+    "eval_framework/benchmarks/onboarding/scenarios/generic_vendor/state.py": "828834b26e807fb5e5b400724dd9e3c94842a9ecae104be25b258fc352ceb8a7"
+  },
+  "dataset_manifest": "runs/X213-dev-001/source-manifest.json",
+  "public_seeds": [
+    1007,
+    4242,
+    9828
+  ],
+  "fresh_seeds": [
+    314159,
+    271828,
+    161803
+  ],
+  "days": 14,
+  "knobs": {
+    "arrival_rate": 7,
+    "lifecycle_budget": 20,
+    "density": 0.7,
+    "initial_open": 0
+  },
+  "scope": "Pure generator, exact core event body/user wording and summary functions only. No simulator, agent, mailbox, networking, or provider integrations. Empty package initializers in copied isolated subset."
+}
