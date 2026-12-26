@@ -1,0 +1,458 @@
+{
+  "lineage": {
+    "dev": {
+      "rows": 63054,
+      "excluded": 20764,
+      "unsupported_group": 216,
+      "same_text": 2,
+      "duplicate_group": 166,
+      "eligible": 20836
+    },
+    "test": {
+      "rows": 55197,
+      "excluded": 20716,
+      "unsupported_group": 163,
+      "duplicate_group": 106,
+      "eligible": 17034
+    },
+    "overlap": {
+      "cal": {
+        "not_cal_page": 17853,
+        "previous_overlap": 2540,
+        "dev_overlap": 0,
+        "available": {
+          "support-nei": 417,
+          "refute-nei": 1,
+          "support-refute": 22,
+          "standalone-nei": 3
+        },
+        "selected": {
+          "support-nei": 75,
+          "standalone-nei": 3,
+          "refute-nei": 1,
+          "support-refute": 22
+        }
+      },
+      "test": {
+        "previous_overlap": 11573,
+        "dev_overlap": 20,
+        "available": {
+          "support-nei": 3631,
+          "refute-nei": 8,
+          "support-refute": 1811,
+          "standalone-nei": 3
+        },
+        "selected": {
+          "support-nei": 150,
+          "refute-nei": 8,
+          "standalone-nei": 3,
+          "support-refute": 150
+        }
+      }
+    },
+    "controls": 100
+  },
+  "groups": {
+    "cal": 101,
+    "test": 411
+  },
+  "model": {
+    "fp32": {
+      "n": 619,
+      "confusion": [
+        [
+          88,
+          23,
+          47
+        ],
+        [
+          32,
+          150,
+          118
+        ],
+        [
+          35,
+          14,
+          112
+        ]
+      ],
+      "accuracy": 0.5654281098546042,
+      "balanced_accuracy": 0.5842047330764997,
+      "recall": [
+        0.5569620253164557,
+        0.5,
+        0.6956521739130435
+      ],
+      "precision": [
+        0.567741935483871,
+        0.8021390374331551,
+        0.4043321299638989
+      ],
+      "macro_f1": 0.5632440905692319,
+      "families": {
+        "support-nei": {
+          "n": 300,
+          "correct": 182,
+          "nei": 150,
+          "nei_correct": 105
+        },
+        "refute-nei": {
+          "n": 16,
+          "correct": 8,
+          "nei": 8,
+          "nei_correct": 4
+        },
+        "standalone-nei": {
+          "n": 3,
+          "correct": 3,
+          "nei": 3,
+          "nei_correct": 3
+        },
+        "support-refute": {
+          "n": 300,
+          "correct": 157
+        }
+      },
+      "pairs": {
+        "support-nei": {
+          "groups": 150,
+          "both_correct": 48
+        },
+        "refute-nei": {
+          "groups": 8,
+          "both_correct": 2
+        },
+        "support-refute": {
+          "groups": 150,
+          "both_correct": 45
+        }
+      },
+      "thresholds": {
+        "global": null,
+        "classes": {
+          "0": null,
+          "1": null
+        }
+      },
+      "gates": {
+        "global": {
+          "accepted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "precision": null,
+          "nei_released": 0,
+          "nei_release_rate": 0.0,
+          "by_actual": [
+            {
+              "n": 158,
+              "accepted": 0,
+              "correct": 0
+            },
+            {
+              "n": 300,
+              "accepted": 0,
+              "correct": 0
+            },
+            {
+              "n": 161,
+              "accepted": 0,
+              "correct": 0
+            }
+          ],
+          "reweighted": {
+            "balanced": {
+              "coverage": 0.0,
+              "precision": null
+            },
+            "nei-heavy": {
+              "coverage": 0.0,
+              "precision": null
+            },
+            "support-heavy": {
+              "coverage": 0.0,
+              "precision": null
+            }
+          },
+          "availability_control_released": 0,
+          "blind_control_released": 0
+        },
+        "classes": {
+          "accepted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "precision": null,
+          "nei_released": 0,
+          "nei_release_rate": 0.0,
+          "by_actual": [
+            {
+              "n": 158,
+              "accepted": 0,
+              "correct": 0
+            },
+            {
+              "n": 300,
+              "accepted": 0,
+              "correct": 0
+            },
+            {
+              "n": 161,
+              "accepted": 0,
+              "correct": 0
+            }
+          ],
+          "reweighted": {
+            "balanced": {
+              "coverage": 0.0,
+              "precision": null
+            },
+            "nei-heavy": {
+              "coverage": 0.0,
+              "precision": null
+            },
+            "support-heavy": {
+              "coverage": 0.0,
+              "precision": null
+            }
+          },
+          "availability_control_released": 0,
+          "blind_control_released": 0
+        }
+      },
+      "related_nei_recall": 0.689873417721519,
+      "controls": {
+        "n": 100,
+        "blind_decisive": 28,
+        "source_guard_hold": 100
+      },
+      "forward": {
+        "batch_max_delta": 0.0,
+        "single_max_delta": 0.0,
+        "single_flips": 0,
+        "repeat_max_delta": 0.0,
+        "repeat_exact": true,
+        "original_tokens": 51503,
+        "used_tokens": 51503,
+        "padded_tokens": 82232,
+        "model_bytes": 328649957
+      }
+    },
+    "int8": {
+      "n": 619,
+      "confusion": [
+        [
+          84,
+          27,
+          47
+        ],
+        [
+          31,
+          152,
+          117
+        ],
+        [
+          35,
+          15,
+          111
+        ]
+      ],
+      "accuracy": 0.5605815831987075,
+      "balanced_accuracy": 0.5759177433585799,
+      "recall": [
+        0.5316455696202531,
+        0.5066666666666667,
+        0.6894409937888198
+      ],
+      "precision": [
+        0.56,
+        0.7835051546391752,
+        0.4036363636363636
+      ],
+      "macro_f1": 0.5566711575885889,
+      "families": {
+        "support-nei": {
+          "n": 300,
+          "correct": 184,
+          "nei": 150,
+          "nei_correct": 106
+        },
+        "refute-nei": {
+          "n": 16,
+          "correct": 8,
+          "nei": 8,
+          "nei_correct": 3
+        },
+        "standalone-nei": {
+          "n": 3,
+          "correct": 2,
+          "nei": 3,
+          "nei_correct": 2
+        },
+        "support-refute": {
+          "n": 300,
+          "correct": 153
+        }
+      },
+      "pairs": {
+        "support-nei": {
+          "groups": 150,
+          "both_correct": 50
+        },
+        "refute-nei": {
+          "groups": 8,
+          "both_correct": 1
+        },
+        "support-refute": {
+          "groups": 150,
+          "both_correct": 41
+        }
+      },
+      "thresholds": {
+        "global": null,
+        "classes": {
+          "0": null,
+          "1": null
+        }
+      },
+      "gates": {
+        "global": {
+          "accepted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "precision": null,
+          "nei_released": 0,
+          "nei_release_rate": 0.0,
+          "by_actual": [
+            {
+              "n": 158,
+              "accepted": 0,
+              "correct": 0
+            },
+            {
+              "n": 300,
+              "accepted": 0,
+              "correct": 0
+            },
+            {
+              "n": 161,
+              "accepted": 0,
+              "correct": 0
+            }
+          ],
+          "reweighted": {
+            "balanced": {
+              "coverage": 0.0,
+              "precision": null
+            },
+            "nei-heavy": {
+              "coverage": 0.0,
+              "precision": null
+            },
+            "support-heavy": {
+              "coverage": 0.0,
+              "precision": null
+            }
+          },
+          "availability_control_released": 0,
+          "blind_control_released": 0
+        },
+        "classes": {
+          "accepted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "precision": null,
+          "nei_released": 0,
+          "nei_release_rate": 0.0,
+          "by_actual": [
+            {
+              "n": 158,
+              "accepted": 0,
+              "correct": 0
+            },
+            {
+              "n": 300,
+              "accepted": 0,
+              "correct": 0
+            },
+            {
+              "n": 161,
+              "accepted": 0,
+              "correct": 0
+            }
+          ],
+          "reweighted": {
+            "balanced": {
+              "coverage": 0.0,
+              "precision": null
+            },
+            "nei-heavy": {
+              "coverage": 0.0,
+              "precision": null
+            },
+            "support-heavy": {
+              "coverage": 0.0,
+              "precision": null
+            }
+          },
+          "availability_control_released": 0,
+          "blind_control_released": 0
+        }
+      },
+      "related_nei_recall": 0.689873417721519,
+      "controls": {
+        "n": 100,
+        "blind_decisive": 32,
+        "source_guard_hold": 100
+      },
+      "forward": {
+        "batch_max_delta": 0.0,
+        "single_max_delta": 0.6461694538593292,
+        "single_flips": 0,
+        "repeat_max_delta": 0.0,
+        "repeat_exact": true,
+        "original_tokens": 51503,
+        "used_tokens": 51503,
+        "padded_tokens": 82232,
+        "model_bytes": 82823063
+      }
+    }
+  },
+  "timing": {
+    "fp32": {
+      "pin_s": 0.7135937160001049,
+      "load_s": 1.1294905800004926,
+      "token_s": 0.2553628929908882,
+      "forward_s": 25.712423021000177,
+      "scoring_s": 25.967785913991065,
+      "seconds": 27.86333855400062,
+      "peak_kib": 688736
+    },
+    "int8": {
+      "pin_s": 0.20510309000019333,
+      "load_s": 0.27012893699975393,
+      "token_s": 0.21363623900106177,
+      "forward_s": 10.829156989002513,
+      "scoring_s": 11.042793228003575,
+      "seconds": 11.55445095199957,
+      "peak_kib": 391388
+    }
+  },
+  "gates": {
+    "balanced_accuracy": false,
+    "related_nei": false,
+    "release": false,
+    "availability": true,
+    "int8_accuracy": true,
+    "int8_time": true
+  },
+  "controls": {
+    "label": true,
+    "hash": true,
+    "family": true,
+    "score": true,
+    "threshold": true,
+    "missing-source": true,
+    "logit": true
+  },
+  "audit_s": 6.865290118999837,
+  "audit_peak_kib": 747532
+}

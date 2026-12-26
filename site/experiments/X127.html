@@ -19,11 +19,12 @@
   </nav>
 </header>
 <main>
-<p class='muted'>Grade — — ungraded planned work</p>
+<p class='muted'>Grade C — C development with independent verification</p>
 <div class='card'><h2>Hypothesis</h2><p>Semantic NLI and class-conditioned confidence may distinguish related insufficient evidence from decisive evidence, but source availability must be independently guarded and aggregate accuracy can hide wrong releases.</p>
 <p><strong>Baseline.</strong> Pinned X126 FP32/INT8 standalone NLI, raw classification, global/class-specific calibration, authority guard vs blind availability controls</p>
 <p><strong>Acceptance.</strong> FP32 balanced acc and related NEI recall &gt;=.75; one FP32 gate &gt;=.95 accuracy &gt;=50 correct &lt;=.05 NEI false release; availability zero controls; INT8 within 2pp and &lt;=.8 score time</p></div>
 <div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q03: How can authorized observations be retained faithfully and recalled, updated, and forgotten correctly?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q06: Can feedback become reusable skills or rules without retraining everything or breaking old behavior?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q13: How can an AI system maximize independently accepted useful outcomes per unit of compute, time, memory, data and human effort at fixed quality, safety and availability?</li><li>Q14: Which architectures and operating policies deliver the required capability and reliability at the lowest total cost per accepted outcome over realistic workloads and lifetimes?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X127-heldout-001</code></p><p>FP32 350/619, balanced accuracy 58.42%, related NEI recall 109/158; INT8 347/619, 57.59%, same related NEI recall. Neither variant calibrated release. Guard held all 100 unavailable controls; blind decisive 28/32. INT8 2.35x scoring speed, 1.72x repeat; 3/6 gates pass.</p><p class='muted'>Report: runs/X127-heldout-001/README.md</p><p class='muted'>Protocol: docs/open-evidence-sufficiency-protocol.md</p><p>Wall power: ; energy joules: </p></div>
 </main>
 <footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
 </body>

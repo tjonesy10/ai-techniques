@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 32 |
 | `experiments` | 127 |
 | `discoveries` | 25 |
-| `runs` | 120 |
+| `runs` | 121 |
 | `preregistrations` | 127 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 127 (8 planned, 60 development completed, 39 held-out completed). Runs: 120 (119 completed, 1 aborted).
+Experiments: 127 (7 planned, 60 development completed, 39 held-out completed). Runs: 121 (120 completed, 1 aborted).
 
 ## Negative and cautionary results
 
@@ -186,4 +186,4 @@ A negative result is retained; it is not a missing experiment.
 | X124 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Full reevaluation, stale first, winner-only removal invalidation, complete potential dependency keys with additions and deletions | Real rule churn and dependencies on previously absent rules | Dependency-complete cache 192,810/192,810 exact answers incl proof, 78.52% fewer reevaluations. Winner-removal-only 16,116 stale proof-bearing answers; actual 2,077 additions and 1,080 removals. | Candidate 2.912s / 121896 KiB; audit 2.255s / 326076 KiB; repeat 2.288s; index and parse separately measured. | [run](../runs/X124-heldout-001/README.md) · [protocol](versioned-rule-dependencies-protocol.md) |
 | X125 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Constant/claim-only, simple lexical relative ranking, individual logistic support score, pair-aware antisymmetric logistic comparison | Contrastive natural-language evidence revision and cheap verification | All gates fail: pair-aware 567/1000, individual-relative 530/1000, lexical 439/1000; pair 272 ties. Validation-chosen confidence gate 376/423 (88.9%), 47 wrong accepts; no individual gate qualifies. | Candidate 2.179s / 299052 KiB; audit 0.943s / 165172 KiB; repeat 1.995s; CPU feature/model timings separated. | [run](../runs/X125-heldout-001/README.md) · [protocol](contrastive-source-revision-protocol.md) |
 | X126 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Frozen X125 lexical/individual/pair scorers; pinned same-revision FP32 and QUINT8 AVX2 NLI; paired ranking and complementary independent cl… | Compact semantic cross-encoder for changing source evidence | FP32 NLI 320/400 vs cheap pair 277/400; INT8 310/400. FP32 and INT8 paired release failed 95% gate (223/238,203/216); independent labels only 398/800 and393/800. INT8 scoring 12.25 vs52.50s, but >2pp quality loss; batch… | FP32 52.496s score / 671040 KiB peak; INT8 12.253s / 393616 KiB; repeat 29.377/12.986s. Preparation, digest, load separately. Audit 10.294s / 660372 KiB. | [run](../runs/X126-heldout-001/README.md) · [protocol](compact-nli-revision-protocol.md) |
-| X127 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Pinned X126 FP32/INT8 standalone NLI, raw classification, global/class-specific calibration, authority guard vs blind availability controls | Open-set source sufficiency and class-conditioned release policy | planned | — | planned; no run |
+| X127 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Pinned X126 FP32/INT8 standalone NLI, raw classification, global/class-specific calibration, authority guard vs blind availability controls | Open-set source sufficiency and class-conditioned release policy | FP32 350/619, balanced accuracy 58.42%, related NEI recall 109/158; INT8 347/619, 57.59%, same related NEI recall. Neither variant calibrated release. Guard held all 100 unavailable controls; blind decisive 28/32. INT8… | FP32 25.968s/688736KiB, INT8 11.043s/391388KiB scoring; repeat 27.436/15.932s. Audit 6.865s/747532KiB. | [run](../runs/X127-heldout-001/README.md) · [protocol](open-evidence-sufficiency-protocol.md) |
