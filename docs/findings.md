@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 83 |
 | `architectures` | 65 |
 | `relationships` | 43 |
-| `experiments` | 145 |
+| `experiments` | 146 |
 | `discoveries` | 25 |
 | `runs` | 139 |
-| `preregistrations` | 145 |
+| `preregistrations` | 146 |
 | `replications` | 5 |
 | `frontier_points` | 239 |
 
-Experiments: 145 (7 planned, 60 development completed, 39 held-out completed). Runs: 139 (137 completed, 2 aborted).
+Experiments: 146 (8 planned, 60 development completed, 39 held-out completed). Runs: 139 (137 completed, 2 aborted).
 
 ## Negative and cautionary results
 
@@ -205,3 +205,4 @@ A negative result is retained; it is not a missing experiment.
 | X143 | D | — | Q03 Memory; Q05 Creativity; Q13 Computational and operational efficiency; Q14 C… | Same FP32 frozen checkpoint and cache; BF16 and symmetric INT8 reference cache storage with FP32 reconstruction. | Frozen 135M model persistent KV precision and whole-process memory | negative | Preparation 9.24s; initial scoring arms 39.07/38.93/34.43s; repeat 39.78/39.09/42.46s. Peak scoring RSS 1,260,560 KiB, preparation 2,873,744 KiB; failed preflight and audit includ… | [run](../runs/X143-heldout-001/README.md) · [protocol](kv-precision-ram-protocol.md) |
 | X144 | D | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Exact full precision, dense Gaussian QJL, single RHT and Gaussian-Hadamard prototype. | Paired Fast QJL estimator and attention distortion diagnostic | negative | Candidate 4.132s, repeat 3.935s, peak 26,696 KiB; independent audit completed; exact receipt checksum repeated. Arm timings exclude operator generation and JSON I/O, shared genera… | [run](../runs/X144-heldout-001/README.md) · [protocol](fast-qjl-protocol.md) |
 | X145 | D | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | Native exact attention, fixed 2/3/4-bit rotated scalar estimators, dense QJL residual. | Residual key sketches on frozen language-model attention traces | negative | Capture 18.458s peak 1,270,724 KiB; scoring 23.424s peak 43,592 KiB; repeat 21.390s peak 43,620 KiB. Audit time included in timestamp but not separately instrumented. | [run](../runs/X145-heldout-001/README.md) · [protocol](residual-key-sketch-protocol.md) |
+| X146 | — | — | Q03 Memory; Q13 Computational and operational efficiency; Q14 Cost-effectivenes… | No cache, global byte LRU, static warmup hotness, unlimited host oracle; FIFO vs EDF. | Deadline-aware placement under grouped N-gram record layouts | planned | — | planned; no run |

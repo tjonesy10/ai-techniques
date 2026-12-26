@@ -17,3 +17,5 @@ If Chorus's shared vector is needed at input, the *earliest reader* controls its
 3. Joint model only after individual evidence: choose representation and grouping, schedule I/O based on actual earliest deadline, use pinned compressed KV backend and exact source-aware retrieval for mutable knowledge. Evaluate end-to-end task correctness, memory including SSD/remote, latency, and cache competition; no multiplying advertised savings.
 
 No 20 W measurement, no large GPU run and no deployment.
+
+Registered [X146](deadline-tiering-protocol.md) trace replay: earliest-reader placement, grouped layout, cache partition and device contention.
