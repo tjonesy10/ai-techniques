@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X267](../runs/X267-dev-001/README.md): unchanged X266 goal repair transfers to prior X261 DA: 792/800 vs708 exact, all84 abstentions now correct, 198 vs177 all4 groups, 0 new wrong; all11 gates, 6,400 physical timings and 1,600 decisions audited, repeat exact. Eight inherited wrong retained. Development transfer, timing variable. No more tuning on TandemBench VA/DA as heldout; select different text-world source.
+
 - [X266](../runs/X266-heldout-001/README.md): all 128 remaining fresh VA contexts, 876/1024 vs788, +88 correct, all prior correct retained, zero new wrong/meta, 109 vs98 complete pairs, 18.6% fewer expansions and9.5% less CPU. Dev +64/384. All11 gates, 285 witnesses, separate physical and alias match, exact repeat. Four unchanged source-label false meta each split. Entire VA census now seen; check cross-task DA transfer as development and move to new source.
 
 - [X265](../runs/X265-heldout-001/README.md): 48 fresh VA contexts, 268/384 both, no new certificates, 4 source-label false meta, 6.8% added CPU, 6/9 gates. Independent physical receipts, 34 witnesses and repeat agree. Eight of 14 caps reveal ingredient-named oven-goal parser mismatch; one retained source context has a four-step free witness. Next normalize exact recipe goal references and retest; preserve all historical scores.
