@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 108 |
 | `architectures` | 66 |
 | `relationships` | 60 |
-| `experiments` | 268 |
+| `experiments` | 269 |
 | `discoveries` | 29 |
-| `runs` | 262 |
-| `preregistrations` | 268 |
+| `runs` | 263 |
+| `preregistrations` | 269 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 268 (7 planned, 60 development completed, 39 held-out completed). Runs: 262 (257 completed, 5 aborted).
+Experiments: 269 (7 planned, 60 development completed, 39 held-out completed). Runs: 263 (258 completed, 5 aborted).
 
 ## Negative and cautionary results
 
@@ -328,3 +328,4 @@ A negative result is retained; it is not a missing experiment.
 | X266 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Frozen X263 exact-goal A* at cap3000 | Exact recipe input-to-output goal normalization | Fresh 876/1024 vs788, +88; all prior retained, 0 new wrong or false meta, 109 vs98 complete pairs, -18.61% expansions/-9.52% CPU, all11 gates. Dev +64/384. Four unchanged source-label false meta each split count as erro… | not recorded | [run](../runs/X266-heldout-001/README.md) · [protocol](tandembench-recipe-goal-protocol.md) |
 | X267 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Exact X261 pinned DA receipts | Frozen recipe-goal compiler transfer to direct action comparison | 792/800 vs708, +84 exact, full coverage vs716/800, 198 vs177 all4 groups, 0 new wrong, all previous retained; all11 gates pass. Subsecond CPU 0.670 vs0.786; repeat 0.926; no robust speed claim. | not recorded | [run](../runs/X267-dev-001/README.md) · [protocol](tandembench-da-goal-transfer-protocol.md) |
 | X268 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Copy-current dense walls and exact pose cache from current/prior observations | Partial symbolic occupancy memory from text observations | Cell occupancy 2877/9480 known bits, zero wrong, +30.35 percentage points vs pose cache (zero coverage); copy 7287 correct/2193 wrong, 100% coverage. All position/terminal correct, all8 gates pass; no complete wall set… | not recorded | [run](../runs/X268-heldout-001/README.md) · [protocol](patchworld-partial-observation-protocol.md) |
+| X269 | C | — | Q03 Memory; Q08 World models; Q11 Robustness; Q13 Computational and operational… | Current observation and last-four occupancy facts; unversioned all-history on dynamic maps | Occupancy memory horizon and explicit revision invalidation | Stationary all-history 14883/16384 known and zero wrong vs last-four12131/current7636; dynamic unversioned all96 wrong, four13 wrong, epoch13790 known and zero wrong. All nine gates pass. Explicit revision notice requir… | not recorded | [run](../runs/X269-dev-001/README.md) · [protocol](patchworld-memory-horizon-protocol.md) |

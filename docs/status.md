@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X269](../runs/X269-dev-001/README.md): 32 synthetic seeds × two regimes, 8,192 transitions. Stationary all-history 90.84% known/zero wrong vs last-four74.04% and current46.61%. Dynamic unversioned all96 wrong, four13; explicit global revision 84.17% known/zero wrong. All9 gates, 32,768 position and 131,072 wall-bit receipts independently scanned, five corruptions/repeats. No drift detector or external holdout. Next selective revision invalidation and unseen external revisiting paths.
+
 - [X268](../runs/X268-heldout-001/README.md): new external PatchWorld Maze, 200 locked layouts/2,570 steps; occupancy belief 2,877/9,480 known wall bits, zero wrong, vs pose0 and copy-current2,193 wrong. All 2,570 position/terminal correct, 30.35% partial coverage, no complete wall sets, all8 gates; independent scan 28,440 wall bits and exact repeat. No revisits in test: compare one-step reciprocal/short cache before asserting long-memory value. No model/power.
 
 - [X267](../runs/X267-dev-001/README.md): unchanged X266 goal repair transfers to prior X261 DA: 792/800 vs708 exact, all84 abstentions now correct, 198 vs177 all4 groups, 0 new wrong; all11 gates, 6,400 physical timings and 1,600 decisions audited, repeat exact. Eight inherited wrong retained. Development transfer, timing variable. No more tuning on TandemBench VA/DA as heldout; select different text-world source.
