@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 123 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 366 |
+| `experiments` | 367 |
 | `discoveries` | 41 |
-| `runs` | 361 |
-| `preregistrations` | 366 |
+| `runs` | 362 |
+| `preregistrations` | 367 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 366 (7 planned, 60 development completed, 47 held-out completed). Runs: 361 (350 completed, 10 aborted).
+Experiments: 367 (7 planned, 60 development completed, 47 held-out completed). Runs: 362 (351 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -426,3 +426,4 @@ A negative result is retained; it is not a missing experiment.
 | X364 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 S… | Global, library-only, latest-only BM25, full archive vs leave-one-example-out. | Version-scoped documentation memory on real changing-library tasks | completed | not recorded | [run](../runs/X364-heldout-001/README.md) · [protocol](version-scoped-code-memory-protocol.md) |
 | X365 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 S… | Global cumulative, exact cumulative, exact latest, scoped revision; same 3 distinct attempts. | Outcome-bound scoped revisions on independent listing-derived policy stream | completed | not recorded | [run](../runs/X365-heldout-001/README.md) · [protocol](hidden-policy-revision-stream-protocol.md) |
 | X366 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Unchanged raw X359 interpreter vs strict format-only adapter. | Format-only transfer of frozen bounded interpreter to LiveCodeBench execution-v2 | completed | not recorded | [run](../runs/X366-heldout-001/README.md) · [protocol](livecodebench-format-transfer-protocol.md) |
+| X367 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | X366 raw and strict fragment parser; corrected complete-call parser. | Complete-call binding correction and frozen interpreter transfer | completed | not recorded | [run](../runs/X367-heldout-001/README.md) · [protocol](livecodebench-complete-call-transfer-protocol.md) |
