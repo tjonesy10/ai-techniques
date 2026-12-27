@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X391 MRCR ordinal source recall](../runs/X391-heldout-001/README.md): first/latest 172/179 of 351; explicit ordinal scan and postings 351/351, zero wrong, 1,404 audited receipts. Ordinal scan passes 5/5 gates, postings equality only (7.1% higher CPU); restricted literal grammar. Freeze fresh 4/8-needle shard and semantic variation separately.
+
 - [X385 MemoryAgentBench fact consolidation](../runs/X385-heldout-001/README.md): 5/6 gates. First 87/286, latest reverse and projection 256/286 exact, matching packets, projection 3.15× CPU (index construction), 789 emitted packets checked and three corruptions rejected. Reverse scan wins at this query count; multi-hop and broader text transfer untested.
 
 - [Declarative complementary memory](declarative-complementary-memory.md): primary reviews of episodic + relational curation, incremental semantic views, and harness/model continual learning. Neither lossy consolidation nor semantic triggers guarantee provenance or authority. Next compare source-aligned event views with hard serialized budget and independent temporal evaluator; [06:30 alphaXiv scan](research-scans/2026-12-27-0630.md).

@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "first": {
+      "queries": 351,
+      "nonnull": 351,
+      "exact": 172,
+      "wrong": 179,
+      "selected_bytes": 649959
+    },
+    "recent": {
+      "queries": 351,
+      "nonnull": 351,
+      "exact": 179,
+      "wrong": 172,
+      "selected_bytes": 652164
+    },
+    "ordinal": {
+      "queries": 351,
+      "nonnull": 351,
+      "exact": 351,
+      "wrong": 0,
+      "selected_bytes": 651246
+    },
+    "postings": {
+      "queries": 351,
+      "nonnull": 351,
+      "exact": 351,
+      "wrong": 0,
+      "selected_bytes": 651246
+    }
+  },
+  "gates": {
+    "absolute": true,
+    "gain": true,
+    "no_wrong": true,
+    "cost_per_exact": true,
+    "integrity": true,
+    "postings_same": true,
+    "postings_cpu": false
+  },
+  "errors": [],
+  "checked": 1404,
+  "reference_discrepancies": 0,
+  "corruptions": {
+    "index": true,
+    "digest": true,
+    "prefix_digest": true
+  },
+  "excluded_songs": 44,
+  "audit_cpu": 2.30522326
+}
