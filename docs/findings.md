@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 120 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 355 |
+| `experiments` | 356 |
 | `discoveries` | 40 |
 | `runs` | 349 |
-| `preregistrations` | 355 |
+| `preregistrations` | 356 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 355 (8 planned, 60 development completed, 47 held-out completed). Runs: 349 (339 completed, 10 aborted).
+Experiments: 356 (9 planned, 60 development completed, 47 held-out completed). Runs: 349 (339 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -415,3 +415,4 @@ A negative result is retained; it is not a missing experiment.
 | X353 | C | — | Q04 Critical thinking; Q08 World models; Q09 Initiative and coordination; Q10 T… | No query, either factor once, both factors, uncertainty-band heuristic; author exact tables and independently enumerated world. | Exact posterior and evidence query value under explicit loss | completed | not recorded | [run](../runs/X353-heldout-001/README.md) · [protocol](exact-posterior-query-value-protocol.md) |
 | X354 | — | — | Q04 Critical thinking; Q08 World models; Q09 Initiative and coordination; Q12 S… | Uniform, exact population prior, contribution-type prior, exact posterior floor. | Frozen small-model probability forecasts under exact known uncertainty | planned | — | planned; no run |
 | X355 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | Same lexical nearest-neighbor probability scorer used independently on original/rewritten instructions. | Typed relation compilation versus repeated prose scoring | completed | not recorded | [run](../runs/X355-heldout-001/README.md) · [protocol](typed-relation-compilation-protocol.md) |
+| X356 | — | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q11 Robustne… | Pooled domain prior and X355 cross-key lexical scorer, compare three typed specialists and fit-only selector. | Typed question identity and fit-only specialist selection | planned | — | planned; no run |

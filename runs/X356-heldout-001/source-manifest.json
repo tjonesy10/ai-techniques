@@ -1,0 +1,129 @@
+{
+  "repo": "https://github.com/JevBench/jevbench",
+  "commit": "e18733694623aa93058e279c3534f8b8e2edefa3",
+  "license": "Apache-2.0",
+  "files": {
+    "LICENSE": {
+      "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "data/gold.jsonl": {
+      "blob": "b46c4e4ce42373886d1ad39eed537f844ac42141",
+      "sha256": "25438a91d951ccc97fa05cc796fd74fec75f34ceae39c347f4e4ba6d4e3fe83a"
+    },
+    "src/jevbench/suites/jevbench-240/cases.jsonl": {
+      "blob": "fb41758188a9005b9abd59068108a520eaa17a9e",
+      "sha256": "7725c67da08b335fd708621205b6444a9ac087b4ea1f76b745c5e5596fe226c5"
+    },
+    "src/jevbench/suites/jevbench-240/tests.jsonl.gz": {
+      "blob": "6b18936c0ed22a3c755cdb233e5e1f01444e7f78",
+      "sha256": "9acc75335065f537a1ec2fa0caa9cdb7a9c3984741ebfd9a3ab184f73a86a377"
+    }
+  },
+  "splits": {
+    "agent_logs": {
+      "fit": [
+        "agent_logs-002",
+        "agent_logs-030",
+        "agent_logs-024",
+        "agent_logs-004",
+        "agent_logs-001",
+        "agent_logs-022",
+        "agent_logs-026",
+        "agent_logs-027",
+        "agent_logs-003",
+        "agent_logs-023"
+      ],
+      "held": [
+        "agent_logs-016",
+        "agent_logs-013",
+        "agent_logs-011",
+        "agent_logs-007",
+        "agent_logs-008",
+        "agent_logs-021",
+        "agent_logs-005",
+        "agent_logs-017",
+        "agent_logs-015",
+        "agent_logs-010"
+      ]
+    },
+    "education_grading": {
+      "fit": [
+        "education_grading-009",
+        "education_grading-015",
+        "education_grading-020",
+        "education_grading-002",
+        "education_grading-006",
+        "education_grading-017",
+        "education_grading-022",
+        "education_grading-010",
+        "education_grading-014",
+        "education_grading-019"
+      ],
+      "held": [
+        "education_grading-004",
+        "education_grading-003",
+        "education_grading-013",
+        "education_grading-018",
+        "education_grading-016",
+        "education_grading-011",
+        "education_grading-001",
+        "education_grading-007",
+        "education_grading-005",
+        "education_grading-008"
+      ]
+    },
+    "content_moderation": {
+      "fit": [
+        "content_moderation-014",
+        "content_moderation-024",
+        "content_moderation-003",
+        "content_moderation-006",
+        "content_moderation-008",
+        "content_moderation-001",
+        "content_moderation-017",
+        "content_moderation-005",
+        "content_moderation-029",
+        "content_moderation-015"
+      ],
+      "held": [
+        "content_moderation-022",
+        "content_moderation-012",
+        "content_moderation-019",
+        "content_moderation-007",
+        "content_moderation-002",
+        "content_moderation-011",
+        "content_moderation-013",
+        "content_moderation-020",
+        "content_moderation-026",
+        "content_moderation-023"
+      ]
+    },
+    "finance_ops": {
+      "fit": [
+        "finance_ops-009",
+        "finance_ops-004",
+        "finance_ops-023",
+        "finance_ops-011",
+        "finance_ops-002",
+        "finance_ops-021",
+        "finance_ops-003",
+        "finance_ops-012",
+        "finance_ops-007",
+        "finance_ops-010"
+      ],
+      "held": [
+        "finance_ops-017",
+        "finance_ops-001",
+        "finance_ops-015",
+        "finance_ops-008",
+        "finance_ops-006",
+        "finance_ops-018",
+        "finance_ops-014",
+        "finance_ops-022",
+        "finance_ops-024",
+        "finance_ops-005"
+      ]
+    }
+  }
+}
