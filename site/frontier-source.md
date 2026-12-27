@@ -1309,6 +1309,30 @@ Scope: Identical 260,000 synthetic current decisions, actual outer CPU includes 
 | index | [X371](../runs/) / RUN-X371-heldout-001 | 260000 correct_current_eligibility | 0.267076 CPU seconds | measured | yes | — |
 | witness | [X371](../runs/) / RUN-X371-heldout-001 | 260000 correct_current_eligibility | 0.42978599999999995 CPU seconds | measured | no | FP-X371-index-cpu |
 
+## x372-dory1-forward-cpu
+
+![x372-dory1-forward-cpu frontier](frontier/x372-dory1-forward-cpu.svg)
+
+Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| current | [X372](../runs/) / RUN-X372-heldout-001 | 6 correct_forced_choice_out_of_6 | 263.956336 CPU seconds | measured | no | FP-X372-dory1-refresh |
+| none | [X372](../runs/) / RUN-X372-heldout-001 | 4 correct_forced_choice_out_of_6 | 133.140779 CPU seconds | measured | yes | — |
+| refresh | [X372](../runs/) / RUN-X372-heldout-001 | 6 correct_forced_choice_out_of_6 | 238.038525 CPU seconds | measured | yes | — |
+
+## x372-inkling3-forward-cpu
+
+![x372-inkling3-forward-cpu frontier](frontier/x372-inkling3-forward-cpu.svg)
+
+Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| current | [X372](../runs/) / RUN-X372-heldout-001 | 6 correct_forced_choice_out_of_6 | 1494.004794 CPU seconds | measured | no | FP-X372-inkling3-refresh |
+| none | [X372](../runs/) / RUN-X372-heldout-001 | 4 correct_forced_choice_out_of_6 | 997.781288 CPU seconds | measured | yes | — |
+| refresh | [X372](../runs/) / RUN-X372-heldout-001 | 6 correct_forced_choice_out_of_6 | 1446.516985 CPU seconds | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

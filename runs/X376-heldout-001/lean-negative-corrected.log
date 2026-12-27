@@ -1,0 +1,4 @@
+Negative.lean:4:2: error: Tactic `decide` proved that the proposition
+  publish { epoch := 2, owner := some 2, effect := none, receipt := none } 1 1 1 =
+    some { epoch := 2, owner := some 2, effect := some 1, receipt := some 1 }
+is false
