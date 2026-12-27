@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 249 |
-| `techniques` | 254 |
-| `results` | 252 |
-| `limitations` | 212 |
-| `artifacts` | 121 |
+| `papers` | 252 |
+| `techniques` | 257 |
+| `results` | 255 |
+| `limitations` | 215 |
+| `artifacts` | 123 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 361 |
+| `experiments` | 362 |
 | `discoveries` | 41 |
 | `runs` | 355 |
-| `preregistrations` | 361 |
+| `preregistrations` | 362 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 361 (8 planned, 60 development completed, 47 held-out completed). Runs: 355 (345 completed, 10 aborted).
+Experiments: 362 (9 planned, 60 development completed, 47 held-out completed). Runs: 355 (345 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -421,3 +421,4 @@ A negative result is retained; it is not a missing experiment.
 | X359 | — | — | Q04 Critical thinking; Q06 Continual learning; Q12 Self-improvement; Q13 Comput… | Fixed short candidate, order-swapped Dory and Inkling restricted logits, full-source interpreter and counterfactual hybrid. | Actual code-output reasoning and safe bounded-interpreter routing | planned | — | planned; no run |
 | X360 | D | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q12 Self-im… | Fixed standard semantics, same interpreter; paired original standard control only. | Explicit programming semantics adaptation from formal rule text | completed | not recorded | [run](../runs/X360-heldout-001/README.md) · [protocol](explicit-language-semantics-adapter-protocol.md) |
 | X361 | D | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q12 Self-im… | Frozen conventional syntax; same unchanged bounded interpreter. | Frozen formal language rule adaptation on translated and fuzzed programs | completed | not recorded | [run](../runs/X361-heldout-001/README.md) · [protocol](frozen-language-semantics-transfer-protocol.md) |
+| X362 | — | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 Self-improvem… | Always no, factual-treatment versus observations-only abduction, naive forward clamp and weighted binary majority. | Exact counterfactual world enumeration from templated causal text | planned | — | planned; no run |
