@@ -52,6 +52,8 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X361 frozen semantics transfer](../runs/X361-heldout-001/README.md): translated 463/495 exact vs fixed 159/495; 30 integer-limit abstentions, two standard reference discrepancies across mutations. Fuzzer only 9/495 emitted and correct, length/token limits dominate. 8/17 gates, unchanged parser, 990 source receipts and replay; 2.59s score CPU.
 
+- [X359 code-output routing](../runs/X359-heldout-001/README.md): 455/455 emitted source stores correct, 345 abstained (0.148s CPU). dory1 model 14/24 → hybrid 19/24, avoided 24 forwards; inkling3 model 20/22 → hybrid 21/22, avoided 24 forwards. 7/9 gates, actual model receipts + replay; counterfactual CPU savings.
+
 - [X360 explicit language semantics](../runs/X360-heldout-001/README.md): bounded formal rule extraction recovered 486/486 full stores across three paired regimes; fixed conventional semantics 162/162 standard, 4/162 swapped, 0/162 obfuscated. 154 wrong emitted stores under swap vs zero adapted. 7/7 gates, 486/486 independent formalism/normalized token alignment, 0.366s score CPU excluding loading and audit. Only 162 underlying programs and 3 specifications.
 
 - [X342 semantic option stability](../runs/X342-heldout-001/README.md): dory1: base 5/16, stable permutation 1, stable augmentation 1 correct; composite base/perm/aug 11/5/5, 3/6 gates; inkling3: base 6/16, stable permutation 4, stable augmentation 3 correct; composite base/perm/aug 10/2/3, 3/6 gates. 96 real forwards audited.

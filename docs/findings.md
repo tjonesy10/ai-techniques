@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 69 |
 | `experiments` | 362 |
 | `discoveries` | 41 |
-| `runs` | 355 |
+| `runs` | 356 |
 | `preregistrations` | 362 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 362 (9 planned, 60 development completed, 47 held-out completed). Runs: 355 (345 completed, 10 aborted).
+Experiments: 362 (8 planned, 60 development completed, 47 held-out completed). Runs: 356 (345 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -418,7 +418,7 @@ A negative result is retained; it is not a missing experiment.
 | X356 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q11 Robustne… | Pooled domain prior and X355 cross-key lexical scorer, compare three typed specialists and fit-only selector. | Typed question identity and fit-only specialist selection | completed | not recorded | [run](../runs/X356-heldout-001/README.md) · [protocol](typed-question-routing-protocol.md) |
 | X357 | D | — | Q04 Critical thinking; Q07 Persistent work; Q12 Self-improvement; Q13 Computati… | Original E5 base, exact priors, X354 common cohorts and uncalibrated fine-tuned checkpoint. | Compact decision encoder probability calibration and resource comparison | completed | not recorded | [run](../runs/X357-heldout-001/README.md) · [protocol](compact-decision-encoder-protocol.md) |
 | X358 | C | — | Q04 Critical thinking; Q08 World models; Q12 Self-improvement; Q13 Computationa… | Fitted global and type prevalence, discrete NB; exact oracle and type prior controls. | Sample-efficient structured probability learning and explicit marginalization | completed | not recorded | [run](../runs/X358-heldout-001/README.md) · [protocol](sampled-label-probability-learning-protocol.md) |
-| X359 | — | — | Q04 Critical thinking; Q06 Continual learning; Q12 Self-improvement; Q13 Comput… | Fixed short candidate, order-swapped Dory and Inkling restricted logits, full-source interpreter and counterfactual hybrid. | Actual code-output reasoning and safe bounded-interpreter routing | planned | — | planned; no run |
+| X359 | D | — | Q04 Critical thinking; Q06 Continual learning; Q12 Self-improvement; Q13 Comput… | Fixed short candidate, order-swapped Dory and Inkling restricted logits, full-source interpreter and counterfactual hybrid. | Actual code-output reasoning and safe bounded-interpreter routing | completed | not recorded | [run](../runs/X359-heldout-001/README.md) · [protocol](code-execution-routing-protocol.md) |
 | X360 | D | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q12 Self-im… | Fixed standard semantics, same interpreter; paired original standard control only. | Explicit programming semantics adaptation from formal rule text | completed | not recorded | [run](../runs/X360-heldout-001/README.md) · [protocol](explicit-language-semantics-adapter-protocol.md) |
 | X361 | D | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q12 Self-im… | Frozen conventional syntax; same unchanged bounded interpreter. | Frozen formal language rule adaptation on translated and fuzzed programs | completed | not recorded | [run](../runs/X361-heldout-001/README.md) · [protocol](frozen-language-semantics-transfer-protocol.md) |
 | X362 | — | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 Self-improvem… | Always no, factual-treatment versus observations-only abduction, naive forward clamp and weighted binary majority. | Exact counterfactual world enumeration from templated causal text | planned | — | planned; no run |
