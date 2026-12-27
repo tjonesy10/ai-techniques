@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 238 |
-| `techniques` | 243 |
-| `results` | 241 |
-| `limitations` | 201 |
+| `papers` | 245 |
+| `techniques` | 250 |
+| `results` | 248 |
+| `limitations` | 208 |
 | `artifacts` | 120 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 352 |
+| `experiments` | 353 |
 | `discoveries` | 40 |
 | `runs` | 346 |
-| `preregistrations` | 352 |
+| `preregistrations` | 353 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 352 (8 planned, 60 development completed, 47 held-out completed). Runs: 346 (336 completed, 10 aborted).
+Experiments: 353 (9 planned, 60 development completed, 47 held-out completed). Runs: 346 (336 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -412,3 +412,4 @@ A negative result is retained; it is not a missing experiment.
 | X350 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Stagewise independent cut, current-only and history-only native and local fit on same X349 measured logits. | Joint current/history routing threshold selection at matched conditional cost | completed | not recorded | [run](../runs/X350-heldout-001/README.md) · [protocol](joint-context-routing-protocol.md) |
 | X351 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Independent mechanical validity and raw terminal-count comparison; direct normalized label-free and exact-name payoff matrices. | Downstream payoff and best-response fidelity in archived world models | completed | not recorded | [run](../runs/X351-heldout-001/README.md) · [protocol](world-model-payoff-fidelity-protocol.md) |
 | X352 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Mechanical validity and expected signed outcome equivalence versus full probability distribution fidelity. | Stochastic outcome distribution fidelity beyond expected return | completed | not recorded | [run](../runs/X352-heldout-001/README.md) · [protocol](world-model-stochastic-fidelity-protocol.md) |
+| X353 | — | — | Q04 Critical thinking; Q08 World models; Q09 Initiative and coordination; Q10 T… | No query, either factor once, both factors, uncertainty-band heuristic; author exact tables and independently enumerated world. | Exact posterior and evidence query value under explicit loss | planned | — | planned; no run |
