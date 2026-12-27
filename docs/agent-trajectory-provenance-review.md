@@ -1,0 +1,22 @@
+# Agent trajectories as auditable, reusable experience
+
+Reviewed 2026-12-27. User-supplied lead: [Cobus Greyling, Dec 26 post](https://x.com/cobusgreylingza/status/2136769684821115020). The original X page was not accessible; the title and concept were corroborated via a search snippet and [translated secondary article](https://digest.hustwj.com/articles/%E4%BB%8E%E6%99%BA%E8%83%BD%E4%BD%93%E8%BF%BD%E8%B8%AA%E5%88%B0%E6%99%BA%E8%83%BD%E4%BD%93%E8%BD%A8%E8%BF%B9). Do not treat the mirror as independently verified primary text or a benchmark.
+
+A trace answers operational questions (calls, spans, latency, tokens, failures). A trajectory is a semantic projection of decisions, attempted actions, state transitions and outcomes. Neither replaces the other. A useful experience record must retain source offsets, causal dependencies and the version of the policy against which actions were evaluated. Parallel calls need a partial order, not an invented sequential ordering. A tool response saying a refund was accepted does not prove it complied with the policy that applied at the time.
+
+## Primary research
+
+- [Automata from Agent Traces: Failure and Next-Step Prediction, v2](https://arxiv.org/abs/2608.23670v2) (Cho et al., Nov 12 revision; first posted Aug 24, 2026). Sections 3–5: compact directly-follows FSMs capture repeated behavior across traces: 7–43 states, held-out replay fitness at least 0.997 on 12 datasets. Table 3: WebArena next recorded activity accuracy 81.2% with FSM context versus 65.5% with Agent Workflow Memory, 4,800 examples. Failure AUROC reaches 0.94 in reported settings. The SWE-agent online monitor reports F1 0.904 at mean 32% completion, below an all-failure baseline of 0.914 in that high-failure cohort. This is prediction of recorded activities, not authorization, recovery or correct task completion. Coarse activity types and merging can admit combinations never valid in the underlying task.
+- [From Agent Traces to Trust, v6](https://arxiv.org/abs/2606.04990v6) (Wang et al., Oct 15 revision; first posted Jun 3, 2026). Distinguishes evidence supporting a claim from execution influencing it; typed provenance graph can be projected onto evidence links. The surveyed Table 3 systems did not report trace signing/attestation/tamper evidence; the benchmark catalog did not cover the complete provenance chain. Survey scope, not proof that no implementation exists anywhere.
+
+## Proposed composition
+
+1. Exact append-only event archive: original authorized observation, tool input/output, source revision, span and parent identity, timestamp; separately record actual measured cost.
+2. Derived, revisioned trajectory: observed, proposed, attempted, blocked, recovered and verified events; relations identify supporting evidence versus mere influence. Every event traces to the source archive or is explicitly marked inference.
+3. Separate world-state and authority checks: eligible effects require evidence and current policy, not common historical actions. Verify outcome via an independent receipt/state check; retain unresolved or contradictory observations instead of converting them to success.
+4. Cheap sequence-pattern monitor proposes likely failures/next steps. Report efficacy at equal intervention cost against rate-matched and simple rule baselines; gate actions through current state, never through probability alone.
+5. Expose a brief progress view with expanded inspectable evidence, linked to [adaptive interface](cognitive-adaptive-agent-ui.md).
+
+## Falsifiable experiment candidate
+
+Reuse public cooperation/tool transcripts from the [trace recovery](cooperation-trace-recovery-protocol.md) and [completion](agent-evidence-recovery-and-completion.md) tracks. Freeze source-split episodes; compare raw trace retrieval, narrative trajectory, and evidence-linked typed projection. Inject missing results, wrong revisions, reordering of independent calls, contradictory receipts and duplicate effects. Held-out independent auditor checks all claimed completions, correct next steps, evidence links and recovery decisions. Include archive and index maintenance costs, bytes, latency, CPU, false-success rate and abstention. Compare compact FSM proposal to naive last-event and frequency baselines; no live external effects and no private transcript upload. The hypothesis is better recovery and lower review burden without inventing success. No result yet.

@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [LoRA capacity planning](lora-capacity-planning.md), [agent trajectories and provenance](agent-trajectory-provenance-review.md), and [adaptive agent UI](cognitive-adaptive-agent-ui.md): reviewed new user leads, primary paper evidence and candidate tests. Prefer model-specific finite-compute adapter calibration; retain authoritative trace and independently checked outcomes; keep view-level changes separate from evidence and permissions. No local replication yet.
+
 - [X321 transactional public mock world state](../runs/X321-dev-001/README.md): 223 oracle effects each across two fresh campaigns, 446 actual process exits, all canonical results/state recovered, 446 duplicate/stale/conflicting event checks of each type and 100+100 corrupted checkpoints/receipts rejected over both campaigns. Blind retry changed 107 outputs/1 world state per campaign. All eight gates; mock local atomicity only.
 
 - [X317 BFCL clarification transfer](../runs/X317-heldout-001/README.md): 144 actual Dory forwards across 12 source pairs. Restricted full triples active 0/12 vs history 0/12; false READY either order 5/12 vs 6/12, 0/5 gates. 288 decisions audited; proxy labels only.
