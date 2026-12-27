@@ -1,0 +1,52 @@
+{
+  "audit_cpu": 4.9977267229999995,
+  "corruptions": {
+    "wrong_coordinate": true,
+    "wrong_id": true,
+    "wrong_value": true
+  },
+  "counts": {
+    "global": {
+      "answer_exact": 224,
+      "binding_exact": 223,
+      "both_exact": 223,
+      "bytes": 19483,
+      "proposals": 228,
+      "queries": 289,
+      "wrong_nonnull": 5
+    },
+    "lexical": {
+      "answer_exact": 218,
+      "binding_exact": 219,
+      "both_exact": 218,
+      "bytes": 19076,
+      "proposals": 219,
+      "queries": 289,
+      "wrong_nonnull": 1
+    },
+    "local": {
+      "answer_exact": 260,
+      "binding_exact": 258,
+      "both_exact": 258,
+      "bytes": 22695,
+      "proposals": 271,
+      "queries": 289,
+      "wrong_nonnull": 13
+    }
+  },
+  "errors": [],
+  "gates": {
+    "absolute": true,
+    "cpu_per_exact": true,
+    "integrity": true,
+    "local_vs_global": true,
+    "local_vs_lexical": true,
+    "wrong_vs_global": false
+  },
+  "totals": {
+    "anchor_correct": 281,
+    "gold_single_answer": 288,
+    "gold_unique_entity": 289,
+    "queries": 289
+  }
+}

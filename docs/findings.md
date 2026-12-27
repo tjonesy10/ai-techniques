@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 126 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 388 |
+| `experiments` | 389 |
 | `discoveries` | 43 |
-| `runs` | 383 |
-| `preregistrations` | 388 |
+| `runs` | 384 |
+| `preregistrations` | 389 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 388 (7 planned, 60 development completed, 47 held-out completed). Runs: 383 (372 completed, 10 aborted).
+Experiments: 389 (7 planned, 60 development completed, 47 held-out completed). Runs: 384 (373 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -448,3 +448,4 @@ A negative result is retained; it is not a missing experiment.
 | X386 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | First and reverse chronological scans; full latest projection | Multi-hop chronological memory: lazy memo vs full projection | completed | not recorded | [protocol](multihop-chronological-memory.md) |
 | X387 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Cosine nearest training question signature | CFQ compositional predicate interpretation by factorized counts | completed | not recorded | [protocol](cfq-predicate-composition.md) |
 | X388 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Cosine nearest full annotated operation topology; unrestricted greedy decoder | KQA Pro factorized operation topology and constrained decoding | completed | not recorded | [protocol](kqa-pro-topology.md) |
+| X389 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Lexical local key overlap and global nearest masked question, same entity anchor | KQA Pro source-bound attribute interpretation and read-only execution | completed | not recorded | [protocol](kqa-pro-attribute-binding.md) |
