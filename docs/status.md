@@ -50,6 +50,8 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X358 sampled outcome decision learning](../runs/X358-heldout-001/README.md): with 512 sampled labels, posterior MSE full 0.02780 vs fitted type 0.14383; masked 0.01003 vs 0.10091, 5/5 seeds both. Marginal wins only 2/5; 3/5 gates including audit. 184,320 held predictions, 2.92s total fit/predict/report CPU.
 
+- [X362 counterfactual rule worlds](../runs/X362-heldout-001/README.md): 1,185/1,200 parsed; factual-treatment conditioning 980/1,200 correct, 95.6% conditional, observation-only 1,115/1,200, 94.9% conditional; 150 changed outcomes, 0.947s CPU. Five of six gates passed including independent audit; explicit rule templates only.
+
 - [X361 frozen semantics transfer](../runs/X361-heldout-001/README.md): translated 463/495 exact vs fixed 159/495; 30 integer-limit abstentions, two standard reference discrepancies across mutations. Fuzzer only 9/495 emitted and correct, length/token limits dominate. 8/17 gates, unchanged parser, 990 source receipts and replay; 2.59s score CPU.
 
 - [X359 code-output routing](../runs/X359-heldout-001/README.md): 455/455 emitted source stores correct, 345 abstained (0.148s CPU). dory1 model 14/24 → hybrid 19/24, avoided 24 forwards; inkling3 model 20/22 → hybrid 21/22, avoided 24 forwards. 7/9 gates, actual model receipts + replay; counterfactual CPU savings.
