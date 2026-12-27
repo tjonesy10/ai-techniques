@@ -128,3 +128,4 @@ pub fn validate(input:&str)->Result<Validated,Error> {
 pub fn baseline_accepts(input:&str)->bool {parse(input).and_then(|d|graph(&d,false)).is_ok()}
 
 pub mod transition;
+pub mod evaluator;
