@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 120 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 346 |
+| `experiments` | 347 |
 | `discoveries` | 40 |
 | `runs` | 341 |
-| `preregistrations` | 346 |
+| `preregistrations` | 347 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 346 (7 planned, 60 development completed, 47 held-out completed). Runs: 341 (331 completed, 10 aborted).
+Experiments: 347 (8 planned, 60 development completed, 47 held-out completed). Runs: 341 (331 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -406,3 +406,4 @@ A negative result is retained; it is not a missing experiment.
 | X344 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Two choice letter readout; constant class; article-disjoint fitted lexical overlap. | Actual semantic versus letter answerability interfaces on SQuAD2 matched contexts | completed | not recorded | [run](../runs/X344-heldout-001/README.md) · [protocol](answerability-interface-protocol.md) |
 | X345 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Fixed heuristic over equal exact source span candidates, always answer and calibration-only gate. | Article-disjoint selective extractive span specialist | completed | not recorded | [run](../runs/X345-heldout-001/README.md) · [protocol](source-span-selective-proposal.md) |
 | X346 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | First recognizable year per exact title, same question parser and comparison. | Typed temporal evidence boundary in public multi-hop film comparisons | completed | not recorded | [run](../runs/X346-heldout-001/README.md) · [protocol](temporal-evidence-boundary-protocol.md) |
+| X347 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | X345 lexical and 192-byte ranker on exact same SQuAD held panel; native null threshold and always-answer control on both sources. | INT8 compact neural extractive specialist with cross-source threshold transfer | planned | — | planned; no run |
