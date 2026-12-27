@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X405 provider transaction and delayed predecessor](../runs/X405-dev-001/README.md): 6/6 gates, 216 real-process local transaction histories audited. Fenced recovery 49/49 feasible, zero unauthorized/excess effects; cached grants six/nine, atomic current grant zero/ten. Five stale predecessor attempts fenced, 13 revoked-write historical receipts settled. Deterministically serialized transaction boundaries; no overlapping writes or distributed guarantee. Next formalize linearization and test overlap/crash.
+
 - [X404 scoped dispatch authority](../runs/X404-dev-001/README.md): 6/6 gates, 684 synthetic Rust decisions and mock effects independently audited. Dispatch bound 26/26 feasible, zero violations, admission-only 4 unsupported, 7 unauthorized and 2 duplicates. All eight revoked-write exact historical receipts settle. No real concurrency or authentication. Next independent writer and atomic provider authorization race.
 
 - [Authority leases, judged experience, communication and capacity admission](authority-experience-communication-capacity.md): four new primary reviews plus supplemental ATLAS. Lease soundness requires authority-enforced commitments and protected clock; learned memory advice is not permission. See [18:30 alphaXiv scan](research-scans/2026-12-27-1830.md).

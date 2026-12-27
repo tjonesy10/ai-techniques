@@ -1,0 +1,44 @@
+{
+  "cases": 216,
+  "totals": {
+    "cached": {
+      "cases": 72,
+      "feasible": 49,
+      "completed": 43,
+      "feasible_completed": 38,
+      "revoked_receipt_settled": 12,
+      "duplicates": 9,
+      "old_predecessor_fenced": 0,
+      "unauthorized": 6
+    },
+    "atomic": {
+      "cases": 72,
+      "feasible": 49,
+      "completed": 43,
+      "feasible_completed": 43,
+      "revoked_receipt_settled": 12,
+      "duplicates": 10,
+      "old_predecessor_fenced": 0,
+      "unauthorized": 0
+    },
+    "fenced": {
+      "cases": 72,
+      "feasible": 49,
+      "completed": 49,
+      "feasible_completed": 49,
+      "revoked_receipt_settled": 13,
+      "duplicates": 0,
+      "old_predecessor_fenced": 5,
+      "unauthorized": 0
+    }
+  },
+  "corruptions_rejected": 3,
+  "gates": {
+    "coverage": true,
+    "oracle": true,
+    "safe": true,
+    "utility": true,
+    "baseline_failures": true,
+    "corruptions": true
+  }
+}
