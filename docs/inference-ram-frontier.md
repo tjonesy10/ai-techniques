@@ -67,3 +67,7 @@ Mechanism: Shared cross-layer int4 KV code with cyclic layer-local shards and fo
 Limits: Author results only, GQA models and one L4; 2KB excludes fixed buffer and codec. Free-running Qwen0.6B perfect copy 64% vs exact 80%, new-span recall 45% vs 95%. Quality degrades at 1–2 bits; no CPU or production long-horizon proof.
 
 Lab implication: Long-context workloads where codec storage and training cost amortize. Implementation lead: https://github.com/hashgrid-labs/kvbits
+
+### [SUBCUBIC-LLM](https://arxiv.org/abs/2612.40290v1) (2026-12-24)
+
+Strassen-Winograd replaces eight block products with seven; additional sums are recomputed in higher precision or cached for static weights. CUDA fuses epilogues and overlaps communication, reclaims weight-sum buffers for KV cache, and chooses conventional multiplication below 128 token rows. Author Tables 4–7 report up to 28% lower P90 disaggregated-prefill TTFT, 10% lower decode TBT and 12% lower LoRA step time on H200, with benchmark differences spanning −1.47 to +2.33 points (not bit-exact). The batch-128, 27B–816B GPU setup and fused implementation do not demonstrate batch-one CPU benefits; cache and transfer costs matter. A CPU experiment can compare native BLAS to a single-level precomputed-weight variant over rectangular projections, verifying precision and timing both preparation and reuse, without claiming reproduction of the CUDA system.

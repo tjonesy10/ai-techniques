@@ -46,3 +46,9 @@ Mechanism: Feedback-conditioned skill and evidence store with applicability excl
 Limits: MemoryBench scores are normalized aggregate metrics, not accuracy; simulator uses reference material, primary judge may share family, no independent replication. Append-only KB does not handle revision/dedup well; soft exclusions cannot authorize a consequential action.
 
 Lab implication: Converting repeated feedback into procedures plus evidence, with explicit applicability. Implementation lead: https://github.com/bebr2/SkillWeave
+
+### [Multivac-RSI](https://arxiv.org/abs/2612.39353v1) (2026-12-23)
+
+Three stages (observe, propose change, experiment), three programmable transition hooks, nested versioned loops and an evaluation boundary outside editable procedures. The paper separates artifact, objective, algorithm and execution environment. This is a useful design for the laboratory's bounded offline experiments: keep independently owned authority, budgets, evaluators and held-out inputs fixed; allow candidate procedures to change only inside the declared search space.
+
+Author-reported Table 5: OPRO test error 39.83→30.24, feasibility 6/8→7/8, but tokens 8.1M→34.2M. GEPA test error worsens 19.16→26.05; hill climbing ties 15.76 despite more tokens. Table 4: routing qualification 11th/74 versus 31st/74, changing objective, rounds and token budget (347.1M vs 69.3M); not an equal-budget causal test. Table 6: chemical development harness edits 1/4→4/4 feasible, weights unchanged; desktop weights 0/30→3/30, harness unchanged. Do not infer general recursive improvement or safety guarantees. Compare fixed search against bounded config adaptation at identical total budget on new frozen text tasks, with no changes to permissions or scoring.
