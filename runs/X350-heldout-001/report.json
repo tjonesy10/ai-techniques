@@ -1,0 +1,947 @@
+{
+  "domains": {
+    "cooking": {
+      "stagewise": {
+        "thresholds": [
+          null,
+          null
+        ],
+        "fit": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "cert": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "group_clean_lower_bound": 0.0,
+        "approved": false,
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "checked": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      },
+      "joint": {
+        "thresholds": [
+          null,
+          null
+        ],
+        "fit": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "cert": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "group_clean_lower_bound": 0.0,
+        "approved": false,
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "checked": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      },
+      "capped": {
+        "thresholds": [
+          null,
+          null
+        ],
+        "fit": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "cert": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "group_clean_lower_bound": 0.0,
+        "approved": false,
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "checked": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      },
+      "current_native": {
+        "candidate": {
+          "correct": 5,
+          "wrong": 40,
+          "released": 45,
+          "hold": 51,
+          "impossible_released": 17,
+          "precision": 0.1111111111111111,
+          "group_clean": 4,
+          "group_released": 34,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 14.603673768000007,
+          "cpu_per_correct": 2.9207347536000015
+        }
+      },
+      "history_native": {
+        "candidate": {
+          "correct": 0,
+          "wrong": 5,
+          "released": 5,
+          "hold": 91,
+          "impossible_released": 2,
+          "precision": 0.0,
+          "group_clean": 0,
+          "group_released": 4,
+          "fallback": 96,
+          "fallback_rate": 1.0,
+          "cpu_s": 22.812747194000067,
+          "cpu_per_correct": null
+        }
+      },
+      "current_local": {
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      },
+      "history_local": {
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      }
+    },
+    "movies": {
+      "stagewise": {
+        "thresholds": [
+          null,
+          null
+        ],
+        "fit": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "cert": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "group_clean_lower_bound": 0.0,
+        "approved": false,
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "checked": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      },
+      "joint": {
+        "thresholds": [
+          null,
+          null
+        ],
+        "fit": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "cert": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "group_clean_lower_bound": 0.0,
+        "approved": false,
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "checked": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      },
+      "capped": {
+        "thresholds": [
+          null,
+          null
+        ],
+        "fit": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "cert": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "group_clean_lower_bound": 0.0,
+        "approved": false,
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "checked": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      },
+      "current_native": {
+        "candidate": {
+          "correct": 2,
+          "wrong": 36,
+          "released": 38,
+          "hold": 58,
+          "impossible_released": 15,
+          "precision": 0.05263157894736842,
+          "group_clean": 1,
+          "group_released": 30,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 16.694799942999964,
+          "cpu_per_correct": 8.347399971499982
+        }
+      },
+      "history_native": {
+        "candidate": {
+          "correct": 0,
+          "wrong": 2,
+          "released": 2,
+          "hold": 94,
+          "impossible_released": 0,
+          "precision": 0.0,
+          "group_clean": 0,
+          "group_released": 2,
+          "fallback": 96,
+          "fallback_rate": 1.0,
+          "cpu_s": 23.525118760000026,
+          "cpu_per_correct": null
+        }
+      },
+      "current_local": {
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      },
+      "history_local": {
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      }
+    },
+    "travel": {
+      "stagewise": {
+        "thresholds": [
+          null,
+          null
+        ],
+        "fit": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "cert": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "group_clean_lower_bound": 0.0,
+        "approved": false,
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "checked": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      },
+      "joint": {
+        "thresholds": [
+          null,
+          null
+        ],
+        "fit": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "cert": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "group_clean_lower_bound": 0.0,
+        "approved": false,
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "checked": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      },
+      "capped": {
+        "thresholds": [
+          null,
+          null
+        ],
+        "fit": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "cert": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 64,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "group_clean_lower_bound": 0.0,
+        "approved": false,
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        },
+        "checked": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      },
+      "current_native": {
+        "candidate": {
+          "correct": 1,
+          "wrong": 32,
+          "released": 33,
+          "hold": 63,
+          "impossible_released": 16,
+          "precision": 0.030303030303030304,
+          "group_clean": 0,
+          "group_released": 27,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 16.09965041899997,
+          "cpu_per_correct": 16.09965041899997
+        }
+      },
+      "history_native": {
+        "candidate": {
+          "correct": 0,
+          "wrong": 13,
+          "released": 13,
+          "hold": 83,
+          "impossible_released": 6,
+          "precision": 0.0,
+          "group_clean": 0,
+          "group_released": 8,
+          "fallback": 96,
+          "fallback_rate": 1.0,
+          "cpu_s": 23.307584216000492,
+          "cpu_per_correct": null
+        }
+      },
+      "current_local": {
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      },
+      "history_local": {
+        "candidate": {
+          "correct": 0,
+          "wrong": 0,
+          "released": 0,
+          "hold": 96,
+          "impossible_released": 0,
+          "precision": null,
+          "group_clean": 0,
+          "group_released": 0,
+          "fallback": 0,
+          "fallback_rate": 0.0,
+          "cpu_s": 0.0,
+          "cpu_per_correct": null
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "stagewise": {
+      "candidate": {
+        "correct": 0,
+        "wrong": 0,
+        "released": 0,
+        "hold": 288,
+        "impossible_released": 0,
+        "precision": null,
+        "group_clean": 0,
+        "group_released": 0,
+        "fallback": 0,
+        "fallback_rate": 0.0,
+        "cpu_s": 0.0,
+        "cpu_per_correct": null
+      },
+      "checked": {
+        "correct": 0,
+        "wrong": 0,
+        "released": 0,
+        "hold": 288,
+        "impossible_released": 0,
+        "precision": null,
+        "group_clean": 0,
+        "group_released": 0,
+        "fallback": 0,
+        "fallback_rate": 0.0,
+        "cpu_s": 0.0,
+        "cpu_per_correct": null
+      }
+    },
+    "joint": {
+      "candidate": {
+        "correct": 0,
+        "wrong": 0,
+        "released": 0,
+        "hold": 288,
+        "impossible_released": 0,
+        "precision": null,
+        "group_clean": 0,
+        "group_released": 0,
+        "fallback": 0,
+        "fallback_rate": 0.0,
+        "cpu_s": 0.0,
+        "cpu_per_correct": null
+      },
+      "checked": {
+        "correct": 0,
+        "wrong": 0,
+        "released": 0,
+        "hold": 288,
+        "impossible_released": 0,
+        "precision": null,
+        "group_clean": 0,
+        "group_released": 0,
+        "fallback": 0,
+        "fallback_rate": 0.0,
+        "cpu_s": 0.0,
+        "cpu_per_correct": null
+      }
+    },
+    "capped": {
+      "candidate": {
+        "correct": 0,
+        "wrong": 0,
+        "released": 0,
+        "hold": 288,
+        "impossible_released": 0,
+        "precision": null,
+        "group_clean": 0,
+        "group_released": 0,
+        "fallback": 0,
+        "fallback_rate": 0.0,
+        "cpu_s": 0.0,
+        "cpu_per_correct": null
+      },
+      "checked": {
+        "correct": 0,
+        "wrong": 0,
+        "released": 0,
+        "hold": 288,
+        "impossible_released": 0,
+        "precision": null,
+        "group_clean": 0,
+        "group_released": 0,
+        "fallback": 0,
+        "fallback_rate": 0.0,
+        "cpu_s": 0.0,
+        "cpu_per_correct": null
+      }
+    },
+    "current_native": {
+      "candidate": {
+        "correct": 8,
+        "wrong": 108,
+        "released": 116,
+        "hold": 172,
+        "impossible_released": 48,
+        "precision": 0.06896551724137931,
+        "group_clean": 5,
+        "group_released": 91,
+        "fallback": 0,
+        "fallback_rate": 0.0,
+        "cpu_s": 47.39812412999994,
+        "cpu_per_correct": 5.924765516249993
+      }
+    },
+    "history_native": {
+      "candidate": {
+        "correct": 0,
+        "wrong": 20,
+        "released": 20,
+        "hold": 268,
+        "impossible_released": 8,
+        "precision": 0.0,
+        "group_clean": 0,
+        "group_released": 14,
+        "fallback": 288,
+        "fallback_rate": 1.0,
+        "cpu_s": 69.64545017000059,
+        "cpu_per_correct": null
+      }
+    },
+    "current_local": {
+      "candidate": {
+        "correct": 0,
+        "wrong": 0,
+        "released": 0,
+        "hold": 288,
+        "impossible_released": 0,
+        "precision": null,
+        "group_clean": 0,
+        "group_released": 0,
+        "fallback": 0,
+        "fallback_rate": 0.0,
+        "cpu_s": 0.0,
+        "cpu_per_correct": null
+      }
+    },
+    "history_local": {
+      "candidate": {
+        "correct": 0,
+        "wrong": 0,
+        "released": 0,
+        "hold": 288,
+        "impossible_released": 0,
+        "precision": null,
+        "group_clean": 0,
+        "group_released": 0,
+        "fallback": 0,
+        "fallback_rate": 0.0,
+        "cpu_s": 0.0,
+        "cpu_per_correct": null
+      }
+    }
+  },
+  "gates": {
+    "joint_correct_gain": false,
+    "joint_wrong_nonincrease": true,
+    "capped_budget": true,
+    "capped_correct_retention": true,
+    "capped_precision": false,
+    "capped_cost": false,
+    "checked_correct": false,
+    "checked_precision": false
+  },
+  "rows": 2880,
+  "policy_cpu_s": 0.11349896399999998,
+  "upstream_receipt_sha256": "9ac42102cdddb3b920bb074d34470a843a6752f951a95ad5819f58f8c9a52fe6"
+}

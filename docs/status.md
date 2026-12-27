@@ -26,6 +26,8 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X349 FAQ history/local calibration](../runs/X349-heldout-001/README.md): 1,344 actual forwards; history always-exact 6/144 vs current 12; history local 0 correct/0 wrong, checked 0/0; 2/7 gates. Source groups separated for threshold checks.
 
+- [X350 joint routing](../runs/X350-heldout-001/README.md): joint 0 correct/0 wrong vs stagewise 0/0, capped 0/0, independently checked 0/0; 3/8 gates. 2,880 replay decisions; no new inference.
+
 - [X342 semantic option stability](../runs/X342-heldout-001/README.md): dory1: base 5/16, stable permutation 1, stable augmentation 1 correct; composite base/perm/aug 11/5/5, 3/6 gates; inkling3: base 6/16, stable permutation 4, stable augmentation 3 correct; composite base/perm/aug 10/2/3, 3/6 gates. 96 real forwards audited.
 
 - [X343 scoped selective-risk bounds](../runs/X343-dev-001/README.md): raw nominal 0.3, robust None, 2/6 gates; calibrated nominal 0.9, robust None, 2/6 gates. No deployment certification.
