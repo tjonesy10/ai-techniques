@@ -1,0 +1,12 @@
+# X369: Eligibility witnesses preserve decisions, but are not faster than full predicate evaluation
+[Protocol](../../docs/airline-eligibility-certificates-protocol.md) · [Pre-score source repair](preflight-repair.md) · [Report](report.json) · [Independent audit](audit.json) · [Timing](timings.json) · [Repeat hashes](repeat.json)
+All 2,000 original synthetic airline reservations, two deterministic nine-state counterfactual trajectories each. Private scope hashes and synthetic source pinned; no real actions or cancellation authorization. Full, blind initial, snapshot and exact sufficient certificate arms. The first source load rejected basic_economy spelling before any score; corrected documented mapping and retained failed attempt.
+| Arm | Correct / 36,000 | Stale eligible | Stale transfer | Primitive predicates | Snapshot field checks | Recomputations | Actual arm CPU s |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| full | 36,000 | 0 | 0 | 324,108 | 0 | 36,000 | 1.4799 |
+| blind | 24,020 | 2,566 | 1,530 | 36,012 | 0 | 4,000 | 1.3603 |
+| snapshot | 36,000 | 0 | 0 | 296,116 | 137,630 | 32,892 | 1.7618 |
+| certificate | 36,000 | 0 | 0 | 189,160 | 0 | 12,347 | 1.6222 |
+
+Certificates use 41.64% fewer primitive checks pooled; mix A 40.26%, mix B 43.02%. Zero wrong decisions, 12,347 witness rebuilds against 36,000 full. **But certificate CPU increased 9.62%** versus full predicate evaluation, so resource-count savings are not end-to-end efficiency. CPU per correct full 0.00004111s, certificate 0.00004506s. Full diagnostic producer evaluates every primitive; real short-circuit baseline can be cheaper. X371 explicitly preregistered to address this and shared-state changes.
+All five scorer gates {'blind_error': True, 'both': True, 'exact': True, 'pooled': True, 'zero_stale': True}; independent oracle validated 144,000 decisions/receipt rows over four arms and rejected all eight malformed certificates. Eight deterministic receipt files reproduced byte-for-byte; independent file hashes in audit report. The primary run measured 7.053s CPU including load and write, audit 7.537s, repeat 8.432s, initial preflight failed after 0.287s. The per-arm CPU above excludes shared load/serialization/audit; no wall power measurement. No source or 27 MB raw derived receipt files redistributed; use independent source reconstruction and hash list. Synthetic rules, typed observations, not agent task accuracy or generalized continual learning.

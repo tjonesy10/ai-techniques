@@ -1,0 +1,73 @@
+{
+  "contexts": {
+    "262k": {
+      "conflicting": 7126,
+      "context_sha256": "9c8ce1ed911d25a3c9d52e5758d9a8d23fa769ded88c5e59dbc1e1a3f6eb1f10",
+      "current": 10943,
+      "lines": 18332,
+      "oldest": 10943,
+      "parsed": 18070
+    },
+    "32k": {
+      "conflicting": 827,
+      "context_sha256": "2a44d6ad3264a775596fe6de01994d6b348280303fdd964f82288e2c476a7409",
+      "current": 1454,
+      "lines": 2310,
+      "oldest": 1454,
+      "parsed": 2281
+    },
+    "64k": {
+      "conflicting": 1671,
+      "context_sha256": "e2789821b46e66262caa5dd3bfb94d180576212e81819ec283a3e1dfdeabcf80",
+      "current": 2849,
+      "lines": 4580,
+      "oldest": 2849,
+      "parsed": 4520
+    }
+  },
+  "evidence_sha256": "ad45d5aece8ee9b22faaa50d19242c35385af1d2fd457ee73a5f748feea97212",
+  "graph_cpu_s": {
+    "2a44d6ad3264a775596fe6de01994d6b348280303fdd964f82288e2c476a7409": 0.05239658800000002,
+    "9c8ce1ed911d25a3c9d52e5758d9a8d23fa769ded88c5e59dbc1e1a3f6eb1f10": 0.41196591699999985,
+    "e2789821b46e66262caa5dd3bfb94d180576212e81819ec283a3e1dfdeabcf80": 0.09035308500000006
+  },
+  "load_cpu_s": 0.464118167,
+  "queries": [
+    {
+      "context_sha256": "2a44d6ad3264a775596fe6de01994d6b348280303fdd964f82288e2c476a7409",
+      "count": 100,
+      "query_cpu_s": 0.12331645600000007,
+      "source": "factconsolidation_mh_32k"
+    },
+    {
+      "context_sha256": "e2789821b46e66262caa5dd3bfb94d180576212e81819ec283a3e1dfdeabcf80",
+      "count": 100,
+      "query_cpu_s": 0.31195453400000006,
+      "source": "factconsolidation_mh_64k"
+    },
+    {
+      "context_sha256": "9c8ce1ed911d25a3c9d52e5758d9a8d23fa769ded88c5e59dbc1e1a3f6eb1f10",
+      "count": 100,
+      "query_cpu_s": 1.124884668,
+      "source": "factconsolidation_mh_262k"
+    },
+    {
+      "context_sha256": "2a44d6ad3264a775596fe6de01994d6b348280303fdd964f82288e2c476a7409",
+      "count": 100,
+      "query_cpu_s": 0.09318612800000015,
+      "source": "factconsolidation_sh_32k"
+    },
+    {
+      "context_sha256": "e2789821b46e66262caa5dd3bfb94d180576212e81819ec283a3e1dfdeabcf80",
+      "count": 100,
+      "query_cpu_s": 0.19276776099999982,
+      "source": "factconsolidation_sh_64k"
+    },
+    {
+      "context_sha256": "9c8ce1ed911d25a3c9d52e5758d9a8d23fa769ded88c5e59dbc1e1a3f6eb1f10",
+      "count": 100,
+      "query_cpu_s": 0.95321108,
+      "source": "factconsolidation_sh_262k"
+    }
+  ]
+}

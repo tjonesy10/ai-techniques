@@ -1257,6 +1257,19 @@ Scope: Same engineered 12 source cases, two label orders per model, fresh instan
 | lazy | [X368](../runs/) / RUN-X368-heldout-001 | 11 correct_paired_choices_or_typed_outputs | 913.786762 CPU seconds | measured | yes | — |
 | interpreter-only | [X368](../runs/) / RUN-X368-heldout-001 | 8 correct_paired_choices_or_typed_outputs | 1.107912 CPU seconds | measured | yes | — |
 
+## x369-cpu
+
+![x369-cpu frontier](frontier/x369-cpu.svg)
+
+Scope: Same 36,000 synthetic decisions, typed source state, excludes shared load and serialization; no power/authorization..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| full | [X369](../runs/) / RUN-X369-heldout-001 | 36000 correct_current_eligibility | 1.4798979330000002 CPU seconds | measured | yes | — |
+| blind | [X369](../runs/) / RUN-X369-heldout-001 | 24020 correct_current_eligibility | 1.3603067309999999 CPU seconds | measured | yes | — |
+| snapshot | [X369](../runs/) / RUN-X369-heldout-001 | 36000 correct_current_eligibility | 1.7617734260000004 CPU seconds | measured | no | FP-X369-full-cpu, FP-X369-certificate-cpu |
+| certificate | [X369](../runs/) / RUN-X369-heldout-001 | 36000 correct_current_eligibility | 1.6222478910000007 CPU seconds | measured | no | FP-X369-full-cpu |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

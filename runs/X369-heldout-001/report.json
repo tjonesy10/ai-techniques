@@ -1,0 +1,133 @@
+{
+  "arm_cpu": {
+    "blind": 1.3603067309999999,
+    "certificate": 1.6222478910000007,
+    "full": 1.4798979330000002,
+    "snapshot": 1.7617734260000004
+  },
+  "arms": {
+    "A": {
+      "blind": {
+        "certificate_bytes": 6730929,
+        "checks": 18006,
+        "correct": 12860,
+        "fields": 0,
+        "missed_eligible": 2508,
+        "missed_transfer": 2572,
+        "rebuild": 2000,
+        "stale_eligible": 1282,
+        "stale_transfer": 510,
+        "total": 18000,
+        "witness": 74394
+      },
+      "certificate": {
+        "certificate_bytes": 5850420,
+        "checks": 96819,
+        "correct": 18000,
+        "fields": 0,
+        "missed_eligible": 0,
+        "missed_transfer": 0,
+        "rebuild": 5995,
+        "stale_eligible": 0,
+        "stale_transfer": 0,
+        "total": 18000,
+        "witness": 54538
+      },
+      "full": {
+        "certificate_bytes": 5830282,
+        "checks": 162054,
+        "correct": 18000,
+        "fields": 0,
+        "missed_eligible": 0,
+        "missed_transfer": 0,
+        "rebuild": 18000,
+        "stale_eligible": 0,
+        "stale_transfer": 0,
+        "total": 18000,
+        "witness": 54085
+      },
+      "snapshot": {
+        "certificate_bytes": 5830282,
+        "checks": 152612,
+        "correct": 18000,
+        "fields": 67384,
+        "missed_eligible": 0,
+        "missed_transfer": 0,
+        "rebuild": 16947,
+        "stale_eligible": 0,
+        "stale_transfer": 0,
+        "total": 18000,
+        "witness": 54085
+      }
+    },
+    "B": {
+      "blind": {
+        "certificate_bytes": 6730929,
+        "checks": 18006,
+        "correct": 11160,
+        "fields": 0,
+        "missed_eligible": 4176,
+        "missed_transfer": 2572,
+        "rebuild": 2000,
+        "stale_eligible": 1284,
+        "stale_transfer": 1020,
+        "total": 18000,
+        "witness": 74394
+      },
+      "certificate": {
+        "certificate_bytes": 5620710,
+        "checks": 92341,
+        "correct": 18000,
+        "fields": 0,
+        "missed_eligible": 0,
+        "missed_transfer": 0,
+        "rebuild": 6352,
+        "stale_eligible": 0,
+        "stale_transfer": 0,
+        "total": 18000,
+        "witness": 48803
+      },
+      "full": {
+        "certificate_bytes": 5603379,
+        "checks": 162054,
+        "correct": 18000,
+        "fields": 0,
+        "missed_eligible": 0,
+        "missed_transfer": 0,
+        "rebuild": 18000,
+        "stale_eligible": 0,
+        "stale_transfer": 0,
+        "total": 18000,
+        "witness": 48296
+      },
+      "snapshot": {
+        "certificate_bytes": 5603379,
+        "checks": 143504,
+        "correct": 18000,
+        "fields": 70246,
+        "missed_eligible": 0,
+        "missed_transfer": 0,
+        "rebuild": 15945,
+        "stale_eligible": 0,
+        "stale_transfer": 0,
+        "total": 18000,
+        "witness": 48296
+      }
+    }
+  },
+  "cpu_per_correct": {
+    "blind": 5.66322535803497e-05,
+    "certificate": 4.5062441416666684e-05,
+    "full": 4.110827591666667e-05,
+    "snapshot": 4.893815072222223e-05
+  },
+  "gates": {
+    "blind_error": true,
+    "both": true,
+    "exact": true,
+    "pooled": true,
+    "zero_stale": true
+  },
+  "source_cpu": 0.201298079,
+  "source_rows": 2000
+}
