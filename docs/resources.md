@@ -211,3 +211,10 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - **Source:** [Geoffrey Huntley, free coding-agent workshop](https://ghuntley.com/agent/) (2025-08-24; user-supplied); [pinned companion code](https://github.com/ghuntley/how-to-build-a-coding-agent/tree/fa3dd49fdddf45e92b35c66746e6bb6aac6ac27e).
 - **Type:** Practitioner tutorial and inspected Go examples; no controlled performance measurements, code execution, or license verified.
 - **Use:** Minimal model/tool-loop control for text/code tasks (Q04, Q07, Q10, Q13, Q14, Q19). [Review and evaluation proposal](minimal-coding-agent-harness.md).
+
+## LangChain ecosystem
+
+- **Resource ID:** R-langchain-ecosystem
+- **Source:** [LangChain GitHub organization](https://github.com/langchain-ai); [pinned repository survey](langchain-ecosystem-controls.md).
+- **Type:** Agent execution, persistence, context, repository documentation and coordination tooling. Publisher documentation and HEAD revisions reviewed 2026-12-27; no deployment or experimental results.
+- **Use:** Compare LangGraph, Deep Agents and OpenWiki-style source-linked knowledge against small vendor-neutral controls for Q03, Q04, Q07, Q10, Q13, Q14, Q18 and Q19.
