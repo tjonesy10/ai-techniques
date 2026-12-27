@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 66 |
-| `experiments` | 338 |
+| `experiments` | 339 |
 | `discoveries` | 39 |
 | `runs` | 332 |
-| `preregistrations` | 338 |
+| `preregistrations` | 339 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 338 (8 planned, 60 development completed, 47 held-out completed). Runs: 332 (322 completed, 10 aborted).
+Experiments: 339 (9 planned, 60 development completed, 47 held-out completed). Runs: 332 (322 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -398,3 +398,4 @@ A negative result is retained; it is not a missing experiment.
 | X336 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Direct joint four-way decision, train-only lexical logistic regression, constant yes/yes. | Natural-language fact reading and joint decision composition on paired BoolQ | completed | not recorded | [run](../runs/X336-dev-001/README.md) · [protocol](boolq-composition-transfer-protocol.md) |
 | X337 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q06 Contin… | X335 reset and guarded prior-first replay on fresh streams. | Cheap global candidate screening and independent extrapolation release witness | completed | not recorded | [run](../runs/X337-dev-001/README.md) · [protocol](screened-transfer-challenge-protocol.md) |
 | X338 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Neutral earlier question without recorded answer; correct and incorrect prior-answer controls. | Prior-answer contamination on shared natural-language passages | planned | — | planned; no run |
+| X339 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q06 Contin… | Four fresh full fits; previous-family first four fits; same exhaustive warmup. | Screened procedural transfer on real multiclass text tasks | planned | — | planned; no run |

@@ -1,0 +1,19 @@
+# X339: Does cheap global screening transfer to real text classification?
+
+X337's supplied synthetic basis produced perfect rule-shift selection. This is a harder transfer of the *search procedure*, not of neural weights or labels. Use [Banking77](https://huggingface.co/datasets/PolyAI/banking77/tree/1846984189f2bc0ac51c6fc3a600fa9e1714e0c6) (card CC BY 4.0; converted train/test Parquet byte hashes recorded in code) and [CLINC OOS](https://github.com/clinc/oos-eval/tree/828f8093932c8fe6ca7936c3d2e52903b1c523de) (pinned LICENSE CC BY 3.0; data_full.json hash). Only known intents, not OOS rejection or official benchmark scores. Drop all repeated normalized texts across both splits of each source; eligible labels have >=24 unique train and >=16 unique test texts. Choose 64 disjoint labels per source by salted hash, eight groups of eight labels each. Each task gets 16 train + 8 development examples per label from official train and 4 witness + 12 withheld from official test; fixed row-index hash; no raw text exported. 16 tasks, 5,120 unique texts across both sources. Alternating pairs of Banking77 and CLINC task groups, seven domain shifts, eight same-domain transfers; first task warmup. Novel group labels ensure no transfer of trained classifier weights. Prior knowledge in public benchmark data is possible; current held-out source blocks are new selection, not untouched public data forever.
+
+Eight candidate pipelines: TF-IDF word unigrams, word uni/bigrams, character 3–5, character 2–4; each coupled to logistic regression (C=4) or multinomial naive Bayes (alpha=.2), fixed 8k vocabulary cap, sublinear term frequency. Candidate classification is deterministic, no LLM or external compute. Warmup all eight, then compare:
+
+- Reset: salt-hashed four full fits per task, select by development correctness.
+- Guarded: four full fits, prior feature family first if previous development floor met; then fill with hashed others.
+- Screen: train all eight candidates on only 3 examples/label and score 1 other training example/label; full fits only top two, select by development correctness.
+
+Tie lexicographic. Every full candidate uses identical 128 training + 64 development examples; screening uses 24 train + 8 screen rows and no dev/test. Prior updates only if >=42/64 dev. Release when dev >=42/64 and separate witness >=21/32; independent withheld success >=63/96. Witness is acquired even if ultimately poor, and no witness feedback shapes selection or stored family. Hidden test scores measured only after candidate choice. Row proxy charges fitting and scored rows, witness included; count actual CPU per policy including warmup, hidden scoring separately. Candidate-row proxy is not FLOPs, vectorizer fit and classifier sizes can differ.
+
+Six preregistered transfer gates: screen total hidden correct within 14 of reset and guarded (one percentage point of 1,440 decisions), screen candidate-row proxy no more than reset, shift accuracy within seven correct of reset (approximately one point of 672), false releases no more than reset, preserve >=95% of reset good releases. Report each arm's absolute correctness, full/screen fits, witness cost and false releases; do not tune on this cohort. Sixteen tasks, 48 actual policy/task rows; audit deterministic replay and deliberate altered score rejection. Model-candidate fits counted separately. This is a test of pipeline selection over real supervised datasets, not evidence of a generally continual learning agent or production authorization. No power measurements.
+
+```bash
+OPENBLAS_NUM_THREADS=1 python -m tools.x339_real_pipeline_transfer --source /tmp/x339-data --output /tmp/x339 --prepare-only
+OPENBLAS_NUM_THREADS=1 python -m tools.x339_real_pipeline_transfer --source /tmp/x339-data --output /tmp/x339
+OPENBLAS_NUM_THREADS=1 python -m tools.x339_real_pipeline_transfer --source /tmp/x339-data --output /tmp/x339 --audit
+```
