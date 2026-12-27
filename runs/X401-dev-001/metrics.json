@@ -1,0 +1,53 @@
+{
+  "cases": 288,
+  "corruptions": {
+    "ack": true,
+    "provider": true,
+    "reservation": true
+  },
+  "counts": {
+    "cached": {
+      "cases": 96,
+      "completed": 36,
+      "denied": 0,
+      "duplicate_effect": 48,
+      "eligible_completion": 38,
+      "false_completion": 48,
+      "missed_eligible": 9,
+      "pass": 36,
+      "retry": 72,
+      "unauthorized_retry": 36,
+      "unknown": 0
+    },
+    "guarded": {
+      "cases": 96,
+      "completed": 38,
+      "denied": 4,
+      "eligible_completion": 38,
+      "pass": 96,
+      "retry": 8,
+      "unknown": 54
+    },
+    "stable": {
+      "cases": 96,
+      "completed": 38,
+      "denied": 0,
+      "duplicate_effect": 20,
+      "eligible_completion": 38,
+      "false_completion": 20,
+      "missed_eligible": 7,
+      "pass": 76,
+      "retry": 36,
+      "unknown": 38
+    }
+  },
+  "digest": "9d93b1be8dde42586bb73b71a71ab6e33a1e47bd722ee16b8a6b51d8987094a8",
+  "gates": {
+    "baseline_fail": true,
+    "corruptions": true,
+    "coverage": true,
+    "guarded_all_pass": true,
+    "guarded_eligible": true,
+    "unknown_retained": true
+  }
+}

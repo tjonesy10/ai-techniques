@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 71 |
 | `experiments` | 401 |
 | `discoveries` | 45 |
-| `runs` | 395 |
+| `runs` | 396 |
 | `preregistrations` | 401 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 401 (8 planned, 60 development completed, 47 held-out completed). Runs: 395 (384 completed, 10 aborted).
+Experiments: 401 (7 planned, 60 development completed, 47 held-out completed). Runs: 396 (385 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -460,4 +460,4 @@ A negative result is retained; it is not a missing experiment.
 | X398 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Full BM25; user-only BM25; reciprocal rank fusion; fusion plus fixed cue prior. | Preference-memory retrieval with role-aware lexical fusion and cue prior | completed | not recorded | [protocol](prefeval-retrieval-protocol.md) |
 | X399 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | X397 cap and monotonic checks; independent executable oracle and deliberately false overwrite theorem. | Formally checked incremental budget and receipt transition | completed | not recorded | [protocol](formal-incremental-ledger-protocol.md) |
 | X400 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Frozen X399 Lean output and independent Python arbitrary-precision reconstruction | Rust checked ledger correspondence | completed | not recorded | [protocol](rust-ledger-correspondence.md) |
-| X401 | — | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Cached fresh retry and stable-key retry with current write recheck | Rust recovery policy with separate durable provider evidence | planned | — | planned; no run |
+| X401 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Cached fresh retry and stable-key retry with current write recheck | Rust recovery policy with separate durable provider evidence | completed | not recorded | [protocol](rust-recovery-boundary.md) |
