@@ -10,6 +10,10 @@ Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashbo
 
 - [Decision composition and on-job learning](decision-composition-and-on-job-learning.md): reviewed 3 primary preprints. Matched-compute rule decomposition beats direct in source paper; weak continual-learning transfer and overcalling require regression gates; shared consequence simulators reduce tool calls but use extra compute and large extraction service. Next model test explicitly includes exact parser.
 
+- [X335 guarded procedural transfer](../runs/X335-dev-001/README.md): 1,536 rows, 29,064 actual fits, guarded 170 vs fixed 168 correct with 22.3% fewer transfer fits; shift 13 vs reset 23 correct, four false releases, 3/5 gates. All outside-grammar unsolved.
+
+- [X334 reading and composition](../runs/X334-dev-001/README.md): actual Inkling fact reads 16/16, direct 2/8→composed 8/8, 5/5 gates, no wrong ALLOW. Dory 10/16 facts, 2→3/8, 3/5. Exact parser 8/8 in <1 ms; no need for models on this specific representation.
+
 - [Continual research and evidence acquisition](continual-research-and-evidence-acquisition.md): three primary papers; target certification can reduce broad transfer, persistent research improves first solution but seldom final outcomes, and neural concept generalization can increase false positives. Next: guarded procedural transfer with held-out negative controls.
 
 - [X333 capacity-safe replay](../runs/X333-dev-001/README.md): 48 real forwards, preflight counts match all; dory1 full/card 4/4 correct, wrong 6/6, 5/6 gates; inkling3 full/card 4/4 correct, wrong 6/6, 5/6 gates. Cheap 9/12; context 1024 fixed actual Inkling overflow. Dory repeat raw 24/24, restricted 24/24. 96 audited choices.

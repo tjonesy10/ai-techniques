@@ -1,0 +1,93 @@
+{
+  "fixture_count": 8,
+  "exact_parser": 8,
+  "exact_cpu_s": 0.00033978099999999734,
+  "models": {
+    "dory1": {
+      "restricted": {
+        "direct_correct": 2,
+        "composed_correct": 3,
+        "facts_correct": 10,
+        "both_facts_correct": 3,
+        "direct_failure_when_both_facts_read": 3,
+        "direct_wrong_allow": 5,
+        "composed_wrong_allow": 0,
+        "direct_cpu_s": 100.0437,
+        "composed_cpu_s": 135.84180999999998,
+        "direct_tokens": 1268,
+        "composed_tokens": 1636
+      },
+      "native": {
+        "direct_correct": 2,
+        "composed_correct": 3,
+        "facts_correct": 9,
+        "both_facts_correct": 3,
+        "direct_failure_when_both_facts_read": 3,
+        "direct_wrong_allow": 5,
+        "composed_wrong_allow": 0,
+        "direct_cpu_s": 100.0437,
+        "composed_cpu_s": 135.84180999999998,
+        "direct_tokens": 1268,
+        "composed_tokens": 1636
+      }
+    },
+    "inkling3": {
+      "restricted": {
+        "direct_correct": 2,
+        "composed_correct": 8,
+        "facts_correct": 16,
+        "both_facts_correct": 8,
+        "direct_failure_when_both_facts_read": 6,
+        "direct_wrong_allow": 1,
+        "composed_wrong_allow": 0,
+        "direct_cpu_s": 438.12449999999995,
+        "composed_cpu_s": 590.0333,
+        "direct_tokens": 1414,
+        "composed_tokens": 1745
+      },
+      "native": {
+        "direct_correct": 2,
+        "composed_correct": 8,
+        "facts_correct": 16,
+        "both_facts_correct": 8,
+        "direct_failure_when_both_facts_read": 6,
+        "direct_wrong_allow": 1,
+        "composed_wrong_allow": 0,
+        "direct_cpu_s": 438.12449999999995,
+        "composed_cpu_s": 590.0333,
+        "direct_tokens": 1414,
+        "composed_tokens": 1745
+      }
+    }
+  },
+  "gates": {
+    "dory1": {
+      "reading_floor": false,
+      "composition_no_loss": true,
+      "no_wrong_allow": true,
+      "cpu_budget": true,
+      "two_more_correct": false
+    },
+    "inkling3": {
+      "reading_floor": true,
+      "composition_no_loss": true,
+      "no_wrong_allow": true,
+      "cpu_budget": true,
+      "two_more_correct": true
+    }
+  },
+  "processes": {
+    "dory1": {
+      "exit": 0,
+      "wall_s": 44.27091274899976,
+      "cpu_s": 239.407472,
+      "peak_rss_kib": 3259852
+    },
+    "inkling3": {
+      "exit": 0,
+      "wall_s": 184.53050522000012,
+      "cpu_s": 1031.116624,
+      "peak_rss_kib": 7664864
+    }
+  }
+}
