@@ -40,6 +40,8 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X355 typed relation compilation](../runs/X355-heldout-001/README.md): 98/172 correct vs 94/172 repeated scoring, 45% fewer total similarity evaluations, but natural negation 11/35 vs 24/35 and 74 coherent wrong outputs.
 
+- [X356 typed question specialists](../runs/X356-heldout-001/README.md): held 199 scores; fit-only selector wins accuracy 103 vs 96 and Brier against cross-key, but loses Brier/log loss against pooled prior; no specialist adoption.
+
 - [X342 semantic option stability](../runs/X342-heldout-001/README.md): dory1: base 5/16, stable permutation 1, stable augmentation 1 correct; composite base/perm/aug 11/5/5, 3/6 gates; inkling3: base 6/16, stable permutation 4, stable augmentation 3 correct; composite base/perm/aug 10/2/3, 3/6 gates. 96 real forwards audited.
 
 - [X343 scoped selective-risk bounds](../runs/X343-dev-001/README.md): raw nominal 0.3, robust None, 2/6 gates; calibrated nominal 0.9, robust None, 2/6 gates. No deployment certification.
