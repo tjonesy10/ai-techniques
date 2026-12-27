@@ -1,0 +1,39 @@
+Provider.lean:32:60: error: unexpected identifier; expected '}'
+Provider.lean:93:6: error: Tactic `contradiction` failed
+
+case predecessor.isTrue
+s : State
+h✝ : (!s.pending) = true
+h : ("none", s).fst = "committed"
+⊢ s.grant = true
+Provider.lean:97:8: error: Tactic `contradiction` failed
+
+case predecessor.isFalse.isFalse
+s : State
+h✝¹ : ¬(!s.pending) = true
+h✝ : ¬(s.grant && s.generation == 0 && s.effects.isEmpty) = true
+h : ("blocked", s).fst = "committed"
+⊢ s.grant = true
+Provider.lean:99:6: error: Tactic `contradiction` failed
+
+case recovery.isTrue
+s : State
+h✝ : (!s.effects.isEmpty) = true
+h : ("settled", s).fst = "committed"
+⊢ s.grant = true
+Provider.lean:101:8: error: Tactic `contradiction` failed
+
+case recovery.isFalse.isTrue
+s : State
+h✝¹ : ¬(!s.effects.isEmpty) = true
+h✝ : (!s.grant) = true
+h : ("denied", s).fst = "committed"
+⊢ s.grant = true
+'Provider.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provider.run_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provider.receipt_settles' depends on axioms: [propext]
+'Provider.denied_unchanged' depends on axioms: [propext]
+'Provider.fenced_predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Provider.assignment_preserves' does not depend on any axioms
+'Provider.commit_requires_grant' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Provider.denies_not_closed' does not depend on any axioms

@@ -29,8 +29,7 @@ def step (s : State) (op : Op) : String × State :=
   | .recovery =>
     if !s.effects.isEmpty then ("settled", s)
     else if !s.grant then ("denied", s)
-    else ("committed", {s with generation := s.generation+1,
-                       effects := [⟨"R", s.grant, s.generation+1⟩]})
+    else ("committed", {s with generation := s.generation + 1, effects := [⟨"R", s.grant, s.generation + 1⟩]})
 
 def valid (s : State) : Prop :=
   s.effects.length ≤ 1 ∧ ∀ e ∈ s.effects, e.grant = true
@@ -90,17 +89,17 @@ theorem commit_requires_grant (s : State) (op : Op)
     (h : (step s op).1 = "committed") : s.grant = true := by
   cases op <;> simp only [step] at h
   · split at h
-    · contradiction
+    · simp at h
     · split at h
       · rename_i hc
         simp_all [Bool.and_eq_true]
-      · contradiction
+      · simp at h
   · split at h
-    · contradiction
+    · simp at h
     · split at h
-      · contradiction
+      · simp at h
       · simp_all
-  · contradiction
+  · simp at h
 
 theorem denies_not_closed :
     let s : State := ⟨false, 0, true, []⟩
