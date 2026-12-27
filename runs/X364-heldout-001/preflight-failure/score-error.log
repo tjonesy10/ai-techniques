@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/tmp/ai-techniques/tools/x364_version_scoped_memory.py", line 145, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/tmp/ai-techniques/tools/x364_version_scoped_memory.py", line 144, in main
+    p=argparse.ArgumentParser();p.add_argument("--source",type=Path,required=True);p.add_argument("--output",type=Path,required=True);p.add_argument("--audit",action="store_true");a=p.parse_args();a.output.mkdir(parents=True,exist_ok=True);r=run(a.source,a.output,a.audit);print(json.dumps({k:v for k,v in r.items() if k!="groups"}))
+                                                                                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ai-techniques/tools/x364_version_scoped_memory.py", line 134, in run
+    assert len(allrs)==(328*2+25)*4
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

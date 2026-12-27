@@ -49,6 +49,8 @@ def load_source(source):
     logs = read_jsonl(source / "task_log.jsonl")
     summaries = read_jsonl(source / "run_summary.jsonl")
     assert (len(records), len(logs), len(summaries)) == (200, 2400, 12)
+    by_id = {r["id"]: r for r in records}
+    assert len(by_id) == len(records)
     grouped = defaultdict(list)
     for row in logs:
         grouped[(row["arm"], row["seed"])].append(row)
@@ -61,7 +63,9 @@ def load_source(source):
     for key, group in sorted(grouped.items()):
         group.sort(key=lambda r: r["task"])
         assert [r["task"] for r in group] == list(range(1, 201))
-        for i, (row, record) in enumerate(zip(group, records), 1):
+        assert len({row["id"] for row in group}) == 200 and {row["id"] for row in group} == set(by_id)
+        for i, row in enumerate(group, 1):
+            record = by_id[row["id"]]
             assert row["id"] == record["id"] and row["mode"] == record["work_mode"]
             assert row["nodom"] == (not bool(record["domain"]))
             assert row["want"] in LABELS and row["first_ok"] == (row["first"] == row["want"])

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/tmp/ai-techniques/tools/x365_policy_stream.py", line 308, in <module>
+    main()
+  File "/tmp/ai-techniques/tools/x365_policy_stream.py", line 300, in main
+    tasks, authored = load_source(a.source)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ai-techniques/tools/x365_policy_stream.py", line 65, in load_source
+    assert row["id"] == record["id"] and row["mode"] == record["work_mode"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -109,7 +109,7 @@ def aggregate(rs):
     f=result["full"];l=result["leaveout"];u=result["unknown"];e=f["exact"]
     gates=dict(full_scope=e["scope_errors"]==0,full_coverage=e["emitted"]>=.95*e["n"],full_recall=e["recall"]>=f["library"]["recall"],
                full_comparisons=e["comparisons"]<=.5*f["global"]["comparisons"],leaveout_scope=l["exact"]["scope_errors"]==0,
-               leaveout_recall=l["exact"]["recall"]>=l["library"]["recall"]-.05,unknown=u["exact"]["emitted"]==u["exact"]["scope_errors"]==0 and u["exact"]["n"]==25)
+               leaveout_recall=l["exact"]["recall"]>=l["library"]["recall"]-.05,unknown=u["exact"]["emitted"]==u["exact"]["scope_errors"]==0 and u["exact"]["n"]==26)
     return result,gates
 def clean(x):return {k:v for k,v in x.items() if k!="cpu_s"}
 def run(source,out,audit=False):
@@ -131,12 +131,12 @@ def run(source,out,audit=False):
         q=dict(next(r for r in rows if r["library"]==l));q.update(example_id="unknown:"+l,version="0.0.0-x364-unsupported",docs=[])
         assert (l,q["version"]) not in {(r["library"],r["version"]) for r in rows}
         process(q,"unknown",full)
-    assert len(allrs)==(328*2+25)*4
+    assert len(allrs)==(328*2+26)*4
     result,gates=aggregate(allrs);report=dict(groups=result,gates=gates,build_cpu_s=buildtime,score_and_build_cpu_s=time.process_time()-start,scope_records=len(full[0]))
     if audit:
         old=json.loads((out/"rows.json").read_text());assert list(map(clean,allrs))==list(map(clean,old))
         oldreport=json.loads((out/"report.json").read_text());oldgroups,oldgates=aggregate(old);assert oldgroups==oldreport["groups"] and gates==oldgates==oldreport["gates"]
-        (out/"audit.json").write_text(js(dict(rows=len(allrs),independent_rank_reconstruction=True,queries=328*2+25,source_rows=len(rows))))
+        (out/"audit.json").write_text(js(dict(rows=len(allrs),independent_rank_reconstruction=True,queries=328*2+26,source_rows=len(rows))))
     else:
         for name,value in (("rows",allrs),("report",report)):(out/(name+".json")).write_text(js(value))
     return report
