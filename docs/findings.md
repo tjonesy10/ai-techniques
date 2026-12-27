@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 71 |
 | `experiments` | 400 |
 | `discoveries` | 45 |
-| `runs` | 394 |
+| `runs` | 395 |
 | `preregistrations` | 400 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 400 (8 planned, 60 development completed, 47 held-out completed). Runs: 394 (383 completed, 10 aborted).
+Experiments: 400 (7 planned, 60 development completed, 47 held-out completed). Runs: 395 (384 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -459,4 +459,4 @@ A negative result is retained; it is not a missing experiment.
 | X397 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Cap; cap+monotonicity; exact incremental charged total; full ordered receipt conformance. | Exact orchestration accounting and receipt mutation conformance | completed | not recorded | [protocol](orchestration-accounting-mutations.md) |
 | X398 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Full BM25; user-only BM25; reciprocal rank fusion; fusion plus fixed cue prior. | Preference-memory retrieval with role-aware lexical fusion and cue prior | completed | not recorded | [protocol](prefeval-retrieval-protocol.md) |
 | X399 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | X397 cap and monotonic checks; independent executable oracle and deliberately false overwrite theorem. | Formally checked incremental budget and receipt transition | completed | not recorded | [protocol](formal-incremental-ledger-protocol.md) |
-| X400 | — | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Frozen X399 Lean output and independent Python arbitrary-precision reconstruction | Rust checked ledger correspondence | planned | — | planned; no run |
+| X400 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Frozen X399 Lean output and independent Python arbitrary-precision reconstruction | Rust checked ledger correspondence | completed | not recorded | [protocol](rust-ledger-correspondence.md) |

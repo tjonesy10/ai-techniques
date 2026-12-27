@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X400 Rust local charge correspondence](../runs/X400-dev-001/README.md): 5/5 gates; 4,536 normal transitions match actual X399 Lean digest and separate oracle; 6,144 endpoint transitions match arbitrary-precision oracle, including 310 rejected overflows; three corruptions and six malformed inputs rejected. Finite correspondence, not a proof of Rust. Next extend provider-side acknowledgement loss, read/write authority, delayed commitments and durable reconciliation; [four primary-paper reviews](recovery-runtime-optimization.md).
+
 - [X399 exact incremental Lean ledger](../runs/X399-dev-001/README.md): five first-pass kernel-checked proofs, false overwrite theorem rejected, 4,536/4,536 executable transition receipts independently matched, three corruptions rejected. Pure consistent-state model; no Rust or durability/concurrency proof. Next implement std-only Rust transition with checked arithmetic, compare and test crash/concurrent boundaries. [Competitive landscape](verified-compound-ai-competitive-landscape.md) maps existing runtime and formal compiler alternatives.
 
 - [X391 MRCR ordinal source recall](../runs/X391-heldout-001/README.md): first/latest 172/179 of 351; explicit ordinal scan and postings 351/351, zero wrong, 1,404 audited receipts. Ordinal scan passes 5/5 gates, postings equality only (7.1% higher CPU); restricted literal grammar. Freeze fresh 4/8-needle shard and semantic variation separately.

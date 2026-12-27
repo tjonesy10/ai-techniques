@@ -1,0 +1,43 @@
+{
+  "boundary_counts": {
+    "cap": 1874,
+    "conflict": 1200,
+    "fresh": 2360,
+    "overflow": 310,
+    "retry": 400
+  },
+  "boundary_oracle_sha256": "ef2c49b38efb3eba70bc6169422e8ed3bc56594f2a57eaf7f856162d45400221",
+  "boundary_sha256": "ef2c49b38efb3eba70bc6169422e8ed3bc56594f2a57eaf7f856162d45400221",
+  "boundary_transitions": 6144,
+  "corruptions": {
+    "decision": true,
+    "receipt": true,
+    "total": true
+  },
+  "expected_lean_sha256": "be8dadd17f59608723d548fa331e0962f6d2e73612099a26ef4409b0d1304a40",
+  "gates": {
+    "boundary_exact": true,
+    "corruptions": true,
+    "invalid_input": true,
+    "lean_digest": true,
+    "normal_independent": true
+  },
+  "invalid_input": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "normal_counts": {
+    "accepted": 2168,
+    "cap": 1508,
+    "conflict": 860,
+    "fresh": 1738,
+    "rejected": 2368,
+    "retry": 430
+  },
+  "normal_sha256": "be8dadd17f59608723d548fa331e0962f6d2e73612099a26ef4409b0d1304a40",
+  "normal_transitions": 4536
+}
