@@ -1,0 +1,7 @@
+workflow 1 tenant1 supplier task7 2 6 2 100
+node a observe
+node b retrieve a
+node c propose a b
+node d decide c
+node e wait d
+node f terminate e
