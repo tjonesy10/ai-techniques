@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X384 BEAM 1M confirmation](../runs/X384-heldout-001/README.md): 7/7 gates. Density32 169/584 vs flat32 102, 51.6% fewer serialized bytes, comparable CPU. 0/62 ordering and 0/58 summarization; 41 duplicate-ID references unresolved. 1,400 receipts/three corruptions checked. Hard serialized cap and independent event-memory test next.
+
 - [X383 BEAM 500K retrieval](../runs/X383-heldout-001/README.md): 629 valid probes, flat8/flat32/density32/diverse32 complete 173/205/298/282. Diversity 5/6 gates, 0/70 ordering across all arms. Density descriptively wins at 49.1% fewer bytes than flat32; freeze separately on disjoint 1M data. 2,800 receipts audited. Not an answer score.
 
 - [X378 CPU Strassen](../runs/X378-dev-001/README.md): 48 synthetic projection cases, cached 0/24 large cases meet speed gate; median 1.27–1.31× native BLAS at 128–1024 rows. 13,968/13,968 top1 matches, maximum relative error 8.22e-6, 1,872 independent scalar checks. Do not adopt CPU implementation; GPU fusion is untested. Reviewed Multivac-RSI and multiple-optimal-arm bandit analysis; future work may evaluate bounded research procedure choice under fixed budgets and independent gate.
