@@ -1,0 +1,8 @@
+# Capacity timeout contingency (registered before Inkling completes)
+
+X348 is using the unchanged X344 fixed 48-input wrapper, whose wall timeout is 900 seconds. The longer QuAC passages may exhaust that wrapper budget. The Dory process has completed; Inkling still running. No Inkling logits or correctness labels were inspected for this contingency, only row counts and process status. If and only if the initial process exits with confirmed timeout code 124 and produces a proper nonempty prefix of the fixed 48 rows:
+
+- Preserve initial TSV, preflight, process receipt, and log separately. The timeout is a real failed attempt and its entire CPU and wall cost must be included.
+- Verify every frozen input digest, exact row-prefix keys, checkpoint/runtime revision; then run only the still-unmeasured suffix, in original order, under a 1,200-second wall cap. The generated probe is byte-identical to the original except expected input-row count, with the same model settings, prompts, logits, threads and context length. No new keys, exclusions, changed labels, or repeated completed rows.
+- Preserve continuation source hash, TSV, process receipt, preflight and log. Only merge the existing raw prefix with the actual newly measured suffix after exact key, token count, and no-duplicate checks. Combined process receipt keeps both exit statuses, total wall and CPU including timed-out work, and max segment RSS. If a second timeout or other failure occurs, retain all partial results and do not present the experiment as completed.
+- Scoring procedure and frozen gates remain unchanged. This is a predeclared capacity recovery, not post-outcome tuning; it is not a single uninterrupted run, and costs include restart.
