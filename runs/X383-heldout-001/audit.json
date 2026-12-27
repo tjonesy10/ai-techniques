@@ -1,0 +1,466 @@
+{
+  "result": {
+    "flat8": {
+      "all": {
+        "queries": 700,
+        "bytes": 9943941,
+        "turns": 5303,
+        "missing": 71,
+        "valid": 629,
+        "complete": 173,
+        "hits": 510,
+        "references": 2680,
+        "cannot_fit": 109
+      },
+      "abstention": {
+        "queries": 70,
+        "bytes": 1054879,
+        "turns": 540,
+        "missing": 70
+      },
+      "contradiction_resolution": {
+        "queries": 70,
+        "bytes": 965303,
+        "turns": 551,
+        "valid": 70,
+        "complete": 37,
+        "hits": 110,
+        "references": 156,
+        "cannot_fit": 0
+      },
+      "event_ordering": {
+        "queries": 70,
+        "bytes": 1087431,
+        "turns": 502,
+        "valid": 70,
+        "complete": 0,
+        "hits": 16,
+        "references": 904,
+        "cannot_fit": 55
+      },
+      "information_extraction": {
+        "queries": 70,
+        "bytes": 910234,
+        "turns": 537,
+        "valid": 70,
+        "complete": 33,
+        "hits": 35,
+        "references": 86,
+        "cannot_fit": 1
+      },
+      "instruction_following": {
+        "queries": 70,
+        "bytes": 991535,
+        "turns": 519,
+        "valid": 70,
+        "complete": 5,
+        "hits": 14,
+        "references": 102,
+        "cannot_fit": 0
+      },
+      "knowledge_update": {
+        "queries": 70,
+        "bytes": 961686,
+        "turns": 540,
+        "missing": 1,
+        "valid": 69,
+        "complete": 32,
+        "hits": 92,
+        "references": 156,
+        "cannot_fit": 0
+      },
+      "multi_session_reasoning": {
+        "queries": 70,
+        "bytes": 1040167,
+        "turns": 536,
+        "valid": 70,
+        "complete": 17,
+        "hits": 98,
+        "references": 260,
+        "cannot_fit": 5
+      },
+      "preference_following": {
+        "queries": 70,
+        "bytes": 981117,
+        "turns": 538,
+        "valid": 70,
+        "complete": 15,
+        "hits": 21,
+        "references": 94,
+        "cannot_fit": 0
+      },
+      "summarization": {
+        "queries": 70,
+        "bytes": 956519,
+        "turns": 499,
+        "valid": 70,
+        "complete": 1,
+        "hits": 29,
+        "references": 775,
+        "cannot_fit": 48
+      },
+      "temporal_reasoning": {
+        "queries": 70,
+        "bytes": 995070,
+        "turns": 541,
+        "valid": 70,
+        "complete": 33,
+        "hits": 95,
+        "references": 147,
+        "cannot_fit": 0
+      }
+    },
+    "flat32": {
+      "all": {
+        "queries": 700,
+        "bytes": 11434802,
+        "turns": 8341,
+        "missing": 71,
+        "valid": 629,
+        "complete": 205,
+        "hits": 578,
+        "references": 2680,
+        "cannot_fit": 48
+      },
+      "abstention": {
+        "queries": 70,
+        "bytes": 1145381,
+        "turns": 779,
+        "missing": 70
+      },
+      "contradiction_resolution": {
+        "queries": 70,
+        "bytes": 1145678,
+        "turns": 898,
+        "valid": 70,
+        "complete": 42,
+        "hits": 118,
+        "references": 156,
+        "cannot_fit": 0
+      },
+      "event_ordering": {
+        "queries": 70,
+        "bytes": 1145166,
+        "turns": 625,
+        "valid": 70,
+        "complete": 0,
+        "hits": 21,
+        "references": 904,
+        "cannot_fit": 0
+      },
+      "information_extraction": {
+        "queries": 70,
+        "bytes": 1136729,
+        "turns": 983,
+        "valid": 70,
+        "complete": 33,
+        "hits": 35,
+        "references": 86,
+        "cannot_fit": 1
+      },
+      "instruction_following": {
+        "queries": 70,
+        "bytes": 1136608,
+        "turns": 809,
+        "valid": 70,
+        "complete": 10,
+        "hits": 20,
+        "references": 102,
+        "cannot_fit": 0
+      },
+      "knowledge_update": {
+        "queries": 70,
+        "bytes": 1144972,
+        "turns": 961,
+        "missing": 1,
+        "valid": 69,
+        "complete": 38,
+        "hits": 105,
+        "references": 156,
+        "cannot_fit": 0
+      },
+      "multi_session_reasoning": {
+        "queries": 70,
+        "bytes": 1144124,
+        "turns": 825,
+        "valid": 70,
+        "complete": 22,
+        "hits": 114,
+        "references": 260,
+        "cannot_fit": 4
+      },
+      "preference_following": {
+        "queries": 70,
+        "bytes": 1145425,
+        "turns": 827,
+        "valid": 70,
+        "complete": 20,
+        "hits": 26,
+        "references": 94,
+        "cannot_fit": 0
+      },
+      "summarization": {
+        "queries": 70,
+        "bytes": 1145269,
+        "turns": 802,
+        "valid": 70,
+        "complete": 1,
+        "hits": 36,
+        "references": 775,
+        "cannot_fit": 43
+      },
+      "temporal_reasoning": {
+        "queries": 70,
+        "bytes": 1145450,
+        "turns": 832,
+        "valid": 70,
+        "complete": 39,
+        "hits": 103,
+        "references": 147,
+        "cannot_fit": 0
+      }
+    },
+    "density32": {
+      "all": {
+        "queries": 700,
+        "bytes": 5816299,
+        "turns": 21999,
+        "missing": 71,
+        "valid": 629,
+        "complete": 298,
+        "hits": 863,
+        "references": 2680,
+        "cannot_fit": 48
+      },
+      "abstention": {
+        "queries": 70,
+        "bytes": 595937,
+        "turns": 2213,
+        "missing": 70
+      },
+      "contradiction_resolution": {
+        "queries": 70,
+        "bytes": 700645,
+        "turns": 2134,
+        "valid": 70,
+        "complete": 52,
+        "hits": 132,
+        "references": 156,
+        "cannot_fit": 0
+      },
+      "event_ordering": {
+        "queries": 70,
+        "bytes": 544023,
+        "turns": 2226,
+        "valid": 70,
+        "complete": 0,
+        "hits": 112,
+        "references": 904,
+        "cannot_fit": 0
+      },
+      "information_extraction": {
+        "queries": 70,
+        "bytes": 540712,
+        "turns": 2229,
+        "valid": 70,
+        "complete": 42,
+        "hits": 47,
+        "references": 86,
+        "cannot_fit": 1
+      },
+      "instruction_following": {
+        "queries": 70,
+        "bytes": 538805,
+        "turns": 2203,
+        "valid": 70,
+        "complete": 20,
+        "hits": 37,
+        "references": 102,
+        "cannot_fit": 0
+      },
+      "knowledge_update": {
+        "queries": 70,
+        "bytes": 599241,
+        "turns": 2174,
+        "missing": 1,
+        "valid": 69,
+        "complete": 53,
+        "hits": 131,
+        "references": 156,
+        "cannot_fit": 0
+      },
+      "multi_session_reasoning": {
+        "queries": 70,
+        "bytes": 583826,
+        "turns": 2180,
+        "valid": 70,
+        "complete": 33,
+        "hits": 155,
+        "references": 260,
+        "cannot_fit": 4
+      },
+      "preference_following": {
+        "queries": 70,
+        "bytes": 556092,
+        "turns": 2222,
+        "valid": 70,
+        "complete": 37,
+        "hits": 52,
+        "references": 94,
+        "cannot_fit": 0
+      },
+      "summarization": {
+        "queries": 70,
+        "bytes": 558958,
+        "turns": 2207,
+        "valid": 70,
+        "complete": 0,
+        "hits": 61,
+        "references": 775,
+        "cannot_fit": 43
+      },
+      "temporal_reasoning": {
+        "queries": 70,
+        "bytes": 598060,
+        "turns": 2211,
+        "valid": 70,
+        "complete": 61,
+        "hits": 136,
+        "references": 147,
+        "cannot_fit": 0
+      }
+    },
+    "diverse32": {
+      "all": {
+        "queries": 700,
+        "bytes": 5835380,
+        "turns": 22067,
+        "missing": 71,
+        "valid": 629,
+        "complete": 282,
+        "hits": 826,
+        "references": 2680,
+        "cannot_fit": 48
+      },
+      "abstention": {
+        "queries": 70,
+        "bytes": 588239,
+        "turns": 2228,
+        "missing": 70
+      },
+      "contradiction_resolution": {
+        "queries": 70,
+        "bytes": 665748,
+        "turns": 2153,
+        "valid": 70,
+        "complete": 50,
+        "hits": 130,
+        "references": 156,
+        "cannot_fit": 0
+      },
+      "event_ordering": {
+        "queries": 70,
+        "bytes": 585188,
+        "turns": 2228,
+        "valid": 70,
+        "complete": 0,
+        "hits": 122,
+        "references": 904,
+        "cannot_fit": 0
+      },
+      "information_extraction": {
+        "queries": 70,
+        "bytes": 553973,
+        "turns": 2223,
+        "valid": 70,
+        "complete": 41,
+        "hits": 45,
+        "references": 86,
+        "cannot_fit": 1
+      },
+      "instruction_following": {
+        "queries": 70,
+        "bytes": 559476,
+        "turns": 2209,
+        "valid": 70,
+        "complete": 17,
+        "hits": 30,
+        "references": 102,
+        "cannot_fit": 0
+      },
+      "knowledge_update": {
+        "queries": 70,
+        "bytes": 583367,
+        "turns": 2197,
+        "missing": 1,
+        "valid": 69,
+        "complete": 51,
+        "hits": 124,
+        "references": 156,
+        "cannot_fit": 0
+      },
+      "multi_session_reasoning": {
+        "queries": 70,
+        "bytes": 581074,
+        "turns": 2186,
+        "valid": 70,
+        "complete": 32,
+        "hits": 148,
+        "references": 260,
+        "cannot_fit": 4
+      },
+      "preference_following": {
+        "queries": 70,
+        "bytes": 555969,
+        "turns": 2234,
+        "valid": 70,
+        "complete": 34,
+        "hits": 47,
+        "references": 94,
+        "cannot_fit": 0
+      },
+      "summarization": {
+        "queries": 70,
+        "bytes": 589507,
+        "turns": 2200,
+        "valid": 70,
+        "complete": 0,
+        "hits": 50,
+        "references": 775,
+        "cannot_fit": 43
+      },
+      "temporal_reasoning": {
+        "queries": 70,
+        "bytes": 572839,
+        "turns": 2209,
+        "valid": 70,
+        "complete": 57,
+        "hits": 130,
+        "references": 147,
+        "cannot_fit": 0
+      }
+    }
+  },
+  "source_rows": 35,
+  "receipts": 2800,
+  "gates": {
+    "complete_gain": true,
+    "recall": true,
+    "ordering_gain": false,
+    "cpu": true,
+    "receipt": true,
+    "corruption": true
+  },
+  "gates_pass": false,
+  "cpu_seconds": {
+    "flat8": 4.652893333999999,
+    "flat32": 4.802800522,
+    "density32": 4.543351610999999,
+    "diverse32": 7.088588091999997
+  },
+  "scorer_wall_seconds": 21.469799757003784,
+  "scorer_rss_kib": 188232,
+  "audit_seconds": 0.79822657,
+  "audit_rss_kib": 179736,
+  "total_source_bytes": 77592229
+}
