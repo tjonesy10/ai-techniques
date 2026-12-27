@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 120 |
 | `architectures` | 66 |
 | `relationships` | 66 |
-| `experiments` | 341 |
+| `experiments` | 342 |
 | `discoveries` | 40 |
 | `runs` | 334 |
-| `preregistrations` | 341 |
+| `preregistrations` | 342 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 341 (9 planned, 60 development completed, 47 held-out completed). Runs: 334 (324 completed, 10 aborted).
+Experiments: 342 (10 planned, 60 development completed, 47 held-out completed). Runs: 334 (324 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -401,3 +401,4 @@ A negative result is retained; it is not a missing experiment.
 | X339 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q06 Contin… | Four fresh full fits; previous-family first four fits; same exhaustive warmup. | Screened procedural transfer on real multiclass text tasks | completed | not recorded | [run](../runs/X339-dev-001/README.md) · [protocol](real-pipeline-transfer-protocol.md) |
 | X340 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Raw label-max softmax; Laplace-smoothed constant calibration accuracy. | Calibrate actual frozen model label logits on disjoint natural-text evidence | planned | — | planned; no run |
 | X341 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q06 Contin… | Reset and screened search with separate vectorizer per candidate; matched reset with reuse. | Exact local feature-matrix reuse in real text pipeline selection | planned | — | planned; no run |
+| X342 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | One-call four-choice base; permutation-only two-call agreement; standalone augmented and permutation+aug controls. | Matched permutation and abstention-option stability on real small models | planned | — | planned; no run |
