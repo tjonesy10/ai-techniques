@@ -1,0 +1,46 @@
+{
+  "agent_logs": {
+    "fit_rows": 47,
+    "loo_brier": {
+      "cross_key": 0.303517151541,
+      "key_prior": 0.331730525325,
+      "naive_bayes": 0.488236938362,
+      "pooled": 0.260450233985,
+      "same_key": 0.369708165288
+    },
+    "selected": "pooled"
+  },
+  "content_moderation": {
+    "fit_rows": 70,
+    "loo_brier": {
+      "cross_key": 0.238192419825,
+      "key_prior": 0.247140536958,
+      "naive_bayes": 0.376211991655,
+      "pooled": 0.244471826365,
+      "same_key": 0.254852388334
+    },
+    "selected": "cross_key"
+  },
+  "education_grading": {
+    "fit_rows": 30,
+    "loo_brier": {
+      "cross_key": 0.272108843537,
+      "key_prior": 0.329241875696,
+      "naive_bayes": 0.319485489093,
+      "pooled": 0.252825514576,
+      "same_key": 0.391174494427
+    },
+    "selected": "pooled"
+  },
+  "finance_ops": {
+    "fit_rows": 51,
+    "loo_brier": {
+      "cross_key": 0.259303721489,
+      "key_prior": 0.300176745252,
+      "naive_bayes": 0.325371831015,
+      "pooled": 0.25954487738,
+      "same_key": 0.308734014605
+    },
+    "selected": "cross_key"
+  }
+}
