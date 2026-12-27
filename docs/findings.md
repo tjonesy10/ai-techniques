@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 396 |
+| `experiments` | 397 |
 | `discoveries` | 45 |
-| `runs` | 391 |
-| `preregistrations` | 396 |
+| `runs` | 392 |
+| `preregistrations` | 397 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 396 (7 planned, 60 development completed, 47 held-out completed). Runs: 391 (380 completed, 10 aborted).
+Experiments: 397 (7 planned, 60 development completed, 47 held-out completed). Runs: 392 (381 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -456,3 +456,4 @@ A negative result is retained; it is not a missing experiment.
 | X394 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | X391 literal grammar; query-only extension; both extended parsers | Source-preserving memory paraphrase boundary | completed | not recorded | [protocol](mrcr-paraphrase-boundary.md) |
 | X395 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Flat BM25, density BM25, metadata BM25; candidate metadata plus neighboring-window RRF | LoCoMo multi-scale conversation evidence retrieval | completed | not recorded | [protocol](locomo-multiscale-evidence.md) |
 | X396 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Full-session BM25; max-turn BM25; neighboring-turn score propagation | Single-index contextual retrieval transfer to LongMemEval | completed | not recorded | [protocol](longmemeval-neighbor-propagation.md) |
+| X397 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Cap; cap+monotonicity; exact incremental charged total; full ordered receipt conformance. | Exact orchestration accounting and receipt mutation conformance | completed | not recorded | [protocol](orchestration-accounting-mutations.md) |

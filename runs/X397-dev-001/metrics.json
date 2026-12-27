@@ -1,0 +1,167 @@
+{
+  "arm_cpu": {
+    "cap": 0.00874854399999836,
+    "exact_cost": 0.007338290000000636,
+    "monotonic": 0.0086610210000031,
+    "receipt": 0.012960971000000265
+  },
+  "audit_cpu": 0.582487219,
+  "audited": 3584,
+  "combined_cpu": 0.686862287,
+  "corruptions": {
+    "digest": true,
+    "flag": true,
+    "trace": true
+  },
+  "counts": {
+    "39701": {
+      "cap": {
+        "invalid": 1536,
+        "invalid_accepted": 1152,
+        "valid": 256,
+        "valid_accepted": 256
+      },
+      "exact_cost": {
+        "invalid": 1536,
+        "invalid_accepted": 640,
+        "valid": 256,
+        "valid_accepted": 256
+      },
+      "monotonic": {
+        "invalid": 1536,
+        "invalid_accepted": 896,
+        "valid": 256,
+        "valid_accepted": 256
+      },
+      "receipt": {
+        "invalid": 1536,
+        "invalid_accepted": 0,
+        "valid": 256,
+        "valid_accepted": 256
+      }
+    },
+    "39702": {
+      "cap": {
+        "invalid": 1536,
+        "invalid_accepted": 1152,
+        "valid": 256,
+        "valid_accepted": 256
+      },
+      "exact_cost": {
+        "invalid": 1536,
+        "invalid_accepted": 640,
+        "valid": 256,
+        "valid_accepted": 256
+      },
+      "monotonic": {
+        "invalid": 1536,
+        "invalid_accepted": 896,
+        "valid": 256,
+        "valid_accepted": 256
+      },
+      "receipt": {
+        "invalid": 1536,
+        "invalid_accepted": 0,
+        "valid": 256,
+        "valid_accepted": 256
+      }
+    }
+  },
+  "family_invalid_accepts": {
+    "double_retry": {
+      "cap": 256,
+      "exact_cost": 0,
+      "monotonic": 256,
+      "receipt": 0
+    },
+    "duplicate_receipt": {
+      "cap": 256,
+      "exact_cost": 256,
+      "monotonic": 256,
+      "receipt": 0
+    },
+    "exceed_cap": {
+      "cap": 0,
+      "exact_cost": 0,
+      "monotonic": 0,
+      "receipt": 0
+    },
+    "intact": {
+      "valid": 256
+    },
+    "missing_receipt": {
+      "cap": 256,
+      "exact_cost": 256,
+      "monotonic": 256,
+      "receipt": 0
+    },
+    "negative": {
+      "cap": 0,
+      "exact_cost": 0,
+      "monotonic": 0,
+      "receipt": 0
+    },
+    "noop": {
+      "valid": 256
+    },
+    "overcharge": {
+      "cap": 256,
+      "exact_cost": 0,
+      "monotonic": 256,
+      "receipt": 0
+    },
+    "overwrite": {
+      "cap": 256,
+      "exact_cost": 0,
+      "monotonic": 0,
+      "receipt": 0
+    },
+    "reorder": {
+      "cap": 256,
+      "exact_cost": 256,
+      "monotonic": 256,
+      "receipt": 0
+    },
+    "truncate": {
+      "cap": 0,
+      "exact_cost": 0,
+      "monotonic": 0,
+      "receipt": 0
+    },
+    "undercharge": {
+      "cap": 256,
+      "exact_cost": 0,
+      "monotonic": 0,
+      "receipt": 0
+    },
+    "wrong_amount": {
+      "cap": 256,
+      "exact_cost": 256,
+      "monotonic": 256,
+      "receipt": 0
+    },
+    "wrong_id": {
+      "cap": 256,
+      "exact_cost": 256,
+      "monotonic": 256,
+      "receipt": 0
+    }
+  },
+  "gates": {
+    "39701_exact_gain": true,
+    "39701_receipt_gain": true,
+    "39701_valid": true,
+    "39701_zero_false": true,
+    "39702_exact_gain": true,
+    "39702_receipt_gain": true,
+    "39702_valid": true,
+    "39702_zero_false": true,
+    "cap_misses_cost": true,
+    "cpu": true,
+    "independent_audit": true
+  },
+  "generation_cpu": 0.5550145949999999,
+  "receipt_digest": "a580d17182a10f7c908950cea7f830890a08c95c1c199b42bd7e95e500d082cd",
+  "rss_kib": 36480,
+  "wall_seconds": 0.6868996559999232
+}
