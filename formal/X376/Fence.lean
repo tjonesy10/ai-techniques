@@ -17,7 +17,12 @@ theorem accepted_requires (s out : ReleaseState) (w token proof : Nat)
     (h : publish s w token proof = some out) :
     Eligible s w token proof ∧ out.effect = some token ∧ out.receipt = some token := by
   unfold publish at h
-  split at h <;> simp_all
+  split at h
+  · rename_i eligible
+    injection h with eqOut
+    subst out
+    exact ⟨eligible, rfl, rfl⟩
+  · simp at h
 
 theorem stale_rejected (s : ReleaseState) (w token proof : Nat)
     (h : token ≠ s.epoch) : publish s w token proof = none := by

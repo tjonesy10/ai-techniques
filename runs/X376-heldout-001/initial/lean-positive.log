@@ -1,0 +1,10 @@
+Fence.lean:18:85: error: unsolved goals
+case isTrue
+s out : ReleaseState
+w token proof : Nat
+h✝ : Eligible s w token proof
+h : { epoch := token, owner := some w, effect := some token, receipt := some token } = out
+⊢ Eligible s w token token ∧ out.effect = some token ∧ out.receipt = some token
+'accepted_requires' depends on axioms: [propext, sorryAx]
+'stale_rejected' depends on axioms: [propext]
+'no_second_publication' depends on axioms: [propext, sorryAx]
