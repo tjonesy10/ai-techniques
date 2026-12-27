@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 273 |
+| `papers` | 276 |
 | `techniques` | 278 |
 | `results` | 275 |
 | `limitations` | 225 |
 | `artifacts` | 123 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 373 |
+| `experiments` | 376 |
 | `discoveries` | 41 |
 | `runs` | 366 |
-| `preregistrations` | 373 |
+| `preregistrations` | 376 |
 | `replications` | 5 |
 | `frontier_points` | 539 |
 
-Experiments: 373 (9 planned, 60 development completed, 47 held-out completed). Runs: 366 (355 completed, 10 aborted).
+Experiments: 376 (12 planned, 60 development completed, 47 held-out completed). Runs: 366 (355 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -433,3 +433,6 @@ A negative result is retained; it is not a missing experiment.
 | X371 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Full short-circuit recomputation, exact affected-scope indexing, predicate witness subscription and blind cache. | Event-driven decision memory with shared flight state and changing policy | completed | not recorded | [run](../runs/X371-heldout-001/README.md) · [protocol](airline-event-dependency-protocol.md) |
 | X372 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | No evidence vs current closure vs prior-selection refresh, same 6 queries and two label orders on both actual models. | Actual Dory and Inkling reading of revision-aware evidence | planned | — | planned; no run |
 | X373 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Unordered path permutations; prior selection refresh and stale; direct one-cue exact lookup. | Strict text-to-path compiler for a revisable symbolic memory | planned | — | planned; no run |
+| X374 | — | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Marginal activity, persistence, directly-follows automaton, and fixed support-5 variable-order backoff. | Compact next-activity trajectory predictors across public agent tasks | planned | — | planned; no run |
+| X375 | — | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Blind update of disposable release ref versus independently checked atomic compare-and-swap and receipt. | Atomic verified Git release and receipt gate for bounded software-factory tickets | planned | — | planned; no run |
+| X376 | — | — | Q07 Persistent work; Q09 Initiative and coordination; Q10 Trust and control; Q1… | Correct finite model against stale-authority and split-receipt mutants; Lean positive theorems against false stale-publish claim. | TLA+ finite fencing model and Lean publication proof | planned | — | planned; no run |

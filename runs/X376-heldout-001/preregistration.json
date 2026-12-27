@@ -1,0 +1,14 @@
+{
+  "analysis_plan": "# X376: Formal model and theorem checks for a fenced publication\n\nUse official pinned TLC 1.8.0 and Lean 4.37.1, no paid compute or external effects. Two workers, maximum epochs 2 and 3, one publication. Expiry preserves previously verified worker tokens. Claim increments the epoch and assigns authority. Verification requires current owner and token; publication requires matching verified token and authority, and writes effect and receipt together. Compare finite correct TLA+ model with two separate mutants (omit current authority; split receipt from effect). Enumerate reachable states with TLC, deadlock checking disabled because a completed task may terminate. Check type, no stale owner/token, verified proof and atomic receipt invariants. No liveness claim.\n\nLean encodes local publication as a pure function returning an optional next state. Prove that acceptance implies eligibility, exact effect and receipt; stale token cannot publish; repeat publication cannot succeed. Use kernel-checked proofs, inspect axioms, and require an intentionally false concrete stale-publish theorem to fail with an actual proof error rather than syntax/import failure. The Lean theorem is about the defined function, not Python or Git equivalence. Freeze files before checking. Record versions, hashes, exact commands, statuses and TLC state counts/counterexamples. Success: two good configurations pass all invariants, stale and split mutants violate designated invariants, all three Lean theorems accepted without sorryAx or new axioms, false proof rejected. Time cap 60 seconds per command, no tuning model or theorem after outcomes; corrections for actual implementation defects must be recorded. No general production, liveness, security, or unbounded protocol proof.\n",
+  "baseline": "Correct finite model against stale-authority and split-receipt mutants; Lean positive theorems against false stale-publish claim.",
+  "experiment_id": "X376",
+  "frozen_hash": "7b63e10d6232d0e854ba85135d249a13c474f36c50e0dd870c88855804b7b4c6",
+  "heldout_split": "Fixed two worker model with epoch bounds 2 and 3; stale and split mutants; false concrete theorem.",
+  "hypothesis": "Independent finite interleaving checks and a kernel-checked local publication predicate reject stale authority and partial receipts.",
+  "id": "PRE-X376",
+  "primary_metric": "TLC statuses/states/violated invariants; Lean proof statuses, axioms and negative rejection.",
+  "protocol_path": "docs/formal-fencing-protocol.md",
+  "registered_at": "2026-12-27T03:45:47.691370+00:00",
+  "registration_kind": "contemporaneous",
+  "success_threshold": "Both finite correct configurations pass; both mutants fail designated invariants; three local theorems pass; false theorem rejected."
+}
