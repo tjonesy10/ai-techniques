@@ -2,7 +2,8 @@
 import argparse,collections,hashlib,json,math,statistics
 from pathlib import Path
 from tools.x362_counterfactual_world import load as source_load,parse,Invalid,solve,audit_solve
-from tools.x344_answerability_interface import run as run_llm,STATES,BACKENDS
+from tools.x344_answerability_interface import STATES,BACKENDS
+from tools.x363_model_runner import run as run_llm
 from tools.x354_probability_forecast import restricted_prob
 ROOT=Path(__file__).resolve().parents[1];DEST=ROOT/"runs/X363-heldout-001"
 SALT="x363-causal:"
