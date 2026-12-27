@@ -35,3 +35,7 @@ Do not infer collective intelligence merely from agent count. No actual persiste
 **Limits:** Five hardest ProgramBench tasks, selected extreme case; equal nominal agent-hours (96), not equal realized tokens, model calls or actual cost. ProgramBench average test-pass rate is not fraction of fully completed or accepted tasks. No reported uncertainty or replicated ProgramBench seeds in text; DeepSWE three seeds, 20 hardest tasks, fixed wall-time with team size increasing total agent-hours. Version changes jointly lifecycle and suggestions; no isolated attribution. Claude multi-agent costs exceed $2,000 per task; not evidence small-team hobby economics, tiny-model transfer, or safety.
 
 For this lab: test the two mechanisms separately with fixed total compute, authenticated ownership, versioned accepted artifacts, no auto-publication by untrusted suggestion, and independently scored end-to-end outcomes. A central owner of integrity and budget can coexist with decentralized task discovery.
+
+## Agent-native swarm engineering
+
+See [swarm engineering practitioner review](swarm-engineering-review.md) for an orthogonal comparison of tool audience, delegation and coordination. Test whether typed interfaces and shared evidence permit smaller models to achieve the same independently accepted outcome, not whether a larger uncontrolled swarm can spend more compute. The author's colony downtime illustrates why recovery, authorization and common-mode verification remain central evaluation criteria.
