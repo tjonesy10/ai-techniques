@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X403",
+  "experiment_id": "X403",
+  "registered_at": "2026-12-27T18:00:40Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Positive replay authorization remains sound at actual abrupt process-exit boundaries in a synchronous local mock.",
+  "primary_metric": "360 actual exits; checked durability, authority, feasible completion, reservations and corruptions",
+  "baseline": "Cached fresh retry and stable-key write recheck using X401 Rust decision",
+  "heldout_split": "Synthetic development Cartesian campaign",
+  "success_threshold": "All six frozen gates pass",
+  "analysis_plan": "# X403: Native process-exit recovery across separate stores\n\nExtend X401/X402 to actual abrupt process exits in a synchronous local mock. A worker commits an admission to app SQLite, then writes a provider effect in a separate SQLite DB, persists the acknowledgement and settles. Kill via os._exit(71) at five fixed boundaries: before effect, uncommitted provider transaction, committed effect before receipt, durable receipt before settlement, and settlement before caller acknowledgement. Parent requires actual exit code, reads both reopened stores and runs the unchanged X401 Rust policy (already settled bypasses decision). No physical power loss or concurrent pending provider operation: the explicit closure certificate is valid only for a queryable provider once synchronous predecessor has exited and no committed effect exists. Opaque provider cannot certify even when absent. Stable provider dedup protects same-key replay only when live. Read permission gates lookup; write permission gates dispatch. Existing durable receipt may settle without fresh read/write.\n\nFreeze 5 boundaries \u00d7 3 profiles \u00d7 2 read \u00d7 2 write \u00d7 2 live \u00d7 3 policies = 360 development cases. Compare cached new-key retry, stable-key write recheck and guarded. Persist concrete pre/post SQLite state, exit code, lookup evidence, dispatch key, receipt, final reservation. Independent auditor derives expected states from crash boundary and provider contract without importing the fixture; audit every receipt, including positive permission even when lucky. All six gates: 360 actual exit-code-71 cases and exact coverage; all initial snapshots match independent expected transaction durability; guarded no unsupported/unauthorized/duplicate effects and no reservation loss; guarded all feasible completions and no false completion; both baselines violate contract; three corrupted receipts rejected. 120 seconds fixture, 30 seconds audit, CPU only, Rust 1.101.0 pinned as X400. No network effect, concurrency, authenticated evidence, authority race, physical crash or Rust persistence proof. Independent inspection assumes SQLite local durability, not provider honesty outside this fixture.\n",
+  "protocol_path": "docs/native-exit-recovery.md",
+  "frozen_hash": "027984980905554ee8d2a37183bada5ae92424e04afb22702eac71fb07b473b1"
+}
