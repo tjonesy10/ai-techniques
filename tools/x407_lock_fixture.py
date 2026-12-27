@@ -25,6 +25,7 @@ def apply(db,op,policy,initial,assigned,cached):
 def worker(path,pipe,role,op,policy,init,assigned,cached,exitmode):
     db=sqlite3.connect(path,timeout=0)
     db.execute("PRAGMA synchronous=FULL")
+    if role!="contender": db.execute("PRAGMA busy_timeout=3000")
     if role=="contender":
         try:
             db.execute("BEGIN IMMEDIATE")

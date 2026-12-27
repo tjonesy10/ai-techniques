@@ -1,0 +1,4 @@
+Initial frozen fixture exited 1, before the full corpus was scored.
+Holder ForkProcess-595, db.commit(): sqlite3.OperationalError: database is locked.
+Parent recv(a) expected normal commit acknowledgement; EOFError.
+The holder used busy timeout zero, appropriate for the contender's explicit contention probe but not for the holder's commit, which needs an exclusive lock in rollback-journal mode. Exact cause of transient commit lock is not established. Preserve partial histories. Repair: set holder/third busy_timeout to 3000 ms while retaining contender's timeout-zero first probe; no change to case matrix, transition or acceptance gates.
