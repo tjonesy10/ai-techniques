@@ -190,3 +190,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 ## Benchmark evaluation portfolio (2026-12-27)
 
 [Evaluation portfolio](evaluation-portfolio.md) screens the maintainer's frontier benchmark and index leads against official methodologies, with dated version/access constraints. Prioritize BEAM 100K first, then MemoryAgentBench/BABILong scaling, MemoryArena interdependent tasks and rolling LiveCodeBench/reviewed CPU terminal tasks. Eight new Hugging Face pins distinguish public metadata, licensed data and gated frontier references. These are evaluation-only resources; no new scores or runs are implied.
+
+## CFQ compositional question interpretation
+
+- [CFQ MCD1](https://huggingface.co/datasets/google-research-datasets/cfq/tree/6627f9390245fe11ef09f349b82f6c89f577aabf), [original paper](https://arxiv.org/abs/1912.09713); source-declared CC-BY-4.0. [Pinned files and hashes](../benchmarks/cfq/x387-source.json). Synthetic compositional split, useful for measuring exact typed relation combinations before graph binding, not frontier or unrestricted natural language. [X387](../runs/X387-heldout-001/README.md) tested a selected MCD1 training/test sample; do not reuse the test sample as held-out after tuning.

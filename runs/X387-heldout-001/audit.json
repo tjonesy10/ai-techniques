@@ -1,0 +1,39 @@
+{
+  "audit_cpu": 1.1183015200000002,
+  "corruptions": {
+    "altered_neighbor": true,
+    "negative_count": true,
+    "unknown_atom": true
+  },
+  "counts": {
+    "factorized": {
+      "bytes": 220640,
+      "exact": 432,
+      "gold_atoms": 7707,
+      "matched_atoms": 5270,
+      "predicted_atoms": 5899,
+      "total": 1000,
+      "unseen": 931,
+      "unseen_exact": 372
+    },
+    "nearest": {
+      "bytes": 195507,
+      "exact": 5,
+      "gold_atoms": 7707,
+      "matched_atoms": 3328,
+      "predicted_atoms": 7000,
+      "total": 1000,
+      "unseen": 931,
+      "unseen_exact": 0
+    }
+  },
+  "errors": [],
+  "gates": {
+    "cpu": false,
+    "exact_gain": true,
+    "integrity": true,
+    "precision": true,
+    "recall": true,
+    "unseen_exact": true
+  }
+}
