@@ -1,0 +1,119 @@
+{
+  "a": {
+    "seed": 37701,
+    "stats": {
+      "addition": {
+        "cpu_s": 0.046876061,
+        "evaluations": 7901,
+        "false": 239,
+        "missed": 0
+      },
+      "cone": {
+        "cpu_s": 0.06282336700000088,
+        "evaluations": 9591,
+        "false": 0,
+        "missed": 0
+      },
+      "full": {
+        "cpu_s": 0.330460019,
+        "evaluations": 797067,
+        "false": 0,
+        "missed": 0
+      },
+      "stale": {
+        "cpu_s": 8.000200000039814e-05,
+        "evaluations": 6581,
+        "false": 239,
+        "missed": 0
+      }
+    },
+    "index_cpu_s": 0.004778297000000001,
+    "peak_rss_kib": 21824,
+    "trace_sha256": "e03f0d6177fb596876f7aee5a40153c0186ee8d89b4cabf434f98609a723fe6a",
+    "trace_bytes": 18120841,
+    "process_timing": "\nreal\t0m0.910s\nuser\t0m0.694s\nsys\t0m0.216s\n",
+    "audit": {
+      "events": 120,
+      "nodes": 1559,
+      "comparisons": 187080,
+      "counts": {
+        "addition": [
+          239,
+          0
+        ],
+        "cone": [
+          0,
+          0
+        ],
+        "full": [
+          0,
+          0
+        ],
+        "stale": [
+          239,
+          0
+        ]
+      }
+    },
+    "route_evaluation_reduction": 0.9879671345068859
+  },
+  "b": {
+    "seed": 37702,
+    "stats": {
+      "addition": {
+        "cpu_s": 0.049591963999999836,
+        "evaluations": 7901,
+        "false": 246,
+        "missed": 0
+      },
+      "cone": {
+        "cpu_s": 0.07472884999999986,
+        "evaluations": 9436,
+        "false": 0,
+        "missed": 0
+      },
+      "full": {
+        "cpu_s": 0.3761397250000001,
+        "evaluations": 797101,
+        "false": 0,
+        "missed": 0
+      },
+      "stale": {
+        "cpu_s": 8.037900000028297e-05,
+        "evaluations": 6581,
+        "false": 246,
+        "missed": 0
+      }
+    },
+    "index_cpu_s": 0.0051704869999999944,
+    "peak_rss_kib": 21824,
+    "trace_sha256": "09abd9b2c4c8f9fbc27787c63951e612e12edeb959f36bba7adc522f7d725175",
+    "trace_bytes": 18119762,
+    "process_timing": "\nreal\t0m1.036s\nuser\t0m0.741s\nsys\t0m0.295s\n",
+    "audit": {
+      "events": 120,
+      "nodes": 1559,
+      "comparisons": 187080,
+      "counts": {
+        "addition": [
+          246,
+          0
+        ],
+        "cone": [
+          0,
+          0
+        ],
+        "full": [
+          0,
+          0
+        ],
+        "stale": [
+          246,
+          0
+        ]
+      }
+    },
+    "route_evaluation_reduction": 0.9881621024186396
+  },
+  "corrupted_report_rejected": true
+}

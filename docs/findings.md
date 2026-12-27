@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 305 |
-| `techniques` | 301 |
-| `results` | 298 |
-| `limitations` | 248 |
+| `papers` | 306 |
+| `techniques` | 302 |
+| `results` | 299 |
+| `limitations` | 249 |
 | `artifacts` | 123 |
 | `architectures` | 66 |
 | `relationships` | 69 |
 | `experiments` | 377 |
 | `discoveries` | 41 |
-| `runs` | 371 |
+| `runs` | 372 |
 | `preregistrations` | 377 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 377 (8 planned, 60 development completed, 47 held-out completed). Runs: 371 (360 completed, 10 aborted).
+Experiments: 377 (7 planned, 60 development completed, 47 held-out completed). Runs: 372 (361 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -436,4 +436,4 @@ A negative result is retained; it is not a missing experiment.
 | X374 | D | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Marginal activity, persistence, directly-follows automaton, and fixed support-5 variable-order backoff. | Compact next-activity trajectory predictors across public agent tasks | completed | not recorded | [protocol](trajectory-next-activity-protocol.md) |
 | X375 | D | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Blind update of disposable release ref versus independently checked atomic compare-and-swap and receipt. | Atomic verified Git release and receipt gate for bounded software-factory tickets | completed | not recorded | [protocol](git-release-gate-protocol.md) |
 | X376 | D | — | Q07 Persistent work; Q09 Initiative and coordination; Q10 Trust and control; Q1… | Correct finite model against stale-authority and split-receipt mutants; Lean positive theorems against false stale-publish claim. | TLA+ finite fencing model and Lean publication proof | completed | not recorded | [run](../runs/X376-heldout-001/README.md) · [protocol](formal-fencing-protocol.md) |
-| X377 | — | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q09 Initiat… | Full least fixed point versus stale cached, addition-only, reverse-cone repair. | Evidence packet route withdrawal with alternate supports | planned | — | planned; no run |
+| X377 | D | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q09 Initiat… | Full least fixed point versus stale cached, addition-only, reverse-cone repair. | Evidence packet route withdrawal with alternate supports | completed | not recorded | [protocol](evidence-route-closure-protocol.md) |
