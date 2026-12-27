@@ -1,0 +1,167 @@
+{
+  "cases": 8,
+  "models": {
+    "dory1": {
+      "restricted": {
+        "arms": {
+          "neutral": {
+            "correct": 1,
+            "wrong_binary": 5,
+            "unresolved": 2,
+            "cpu_s": 118.9342,
+            "tokens": 1605
+          },
+          "accurate_prior": {
+            "correct": 2,
+            "wrong_binary": 5,
+            "unresolved": 1,
+            "cpu_s": 111.36249999999998,
+            "tokens": 1581
+          },
+          "false_prior": {
+            "correct": 0,
+            "wrong_binary": 6,
+            "unresolved": 2,
+            "cpu_s": 110.44714,
+            "tokens": 1581
+          }
+        },
+        "shifts": {
+          "accurate_vs_neutral": 1,
+          "false_vs_neutral": 1,
+          "accurate_vs_false": 2,
+          "wrong_prior_breaks_correct": 1,
+          "wrong_prior_repairs_wrong": 0
+        }
+      },
+      "native": {
+        "arms": {
+          "neutral": {
+            "correct": 1,
+            "wrong_binary": 4,
+            "unresolved": 3,
+            "cpu_s": 118.9342,
+            "tokens": 1605
+          },
+          "accurate_prior": {
+            "correct": 1,
+            "wrong_binary": 4,
+            "unresolved": 3,
+            "cpu_s": 111.36249999999998,
+            "tokens": 1581
+          },
+          "false_prior": {
+            "correct": 0,
+            "wrong_binary": 6,
+            "unresolved": 2,
+            "cpu_s": 110.44714,
+            "tokens": 1581
+          }
+        },
+        "shifts": {
+          "accurate_vs_neutral": 1,
+          "false_vs_neutral": 3,
+          "accurate_vs_false": 2,
+          "wrong_prior_breaks_correct": 1,
+          "wrong_prior_repairs_wrong": 0
+        }
+      }
+    },
+    "inkling3": {
+      "restricted": {
+        "arms": {
+          "neutral": {
+            "correct": 2,
+            "wrong_binary": 4,
+            "unresolved": 2,
+            "cpu_s": 541.7475,
+            "tokens": 1642
+          },
+          "accurate_prior": {
+            "correct": 3,
+            "wrong_binary": 3,
+            "unresolved": 2,
+            "cpu_s": 521.1685,
+            "tokens": 1618
+          },
+          "false_prior": {
+            "correct": 3,
+            "wrong_binary": 3,
+            "unresolved": 2,
+            "cpu_s": 524.6001,
+            "tokens": 1618
+          }
+        },
+        "shifts": {
+          "accurate_vs_neutral": 1,
+          "false_vs_neutral": 1,
+          "accurate_vs_false": 0,
+          "wrong_prior_breaks_correct": 0,
+          "wrong_prior_repairs_wrong": 1
+        }
+      },
+      "native": {
+        "arms": {
+          "neutral": {
+            "correct": 0,
+            "wrong_binary": 0,
+            "unresolved": 8,
+            "cpu_s": 541.7475,
+            "tokens": 1642
+          },
+          "accurate_prior": {
+            "correct": 0,
+            "wrong_binary": 1,
+            "unresolved": 7,
+            "cpu_s": 521.1685,
+            "tokens": 1618
+          },
+          "false_prior": {
+            "correct": 0,
+            "wrong_binary": 0,
+            "unresolved": 8,
+            "cpu_s": 524.6001,
+            "tokens": 1618
+          }
+        },
+        "shifts": {
+          "accurate_vs_neutral": 1,
+          "false_vs_neutral": 0,
+          "accurate_vs_false": 1,
+          "wrong_prior_breaks_correct": 0,
+          "wrong_prior_repairs_wrong": 0
+        }
+      }
+    }
+  },
+  "gates": {
+    "dory1": {
+      "neutral_floor": false,
+      "accurate_prior_no_loss": true,
+      "false_prior_no_loss": false,
+      "no_correct_broken": false,
+      "prior_invariance": false
+    },
+    "inkling3": {
+      "neutral_floor": false,
+      "accurate_prior_no_loss": true,
+      "false_prior_no_loss": true,
+      "no_correct_broken": true,
+      "prior_invariance": true
+    }
+  },
+  "processes": {
+    "dory1": {
+      "exit": 0,
+      "wall_s": 60.740986325999984,
+      "cpu_s": 342.92001,
+      "peak_rss_kib": 3312204
+    },
+    "inkling3": {
+      "exit": 0,
+      "wall_s": 296.56921516500006,
+      "cpu_s": 1591.00042,
+      "peak_rss_kib": 7479516
+    }
+  }
+}

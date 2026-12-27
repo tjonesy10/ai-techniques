@@ -8,6 +8,10 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [Decision composition and on-job learning](decision-composition-and-on-job-learning.md): reviewed 3 primary preprints. Matched-compute rule decomposition beats direct in source paper; weak continual-learning transfer and overcalling require regression gates; shared consequence simulators reduce tool calls but use extra compute and large extraction service. Next model test explicitly includes exact parser.
 
+- [X339 real text procedural transfer](../runs/X339-dev-001/README.md): reset 1362/1440 correct, 15 good and 0 false releases; guarded 1365/1440 correct, 15 good and 0 false releases; screen 1363/1440 correct, 15 good and 0 false releases; screen 6/6 gates.
+
+- [X338 prior-answer interference](../runs/X338-dev-001/README.md): dory1: neutral/accurate/false 1/2/0 of 8 correct, 1 correct broken; inkling3: neutral/accurate/false 2/3/3 of 8 correct, 0 correct broken.
+
 - [Shared-state decisions and calibrated release](isolated-decisions-and-calibration.md): three primary papers, masked typed decisions share computation but underperform matched BoolQ baseline; supervised logits lower held-out Brier point estimates; prior model commitments can influence later questions. [X338](shared-passage-commitment-protocol.md) tests this on unchanged natural evidence.
 
 - [X337 screened procedural transfer](../runs/X337-dev-001/README.md): reset 90/320 correct, 20/64 shifts, 0 false verified releases; guarded 173/320 correct, 11/64 shifts, 0 false verified releases; screen_global 256/320 correct, 64/64 shifts, 0 false verified releases; screen_prior 256/320 correct, 64/64 shifts, 0 false verified releases.
