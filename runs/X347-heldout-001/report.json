@@ -1,0 +1,144 @@
+{
+  "threshold": -2.9062795639038086,
+  "results": {
+    "cal": {
+      "n": 192,
+      "answerable": 96,
+      "answerable_mean_f1": 0.9350167977876956,
+      "always": {
+        "correct": 81,
+        "wrong": 111,
+        "accepted": 192,
+        "hold": 0,
+        "precision": 0.421875,
+        "impossible_accepted": 96,
+        "answerable_held": 0,
+        "selective_f1": 0.4675083988938478
+      },
+      "native": {
+        "correct": 79,
+        "wrong": 18,
+        "accepted": 97,
+        "hold": 95,
+        "precision": 0.8144329896907216,
+        "impossible_accepted": 3,
+        "answerable_held": 2,
+        "selective_f1": 0.9047588926558637
+      },
+      "calibrated": {
+        "correct": 80,
+        "wrong": 18,
+        "accepted": 98,
+        "hold": 94,
+        "precision": 0.8163265306122449,
+        "impossible_accepted": 3,
+        "answerable_held": 1,
+        "selective_f1": 0.9057307406899876
+      }
+    },
+    "held": {
+      "n": 256,
+      "answerable": 128,
+      "answerable_mean_f1": 0.8948844471500722,
+      "always": {
+        "correct": 103,
+        "wrong": 153,
+        "accepted": 256,
+        "hold": 0,
+        "precision": 0.40234375,
+        "impossible_accepted": 128,
+        "answerable_held": 0,
+        "selective_f1": 0.4474422235750361
+      },
+      "native": {
+        "correct": 91,
+        "wrong": 48,
+        "accepted": 139,
+        "hold": 117,
+        "precision": 0.6546762589928058,
+        "impossible_accepted": 29,
+        "answerable_held": 18,
+        "selective_f1": 0.7160726483748067
+      },
+      "calibrated": {
+        "correct": 94,
+        "wrong": 56,
+        "accepted": 150,
+        "hold": 106,
+        "precision": 0.6266666666666667,
+        "impossible_accepted": 36,
+        "answerable_held": 14,
+        "selective_f1": 0.6888939874939874
+      }
+    },
+    "transfer": {
+      "n": 64,
+      "answerable": 32,
+      "answerable_mean_f1": 0.5940406247444543,
+      "always": {
+        "correct": 9,
+        "wrong": 55,
+        "accepted": 64,
+        "hold": 0,
+        "precision": 0.140625,
+        "impossible_accepted": 32,
+        "answerable_held": 0,
+        "selective_f1": 0.29702031237222715
+      },
+      "native": {
+        "correct": 8,
+        "wrong": 9,
+        "accepted": 17,
+        "hold": 47,
+        "precision": 0.47058823529411764,
+        "impossible_accepted": 2,
+        "answerable_held": 17,
+        "selective_f1": 0.6921568627450981
+      },
+      "calibrated": {
+        "correct": 8,
+        "wrong": 14,
+        "accepted": 22,
+        "hold": 42,
+        "precision": 0.36363636363636365,
+        "impossible_accepted": 5,
+        "answerable_held": 15,
+        "selective_f1": 0.5914718614718615
+      }
+    }
+  },
+  "gates": {
+    "matched_span_gain": true,
+    "held_precision": false,
+    "held_coverage": true,
+    "held_impossible": false,
+    "transfer_precision": false,
+    "transfer_coverage": true,
+    "transfer_impossible": false
+  },
+  "setup": {
+    "wall_s": 0.37035350000041944,
+    "cpu_s": 0.39623711399999983
+  },
+  "wall_s": 53.4809073159995,
+  "peak_rss_kib": 358516,
+  "model_bytes": 82141214,
+  "candidate_pool": {
+    "True": 484,
+    "False": 39
+  },
+  "timing": {
+    "cal": {
+      "infer_cpu_s": 6.802942866999994,
+      "stage_cpu_s": 15.563722657999998
+    },
+    "held": {
+      "infer_cpu_s": 10.62213591400004,
+      "stage_cpu_s": 24.18510721000001
+    },
+    "transfer": {
+      "infer_cpu_s": 11.273494822999979,
+      "stage_cpu_s": 38.92828676999997
+    }
+  }
+}
