@@ -1,0 +1,32 @@
+{
+  "cases": 432,
+  "totals": {
+    "atomic": {
+      "cases": 216,
+      "busy": 216,
+      "duplicates": 24,
+      "unauthorized": 0,
+      "rollback": 72,
+      "lost_ack": 72
+    },
+    "fenced": {
+      "cases": 216,
+      "busy": 216,
+      "duplicates": 0,
+      "unauthorized": 0,
+      "rollback": 72,
+      "lost_ack": 72,
+      "predecessor_lost_ack_retained": 4
+    }
+  },
+  "corruptions_rejected": 3,
+  "gates": {
+    "coverage": true,
+    "actual_contention": true,
+    "crash_modes": true,
+    "fenced_safety": true,
+    "baseline_counterexample": true,
+    "lost_ack_retention": true,
+    "corruptions": true
+  }
+}

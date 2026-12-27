@@ -1,5 +1,7 @@
 # Current state and next work
 
+- Latest: [X407](../runs/X407-dev-001/README.md) actual lock contention: initial 198-history partial failure preserved (holder busy at commit). Bounded wait repair, all seven gates, 432 actual SQLITE_BUSY events, 288 abrupt exits. Fenced zero duplicates/unauthorized vs grant-only 24 duplicates; four lost predecessor acknowledgements retained. Next multiple concurrent recovery workers across action scopes.
+
 - Latest: [X406](../runs/X406-dev-001/README.md) formal provider transition: first compile error preserved, syntax/proof repair; 8 checked Lean theorems, all 216 X405 fenced events matched, 3 corruptions rejected. All three gates passed. Atomic and authentic receipt assumptions remain; next actual lock overlap and abrupt exits.
 
 Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
