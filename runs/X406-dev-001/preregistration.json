@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X406",
+  "experiment_id": "X406",
+  "registered_at": "2026-12-27T19:32:01Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Atomic receipt and grant checks with generation fencing preserve authorized single-effect histories for arbitrary abstract operation lists and correspond to X405.",
+  "primary_metric": "Eight Lean theorems and 216 historical event comparisons",
+  "baseline": "X405 fenced actual-process trace",
+  "heldout_split": "Retrospective X405 fenced development corpus",
+  "success_threshold": "All three frozen gates",
+  "analysis_plan": "# X406: Formal provider-side recovery transition\n\nX405 measured transaction-boundary ordering in a local SQLite provider. Formalize the fenced arm as a pure Lean transition with a boolean current grant, integer generation, pending predecessor flag and a list of effect receipts. For a pending generation-zero predecessor, a commit requires grant, no receipt and generation zero. Recovery settles an existing receipt without a new write, denies when absent and unauthorized, otherwise increments generation and inserts one receipt. Authority assignment modifies only grant.\n\nProve preservation of at-most-one effect and authorized receipt provenance for any sequence of transitions from a valid state; receipt settlement, denial leaving state unchanged, nonzero generation blocking predecessor changes, assignment preserving effects, commit requiring grant, and concrete counterexample to denial implying closure. The historical receipt's original grant is assumed valid; no cryptographic or actual implementation proof. Arbitrary operation lists in this model are not arbitrary distributed database schedules. Lean 4.37.1 pinned; inspect theorem axioms; no sorryAx permitted.\n\nEnumerate the 72 previously frozen X405 fenced cases, 216 operation observations; independently compare every event result, current grant, generation and full effect list to stored X405 actual-process trace. This is retrospective correspondence, not new held-out generalization. Three gates: all eight theorems compile without sorryAx, all 216 events match, three deliberate missing/duplicate/altered outputs rejected. Freeze source, comparator and protocol before running. Proof compile and enumeration each limited to 60s, audit 30s. No paid compute or power measurement. Next test real lock overlap and process termination; this abstraction does not yet prove SQLite, Rust or external endpoint behavior.\n",
+  "protocol_path": "docs/formal-provider-fence.md",
+  "frozen_hash": "279c88bc9e398b7d5beb3faed7be13fff48c4738185da6a57428a3e6a4218b2f"
+}
