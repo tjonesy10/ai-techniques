@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 123 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 365 |
+| `experiments` | 366 |
 | `discoveries` | 41 |
-| `runs` | 360 |
-| `preregistrations` | 365 |
+| `runs` | 361 |
+| `preregistrations` | 366 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 365 (7 planned, 60 development completed, 47 held-out completed). Runs: 360 (349 completed, 10 aborted).
+Experiments: 366 (7 planned, 60 development completed, 47 held-out completed). Runs: 361 (350 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -425,3 +425,4 @@ A negative result is retained; it is not a missing experiment.
 | X363 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 Self-improvem… | Verbatim original text, both label orders; compare both frozen X362 symbolic interpretations separately. | Frozen Dory and Inkling: verbal versus explicit causal rules | completed | not recorded | [run](../runs/X363-heldout-001/README.md) · [protocol](causal-small-model-representation-protocol.md) |
 | X364 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 S… | Global, library-only, latest-only BM25, full archive vs leave-one-example-out. | Version-scoped documentation memory on real changing-library tasks | completed | not recorded | [run](../runs/X364-heldout-001/README.md) · [protocol](version-scoped-code-memory-protocol.md) |
 | X365 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 S… | Global cumulative, exact cumulative, exact latest, scoped revision; same 3 distinct attempts. | Outcome-bound scoped revisions on independent listing-derived policy stream | completed | not recorded | [run](../runs/X365-heldout-001/README.md) · [protocol](hidden-policy-revision-stream-protocol.md) |
+| X366 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Unchanged raw X359 interpreter vs strict format-only adapter. | Format-only transfer of frozen bounded interpreter to LiveCodeBench execution-v2 | completed | not recorded | [run](../runs/X366-heldout-001/README.md) · [protocol](livecodebench-format-transfer-protocol.md) |

@@ -50,6 +50,8 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X358 sampled outcome decision learning](../runs/X358-heldout-001/README.md): with 512 sampled labels, posterior MSE full 0.02780 vs fitted type 0.14383; masked 0.01003 vs 0.10091, 5/5 seeds both. Marginal wins only 2/5; 3/5 gates including audit. 184,320 held predictions, 2.92s total fit/predict/report CPU.
 
+- [X366 LiveCodeBench format transfer](../runs/X366-heldout-001/README.md): 0/479 emitted; input is a full call, not a keyword fragment. Original negative result preserved, audited 479 receipts; no accuracy conclusion or model run. Separate format correction next.
+
 - [X365 feedback-only scoped revision](../runs/X365-heldout-001/README.md): source order first try 178/200 → 191/200, accepted 197→200/200, stale first labels 15→2, attempts 230→213, 6/6 gates. 3,368 attempts independently replayed. Typed features/synthetic policies; no LLM comparison.
 
 - [X364 version-scoped documentation pointers](../runs/X364-heldout-001/README.md): full exact 89.8% vs library 85.6%; heldout target-example-out exact 51.9% vs library 54.0%; 97.8% fewer full candidate comparisons, 0/26 unknown emissions, 8/8 gates. Pointer relevance only.
