@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 69 |
 | `experiments` | 360 |
 | `discoveries` | 41 |
-| `runs` | 353 |
-| `preregistrations` | 359 |
+| `runs` | 354 |
+| `preregistrations` | 360 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 360 (9 planned, 60 development completed, 47 held-out completed). Runs: 353 (343 completed, 10 aborted).
+Experiments: 360 (8 planned, 60 development completed, 47 held-out completed). Runs: 354 (344 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -419,4 +419,4 @@ A negative result is retained; it is not a missing experiment.
 | X357 | D | — | Q04 Critical thinking; Q07 Persistent work; Q12 Self-improvement; Q13 Computati… | Original E5 base, exact priors, X354 common cohorts and uncalibrated fine-tuned checkpoint. | Compact decision encoder probability calibration and resource comparison | completed | not recorded | [run](../runs/X357-heldout-001/README.md) · [protocol](compact-decision-encoder-protocol.md) |
 | X358 | C | — | Q04 Critical thinking; Q08 World models; Q12 Self-improvement; Q13 Computationa… | Fitted global and type prevalence, discrete NB; exact oracle and type prior controls. | Sample-efficient structured probability learning and explicit marginalization | completed | not recorded | [run](../runs/X358-heldout-001/README.md) · [protocol](sampled-label-probability-learning-protocol.md) |
 | X359 | — | — | Q04 Critical thinking; Q06 Continual learning; Q12 Self-improvement; Q13 Comput… | Fixed short candidate, order-swapped Dory and Inkling restricted logits, full-source interpreter and counterfactual hybrid. | Actual code-output reasoning and safe bounded-interpreter routing | planned | — | planned; no run |
-| X360 | — | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q12 Self-im… | Fixed standard semantics, same interpreter; paired original standard control only. | Explicit programming semantics adaptation from formal rule text | planned | — | planned; no run |
+| X360 | D | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q12 Self-im… | Fixed standard semantics, same interpreter; paired original standard control only. | Explicit programming semantics adaptation from formal rule text | completed | not recorded | [run](../runs/X360-heldout-001/README.md) · [protocol](explicit-language-semantics-adapter-protocol.md) |

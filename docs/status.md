@@ -50,6 +50,8 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X358 sampled outcome decision learning](../runs/X358-heldout-001/README.md): with 512 sampled labels, posterior MSE full 0.02780 vs fitted type 0.14383; masked 0.01003 vs 0.10091, 5/5 seeds both. Marginal wins only 2/5; 3/5 gates including audit. 184,320 held predictions, 2.92s total fit/predict/report CPU.
 
+- [X360 explicit language semantics](../runs/X360-heldout-001/README.md): bounded formal rule extraction recovered 486/486 full stores across three paired regimes; fixed conventional semantics 162/162 standard, 4/162 swapped, 0/162 obfuscated. 154 wrong emitted stores under swap vs zero adapted. 7/7 gates, 486/486 independent formalism/normalized token alignment, 0.366s score CPU excluding loading and audit. Only 162 underlying programs and 3 specifications.
+
 - [X342 semantic option stability](../runs/X342-heldout-001/README.md): dory1: base 5/16, stable permutation 1, stable augmentation 1 correct; composite base/perm/aug 11/5/5, 3/6 gates; inkling3: base 6/16, stable permutation 4, stable augmentation 3 correct; composite base/perm/aug 10/2/3, 3/6 gates. 96 real forwards audited.
 
 - [X343 scoped selective-risk bounds](../runs/X343-dev-001/README.md): raw nominal 0.3, robust None, 2/6 gates; calibrated nominal 0.9, robust None, 2/6 gates. No deployment certification.
