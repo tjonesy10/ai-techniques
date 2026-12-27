@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 69 |
 | `experiments` | 358 |
 | `discoveries` | 40 |
-| `runs` | 352 |
+| `runs` | 353 |
 | `preregistrations` | 358 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 358 (8 planned, 60 development completed, 47 held-out completed). Runs: 352 (342 completed, 10 aborted).
+Experiments: 358 (7 planned, 60 development completed, 47 held-out completed). Runs: 353 (343 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -417,4 +417,4 @@ A negative result is retained; it is not a missing experiment.
 | X355 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | Same lexical nearest-neighbor probability scorer used independently on original/rewritten instructions. | Typed relation compilation versus repeated prose scoring | completed | not recorded | [run](../runs/X355-heldout-001/README.md) · [protocol](typed-relation-compilation-protocol.md) |
 | X356 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q11 Robustne… | Pooled domain prior and X355 cross-key lexical scorer, compare three typed specialists and fit-only selector. | Typed question identity and fit-only specialist selection | completed | not recorded | [run](../runs/X356-heldout-001/README.md) · [protocol](typed-question-routing-protocol.md) |
 | X357 | D | — | Q04 Critical thinking; Q07 Persistent work; Q12 Self-improvement; Q13 Computati… | Original E5 base, exact priors, X354 common cohorts and uncalibrated fine-tuned checkpoint. | Compact decision encoder probability calibration and resource comparison | completed | not recorded | [run](../runs/X357-heldout-001/README.md) · [protocol](compact-decision-encoder-protocol.md) |
-| X358 | — | — | Q04 Critical thinking; Q08 World models; Q12 Self-improvement; Q13 Computationa… | Fitted global and type prevalence, discrete NB; exact oracle and type prior controls. | Sample-efficient structured probability learning and explicit marginalization | planned | — | planned; no run |
+| X358 | C | — | Q04 Critical thinking; Q08 World models; Q12 Self-improvement; Q13 Computationa… | Fitted global and type prevalence, discrete NB; exact oracle and type prior controls. | Sample-efficient structured probability learning and explicit marginalization | completed | not recorded | [run](../runs/X358-heldout-001/README.md) · [protocol](sampled-label-probability-learning-protocol.md) |

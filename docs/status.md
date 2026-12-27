@@ -46,6 +46,8 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X357 compact decision encoder](../runs/X357-heldout-001/README.md): 244 actual forwards, fresh posterior MSE 0.7256 Verdict raw, 0.1301 calibrated, 0.3483 E5 raw, 0.1362 type prior; 4/5 gates.
 
+- [X358 sampled outcome decision learning](../runs/X358-heldout-001/README.md): with 512 sampled labels, posterior MSE full 0.02780 vs fitted type 0.14383; masked 0.01003 vs 0.10091, 5/5 seeds both. Marginal wins only 2/5; 3/5 gates including audit. 184,320 held predictions, 2.92s total fit/predict/report CPU.
+
 - [X342 semantic option stability](../runs/X342-heldout-001/README.md): dory1: base 5/16, stable permutation 1, stable augmentation 1 correct; composite base/perm/aug 11/5/5, 3/6 gates; inkling3: base 6/16, stable permutation 4, stable augmentation 3 correct; composite base/perm/aug 10/2/3, 3/6 gates. 96 real forwards audited.
 
 - [X343 scoped selective-risk bounds](../runs/X343-dev-001/README.md): raw nominal 0.3, robust None, 2/6 gates; calibrated nominal 0.9, robust None, 2/6 gates. No deployment certification.
