@@ -10,6 +10,8 @@ Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashbo
 
 - [Decision composition and on-job learning](decision-composition-and-on-job-learning.md): reviewed 3 primary preprints. Matched-compute rule decomposition beats direct in source paper; weak continual-learning transfer and overcalling require regression gates; shared consequence simulators reduce tool calls but use extra compute and large extraction service. Next model test explicitly includes exact parser.
 
+- [Continual research and evidence acquisition](continual-research-and-evidence-acquisition.md): three primary papers; target certification can reduce broad transfer, persistent research improves first solution but seldom final outcomes, and neural concept generalization can increase false positives. Next: guarded procedural transfer with held-out negative controls.
+
 - [X333 capacity-safe replay](../runs/X333-dev-001/README.md): 48 real forwards, preflight counts match all; dory1 full/card 4/4 correct, wrong 6/6, 5/6 gates; inkling3 full/card 4/4 correct, wrong 6/6, 5/6 gates. Cheap 9/12; context 1024 fixed actual Inkling overflow. Dory repeat raw 24/24, restricted 24/24. 96 audited choices.
 
 - [X331 observation cards](../runs/X331-dev-001/README.md): aborted full comparison; Dory 24 forwards, restricted full/card 4/12 each, lexical 9/12; card input -33.4% and case CPU -34.1%. Inkling first prompt 526 tokens exceeds 512; 4/24 over limit, no readout. Retry must preflight tokenized context.
