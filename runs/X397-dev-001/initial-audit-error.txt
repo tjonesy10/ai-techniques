@@ -1,0 +1,5 @@
+Initial freeze abe32427450c88bb7078a0d471a4a58088e43a87.
+Scoring completed; independent audit aborted before summary, on first valid case:
+tools/x397_accounting_audit.py line 52, per[f["family"]]["valid"] += int(arm == "cap")
+AttributeError: 'int' object has no attribute 'items'
+The per-family aggregation accidentally used a nested defaultdict of Counter rather than a defaultdict of Counter. Correct only accumulator container; preserve source, candidate, oracle, gates and all cases. Initial audit did not pass.

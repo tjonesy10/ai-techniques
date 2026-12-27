@@ -32,7 +32,7 @@ def main(src, dest):
     start = time.process_time()
     data = json.loads(Path(src).read_text())
     rows = collections.defaultdict(lambda: collections.defaultdict(lambda: {"valid": 0, "invalid": 0, "valid_accepted": 0, "invalid_accepted": 0}))
-    per = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.Counter()))
+    per = collections.defaultdict(collections.Counter)
     identities = set()
     receipts = []
     for rec in data["records"]:
