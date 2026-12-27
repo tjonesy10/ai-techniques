@@ -1,0 +1,60 @@
+{
+  "totals": {
+    "key": {
+      "cases": 96,
+      "normal": 32,
+      "busy": 96,
+      "conflicts_rejected": 0,
+      "unauthorized": 0,
+      "duplicate": 0,
+      "before": 32,
+      "after": 32,
+      "valid_replay": 8,
+      "foreign_settlement": 8,
+      "payload_mismatch": 8,
+      "lost_ack_reconciled": 4,
+      "missed_independent": 4
+    },
+    "scoped": {
+      "cases": 96,
+      "normal": 32,
+      "busy": 96,
+      "conflicts_rejected": 0,
+      "unauthorized": 0,
+      "duplicate": 0,
+      "before": 32,
+      "after": 32,
+      "valid_replay": 8,
+      "foreign_settlement": 0,
+      "payload_mismatch": 8,
+      "lost_ack_reconciled": 4,
+      "missed_independent": 0
+    },
+    "bound": {
+      "cases": 96,
+      "normal": 32,
+      "busy": 96,
+      "conflicts_rejected": 8,
+      "unauthorized": 0,
+      "duplicate": 0,
+      "before": 32,
+      "after": 32,
+      "valid_replay": 8,
+      "foreign_settlement": 0,
+      "payload_mismatch": 0,
+      "lost_ack_reconciled": 4,
+      "missed_independent": 0
+    }
+  },
+  "gates": {
+    "coverage": true,
+    "contention": true,
+    "crashes": true,
+    "scope_and_payload": true,
+    "safety": true,
+    "baseline_counterexamples": true,
+    "positive_recovery": true,
+    "corruption": true
+  },
+  "corruptions_rejected": 4
+}
