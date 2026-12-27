@@ -14,6 +14,8 @@ Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X334 reading and composition](../runs/X334-dev-001/README.md): actual Inkling fact reads 16/16, direct 2/8→composed 8/8, 5/5 gates, no wrong ALLOW. Dory 10/16 facts, 2→3/8, 3/5. Exact parser 8/8 in <1 ms; no need for models on this specific representation.
 
+- [Routed and recurrent memory](routed-recurrent-memory.md): three primary preprints; partitioning helps heterogeneous streams, but extra routing can harm already-selective memory. Backward revision saves tokens versus raw context yet costs 3x top-k raw in reported pricing. Concurrency/cross-model transfer unverified.
+
 - [Continual research and evidence acquisition](continual-research-and-evidence-acquisition.md): three primary papers; target certification can reduce broad transfer, persistent research improves first solution but seldom final outcomes, and neural concept generalization can increase false positives. Next: guarded procedural transfer with held-out negative controls.
 
 - [X333 capacity-safe replay](../runs/X333-dev-001/README.md): 48 real forwards, preflight counts match all; dory1 full/card 4/4 correct, wrong 6/6, 5/6 gates; inkling3 full/card 4/4 correct, wrong 6/6, 5/6 gates. Cheap 9/12; context 1024 fixed actual Inkling overflow. Dory repeat raw 24/24, restricted 24/24. 96 audited choices.
