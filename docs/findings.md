@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 120 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 345 |
+| `experiments` | 346 |
 | `discoveries` | 40 |
 | `runs` | 338 |
 | `preregistrations` | 344 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 345 (9 planned, 60 development completed, 47 held-out completed). Runs: 338 (328 completed, 10 aborted).
+Experiments: 346 (10 planned, 60 development completed, 47 held-out completed). Runs: 338 (328 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -405,3 +405,4 @@ A negative result is retained; it is not a missing experiment.
 | X343 | D | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | Empirical nominal threshold point-estimate; certificate known-only vs nominal vs robust; raw versus calibrated scores. | Scoped finite-sample selective risk bounds with explicit mixture shift | completed | not recorded | [run](../runs/X343-dev-001/README.md) · [protocol](scoped-risk-bounds-protocol.md) |
 | X344 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Two choice letter readout; constant class; article-disjoint fitted lexical overlap. | Actual semantic versus letter answerability interfaces on SQuAD2 matched contexts | planned | — | planned; no run |
 | X345 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Fixed heuristic over equal exact source span candidates, always answer and calibration-only gate. | Article-disjoint selective extractive span specialist | planned | — | planned; no run |
+| X346 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | First recognizable year per exact title, same question parser and comparison. | Typed temporal evidence boundary in public multi-hop film comparisons | planned | — | planned; no run |

@@ -126,6 +126,11 @@ See the [embeddings research track](embeddings.md) for six pinned public model c
 - **Resource ID:** R-musique. [Author repository](https://github.com/StonyBrookNLP/musique/tree/922ac98f19a201998dbdae6d7f2887a5258dbdeb), [paper](https://arxiv.org/abs/2108.00573v1). Official raw answerable dev from pinned data registry, 2,417 rows, SHA256 76eb07a2cd7b60b3336374a28097e90867f979791023f5626e7397dc2d083dd5. CC BY 4.0; oracle decompositions and answers excluded from scoring.
 - **Plan:** [X203](compositional-bridge-hybrid-protocol.md), frozen numerical ranker + bounded graph propagation versus separate components.
 
+## 2WikiMultihopQA temporal comparison evidence
+
+- **Resource ID:** R-2wiki. [Official mirror](https://huggingface.co/datasets/xanhho/2WikiMultihopQA/tree/612bc5039a457880d9e7d84c3b0a4cf154b70e4f), [author project](https://github.com/Alab-NII/2wikimultihop). Apache-2.0 declared; dev parquet 12,576 rows, exact SHA-256 c0d8b60b9026b728fb07ad74c5252a0f188f6942e8ba5c02df4dfa369502ea8d.
+- **Plan:** [X346](temporal-evidence-boundary-protocol.md) uses 47 structurally selected title-disjoint families across four evidence levels, without transmitting the labels to the runtime. Raw source text not redistributed.
+
 ## Vendor Onboarding long-horizon typed event tapes
 
 - **Resource ID:** R-vendor-onboarding. [Publisher dataset](https://huggingface.co/datasets/R0k1e/vendor-onboarding/tree/7f857193416eaddc5783a312c421a3589bb52441), [code](https://github.com/R0k1e/vendor-onboarding/tree/7f22e787933645f949a47539e99744948ed842f4), [paper](https://arxiv.org/abs/2612.11030v1). MIT. Three 14-day tapes (1,668 total events), acquired and pinned; [source hashes and information boundary](long-horizon-work-benchmarks.md). No third-party execution or paid model access; external fixture for source reconstruction, not full-agent performance yet.
