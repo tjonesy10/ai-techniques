@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 123 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 372 |
+| `experiments` | 373 |
 | `discoveries` | 41 |
 | `runs` | 366 |
-| `preregistrations` | 372 |
+| `preregistrations` | 373 |
 | `replications` | 5 |
 | `frontier_points` | 539 |
 
-Experiments: 372 (8 planned, 60 development completed, 47 held-out completed). Runs: 366 (355 completed, 10 aborted).
+Experiments: 373 (9 planned, 60 development completed, 47 held-out completed). Runs: 366 (355 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -432,3 +432,4 @@ A negative result is retained; it is not a missing experiment.
 | X370 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Current-graph closure vs prior selection then refresh, stale closure, current fact BM25 at matched record count. | Current relation closure on FactConsolidation held-out lengths | completed | not recorded | [run](../runs/X370-heldout-001/README.md) · [protocol](factconsolidation-current-closure-protocol.md) |
 | X371 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Full short-circuit recomputation, exact affected-scope indexing, predicate witness subscription and blind cache. | Event-driven decision memory with shared flight state and changing policy | completed | not recorded | [run](../runs/X371-heldout-001/README.md) · [protocol](airline-event-dependency-protocol.md) |
 | X372 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | No evidence vs current closure vs prior-selection refresh, same 6 queries and two label orders on both actual models. | Actual Dory and Inkling reading of revision-aware evidence | planned | — | planned; no run |
+| X373 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Unordered path permutations; prior selection refresh and stale; direct one-cue exact lookup. | Strict text-to-path compiler for a revisable symbolic memory | planned | — | planned; no run |
