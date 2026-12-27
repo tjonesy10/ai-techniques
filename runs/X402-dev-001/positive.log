@@ -1,0 +1,6 @@
+'retry_positive' depends on axioms: [propext]
+'settle_requires_receipt' depends on axioms: [propext]
+'deny_requires_closed' depends on axioms: [propext]
+'unresolved_hold' depends on axioms: [propext]
+'no_duplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'completion_equivalence' depends on axioms: [propext]

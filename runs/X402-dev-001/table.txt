@@ -1,0 +1,12 @@
+receipt|false|false|settle
+receipt|false|true|settle
+receipt|true|false|settle
+receipt|true|true|settle
+closed_absent|false|false|deny
+closed_absent|false|true|deny
+closed_absent|true|false|retry_same
+closed_absent|true|true|retry_same
+unknown|false|false|hold
+unknown|false|true|hold
+unknown|true|false|hold
+unknown|true|true|retry_same

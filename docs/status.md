@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X402 formal recovery authorization](../runs/X402-dev-001/README.md): six kernel-checked theorems with standard axioms, negative theorem rejected, 12/12 table and 96/96 prior guarded Rust decisions matched. Positive repeat authority retrospective audit: 68 cached, 27 stable, zero guarded unsupported attempts. All five gates. Conditional provider model, not verified external behavior. Next native process-exit campaign around provider/app persistence, then scope/freshness adversarial trials.
+
 - [X401 Rust recovery boundary](../runs/X401-dev-001/README.md): all six gates; guarded 96/96 conformant vs cached 36/96 and stable recheck 76/96; all 38 eligible immediate completions, four denials, 54 unknown reservations retained. 288 reconstructed histories and three corruptions checked. Local SQLite reopen fixture, not crash/concurrency proof. Next formalize positive retry authorization and exact recovery transition; native crash test follows.
 
 - [X400 Rust local charge correspondence](../runs/X400-dev-001/README.md): 5/5 gates; 4,536 normal transitions match actual X399 Lean digest and separate oracle; 6,144 endpoint transitions match arbitrary-precision oracle, including 310 rejected overflows; three corruptions and six malformed inputs rejected. Finite correspondence, not a proof of Rust. Next extend provider-side acknowledgement loss, read/write authority, delayed commitments and durable reconciliation; [four primary-paper reviews](recovery-runtime-optimization.md).

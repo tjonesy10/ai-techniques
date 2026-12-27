@@ -1,0 +1,26 @@
+{
+  "audit_exit": 0,
+  "corruption_rejected": true,
+  "enumerate_exit": 0,
+  "gates": {
+    "historical_correspondence": true,
+    "negative": true,
+    "positive_replay_audit": true,
+    "six_proofs": true,
+    "table_cases": true
+  },
+  "guarded_matches": 96,
+  "negative_exit": 1,
+  "positive_exit": 0,
+  "proof_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_theorems": 6,
+  "table_cases": 12,
+  "unsupported_retries": {
+    "cached": 68,
+    "stable": 27
+  }
+}
