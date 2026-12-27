@@ -22,6 +22,8 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X347 compact neural span transfer](../runs/X347-heldout-001/README.md): matched SQuAD2 always-exact 103/128 vs X345 learned 10/128 and lexical 8/128; calibrated held 94 correct/56 wrong, transfer 8/14; 3/7 gates, 512 actual reader forwards. Calibration threshold not adopted.
 
+- [Executable semantics and cost-aware routing](executable-semantics-and-routing-review.md): four primary papers; correct verdicts are not proofs, solver rewards require faithful encodings, timeout cascades trade sequential latency for simulated GPU-hour savings, and operator changes expose learned priors. X359 actual frozen model comparison underway.
+
 - [Probabilistic decisions and factorial composition](probabilistic-decision-and-factorial-composition-review.md): seven primary papers; exact uncertainty, reference-specific calibration, looped typed decisions and controlled architecture combinations.
 
 - [Faithful world models and decision readouts](faithful-world-models-and-decision-readouts.md): four primary papers; runnable POSGs can be structurally wrong, exact VM results require faithful serialization, answerable accuracy differs from abstention, and autonomous action differs from human prediction. Author evidence, not local replication.
