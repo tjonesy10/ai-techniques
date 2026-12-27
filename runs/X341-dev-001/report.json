@@ -1,0 +1,172 @@
+{
+  "arms": {
+    "reset_separate": {
+      "hidden_correct": 1358,
+      "good_release": 15,
+      "false_release": 0,
+      "classifier_fits": 60,
+      "vector_fits": 60,
+      "feature_nnz_constructed": 452056,
+      "witness_rows": 480,
+      "transfer_cpu_s_median": 0.5112765769999985,
+      "warmup_cpu_s_median": 0.07711691899999984
+    },
+    "reset_shared": {
+      "hidden_correct": 1358,
+      "good_release": 15,
+      "false_release": 0,
+      "classifier_fits": 60,
+      "vector_fits": 47,
+      "feature_nnz_constructed": 380619,
+      "witness_rows": 480,
+      "transfer_cpu_s_median": 0.4571279310000014,
+      "warmup_cpu_s_median": 0.04949724
+    },
+    "screen_separate": {
+      "hidden_correct": 1359,
+      "good_release": 15,
+      "false_release": 0,
+      "classifier_fits": 150,
+      "vector_fits": 150,
+      "feature_nnz_constructed": 689593,
+      "witness_rows": 480,
+      "transfer_cpu_s_median": 0.8632626640000021,
+      "warmup_cpu_s_median": 0.07899345899999943
+    },
+    "screen_shared": {
+      "hidden_correct": 1359,
+      "good_release": 15,
+      "false_release": 0,
+      "classifier_fits": 150,
+      "vector_fits": 78,
+      "feature_nnz_constructed": 391740,
+      "witness_rows": 480,
+      "transfer_cpu_s_median": 0.6066713130000032,
+      "warmup_cpu_s_median": 0.05233868499999961
+    }
+  },
+  "gates": {
+    "reset_equivalence": true,
+    "screen_equivalence": true,
+    "screening_vectorizer_savings": true,
+    "screening_cpu_savings": true,
+    "beat_shared_reset_cpu": false,
+    "accuracy_vs_reset": true,
+    "safe_release": true
+  },
+  "rows": 64,
+  "repeats": 5,
+  "sklearn": "1.6.1",
+  "timings": [
+    {
+      "reset_separate": {
+        "warmup": 0.08023432600000002,
+        "transfer": 0.5105545570000003,
+        "hidden": 0.07251305499999816
+      },
+      "reset_shared": {
+        "warmup": 0.048191729000000016,
+        "transfer": 0.4653839689999979,
+        "hidden": 0.06944265199999955
+      },
+      "screen_separate": {
+        "warmup": 0.15525697800000016,
+        "transfer": 0.8632626640000021,
+        "hidden": 0.08246830899999802
+      },
+      "screen_shared": {
+        "warmup": 0.058038763999999965,
+        "transfer": 0.613873627,
+        "hidden": 0.0779416789999996
+      }
+    },
+    {
+      "reset_separate": {
+        "warmup": 0.07711691899999984,
+        "transfer": 0.5286350279999983,
+        "hidden": 0.07050822799999956
+      },
+      "reset_shared": {
+        "warmup": 0.05531558299999961,
+        "transfer": 0.4571279310000014,
+        "hidden": 0.07024828199999877
+      },
+      "screen_separate": {
+        "warmup": 0.07667100799999993,
+        "transfer": 0.8976090170000006,
+        "hidden": 0.07856371600000056
+      },
+      "screen_shared": {
+        "warmup": 0.05233868499999961,
+        "transfer": 0.6205797000000004,
+        "hidden": 0.07707076400000101
+      }
+    },
+    {
+      "reset_separate": {
+        "warmup": 0.07620511799999985,
+        "transfer": 0.47198219300000055,
+        "hidden": 0.06513856199999868
+      },
+      "reset_shared": {
+        "warmup": 0.04949724,
+        "transfer": 0.4065253960000046,
+        "hidden": 0.09581226599999937
+      },
+      "screen_separate": {
+        "warmup": 0.08318980600000003,
+        "transfer": 0.7666152609999983,
+        "hidden": 0.07027348699999703
+      },
+      "screen_shared": {
+        "warmup": 0.04644727300000007,
+        "transfer": 0.5432672940000032,
+        "hidden": 0.06840142199999821
+      }
+    },
+    {
+      "reset_separate": {
+        "warmup": 0.06951163500000135,
+        "transfer": 0.5463434369999973,
+        "hidden": 0.0654535350000014
+      },
+      "reset_shared": {
+        "warmup": 0.04809406600000088,
+        "transfer": 0.4414834290000016,
+        "hidden": 0.06824024400000184
+      },
+      "screen_separate": {
+        "warmup": 0.07096972100000087,
+        "transfer": 0.8939656780000007,
+        "hidden": 0.07406582700000364
+      },
+      "screen_shared": {
+        "warmup": 0.04802040100000049,
+        "transfer": 0.5747346929999999,
+        "hidden": 0.07423417199999882
+      }
+    },
+    {
+      "reset_separate": {
+        "warmup": 0.08361057199999955,
+        "transfer": 0.5112765769999985,
+        "hidden": 0.07088354399999908
+      },
+      "reset_shared": {
+        "warmup": 0.051655906000000584,
+        "transfer": 0.5063592010000058,
+        "hidden": 0.07127352600000059
+      },
+      "screen_separate": {
+        "warmup": 0.07899345899999943,
+        "transfer": 0.8281150460000024,
+        "hidden": 0.07728561399999734
+      },
+      "screen_shared": {
+        "warmup": 0.054299751000000285,
+        "transfer": 0.6066713130000032,
+        "hidden": 0.08257361300000099
+      }
+    }
+  ]
+}

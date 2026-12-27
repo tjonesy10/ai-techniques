@@ -14,6 +14,10 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X340 frozen logit calibration](../runs/X340-dev-001/README.md): dory1: held 14/24, Brier 0.162→0.165 (constant 0.245), 0 accepted, 1/4 gates; inkling3: held 10/24, Brier 0.253→0.201 (constant 0.243), 0 accepted, 2/4 gates. 96 actual readouts audited; no deployment certificate.
 
+- [X343 scoped selective-risk bounds](../runs/X343-dev-001/README.md): raw nominal 0.3, robust None, 2/6 gates; calibrated nominal 0.9, robust None, 2/6 gates. No deployment certification.
+
+- [X341 exact feature reuse](../runs/X341-dev-001/README.md): screen shared/separate CPU 0.703×; shared screen/reset CPU 1.327×; 1359/1440 correct vs shared reset 1358; 6/7 gates; five repeated runs.
+
 - [Uncertainty, stability and certified deferral](uncertainty-stability-and-deferral.md): two-call stability has promising average risk reductions but permutation confounding; low ECE can coexist with near-random discrimination; abstention-option capture can destroy correct answers. Use independent certification data and explicit risk/coverage.
 
 - [Shared-state decisions and calibrated release](isolated-decisions-and-calibration.md): three primary papers, masked typed decisions share computation but underperform matched BoolQ baseline; supervised logits lower held-out Brier point estimates; prior model commitments can influence later questions. [X338](shared-passage-commitment-protocol.md) tests this on unchanged natural evidence.

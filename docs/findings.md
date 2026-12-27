@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 66 |
 | `experiments` | 343 |
 | `discoveries` | 40 |
-| `runs` | 335 |
+| `runs` | 337 |
 | `preregistrations` | 343 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 343 (10 planned, 60 development completed, 47 held-out completed). Runs: 335 (325 completed, 10 aborted).
+Experiments: 343 (8 planned, 60 development completed, 47 held-out completed). Runs: 337 (327 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -400,6 +400,6 @@ A negative result is retained; it is not a missing experiment.
 | X338 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Neutral earlier question without recorded answer; correct and incorrect prior-answer controls. | Prior-answer contamination on shared natural-language passages | completed | not recorded | [run](../runs/X338-dev-001/README.md) · [protocol](shared-passage-commitment-protocol.md) |
 | X339 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q06 Contin… | Four fresh full fits; previous-family first four fits; same exhaustive warmup. | Screened procedural transfer on real multiclass text tasks | completed | not recorded | [run](../runs/X339-dev-001/README.md) · [protocol](real-pipeline-transfer-protocol.md) |
 | X340 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Raw label-max softmax; Laplace-smoothed constant calibration accuracy. | Calibrate actual frozen model label logits on disjoint natural-text evidence | completed | not recorded | [run](../runs/X340-dev-001/README.md) · [protocol](frozen-logit-calibration-protocol.md) |
-| X341 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q06 Contin… | Reset and screened search with separate vectorizer per candidate; matched reset with reuse. | Exact local feature-matrix reuse in real text pipeline selection | planned | — | planned; no run |
+| X341 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q06 Contin… | Reset and screened search with separate vectorizer per candidate; matched reset with reuse. | Exact local feature-matrix reuse in real text pipeline selection | completed | not recorded | [run](../runs/X341-dev-001/README.md) · [protocol](shared-feature-reuse-protocol.md) |
 | X342 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | One-call four-choice base; permutation-only two-call agreement; standalone augmented and permutation+aug controls. | Matched permutation and abstention-option stability on real small models | planned | — | planned; no run |
-| X343 | — | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | Empirical nominal threshold point-estimate; certificate known-only vs nominal vs robust; raw versus calibrated scores. | Scoped finite-sample selective risk bounds with explicit mixture shift | planned | — | planned; no run |
+| X343 | D | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | Empirical nominal threshold point-estimate; certificate known-only vs nominal vs robust; raw versus calibrated scores. | Scoped finite-sample selective risk bounds with explicit mixture shift | completed | not recorded | [run](../runs/X343-dev-001/README.md) · [protocol](scoped-risk-bounds-protocol.md) |
