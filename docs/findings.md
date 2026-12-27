@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 123 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 380 |
+| `experiments` | 381 |
 | `discoveries` | 41 |
-| `runs` | 375 |
-| `preregistrations` | 380 |
+| `runs` | 376 |
+| `preregistrations` | 381 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 380 (7 planned, 60 development completed, 47 held-out completed). Runs: 375 (364 completed, 10 aborted).
+Experiments: 381 (7 planned, 60 development completed, 47 held-out completed). Runs: 376 (365 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -440,3 +440,4 @@ A negative result is retained; it is not a missing experiment.
 | X378 | D | — | Q13 Computational and operational efficiency; Q14 Cost-effectiveness; Q20 Capab… | Native contiguous NumPy BLAS; compare uncached and cached single-level Strassen. | Cached single-level Strassen CPU projections | completed | not recorded | [protocol](subcubic-cpu-protocol.md) |
 | X379 | D | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q19… | Slot-only prefix identity and terminal overwrite; compare writer-aware identity and read-only extension. | Writer-aware recurrent cache identity on synthetic causal attention | completed | not recorded | [protocol](looped-kv-prefix-protocol.md) |
 | X380 | D | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q19… | Naive slot-only cache identity, terminal overwrite, and additional depth-dependent recurrent state; compare writer-aware and read-only. | Multilayer cache provenance and hybrid state boundary | completed | not recorded | [protocol](looped-kv-multilayer-protocol.md) |
+| X381 | D | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | No memory, scoped ranking without veto, page-only negative veto, exact scope any-negative veto, full check (higher budget). | Defeasible experiential memory veto under scoped revision | completed | not recorded | [protocol](experiential-veto-protocol.md) |

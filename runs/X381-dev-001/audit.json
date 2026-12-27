@@ -1,0 +1,737 @@
+{
+  "rows": 3360,
+  "counts": {
+    "38101": {
+      "all": {
+        "no_memory": {
+          "n": 280,
+          "accepted": 205,
+          "checks": 431,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 280,
+          "accepted": 223,
+          "checks": 357,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 280,
+          "accepted": 68,
+          "checks": 185,
+          "invalid": 0,
+          "false_veto": 320
+        },
+        "exact_veto": {
+          "n": 280,
+          "accepted": 107,
+          "checks": 196,
+          "invalid": 0,
+          "false_veto": 240
+        },
+        "defeasible": {
+          "n": 280,
+          "accepted": 225,
+          "checks": 300,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 280,
+          "accepted": 240,
+          "checks": 1120,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "clean": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 37,
+          "checks": 55,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "changed": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 36,
+          "checks": 57,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 36,
+          "checks": 53,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 28,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 28,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 38,
+          "checks": 52,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "cross_scope": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 36,
+          "checks": 54,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 39,
+          "checks": 41,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 30,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 39,
+          "checks": 41,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 39,
+          "checks": 41,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "corrupt": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 35,
+          "checks": 57,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 0,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 0,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "contradictory": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 33,
+          "checks": 65,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 0,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 0,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "cold": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 28,
+          "checks": 63,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 28,
+          "checks": 63,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 28,
+          "checks": 63,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 28,
+          "checks": 63,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 28,
+          "checks": 63,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "blocked": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 80,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 80,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 24,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 24,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 24,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      }
+    },
+    "38102": {
+      "all": {
+        "no_memory": {
+          "n": 280,
+          "accepted": 192,
+          "checks": 451,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 280,
+          "accepted": 231,
+          "checks": 361,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 280,
+          "accepted": 74,
+          "checks": 192,
+          "invalid": 0,
+          "false_veto": 320
+        },
+        "exact_veto": {
+          "n": 280,
+          "accepted": 114,
+          "checks": 201,
+          "invalid": 0,
+          "false_veto": 240
+        },
+        "defeasible": {
+          "n": 280,
+          "accepted": 231,
+          "checks": 306,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 280,
+          "accepted": 240,
+          "checks": 1120,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "clean": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 34,
+          "checks": 62,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "changed": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 35,
+          "checks": 60,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 37,
+          "checks": 54,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 29,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 29,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 37,
+          "checks": 54,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "cross_scope": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 33,
+          "checks": 58,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 41,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 32,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 41,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 41,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "corrupt": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 24,
+          "checks": 65,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 0,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 0,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "contradictory": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 32,
+          "checks": 60,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 0,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 0,
+          "invalid": 0,
+          "false_veto": 80
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 40,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "cold": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 34,
+          "checks": 66,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 34,
+          "checks": 66,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 34,
+          "checks": 66,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 34,
+          "checks": 66,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 34,
+          "checks": 66,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 40,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      },
+      "blocked": {
+        "no_memory": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 80,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "scoped_rank": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 80,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "page_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 25,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "exact_veto": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 25,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "defeasible": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 25,
+          "invalid": 0,
+          "false_veto": 0
+        },
+        "check_all": {
+          "n": 40,
+          "accepted": 0,
+          "checks": 160,
+          "invalid": 0,
+          "false_veto": 0
+        }
+      }
+    }
+  },
+  "gates": {
+    "38101": {
+      "zero_false_veto": true,
+      "controls": true,
+      "quality": true,
+      "budget": true,
+      "valid": true,
+      "reference_gap": false
+    },
+    "38102": {
+      "zero_false_veto": true,
+      "controls": true,
+      "quality": true,
+      "budget": true,
+      "valid": true,
+      "reference_gap": true
+    }
+  },
+  "corrupt_rejected": true,
+  "gates_pass": false,
+  "score_cpu_seconds": 0.058178980000000005,
+  "score_rss_kib": 12828,
+  "audit_cpu_seconds": 0.09908547300000001,
+  "audit_rss_kib": 18380
+}
