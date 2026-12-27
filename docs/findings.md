@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 120 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 348 |
+| `experiments` | 349 |
 | `discoveries` | 40 |
 | `runs` | 342 |
-| `preregistrations` | 348 |
+| `preregistrations` | 349 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 348 (8 planned, 60 development completed, 47 held-out completed). Runs: 342 (332 completed, 10 aborted).
+Experiments: 349 (9 planned, 60 development completed, 47 held-out completed). Runs: 342 (332 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -408,3 +408,4 @@ A negative result is retained; it is not a missing experiment.
 | X346 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | First recognizable year per exact title, same question parser and comparison. | Typed temporal evidence boundary in public multi-hop film comparisons | completed | not recorded | [run](../runs/X346-heldout-001/README.md) · [protocol](temporal-evidence-boundary-protocol.md) |
 | X347 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | X345 lexical and 192-byte ranker on exact same SQuAD held panel; native null threshold and always-answer control on both sources. | INT8 compact neural extractive specialist with cross-source threshold transfer | completed | not recorded | [run](../runs/X347-heldout-001/README.md) · [protocol](compact-neural-span-transfer.md) |
 | X348 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative an… | Actual 82 MB INT8 extractor alone, native and X347 calibration-only threshold; identical bare passage answerability readout. | Actual compound compact extractive proposal and Dory/Inkling candidate verification | planned | — | planned; no run |
+| X349 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Current question only, always/native and frozen SQuAD threshold, cooking-only transfer versus same-domain fit; independent group bound. | History-aware compact text reader with source-local cluster calibration | planned | — | planned; no run |
