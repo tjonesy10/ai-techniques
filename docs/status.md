@@ -34,6 +34,10 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X352 stochastic world fidelity](../runs/X352-heldout-001/README.md): 45 archived models all mechanical, 40 direct, 35 expected signed outcome matches vs 29 full-distribution matches; 6 mean-only. 4/4 descriptive gates, no fresh inference.
 
+- [X348 compound verification](../runs/X348-heldout-001/README.md): 96 actual model forwards, dory1 verified 1 correct/4 wrong, 2/6 gates; inkling3 verified 1 correct/6 wrong, 1/6 gates.
+
+- [X353 exact posterior query value](../runs/X353-heldout-001/README.md): all 19,683 full assignments match independent inference; optimal query/stop policy beats five fixed/heuristic policies at nine synthetic costs; all four gates pass.
+
 - [X342 semantic option stability](../runs/X342-heldout-001/README.md): dory1: base 5/16, stable permutation 1, stable augmentation 1 correct; composite base/perm/aug 11/5/5, 3/6 gates; inkling3: base 6/16, stable permutation 4, stable augmentation 3 correct; composite base/perm/aug 10/2/3, 3/6 gates. 96 real forwards audited.
 
 - [X343 scoped selective-risk bounds](../runs/X343-dev-001/README.md): raw nominal 0.3, robust None, 2/6 gates; calibrated nominal 0.9, robust None, 2/6 gates. No deployment certification.

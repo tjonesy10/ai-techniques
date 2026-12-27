@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 69 |
 | `experiments` | 353 |
 | `discoveries` | 40 |
-| `runs` | 346 |
+| `runs` | 348 |
 | `preregistrations` | 353 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 353 (9 planned, 60 development completed, 47 held-out completed). Runs: 346 (336 completed, 10 aborted).
+Experiments: 353 (7 planned, 60 development completed, 47 held-out completed). Runs: 348 (338 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -407,9 +407,9 @@ A negative result is retained; it is not a missing experiment.
 | X345 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Fixed heuristic over equal exact source span candidates, always answer and calibration-only gate. | Article-disjoint selective extractive span specialist | completed | not recorded | [run](../runs/X345-heldout-001/README.md) · [protocol](source-span-selective-proposal.md) |
 | X346 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | First recognizable year per exact title, same question parser and comparison. | Typed temporal evidence boundary in public multi-hop film comparisons | completed | not recorded | [run](../runs/X346-heldout-001/README.md) · [protocol](temporal-evidence-boundary-protocol.md) |
 | X347 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | X345 lexical and 192-byte ranker on exact same SQuAD held panel; native null threshold and always-answer control on both sources. | INT8 compact neural extractive specialist with cross-source threshold transfer | completed | not recorded | [run](../runs/X347-heldout-001/README.md) · [protocol](compact-neural-span-transfer.md) |
-| X348 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative an… | Actual 82 MB INT8 extractor alone, native and X347 calibration-only threshold; identical bare passage answerability readout. | Actual compound compact extractive proposal and Dory/Inkling candidate verification | planned | — | planned; no run |
+| X348 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative an… | Actual 82 MB INT8 extractor alone, native and X347 calibration-only threshold; identical bare passage answerability readout. | Actual compound compact extractive proposal and Dory/Inkling candidate verification | completed | not recorded | [run](../runs/X348-heldout-001/README.md) · [protocol](compound-span-verification-protocol.md) |
 | X349 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Current question only, always/native and frozen SQuAD threshold, cooking-only transfer versus same-domain fit; independent group bound. | History-aware compact text reader with source-local cluster calibration | completed | not recorded | [run](../runs/X349-heldout-001/README.md) · [protocol](domain-local-span-calibration.md) |
 | X350 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Stagewise independent cut, current-only and history-only native and local fit on same X349 measured logits. | Joint current/history routing threshold selection at matched conditional cost | completed | not recorded | [run](../runs/X350-heldout-001/README.md) · [protocol](joint-context-routing-protocol.md) |
 | X351 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Independent mechanical validity and raw terminal-count comparison; direct normalized label-free and exact-name payoff matrices. | Downstream payoff and best-response fidelity in archived world models | completed | not recorded | [run](../runs/X351-heldout-001/README.md) · [protocol](world-model-payoff-fidelity-protocol.md) |
 | X352 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Mechanical validity and expected signed outcome equivalence versus full probability distribution fidelity. | Stochastic outcome distribution fidelity beyond expected return | completed | not recorded | [run](../runs/X352-heldout-001/README.md) · [protocol](world-model-stochastic-fidelity-protocol.md) |
-| X353 | — | — | Q04 Critical thinking; Q08 World models; Q09 Initiative and coordination; Q10 T… | No query, either factor once, both factors, uncertainty-band heuristic; author exact tables and independently enumerated world. | Exact posterior and evidence query value under explicit loss | planned | — | planned; no run |
+| X353 | C | — | Q04 Critical thinking; Q08 World models; Q09 Initiative and coordination; Q10 T… | No query, either factor once, both factors, uncertainty-band heuristic; author exact tables and independently enumerated world. | Exact posterior and evidence query value under explicit loss | completed | not recorded | [run](../runs/X353-heldout-001/README.md) · [protocol](exact-posterior-query-value-protocol.md) |
