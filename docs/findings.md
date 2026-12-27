@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 290 |
-| `techniques` | 286 |
-| `results` | 283 |
-| `limitations` | 233 |
+| `papers` | 297 |
+| `techniques` | 293 |
+| `results` | 290 |
+| `limitations` | 240 |
 | `artifacts` | 123 |
 | `architectures` | 66 |
 | `relationships` | 69 |
 | `experiments` | 376 |
 | `discoveries` | 41 |
-| `runs` | 370 |
+| `runs` | 371 |
 | `preregistrations` | 376 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 376 (8 planned, 60 development completed, 47 held-out completed). Runs: 370 (359 completed, 10 aborted).
+Experiments: 376 (7 planned, 60 development completed, 47 held-out completed). Runs: 371 (360 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -434,5 +434,5 @@ A negative result is retained; it is not a missing experiment.
 | X372 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | No evidence vs current closure vs prior-selection refresh, same 6 queries and two label orders on both actual models. | Actual Dory and Inkling reading of revision-aware evidence | completed | not recorded | [run](../runs/X372-heldout-001/README.md) · [protocol](factconsolidation-small-reader-protocol.md) |
 | X373 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Unordered path permutations; prior selection refresh and stale; direct one-cue exact lookup. | Strict text-to-path compiler for a revisable symbolic memory | completed | not recorded | [run](../runs/X373-heldout-001/README.md) · [protocol](factconsolidation-symbolic-path-protocol.md) |
 | X374 | D | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Marginal activity, persistence, directly-follows automaton, and fixed support-5 variable-order backoff. | Compact next-activity trajectory predictors across public agent tasks | completed | not recorded | [protocol](trajectory-next-activity-protocol.md) |
-| X375 | — | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Blind update of disposable release ref versus independently checked atomic compare-and-swap and receipt. | Atomic verified Git release and receipt gate for bounded software-factory tickets | planned | — | planned; no run |
+| X375 | D | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Blind update of disposable release ref versus independently checked atomic compare-and-swap and receipt. | Atomic verified Git release and receipt gate for bounded software-factory tickets | completed | not recorded | [protocol](git-release-gate-protocol.md) |
 | X376 | D | — | Q07 Persistent work; Q09 Initiative and coordination; Q10 Trust and control; Q1… | Correct finite model against stale-authority and split-receipt mutants; Lean positive theorems against false stale-publish claim. | TLA+ finite fencing model and Lean publication proof | completed | not recorded | [run](../runs/X376-heldout-001/README.md) · [protocol](formal-fencing-protocol.md) |

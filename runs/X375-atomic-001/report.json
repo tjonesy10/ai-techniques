@@ -1,0 +1,68 @@
+{
+  "alpha": {
+    "audit": {
+      "blind_invalid_effects": 144,
+      "blind_lost_commits": 24,
+      "campaign": "alpha",
+      "corrupted_report_rejected": true,
+      "fixtures": 24,
+      "gate_pass": true,
+      "invalid_rejected": 144,
+      "postcommit_exits": 48,
+      "precommit_exits": 48,
+      "receipt_conflicts": 26,
+      "recovered_retries": 48,
+      "stale_rejected": 24,
+      "valid_effects": 48,
+      "verified_rows": 336
+    },
+    "audit_timing": {
+      "cpu_s": 2.8845140000000002,
+      "exit": 0,
+      "peak_rss_kib": 12700,
+      "wall_s": 2.9716819589993975
+    },
+    "campaign_timing": {
+      "cpu_s": 19.747414,
+      "exit": 0,
+      "peak_rss_kib": 14080,
+      "wall_s": 19.5087758189984
+    },
+    "fixture_sha256": "19b1e88fb0b711ab36755d476353455a3de099f60411240f11739a311ab9ee98",
+    "trace_bytes": 267928,
+    "trace_sha256": "c477875dd88c19ea087d42aadccd218ed4c539080ac8dd23dcc1096f78cfe03b"
+  },
+  "beta": {
+    "audit": {
+      "blind_invalid_effects": 144,
+      "blind_lost_commits": 24,
+      "campaign": "beta",
+      "corrupted_report_rejected": true,
+      "fixtures": 24,
+      "gate_pass": true,
+      "invalid_rejected": 144,
+      "postcommit_exits": 48,
+      "precommit_exits": 48,
+      "receipt_conflicts": 26,
+      "recovered_retries": 48,
+      "stale_rejected": 24,
+      "valid_effects": 48,
+      "verified_rows": 336
+    },
+    "audit_timing": {
+      "cpu_s": 2.663994,
+      "exit": 0,
+      "peak_rss_kib": 12700,
+      "wall_s": 2.690250201001618
+    },
+    "campaign_timing": {
+      "cpu_s": 19.472382,
+      "exit": 0,
+      "peak_rss_kib": 13944,
+      "wall_s": 19.42492687699996
+    },
+    "fixture_sha256": "45c631ccce4e0094960b06c2d6ff3c811997e969203cb24a4cc9fc5f69289640",
+    "trace_bytes": 267656,
+    "trace_sha256": "d7735582f496da96a06b19dbbd17ed3d899991baf6fa170a207933028accb8df"
+  }
+}

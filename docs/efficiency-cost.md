@@ -82,3 +82,7 @@ review and rejection costs first. No break-even when savings are not positive.
 ## Explicit inference memory frontier
 
 See [Q20](inference-ram-frontier.md) for the five architecture pillars and whole-system memory metrics. Compare task-specific Pareto sets at matched coverage, context and concurrency rather than parameter count or advertised bit width.
+
+## PanPipe: training schedule for heterogeneous attention
+
+[Primary paper](https://arxiv.org/abs/2612.40826v1) · [Implementation](https://github.com/baidu-baige/LoongForge). Author benchmark: three architectures, 3B/15B/30B sizes and 64K–1M sequence lengths on 8/16/32 A800 80GB GPUs, BF16 and activation recomputation. Cost basis uses query count, full causal pairs and top-K pairs with separate operator throughput coefficients for each stage and pass. Minimize the worst stage's forward-peak plus backward-peak slot bound rather than one chunk's summed cost. Wins vs Megatron 23/24 runnable, 18 additional feasible; max 1.45× throughput and 2.15× lower peak memory. Against uniform, 35/42 wins including all 24 long settings. Short settings sometimes lose and uniform can use less memory; all 3B variants OOM at 1M. First reproduce partition objective on CPU with exhaustive small cases and independent schedule verification, then compare measured end-to-end cost if hardware becomes available. No inference or power claims.
