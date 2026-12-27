@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X410 pure Rust transition kernel](../runs/X410-dev-001/README.md): 6/6 gates, all 7,549 transitions across 840 synthetic histories match independent prefix oracle; 1,087 rejections, all nine classes and three corruptions checked. Explicit nonterminal unknown effect, five decision types, independent mock verification and receipt before completion. No actual authority or graph execution. Next integrate admitted IR identity with deterministic fake model adapter and explicit workflow execution; then scoped durable gateway.
+
 - [X409 typed Rust workflow admission](../runs/X409-dev-001/README.md): first M0/M1 spec implementation; 6/6 gates, 302 synthetic cases, typed 68 accepted vs graph-only 83, 15 port-invalid graphs rejected, every decision independently matched, all 50 positive base/permutations and three audit corruptions checked. Structural validation only, no authority or runtime proof. Next pure transition kernel RUN-01/02 and DEC-01; see [ADR/trust register](verified-runtime-ir.md).
 
 - [X408 scoped payload recovery](../runs/X408-dev-001/README.md): 8/8 gates, 288 local contention histories, 192 abrupt exits; scoped payload binding prevents receipt mismatches and missed independent effects.
@@ -623,7 +625,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Next priorities
 
-- Verified compound AI runtime: [implementation specification](verified-compound-ai-spec.md) defines the proposed Rust/Lean runtime backlog and MVP. Begin M0/M1 with a typed IR/reference fixture; integrate existing ledger and recovery evidence before larger framework work.
+- Verified compound AI runtime: [implementation specification](verified-compound-ai-spec.md) defines the proposed Rust/Lean runtime backlog and MVP. M0/M1 admission and pure transition slices implemented (X409/X410); connect admitted graph, fake model and commands, then integrate existing ledger and recovery evidence before larger framework work.
 
 - Maintainer supplied tiny model gain examples; [tiny model improvement](tiny-model-improvement.md) checks ten primary papers plus FunctionGemma model card, completed X106 and X107; X108 completed. Prioritize narrow specialization, full tool trajectories, checked search and measured stopping; no model size alone as efficiency claim.
 

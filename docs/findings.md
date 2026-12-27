@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 409 |
+| `experiments` | 410 |
 | `discoveries` | 47 |
-| `runs` | 404 |
-| `preregistrations` | 409 |
+| `runs` | 405 |
+| `preregistrations` | 410 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 409 (7 planned, 60 development completed, 47 held-out completed). Runs: 404 (393 completed, 10 aborted).
+Experiments: 410 (7 planned, 60 development completed, 47 held-out completed). Runs: 405 (394 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -469,3 +469,4 @@ A negative result is retained; it is not a missing experiment.
 | X407 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Atomic current grant with cached receipt | Provider lock contention and worker crash recovery | completed | not recorded | [protocol](provider-lock-crash.md) |
 | X408 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control | Key-only and scope-only receipt identity | Scope and payload bound recovery under lock contention | completed | not recorded | [protocol](scoped-payload-lock.md) |
 | X409 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control | Same parser, graph and resource bounds without port type checks | Rust typed workflow IR admission | completed | not recorded | [protocol](verified-runtime-ir.md) |
+| X410 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control | Independent Python accepted-prefix oracle | Rust pure onboarding transition kernel | completed | not recorded | [protocol](verified-runtime-transition.md) |
