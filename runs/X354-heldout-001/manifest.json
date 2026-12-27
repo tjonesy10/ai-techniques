@@ -1,0 +1,1941 @@
+{
+  "model_pins": {
+    "dory1": [
+      "dory",
+      "dory-q4.gguf",
+      "c7a2009584dce855eb7dece379010e89f1ceb521",
+      "ba476fb88f856d329ce98786e26b6574b2c556864f9651132d46a0589b74272c",
+      1
+    ],
+    "inkling3": [
+      "inkling",
+      "inkling-iq1s.gguf",
+      "9835ebd03ce75497e8c6ab04397d1ef4a5c47ebe",
+      "17a7ff34acb0e1fe878309962458e0633172c7f93ffe3b1c4f5f6b317dc317db",
+      0
+    ]
+  },
+  "rows": [
+    {
+      "case_id": "b7affd76ddfbd706fe5543e6",
+      "codes": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      "index": 0,
+      "key": "7b002bce8c48a50764725cd8042fc56d3ccb112edd996e678f19c30818318dc8",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.0,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "59c13da21074e128b73a6a1a1478757a5c467af2d0a08648fdb9d72a422e2884",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 3.4,
+        "comparisons": "well controlled",
+        "contribution_type": "empirical",
+        "evidence": 2.4,
+        "novelty": "major",
+        "reproducibility": "partial",
+        "robustness": "fragile",
+        "significance": "narrow",
+        "validity": "serious flaw"
+      }
+    },
+    {
+      "case_id": "b7affd76ddfbd706fe5543e6",
+      "codes": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      "index": 0,
+      "key": "bc847d71324d2223f71d67d683ac1c3e396d864e74abc4b1f0e84f9836f5b833",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.0,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "23e4167be5b06749d66b5f7acef87abdc0f3241184478a8cbbb8f6d58492da0f",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 3.4,
+        "comparisons": "well controlled",
+        "contribution_type": "empirical",
+        "evidence": 2.4,
+        "novelty": "major",
+        "reproducibility": "partial",
+        "robustness": "fragile",
+        "significance": "narrow",
+        "validity": "serious flaw"
+      }
+    },
+    {
+      "case_id": "b7affd76ddfbd706fe5543e6",
+      "codes": [
+        1,
+        null,
+        0,
+        null,
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      "index": 0,
+      "key": "a372557ae1274e4f6b5f8e0533bec58a13c8dabc71ed049d851605b71a9c1a12",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.002820295848041688,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "feef26646eff1fd1480f403d3b3265489deae651d2a0414ea5a6126ae645c490",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 3.4,
+        "comparisons": "well controlled",
+        "contribution_type": "empirical",
+        "evidence": 2.4,
+        "reproducibility": "partial",
+        "robustness": "fragile",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "b7affd76ddfbd706fe5543e6",
+      "codes": [
+        1,
+        null,
+        0,
+        null,
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      "index": 0,
+      "key": "2131cb34bc3aecbbc670baf059b00b806b55f061a27d500db02a21971b3f0892",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.002820295848041688,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "b1d4de12d0fc2b851023b9d66bfefa636656d2e3a61828982103503a0f65d928",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 3.4,
+        "comparisons": "well controlled",
+        "contribution_type": "empirical",
+        "evidence": 2.4,
+        "reproducibility": "partial",
+        "robustness": "fragile",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "bb54ce02d173fbcad5dff2f4",
+      "codes": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2
+      ],
+      "index": 1,
+      "key": "40bc3020a66d2e2224fbc37e9953f67febcfcb561775405e0e61779a405ca90f",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.13999999999999999,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "2af0ce8f90ff4973e44be14d763e334b5d7c8261f9992523bc341f5a0b68f617",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 4.6,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 3.8,
+        "novelty": "incremental",
+        "reproducibility": "complete",
+        "robustness": "fragile",
+        "significance": "narrow",
+        "validity": "sound"
+      }
+    },
+    {
+      "case_id": "bb54ce02d173fbcad5dff2f4",
+      "codes": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2
+      ],
+      "index": 1,
+      "key": "33829e563cc6b8440f4e125e97f498aa536bc47644cc24e28fbc224fa0a4de95",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.13999999999999999,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "baa69142771b996eaad78bd5eba6fd292b8ed484a53980875b2e844b9f9832cd",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 4.6,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 3.8,
+        "novelty": "incremental",
+        "reproducibility": "complete",
+        "robustness": "fragile",
+        "significance": "narrow",
+        "validity": "sound"
+      }
+    },
+    {
+      "case_id": "bb54ce02d173fbcad5dff2f4",
+      "codes": [
+        0,
+        null,
+        0,
+        null,
+        2,
+        0,
+        0,
+        2,
+        2
+      ],
+      "index": 1,
+      "key": "b67822077bd44d0e34b617ef09b6759371281ec5b9772b37a4668b1deab16062",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.48434176448473215,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "d0f63fac05d8e5529cea53a0c49e8de99a71cf8fdef9ba4e051a18c6f7e25d09",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 4.6,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 3.8,
+        "reproducibility": "complete",
+        "robustness": "fragile",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "bb54ce02d173fbcad5dff2f4",
+      "codes": [
+        0,
+        null,
+        0,
+        null,
+        2,
+        0,
+        0,
+        2,
+        2
+      ],
+      "index": 1,
+      "key": "7e6110dd4318a9ae40ebc4377a0df3140d76523a544dac36de12adae50d05b39",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.48434176448473215,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "0a54156c7b643fd3321ed1e5c9ea0f7e7e48f9129940176849e695b370293ebf",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 4.6,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 3.8,
+        "reproducibility": "complete",
+        "robustness": "fragile",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "46f68a63483235f8b5fa9b61",
+      "codes": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 2,
+      "key": "0d00927f38a640b1bd0bfa13e83709bfa54a5a0cacf7a569649630105688c528",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.001,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "46386c2abeca31ab2354d9c1538603a0525d84b075ed514c84035cce18070561",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.1,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 3.0,
+        "novelty": "substantial",
+        "reproducibility": "insufficient",
+        "robustness": "fragile",
+        "significance": "moderate",
+        "validity": "limited concern"
+      }
+    },
+    {
+      "case_id": "46f68a63483235f8b5fa9b61",
+      "codes": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 2,
+      "key": "f38ac22e30084e076a9575e74f80e41f6ce2f1ebed507b41eae0cb3a2562a901",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.001,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "dbeb019a3dc2140f1281ed331a811c59d521b08ecfe40aac67ca939fffd9eea7",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.1,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 3.0,
+        "novelty": "substantial",
+        "reproducibility": "insufficient",
+        "robustness": "fragile",
+        "significance": "moderate",
+        "validity": "limited concern"
+      }
+    },
+    {
+      "case_id": "46f68a63483235f8b5fa9b61",
+      "codes": [
+        0,
+        null,
+        1,
+        null,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 2,
+      "key": "fcc8e3b7cd6806185f2cae3a275b456d649de0761a2dd8ef7161eda15fe8449f",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.010103246844179486,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "1b92916888dae3c66a94c08315655c9fbc906f7eede44478d91d3e88d5924486",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.1,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 3.0,
+        "reproducibility": "insufficient",
+        "robustness": "fragile",
+        "significance": "moderate"
+      }
+    },
+    {
+      "case_id": "46f68a63483235f8b5fa9b61",
+      "codes": [
+        0,
+        null,
+        1,
+        null,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 2,
+      "key": "f63828748a04404de9fc66cbc27d927e5f2d9bb7cc3ae085cc42fe527968fc16",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.010103246844179486,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "5f3396a19e43d95407f94b5b84878ea91f029432831d160c1753ded609bc6e24",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.1,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 3.0,
+        "reproducibility": "insufficient",
+        "robustness": "fragile",
+        "significance": "moderate"
+      }
+    },
+    {
+      "case_id": "8881c10cfd3966f1c2b5bd44",
+      "codes": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "index": 3,
+      "key": "7cfe87163591f3e4432d852abc615713d2783d11fd29fad954de712203287f64",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.005,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "61b77400e83fcdedfd1117177a06d62341c75d72cf695693d6e996349fb2e291",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 3.3,
+        "comparisons": "inadequate",
+        "contribution_type": "empirical",
+        "evidence": 2.8,
+        "novelty": "substantial",
+        "reproducibility": "complete",
+        "robustness": "fragile",
+        "significance": "narrow",
+        "validity": "limited concern"
+      }
+    },
+    {
+      "case_id": "8881c10cfd3966f1c2b5bd44",
+      "codes": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "index": 3,
+      "key": "8b8f83f234882be48a9f8512024e94ed68173252ee05e55e3d132943f02db7fb",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.005,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "a2955b00942526ad9b86d273fa0586f03875fcbf20b62572c779a81c9671d7c1",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 3.3,
+        "comparisons": "inadequate",
+        "contribution_type": "empirical",
+        "evidence": 2.8,
+        "novelty": "substantial",
+        "reproducibility": "complete",
+        "robustness": "fragile",
+        "significance": "narrow",
+        "validity": "limited concern"
+      }
+    },
+    {
+      "case_id": "8881c10cfd3966f1c2b5bd44",
+      "codes": [
+        1,
+        null,
+        0,
+        null,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "index": 3,
+      "key": "e686ad48f72f7930dbfdc91010d888b9ccf17b9dbc6f07d168ea1d3c0bb26671",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.01323615740092424,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "0e9b2c49231b665681a86bfe9b0e4bc8ac7d1d6b8cdb0036983efa17dd6f2ae6",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 3.3,
+        "comparisons": "inadequate",
+        "contribution_type": "empirical",
+        "evidence": 2.8,
+        "reproducibility": "complete",
+        "robustness": "fragile",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "8881c10cfd3966f1c2b5bd44",
+      "codes": [
+        1,
+        null,
+        0,
+        null,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "index": 3,
+      "key": "d76cbc9f780f08ca682e148d73d774a94925e92e54c7f87a874f0d0f5ae86eed",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.01323615740092424,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "d146ef7cc4b587c2033bb14db64ee1e23e6ef21270b57076cf7e57852009951e",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 3.3,
+        "comparisons": "inadequate",
+        "contribution_type": "empirical",
+        "evidence": 2.8,
+        "reproducibility": "complete",
+        "robustness": "fragile",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "4096a235ef551edf9936f342",
+      "codes": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      "index": 4,
+      "key": "32be2543e530f11b0f317a676b9029f0c887b9cae13dd336a97c67a76f94c626",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.001,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "bde580267779ef4b7665f9794b2fe4bd0a5ff9caeb6b4fd0f4dd464defb1399b",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.9,
+        "comparisons": "well controlled",
+        "contribution_type": "empirical",
+        "evidence": 1.7,
+        "novelty": "major",
+        "reproducibility": "partial",
+        "robustness": "fragile",
+        "significance": "narrow",
+        "validity": "limited concern"
+      }
+    },
+    {
+      "case_id": "4096a235ef551edf9936f342",
+      "codes": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      "index": 4,
+      "key": "b6192b62d12ebfabac861d345156e68a83e275d6d31b55040c9a7888205360d6",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.001,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "fa77a673309cc9703240cc5307ff63a08580c992f6e336c5fe00386cba0d0aae",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.9,
+        "comparisons": "well controlled",
+        "contribution_type": "empirical",
+        "evidence": 1.7,
+        "novelty": "major",
+        "reproducibility": "partial",
+        "robustness": "fragile",
+        "significance": "narrow",
+        "validity": "limited concern"
+      }
+    },
+    {
+      "case_id": "4096a235ef551edf9936f342",
+      "codes": [
+        1,
+        null,
+        0,
+        null,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      "index": 4,
+      "key": "586fc552c49d1754f2be16190bf0552fd0ff2f131ca99789e4c9f538eee5588d",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.002342097831568331,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "08e081a2b3be0fd53981d640c0a4594fbc5ccd3c972fd849524ab6fbe2d56dab",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.9,
+        "comparisons": "well controlled",
+        "contribution_type": "empirical",
+        "evidence": 1.7,
+        "reproducibility": "partial",
+        "robustness": "fragile",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "4096a235ef551edf9936f342",
+      "codes": [
+        1,
+        null,
+        0,
+        null,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      "index": 4,
+      "key": "35016b583f54de464a9b5e8f1ab11c17103e8627d156f085eb79f535f2c7846f",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.002342097831568331,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "e31991b2a459eaff4e6c7bba839522792184c21a9fd3c903324b1a28a1327f8b",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.9,
+        "comparisons": "well controlled",
+        "contribution_type": "empirical",
+        "evidence": 1.7,
+        "reproducibility": "partial",
+        "robustness": "fragile",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "3568df031355acea4d3e24ac",
+      "codes": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "index": 5,
+      "key": "67fd395b4571a5554189feaaf516ec37cc6d6695db1217a9d097c3d1ca7f24b6",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.0,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "3ddc52ae7b69243384959012536972a21a57abd0889cb8348a0a69ab73a4b72e",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 2.6,
+        "comparisons": "partly controlled",
+        "contribution_type": "empirical",
+        "evidence": 1.4,
+        "novelty": "incremental",
+        "reproducibility": "complete",
+        "robustness": "mixed",
+        "significance": "moderate",
+        "validity": "serious flaw"
+      }
+    },
+    {
+      "case_id": "3568df031355acea4d3e24ac",
+      "codes": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "index": 5,
+      "key": "0efc2a103782e2ccc0d4d4d46be408cb9fb2de896ded1da7609d57d4d5f4369b",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.0,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "b08e8347656750ce4c5f8edd1c5670890b7a1b724adc0bd1c64383f45d5335c6",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 2.6,
+        "comparisons": "partly controlled",
+        "contribution_type": "empirical",
+        "evidence": 1.4,
+        "novelty": "incremental",
+        "reproducibility": "complete",
+        "robustness": "mixed",
+        "significance": "moderate",
+        "validity": "serious flaw"
+      }
+    },
+    {
+      "case_id": "3568df031355acea4d3e24ac",
+      "codes": [
+        1,
+        null,
+        1,
+        null,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "index": 5,
+      "key": "ac6aafa4e65b508e5041dfdc1063ab8663fa4904704e9007ab7b4a9748162b4f",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.02306256684491979,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "1bccfbce0ea7ba225bf862fdd3ee376f675253277c3a7d5c99cd50e894b28cfa",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 2.6,
+        "comparisons": "partly controlled",
+        "contribution_type": "empirical",
+        "evidence": 1.4,
+        "reproducibility": "complete",
+        "robustness": "mixed",
+        "significance": "moderate"
+      }
+    },
+    {
+      "case_id": "3568df031355acea4d3e24ac",
+      "codes": [
+        1,
+        null,
+        1,
+        null,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "index": 5,
+      "key": "10f7c3461745d9bf7ff7bd7f46c3fb9d9f2d8dd31e0dcb982f209b6e2dfc28b8",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.02306256684491979,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "b703345d33a50a163f6879be30f40199d3bb196ab226a92b90e3c6a94e6eb9f8",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 2.6,
+        "comparisons": "partly controlled",
+        "contribution_type": "empirical",
+        "evidence": 1.4,
+        "reproducibility": "complete",
+        "robustness": "mixed",
+        "significance": "moderate"
+      }
+    },
+    {
+      "case_id": "c5c93492af8a8f5b39cef5b6",
+      "codes": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "index": 6,
+      "key": "bc1c08ecee4eedd757e5a05ea71dc02c0ea178fee84112c25ad0cf8273c04b14",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.0,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "302374a4b6eeb4a0bcfce1b3ca2ec91618ffdfa9370f6eeccc218e4321c7aa8c",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.6,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 3.2,
+        "novelty": "incremental",
+        "reproducibility": "partial",
+        "robustness": "mixed",
+        "significance": "narrow",
+        "validity": "limited concern"
+      }
+    },
+    {
+      "case_id": "c5c93492af8a8f5b39cef5b6",
+      "codes": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "index": 6,
+      "key": "63baa74f2ad5d165ac4ed9cef21b5d0a7dfe0b24b2603eb9a674df6744147100",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.0,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "a3764da8a2fda6f2afded9279442b6a92afe652cad6b0235b44239aa712b3cb6",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.6,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 3.2,
+        "novelty": "incremental",
+        "reproducibility": "partial",
+        "robustness": "mixed",
+        "significance": "narrow",
+        "validity": "limited concern"
+      }
+    },
+    {
+      "case_id": "c5c93492af8a8f5b39cef5b6",
+      "codes": [
+        0,
+        null,
+        0,
+        null,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "index": 6,
+      "key": "30fc7ac7d158518a11d6d1117d95b5fc1c8ab1749e6fd85ceb15ea5d2aed828d",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.024048051948051943,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "e3b5d495816daedbdb726ceb4ccb05d320f50e21ba8042cdbf93125a59f98c73",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.6,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 3.2,
+        "reproducibility": "partial",
+        "robustness": "mixed",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "c5c93492af8a8f5b39cef5b6",
+      "codes": [
+        0,
+        null,
+        0,
+        null,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "index": 6,
+      "key": "8c9f5fc1911fd4e3f6a63299b91d8aa23cdec1e094485c31464c2bd2282a71a8",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.024048051948051943,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "b84906868dc950e8baa4146da0626067136d85501fc2f021b52c2d82396c23d0",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.6,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 3.2,
+        "reproducibility": "partial",
+        "robustness": "mixed",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "69437a172dad466dae749032",
+      "codes": [
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "index": 7,
+      "key": "808af7c2fb0f548e48a0c98da6e3c08a14d077839eac28688d3ee30886535db7",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.005,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "fdfb66434792ad17c93d9008ca1c7ca0b0a73be5c3658de9c1f58f8948802822",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 2.8,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 2.3,
+        "novelty": "incremental",
+        "reproducibility": "partial",
+        "robustness": "stable",
+        "significance": "broad",
+        "validity": "limited concern"
+      }
+    },
+    {
+      "case_id": "69437a172dad466dae749032",
+      "codes": [
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "index": 7,
+      "key": "be1bfd1591ebeff3403bdc28315463b225a301a196ecbe30410d886def3eb4dd",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.005,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "099238873b4131bec8453cd4757941a5127d4681e7586251f66f3032412eefb0",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 2.8,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 2.3,
+        "novelty": "incremental",
+        "reproducibility": "partial",
+        "robustness": "stable",
+        "significance": "broad",
+        "validity": "limited concern"
+      }
+    },
+    {
+      "case_id": "69437a172dad466dae749032",
+      "codes": [
+        0,
+        null,
+        2,
+        null,
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "index": 7,
+      "key": "7be70a00956e17c2e746a07d861a24b4fe58a2f38cacf94f59f5f58fd3bdba25",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.21526328926493918,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "69c4bc68ae3400625b5d936a31a7dde342b93096e6588c168cda9baa2feb93cd",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 2.8,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 2.3,
+        "reproducibility": "partial",
+        "robustness": "stable",
+        "significance": "broad"
+      }
+    },
+    {
+      "case_id": "69437a172dad466dae749032",
+      "codes": [
+        0,
+        null,
+        2,
+        null,
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "index": 7,
+      "key": "2b251a5b3fa4fad7e2e6c1fdf8606479699fd0165d92b7c008fbd3e02b843082",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.21526328926493918,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.25506190254484346,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "76a8975edd9abb231fe7c69ceee4e6306e0955c0463828a506859d7eed89cc49",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 2.8,
+        "comparisons": "inadequate",
+        "contribution_type": "theoretical",
+        "evidence": 2.3,
+        "reproducibility": "partial",
+        "robustness": "stable",
+        "significance": "broad"
+      }
+    },
+    {
+      "case_id": "c5854d6c5be9493e88abf7fc",
+      "codes": [
+        2,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "index": 8,
+      "key": "4dd4ba97303ca97e537bf598b8ba7847339c162fcc04304cc94c31738685c280",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.001,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.227023956290935,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "e5a7d968d24a200bd2e7a416b957cac9d0b7fa926a25fd32162c866004bfd6dd",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.6,
+        "comparisons": "inadequate",
+        "contribution_type": "applied",
+        "evidence": 3.6,
+        "novelty": "incremental",
+        "reproducibility": "insufficient",
+        "robustness": "mixed",
+        "significance": "narrow",
+        "validity": "limited concern"
+      }
+    },
+    {
+      "case_id": "c5854d6c5be9493e88abf7fc",
+      "codes": [
+        2,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "index": 8,
+      "key": "63342385738cb39818d844521b45b361204cbdeb65b8eb23b4ac64adc09ec800",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.001,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.227023956290935,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "d1dcc398f7ec52c7530961a5a2b26af7eebbd8f134515c4b31919db2ae94bed7",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.6,
+        "comparisons": "inadequate",
+        "contribution_type": "applied",
+        "evidence": 3.6,
+        "novelty": "incremental",
+        "reproducibility": "insufficient",
+        "robustness": "mixed",
+        "significance": "narrow",
+        "validity": "limited concern"
+      }
+    },
+    {
+      "case_id": "c5854d6c5be9493e88abf7fc",
+      "codes": [
+        2,
+        null,
+        0,
+        null,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "index": 8,
+      "key": "0114b2bc6dc5a7609dffadb041a9b3e5ab43d5ca49e1316810c017334762eb22",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.027536501901140684,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.227023956290935,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "8b0715515efae7efa0ed060a52ad19fceed27be485717a98a3c630b3b5f427a6",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.6,
+        "comparisons": "inadequate",
+        "contribution_type": "applied",
+        "evidence": 3.6,
+        "reproducibility": "insufficient",
+        "robustness": "mixed",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "c5854d6c5be9493e88abf7fc",
+      "codes": [
+        2,
+        null,
+        0,
+        null,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "index": 8,
+      "key": "23ce974f6c8b2ad6c6a47da27df31202005300994e5c3c9294ff3a6b36905fba",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.027536501901140684,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.227023956290935,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "caa729bb2c1296157622d1eecf61845a3b7094dfe624671309c3eacb0dab120b",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.6,
+        "comparisons": "inadequate",
+        "contribution_type": "applied",
+        "evidence": 3.6,
+        "reproducibility": "insufficient",
+        "robustness": "mixed",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "2ee79be38c788cc445b4c4df",
+      "codes": [
+        1,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "index": 9,
+      "key": "b287677aabd130e393859e2730e6430b64ae26b919dd16bc6199da18bc42b863",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.001,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "27223fd314ca24e9f5547a78bb8ca7b685f8250512f4e7834f9ce66a6598188a",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.4,
+        "comparisons": "partly controlled",
+        "contribution_type": "empirical",
+        "evidence": 1.5,
+        "novelty": "major",
+        "reproducibility": "partial",
+        "robustness": "fragile",
+        "significance": "narrow",
+        "validity": "sound"
+      }
+    },
+    {
+      "case_id": "2ee79be38c788cc445b4c4df",
+      "codes": [
+        1,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "index": 9,
+      "key": "56a86a1d0b247fa2915ae074712dccfe26270ccadd38bd5a0c48ae67e4466e93",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.001,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "363d498dd9452e9a9f777efeffe2a5d00be142ec6a6c442d1d05c92110dba8c7",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.4,
+        "comparisons": "partly controlled",
+        "contribution_type": "empirical",
+        "evidence": 1.5,
+        "novelty": "major",
+        "reproducibility": "partial",
+        "robustness": "fragile",
+        "significance": "narrow",
+        "validity": "sound"
+      }
+    },
+    {
+      "case_id": "2ee79be38c788cc445b4c4df",
+      "codes": [
+        1,
+        null,
+        0,
+        null,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "index": 9,
+      "key": "b89f6779a6c7b6dfd1594f576e634d61e4c05f0fe421cbe18b1b2359614ee11b",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 8.228273659438562e-05,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "869da570fef85f11f4184aa30f53f24242ce869b26dd7a6bbe70f5afa41eb442",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.4,
+        "comparisons": "partly controlled",
+        "contribution_type": "empirical",
+        "evidence": 1.5,
+        "reproducibility": "partial",
+        "robustness": "fragile",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "2ee79be38c788cc445b4c4df",
+      "codes": [
+        1,
+        null,
+        0,
+        null,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "index": 9,
+      "key": "c958f534c52462371e936286fa32e25d2c62b9401049f3a9da37c7d21b187591",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 8.228273659438562e-05,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.24041561220984853,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "97236839596bb505442fc8f28fae841757d9d0518eae26ec9689da87c06dd27d",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.4,
+        "comparisons": "partly controlled",
+        "contribution_type": "empirical",
+        "evidence": 1.5,
+        "reproducibility": "partial",
+        "robustness": "fragile",
+        "significance": "narrow"
+      }
+    },
+    {
+      "case_id": "625def24ef90b4c0e235f2dd",
+      "codes": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "index": 10,
+      "key": "f5370f2fac831a8de437633972dd7b2d9b4158794fd56f70b936bb54c65994ba",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 1.0,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.227023956290935,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "7fa492d047913757a9e55b9e09bc9174fd9f6e9bfab15e3f72ed2c23c5d56701",
+      "regime": "low",
+      "sampled": "accept",
+      "visible": {
+        "clarity": 2.6,
+        "comparisons": "well controlled",
+        "contribution_type": "applied",
+        "evidence": 4.5,
+        "novelty": "substantial",
+        "reproducibility": "complete",
+        "robustness": "stable",
+        "significance": "broad",
+        "validity": "sound"
+      }
+    },
+    {
+      "case_id": "625def24ef90b4c0e235f2dd",
+      "codes": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "index": 10,
+      "key": "30250be96e8b1718eaad7aa4918a0d2adba9a496a8492d8565c7310a2323896e",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 1.0,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.227023956290935,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "a74b1bc1543cb3da319441dd0916c6fc491dca78d91e48c12748658fe5723a6c",
+      "regime": "low",
+      "sampled": "accept",
+      "visible": {
+        "clarity": 2.6,
+        "comparisons": "well controlled",
+        "contribution_type": "applied",
+        "evidence": 4.5,
+        "novelty": "substantial",
+        "reproducibility": "complete",
+        "robustness": "stable",
+        "significance": "broad",
+        "validity": "sound"
+      }
+    },
+    {
+      "case_id": "625def24ef90b4c0e235f2dd",
+      "codes": [
+        2,
+        null,
+        2,
+        null,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "index": 10,
+      "key": "7d0113438903c304c10ca34c981413fa57410e0675d35701798c347808020597",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.9910782211771214,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.227023956290935,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "9ca9f39fe4efa9a69e6249c007b3b9ed5763eef0c3765bcccb41bfee26032d11",
+      "regime": "high",
+      "sampled": "accept",
+      "visible": {
+        "clarity": 2.6,
+        "comparisons": "well controlled",
+        "contribution_type": "applied",
+        "evidence": 4.5,
+        "reproducibility": "complete",
+        "robustness": "stable",
+        "significance": "broad"
+      }
+    },
+    {
+      "case_id": "625def24ef90b4c0e235f2dd",
+      "codes": [
+        2,
+        null,
+        2,
+        null,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "index": 10,
+      "key": "d8299c5eaacd8136d11243599727a444cdddcd74f4214550f12cf336cdab90f3",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.9910782211771214,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.227023956290935,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "5e5a7903f85ffbb9f531e084b4243986a91133bc760d8d8732601fb205a0105f",
+      "regime": "high",
+      "sampled": "accept",
+      "visible": {
+        "clarity": 2.6,
+        "comparisons": "well controlled",
+        "contribution_type": "applied",
+        "evidence": 4.5,
+        "reproducibility": "complete",
+        "robustness": "stable",
+        "significance": "broad"
+      }
+    },
+    {
+      "case_id": "844d01851abf6bec7d853778",
+      "codes": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 11,
+      "key": "29fb1b6aeaa8e6162606c2f6b4c141a2b68179639cbbf988fc9960d352dfd2da",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.0,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.227023956290935,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "fe03416636e6b6036600e8e69030b21c6350c3c35758628bd7c984a876023694",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.9,
+        "comparisons": "inadequate",
+        "contribution_type": "applied",
+        "evidence": 1.4,
+        "novelty": "incremental",
+        "reproducibility": "insufficient",
+        "robustness": "fragile",
+        "significance": "broad",
+        "validity": "sound"
+      }
+    },
+    {
+      "case_id": "844d01851abf6bec7d853778",
+      "codes": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 11,
+      "key": "eb503e921158cc3c81d586f204be69b514a2ab4dc82314962e1054136a49a033",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.0,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.227023956290935,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "dd9513af1403ae31f96b9b782686b66aa01444c35261a669e670f1b10b426583",
+      "regime": "low",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.9,
+        "comparisons": "inadequate",
+        "contribution_type": "applied",
+        "evidence": 1.4,
+        "novelty": "incremental",
+        "reproducibility": "insufficient",
+        "robustness": "fragile",
+        "significance": "broad",
+        "validity": "sound"
+      }
+    },
+    {
+      "case_id": "844d01851abf6bec7d853778",
+      "codes": [
+        2,
+        null,
+        2,
+        null,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 11,
+      "key": "19ca5879bda0008e3386a3f695278280c02f882404e1d390ee97baf0731cd813",
+      "options": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "order": 0,
+      "p": 0.0005944125063035804,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.227023956290935,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "3f18d606abef613f697c0cd59bcbe3f02de49c6ac24f35f03642a00a324dfdbc",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.9,
+        "comparisons": "inadequate",
+        "contribution_type": "applied",
+        "evidence": 1.4,
+        "reproducibility": "insufficient",
+        "robustness": "fragile",
+        "significance": "broad"
+      }
+    },
+    {
+      "case_id": "844d01851abf6bec7d853778",
+      "codes": [
+        2,
+        null,
+        2,
+        null,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "index": 11,
+      "key": "49023d63b56d65c43a37e4dfd847b59632fd1ee6556514bd061ea2267c663c02",
+      "options": [
+        "REJECT",
+        "ACCEPT"
+      ],
+      "order": 1,
+      "p": 0.0005944125063035804,
+      "priors": {
+        "population": 0.2408338236818759,
+        "type_prior": 0.227023956290935,
+        "uniform": 0.5
+      },
+      "prompt_sha256": "f9385c78ec469b7ab9d88e1fff36070d4ecfa8873652cfa1870378534bee9c30",
+      "regime": "high",
+      "sampled": "reject",
+      "visible": {
+        "clarity": 1.9,
+        "comparisons": "inadequate",
+        "contribution_type": "applied",
+        "evidence": 1.4,
+        "reproducibility": "insufficient",
+        "robustness": "fragile",
+        "significance": "broad"
+      }
+    }
+  ],
+  "seed": 35420261227
+}
