@@ -194,3 +194,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 ## CFQ compositional question interpretation
 
 - [CFQ MCD1](https://huggingface.co/datasets/google-research-datasets/cfq/tree/6627f9390245fe11ef09f349b82f6c89f577aabf), [original paper](https://arxiv.org/abs/1912.09713); source-declared CC-BY-4.0. [Pinned files and hashes](../benchmarks/cfq/x387-source.json). Synthetic compositional split, useful for measuring exact typed relation combinations before graph binding, not frontier or unrestricted natural language. [X387](../runs/X387-heldout-001/README.md) tested a selected MCD1 training/test sample; do not reuse the test sample as held-out after tuning.
+
+## ResearchTree composition horizon
+
+- [ResearchTree/ResearchTree](https://huggingface.co/datasets/ResearchTree/ResearchTree/tree/2d60ec52cffc27c365d5aa01621b6d55bb481495) (Apache-2.0 declared, ungated API metadata). Author-reported 40 theoretical paper trees and 2,065 problems, with answer/judgment parquet and per-paper tree JSON; no rows downloaded. [Review](scope-composition-calibration.md). Split by paper and use an independently checkable benign derivation; do not equate reference coverage with proof or research autonomy.
