@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X380",
+  "experiment_id": "X380",
+  "registered_at": "2026-12-27T04:46:00Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "With two layers per pass, writer-aware keys distinguish cache histories with identical stored slots; read-only reuse is valid only when depth-dependent persistent state cannot change.",
+  "primary_metric": "Incorrect cache compatibility decisions and read-only branch equality",
+  "baseline": "Naive slot-only cache identity, terminal overwrite, and additional depth-dependent recurrent state; compare writer-aware and read-only.",
+  "heldout_split": "Two fresh synthetic development seeds, no model quality evaluation",
+  "success_threshold": "Zero class-key false and missed matches, expected counts, naive false share and both negative controls differ in each seed, all six read-only branches equal, independent replay and corruption pass.",
+  "analysis_plan": "# X380: Multilayer writer identity and extra persistent state\nFollow-up to failed X379: two attention layers per shared recurrent pass, each with independent matrices. Same per-pass read policy for both layers, second layer's saved K,V receives the first layer's same-pass read-dependent hidden state. Fresh independent seeds, same frozen policy enumeration, compare class key (slots and reads through last committed write) against naive slot-only key over full K,V payload, not accuracy. Repeat independent numerical execution in NumPy; compare all vectors and final hidden output, reject corruption. Read-only terminal extension should preserve native prefix and final readout when extra passes do not write any persistent state; compare full-depth execution to native-depth prefix + deep final token. Two separate negative controls: terminal KV overwrite, and an additional depth-dependent recurrent scalar-vector state updated on every pass and supplied to the next token. Require all expected policy/class counts, zero class-key false shares and missed shares, at least one naive false share per seed, 6/6 read-only branch matches, >=1 mismatch per seed in each negative control, all independent vector/output replays and deliberate corruption detection. No quality, hardware timing, or power claim; strictly synthetic development fixture. Cap 120s.\n",
+  "protocol_path": "docs/looped-kv-multilayer-protocol.md",
+  "frozen_hash": "5246b51724e5eda6d7005d92e667790222ae72f594380176dc0b4f917d3de638"
+}
