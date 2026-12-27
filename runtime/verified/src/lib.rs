@@ -126,3 +126,5 @@ pub fn validate(input:&str)->Result<Validated,Error> {
 /// Experimental comparator: same parser/limits/graph checks, without port types.
 /// Cannot produce a Validated graph.
 pub fn baseline_accepts(input:&str)->bool {parse(input).and_then(|d|graph(&d,false)).is_ok()}
+
+pub mod transition;
