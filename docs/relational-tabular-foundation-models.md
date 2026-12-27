@@ -61,3 +61,9 @@ For every model, compare reliable predictions per unit cost, full cold+warm oper
 [Tabular-Language Predictor](tabular-language-predictor.md) projects TFM query embeddings into a language backbone rather than serializing every row. Primary source reports strong small-context gains and narrower gains at large contexts, but training used eight 80 GB GPUs and real changed labeling rules were not evaluated. Test cheaper semantic interfaces before large alignment training.
 
 [Net-Reason](table-reasoning-cost.md) measures the trade-off between domain table reasoning and generated tokens; independent source/answer checks remain necessary.
+
+### [Generalizable Generative Recommendation with Relationship-Aware Code Indices](https://arxiv.org/abs/2612.40566v1)
+
+NDCG@10 best compared baseline to GenGR: Games .01373→.01537; MicroLens .01307→.01580; Instrument .01160→.01323. Unseen ordered transitions, both items seen in train: .00867→.01010, .00868→.01095, .00913→.01029. Geometry reordering improves locality; decoding gain smaller than supervision. Author-reported only (§§4–5, Tables 2–4). Low absolute hit rates, no unseen-item cold-start test; only unseen pairs of known items. No evidence of general causal decision reasoning. Global split is valuable, but temporal availability of catalog, filtering and collaborative embeddings needs independent audit. Neighbor proximity is approximate and can discard valid distant alternatives; author results, no local reproduction.
+
+Lab implication: compact learned relational code indices may improve candidate ranking, not authorization. Compare with simple embedding neighborhoods and exact entity keys on chronologically held-out edges, separate unseen item tests, and charge training + decoding cost.
