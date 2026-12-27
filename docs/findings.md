@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 120 |
 | `architectures` | 66 |
 | `relationships` | 66 |
-| `experiments` | 342 |
+| `experiments` | 343 |
 | `discoveries` | 40 |
 | `runs` | 334 |
-| `preregistrations` | 342 |
+| `preregistrations` | 343 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 342 (10 planned, 60 development completed, 47 held-out completed). Runs: 334 (324 completed, 10 aborted).
+Experiments: 343 (11 planned, 60 development completed, 47 held-out completed). Runs: 334 (324 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -402,3 +402,4 @@ A negative result is retained; it is not a missing experiment.
 | X340 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Raw label-max softmax; Laplace-smoothed constant calibration accuracy. | Calibrate actual frozen model label logits on disjoint natural-text evidence | planned | — | planned; no run |
 | X341 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q06 Contin… | Reset and screened search with separate vectorizer per candidate; matched reset with reuse. | Exact local feature-matrix reuse in real text pipeline selection | planned | — | planned; no run |
 | X342 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | One-call four-choice base; permutation-only two-call agreement; standalone augmented and permutation+aug controls. | Matched permutation and abstention-option stability on real small models | planned | — | planned; no run |
+| X343 | — | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent… | Empirical nominal threshold point-estimate; certificate known-only vs nominal vs robust; raw versus calibrated scores. | Scoped finite-sample selective risk bounds with explicit mixture shift | planned | — | planned; no run |
