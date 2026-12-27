@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 66 |
 | `experiments` | 334 |
 | `discoveries` | 36 |
-| `runs` | 327 |
+| `runs` | 328 |
 | `preregistrations` | 334 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 334 (9 planned, 60 development completed, 47 held-out completed). Runs: 327 (317 completed, 10 aborted).
+Experiments: 334 (8 planned, 60 development completed, 47 held-out completed). Runs: 328 (318 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -392,5 +392,5 @@ A negative result is retained; it is not a missing experiment.
 | X330 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 T… | Naive per-field union, global scope intersection, cached exact initial grant, full DNF live evaluation. | Alternative complete support proofs with live non-amplifying authority and incremental invalidation | completed | not recorded | [run](../runs/X330-dev-001/README.md) · [protocol](derived-scope-proof-alternatives-protocol.md) |
 | X331 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Same models with full nonpersonal order item projection; lexical candidate ranker. | Actual small-model product-read proposals from exact observation cards versus item projection | aborted | not recorded | [run](../runs/X331-dev-001/README.md) · [protocol](tau-retail-observation-card-protocol.md) |
 | X332 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Shape-only digest check; current-file-only implementation hash. | Machine-checkable frozen research run provenance closure | completed | not recorded | [run](../runs/X332-dev-001/README.md) · [protocol](frozen-run-closure-protocol.md) |
-| X333 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Same models with full nonpersonal order item projection; lexical candidate ranker. | Capacity-checked model replay of immutable observation cards | planned | — | planned; no run |
+| X333 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Same models with full nonpersonal order item projection; lexical candidate ranker. | Capacity-checked model replay of immutable observation cards | completed | not recorded | [run](../runs/X333-dev-001/README.md) · [protocol](capacity-checked-model-replay-protocol.md) |
 | X334 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Direct four-label model decision and exact text parser. | Small-model fact reading versus exact composition on public mock filesystem snapshots | planned | — | planned; no run |

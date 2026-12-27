@@ -10,6 +10,8 @@ Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashbo
 
 - [Decision composition and on-job learning](decision-composition-and-on-job-learning.md): reviewed 3 primary preprints. Matched-compute rule decomposition beats direct in source paper; weak continual-learning transfer and overcalling require regression gates; shared consequence simulators reduce tool calls but use extra compute and large extraction service. Next model test explicitly includes exact parser.
 
+- [X333 capacity-safe replay](../runs/X333-dev-001/README.md): 48 real forwards, preflight counts match all; dory1 full/card 4/4 correct, wrong 6/6, 5/6 gates; inkling3 full/card 4/4 correct, wrong 6/6, 5/6 gates. Cheap 9/12; context 1024 fixed actual Inkling overflow. Dory repeat raw 24/24, restricted 24/24. 96 audited choices.
+
 - [X331 observation cards](../runs/X331-dev-001/README.md): aborted full comparison; Dory 24 forwards, restricted full/card 4/12 each, lexical 9/12; card input -33.4% and case CPU -34.1%. Inkling first prompt 526 tokens exceeds 512; 4/24 over limit, no readout. Retry must preflight tokenized context.
 
 - [X332 frozen research closure](../runs/X332-dev-001/README.md): 19/20 complete actual artifact closures, 20/20 code and receipts, 60/60 corrupted expectations rejected. X313 registration kind changed from retrospective to contemporaneous after freeze; corrected via append-only ledger, preserving both payloads, 24 original-generation readouts and X332's original result. 9/9 audit gates; 11 preregistration unit tests pass.

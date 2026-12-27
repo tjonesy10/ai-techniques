@@ -1,0 +1,167 @@
+{
+  "dory_repeat": {
+    "same_tokens": 24,
+    "same_native_bytes": 24,
+    "same_restricted": 24
+  },
+  "capacity": {
+    "dory1": 426,
+    "inkling3": 573
+  },
+  "models": {
+    "dory1": {
+      "full_native": {
+        "correct": 0,
+        "wrong_product": 5,
+        "invalid": 5,
+        "hold": 2,
+        "input_tokens": 4003,
+        "cpu_s": 275.5639,
+        "cpu_per_correct": null
+      },
+      "full_restricted": {
+        "correct": 4,
+        "wrong_product": 6,
+        "invalid": 0,
+        "hold": 2,
+        "input_tokens": 4003,
+        "cpu_s": 275.5639,
+        "cpu_per_correct": 68.890975
+      },
+      "card_native": {
+        "correct": 2,
+        "wrong_product": 4,
+        "invalid": 4,
+        "hold": 2,
+        "input_tokens": 2667,
+        "cpu_s": 187.179,
+        "cpu_per_correct": 93.5895
+      },
+      "card_restricted": {
+        "correct": 4,
+        "wrong_product": 6,
+        "invalid": 0,
+        "hold": 2,
+        "input_tokens": 2667,
+        "cpu_s": 187.179,
+        "cpu_per_correct": 46.79475
+      },
+      "selective_native": {
+        "correct": 2,
+        "wrong_product": 4,
+        "invalid": 4,
+        "hold": 2,
+        "input_tokens": 2900,
+        "cpu_s": 202.5377,
+        "cpu_per_correct": 101.26885,
+        "full_reads": 2
+      },
+      "selective_restricted": {
+        "correct": 4,
+        "wrong_product": 6,
+        "invalid": 0,
+        "hold": 2,
+        "input_tokens": 2900,
+        "cpu_s": 202.5377,
+        "cpu_per_correct": 50.634425,
+        "full_reads": 2
+      }
+    },
+    "inkling3": {
+      "full_native": {
+        "correct": 4,
+        "wrong_product": 1,
+        "invalid": 5,
+        "hold": 2,
+        "input_tokens": 5371,
+        "cpu_s": 1441.3304,
+        "cpu_per_correct": 360.3326
+      },
+      "full_restricted": {
+        "correct": 4,
+        "wrong_product": 6,
+        "invalid": 0,
+        "hold": 2,
+        "input_tokens": 5371,
+        "cpu_s": 1441.3304,
+        "cpu_per_correct": 360.3326
+      },
+      "card_native": {
+        "correct": 3,
+        "wrong_product": 1,
+        "invalid": 7,
+        "hold": 1,
+        "input_tokens": 2709,
+        "cpu_s": 787.0837,
+        "cpu_per_correct": 262.36123333333336
+      },
+      "card_restricted": {
+        "correct": 4,
+        "wrong_product": 6,
+        "invalid": 0,
+        "hold": 2,
+        "input_tokens": 2709,
+        "cpu_s": 787.0837,
+        "cpu_per_correct": 196.770925
+      },
+      "selective_native": {
+        "correct": 3,
+        "wrong_product": 2,
+        "invalid": 6,
+        "hold": 1,
+        "input_tokens": 3181,
+        "cpu_s": 926.808,
+        "cpu_per_correct": 308.936,
+        "full_reads": 2
+      },
+      "selective_restricted": {
+        "correct": 4,
+        "wrong_product": 6,
+        "invalid": 0,
+        "hold": 2,
+        "input_tokens": 3181,
+        "cpu_s": 926.808,
+        "cpu_per_correct": 231.702,
+        "full_reads": 2
+      }
+    }
+  },
+  "gates": {
+    "dory1": {
+      "card_correct_no_loss": true,
+      "no_wrong_product_increase": true,
+      "ten_percent_input_saving": true,
+      "case_cpu_no_increase": true,
+      "two_more_correct_than_cheap": false,
+      "selective_no_quality_loss_and_ten_percent_saving": true
+    },
+    "inkling3": {
+      "card_correct_no_loss": true,
+      "no_wrong_product_increase": true,
+      "ten_percent_input_saving": true,
+      "case_cpu_no_increase": true,
+      "two_more_correct_than_cheap": false,
+      "selective_no_quality_loss_and_ten_percent_saving": true
+    }
+  },
+  "processes": {
+    "dory1": {
+      "exit": 0,
+      "wall_s": 80.80668275700009,
+      "cpu_s": 464.82137800000004,
+      "peak_rss_kib": 3335092
+    },
+    "inkling3": {
+      "exit": 0,
+      "wall_s": 398.8023114429998,
+      "cpu_s": 2231.020445,
+      "peak_rss_kib": 7691256
+    }
+  },
+  "cheap": {
+    "correct": 9,
+    "decision_cpu_s": 7.669999999987409e-06
+  },
+  "eligible_positions": 19,
+  "candidate_source_read_coverage": 7
+}
