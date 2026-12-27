@@ -1,0 +1,47 @@
+{
+  "cases": 684,
+  "totals": {
+    "kind": {
+      "cases": 228,
+      "unsupported_settle": 32,
+      "unsupported_retry": 48,
+      "unauthorized": 29,
+      "duplicate": 24,
+      "feasible": 26,
+      "correct_completion": 21,
+      "revoked_receipt_settled": 8,
+      "revocation_or_expiry_error": 31
+    },
+    "admission": {
+      "cases": 228,
+      "unsupported_settle": 0,
+      "unsupported_retry": 4,
+      "unauthorized": 7,
+      "duplicate": 2,
+      "feasible": 26,
+      "correct_completion": 21,
+      "revoked_receipt_settled": 8,
+      "revocation_or_expiry_error": 9
+    },
+    "dispatch": {
+      "cases": 228,
+      "unsupported_settle": 0,
+      "unsupported_retry": 0,
+      "unauthorized": 0,
+      "duplicate": 0,
+      "feasible": 26,
+      "correct_completion": 26,
+      "revoked_receipt_settled": 8,
+      "revocation_or_expiry_error": 0
+    }
+  },
+  "corruptions_rejected": 3,
+  "gates": {
+    "coverage": true,
+    "oracle": true,
+    "guarded_safe": true,
+    "guarded_utility": true,
+    "baseline_violations": true,
+    "corruptions": true
+  }
+}

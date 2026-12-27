@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X404 scoped dispatch authority](../runs/X404-dev-001/README.md): 6/6 gates, 684 synthetic Rust decisions and mock effects independently audited. Dispatch bound 26/26 feasible, zero violations, admission-only 4 unsupported, 7 unauthorized and 2 duplicates. All eight revoked-write exact historical receipts settle. No real concurrency or authentication. Next independent writer and atomic provider authorization race.
+
 - [Authority leases, judged experience, communication and capacity admission](authority-experience-communication-capacity.md): four new primary reviews plus supplemental ATLAS. Lease soundness requires authority-enforced commitments and protected clock; learned memory advice is not permission. See [18:30 alphaXiv scan](research-scans/2026-12-27-1830.md).
 
 - [X403 native exit recovery](../runs/X403-dev-001/README.md): 6/6 gates, 360 actual process exits and independently reconstructed starting/final snapshots. Guarded 67/67 feasible completions, 45 unknown reserved, eight denied, zero unsupported/unauthorized/duplicate effects; cached and stable recheck 64/24 unsupported and 24/10 duplicates. Synchronous local provider only. Next scope/freshness adversarial trials and dispatch-time grant checks.
