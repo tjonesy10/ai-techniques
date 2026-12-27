@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 123 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 384 |
+| `experiments` | 385 |
 | `discoveries` | 42 |
-| `runs` | 379 |
-| `preregistrations` | 384 |
+| `runs` | 380 |
+| `preregistrations` | 385 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 384 (7 planned, 60 development completed, 47 held-out completed). Runs: 379 (368 completed, 10 aborted).
+Experiments: 385 (7 planned, 60 development completed, 47 held-out completed). Runs: 380 (369 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -444,3 +444,4 @@ A negative result is retained; it is not a missing experiment.
 | X382 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Recency, full-turn BM25, window BM25, rank fusion; full source size as oracle bound. | BEAM 100K external-memory source coordinate retrieval | completed | not recorded | [protocol](beam-source-retrieval-protocol.md) |
 | X383 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | flat8, flat32, density32, diverse32 | BEAM 500K diverse whole-turn retrieval | completed | not recorded | [protocol](beam-diversified-retrieval-protocol.md) |
 | X384 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | X383 flat32 vs unchanged density32 | BEAM 1M confirmation of size-aware retrieval | completed | not recorded | [protocol](beam-density-transfer-protocol.md) |
+| X385 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | First chronological match and reverse chronological match | FactConsolidation single-hop exact revision projection | completed | not recorded | [protocol](fact-consolidation-projection.md) |

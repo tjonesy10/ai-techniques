@@ -1,0 +1,122 @@
+{
+  "counts": {
+    "first": {
+      "queries": 286,
+      "proposed": 263,
+      "bytes": 25943,
+      "correct": 87
+    },
+    "reverse": {
+      "queries": 286,
+      "proposed": 263,
+      "bytes": 26165,
+      "correct": 256
+    },
+    "projection": {
+      "queries": 286,
+      "proposed": 263,
+      "bytes": 26165,
+      "correct": 256
+    }
+  },
+  "excluded": [
+    [
+      5,
+      11
+    ],
+    [
+      5,
+      17
+    ],
+    [
+      5,
+      21
+    ],
+    [
+      5,
+      29
+    ],
+    [
+      5,
+      38
+    ],
+    [
+      5,
+      47
+    ],
+    [
+      5,
+      52
+    ],
+    [
+      5,
+      57
+    ],
+    [
+      5,
+      69
+    ],
+    [
+      5,
+      77
+    ],
+    [
+      6,
+      39
+    ],
+    [
+      6,
+      57
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      31
+    ]
+  ],
+  "queries": 286,
+  "agreements": 286,
+  "verified_packets": 789,
+  "errors": [],
+  "corruption": {
+    "wrong_answer": true,
+    "wrong_id": true,
+    "stale": true
+  },
+  "gates": {
+    "accuracy": true,
+    "improvement": true,
+    "equivalence": true,
+    "cpu": false,
+    "packets": true,
+    "corruptions": true
+  },
+  "cpu": {
+    "first": 0.06204971999999764,
+    "reverse": 0.05725831099999623,
+    "projection": 0.18027070399999578
+  },
+  "setup": {
+    "5": {
+      "rows": 2310,
+      "keys": 1387,
+      "cpu": 0.016225329000000066
+    },
+    "6": {
+      "rows": 4580,
+      "keys": 2689,
+      "cpu": 0.03089546199999993
+    },
+    "7": {
+      "rows": 18332,
+      "keys": 10233,
+      "cpu": 0.12969224099999987
+    }
+  },
+  "scorer_RSS_kib": 123052,
+  "audit_RSS_kib": 125032,
+  "audit_cpu_seconds": 0.920304392
+}
