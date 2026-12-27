@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 120 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 351 |
+| `experiments` | 352 |
 | `discoveries` | 40 |
 | `runs` | 345 |
-| `preregistrations` | 351 |
+| `preregistrations` | 352 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 351 (8 planned, 60 development completed, 47 held-out completed). Runs: 345 (335 completed, 10 aborted).
+Experiments: 352 (9 planned, 60 development completed, 47 held-out completed). Runs: 345 (335 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -411,3 +411,4 @@ A negative result is retained; it is not a missing experiment.
 | X349 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Current question only, always/native and frozen SQuAD threshold, cooking-only transfer versus same-domain fit; independent group bound. | History-aware compact text reader with source-local cluster calibration | completed | not recorded | [run](../runs/X349-heldout-001/README.md) · [protocol](domain-local-span-calibration.md) |
 | X350 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Stagewise independent cut, current-only and history-only native and local fit on same X349 measured logits. | Joint current/history routing threshold selection at matched conditional cost | completed | not recorded | [run](../runs/X350-heldout-001/README.md) · [protocol](joint-context-routing-protocol.md) |
 | X351 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Independent mechanical validity and raw terminal-count comparison; direct normalized label-free and exact-name payoff matrices. | Downstream payoff and best-response fidelity in archived world models | completed | not recorded | [run](../runs/X351-heldout-001/README.md) · [protocol](world-model-payoff-fidelity-protocol.md) |
+| X352 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Mechanical validity and expected signed outcome equivalence versus full probability distribution fidelity. | Stochastic outcome distribution fidelity beyond expected return | planned | — | planned; no run |
