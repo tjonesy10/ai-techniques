@@ -1,0 +1,17 @@
+# X340: Calibrate actual frozen next-token decisions
+
+Follow [X336](../runs/X336-dev-001/README.md), [X338](../runs/X338-dev-001/README.md) and [LD-SFT verdict review](isolated-decisions-and-calibration.md). Neither model is a reliable natural-text reader. Ask a narrower question: are actual model logits useful for estimating explicit correctness, without changing the model or regenerating outputs? This is not a replication of verdict-adapter training.
+
+Freeze 48 unique official BoolQ validation questions/passages, exclude every X336/X338 passage. Salted row-index order, fixed byte length limits, 12 yes/12 no per disjoint calibration and held development panel. Questions and passage unique across panels. No source text redistributed; pinned original converted Parquet hash. Each backend, each panel 24 actual one-token forwards (96 total), same as prior six-thread 1024-capacity probe. Options rotated by salted hash; UNKNOWN and CONTRADICTORY are abstentions rather than correct binary answers. Same natural-text prompt, base checkpoint unchanged. Record native greedy and A-D constrained choice, max logit among accepted token variants for each label, and full-vocabulary log-sum-exp. Restricted mass uses max per label, not sum across token variants, so is a **proxy** lower bound on permitted mass. Scan full vocabulary once per forward; measured CPU includes scan and output overhead. Compile checked both runtimes before registration; no forwards or observed logits yet.
+
+Raw score: selected label-max softmax among the four labels. Comparison: constant Laplace-smoothed calibration-set correctness. Fit a two-feature logistic regression (C=1, standardized using calibration only) to correctness of restricted readout: logit of raw score, log label-max mass. No neural weight updates, no change in answers; single-label calibration panel falls back to constant. Assess Brier on all held cases including abstentions and native invalid, using correctness of restricted readout as target. For raw, constant and fitted confidence, choose the maximal-coverage threshold among calibration binary proposals with >=8 accepted and >=90% observed correctness; if none, hold all. Apply threshold without change to held. Compare held precision, coverage and wrong accepted. Four gates per backend: Brier at least .02 below raw, better than constant, >=8/24 accepted and >=90% accepted accuracy. Zero acceptance fails coverage; better Brier alone is not a deployment certificate.
+
+Record calibration fit CPU, full-process CPU/wall/peak RSS and per-case CPU/tokens; no claims about energy or unmeasured savings. Every prompt hash/count and 384 label logits reconstructable from archived receipts; native/restricted are paired readouts. Recompute all 96 rows, predictions and metrics independently; corrupt receipt test rejected. Small balanced development panels, pretraining overlap unknown, no real actions or paid compute. No threshold or prompt changes after measurement.
+
+```bash
+python -m tools.x340_logit_calibration --source /tmp/boolq --output /tmp/x340 --prepare-only
+# Repeat each backend dory1/inkling3 for cal/held, sequentially:
+python -m tools.x340_logit_calibration --source /tmp/boolq --workspace /path/to/models --output /tmp/x340 --backend dory1 --split cal
+python -m tools.x340_logit_calibration --source /tmp/boolq --output /tmp/x340 --score
+python -m tools.x340_logit_calibration --source /tmp/boolq --output /tmp/x340 --audit
+```
