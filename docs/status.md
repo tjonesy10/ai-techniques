@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X378 CPU Strassen](../runs/X378-dev-001/README.md): 48 synthetic projection cases, cached 0/24 large cases meet speed gate; median 1.27–1.31× native BLAS at 128–1024 rows. 13,968/13,968 top1 matches, maximum relative error 8.22e-6, 1,872 independent scalar checks. Do not adopt CPU implementation; GPU fusion is untested. Reviewed Multivac-RSI and multiple-optimal-arm bandit analysis; future work may evaluate bounded research procedure choice under fixed budgets and independent gate.
+
 - [Software-factory operating model](software-factory-operating-model.md): reviewed Movez and Lauren Tan sources; portable bounded work queue, isolated implementation, independently verified gates and durable handoff. Existing GitHub Actions/validators first; no paid service or unapproved parallel execution.
 
 - [LoRA capacity planning](lora-capacity-planning.md), [agent trajectories and provenance](agent-trajectory-provenance-review.md), and [adaptive agent UI](cognitive-adaptive-agent-ui.md): reviewed new user leads, primary paper evidence and candidate tests. Prefer model-specific finite-compute adapter calibration; retain authoritative trace and independently checked outcomes; keep view-level changes separate from evidence and permissions. No local replication yet.

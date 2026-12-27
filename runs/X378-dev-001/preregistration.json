@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X378",
+  "experiment_id": "X378",
+  "registered_at": "2026-12-27T04:33:54.385970+00:00",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Single-level cached Strassen reduces amortized CPU time at large rectangular projection sizes without materially changing numerical results.",
+  "primary_metric": "Amortized CPU time ratio to native BLAS",
+  "baseline": "Native contiguous NumPy BLAS; compare uncached and cached single-level Strassen.",
+  "heldout_split": "Two deterministic synthetic development seed campaigns, 48 frozen rectangular projection/regime cases",
+  "success_threshold": "At least half of large cases per seed achieve <=0.9 baseline CPU; every cached relative error <=1e-5, each regime top1 >=99.9%; scalar audit and corrupt control pass.",
+  "analysis_plan": "# X378: Subcubic multiplication in small CPU projections\n\nTest author-reported SUBCUBIC-LLM's motivating principle, not its GPU kernels. Single-level standard Strassen with seven block products, against contiguous NumPy BLAS with eight implicit block products. Compare uncached Strassen, cached weights, and baseline; include preparation amortized over 20 repeated calls. FP32 inputs, one BLAS thread, report process CPU and wall medians over seven ordered rotating repetitions after two warmups, preparation separately. Two deterministic fixture seeds, normal and log-scale activation/reciprocal-weight channels (product unchanged in exact arithmetic), rows 2/16/64/128/512/1024 and 512x512 / 512x2048 projections. No tuning or dropping cases. Frozen matrix fixture specification, synthetic development evidence and no model inference. Report extra cached bytes, lack of GPU fusion, error and argmax relative to double precision reference; compare full output norm and top1, plus independent scalar dot checks on deterministic coordinates. Primary efficiency gate: cached Strassen amortized CPU <= 0.9 baseline for at least half of large (>=128) cases on each seed, while every case has relative Frobenius error <=1e-5 and each regime's aggregate top1 agreement >=99.9%. All controls must pass; include corrupted sampled output control. Keep per-case results including numerical failures, timing and storage. Do not infer power or model benchmark gains. Cap 180s.\n",
+  "protocol_path": "docs/subcubic-cpu-protocol.md",
+  "frozen_hash": "4474ef88152813e71fc6ec99b5228bc9ef66cdf3ef9345cd8481fc1d589e5687"
+}
