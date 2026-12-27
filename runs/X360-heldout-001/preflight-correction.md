@@ -1,0 +1,3 @@
+# Pre-score implementation correction
+
+Initial implementation freeze 9f04f06c4dc394c5507f43c6e5cf226f41283311 stopped during standard-spec extraction, before processing any program or reference label. The source break rule uses no whitespace between the ellipsis and closing cell tag; the first expression required a space. The corrected extraction accepts optional whitespace there. All three source specifications were then checked using only their semantics column; no program or reference store scored. Protocol, data, bounds, groups and success gates remain unchanged. The corrected implementation is independently published before scoring.

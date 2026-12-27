@@ -56,7 +56,7 @@ def extract(spec):
     bind(unique(r'<k> \((\S+) \(B\) S ;\) => push\(R\)'),"while")
     bind(unique(r"<k> (\S+); ~> _ => \.</k>"),"halt")
     bind(unique(r"<k> (\S+); ~> S:ContMark => \. \.\.\.</k>"),"continue")
-    bind(unique(r"<k> (\S+); ~> breakMarker => \. \.\.\. </k>"),"break")
+    bind(unique(r"<k> (\S+); ~> breakMarker => \. \.\.\.\s*</k>"),"break")
     bind(unique(r"<k> (\S+) X; => \. \.\.\. </k>"),"int")
     require(set(table.values())==set(PREC)|{"!","="}|(KEYWORDS-{"true","false"}),"mapping_coverage")
     # Verify declared grammar operator groups match the explicit meanings.
