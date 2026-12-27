@@ -14,6 +14,8 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X340 frozen logit calibration](../runs/X340-dev-001/README.md): dory1: held 14/24, Brier 0.162→0.165 (constant 0.245), 0 accepted, 1/4 gates; inkling3: held 10/24, Brier 0.253→0.201 (constant 0.243), 0 accepted, 2/4 gates. 96 actual readouts audited; no deployment certificate.
 
+- [X342 semantic option stability](../runs/X342-heldout-001/README.md): dory1: base 5/16, stable permutation 1, stable augmentation 1 correct; composite base/perm/aug 11/5/5, 3/6 gates; inkling3: base 6/16, stable permutation 4, stable augmentation 3 correct; composite base/perm/aug 10/2/3, 3/6 gates. 96 real forwards audited.
+
 - [X343 scoped selective-risk bounds](../runs/X343-dev-001/README.md): raw nominal 0.3, robust None, 2/6 gates; calibrated nominal 0.9, robust None, 2/6 gates. No deployment certification.
 
 - [X341 exact feature reuse](../runs/X341-dev-001/README.md): screen shared/separate CPU 0.703×; shared screen/reset CPU 1.327×; 1359/1440 correct vs shared reset 1358; 6/7 gates; five repeated runs.
