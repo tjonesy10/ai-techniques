@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [20:30 alphaXiv scan](research-scans/2026-12-27-2030.md): seven primary reviews on permission provenance, persistent memory admission and cross-context KV decision fidelity. CapProof and PerMIT support narrow checked boundaries; ResidualAuth shows why current permission alone is insufficient; aggregate KV accuracy can hide individual failures.
+
 - Latest: [X407](../runs/X407-dev-001/README.md) actual lock contention: initial 198-history partial failure preserved (holder busy at commit). Bounded wait repair, all seven gates, 432 actual SQLITE_BUSY events, 288 abrupt exits. Fenced zero duplicates/unauthorized vs grant-only 24 duplicates; four lost predecessor acknowledgements retained. Next multiple concurrent recovery workers across action scopes.
 
 - Latest: [X406](../runs/X406-dev-001/README.md) formal provider transition: first compile error preserved, syntax/proof repair; 8 checked Lean theorems, all 216 X405 fenced events matched, 3 corruptions rejected. All three gates passed. Atomic and authentic receipt assumptions remain; next actual lock overlap and abrupt exits.
