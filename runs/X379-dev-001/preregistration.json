@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X379",
+  "experiment_id": "X379",
+  "registered_at": "2026-12-27T04:43:10Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Writer-aware prefix keys and native read-only extension preserve causal cache identity while slot-only keys and overwrites can misidentify prefixes.",
+  "primary_metric": "Incorrect cache compatibility decisions",
+  "baseline": "Slot-only prefix identity and terminal overwrite; compare writer-aware identity and read-only extension.",
+  "heldout_split": "Two deterministic synthetic development fixture seeds",
+  "success_threshold": "Zero class-key errors/misses, expected class and policy counts, naive false matches and overwrite differences in both seeds, all six read-only branches equal, independent replay and corruption control pass.",
+  "analysis_plan": "# X379: Writer-aware recurrent cache identity\nTest the dependency theorem in Good Readers Can Be Poor Writers, not trained-model quality. Synthetic recurrent causal attention with fixed randomly initialized matrices, exact same per-pass map, no post-loop attention/state except cache. Use two seed campaigns; enumerate every causal two-slot policy retaining pass 1 and one other pass, writing each slot at its named pass, reading only earlier tokens. Source policies use each retained slot at least once. Key equivalence by retained slot IDs and read schedule through last retained write. Compare complete stored vectors across all policy pairs, including a naive key containing only retained slot IDs; measure incompatible pairs misclassified as shared. Independent NumPy evaluator reconstructs all cached vectors and readouts against pure Python implementation, tolerance 1e-10. Negative control deliberately modifies a cached scalar. Separately compare shallow-prefix + deep final token to full deep execution with native read-only versus overwrite of last native slot at each extra step. Require zero incompatible cache pairs class-keyed, class count 2R-3 vs policy count 2^R-R-1, at least one naive false share per seed, read-only all equal, overwrite differs on at least one depth per seed; independent replay must pass and corruption be rejected. Measure deterministic pair and vector counts, not serving speed, RAM or model quality. Two synthetic seeds are development evidence only. Cap 120s, no external effects.\n",
+  "protocol_path": "docs/looped-kv-prefix-protocol.md",
+  "frozen_hash": "361ba82c20177bdf2393ac1e533cc6d03d6920658572980a1fdc245babfe43a0"
+}
