@@ -28,3 +28,20 @@ D-20261225-05; titles only, pending primary methods and artifact reviews:
 3. Compare fixed refinement with validation-calibrated adaptive stop and verification-based early release; include false-confidence and late-step corruption controls. Test a hybrid proposal → decision scoring → exact verifier pipeline against direct solver and best single model.
 
 No measured watts until X01 resumes.
+
+## CDLM-Solver: stronger feedback at fixed weights (2026-12-24)
+
+[Primary paper, v1](https://arxiv.org/abs/2612.41338v1) · [Author implementation](https://github.com/polyadic-research/cdlm_solver). Author-reported, not a lab reproduction.
+
+The method modifies the sampler, not the trained model: extrapolate successive token-distribution predictions to improve consistency across positions, concentrate calls where neighboring positions affect each other, discount fixed starting-noise bias, and apply a composition projection to limit copying. Works with both learned-embedding LangFlow and one-hot FLM. No extra network call per step.
+
+| Model / data | Native 1024 NFE Gen-PPL | Solver 16 NFE Gen-PPL | Native → solver entropy |
+|---|---:|---:|---:|
+| LangFlow LM1B | 73.0 | 31.6 | 4.30 → 4.39 |
+| LangFlow OpenWebText | 38.6 | 18.8 | 5.29 → 5.58 |
+| FLM LM1B | 89.8 | 59.9 | 4.30 → 4.37 |
+| FLM OpenWebText | 61.5 | 35.8 | 5.34 → 5.21 |
+
+On 1024-token OWT batches of 32 on one H200, compiled native LangFlow took 92.9 s and the compiled 16-NFE sampler about 2.1 s (~45× from unrounded timing); comparable AR models took 2.3–2.7 s. Against the 162M OWT AR at top-p 0.95, consistent forced-choice preference was 67:64 in 192 paired comparisons, not significant. Do not translate 16 full-sequence evaluations into 16 AR token evaluations or claim a 45× advantage over autoregression. At 32 NFEs the 171M diffusion model was not clearly preferred to GPT-2 medium. The paper reports largely local fluency rather than better document coherence, greater between-sample phrase overlap, and scorer-dependent rankings; removing composition projection collapsed entropy while improving perplexity. Internal B's 32-NFE perplexity actually exceeded native 1024-NFE (18.4 vs 16.5).
+
+**Next experiment:** after verifying checkpoint, runtime, license, and disk/RAM requirements, compare native and CDLM-Solver with fixed seeds, 8/16/32/128 NFEs, plus same-length matched-size AR at batch 1 and feasible higher batches. Score text correctness on conditioned structured completion separately from unconditional fluency; track valid outputs, exact constraints, independent rubric, diversity across seeds, CPU/wall time, peak RAM, and compilation overhead. Establish a cheap deterministic baseline for exact constraints. Start with existing checkpoint rather than training; no paid GPU or power measurements. No evidence yet that the sampler transfers to Dory/Inkling or improves long-horizon reasoning.
