@@ -1,0 +1,309 @@
+{
+  "total": {
+    "independent": {
+      "n": 172,
+      "correct": 94,
+      "accuracy": 0.5465116279069767,
+      "brier": 0.2730185097294732,
+      "coherent_tests": 34,
+      "tests": 124,
+      "coherent_wrong_outputs": 14,
+      "mean_relation_gap": 0.18778801843317974,
+      "joint_bound_violations": 12,
+      "joint_bound_abstentions": 2,
+      "joint_bound_accepted_correct": 15
+    },
+    "typed": {
+      "n": 172,
+      "correct": 98,
+      "accuracy": 0.5697674418604651,
+      "brier": 0.25322297879759403,
+      "coherent_tests": 124,
+      "tests": 124,
+      "coherent_wrong_outputs": 74,
+      "mean_relation_gap": 0.0,
+      "joint_bound_violations": 0,
+      "joint_bound_abstentions": 2,
+      "joint_bound_accepted_correct": 15
+    }
+  },
+  "base": {
+    "lexical": {
+      "n": 199,
+      "correct": 88,
+      "accuracy": 0.44221105527638194,
+      "brier": 0.2803814993334017
+    },
+    "prior": {
+      "n": 199,
+      "correct": 87,
+      "accuracy": 0.4371859296482412,
+      "brier": 0.2573143692578644
+    }
+  },
+  "exclusions": {
+    "negation_wrapper:unknown_base_gold": 7,
+    "compound_negation:unknown_base_gold": 16,
+    "noul_as_choice:unknown_base_gold": 8,
+    "natural_negation:unknown_base_gold": 5
+  },
+  "tests_considered": 160,
+  "relations": {
+    "negation_wrapper": {
+      "independent": {
+        "n": 33,
+        "correct": 17,
+        "accuracy": 0.5151515151515151,
+        "brier": 0.2888064316635745,
+        "coherent_tests": 2,
+        "tests": 33,
+        "coherent_wrong_outputs": 0,
+        "mean_relation_gap": 0.2554112554112554,
+        "joint_bound_violations": 0,
+        "joint_bound_abstentions": 0,
+        "joint_bound_accepted_correct": 0
+      },
+      "typed": {
+        "n": 33,
+        "correct": 18,
+        "accuracy": 0.5454545454545454,
+        "brier": 0.246134817563389,
+        "coherent_tests": 33,
+        "tests": 33,
+        "coherent_wrong_outputs": 15,
+        "mean_relation_gap": 0.0,
+        "joint_bound_violations": 0,
+        "joint_bound_abstentions": 0,
+        "joint_bound_accepted_correct": 0
+      }
+    },
+    "natural_negation": {
+      "independent": {
+        "n": 35,
+        "correct": 24,
+        "accuracy": 0.6857142857142857,
+        "brier": 0.21982507288629735,
+        "coherent_tests": 0,
+        "tests": 35,
+        "coherent_wrong_outputs": 0,
+        "mean_relation_gap": 0.2122448979591837,
+        "joint_bound_violations": 0,
+        "joint_bound_abstentions": 0,
+        "joint_bound_accepted_correct": 0
+      },
+      "typed": {
+        "n": 35,
+        "correct": 11,
+        "accuracy": 0.3142857142857143,
+        "brier": 0.30845481049562684,
+        "coherent_tests": 35,
+        "tests": 35,
+        "coherent_wrong_outputs": 24,
+        "mean_relation_gap": 0.0,
+        "joint_bound_violations": 0,
+        "joint_bound_abstentions": 0,
+        "joint_bound_accepted_correct": 0
+      }
+    },
+    "noul_as_choice": {
+      "independent": {
+        "n": 32,
+        "correct": 18,
+        "accuracy": 0.5625,
+        "brier": 0.26403061224489793,
+        "coherent_tests": 32,
+        "tests": 32,
+        "coherent_wrong_outputs": 14,
+        "mean_relation_gap": 0.0,
+        "joint_bound_violations": 0,
+        "joint_bound_abstentions": 0,
+        "joint_bound_accepted_correct": 0
+      },
+      "typed": {
+        "n": 32,
+        "correct": 18,
+        "accuracy": 0.5625,
+        "brier": 0.26403061224489793,
+        "coherent_tests": 32,
+        "tests": 32,
+        "coherent_wrong_outputs": 14,
+        "mean_relation_gap": 0.0,
+        "joint_bound_violations": 0,
+        "joint_bound_abstentions": 0,
+        "joint_bound_accepted_correct": 0
+      }
+    },
+    "compound_negation": {
+      "independent": {
+        "n": 72,
+        "correct": 35,
+        "accuracy": 0.4861111111111111,
+        "brier": 0.29563492063492064,
+        "coherent_tests": 0,
+        "tests": 24,
+        "coherent_wrong_outputs": 0,
+        "mean_relation_gap": 0.30952380952380953,
+        "joint_bound_violations": 12,
+        "joint_bound_abstentions": 2,
+        "joint_bound_accepted_correct": 15
+      },
+      "typed": {
+        "n": 72,
+        "correct": 51,
+        "accuracy": 0.7083333333333334,
+        "brier": 0.22481951964459254,
+        "coherent_tests": 24,
+        "tests": 24,
+        "coherent_wrong_outputs": 21,
+        "mean_relation_gap": 0.0,
+        "joint_bound_violations": 0,
+        "joint_bound_abstentions": 2,
+        "joint_bound_accepted_correct": 15
+      }
+    }
+  },
+  "domains": {
+    "customer_support": {
+      "independent": {
+        "n": 54,
+        "correct": 29,
+        "accuracy": 0.5370370370370371,
+        "brier": 0.30763416477702193,
+        "coherent_tests": 9,
+        "tests": 36,
+        "coherent_wrong_outputs": 4,
+        "mean_relation_gap": 0.26587301587301587,
+        "joint_bound_violations": 3,
+        "joint_bound_abstentions": 0,
+        "joint_bound_accepted_correct": 6
+      },
+      "typed": {
+        "n": 54,
+        "correct": 30,
+        "accuracy": 0.5555555555555556,
+        "brier": 0.2415428756536628,
+        "coherent_tests": 36,
+        "tests": 36,
+        "coherent_wrong_outputs": 24,
+        "mean_relation_gap": 0.0,
+        "joint_bound_violations": 0,
+        "joint_bound_abstentions": 0,
+        "joint_bound_accepted_correct": 6
+      }
+    },
+    "ecommerce_returns": {
+      "independent": {
+        "n": 38,
+        "correct": 18,
+        "accuracy": 0.47368421052631576,
+        "brier": 0.2647690655209452,
+        "coherent_tests": 9,
+        "tests": 30,
+        "coherent_wrong_outputs": 5,
+        "mean_relation_gap": 0.13809523809523808,
+        "joint_bound_violations": 1,
+        "joint_bound_abstentions": 2,
+        "joint_bound_accepted_correct": 2
+      },
+      "typed": {
+        "n": 38,
+        "correct": 25,
+        "accuracy": 0.6578947368421053,
+        "brier": 0.2222100440605888,
+        "coherent_tests": 30,
+        "tests": 30,
+        "coherent_wrong_outputs": 13,
+        "mean_relation_gap": 0.0,
+        "joint_bound_violations": 0,
+        "joint_bound_abstentions": 2,
+        "joint_bound_accepted_correct": 2
+      }
+    },
+    "it_incidents": {
+      "independent": {
+        "n": 34,
+        "correct": 21,
+        "accuracy": 0.6176470588235294,
+        "brier": 0.24549819927971187,
+        "coherent_tests": 8,
+        "tests": 26,
+        "coherent_wrong_outputs": 1,
+        "mean_relation_gap": 0.13736263736263737,
+        "joint_bound_violations": 3,
+        "joint_bound_abstentions": 0,
+        "joint_bound_accepted_correct": 2
+      },
+      "typed": {
+        "n": 34,
+        "correct": 19,
+        "accuracy": 0.5588235294117647,
+        "brier": 0.25589827767841833,
+        "coherent_tests": 26,
+        "tests": 26,
+        "coherent_wrong_outputs": 15,
+        "mean_relation_gap": 0.0,
+        "joint_bound_violations": 0,
+        "joint_bound_abstentions": 0,
+        "joint_bound_accepted_correct": 2
+      }
+    },
+    "logistics": {
+      "independent": {
+        "n": 46,
+        "correct": 26,
+        "accuracy": 0.5652173913043478,
+        "brier": 0.2595385980479148,
+        "coherent_tests": 8,
+        "tests": 32,
+        "coherent_wrong_outputs": 4,
+        "mean_relation_gap": 0.18750000000000003,
+        "joint_bound_violations": 5,
+        "joint_bound_abstentions": 0,
+        "joint_bound_accepted_correct": 5
+      },
+      "typed": {
+        "n": 46,
+        "correct": 24,
+        "accuracy": 0.5217391304347826,
+        "brier": 0.2905763902721692,
+        "coherent_tests": 32,
+        "tests": 32,
+        "coherent_wrong_outputs": 22,
+        "mean_relation_gap": 0.0,
+        "joint_bound_violations": 0,
+        "joint_bound_abstentions": 0,
+        "joint_bound_accepted_correct": 5
+      }
+    }
+  },
+  "fit_rows": {
+    "customer_support": 77,
+    "ecommerce_returns": 46,
+    "it_incidents": 45,
+    "logistics": 35
+  },
+  "cost": {
+    "base": {
+      "calls": 199,
+      "similarity_evaluations": 11024,
+      "cpu_s": 0.3370744820000002
+    },
+    "independent": {
+      "calls": 172,
+      "similarity_evaluations": 9046,
+      "cpu_s": 0.2870793249999999
+    },
+    "typed": {
+      "calls": 0,
+      "similarity_evaluations": 0,
+      "cpu_s": 0.000336447999999101
+    }
+  },
+  "gates": {
+    "coverage": true,
+    "disjoint_all_domains": true,
+    "typed_coherence": true,
+    "accuracy": true,
+    "fewer_similarity_calls": true
+  }
+}
