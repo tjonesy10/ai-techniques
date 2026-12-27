@@ -1,0 +1,246 @@
+{
+  "counts": {
+    "fsm_states": 130,
+    "labels": 130,
+    "model_sha256": "bfce8dba96c85b6c381b818f68430ee758fa77b6ab14f8d70675a8efdf48e4ef",
+    "pair_states": 1428,
+    "train_targets": 12017,
+    "train_traces": 32,
+    "wire_bytes": 482914
+  },
+  "cpu": {
+    "fit": 0.013584397999999998,
+    "score": 0.342394044,
+    "source_read": 0.22477812200000002,
+    "total_before_write": 0.614220992
+  },
+  "gates": {
+    "fsm_held": true,
+    "fsm_transfer": true,
+    "variable_held": false,
+    "variable_transfer": true
+  },
+  "heldout": {
+    "accuracy": {
+      "fsm": 0.405061460592914,
+      "marginal": 0.31728127259580624,
+      "persistence": 0.2911062906724512,
+      "variable": 0.4039045553145336
+    },
+    "macro": {
+      "fsm": 0.3512411437792986,
+      "marginal": 0.2559170648264593,
+      "persistence": 0.2933381378585243,
+      "variable": 0.35858029400464986
+    },
+    "n": 6915,
+    "per_trace": {
+      "1e26e807e4e55f5b4580e655aee02f19b082fca936b38ddecf48c3b05060385b": {
+        "correct": {
+          "fsm": 517,
+          "marginal": 447,
+          "persistence": 320,
+          "variable": 483
+        },
+        "n": 912
+      },
+      "44e7831add184303bf532d18b821ac026d8bd2dc082b876ec07b079f423dda53": {
+        "correct": {
+          "fsm": 234,
+          "marginal": 135,
+          "persistence": 94,
+          "variable": 211
+        },
+        "n": 503
+      },
+      "5cc6a07cdca71763fd858b9fbbddbcb318be3e4856b413f4d8be84c3e71c9bea": {
+        "correct": {
+          "fsm": 658,
+          "marginal": 587,
+          "persistence": 382,
+          "variable": 663
+        },
+        "n": 1454
+      },
+      "6c7850efabcecc8d8b66f34c7802c73239d589e64aff96a5efeb06429913e70a": {
+        "correct": {
+          "fsm": 83,
+          "marginal": 44,
+          "persistence": 58,
+          "variable": 92
+        },
+        "n": 302
+      },
+      "73a02632430b1700278f6ada7353aaf63fc74284e1ffe1533ca97c46e16dada6": {
+        "correct": {
+          "fsm": 71,
+          "marginal": 69,
+          "persistence": 82,
+          "variable": 80
+        },
+        "n": 257
+      },
+      "79f319069e4868a6b2f032db24bf5c9d7debbace8e3e3ae0dbe4dbcb09bb2e78": {
+        "correct": {
+          "fsm": 308,
+          "marginal": 253,
+          "persistence": 218,
+          "variable": 304
+        },
+        "n": 661
+      },
+      "87aaab463958925e285ed3b3d56234cb52981abd288cb74b240a1576d8d66a5a": {
+        "correct": {
+          "fsm": 120,
+          "marginal": 64,
+          "persistence": 121,
+          "variable": 118
+        },
+        "n": 376
+      },
+      "8e15fb7904e20139808ec46b3f3955955ecf93a0e3f408cbf05c7c09ec8ad5a2": {
+        "correct": {
+          "fsm": 68,
+          "marginal": 52,
+          "persistence": 46,
+          "variable": 78
+        },
+        "n": 212
+      },
+      "9199dae9e523dab68b68296a2d9812415712db9379bc13edc408a3353245ae30": {
+        "correct": {
+          "fsm": 57,
+          "marginal": 31,
+          "persistence": 59,
+          "variable": 59
+        },
+        "n": 205
+      },
+      "9cba695075b62bd2212621cf75ce7cc4f0dab2b3b6e1f9994cb89ba2ba9860f9": {
+        "correct": {
+          "fsm": 46,
+          "marginal": 15,
+          "persistence": 63,
+          "variable": 54
+        },
+        "n": 215
+      },
+      "a3a9c041188fb295debe59c0b161232100355d57677ce5236110c7974cc56104": {
+        "correct": {
+          "fsm": 261,
+          "marginal": 237,
+          "persistence": 176,
+          "variable": 250
+        },
+        "n": 562
+      },
+      "ae85068136f6eac87668e1f9bd1c800cf95a67c7537ebd0b0a0db3b33cb0e60b": {
+        "correct": {
+          "fsm": 87,
+          "marginal": 53,
+          "persistence": 71,
+          "variable": 100
+        },
+        "n": 368
+      },
+      "c8474d6bb95ddfbe3d4cf70ad801381f31f90f53fd8e2397b2a55a83abb84fe0": {
+        "correct": {
+          "fsm": 43,
+          "marginal": 38,
+          "persistence": 47,
+          "variable": 44
+        },
+        "n": 167
+      },
+      "c8b274b3f5831b9ef7f66e114dfb29e5497ccb6bc95f4ec6b7a004bc1b7a8a87": {
+        "correct": {
+          "fsm": 77,
+          "marginal": 48,
+          "persistence": 80,
+          "variable": 74
+        },
+        "n": 241
+      },
+      "d18df6a24c3a672dd72be985af6096d5d5a2dcee1ea9dcd3185030d73f056e46": {
+        "correct": {
+          "fsm": 53,
+          "marginal": 39,
+          "persistence": 61,
+          "variable": 54
+        },
+        "n": 152
+      },
+      "db127a07146921d7a9df5d8c70fc42a3b62e3d6c62aff5738814b7ef6561cfbb": {
+        "correct": {
+          "fsm": 118,
+          "marginal": 82,
+          "persistence": 135,
+          "variable": 129
+        },
+        "n": 328
+      }
+    },
+    "rare": 76,
+    "runs": 16,
+    "unknown_state": 21,
+    "unseen": 21
+  },
+  "peak_rss_kib": 37996,
+  "transfer": {
+    "accuracy": {
+      "fsm": 0.256627783669141,
+      "marginal": 0.10498409331919406,
+      "persistence": 0.2205726405090138,
+      "variable": 0.28950159066808057
+    },
+    "macro": {
+      "fsm": 0.2509793403574088,
+      "marginal": 0.09922129056943656,
+      "persistence": 0.2716434568835285,
+      "variable": 0.27518992150870414
+    },
+    "n": 943,
+    "per_trace": {
+      "2bfb93f39ba238d52a78bdf24fc9d5f6756f3d3107844ac9c0521ab45369821f": {
+        "correct": {
+          "fsm": 111,
+          "marginal": 43,
+          "persistence": 54,
+          "variable": 138
+        },
+        "n": 505
+      },
+      "6b71548875a2bce99061f2a481bc0789b3841505f4769fb1a329cfbcaa43bde6": {
+        "correct": {
+          "fsm": 78,
+          "marginal": 45,
+          "persistence": 75,
+          "variable": 80
+        },
+        "n": 211
+      },
+      "7ca3cf84501bea29407be1a1973da8b314a76f546ac4cb958e66902f9efc552e": {
+        "correct": {
+          "fsm": 9,
+          "marginal": 3,
+          "persistence": 14,
+          "variable": 11
+        },
+        "n": 59
+      },
+      "cde0da7053f98b02138b3d133a0d1130ca0e2e56f47c3999e37fed3bcab5711c": {
+        "correct": {
+          "fsm": 44,
+          "marginal": 8,
+          "persistence": 65,
+          "variable": 44
+        },
+        "n": 168
+      }
+    },
+    "rare": 57,
+    "runs": 4,
+    "unknown_state": 33,
+    "unseen": 33
+  }
+}
