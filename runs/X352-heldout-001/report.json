@@ -1,0 +1,193 @@
+{
+  "total": {
+    "n": 45,
+    "mechanical": 45,
+    "direct": 40,
+    "free_distribution": 29,
+    "free_mean": 35,
+    "free_mean_only": 6,
+    "exact_coverage": 37,
+    "exact_distribution": 26,
+    "exact_mean": 32,
+    "exact_mean_only": 6,
+    "zero_sum": 36,
+    "mechanical_gap": 16,
+    "max_free_min_max_tv": 1.0,
+    "max_exact_tv": 1.0,
+    "reason": {
+      "direct": 40,
+      "extra_decisions": 3,
+      "action_support": 2
+    }
+  },
+  "game": {
+    "2": {
+      "n": 15,
+      "mechanical": 15,
+      "direct": 13,
+      "free_distribution": 9,
+      "free_mean": 11,
+      "free_mean_only": 2,
+      "exact_coverage": 13,
+      "exact_distribution": 9,
+      "exact_mean": 11,
+      "exact_mean_only": 2,
+      "zero_sum": 13,
+      "mechanical_gap": 6,
+      "max_free_min_max_tv": 0.8333333333333334,
+      "max_exact_tv": 0.8333333333333334,
+      "reason": {
+        "direct": 13,
+        "action_support": 2
+      }
+    },
+    "3": {
+      "n": 15,
+      "mechanical": 15,
+      "direct": 14,
+      "free_distribution": 10,
+      "free_mean": 14,
+      "free_mean_only": 4,
+      "exact_coverage": 14,
+      "exact_distribution": 10,
+      "exact_mean": 14,
+      "exact_mean_only": 4,
+      "zero_sum": 13,
+      "mechanical_gap": 5,
+      "max_free_min_max_tv": 1.0,
+      "max_exact_tv": 1.0,
+      "reason": {
+        "direct": 14,
+        "extra_decisions": 1
+      }
+    },
+    "4": {
+      "n": 15,
+      "mechanical": 15,
+      "direct": 13,
+      "free_distribution": 10,
+      "free_mean": 10,
+      "free_mean_only": 0,
+      "exact_coverage": 10,
+      "exact_distribution": 7,
+      "exact_mean": 7,
+      "exact_mean_only": 0,
+      "zero_sum": 10,
+      "mechanical_gap": 5,
+      "max_free_min_max_tv": 1.0,
+      "max_exact_tv": 1.0,
+      "reason": {
+        "extra_decisions": 2,
+        "direct": 13
+      }
+    }
+  },
+  "model": {
+    "claude_opus_5": {
+      "n": 9,
+      "mechanical": 9,
+      "direct": 7,
+      "free_distribution": 7,
+      "free_mean": 7,
+      "free_mean_only": 0,
+      "exact_coverage": 7,
+      "exact_distribution": 7,
+      "exact_mean": 7,
+      "exact_mean_only": 0,
+      "zero_sum": 7,
+      "mechanical_gap": 2,
+      "max_free_min_max_tv": 2.0816681711721685e-16,
+      "max_exact_tv": 2.0816681711721685e-16,
+      "reason": {
+        "direct": 7,
+        "extra_decisions": 2
+      }
+    },
+    "deepseek_v4_flash": {
+      "n": 9,
+      "mechanical": 9,
+      "direct": 9,
+      "free_distribution": 7,
+      "free_mean": 8,
+      "free_mean_only": 1,
+      "exact_coverage": 9,
+      "exact_distribution": 7,
+      "exact_mean": 8,
+      "exact_mean_only": 1,
+      "zero_sum": 9,
+      "mechanical_gap": 2,
+      "max_free_min_max_tv": 1.0,
+      "max_exact_tv": 1.0,
+      "reason": {
+        "direct": 9
+      }
+    },
+    "gpt_5_6_sol": {
+      "n": 9,
+      "mechanical": 9,
+      "direct": 9,
+      "free_distribution": 9,
+      "free_mean": 9,
+      "free_mean_only": 0,
+      "exact_coverage": 6,
+      "exact_distribution": 6,
+      "exact_mean": 6,
+      "exact_mean_only": 0,
+      "zero_sum": 9,
+      "mechanical_gap": 0,
+      "max_free_min_max_tv": 5.551115123125783e-17,
+      "max_exact_tv": 5.551115123125783e-17,
+      "reason": {
+        "direct": 9
+      }
+    },
+    "llama_3_3_70b": {
+      "n": 9,
+      "mechanical": 9,
+      "direct": 8,
+      "free_distribution": 0,
+      "free_mean": 4,
+      "free_mean_only": 4,
+      "exact_coverage": 8,
+      "exact_distribution": 0,
+      "exact_mean": 4,
+      "exact_mean_only": 4,
+      "zero_sum": 4,
+      "mechanical_gap": 9,
+      "max_free_min_max_tv": 1.0,
+      "max_exact_tv": 1.0,
+      "reason": {
+        "direct": 8,
+        "extra_decisions": 1
+      }
+    },
+    "qwen_3_8_27b": {
+      "n": 9,
+      "mechanical": 9,
+      "direct": 7,
+      "free_distribution": 6,
+      "free_mean": 7,
+      "free_mean_only": 1,
+      "exact_coverage": 7,
+      "exact_distribution": 6,
+      "exact_mean": 7,
+      "exact_mean_only": 1,
+      "zero_sum": 7,
+      "mechanical_gap": 3,
+      "max_free_min_max_tv": 1.0,
+      "max_exact_tv": 1.0,
+      "reason": {
+        "action_support": 2,
+        "direct": 7
+      }
+    }
+  },
+  "gates": {
+    "all_classified": true,
+    "direct_coverage": true,
+    "mean_hides_error": true,
+    "mechanical_gap": true
+  },
+  "total_cpu_s": 0.027247459000000016,
+  "median_cpu_s": 0.00027533199999998925
+}
