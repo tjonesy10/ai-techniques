@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 123 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 382 |
+| `experiments` | 383 |
 | `discoveries` | 41 |
 | `runs` | 377 |
-| `preregistrations` | 382 |
+| `preregistrations` | 383 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 382 (7 planned, 60 development completed, 47 held-out completed). Runs: 377 (366 completed, 10 aborted).
+Experiments: 383 (8 planned, 60 development completed, 47 held-out completed). Runs: 377 (366 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -442,3 +442,4 @@ A negative result is retained; it is not a missing experiment.
 | X380 | D | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q19… | Naive slot-only cache identity, terminal overwrite, and additional depth-dependent recurrent state; compare writer-aware and read-only. | Multilayer cache provenance and hybrid state boundary | completed | not recorded | [protocol](looped-kv-multilayer-protocol.md) |
 | X381 | D | — | Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work;… | No memory, scoped ranking without veto, page-only negative veto, exact scope any-negative veto, full check (higher budget). | Defeasible experiential memory veto under scoped revision | completed | not recorded | [protocol](experiential-veto-protocol.md) |
 | X382 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Recency, full-turn BM25, window BM25, rank fusion; full source size as oracle bound. | BEAM 100K external-memory source coordinate retrieval | completed | not recorded | [protocol](beam-source-retrieval-protocol.md) |
+| X383 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | flat8, flat32, density32, diverse32 | BEAM 500K diverse whole-turn retrieval | planned | — | planned; no run |
