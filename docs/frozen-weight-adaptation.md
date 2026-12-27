@@ -36,3 +36,13 @@ Primary paper discovery performed 2026-12-26, review before evidence ingestion: 
 Five primary alphaXiv PDF excerpts added to the evidence ledger: [ACE v3](https://arxiv.org/abs/2510.04618v3) uses incremental context playbooks rather than repeated replacement; [GEPA v2](https://arxiv.org/abs/2507.19457v2) uses reflective prompt mutation and evaluation; [MO-GEPA v1](https://arxiv.org/abs/2612.41428v1) keeps diverse accuracy–cost frontiers instead of maximizing one score; [GUARD v1](https://arxiv.org/abs/2611.23476v1) proposes scoped harness promotion using regret and regression checks; [token efficiency evaluation v1](https://arxiv.org/abs/2612.22689v1) is a critical counterpoint, reporting only 3/15 comparable method–benchmark pairs saved tokens at equal or greater mean test quality. These are author-reported results, not local reproductions. GUARD's reference-free grading is not a replacement for independent authority or regression verification. A shorter output can increase total calls and tokens; count every attempted task and optimization cost.
 
 [X142 frozen prompt grid](../runs/X142-heldout-001/README.md): development-selected schema context on 135M model increased aggregate exact choices through nearly universal abstention, did not increase useful relevant tool selection. Separate positive-class coverage floors from rejection and aggregate accuracy before choosing any adaptive context.
+
+### [Evolving Agent Expertise from Conversational Feedback](https://arxiv.org/abs/2612.41207v1) (2026-12-24)
+
+Author-reported only (§§3–6, Tables 1–3, Appendix E). SkillWeave reaches 64.5 vs SimpleMem 60.0 on DeepSeek-V4-Flash; Qwen3.5-27B 63.9 vs 60.5; Gemini Flash 69.0 vs 65.1. Legal ablation 50.1 full, 47.1 no KB, 47.8 no negative triggers, 43.1 hard lexical negative filter. Build $1.60/test $0.25 author rates.
+
+Mechanism: Feedback-conditioned skill and evidence store with applicability exclusions. 50-log batches; full history per topic rewriting; source retrieval, clustering, selection and occasional response compression must count.
+
+Limits: MemoryBench scores are normalized aggregate metrics, not accuracy; simulator uses reference material, primary judge may share family, no independent replication. Append-only KB does not handle revision/dedup well; soft exclusions cannot authorize a consequential action.
+
+Lab implication: Converting repeated feedback into procedures plus evidence, with explicit applicability. Implementation lead: https://github.com/bebr2/SkillWeave

@@ -54,3 +54,13 @@ The authors audit seven cues across 20 decision models, matching 19 with seven u
 ## Trajectory geometry as a selective-verification signal
 
 [Primary paper](https://arxiv.org/abs/2612.40886v1), states TMLR publication August 2026 (arXiv v1 December). On 2,800 traces for 600 grouped problems, engineered sequence features scored .754 balanced accuracy vs length .589, mean-pooled embeddings .711, model identity .677. A sequence model reached .83; sentence-order shuffling reduced score .081 while matched capacity added .005. Reranking yielded 88.8% vs majority 83.5%, but choose strongest model 91.0%; held-out benchmark transfer roughly tied majority. PrOntoQA corrupted supplied gold required independent deduction (223/1,000 relabeled). Use only a signal to prioritize independent checks. Try Dory/Inkling on held-out formal tasks with visible outputs, compare length/identity/confidence, cheap lexical and geometry, and independent proof validation under matched CPU; do not treat coherent traces as truth.
+
+### [SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback](https://arxiv.org/abs/2612.40880v1) (2026-12-24)
+
+Author-reported only (§§3–4, Tables 1–2). NDCG@10 None to SARAF: Beauty .3422→.3537, Toys .3281→.3375, Yelp .6298→.6504; random augmentation worse. Fine-tuned Llama3.1-8B with SFT, rationale supervision and DPO from SASRec-ranked candidates.
+
+Mechanism: Task-ranked reverse sequence augmentation using text-derived aspects and DPO. Gemini review extraction, Gemma27B explanations, 80GB A100/H100 training, recommendation model labeling; full cost unreported.
+
+Limits: Author reports train-only augmentation but review feature timestamps must be independently audited; per-user leave-one-out not global temporal split. Fictional history is not memory, rationales not causal evidence, final prediction gains modest and not general preferences.
+
+Lab implication: Sparse sequence prediction; evaluate past hypotheses as synthetic augmentation only. Implementation lead: Paper includes dataset links and prompts; code availability not verified.

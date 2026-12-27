@@ -33,3 +33,13 @@ Start offline with a synthetic ticket queue and local git/state receipts. Compar
 ## Last-place memory with prepaid loss accounts
 
 [Primary paper](https://arxiv.org/abs/2612.41406v1). For an optional remembered repair, keep an already accepted solution unchanged; try a clean memory-free retry first, then only after failure try a record in a clean context. Reserve cost and worst-case harm before the extra attempt, retain pending reserve until independent assessment, and reject false or stale settlement. On constructed records containing the actual repair, Qwen3.5-4B gained 0.461 net solved functions per failed function vs a second clean retry (95% CI 0.346–0.576). Diagnosis-only gain on Qwen2.5-1.5B was nonsignificant; wrong records lost 0.082 vs retry. Across 400 offline streams from 16 HumanEvalFix cases, budget 5 limited max net loss to 4.0 vs 30.8 without budget. The proof assumes correct assessments, enforced bounded cost/harm and independent issues; real project records were not evaluated, code not released. Apply concept after scoped release and verifier, not as a substitute. Separate candidate usefulness, test acceptance, hidden-check acceptance and actual action authority. Future experiment: compare immediate retrieval, second clean retry, last-place memory and budgeted last place in matched independent public repair tasks; model strict reserve conservation with delayed/missing assessments and negative corruptions, audit each. Count cost/false release and held work, not just successes.
+
+### [DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy](https://arxiv.org/abs/2612.40869v1) (2026-12-24)
+
+Author-reported only (§§2–6, Tables 3–4). 9.5B model reaches 56.1% overall desktop success and 55.7% full-duplex, median 13.8 s vs 31.4–53.3 s baselines. RL tool pass@1 55% vs SFT 56%, tool F1 94.8 vs 96.0.
+
+Mechanism: Shared streaming policy for listen, speak, delegate, and act. 4.57M multimodal trajectories, 3-phase SFT/RL; single-model overhead and full cost not established.
+
+Limits: 56% success insufficient for unattended operations. One-second control tick and stop signal do not cancel already committed external effects. No proof of authority, idempotency or lossless recovery; text-first deterministic cancellation and receipt gate remain separate.
+
+Lab implication: Secondary multimodal track; transfer asynchronous result handling and explicit interruption to text agents. Implementation lead: https://duplexone.github.io (project page; implementation not independently inspected)

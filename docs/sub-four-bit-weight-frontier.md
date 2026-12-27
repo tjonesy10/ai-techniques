@@ -18,3 +18,13 @@ Maintainer supplied detailed comparisons on 2026-12-26 UTC. This is a primary-so
 4. Same task quality at different memory is a Pareto point. Same memory across different capability is a distinct comparison. Unknown training/energy/cross-framework overhead cannot be treated as zero. No new model downloads or code execution without pinned licenses, sizes, runtime verification and a bounded registered experiment; defer wall-energy measurement.
 
 The first cache-only prototype is [X143](kv-precision-ram-protocol.md), using an already available immutable 135M checkpoint, so that cache savings and quality loss can be isolated before combining mechanisms.
+
+### [MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization](https://arxiv.org/abs/2612.40738v1) (2026-12-24)
+
+Author-reported only (§§3–4, Tables 1–3, 5). Qwen3-8B six-task average 67.12→67.61, PPL 13.82→13.31 vs MBS; Gemma PPL 12.39→10.93; MoE accuracy 74.67→75.51. Per-row scaling output throughput 1845 vs 1853.2 tok/s baseline; 128-column 1741.4.
+
+Mechanism: Activation-Hessian-based selection of one MXFP4 macro factor per output row. Offline dense Gram costs O(d²) storage; 128 calibration texts, 16 factors per row; one extra factor per row.
+
+Limits: Accuracy measured with simulated quantization; 95% bootstrap gains include zero for Qwen8B and Gemma. MI355X serving with 128 concurrent 8k/1k prompts not CPU or mobile evidence. Lower weight reconstruction error is not necessarily lower output error.
+
+Lab implication: Hardware with native MXFP4 where row-level rescaling permits efficient epilogue. Implementation lead: No implementation availability independently established; paper supplies scoring equations.

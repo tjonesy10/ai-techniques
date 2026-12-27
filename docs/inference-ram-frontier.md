@@ -57,3 +57,13 @@ The current X79/ARLoop/fast-weight results are groundwork, not validation of the
 - [Muse Glimmer 1.5](muse-glimmer-resource-review.md): local/global attention, different KV precisions and a separate speculative drafter; estimated payload accounting is not measured memory.
 
 - [GLM-5.4 looped MoE](glm-54-loop-transformer.md): dual-bank KV with bounded second-pass window, sparse-index reuse, and large-model deployment resource accounting.
+
+### [The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache](https://arxiv.org/abs/2612.40502v1) (2026-12-24)
+
+Author-reported only (§§2–4, Tables 1–8). Qwen3-4B LongBench 56.92 vs 57.31 exact; 84.7 MB vs 4.72 GB KV at 32k; single decode 20.2 vs 18.6 tok/s; 64 concurrent 32k sequences vs 3 exact. Llama 58.39 vs 59.08 LongBench. Cyclic shard saves traffic; folding is mathematically exact for reconstructed codes, not exact original KV.
+
+Mechanism: Shared cross-layer int4 KV code with cyclic layer-local shards and folded attention. 6.4 h Qwen4B and 3.9 h Llama8B training on L4; 453.8 MB Qwen4B codec, pays back after ~3100 tokens.
+
+Limits: Author results only, GQA models and one L4; 2KB excludes fixed buffer and codec. Free-running Qwen0.6B perfect copy 64% vs exact 80%, new-span recall 45% vs 95%. Quality degrades at 1–2 bits; no CPU or production long-horizon proof.
+
+Lab implication: Long-context workloads where codec storage and training cost amortize. Implementation lead: https://github.com/hashgrid-labs/kvbits
