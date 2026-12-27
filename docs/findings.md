@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 126 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 393 |
+| `experiments` | 394 |
 | `discoveries` | 44 |
-| `runs` | 388 |
-| `preregistrations` | 393 |
+| `runs` | 389 |
+| `preregistrations` | 394 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 393 (7 planned, 60 development completed, 47 held-out completed). Runs: 388 (377 completed, 10 aborted).
+Experiments: 394 (7 planned, 60 development completed, 47 held-out completed). Runs: 389 (378 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -453,3 +453,4 @@ A negative result is retained; it is not a missing experiment.
 | X391 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | First and most recent exact request match; one-pass ordinal scan vs materialized postings | Exact ordinal co-reference on MRCR | completed | not recorded | [protocol](mrcr-ordinal-memory.md) |
 | X392 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Early-stop ordinal scan vs lazy same-family postings, full postings, and adaptive second-query build | Demand-triggered postings for repeated MRCR queries | completed | not recorded | [protocol](mrcr-repeated-query.md) |
 | X393 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Fresh scan, eager lazy per-key postings, full postings, adaptive second-key-use and fourth-distinct-key promotion | Paired diverse-query memory indexing | completed | not recorded | [protocol](mrcr-diverse-query.md) |
+| X394 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | X391 literal grammar; query-only extension; both extended parsers | Source-preserving memory paraphrase boundary | completed | not recorded | [protocol](mrcr-paraphrase-boundary.md) |

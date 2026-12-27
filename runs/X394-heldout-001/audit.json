@@ -1,0 +1,212 @@
+{
+  "counts": {
+    "literal:original": {
+      "total": 361,
+      "exact": 361,
+      "correct_null": 0,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "query_extended:original": {
+      "total": 361,
+      "exact": 361,
+      "correct_null": 0,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "both_extended:original": {
+      "total": 361,
+      "exact": 361,
+      "correct_null": 0,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "literal:query": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 0,
+      "wrong": 0,
+      "false_null": 361
+    },
+    "query_extended:query": {
+      "total": 361,
+      "exact": 361,
+      "correct_null": 0,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "both_extended:query": {
+      "total": 361,
+      "exact": 361,
+      "correct_null": 0,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "literal:history": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 0,
+      "wrong": 0,
+      "false_null": 361
+    },
+    "query_extended:history": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 0,
+      "wrong": 0,
+      "false_null": 361
+    },
+    "both_extended:history": {
+      "total": 361,
+      "exact": 361,
+      "correct_null": 0,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "literal:both": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 0,
+      "wrong": 0,
+      "false_null": 361
+    },
+    "query_extended:both": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 0,
+      "wrong": 0,
+      "false_null": 361
+    },
+    "both_extended:both": {
+      "total": 361,
+      "exact": 361,
+      "correct_null": 0,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "literal:missing": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "query_extended:missing": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "both_extended:missing": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "literal:disjunctive": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "query_extended:disjunctive": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "both_extended:disjunctive": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "literal:bad_suffix": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 0,
+      "wrong": 361,
+      "false_null": 0
+    },
+    "query_extended:bad_suffix": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "both_extended:bad_suffix": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "literal:impossible": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "query_extended:impossible": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "both_extended:impossible": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "literal:absent": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "query_extended:absent": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    },
+    "both_extended:absent": {
+      "total": 361,
+      "exact": 0,
+      "correct_null": 361,
+      "wrong": 0,
+      "false_null": 0
+    }
+  },
+  "gates": {
+    "original": true,
+    "query": true,
+    "history": true,
+    "both": true,
+    "no_wrong": true,
+    "gain": true,
+    "audit": true,
+    "cpu": true
+  },
+  "histories": 361,
+  "excluded": 39,
+  "verified": 2527,
+  "corruptions": {
+    "index": true,
+    "digest": true,
+    "prefix_digest": true
+  },
+  "errors": []
+}
