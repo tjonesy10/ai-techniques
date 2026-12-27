@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 66 |
-| `experiments` | 340 |
+| `experiments` | 341 |
 | `discoveries` | 39 |
 | `runs` | 334 |
-| `preregistrations` | 340 |
+| `preregistrations` | 341 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 340 (8 planned, 60 development completed, 47 held-out completed). Runs: 334 (324 completed, 10 aborted).
+Experiments: 341 (9 planned, 60 development completed, 47 held-out completed). Runs: 334 (324 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -400,3 +400,4 @@ A negative result is retained; it is not a missing experiment.
 | X338 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Neutral earlier question without recorded answer; correct and incorrect prior-answer controls. | Prior-answer contamination on shared natural-language passages | completed | not recorded | [run](../runs/X338-dev-001/README.md) · [protocol](shared-passage-commitment-protocol.md) |
 | X339 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q06 Contin… | Four fresh full fits; previous-family first four fits; same exhaustive warmup. | Screened procedural transfer on real multiclass text tasks | completed | not recorded | [run](../runs/X339-dev-001/README.md) · [protocol](real-pipeline-transfer-protocol.md) |
 | X340 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Raw label-max softmax; Laplace-smoothed constant calibration accuracy. | Calibrate actual frozen model label logits on disjoint natural-text evidence | planned | — | planned; no run |
+| X341 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q06 Contin… | Reset and screened search with separate vectorizer per candidate; matched reset with reuse. | Exact local feature-matrix reuse in real text pipeline selection | planned | — | planned; no run |
