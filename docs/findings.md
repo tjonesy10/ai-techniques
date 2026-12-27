@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 66 |
-| `experiments` | 336 |
+| `experiments` | 337 |
 | `discoveries` | 37 |
 | `runs` | 330 |
-| `preregistrations` | 336 |
+| `preregistrations` | 337 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 336 (8 planned, 60 development completed, 47 held-out completed). Runs: 330 (320 completed, 10 aborted).
+Experiments: 337 (9 planned, 60 development completed, 47 held-out completed). Runs: 330 (320 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -396,3 +396,4 @@ A negative result is retained; it is not a missing experiment.
 | X334 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Direct four-label model decision and exact text parser. | Small-model fact reading versus exact composition on public mock filesystem snapshots | completed | not recorded | [run](../runs/X334-dev-001/README.md) · [protocol](read-compose-mock-tree-protocol.md) |
 | X335 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q06 Contin… | Reset seeded global search, blind previous-family reuse and fixed warm mixture. | Guarded procedural transfer under structural changes and extrapolation | completed | not recorded | [run](../runs/X335-dev-001/README.md) · [protocol](guarded-procedural-transfer-protocol.md) |
 | X336 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Direct joint four-way decision, train-only lexical logistic regression, constant yes/yes. | Natural-language fact reading and joint decision composition on paired BoolQ | planned | — | planned; no run |
+| X337 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q06 Contin… | X335 reset and guarded prior-first replay on fresh streams. | Cheap global candidate screening and independent extrapolation release witness | planned | — | planned; no run |
