@@ -1,0 +1,79 @@
+{
+  "cases": 2539,
+  "corruptions_rejected": 3,
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "gates_passed": 7,
+  "phases": {
+    "Approved": 15,
+    "Completed": 8,
+    "Denied": 406,
+    "Failed": 32,
+    "Observed": 31,
+    "Proposed": 12,
+    "Ready": 17,
+    "ReceiptChecked": 7,
+    "UnknownEffect": 5,
+    "Verified": 3,
+    "Waiting": 1915
+  },
+  "regressions": {
+    "x409": {
+      "baseline_accepted": 83,
+      "cases": 302,
+      "corruptions_rejected": 3,
+      "gates_passed": 6,
+      "invalid_types_accepted_by_baseline": 15,
+      "typed_accepted": 68,
+      "valid_base_and_permutations": 50
+    },
+    "x410": {
+      "cases": 840,
+      "corruptions_rejected": 3,
+      "gates": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "gates_passed": 6,
+      "transitions": 7549,
+      "verdicts": {
+        "Binding": 597,
+        "Budget": 60,
+        "Grant": 1,
+        "MissingPremise": 8,
+        "Order": 307,
+        "Stale": 1,
+        "Terminal": 107,
+        "Uncertain": 3,
+        "Verification": 3,
+        "ok": 6462
+      }
+    }
+  },
+  "repeat_exact": true,
+  "results": {
+    "adapter": 6,
+    "admission:Budget": 88,
+    "budget": 70,
+    "done": 1008,
+    "grant": 4,
+    "hold": 1339,
+    "identity": 8,
+    "input": 2,
+    "model_error": 2,
+    "shape": 1,
+    "stale": 8,
+    "verification": 3
+  }
+}
