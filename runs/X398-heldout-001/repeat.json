@@ -1,0 +1,658 @@
+{
+  "arm_cpu": {
+    "cue": 4.433994133999991,
+    "full": 2.150721672000024,
+    "fusion": 4.056037927000002,
+    "user": 1.2324488819999875
+  },
+  "audit_cpu": 1.045658962,
+  "audited": 12000,
+  "combined_cpu": 5.790969205000001,
+  "common_index_cpu": 0.07503322000000001,
+  "corruptions": {
+    "bytes": true,
+    "digest": true,
+    "hit": true
+  },
+  "counts": {
+    "all": {
+      "cue": {
+        "bytes": 23603580,
+        "hit": 1914,
+        "n": 3000,
+        "rank_sum": 92764
+      },
+      "full": {
+        "bytes": 23709907,
+        "hit": 1446,
+        "n": 3000,
+        "rank_sum": 188446
+      },
+      "fusion": {
+        "bytes": 23522593,
+        "hit": 1810,
+        "n": 3000,
+        "rank_sum": 137351
+      },
+      "user": {
+        "bytes": 23042622,
+        "hit": 1639,
+        "n": 3000,
+        "rank_sum": 107774
+      }
+    },
+    "choice": {
+      "cue": {
+        "bytes": 7754239,
+        "hit": 780,
+        "n": 1000,
+        "rank_sum": 10010
+      },
+      "full": {
+        "bytes": 7819903,
+        "hit": 717,
+        "n": 1000,
+        "rank_sum": 19222
+      },
+      "fusion": {
+        "bytes": 7740364,
+        "hit": 797,
+        "n": 1000,
+        "rank_sum": 9377
+      },
+      "user": {
+        "bytes": 7544088,
+        "hit": 771,
+        "n": 1000,
+        "rank_sum": 9818
+      }
+    },
+    "explicit": {
+      "cue": {
+        "bytes": 7783444,
+        "hit": 369,
+        "n": 1000,
+        "rank_sum": 79635
+      },
+      "full": {
+        "bytes": 7870417,
+        "hit": 268,
+        "n": 1000,
+        "rank_sum": 157582
+      },
+      "fusion": {
+        "bytes": 7761983,
+        "hit": 352,
+        "n": 1000,
+        "rank_sum": 122106
+      },
+      "user": {
+        "bytes": 7580582,
+        "hit": 324,
+        "n": 1000,
+        "rank_sum": 91364
+      }
+    },
+    "persona": {
+      "cue": {
+        "bytes": 8065897,
+        "hit": 765,
+        "n": 1000,
+        "rank_sum": 3119
+      },
+      "full": {
+        "bytes": 8019587,
+        "hit": 461,
+        "n": 1000,
+        "rank_sum": 11642
+      },
+      "fusion": {
+        "bytes": 8020246,
+        "hit": 661,
+        "n": 1000,
+        "rank_sum": 5868
+      },
+      "user": {
+        "bytes": 7917952,
+        "hit": 544,
+        "n": 1000,
+        "rank_sum": 6592
+      }
+    },
+    "topic:education_learning_styles": {
+      "cue": {
+        "bytes": 739287,
+        "hit": 48,
+        "n": 93,
+        "rank_sum": 3158
+      },
+      "full": {
+        "bytes": 745011,
+        "hit": 26,
+        "n": 93,
+        "rank_sum": 7407
+      },
+      "fusion": {
+        "bytes": 741602,
+        "hit": 41,
+        "n": 93,
+        "rank_sum": 5572
+      },
+      "user": {
+        "bytes": 720782,
+        "hit": 39,
+        "n": 93,
+        "rank_sum": 4448
+      }
+    },
+    "topic:education_resources": {
+      "cue": {
+        "bytes": 1274105,
+        "hit": 118,
+        "n": 162,
+        "rank_sum": 3416
+      },
+      "full": {
+        "bytes": 1299881,
+        "hit": 86,
+        "n": 162,
+        "rank_sum": 7170
+      },
+      "fusion": {
+        "bytes": 1282636,
+        "hit": 114,
+        "n": 162,
+        "rank_sum": 4154
+      },
+      "user": {
+        "bytes": 1249080,
+        "hit": 106,
+        "n": 162,
+        "rank_sum": 3167
+      }
+    },
+    "topic:entertain_games": {
+      "cue": {
+        "bytes": 1162574,
+        "hit": 128,
+        "n": 153,
+        "rank_sum": 1921
+      },
+      "full": {
+        "bytes": 1167793,
+        "hit": 107,
+        "n": 153,
+        "rank_sum": 3632
+      },
+      "fusion": {
+        "bytes": 1152876,
+        "hit": 122,
+        "n": 153,
+        "rank_sum": 2600
+      },
+      "user": {
+        "bytes": 1142786,
+        "hit": 109,
+        "n": 153,
+        "rank_sum": 2205
+      }
+    },
+    "topic:entertain_music_book": {
+      "cue": {
+        "bytes": 1339403,
+        "hit": 118,
+        "n": 168,
+        "rank_sum": 3646
+      },
+      "full": {
+        "bytes": 1334235,
+        "hit": 94,
+        "n": 168,
+        "rank_sum": 6529
+      },
+      "fusion": {
+        "bytes": 1327207,
+        "hit": 111,
+        "n": 168,
+        "rank_sum": 4741
+      },
+      "user": {
+        "bytes": 1295187,
+        "hit": 113,
+        "n": 168,
+        "rank_sum": 4034
+      }
+    },
+    "topic:entertain_shows": {
+      "cue": {
+        "bytes": 1378537,
+        "hit": 115,
+        "n": 186,
+        "rank_sum": 4962
+      },
+      "full": {
+        "bytes": 1416520,
+        "hit": 98,
+        "n": 186,
+        "rank_sum": 11041
+      },
+      "fusion": {
+        "bytes": 1352974,
+        "hit": 108,
+        "n": 186,
+        "rank_sum": 7824
+      },
+      "user": {
+        "bytes": 1365608,
+        "hit": 92,
+        "n": 186,
+        "rank_sum": 6936
+      }
+    },
+    "topic:entertain_sports": {
+      "cue": {
+        "bytes": 1227635,
+        "hit": 111,
+        "n": 156,
+        "rank_sum": 3909
+      },
+      "full": {
+        "bytes": 1239345,
+        "hit": 95,
+        "n": 156,
+        "rank_sum": 6620
+      },
+      "fusion": {
+        "bytes": 1230709,
+        "hit": 106,
+        "n": 156,
+        "rank_sum": 4510
+      },
+      "user": {
+        "bytes": 1198960,
+        "hit": 103,
+        "n": 156,
+        "rank_sum": 3317
+      }
+    },
+    "topic:lifestyle_beauty": {
+      "cue": {
+        "bytes": 1258189,
+        "hit": 100,
+        "n": 159,
+        "rank_sum": 4766
+      },
+      "full": {
+        "bytes": 1262059,
+        "hit": 68,
+        "n": 159,
+        "rank_sum": 10659
+      },
+      "fusion": {
+        "bytes": 1260116,
+        "hit": 92,
+        "n": 159,
+        "rank_sum": 8096
+      },
+      "user": {
+        "bytes": 1226882,
+        "hit": 79,
+        "n": 159,
+        "rank_sum": 6564
+      }
+    },
+    "topic:lifestyle_dietary": {
+      "cue": {
+        "bytes": 1354546,
+        "hit": 81,
+        "n": 171,
+        "rank_sum": 9556
+      },
+      "full": {
+        "bytes": 1358556,
+        "hit": 41,
+        "n": 171,
+        "rank_sum": 16509
+      },
+      "fusion": {
+        "bytes": 1355558,
+        "hit": 73,
+        "n": 171,
+        "rank_sum": 11861
+      },
+      "user": {
+        "bytes": 1314021,
+        "hit": 73,
+        "n": 171,
+        "rank_sum": 8968
+      }
+    },
+    "topic:lifestyle_fit": {
+      "cue": {
+        "bytes": 1230411,
+        "hit": 97,
+        "n": 156,
+        "rank_sum": 4011
+      },
+      "full": {
+        "bytes": 1235704,
+        "hit": 78,
+        "n": 156,
+        "rank_sum": 8426
+      },
+      "fusion": {
+        "bytes": 1223591,
+        "hit": 94,
+        "n": 156,
+        "rank_sum": 5203
+      },
+      "user": {
+        "bytes": 1206196,
+        "hit": 88,
+        "n": 156,
+        "rank_sum": 3633
+      }
+    },
+    "topic:lifestyle_health": {
+      "cue": {
+        "bytes": 1172603,
+        "hit": 89,
+        "n": 147,
+        "rank_sum": 5872
+      },
+      "full": {
+        "bytes": 1178178,
+        "hit": 52,
+        "n": 147,
+        "rank_sum": 12062
+      },
+      "fusion": {
+        "bytes": 1170605,
+        "hit": 83,
+        "n": 147,
+        "rank_sum": 8253
+      },
+      "user": {
+        "bytes": 1145626,
+        "hit": 72,
+        "n": 147,
+        "rank_sum": 5996
+      }
+    },
+    "topic:pet_ownership": {
+      "cue": {
+        "bytes": 999263,
+        "hit": 89,
+        "n": 129,
+        "rank_sum": 3167
+      },
+      "full": {
+        "bytes": 1012691,
+        "hit": 79,
+        "n": 129,
+        "rank_sum": 6497
+      },
+      "fusion": {
+        "bytes": 994207,
+        "hit": 83,
+        "n": 129,
+        "rank_sum": 4865
+      },
+      "user": {
+        "bytes": 956363,
+        "hit": 75,
+        "n": 129,
+        "rank_sum": 3779
+      }
+    },
+    "topic:professional_work_location_style": {
+      "cue": {
+        "bytes": 859620,
+        "hit": 64,
+        "n": 108,
+        "rank_sum": 3869
+      },
+      "full": {
+        "bytes": 869857,
+        "hit": 53,
+        "n": 108,
+        "rank_sum": 8504
+      },
+      "fusion": {
+        "bytes": 857150,
+        "hit": 61,
+        "n": 108,
+        "rank_sum": 6643
+      },
+      "user": {
+        "bytes": 834219,
+        "hit": 52,
+        "n": 108,
+        "rank_sum": 5220
+      }
+    },
+    "topic:shop_fashion": {
+      "cue": {
+        "bytes": 1286520,
+        "hit": 106,
+        "n": 162,
+        "rank_sum": 5507
+      },
+      "full": {
+        "bytes": 1295988,
+        "hit": 73,
+        "n": 162,
+        "rank_sum": 11356
+      },
+      "fusion": {
+        "bytes": 1289722,
+        "hit": 95,
+        "n": 162,
+        "rank_sum": 8318
+      },
+      "user": {
+        "bytes": 1263501,
+        "hit": 81,
+        "n": 162,
+        "rank_sum": 6441
+      }
+    },
+    "topic:shop_home": {
+      "cue": {
+        "bytes": 1335178,
+        "hit": 121,
+        "n": 168,
+        "rank_sum": 4512
+      },
+      "full": {
+        "bytes": 1339192,
+        "hit": 97,
+        "n": 168,
+        "rank_sum": 9110
+      },
+      "fusion": {
+        "bytes": 1326657,
+        "hit": 116,
+        "n": 168,
+        "rank_sum": 7318
+      },
+      "user": {
+        "bytes": 1298795,
+        "hit": 110,
+        "n": 168,
+        "rank_sum": 5953
+      }
+    },
+    "topic:shop_motors": {
+      "cue": {
+        "bytes": 1067078,
+        "hit": 76,
+        "n": 135,
+        "rank_sum": 5408
+      },
+      "full": {
+        "bytes": 1062613,
+        "hit": 58,
+        "n": 135,
+        "rank_sum": 10361
+      },
+      "fusion": {
+        "bytes": 1058663,
+        "hit": 74,
+        "n": 135,
+        "rank_sum": 7825
+      },
+      "user": {
+        "bytes": 1030214,
+        "hit": 61,
+        "n": 135,
+        "rank_sum": 6082
+      }
+    },
+    "topic:shop_technology": {
+      "cue": {
+        "bytes": 845386,
+        "hit": 50,
+        "n": 105,
+        "rank_sum": 4821
+      },
+      "full": {
+        "bytes": 843568,
+        "hit": 37,
+        "n": 105,
+        "rank_sum": 10073
+      },
+      "fusion": {
+        "bytes": 844395,
+        "hit": 47,
+        "n": 105,
+        "rank_sum": 7477
+      },
+      "user": {
+        "bytes": 836878,
+        "hit": 42,
+        "n": 105,
+        "rank_sum": 5791
+      }
+    },
+    "topic:travel_activities": {
+      "cue": {
+        "bytes": 1380770,
+        "hit": 110,
+        "n": 174,
+        "rank_sum": 5767
+      },
+      "full": {
+        "bytes": 1362720,
+        "hit": 81,
+        "n": 174,
+        "rank_sum": 12243
+      },
+      "fusion": {
+        "bytes": 1365855,
+        "hit": 105,
+        "n": 174,
+        "rank_sum": 9175
+      },
+      "user": {
+        "bytes": 1348307,
+        "hit": 95,
+        "n": 174,
+        "rank_sum": 7027
+      }
+    },
+    "topic:travel_hotel": {
+      "cue": {
+        "bytes": 1284713,
+        "hit": 114,
+        "n": 162,
+        "rank_sum": 3724
+      },
+      "full": {
+        "bytes": 1285294,
+        "hit": 95,
+        "n": 162,
+        "rank_sum": 8464
+      },
+      "fusion": {
+        "bytes": 1287275,
+        "hit": 107,
+        "n": 162,
+        "rank_sum": 6646
+      },
+      "user": {
+        "bytes": 1263026,
+        "hit": 98,
+        "n": 162,
+        "rank_sum": 5579
+      }
+    },
+    "topic:travel_restaurant": {
+      "cue": {
+        "bytes": 1334571,
+        "hit": 104,
+        "n": 168,
+        "rank_sum": 5856
+      },
+      "full": {
+        "bytes": 1326991,
+        "hit": 70,
+        "n": 168,
+        "rank_sum": 11853
+      },
+      "fusion": {
+        "bytes": 1332899,
+        "hit": 106,
+        "n": 168,
+        "rank_sum": 8442
+      },
+      "user": {
+        "bytes": 1280822,
+        "hit": 84,
+        "n": 168,
+        "rank_sum": 6426
+      }
+    },
+    "topic:travel_transportation": {
+      "cue": {
+        "bytes": 1073191,
+        "hit": 75,
+        "n": 138,
+        "rank_sum": 4916
+      },
+      "full": {
+        "bytes": 1073711,
+        "hit": 58,
+        "n": 138,
+        "rank_sum": 9930
+      },
+      "fusion": {
+        "bytes": 1067896,
+        "hit": 72,
+        "n": 138,
+        "rank_sum": 7828
+      },
+      "user": {
+        "bytes": 1065369,
+        "hit": 67,
+        "n": 138,
+        "rank_sum": 6208
+      }
+    }
+  },
+  "gates": {
+    "audit": true,
+    "budget": true,
+    "cpu": false,
+    "form_noninferior": true,
+    "gain": true
+  },
+  "receipt_digest": "381407a4eefd0ee0e3e40b30186f38c83f62ca144e960a56dfef97d0269bca25",
+  "rss_kib": 35104,
+  "too_big": {
+    "choice": 0,
+    "explicit": 0,
+    "persona": 15
+  },
+  "wall_seconds": 5.802644119999968
+}

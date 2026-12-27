@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 397 |
+| `experiments` | 398 |
 | `discoveries` | 45 |
-| `runs` | 392 |
-| `preregistrations` | 397 |
+| `runs` | 393 |
+| `preregistrations` | 398 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 397 (7 planned, 60 development completed, 47 held-out completed). Runs: 392 (381 completed, 10 aborted).
+Experiments: 398 (7 planned, 60 development completed, 47 held-out completed). Runs: 393 (382 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -457,3 +457,4 @@ A negative result is retained; it is not a missing experiment.
 | X395 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Flat BM25, density BM25, metadata BM25; candidate metadata plus neighboring-window RRF | LoCoMo multi-scale conversation evidence retrieval | completed | not recorded | [protocol](locomo-multiscale-evidence.md) |
 | X396 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Full-session BM25; max-turn BM25; neighboring-turn score propagation | Single-index contextual retrieval transfer to LongMemEval | completed | not recorded | [protocol](longmemeval-neighbor-propagation.md) |
 | X397 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Cap; cap+monotonicity; exact incremental charged total; full ordered receipt conformance. | Exact orchestration accounting and receipt mutation conformance | completed | not recorded | [protocol](orchestration-accounting-mutations.md) |
+| X398 | C | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Full BM25; user-only BM25; reciprocal rank fusion; fusion plus fixed cue prior. | Preference-memory retrieval with role-aware lexical fusion and cue prior | completed | not recorded | [protocol](prefeval-retrieval-protocol.md) |
