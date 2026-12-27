@@ -1270,6 +1270,45 @@ Scope: Same 36,000 synthetic decisions, typed source state, excludes shared load
 | snapshot | [X369](../runs/) / RUN-X369-heldout-001 | 36000 correct_current_eligibility | 1.7617734260000004 CPU seconds | measured | no | FP-X369-full-cpu, FP-X369-certificate-cpu |
 | certificate | [X369](../runs/) / RUN-X369-heldout-001 | 36000 correct_current_eligibility | 1.6222478910000007 CPU seconds | measured | no | FP-X369-full-cpu |
 
+## x370-mh-bytes
+
+![x370-mh-bytes frontier](frontier/x370-mh-bytes.svg)
+
+Scope: Same 300 questions per hop; evidence object availability proxy; bytes, not overall compute or answer accuracy..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| current | [X370](../runs/) / RUN-X370-heldout-001 | 227 reference_object_present | 121177 bytes | measured | yes | — |
+| lexical | [X370](../runs/) / RUN-X370-heldout-001 | 21 reference_object_present | 122860 bytes | measured | no | FP-X370-mh-current |
+| refresh | [X370](../runs/) / RUN-X370-heldout-001 | 69 reference_object_present | 141511 bytes | measured | no | FP-X370-mh-current |
+| stale | [X370](../runs/) / RUN-X370-heldout-001 | 1 reference_object_present | 142708 bytes | measured | no | FP-X370-mh-current, FP-X370-mh-lexical, FP-X370-mh-refresh |
+
+## x370-sh-bytes
+
+![x370-sh-bytes frontier](frontier/x370-sh-bytes.svg)
+
+Scope: Same 300 questions per hop; evidence object availability proxy; bytes, not overall compute or answer accuracy..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| current | [X370](../runs/) / RUN-X370-heldout-001 | 282 reference_object_present | 105462 bytes | measured | yes | — |
+| lexical | [X370](../runs/) / RUN-X370-heldout-001 | 281 reference_object_present | 100596 bytes | measured | yes | — |
+| refresh | [X370](../runs/) / RUN-X370-heldout-001 | 283 reference_object_present | 122775 bytes | measured | yes | — |
+| stale | [X370](../runs/) / RUN-X370-heldout-001 | 98 reference_object_present | 123542 bytes | measured | no | FP-X370-sh-current, FP-X370-sh-lexical, FP-X370-sh-refresh |
+
+## x371-cpu
+
+![x371-cpu frontier](frontier/x371-cpu.svg)
+
+Scope: Identical 260,000 synthetic current decisions, actual outer CPU includes source, preparation, output, no energy or authority..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| blind | [X371](../runs/) / RUN-X371-heldout-001 | 233114 correct_current_eligibility | 0.30730399999999997 CPU seconds | measured | no | FP-X371-index-cpu |
+| full | [X371](../runs/) / RUN-X371-heldout-001 | 260000 correct_current_eligibility | 1.178945 CPU seconds | measured | no | FP-X371-index-cpu, FP-X371-witness-cpu |
+| index | [X371](../runs/) / RUN-X371-heldout-001 | 260000 correct_current_eligibility | 0.267076 CPU seconds | measured | yes | — |
+| witness | [X371](../runs/) / RUN-X371-heldout-001 | 260000 correct_current_eligibility | 0.42978599999999995 CPU seconds | measured | no | FP-X371-index-cpu |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 123 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 371 |
+| `experiments` | 372 |
 | `discoveries` | 41 |
-| `runs` | 364 |
-| `preregistrations` | 371 |
+| `runs` | 366 |
+| `preregistrations` | 372 |
 | `replications` | 5 |
-| `frontier_points` | 527 |
+| `frontier_points` | 539 |
 
-Experiments: 371 (9 planned, 60 development completed, 47 held-out completed). Runs: 364 (353 completed, 10 aborted).
+Experiments: 372 (8 planned, 60 development completed, 47 held-out completed). Runs: 366 (355 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -429,5 +429,6 @@ A negative result is retained; it is not a missing experiment.
 | X367 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | X366 raw and strict fragment parser; corrected complete-call parser. | Complete-call binding correction and frozen interpreter transfer | completed | not recorded | [run](../runs/X367-heldout-001/README.md) · [protocol](livecodebench-complete-call-transfer-protocol.md) |
 | X368 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Interpreter-only vs actual eager Dory/Inkling and lazy hybrid; equal source cases and two label orders. | Actual isolated eager versus lazy inference on two LiveCodeBench mixes | completed | not recorded | [run](../runs/X368-heldout-001/README.md) · [protocol](livecodebench-cold-routing-protocol.md) |
 | X369 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Full recomputation, blind initial cache, full-snapshot invalidation vs scoped witness revalidation. | Scope-bound cancellation eligibility certificates under changed synthetic airline state | completed | not recorded | [run](../runs/X369-heldout-001/README.md) · [protocol](airline-eligibility-certificates-protocol.md) |
-| X370 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Current-graph closure vs prior selection then refresh, stale closure, current fact BM25 at matched record count. | Current relation closure on FactConsolidation held-out lengths | planned | — | planned; no run |
-| X371 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Full short-circuit recomputation, exact affected-scope indexing, predicate witness subscription and blind cache. | Event-driven decision memory with shared flight state and changing policy | planned | — | planned; no run |
+| X370 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Current-graph closure vs prior selection then refresh, stale closure, current fact BM25 at matched record count. | Current relation closure on FactConsolidation held-out lengths | completed | not recorded | [run](../runs/X370-heldout-001/README.md) · [protocol](factconsolidation-current-closure-protocol.md) |
+| X371 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Full short-circuit recomputation, exact affected-scope indexing, predicate witness subscription and blind cache. | Event-driven decision memory with shared flight state and changing policy | completed | not recorded | [run](../runs/X371-heldout-001/README.md) · [protocol](airline-event-dependency-protocol.md) |
+| X372 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | No evidence vs current closure vs prior-selection refresh, same 6 queries and two label orders on both actual models. | Actual Dory and Inkling reading of revision-aware evidence | planned | — | planned; no run |

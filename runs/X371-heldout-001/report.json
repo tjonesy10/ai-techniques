@@ -1,0 +1,914 @@
+{
+  "audit": {
+    "audited": 1040000,
+    "corruption_rejected": 4,
+    "gates": {
+      "audit": true,
+      "blind": true,
+      "checks": true,
+      "each_mix": true,
+      "exact": true
+    },
+    "mixes": {
+      "A": {
+        "blind": {
+          "candidates": 2000,
+          "checks": 10766,
+          "correct": 116528,
+          "n": 130000,
+          "recomputed": 2000,
+          "stale_eligible": 3625,
+          "stale_transfer": 92
+        },
+        "full": {
+          "candidates": 130000,
+          "checks": 683752,
+          "correct": 130000,
+          "n": 130000,
+          "recomputed": 130000,
+          "stale_eligible": 0,
+          "stale_transfer": 0
+        },
+        "index": {
+          "candidates": 10101,
+          "checks": 53244,
+          "correct": 130000,
+          "n": 130000,
+          "recomputed": 10101,
+          "stale_eligible": 0,
+          "stale_transfer": 0
+        },
+        "witness": {
+          "candidates": 4693,
+          "checks": 17293,
+          "correct": 130000,
+          "n": 130000,
+          "recomputed": 2546,
+          "stale_eligible": 0,
+          "stale_transfer": 0
+        }
+      },
+      "B": {
+        "blind": {
+          "candidates": 2000,
+          "checks": 10766,
+          "correct": 116586,
+          "n": 130000,
+          "recomputed": 2000,
+          "stale_eligible": 3595,
+          "stale_transfer": 122
+        },
+        "full": {
+          "candidates": 130000,
+          "checks": 685513,
+          "correct": 130000,
+          "n": 130000,
+          "recomputed": 130000,
+          "stale_eligible": 0,
+          "stale_transfer": 0
+        },
+        "index": {
+          "candidates": 10076,
+          "checks": 53301,
+          "correct": 130000,
+          "n": 130000,
+          "recomputed": 10076,
+          "stale_eligible": 0,
+          "stale_transfer": 0
+        },
+        "witness": {
+          "candidates": 4683,
+          "checks": 17261,
+          "correct": 130000,
+          "n": 130000,
+          "recomputed": 2536,
+          "stale_eligible": 0,
+          "stale_transfer": 0
+        }
+      }
+    },
+    "pooled": {
+      "blind": {
+        "candidates": 4000,
+        "checks": 21532,
+        "correct": 233114,
+        "n": 260000,
+        "recomputed": 4000,
+        "stale_eligible": 7220,
+        "stale_transfer": 214
+      },
+      "full": {
+        "candidates": 260000,
+        "checks": 1369265,
+        "correct": 260000,
+        "n": 260000,
+        "recomputed": 260000,
+        "stale_eligible": 0,
+        "stale_transfer": 0
+      },
+      "index": {
+        "candidates": 20177,
+        "checks": 106545,
+        "correct": 260000,
+        "n": 260000,
+        "recomputed": 20177,
+        "stale_eligible": 0,
+        "stale_transfer": 0
+      },
+      "witness": {
+        "candidates": 9376,
+        "checks": 34554,
+        "correct": 260000,
+        "n": 260000,
+        "recomputed": 5082,
+        "stale_eligible": 0,
+        "stale_transfer": 0
+      }
+    }
+  },
+  "gates": {
+    "audit": true,
+    "blind": true,
+    "checks": true,
+    "cpu_vs_full": true,
+    "cpu_vs_index": false,
+    "each_mix": true,
+    "exact": true
+  },
+  "original_receipt_sha256": {
+    "blind": "6d8ee14f87df77e58a44af1cadefc1b41fbae8f23a1f7dfabe20d160dce3545b",
+    "full": "6c4c5b8aa67e8dd8e85d3dd5a6011c41f5c40d05f0839fed1888e66eb3e92280",
+    "index": "aa1779e87f4ccb476add77263c0621272dcfa06d1e956dd7c0353fb5dff8aa8d",
+    "witness": "a69e3ef924dcf2a1a19d89da0b8cd39dc2c197c605dc8efe3270ed554716534b"
+  },
+  "timing": {
+    "audit": {
+      "cpu_s": 4.916694000000001,
+      "exit": 0,
+      "peak_rss_kib": 47324,
+      "wall_s": 4.936306420000619
+    },
+    "blind": {
+      "cpu_s": 0.30730399999999997,
+      "exit": 0,
+      "peak_rss_kib": 45364,
+      "wall_s": 0.30896126800143975
+    },
+    "full": {
+      "cpu_s": 1.178945,
+      "exit": 0,
+      "peak_rss_kib": 45500,
+      "wall_s": 1.1937038529977144
+    },
+    "index": {
+      "cpu_s": 0.267076,
+      "exit": 0,
+      "peak_rss_kib": 45372,
+      "wall_s": 0.26788686699728714
+    },
+    "witness": {
+      "cpu_s": 0.42978599999999995,
+      "exit": 0,
+      "peak_rss_kib": 48824,
+      "wall_s": 0.43003028699968127
+    }
+  },
+  "work": {
+    "blind": {
+      "A": {
+        "categories": {
+          "flight:status": {
+            "candidates": 0,
+            "changed": 40,
+            "checks": 0,
+            "cpu_s": 8.207299999987705e-05,
+            "events": 44,
+            "recomputed": 0
+          },
+          "initial": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10766,
+            "cpu_s": 0.005047500999999982,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:cabins": {
+            "candidates": 0,
+            "changed": 1,
+            "checks": 0,
+            "cpu_s": 1.4439999999893427e-06,
+            "events": 1,
+            "recomputed": 0
+          },
+          "policy:covered": {
+            "candidates": 0,
+            "changed": 1,
+            "checks": 0,
+            "cpu_s": 1.2810000000196275e-06,
+            "events": 1,
+            "recomputed": 0
+          },
+          "policy:recent_hours": {
+            "candidates": 0,
+            "changed": 2,
+            "checks": 0,
+            "cpu_s": 2.920000000017353e-06,
+            "events": 2,
+            "recomputed": 0
+          },
+          "reservation:baggage": {
+            "candidates": 0,
+            "changed": 8,
+            "checks": 0,
+            "cpu_s": 1.1703000000057306e-05,
+            "events": 8,
+            "recomputed": 0
+          },
+          "reservation:cabin": {
+            "candidates": 0,
+            "changed": 2,
+            "checks": 0,
+            "cpu_s": 2.4419999999913955e-06,
+            "events": 2,
+            "recomputed": 0
+          },
+          "reservation:created_at": {
+            "candidates": 0,
+            "changed": 2,
+            "checks": 0,
+            "cpu_s": 8.226000000027822e-06,
+            "events": 2,
+            "recomputed": 0
+          },
+          "reservation:insurance": {
+            "candidates": 0,
+            "changed": 0,
+            "checks": 0,
+            "cpu_s": 2.7149999999864782e-06,
+            "events": 2,
+            "recomputed": 0
+          },
+          "reservation:reason": {
+            "candidates": 0,
+            "changed": 1,
+            "checks": 0,
+            "cpu_s": 3.2559999999792755e-06,
+            "events": 2,
+            "recomputed": 0
+          }
+        },
+        "loop_cpu_s": 0.017380985000000015,
+        "max_proof_bytes": 0,
+        "max_references": 0,
+        "scope_digest": "8d3b6bc98031fe8b07f6543665c1a5dae8a8b2fce182ba4dd92c240a99d0282b",
+        "source_cpu_total_both_mixes": 0.183559533,
+        "subscription_mutations": 0,
+        "update_cpu_s": 0.005163560999999928
+      },
+      "B": {
+        "categories": {
+          "flight:status": {
+            "candidates": 0,
+            "changed": 27,
+            "checks": 0,
+            "cpu_s": 7.514499999999869e-05,
+            "events": 32,
+            "recomputed": 0
+          },
+          "initial": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10766,
+            "cpu_s": 0.005782597,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:cabins": {
+            "candidates": 0,
+            "changed": 1,
+            "checks": 0,
+            "cpu_s": 1.9969999999758237e-06,
+            "events": 1,
+            "recomputed": 0
+          },
+          "policy:covered": {
+            "candidates": 0,
+            "changed": 1,
+            "checks": 0,
+            "cpu_s": 1.360000000005801e-06,
+            "events": 1,
+            "recomputed": 0
+          },
+          "policy:recent_hours": {
+            "candidates": 0,
+            "changed": 2,
+            "checks": 0,
+            "cpu_s": 2.6399999999981993e-06,
+            "events": 2,
+            "recomputed": 0
+          },
+          "reservation:baggage": {
+            "candidates": 0,
+            "changed": 12,
+            "checks": 0,
+            "cpu_s": 1.7054999999988052e-05,
+            "events": 12,
+            "recomputed": 0
+          },
+          "reservation:cabin": {
+            "candidates": 0,
+            "changed": 3,
+            "checks": 0,
+            "cpu_s": 8.661999999937109e-06,
+            "events": 4,
+            "recomputed": 0
+          },
+          "reservation:created_at": {
+            "candidates": 0,
+            "changed": 4,
+            "checks": 0,
+            "cpu_s": 1.3537000000007904e-05,
+            "events": 4,
+            "recomputed": 0
+          },
+          "reservation:insurance": {
+            "candidates": 0,
+            "changed": 1,
+            "checks": 0,
+            "cpu_s": 5.0850000000712825e-06,
+            "events": 4,
+            "recomputed": 0
+          },
+          "reservation:reason": {
+            "candidates": 0,
+            "changed": 3,
+            "checks": 0,
+            "cpu_s": 6.703999999968513e-06,
+            "events": 4,
+            "recomputed": 0
+          }
+        },
+        "loop_cpu_s": 0.02150802399999996,
+        "max_proof_bytes": 0,
+        "max_references": 0,
+        "scope_digest": "8d3b6bc98031fe8b07f6543665c1a5dae8a8b2fce182ba4dd92c240a99d0282b",
+        "source_cpu_total_both_mixes": 0.183559533,
+        "subscription_mutations": 0,
+        "update_cpu_s": 0.005914781999999952
+      }
+    },
+    "full": {
+      "A": {
+        "categories": {
+          "flight:status": {
+            "candidates": 88000,
+            "changed": 40,
+            "checks": 463029,
+            "cpu_s": 0.2515832820000003,
+            "events": 44,
+            "recomputed": 88000
+          },
+          "initial": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10766,
+            "cpu_s": 0.004969358000000007,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:cabins": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10214,
+            "cpu_s": 0.005159065000000018,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:covered": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10899,
+            "cpu_s": 0.005523323999999996,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:recent_hours": {
+            "candidates": 4000,
+            "changed": 2,
+            "checks": 20920,
+            "cpu_s": 0.011306183999999941,
+            "events": 2,
+            "recomputed": 4000
+          },
+          "reservation:baggage": {
+            "candidates": 16000,
+            "changed": 8,
+            "checks": 83923,
+            "cpu_s": 0.04052914300000007,
+            "events": 8,
+            "recomputed": 16000
+          },
+          "reservation:cabin": {
+            "candidates": 4000,
+            "changed": 2,
+            "checks": 20879,
+            "cpu_s": 0.011054014999999973,
+            "events": 2,
+            "recomputed": 4000
+          },
+          "reservation:created_at": {
+            "candidates": 4000,
+            "changed": 2,
+            "checks": 20871,
+            "cpu_s": 0.010018673000000089,
+            "events": 2,
+            "recomputed": 4000
+          },
+          "reservation:insurance": {
+            "candidates": 4000,
+            "changed": 0,
+            "checks": 21097,
+            "cpu_s": 0.010465445000000018,
+            "events": 2,
+            "recomputed": 4000
+          },
+          "reservation:reason": {
+            "candidates": 4000,
+            "changed": 1,
+            "checks": 21154,
+            "cpu_s": 0.010382414999999978,
+            "events": 2,
+            "recomputed": 4000
+          }
+        },
+        "loop_cpu_s": 0.484090122,
+        "max_proof_bytes": 0,
+        "max_references": 0,
+        "scope_digest": "8d3b6bc98031fe8b07f6543665c1a5dae8a8b2fce182ba4dd92c240a99d0282b",
+        "source_cpu_total_both_mixes": 0.168721391,
+        "subscription_mutations": 0,
+        "update_cpu_s": 0.3609909040000004
+      },
+      "B": {
+        "categories": {
+          "flight:status": {
+            "candidates": 64000,
+            "changed": 27,
+            "checks": 337360,
+            "cpu_s": 0.17069827400000037,
+            "events": 32,
+            "recomputed": 64000
+          },
+          "initial": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10766,
+            "cpu_s": 0.006810093999999989,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:cabins": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10258,
+            "cpu_s": 0.0049187110000000756,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:covered": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10910,
+            "cpu_s": 0.005339360000000015,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:recent_hours": {
+            "candidates": 4000,
+            "changed": 2,
+            "checks": 20980,
+            "cpu_s": 0.010092330999999954,
+            "events": 2,
+            "recomputed": 4000
+          },
+          "reservation:baggage": {
+            "candidates": 24000,
+            "changed": 12,
+            "checks": 126243,
+            "cpu_s": 0.06430487399999973,
+            "events": 12,
+            "recomputed": 24000
+          },
+          "reservation:cabin": {
+            "candidates": 8000,
+            "changed": 3,
+            "checks": 42089,
+            "cpu_s": 0.023459852999999975,
+            "events": 4,
+            "recomputed": 8000
+          },
+          "reservation:created_at": {
+            "candidates": 8000,
+            "changed": 4,
+            "checks": 42045,
+            "cpu_s": 0.02130062300000013,
+            "events": 4,
+            "recomputed": 8000
+          },
+          "reservation:insurance": {
+            "candidates": 8000,
+            "changed": 1,
+            "checks": 42109,
+            "cpu_s": 0.020521384999999892,
+            "events": 4,
+            "recomputed": 8000
+          },
+          "reservation:reason": {
+            "candidates": 8000,
+            "changed": 3,
+            "checks": 42753,
+            "cpu_s": 0.021393622000000057,
+            "events": 4,
+            "recomputed": 8000
+          }
+        },
+        "loop_cpu_s": 0.4692125560000001,
+        "max_proof_bytes": 0,
+        "max_references": 0,
+        "scope_digest": "8d3b6bc98031fe8b07f6543665c1a5dae8a8b2fce182ba4dd92c240a99d0282b",
+        "source_cpu_total_both_mixes": 0.168721391,
+        "subscription_mutations": 0,
+        "update_cpu_s": 0.3488391270000002
+      }
+    },
+    "index": {
+      "A": {
+        "categories": {
+          "flight:status": {
+            "candidates": 96,
+            "changed": 40,
+            "checks": 430,
+            "cpu_s": 0.00047967399999993,
+            "events": 44,
+            "recomputed": 96
+          },
+          "initial": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10766,
+            "cpu_s": 0.005018914999999999,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:cabins": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10214,
+            "cpu_s": 0.004856773000000009,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:covered": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10899,
+            "cpu_s": 0.004873170999999996,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:recent_hours": {
+            "candidates": 4000,
+            "changed": 2,
+            "checks": 20920,
+            "cpu_s": 0.010369877000000013,
+            "events": 2,
+            "recomputed": 4000
+          },
+          "reservation:baggage": {
+            "candidates": 0,
+            "changed": 8,
+            "checks": 0,
+            "cpu_s": 1.5673000000035464e-05,
+            "events": 8,
+            "recomputed": 0
+          },
+          "reservation:cabin": {
+            "candidates": 2,
+            "changed": 2,
+            "checks": 2,
+            "cpu_s": 6.384600000002016e-05,
+            "events": 2,
+            "recomputed": 2
+          },
+          "reservation:created_at": {
+            "candidates": 2,
+            "changed": 2,
+            "checks": 7,
+            "cpu_s": 1.1232999999999382e-05,
+            "events": 2,
+            "recomputed": 2
+          },
+          "reservation:insurance": {
+            "candidates": 0,
+            "changed": 0,
+            "checks": 0,
+            "cpu_s": 3.020000000006351e-06,
+            "events": 2,
+            "recomputed": 0
+          },
+          "reservation:reason": {
+            "candidates": 1,
+            "changed": 1,
+            "checks": 6,
+            "cpu_s": 7.142100000002982e-05,
+            "events": 2,
+            "recomputed": 1
+          }
+        },
+        "loop_cpu_s": 0.045663341999999996,
+        "max_proof_bytes": 0,
+        "max_references": 0,
+        "scope_digest": "8d3b6bc98031fe8b07f6543665c1a5dae8a8b2fce182ba4dd92c240a99d0282b",
+        "source_cpu_total_both_mixes": 0.12156095700000001,
+        "subscription_mutations": 0,
+        "update_cpu_s": 0.025763603000000038
+      },
+      "B": {
+        "categories": {
+          "flight:status": {
+            "candidates": 65,
+            "changed": 27,
+            "checks": 331,
+            "cpu_s": 0.0005269460000000281,
+            "events": 32,
+            "recomputed": 65
+          },
+          "initial": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10766,
+            "cpu_s": 0.005470390000000019,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:cabins": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10258,
+            "cpu_s": 0.005007954999999981,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:covered": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10910,
+            "cpu_s": 0.005534010000000006,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:recent_hours": {
+            "candidates": 4000,
+            "changed": 2,
+            "checks": 20980,
+            "cpu_s": 0.01020843099999999,
+            "events": 2,
+            "recomputed": 4000
+          },
+          "reservation:baggage": {
+            "candidates": 0,
+            "changed": 12,
+            "checks": 0,
+            "cpu_s": 2.203400000003186e-05,
+            "events": 12,
+            "recomputed": 0
+          },
+          "reservation:cabin": {
+            "candidates": 3,
+            "changed": 3,
+            "checks": 8,
+            "cpu_s": 1.406400000000807e-05,
+            "events": 4,
+            "recomputed": 3
+          },
+          "reservation:created_at": {
+            "candidates": 4,
+            "changed": 4,
+            "checks": 11,
+            "cpu_s": 6.725299999998935e-05,
+            "events": 4,
+            "recomputed": 4
+          },
+          "reservation:insurance": {
+            "candidates": 1,
+            "changed": 1,
+            "checks": 11,
+            "cpu_s": 1.80969999999947e-05,
+            "events": 4,
+            "recomputed": 1
+          },
+          "reservation:reason": {
+            "candidates": 3,
+            "changed": 3,
+            "checks": 26,
+            "cpu_s": 2.2849999999990933e-05,
+            "events": 4,
+            "recomputed": 3
+          }
+        },
+        "loop_cpu_s": 0.046092929000000005,
+        "max_proof_bytes": 0,
+        "max_references": 0,
+        "scope_digest": "8d3b6bc98031fe8b07f6543665c1a5dae8a8b2fce182ba4dd92c240a99d0282b",
+        "source_cpu_total_both_mixes": 0.12156095700000001,
+        "subscription_mutations": 0,
+        "update_cpu_s": 0.02689203000000004
+      }
+    },
+    "witness": {
+      "A": {
+        "categories": {
+          "flight:status": {
+            "candidates": 80,
+            "changed": 40,
+            "checks": 229,
+            "cpu_s": 0.0012503680000000295,
+            "events": 44,
+            "recomputed": 40
+          },
+          "initial": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10766,
+            "cpu_s": 0.02337424199999999,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:cabins": {
+            "candidates": 1168,
+            "changed": 1,
+            "checks": 3700,
+            "cpu_s": 0.013024477000000007,
+            "events": 1,
+            "recomputed": 367
+          },
+          "policy:covered": {
+            "candidates": 410,
+            "changed": 1,
+            "checks": 1210,
+            "cpu_s": 0.0026025590000000043,
+            "events": 1,
+            "recomputed": 89
+          },
+          "policy:recent_hours": {
+            "candidates": 1035,
+            "changed": 2,
+            "checks": 1388,
+            "cpu_s": 0.0038566040000000135,
+            "events": 2,
+            "recomputed": 50
+          },
+          "reservation:baggage": {
+            "candidates": 0,
+            "changed": 8,
+            "checks": 0,
+            "cpu_s": 2.3478999999965167e-05,
+            "events": 8,
+            "recomputed": 0
+          },
+          "reservation:cabin": {
+            "candidates": 0,
+            "changed": 2,
+            "checks": 0,
+            "cpu_s": 3.73159999999817e-05,
+            "events": 2,
+            "recomputed": 0
+          },
+          "reservation:created_at": {
+            "candidates": 0,
+            "changed": 2,
+            "checks": 0,
+            "cpu_s": 7.996000000010106e-06,
+            "events": 2,
+            "recomputed": 0
+          },
+          "reservation:insurance": {
+            "candidates": 0,
+            "changed": 0,
+            "checks": 0,
+            "cpu_s": 3.634000000030113e-06,
+            "events": 2,
+            "recomputed": 0
+          },
+          "reservation:reason": {
+            "candidates": 0,
+            "changed": 1,
+            "checks": 0,
+            "cpu_s": 5.200499999999386e-05,
+            "events": 2,
+            "recomputed": 0
+          }
+        },
+        "loop_cpu_s": 0.060117642,
+        "max_proof_bytes": 321359,
+        "max_references": 10910,
+        "scope_digest": "8d3b6bc98031fe8b07f6543665c1a5dae8a8b2fce182ba4dd92c240a99d0282b",
+        "source_cpu_total_both_mixes": 0.181341544,
+        "subscription_mutations": 13700,
+        "update_cpu_s": 0.044232680000000024
+      },
+      "B": {
+        "categories": {
+          "flight:status": {
+            "candidates": 58,
+            "changed": 27,
+            "checks": 187,
+            "cpu_s": 0.0019375069999999495,
+            "events": 32,
+            "recomputed": 30
+          },
+          "initial": {
+            "candidates": 2000,
+            "changed": 1,
+            "checks": 10766,
+            "cpu_s": 0.041879162000000025,
+            "events": 1,
+            "recomputed": 2000
+          },
+          "policy:cabins": {
+            "candidates": 1173,
+            "changed": 1,
+            "checks": 3689,
+            "cpu_s": 0.01124098200000001,
+            "events": 1,
+            "recomputed": 365
+          },
+          "policy:covered": {
+            "candidates": 410,
+            "changed": 1,
+            "checks": 1214,
+            "cpu_s": 0.004192289999999987,
+            "events": 1,
+            "recomputed": 89
+          },
+          "policy:recent_hours": {
+            "candidates": 1038,
+            "changed": 2,
+            "checks": 1391,
+            "cpu_s": 0.005412981000000039,
+            "events": 2,
+            "recomputed": 50
+          },
+          "reservation:baggage": {
+            "candidates": 0,
+            "changed": 12,
+            "checks": 0,
+            "cpu_s": 3.9784000000042674e-05,
+            "events": 12,
+            "recomputed": 0
+          },
+          "reservation:cabin": {
+            "candidates": 1,
+            "changed": 3,
+            "checks": 1,
+            "cpu_s": 2.004700000002302e-05,
+            "events": 4,
+            "recomputed": 0
+          },
+          "reservation:created_at": {
+            "candidates": 1,
+            "changed": 4,
+            "checks": 3,
+            "cpu_s": 4.75119999999718e-05,
+            "events": 4,
+            "recomputed": 1
+          },
+          "reservation:insurance": {
+            "candidates": 0,
+            "changed": 1,
+            "checks": 0,
+            "cpu_s": 1.0577999999983323e-05,
+            "events": 4,
+            "recomputed": 0
+          },
+          "reservation:reason": {
+            "candidates": 2,
+            "changed": 3,
+            "checks": 10,
+            "cpu_s": 5.467700000000297e-05,
+            "events": 4,
+            "recomputed": 1
+          }
+        },
+        "loop_cpu_s": 0.08854763600000004,
+        "max_proof_bytes": 322074,
+        "max_references": 10931,
+        "scope_digest": "8d3b6bc98031fe8b07f6543665c1a5dae8a8b2fce182ba4dd92c240a99d0282b",
+        "source_cpu_total_both_mixes": 0.181341544,
+        "subscription_mutations": 13645,
+        "update_cpu_s": 0.06483552000000004
+      }
+    }
+  }
+}

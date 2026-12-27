@@ -1,0 +1,399 @@
+{
+  "contexts": {
+    "262k": {
+      "conflicting": 7126,
+      "context_sha256": "9c8ce1ed911d25a3c9d52e5758d9a8d23fa769ded88c5e59dbc1e1a3f6eb1f10",
+      "current": 10943,
+      "lines": 18332,
+      "oldest": 10943,
+      "parsed": 18070
+    },
+    "32k": {
+      "conflicting": 827,
+      "context_sha256": "2a44d6ad3264a775596fe6de01994d6b348280303fdd964f82288e2c476a7409",
+      "current": 1454,
+      "lines": 2310,
+      "oldest": 1454,
+      "parsed": 2281
+    },
+    "64k": {
+      "conflicting": 1671,
+      "context_sha256": "e2789821b46e66262caa5dd3bfb94d180576212e81819ec283a3e1dfdeabcf80",
+      "current": 2849,
+      "lines": 4580,
+      "oldest": 2849,
+      "parsed": 4520
+    }
+  },
+  "gates": {
+    "anchors": true,
+    "mh_lexical": true,
+    "mh_refresh": true,
+    "no_stale": true,
+    "parse": true,
+    "sh": true
+  },
+  "mh": {
+    "anchored": 280,
+    "arms": {
+      "current": {
+        "bytes": 121177,
+        "gain": 0,
+        "hit": 227,
+        "loss": 0,
+        "records": 1993,
+        "stale": 0,
+        "truncated": 0
+      },
+      "lexical": {
+        "bytes": 122860,
+        "gain": 207,
+        "hit": 21,
+        "loss": 1,
+        "records": 1993,
+        "stale": 0,
+        "truncated": 0
+      },
+      "refresh": {
+        "bytes": 141511,
+        "gain": 166,
+        "hit": 69,
+        "loss": 8,
+        "records": 2204,
+        "stale": 0,
+        "truncated": 0
+      },
+      "stale": {
+        "bytes": 142708,
+        "gain": 226,
+        "hit": 1,
+        "loss": 0,
+        "records": 2204,
+        "stale": 1656,
+        "truncated": 0
+      }
+    },
+    "current_ceiling": 282,
+    "key_changed": 269,
+    "n": 300,
+    "old_only": 18
+  },
+  "score_cpu_s": 1.96828508,
+  "sets": {
+    "factconsolidation_mh_262k": {
+      "anchored": 94,
+      "arms": {
+        "current": {
+          "bytes": 58581,
+          "gain": 0,
+          "hit": 63,
+          "loss": 0,
+          "records": 956,
+          "stale": 0,
+          "truncated": 0
+        },
+        "lexical": {
+          "bytes": 59001,
+          "gain": 56,
+          "hit": 8,
+          "loss": 1,
+          "records": 956,
+          "stale": 0,
+          "truncated": 0
+        },
+        "refresh": {
+          "bytes": 64004,
+          "gain": 50,
+          "hit": 21,
+          "loss": 8,
+          "records": 999,
+          "stale": 0,
+          "truncated": 0
+        },
+        "stale": {
+          "bytes": 64352,
+          "gain": 62,
+          "hit": 1,
+          "loss": 0,
+          "records": 999,
+          "stale": 798,
+          "truncated": 0
+        }
+      },
+      "current_ceiling": 88,
+      "key_changed": 92,
+      "n": 100,
+      "old_only": 12
+    },
+    "factconsolidation_mh_32k": {
+      "anchored": 92,
+      "arms": {
+        "current": {
+          "bytes": 28651,
+          "gain": 0,
+          "hit": 80,
+          "loss": 0,
+          "records": 475,
+          "stale": 0,
+          "truncated": 0
+        },
+        "lexical": {
+          "bytes": 29161,
+          "gain": 74,
+          "hit": 6,
+          "loss": 0,
+          "records": 475,
+          "stale": 0,
+          "truncated": 0
+        },
+        "refresh": {
+          "bytes": 30481,
+          "gain": 61,
+          "hit": 19,
+          "loss": 0,
+          "records": 469,
+          "stale": 0,
+          "truncated": 0
+        },
+        "stale": {
+          "bytes": 30839,
+          "gain": 80,
+          "hit": 0,
+          "loss": 0,
+          "records": 469,
+          "stale": 325,
+          "truncated": 0
+        }
+      },
+      "current_ceiling": 96,
+      "key_changed": 87,
+      "n": 100,
+      "old_only": 4
+    },
+    "factconsolidation_mh_64k": {
+      "anchored": 94,
+      "arms": {
+        "current": {
+          "bytes": 33945,
+          "gain": 0,
+          "hit": 84,
+          "loss": 0,
+          "records": 562,
+          "stale": 0,
+          "truncated": 0
+        },
+        "lexical": {
+          "bytes": 34698,
+          "gain": 77,
+          "hit": 7,
+          "loss": 0,
+          "records": 562,
+          "stale": 0,
+          "truncated": 0
+        },
+        "refresh": {
+          "bytes": 47026,
+          "gain": 55,
+          "hit": 29,
+          "loss": 0,
+          "records": 736,
+          "stale": 0,
+          "truncated": 0
+        },
+        "stale": {
+          "bytes": 47517,
+          "gain": 84,
+          "hit": 0,
+          "loss": 0,
+          "records": 736,
+          "stale": 533,
+          "truncated": 0
+        }
+      },
+      "current_ceiling": 98,
+      "key_changed": 90,
+      "n": 100,
+      "old_only": 2
+    },
+    "factconsolidation_sh_262k": {
+      "anchored": 96,
+      "arms": {
+        "current": {
+          "bytes": 51035,
+          "gain": 0,
+          "hit": 91,
+          "loss": 0,
+          "records": 814,
+          "stale": 0,
+          "truncated": 0
+        },
+        "lexical": {
+          "bytes": 48492,
+          "gain": 0,
+          "hit": 91,
+          "loss": 0,
+          "records": 814,
+          "stale": 0,
+          "truncated": 0
+        },
+        "refresh": {
+          "bytes": 54319,
+          "gain": 0,
+          "hit": 92,
+          "loss": 1,
+          "records": 840,
+          "stale": 0,
+          "truncated": 0
+        },
+        "stale": {
+          "bytes": 54578,
+          "gain": 68,
+          "hit": 26,
+          "loss": 3,
+          "records": 840,
+          "stale": 668,
+          "truncated": 0
+        }
+      },
+      "current_ceiling": 96,
+      "key_changed": 83,
+      "n": 100,
+      "old_only": 2
+    },
+    "factconsolidation_sh_32k": {
+      "anchored": 99,
+      "arms": {
+        "current": {
+          "bytes": 25427,
+          "gain": 0,
+          "hit": 97,
+          "loss": 0,
+          "records": 425,
+          "stale": 0,
+          "truncated": 0
+        },
+        "lexical": {
+          "bytes": 24597,
+          "gain": 1,
+          "hit": 96,
+          "loss": 0,
+          "records": 425,
+          "stale": 0,
+          "truncated": 0
+        },
+        "refresh": {
+          "bytes": 29903,
+          "gain": 0,
+          "hit": 97,
+          "loss": 0,
+          "records": 467,
+          "stale": 0,
+          "truncated": 0
+        },
+        "stale": {
+          "bytes": 30246,
+          "gain": 63,
+          "hit": 36,
+          "loss": 2,
+          "records": 467,
+          "stale": 359,
+          "truncated": 0
+        }
+      },
+      "current_ceiling": 99,
+      "key_changed": 72,
+      "n": 100,
+      "old_only": 0
+    },
+    "factconsolidation_sh_64k": {
+      "anchored": 97,
+      "arms": {
+        "current": {
+          "bytes": 29000,
+          "gain": 0,
+          "hit": 94,
+          "loss": 0,
+          "records": 473,
+          "stale": 0,
+          "truncated": 0
+        },
+        "lexical": {
+          "bytes": 27507,
+          "gain": 0,
+          "hit": 94,
+          "loss": 0,
+          "records": 473,
+          "stale": 0,
+          "truncated": 0
+        },
+        "refresh": {
+          "bytes": 38553,
+          "gain": 0,
+          "hit": 94,
+          "loss": 0,
+          "records": 602,
+          "stale": 0,
+          "truncated": 0
+        },
+        "stale": {
+          "bytes": 38718,
+          "gain": 60,
+          "hit": 36,
+          "loss": 2,
+          "records": 602,
+          "stale": 428,
+          "truncated": 0
+        }
+      },
+      "current_ceiling": 98,
+      "key_changed": 73,
+      "n": 100,
+      "old_only": 0
+    }
+  },
+  "sh": {
+    "anchored": 292,
+    "arms": {
+      "current": {
+        "bytes": 105462,
+        "gain": 0,
+        "hit": 282,
+        "loss": 0,
+        "records": 1712,
+        "stale": 0,
+        "truncated": 0
+      },
+      "lexical": {
+        "bytes": 100596,
+        "gain": 1,
+        "hit": 281,
+        "loss": 0,
+        "records": 1712,
+        "stale": 0,
+        "truncated": 0
+      },
+      "refresh": {
+        "bytes": 122775,
+        "gain": 0,
+        "hit": 283,
+        "loss": 1,
+        "records": 1909,
+        "stale": 0,
+        "truncated": 0
+      },
+      "stale": {
+        "bytes": 123542,
+        "gain": 191,
+        "hit": 98,
+        "loss": 7,
+        "records": 1909,
+        "stale": 1455,
+        "truncated": 0
+      }
+    },
+    "current_ceiling": 293,
+    "key_changed": 228,
+    "n": 300,
+    "old_only": 2
+  }
+}

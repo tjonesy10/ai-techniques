@@ -1,0 +1,127 @@
+{
+  "audited": 1040000,
+  "corruption_rejected": 4,
+  "gates": {
+    "audit": true,
+    "blind": true,
+    "checks": true,
+    "each_mix": true,
+    "exact": true
+  },
+  "mixes": {
+    "A": {
+      "blind": {
+        "candidates": 2000,
+        "checks": 10766,
+        "correct": 116528,
+        "n": 130000,
+        "recomputed": 2000,
+        "stale_eligible": 3625,
+        "stale_transfer": 92
+      },
+      "full": {
+        "candidates": 130000,
+        "checks": 683752,
+        "correct": 130000,
+        "n": 130000,
+        "recomputed": 130000,
+        "stale_eligible": 0,
+        "stale_transfer": 0
+      },
+      "index": {
+        "candidates": 10101,
+        "checks": 53244,
+        "correct": 130000,
+        "n": 130000,
+        "recomputed": 10101,
+        "stale_eligible": 0,
+        "stale_transfer": 0
+      },
+      "witness": {
+        "candidates": 4693,
+        "checks": 17293,
+        "correct": 130000,
+        "n": 130000,
+        "recomputed": 2546,
+        "stale_eligible": 0,
+        "stale_transfer": 0
+      }
+    },
+    "B": {
+      "blind": {
+        "candidates": 2000,
+        "checks": 10766,
+        "correct": 116586,
+        "n": 130000,
+        "recomputed": 2000,
+        "stale_eligible": 3595,
+        "stale_transfer": 122
+      },
+      "full": {
+        "candidates": 130000,
+        "checks": 685513,
+        "correct": 130000,
+        "n": 130000,
+        "recomputed": 130000,
+        "stale_eligible": 0,
+        "stale_transfer": 0
+      },
+      "index": {
+        "candidates": 10076,
+        "checks": 53301,
+        "correct": 130000,
+        "n": 130000,
+        "recomputed": 10076,
+        "stale_eligible": 0,
+        "stale_transfer": 0
+      },
+      "witness": {
+        "candidates": 4683,
+        "checks": 17261,
+        "correct": 130000,
+        "n": 130000,
+        "recomputed": 2536,
+        "stale_eligible": 0,
+        "stale_transfer": 0
+      }
+    }
+  },
+  "pooled": {
+    "blind": {
+      "candidates": 4000,
+      "checks": 21532,
+      "correct": 233114,
+      "n": 260000,
+      "recomputed": 4000,
+      "stale_eligible": 7220,
+      "stale_transfer": 214
+    },
+    "full": {
+      "candidates": 260000,
+      "checks": 1369265,
+      "correct": 260000,
+      "n": 260000,
+      "recomputed": 260000,
+      "stale_eligible": 0,
+      "stale_transfer": 0
+    },
+    "index": {
+      "candidates": 20177,
+      "checks": 106545,
+      "correct": 260000,
+      "n": 260000,
+      "recomputed": 20177,
+      "stale_eligible": 0,
+      "stale_transfer": 0
+    },
+    "witness": {
+      "candidates": 9376,
+      "checks": 34554,
+      "correct": 260000,
+      "n": 260000,
+      "recomputed": 5082,
+      "stale_eligible": 0,
+      "stale_transfer": 0
+    }
+  }
+}
