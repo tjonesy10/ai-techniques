@@ -1,0 +1,26 @@
+{
+  "policies": 436,
+  "pairs": 18244,
+  "naive_false": 3396,
+  "class_false": 0,
+  "class_missed": 0,
+  "read_only_equal": 6,
+  "overwrite_diff": 6,
+  "hybrid_diff": 6,
+  "branches": 6,
+  "independent": 472,
+  "corrupt_rejected": true,
+  "per_seed": {
+    "38001": {
+      "naive_false": 1698,
+      "overwrite_diff": 3,
+      "hybrid_diff": 3
+    },
+    "38002": {
+      "naive_false": 1698,
+      "overwrite_diff": 3,
+      "hybrid_diff": 3
+    }
+  },
+  "gates_pass": true
+}
