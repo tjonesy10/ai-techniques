@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 126 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 389 |
+| `experiments` | 390 |
 | `discoveries` | 43 |
-| `runs` | 384 |
-| `preregistrations` | 389 |
+| `runs` | 385 |
+| `preregistrations` | 390 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 389 (7 planned, 60 development completed, 47 held-out completed). Runs: 384 (373 completed, 10 aborted).
+Experiments: 390 (7 planned, 60 development completed, 47 held-out completed). Runs: 385 (374 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -449,3 +449,4 @@ A negative result is retained; it is not a missing experiment.
 | X387 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Cosine nearest training question signature | CFQ compositional predicate interpretation by factorized counts | completed | not recorded | [protocol](cfq-predicate-composition.md) |
 | X388 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Cosine nearest full annotated operation topology; unrestricted greedy decoder | KQA Pro factorized operation topology and constrained decoding | completed | not recorded | [protocol](kqa-pro-topology.md) |
 | X389 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Lexical local key overlap and global nearest masked question, same entity anchor | KQA Pro source-bound attribute interpretation and read-only execution | completed | not recorded | [protocol](kqa-pro-attribute-binding.md) |
+| X390 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Local lexical predicate/concept overlap; global and local factorized nearest-question ranking | Calibrated local relational query interpretation | completed | not recorded | [protocol](kqa-pro-relation-calibration.md) |

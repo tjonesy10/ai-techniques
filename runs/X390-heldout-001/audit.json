@@ -1,0 +1,96 @@
+{
+  "audit_cpu": 3.158422109,
+  "calibration_cpu": 0.7854494379999739,
+  "calibration_lexical": [
+    130,
+    31
+  ],
+  "calibration_selected": [
+    149,
+    29
+  ],
+  "common_cpu": 5.012670954000001,
+  "corruptions": {
+    "wrong_answer": true,
+    "wrong_direction": true,
+    "wrong_object": true,
+    "wrong_position": true
+  },
+  "counts": {
+    "global": {
+      "answer_exact": 89,
+      "binding_exact": 72,
+      "both_exact": 72,
+      "bytes": 13227,
+      "proposals": 95,
+      "queries": 252,
+      "wrong_nonnull": 23
+    },
+    "lexical": {
+      "answer_exact": 154,
+      "binding_exact": 142,
+      "both_exact": 142,
+      "bytes": 22987,
+      "proposals": 166,
+      "queries": 252,
+      "wrong_nonnull": 24
+    },
+    "local": {
+      "answer_exact": 164,
+      "binding_exact": 132,
+      "both_exact": 132,
+      "bytes": 29661,
+      "proposals": 219,
+      "queries": 252,
+      "wrong_nonnull": 87
+    },
+    "selective": {
+      "answer_exact": 171,
+      "binding_exact": 155,
+      "both_exact": 155,
+      "bytes": 24377,
+      "proposals": 178,
+      "queries": 252,
+      "wrong_nonnull": 23
+    }
+  },
+  "cpu": {
+    "global": 5.699603049999998,
+    "lexical": 5.091970095999978,
+    "local": 5.704510424999985,
+    "selective": 6.509039259999956
+  },
+  "errors": [],
+  "fit_cpu": 0.044931542999999685,
+  "gates": {
+    "absolute": true,
+    "cpu_per_exact": true,
+    "gain_vs_lexical": true,
+    "integrity": true,
+    "wrong_vs_lexical": true,
+    "wrong_vs_local": true
+  },
+  "group_counts": [
+    640,
+    223,
+    228
+  ],
+  "rss_kib": 1022452,
+  "selected_policy": [
+    0.3,
+    0.2,
+    "global",
+    true
+  ],
+  "split_counts": [
+    705,
+    241,
+    252
+  ],
+  "totals": {
+    "anchor_correct": 222,
+    "gold_source_unique_at_anchor": 222
+  },
+  "train_examples": 686,
+  "train_keys": 428
+}
