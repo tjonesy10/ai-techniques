@@ -1,0 +1,132 @@
+{
+  "arms": {
+    "lexical": {
+      "threshold": null,
+      "cal": {
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "hold": 192,
+        "precision": null,
+        "impossible_accepted": 0,
+        "answerable_held": 96
+      },
+      "held": {
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "hold": 256,
+        "precision": null,
+        "impossible_accepted": 0,
+        "answerable_held": 128
+      },
+      "always": {
+        "correct": 8,
+        "wrong": 248,
+        "accepted": 256,
+        "hold": 0,
+        "precision": 0.03125,
+        "impossible_accepted": 128,
+        "answerable_held": 0
+      },
+      "top5": 32
+    },
+    "learned": {
+      "threshold": null,
+      "cal": {
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "hold": 192,
+        "precision": null,
+        "impossible_accepted": 0,
+        "answerable_held": 96
+      },
+      "held": {
+        "correct": 0,
+        "wrong": 0,
+        "accepted": 0,
+        "hold": 256,
+        "precision": null,
+        "impossible_accepted": 0,
+        "answerable_held": 128
+      },
+      "always": {
+        "correct": 10,
+        "wrong": 246,
+        "accepted": 256,
+        "hold": 0,
+        "precision": 0.0390625,
+        "impossible_accepted": 128,
+        "answerable_held": 0
+      },
+      "top5": 20
+    }
+  },
+  "gates": {
+    "gain": false,
+    "recall": false,
+    "precision": false,
+    "coverage": false,
+    "false_impossible": true,
+    "cpu": true
+  },
+  "fit_samples": 33123,
+  "fit_positive": 355,
+  "feature_count": 23,
+  "parameter_bytes": 192,
+  "candidates": {
+    "train": 275890,
+    "cal": 102834,
+    "held": 144080
+  },
+  "missing_gold": {
+    "train": 30,
+    "cal": 5,
+    "held": 5
+  },
+  "rows": 896,
+  "training_cpu_s": 3.1344259589999997,
+  "timings": {
+    "cal": {
+      "common": 0.9006336610000032,
+      "lexical": 0.033268549000001535,
+      "learned": 0.15106992400000419
+    },
+    "held": {
+      "common": 1.2661463809999969,
+      "lexical": 0.04827721699999188,
+      "learned": 0.21074062399999338
+    }
+  },
+  "coef": [
+    [
+      2.060680424892132,
+      -0.39084073910834033,
+      -0.8619482034996232,
+      -1.9426542800920052,
+      1.1838450095921,
+      1.3570562158676045,
+      0.5975094667522484,
+      -1.551353034968407,
+      -3.3613417177592853,
+      -0.39534208595140996,
+      0.5175503223765314,
+      -0.4943047919248543,
+      1.6808953136812492,
+      -0.647410347351686,
+      -0.5667975861729089,
+      -1.6971718920795986,
+      0.16721765189446855,
+      0.27899619351357485,
+      0.06503123298124847,
+      0.17038792126118135,
+      -0.5387765936143613,
+      4.488316989035438,
+      0.18843366150050805
+    ]
+  ],
+  "intercept": [
+    0.387519790216167
+  ]
+}

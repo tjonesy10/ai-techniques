@@ -16,6 +16,10 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X344 answerability interfaces](../runs/X344-heldout-001/README.md): cheap lexical 8/16; dory1: letter/semantic/extra 9/10/6 correct of 16, false YES 4/5/0; semantic and extra gates 3/6 and 1/6; inkling3: letter/semantic/extra 6/8/3 correct of 16, false YES 5/8/0; semantic and extra gates 4/6 and 2/6. 96 real forwards audited.
 
+- [X346 temporal evidence boundary](../runs/X346-heldout-001/README.md): exact four-level chain 16/47 vs first-year 0/47; typed early releases 0, sufficient 16, redundant 16, 5/6 gates. 376 policy decisions audited.
+
+- [X345 selective span specialist](../runs/X345-heldout-001/README.md): held always-answer exact 10/128 vs lexical 8; learned top5 20, lexical 32; learned selective 0 correct/0 wrong, lexical 0 correct/0 wrong; 2/6 gates. 896 source-offset arm receipts audited.
+
 - [X342 semantic option stability](../runs/X342-heldout-001/README.md): dory1: base 5/16, stable permutation 1, stable augmentation 1 correct; composite base/perm/aug 11/5/5, 3/6 gates; inkling3: base 6/16, stable permutation 4, stable augmentation 3 correct; composite base/perm/aug 10/2/3, 3/6 gates. 96 real forwards audited.
 
 - [X343 scoped selective-risk bounds](../runs/X343-dev-001/README.md): raw nominal 0.3, robust None, 2/6 gates; calibrated nominal 0.9, robust None, 2/6 gates. No deployment certification.

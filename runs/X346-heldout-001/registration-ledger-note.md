@@ -1,0 +1,3 @@
+# Registration ledger reconciliation
+
+The standalone preregistration was committed before scoring; its original bytes and fields remain unchanged. The corpus ledger entry copies the same canonical payload. Original digest: `d4b11fa7d882f7d48224a13d4c94f620a443b93a5464e67c7c7b2824cda6293f`; canonical UTF-8 digest required by the existing validator: `5fabc8c0008ce13a3619fb3fa6e8d707d59548adf4c7087d18c8843adf2087fc`. ASCII-escaped canonical digest: `a0b89ecf8edc516742e16443c18a475b4e3e56f46aac718a909f771e7f6f28af`. The ledger entry was added after scoring; the registration itself was frozen in the earlier published commit referenced by the run. No analysis plan, data split, metrics or thresholds changed.

@@ -1,0 +1,68 @@
+{
+  "n": 47,
+  "arms": {
+    "first_year": {
+      "missing": {
+        "correct": 0,
+        "released": 45,
+        "false": 45,
+        "cpu_s": 0.001267318999999989
+      },
+      "partial": {
+        "correct": 0,
+        "released": 47,
+        "false": 47,
+        "cpu_s": 0.0008196639999995536
+      },
+      "sufficient": {
+        "correct": 42,
+        "released": 47,
+        "false": 5,
+        "cpu_s": 0.001266657000000504
+      },
+      "redundant": {
+        "correct": 42,
+        "released": 47,
+        "false": 5,
+        "cpu_s": 0.0011391100000003318
+      },
+      "chain_exact": 0
+    },
+    "typed": {
+      "missing": {
+        "correct": 0,
+        "released": 0,
+        "false": 0,
+        "cpu_s": 0.0010572139999998065
+      },
+      "partial": {
+        "correct": 0,
+        "released": 0,
+        "false": 0,
+        "cpu_s": 0.001629135999999809
+      },
+      "sufficient": {
+        "correct": 16,
+        "released": 16,
+        "false": 0,
+        "cpu_s": 0.0023092460000008197
+      },
+      "redundant": {
+        "correct": 16,
+        "released": 16,
+        "false": 0,
+        "cpu_s": 0.0024301840000002795
+      },
+      "chain_exact": 16
+    }
+  },
+  "gates": {
+    "no_early": true,
+    "complete": false,
+    "redundant": true,
+    "no_false_complete": true,
+    "chain_gain": true,
+    "cost": true
+  },
+  "eligible": 48
+}
