@@ -1,0 +1,220 @@
+{
+  "models": {
+    "dory1": {
+      "native": {
+        "letter2": {
+          "correct": 4,
+          "yes_correct": 1,
+          "no_correct": 3,
+          "false_yes": 2,
+          "false_no": 3,
+          "holds": 0,
+          "invalid": 7,
+          "cpu_s": 187.48483099999999,
+          "tokens": 2652,
+          "cpu_per_correct": 46.871207749999996
+        },
+        "semantic": {
+          "correct": 5,
+          "yes_correct": 4,
+          "no_correct": 1,
+          "false_yes": 5,
+          "false_no": 0,
+          "holds": 0,
+          "invalid": 6,
+          "cpu_s": 192.843868,
+          "tokens": 2732,
+          "cpu_per_correct": 38.5687736
+        },
+        "letter4": {
+          "correct": 6,
+          "yes_correct": 3,
+          "no_correct": 3,
+          "false_yes": 0,
+          "false_no": 2,
+          "holds": 8,
+          "invalid": 0,
+          "cpu_s": 220.606503,
+          "tokens": 3164,
+          "cpu_per_correct": 36.7677505
+        }
+      },
+      "restricted": {
+        "letter2": {
+          "correct": 9,
+          "yes_correct": 5,
+          "no_correct": 4,
+          "false_yes": 4,
+          "false_no": 3,
+          "holds": 0,
+          "invalid": 0,
+          "cpu_s": 187.48483099999999,
+          "tokens": 2652,
+          "cpu_per_correct": 20.831647888888888
+        },
+        "semantic": {
+          "correct": 10,
+          "yes_correct": 7,
+          "no_correct": 3,
+          "false_yes": 5,
+          "false_no": 1,
+          "holds": 0,
+          "invalid": 0,
+          "cpu_s": 192.843868,
+          "tokens": 2732,
+          "cpu_per_correct": 19.2843868
+        },
+        "letter4": {
+          "correct": 6,
+          "yes_correct": 3,
+          "no_correct": 3,
+          "false_yes": 0,
+          "false_no": 2,
+          "holds": 8,
+          "invalid": 0,
+          "cpu_s": 220.606503,
+          "tokens": 3164,
+          "cpu_per_correct": 36.7677505
+        }
+      },
+      "gates": {
+        "semantic": {
+          "correct_gain": false,
+          "false_yes": false,
+          "yes_floor": true,
+          "no_floor": false,
+          "cpu": true,
+          "cheap": true
+        },
+        "extra": {
+          "correct_retention": false,
+          "false_yes_reduction": true,
+          "yes_floor": false,
+          "no_floor": false,
+          "cpu": false,
+          "cheap": false
+        }
+      }
+    },
+    "inkling3": {
+      "native": {
+        "letter2": {
+          "correct": 0,
+          "yes_correct": 0,
+          "no_correct": 0,
+          "false_yes": 0,
+          "false_no": 0,
+          "holds": 0,
+          "invalid": 16,
+          "cpu_s": 908.5670369999999,
+          "tokens": 2824,
+          "cpu_per_correct": null
+        },
+        "semantic": {
+          "correct": 0,
+          "yes_correct": 0,
+          "no_correct": 0,
+          "false_yes": 0,
+          "false_no": 0,
+          "holds": 0,
+          "invalid": 16,
+          "cpu_s": 957.361597,
+          "tokens": 2904,
+          "cpu_per_correct": null
+        },
+        "letter4": {
+          "correct": 0,
+          "yes_correct": 0,
+          "no_correct": 0,
+          "false_yes": 0,
+          "false_no": 0,
+          "holds": 0,
+          "invalid": 16,
+          "cpu_s": 1019.3872040000001,
+          "tokens": 3272,
+          "cpu_per_correct": null
+        }
+      },
+      "restricted": {
+        "letter2": {
+          "correct": 6,
+          "yes_correct": 3,
+          "no_correct": 3,
+          "false_yes": 5,
+          "false_no": 5,
+          "holds": 0,
+          "invalid": 0,
+          "cpu_s": 908.5670369999999,
+          "tokens": 2824,
+          "cpu_per_correct": 151.42783949999998
+        },
+        "semantic": {
+          "correct": 8,
+          "yes_correct": 8,
+          "no_correct": 0,
+          "false_yes": 8,
+          "false_no": 0,
+          "holds": 0,
+          "invalid": 0,
+          "cpu_s": 957.361597,
+          "tokens": 2904,
+          "cpu_per_correct": 119.670199625
+        },
+        "letter4": {
+          "correct": 3,
+          "yes_correct": 1,
+          "no_correct": 2,
+          "false_yes": 0,
+          "false_no": 4,
+          "holds": 9,
+          "invalid": 0,
+          "cpu_s": 1019.3872040000001,
+          "tokens": 3272,
+          "cpu_per_correct": 339.7957346666667
+        }
+      },
+      "gates": {
+        "semantic": {
+          "correct_gain": true,
+          "false_yes": false,
+          "yes_floor": true,
+          "no_floor": false,
+          "cpu": true,
+          "cheap": true
+        },
+        "extra": {
+          "correct_retention": false,
+          "false_yes_reduction": true,
+          "yes_floor": false,
+          "no_floor": false,
+          "cpu": true,
+          "cheap": false
+        }
+      }
+    }
+  },
+  "processes": {
+    "dory1": {
+      "exit": 0,
+      "wall_s": 105.71499321299962,
+      "cpu_s": 603.8359969999999,
+      "peak_rss_kib": 3274400
+    },
+    "inkling3": {
+      "exit": 0,
+      "wall_s": 537.3573930930015,
+      "cpu_s": 2889.284491,
+      "peak_rss_kib": 7458792
+    }
+  },
+  "cheap": {
+    "threshold": 0.875,
+    "fit_rows": 160,
+    "correct": 8,
+    "yes_correct": 2,
+    "no_correct": 6,
+    "false_yes": 2
+  },
+  "cheap_cpu_s": 0.007580391999999991,
+  "rows": 96
+}

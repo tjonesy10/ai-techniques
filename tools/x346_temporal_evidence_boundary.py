@@ -98,7 +98,7 @@ def proposal(q,ctx,arm):
     y=qa if (witness[0]['year']>witness[1]['year'])==newest else qb
     return y,witness
 def manifest(cs):
-    return [dict(qid=c['id'],question_sha=dig(c['q']),gold_sha=dig(norm(c['gold'])),labels=c['labels'],title_sha=[dig(t) for t in c['targets']],contexts={l:dict((dig(t),[[i,dig(s)] for i,s in rows]) for t,rows in contexts(c,l).items()) for l in LEVELS}) for c in cs]
+    return [dict(qid=c['id'],question_sha=dig(c['q']),gold_sha=dig(norm(c['gold'])),labels=[list(v) for v in c['labels']],title_sha=[dig(t) for t in c['targets']],contexts={l:dict((dig(t),[[i,dig(s)] for i,s in rows]) for t,rows in contexts(c,l).items()) for l in LEVELS}) for c in cs]
 def trial(cs):
     rows=[];stats={}
     for c in cs:

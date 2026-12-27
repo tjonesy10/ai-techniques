@@ -1,0 +1,3 @@
+# Pre-scoring implementation correction
+
+The original published freeze 1e165664a428a5b34e71566fe066fe66111b11bc completed structural fixture preflight, but the first attempted runtime stopped at its manifest equality assertion before calling either policy or scoring any outcomes. The generated Python manifest contained tuples for the two labels per case; JSON round-trip represents them as lists. This correction canonicalizes the same tuple values as lists before comparison. No case identity, context, label, source, protocol, gate, policy or metric is changed. The original committed JSON manifest is unchanged; regenerate and compare bytes before the corrected execution. Record this new implementation commit separately from the original protocol commit.
