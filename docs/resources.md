@@ -204,3 +204,10 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - [Hugging Face source mirror](https://huggingface.co/datasets/caobiao24/kqa_pro/tree/aed43b4fca43c24751d88b20d4fb70eb37b2d77c) and [ACL paper](https://aclanthology.org/2022.acl-long.422/), HF mirror MIT metadata; upstream [official repository](https://github.com/shijx12/KQAPro_Baselines) declares dataset CC BY-SA 4.0 (use upstream license). [Pinned source hashes](../benchmarks/kqa-pro/x388-source.json); train and validation files used in [X388](../runs/X388-heldout-001/README.md) to test projected operation topology without argument values. No KB download or query execution. Same-corpus validation is not an independently collected compositional split.
 
 - [X389](../runs/X389-heldout-001/README.md) pins the KB and tests remaining val two-operation attribute questions with entity-name disjoint training. Source binding and gold answer both checked; no arbitrary source query execution. The earlier frozen X388 manifest states only mirror metadata; the original dataset license applies.
+
+## Minimal coding-agent workshop
+
+- **Resource ID:** R-huntley-agent-workshop
+- **Source:** [Geoffrey Huntley, free coding-agent workshop](https://ghuntley.com/agent/) (2025-08-24; user-supplied); [pinned companion code](https://github.com/ghuntley/how-to-build-a-coding-agent/tree/fa3dd49fdddf45e92b35c66746e6bb6aac6ac27e).
+- **Type:** Practitioner tutorial and inspected Go examples; no controlled performance measurements, code execution, or license verified.
+- **Use:** Minimal model/tool-loop control for text/code tasks (Q04, Q07, Q10, Q13, Q14, Q19). [Review and evaluation proposal](minimal-coding-agent-harness.md).

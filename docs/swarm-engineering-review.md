@@ -25,3 +25,5 @@ Use a frozen synthetic repository maintenance task set and an independently gene
 4. To test capability uplift, compare smaller model plus typed environment versus larger model plus conventional environment and equal-model control. Use unseen repositories and injected faults; record regressions and rejected work. If simple deterministic scheduling wins, retain it.
 
 Follow-up source leads: [HOP protocol](https://hop.systems/) and author-linked Beads Rust fork (not independently inspected here). No external service enrollment, execution, signing or outbound communication authorized.
+
+A single-agent control is now specified in [minimal coding-agent harness](minimal-coding-agent-harness.md), based on Huntley's workshop and pinned source inspection. Measure the value of scoped context, typed tools, escalation, durable state and independently checked outputs before adding coordination.
