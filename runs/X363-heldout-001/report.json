@@ -1,0 +1,186 @@
+{
+  "gold": {
+    "no": 5,
+    "yes": 5
+  },
+  "models": {
+    "dory1": {
+      "arms": {
+        "structured": {
+          "brier": 0.2819185286830024,
+          "correct": 5,
+          "cpu_per_correct": 66.3281852,
+          "cpu_s": 331.640926,
+          "disagreement": 3,
+          "gap": 0.18488275387855135,
+          "n": 10,
+          "tokens": 2562,
+          "wall_s": 57.07057928
+        },
+        "verbal": {
+          "brier": 0.24534733398605435,
+          "correct": 5,
+          "cpu_per_correct": 56.04524299999999,
+          "cpu_s": 280.22621499999997,
+          "disagreement": 7,
+          "gap": 0.37484573064429194,
+          "n": 10,
+          "tokens": 1902,
+          "wall_s": 48.52473151
+        }
+      },
+      "forwards": 40,
+      "gates": {
+        "accuracy": false,
+        "complete": true,
+        "efficiency": false,
+        "order_gap": true
+      },
+      "matched": {
+        "structured": {
+          "brier": 0.2819185286830024,
+          "correct": 5,
+          "cpu_per_correct": 66.3281852,
+          "cpu_s": 331.640926,
+          "disagreement": 3,
+          "gap": 0.18488275387855135,
+          "n": 10,
+          "tokens": 2562,
+          "wall_s": 57.07057928
+        },
+        "verbal": {
+          "brier": 0.24534733398605435,
+          "correct": 5,
+          "cpu_per_correct": 56.04524299999999,
+          "cpu_s": 280.22621499999997,
+          "disagreement": 7,
+          "gap": 0.37484573064429194,
+          "n": 10,
+          "tokens": 1902,
+          "wall_s": 48.52473151
+        }
+      },
+      "process": {
+        "cpu_s": 615.2777590000001,
+        "exit": 0,
+        "peak_rss_kib": 3252020,
+        "wall_s": 108.63680520699927
+      }
+    },
+    "inkling3": {
+      "arms": {
+        "structured": {
+          "brier": 0.2357021465984137,
+          "correct": 5,
+          "cpu_per_correct": 359.5304042,
+          "cpu_s": 1797.652021,
+          "disagreement": 10,
+          "gap": 0.6404531563693039,
+          "n": 10,
+          "tokens": 2614,
+          "wall_s": 345.3723699
+        },
+        "verbal": {
+          "brier": 0.2460815039317686,
+          "correct": 5,
+          "cpu_per_correct": 315.842703,
+          "cpu_s": 1579.213515,
+          "disagreement": 10,
+          "gap": 0.76489763502253,
+          "n": 10,
+          "tokens": 1922,
+          "wall_s": 308.41111159999997
+        }
+      },
+      "forwards": 40,
+      "gates": {
+        "accuracy": false,
+        "complete": true,
+        "efficiency": false,
+        "order_gap": true
+      },
+      "matched": {
+        "structured": {
+          "brier": 0.2357021465984137,
+          "correct": 5,
+          "cpu_per_correct": 359.5304042,
+          "cpu_s": 1797.652021,
+          "disagreement": 10,
+          "gap": 0.6404531563693039,
+          "n": 10,
+          "tokens": 2614,
+          "wall_s": 345.3723699
+        },
+        "verbal": {
+          "brier": 0.2460815039317686,
+          "correct": 5,
+          "cpu_per_correct": 315.842703,
+          "cpu_s": 1579.213515,
+          "disagreement": 10,
+          "gap": 0.76489763502253,
+          "n": 10,
+          "tokens": 1922,
+          "wall_s": 308.41111159999997
+        }
+      },
+      "process": {
+        "cpu_s": 3381.988875,
+        "exit": 0,
+        "peak_rss_kib": 7129204,
+        "wall_s": 660.0183037679999
+      }
+    }
+  },
+  "symbolic": {
+    "alpha_V1:158": {
+      "gold": "no",
+      "main": "no",
+      "observation_only": "no"
+    },
+    "alpha_V1:278": {
+      "gold": "yes",
+      "main": "inconsistent",
+      "observation_only": "yes"
+    },
+    "alpha_V1:483": {
+      "gold": "no",
+      "main": "no",
+      "observation_only": "no"
+    },
+    "alpha_V1:562": {
+      "gold": "no",
+      "main": "no",
+      "observation_only": "no"
+    },
+    "alpha_V1:630": {
+      "gold": "no",
+      "main": "no",
+      "observation_only": "no"
+    },
+    "alpha_V1:729": {
+      "gold": "no",
+      "main": "no",
+      "observation_only": "no"
+    },
+    "alpha_V1:822": {
+      "gold": "yes",
+      "main": "yes",
+      "observation_only": "yes"
+    },
+    "alpha_V1:928": {
+      "gold": "yes",
+      "main": "yes",
+      "observation_only": "yes"
+    },
+    "backdoor_V2:225": {
+      "gold": "yes",
+      "main": "yes",
+      "observation_only": "yes"
+    },
+    "backdoor_V2:818": {
+      "gold": "yes",
+      "main": "yes",
+      "observation_only": "yes"
+    }
+  }
+}
