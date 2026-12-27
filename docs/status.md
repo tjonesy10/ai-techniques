@@ -24,6 +24,8 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [Faithful world models and decision readouts](faithful-world-models-and-decision-readouts.md): four primary papers; runnable POSGs can be structurally wrong, exact VM results require faithful serialization, answerable accuracy differs from abstention, and autonomous action differs from human prediction. Author evidence, not local replication.
 
+- [X349 FAQ history/local calibration](../runs/X349-heldout-001/README.md): 1,344 actual forwards; history always-exact 6/144 vs current 12; history local 0 correct/0 wrong, checked 0/0; 2/7 gates. Source groups separated for threshold checks.
+
 - [X342 semantic option stability](../runs/X342-heldout-001/README.md): dory1: base 5/16, stable permutation 1, stable augmentation 1 correct; composite base/perm/aug 11/5/5, 3/6 gates; inkling3: base 6/16, stable permutation 4, stable augmentation 3 correct; composite base/perm/aug 10/2/3, 3/6 gates. 96 real forwards audited.
 
 - [X343 scoped selective-risk bounds](../runs/X343-dev-001/README.md): raw nominal 0.3, robust None, 2/6 gates; calibrated nominal 0.9, robust None, 2/6 gates. No deployment certification.

@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 69 |
 | `experiments` | 351 |
 | `discoveries` | 40 |
-| `runs` | 342 |
+| `runs` | 343 |
 | `preregistrations` | 351 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 351 (11 planned, 60 development completed, 47 held-out completed). Runs: 342 (332 completed, 10 aborted).
+Experiments: 351 (10 planned, 60 development completed, 47 held-out completed). Runs: 343 (333 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -408,6 +408,6 @@ A negative result is retained; it is not a missing experiment.
 | X346 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | First recognizable year per exact title, same question parser and comparison. | Typed temporal evidence boundary in public multi-hop film comparisons | completed | not recorded | [run](../runs/X346-heldout-001/README.md) · [protocol](temporal-evidence-boundary-protocol.md) |
 | X347 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | X345 lexical and 192-byte ranker on exact same SQuAD held panel; native null threshold and always-answer control on both sources. | INT8 compact neural extractive specialist with cross-source threshold transfer | completed | not recorded | [run](../runs/X347-heldout-001/README.md) · [protocol](compact-neural-span-transfer.md) |
 | X348 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative an… | Actual 82 MB INT8 extractor alone, native and X347 calibration-only threshold; identical bare passage answerability readout. | Actual compound compact extractive proposal and Dory/Inkling candidate verification | planned | — | planned; no run |
-| X349 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Current question only, always/native and frozen SQuAD threshold, cooking-only transfer versus same-domain fit; independent group bound. | History-aware compact text reader with source-local cluster calibration | planned | — | planned; no run |
+| X349 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Current question only, always/native and frozen SQuAD threshold, cooking-only transfer versus same-domain fit; independent group bound. | History-aware compact text reader with source-local cluster calibration | completed | not recorded | [run](../runs/X349-heldout-001/README.md) · [protocol](domain-local-span-calibration.md) |
 | X350 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Stagewise independent cut, current-only and history-only native and local fit on same X349 measured logits. | Joint current/history routing threshold selection at matched conditional cost | planned | — | planned; no run |
 | X351 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q08 World models;… | Independent mechanical validity and raw terminal-count comparison; direct normalized label-free and exact-name payoff matrices. | Downstream payoff and best-response fidelity in archived world models | planned | — | planned; no run |

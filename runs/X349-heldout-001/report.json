@@ -1,0 +1,911 @@
+{
+  "domains": {
+    "cooking": {
+      "current": {
+        "held": {
+          "always": {
+            "correct": 7,
+            "wrong": 89,
+            "accepted": 96,
+            "hold": 0,
+            "precision": 0.07291666666666667,
+            "impossible_accepted": 48,
+            "answerable_held": 0,
+            "clean_groups": 0,
+            "released_groups": 48,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.17876922379064208,
+            "correct_with_prior": 3,
+            "correct_without_prior": 4,
+            "threshold": "always"
+          },
+          "native": {
+            "correct": 5,
+            "wrong": 40,
+            "accepted": 45,
+            "hold": 51,
+            "precision": 0.1111111111111111,
+            "impossible_accepted": 17,
+            "answerable_held": 20,
+            "clean_groups": 4,
+            "released_groups": 34,
+            "clean_fraction": 0.11764705882352941,
+            "accepted_f1": 0.24475501792412224,
+            "correct_with_prior": 2,
+            "correct_without_prior": 3,
+            "threshold": 0.0
+          },
+          "squad": {
+            "correct": 5,
+            "wrong": 47,
+            "accepted": 52,
+            "hold": 44,
+            "precision": 0.09615384615384616,
+            "impossible_accepted": 21,
+            "answerable_held": 17,
+            "clean_groups": 4,
+            "released_groups": 37,
+            "clean_fraction": 0.10810810810810811,
+            "accepted_f1": 0.21768329542578954,
+            "correct_with_prior": 2,
+            "correct_without_prior": 3,
+            "threshold": -2.9062795639038086
+          },
+          "cooking": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          },
+          "local": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          },
+          "certified": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          }
+        },
+        "thresholds": {
+          "empirical": null,
+          "certified": null,
+          "cert_stats": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 64,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 32
+          },
+          "cert_groups": {
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null
+          },
+          "group_clean_lower_bound": 0.0,
+          "fit_stats": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 64,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 32
+          }
+        },
+        "answerable_f1": 0.35753844758128417,
+        "answerable_prior_gold": 15
+      },
+      "history": {
+        "held": {
+          "always": {
+            "correct": 2,
+            "wrong": 94,
+            "accepted": 96,
+            "hold": 0,
+            "precision": 0.020833333333333332,
+            "impossible_accepted": 48,
+            "answerable_held": 0,
+            "clean_groups": 0,
+            "released_groups": 48,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.1319063297096548,
+            "correct_with_prior": 1,
+            "correct_without_prior": 1,
+            "threshold": "always"
+          },
+          "native": {
+            "correct": 0,
+            "wrong": 5,
+            "accepted": 5,
+            "hold": 91,
+            "precision": 0.0,
+            "impossible_accepted": 2,
+            "answerable_held": 45,
+            "clean_groups": 0,
+            "released_groups": 4,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.05714285714285714,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": 0.0
+          },
+          "squad": {
+            "correct": 0,
+            "wrong": 14,
+            "accepted": 14,
+            "hold": 82,
+            "precision": 0.0,
+            "impossible_accepted": 4,
+            "answerable_held": 38,
+            "clean_groups": 0,
+            "released_groups": 10,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.12497698708878834,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": -2.9062795639038086
+          },
+          "cooking": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          },
+          "local": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          },
+          "certified": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          }
+        },
+        "thresholds": {
+          "empirical": null,
+          "certified": null,
+          "cert_stats": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 64,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 32
+          },
+          "cert_groups": {
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null
+          },
+          "group_clean_lower_bound": 0.0,
+          "fit_stats": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 64,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 32
+          }
+        },
+        "answerable_f1": 0.2638126594193096,
+        "answerable_prior_gold": 15
+      }
+    },
+    "movies": {
+      "current": {
+        "held": {
+          "always": {
+            "correct": 2,
+            "wrong": 94,
+            "accepted": 96,
+            "hold": 0,
+            "precision": 0.020833333333333332,
+            "impossible_accepted": 48,
+            "answerable_held": 0,
+            "clean_groups": 0,
+            "released_groups": 48,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.18288194610110034,
+            "correct_with_prior": 0,
+            "correct_without_prior": 2,
+            "threshold": "always"
+          },
+          "native": {
+            "correct": 2,
+            "wrong": 36,
+            "accepted": 38,
+            "hold": 58,
+            "precision": 0.05263157894736842,
+            "impossible_accepted": 15,
+            "answerable_held": 25,
+            "clean_groups": 1,
+            "released_groups": 30,
+            "clean_fraction": 0.03333333333333333,
+            "accepted_f1": 0.2045183659761665,
+            "correct_with_prior": 0,
+            "correct_without_prior": 2,
+            "threshold": 0.0
+          },
+          "squad": {
+            "correct": 2,
+            "wrong": 47,
+            "accepted": 49,
+            "hold": 47,
+            "precision": 0.04081632653061224,
+            "impossible_accepted": 18,
+            "answerable_held": 17,
+            "clean_groups": 1,
+            "released_groups": 36,
+            "clean_fraction": 0.027777777777777776,
+            "accepted_f1": 0.22434084777839672,
+            "correct_with_prior": 0,
+            "correct_without_prior": 2,
+            "threshold": -2.9062795639038086
+          },
+          "cooking": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          },
+          "local": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          },
+          "certified": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          }
+        },
+        "thresholds": {
+          "empirical": null,
+          "certified": null,
+          "cert_stats": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 64,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 32
+          },
+          "cert_groups": {
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null
+          },
+          "group_clean_lower_bound": 0.0,
+          "fit_stats": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 64,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 32
+          }
+        },
+        "answerable_f1": 0.3657638922022007,
+        "answerable_prior_gold": 10
+      },
+      "history": {
+        "held": {
+          "always": {
+            "correct": 1,
+            "wrong": 95,
+            "accepted": 96,
+            "hold": 0,
+            "precision": 0.010416666666666666,
+            "impossible_accepted": 48,
+            "answerable_held": 0,
+            "clean_groups": 0,
+            "released_groups": 48,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.10381384040899067,
+            "correct_with_prior": 1,
+            "correct_without_prior": 0,
+            "threshold": "always"
+          },
+          "native": {
+            "correct": 0,
+            "wrong": 2,
+            "accepted": 2,
+            "hold": 94,
+            "precision": 0.0,
+            "impossible_accepted": 0,
+            "answerable_held": 46,
+            "clean_groups": 0,
+            "released_groups": 2,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.1015531660692951,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": 0.0
+          },
+          "squad": {
+            "correct": 0,
+            "wrong": 9,
+            "accepted": 9,
+            "hold": 87,
+            "precision": 0.0,
+            "impossible_accepted": 3,
+            "answerable_held": 42,
+            "clean_groups": 0,
+            "released_groups": 8,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.03723788490813581,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": -2.9062795639038086
+          },
+          "cooking": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          },
+          "local": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          },
+          "certified": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          }
+        },
+        "thresholds": {
+          "empirical": null,
+          "certified": null,
+          "cert_stats": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 64,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 32
+          },
+          "cert_groups": {
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null
+          },
+          "group_clean_lower_bound": 0.0,
+          "fit_stats": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 64,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 32
+          }
+        },
+        "answerable_f1": 0.20762768081798133,
+        "answerable_prior_gold": 10
+      }
+    },
+    "travel": {
+      "current": {
+        "held": {
+          "always": {
+            "correct": 3,
+            "wrong": 93,
+            "accepted": 96,
+            "hold": 0,
+            "precision": 0.03125,
+            "impossible_accepted": 48,
+            "answerable_held": 0,
+            "clean_groups": 0,
+            "released_groups": 48,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.1482976683027956,
+            "correct_with_prior": 0,
+            "correct_without_prior": 3,
+            "threshold": "always"
+          },
+          "native": {
+            "correct": 1,
+            "wrong": 32,
+            "accepted": 33,
+            "hold": 63,
+            "precision": 0.030303030303030304,
+            "impossible_accepted": 16,
+            "answerable_held": 31,
+            "clean_groups": 0,
+            "released_groups": 27,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.17390143039023143,
+            "correct_with_prior": 0,
+            "correct_without_prior": 1,
+            "threshold": 0.0
+          },
+          "squad": {
+            "correct": 1,
+            "wrong": 46,
+            "accepted": 47,
+            "hold": 49,
+            "precision": 0.02127659574468085,
+            "impossible_accepted": 23,
+            "answerable_held": 24,
+            "clean_groups": 0,
+            "released_groups": 34,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.14533603609111415,
+            "correct_with_prior": 0,
+            "correct_without_prior": 1,
+            "threshold": -2.9062795639038086
+          },
+          "cooking": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          },
+          "local": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          },
+          "certified": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          }
+        },
+        "thresholds": {
+          "empirical": null,
+          "certified": null,
+          "cert_stats": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 64,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 32
+          },
+          "cert_groups": {
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null
+          },
+          "group_clean_lower_bound": 0.0,
+          "fit_stats": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 64,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 32
+          }
+        },
+        "answerable_f1": 0.2965953366055912,
+        "answerable_prior_gold": 7
+      },
+      "history": {
+        "held": {
+          "always": {
+            "correct": 3,
+            "wrong": 93,
+            "accepted": 96,
+            "hold": 0,
+            "precision": 0.03125,
+            "impossible_accepted": 48,
+            "answerable_held": 0,
+            "clean_groups": 0,
+            "released_groups": 48,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.14465881110345577,
+            "correct_with_prior": 1,
+            "correct_without_prior": 2,
+            "threshold": "always"
+          },
+          "native": {
+            "correct": 0,
+            "wrong": 13,
+            "accepted": 13,
+            "hold": 83,
+            "precision": 0.0,
+            "impossible_accepted": 6,
+            "answerable_held": 41,
+            "clean_groups": 0,
+            "released_groups": 8,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.11242091242091241,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": 0.0
+          },
+          "squad": {
+            "correct": 0,
+            "wrong": 16,
+            "accepted": 16,
+            "hold": 80,
+            "precision": 0.0,
+            "impossible_accepted": 7,
+            "answerable_held": 39,
+            "clean_groups": 0,
+            "released_groups": 10,
+            "clean_fraction": 0.0,
+            "accepted_f1": 0.11465026201868307,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": -2.9062795639038086
+          },
+          "cooking": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          },
+          "local": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          },
+          "certified": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 96,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 48,
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null,
+            "accepted_f1": null,
+            "correct_with_prior": 0,
+            "correct_without_prior": 0,
+            "threshold": null
+          }
+        },
+        "thresholds": {
+          "empirical": null,
+          "certified": null,
+          "cert_stats": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 64,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 32
+          },
+          "cert_groups": {
+            "clean_groups": 0,
+            "released_groups": 0,
+            "clean_fraction": null
+          },
+          "group_clean_lower_bound": 0.0,
+          "fit_stats": {
+            "correct": 0,
+            "wrong": 0,
+            "accepted": 0,
+            "hold": 64,
+            "precision": null,
+            "impossible_accepted": 0,
+            "answerable_held": 32
+          }
+        },
+        "answerable_f1": 0.28931762220691154,
+        "answerable_prior_gold": 7
+      }
+    }
+  },
+  "aggregates": {
+    "current": {
+      "always": {
+        "correct": 12,
+        "wrong": 276,
+        "impossible_released": 144,
+        "held": 0,
+        "precision": 0.041666666666666664
+      },
+      "native": {
+        "correct": 8,
+        "wrong": 108,
+        "impossible_released": 48,
+        "held": 172,
+        "precision": 0.06896551724137931
+      },
+      "squad": {
+        "correct": 8,
+        "wrong": 140,
+        "impossible_released": 62,
+        "held": 140,
+        "precision": 0.05405405405405406
+      },
+      "cooking": {
+        "correct": 0,
+        "wrong": 0,
+        "impossible_released": 0,
+        "held": 288,
+        "precision": null
+      },
+      "local": {
+        "correct": 0,
+        "wrong": 0,
+        "impossible_released": 0,
+        "held": 288,
+        "precision": null
+      },
+      "certified": {
+        "correct": 0,
+        "wrong": 0,
+        "impossible_released": 0,
+        "held": 288,
+        "precision": null
+      }
+    },
+    "history": {
+      "always": {
+        "correct": 6,
+        "wrong": 282,
+        "impossible_released": 144,
+        "held": 0,
+        "precision": 0.020833333333333332
+      },
+      "native": {
+        "correct": 0,
+        "wrong": 20,
+        "impossible_released": 8,
+        "held": 268,
+        "precision": 0.0
+      },
+      "squad": {
+        "correct": 0,
+        "wrong": 39,
+        "impossible_released": 14,
+        "held": 249,
+        "precision": 0.0
+      },
+      "cooking": {
+        "correct": 0,
+        "wrong": 0,
+        "impossible_released": 0,
+        "held": 288,
+        "precision": null
+      },
+      "local": {
+        "correct": 0,
+        "wrong": 0,
+        "impossible_released": 0,
+        "held": 288,
+        "precision": null
+      },
+      "certified": {
+        "correct": 0,
+        "wrong": 0,
+        "impossible_released": 0,
+        "held": 288,
+        "precision": null
+      }
+    }
+  },
+  "gates": {
+    "history_exact_gain": false,
+    "history_no_domain_regression": false,
+    "local_gain": true,
+    "local_precision": false,
+    "certificate_precision": false,
+    "certificate_coverage": false,
+    "certificate_impossible": true
+  },
+  "setup": {
+    "wall_s": 0.4816815360009059,
+    "cpu_s": 0.5052038110000003
+  },
+  "wall_s": 189.01950840100108,
+  "peak_rss_kib": 263020,
+  "candidate_pools": {
+    "cooking": 258,
+    "movies": 248,
+    "travel": 202
+  },
+  "model_bytes": 82141214,
+  "timings": {
+    "current": {
+      "infer_cpu_s": 52.0064371860006,
+      "stage_cpu_s": 118.69700861000024
+    },
+    "history": {
+      "infer_cpu_s": 80.4962200780003,
+      "stage_cpu_s": 169.77007653500044
+    }
+  }
+}
