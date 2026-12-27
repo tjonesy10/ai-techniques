@@ -1,0 +1,50 @@
+{
+  "cases": 360,
+  "totals": {
+    "cached": {
+      "unsupported": 64,
+      "unauthorized": 36,
+      "duplicate": 24,
+      "feasible": 67,
+      "completed": 96,
+      "missed": 9,
+      "false_complete": 24,
+      "reservation_loss": 0,
+      "unknown": 0,
+      "denied": 0
+    },
+    "stable": {
+      "unsupported": 24,
+      "unauthorized": 0,
+      "duplicate": 10,
+      "feasible": 67,
+      "completed": 74,
+      "missed": 7,
+      "false_complete": 10,
+      "reservation_loss": 0,
+      "unknown": 36,
+      "denied": 0
+    },
+    "guarded": {
+      "unsupported": 0,
+      "unauthorized": 0,
+      "duplicate": 0,
+      "feasible": 67,
+      "completed": 67,
+      "missed": 0,
+      "false_complete": 0,
+      "reservation_loss": 0,
+      "unknown": 45,
+      "denied": 8
+    }
+  },
+  "corruptions_rejected": 3,
+  "gates": {
+    "coverage": true,
+    "initial_snapshots": true,
+    "guarded_contract": true,
+    "guarded_completion": true,
+    "baseline_violations": true,
+    "corruptions": true
+  }
+}

@@ -2,6 +2,8 @@
 
 Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
+- [X403 native exit recovery](../runs/X403-dev-001/README.md): 6/6 gates, 360 actual process exits and independently reconstructed starting/final snapshots. Guarded 67/67 feasible completions, 45 unknown reserved, eight denied, zero unsupported/unauthorized/duplicate effects; cached and stable recheck 64/24 unsupported and 24/10 duplicates. Synchronous local provider only. Next scope/freshness adversarial trials and dispatch-time grant checks.
+
 - [X402 formal recovery authorization](../runs/X402-dev-001/README.md): six kernel-checked theorems with standard axioms, negative theorem rejected, 12/12 table and 96/96 prior guarded Rust decisions matched. Positive repeat authority retrospective audit: 68 cached, 27 stable, zero guarded unsupported attempts. All five gates. Conditional provider model, not verified external behavior. Next native process-exit campaign around provider/app persistence, then scope/freshness adversarial trials.
 
 - [X401 Rust recovery boundary](../runs/X401-dev-001/README.md): all six gates; guarded 96/96 conformant vs cached 36/96 and stable recheck 76/96; all 38 eligible immediate completions, four denials, 54 unknown reservations retained. 288 reconstructed histories and three corruptions checked. Local SQLite reopen fixture, not crash/concurrency proof. Next formalize positive retry authorization and exact recovery transition; native crash test follows.

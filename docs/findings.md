@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 402 |
+| `experiments` | 403 |
 | `discoveries` | 45 |
-| `runs` | 397 |
-| `preregistrations` | 402 |
+| `runs` | 398 |
+| `preregistrations` | 403 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 402 (7 planned, 60 development completed, 47 held-out completed). Runs: 397 (386 completed, 10 aborted).
+Experiments: 403 (7 planned, 60 development completed, 47 held-out completed). Runs: 398 (387 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -462,3 +462,4 @@ A negative result is retained; it is not a missing experiment.
 | X400 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Frozen X399 Lean output and independent Python arbitrary-precision reconstruction | Rust checked ledger correspondence | completed | not recorded | [protocol](rust-ledger-correspondence.md) |
 | X401 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Cached fresh retry and stable-key retry with current write recheck | Rust recovery policy with separate durable provider evidence | completed | not recorded | [protocol](rust-recovery-boundary.md) |
 | X402 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | X401 Rust recovery receipts; independently stated positive permission contract; false theorem | Lean formal recovery authorization and historical Rust correspondence | completed | not recorded | [protocol](formal-recovery-authorization.md) |
+| X403 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Cached fresh retry and stable-key write recheck using X401 Rust decision | Native process-exit recovery across separate SQLite stores | completed | not recorded | [protocol](native-exit-recovery.md) |
