@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 411 |
+| `experiments` | 412 |
 | `discoveries` | 48 |
-| `runs` | 406 |
-| `preregistrations` | 411 |
+| `runs` | 407 |
+| `preregistrations` | 412 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 411 (7 planned, 60 development completed, 47 held-out completed). Runs: 406 (395 completed, 10 aborted).
+Experiments: 412 (7 planned, 60 development completed, 47 held-out completed). Runs: 407 (396 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -471,3 +471,4 @@ A negative result is retained; it is not a missing experiment.
 | X409 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control | Same parser, graph and resource bounds without port type checks | Rust typed workflow IR admission | completed | not recorded | [protocol](verified-runtime-ir.md) |
 | X410 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control | Independent Python accepted-prefix oracle | Rust pure onboarding transition kernel | completed | not recorded | [protocol](verified-runtime-transition.md) |
 | X411 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Independent Python prefix-path oracle | Admitted Rust fixture workflow and deterministic fake model | completed | not recorded | [protocol](verified-runtime-evaluator.md) |
+| X412 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Independent X411 prefix and scoped transaction oracle | Scoped SQLite receipt bridge for Rust fixture evaluator | completed | not recorded | [protocol](verified-runtime-journal.md) |
