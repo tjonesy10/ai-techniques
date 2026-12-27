@@ -1,0 +1,192 @@
+{
+  "counts": {
+    "first": {
+      "queries": 274,
+      "compiled": 144,
+      "proposed": 87,
+      "bytes": 30040,
+      "correct": 0,
+      "hops": 171
+    },
+    "reverse": {
+      "queries": 274,
+      "compiled": 144,
+      "proposed": 86,
+      "bytes": 28120,
+      "correct": 54,
+      "hops": 169
+    },
+    "memo": {
+      "queries": 274,
+      "compiled": 144,
+      "proposed": 86,
+      "bytes": 28120,
+      "correct": 54,
+      "hops": 169
+    },
+    "projection": {
+      "queries": 274,
+      "compiled": 144,
+      "proposed": 86,
+      "bytes": 28120,
+      "correct": 54,
+      "hops": 169
+    }
+  },
+  "queries": 274,
+  "excluded": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      16
+    ],
+    [
+      1,
+      19
+    ],
+    [
+      1,
+      30
+    ],
+    [
+      1,
+      34
+    ],
+    [
+      1,
+      37
+    ],
+    [
+      1,
+      39
+    ],
+    [
+      1,
+      43
+    ],
+    [
+      1,
+      46
+    ],
+    [
+      1,
+      52
+    ],
+    [
+      1,
+      65
+    ],
+    [
+      1,
+      73
+    ],
+    [
+      1,
+      77
+    ],
+    [
+      1,
+      81
+    ],
+    [
+      2,
+      14
+    ],
+    [
+      2,
+      15
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      2,
+      21
+    ],
+    [
+      2,
+      40
+    ],
+    [
+      2,
+      43
+    ],
+    [
+      2,
+      45
+    ],
+    [
+      2,
+      68
+    ],
+    [
+      2,
+      70
+    ],
+    [
+      2,
+      96
+    ],
+    [
+      3,
+      38
+    ],
+    [
+      3,
+      49
+    ]
+  ],
+  "agreements": 274,
+  "verified_packets": 345,
+  "errors": [],
+  "corruptions": {
+    "broken_chain": true,
+    "wrong_id": true,
+    "stale_hop": true
+  },
+  "gates": {
+    "accuracy": false,
+    "improvement": true,
+    "equivalence": true,
+    "memo_cpu": true,
+    "packets": true,
+    "corruptions": true
+  },
+  "cpu": {
+    "first": 0.26625750400000037,
+    "reverse": 0.2587181249999977,
+    "memo": 0.25502797400000055,
+    "projection": 0.2452038350000001
+  },
+  "common_cpu": 0.20587273699999997,
+  "setup": {
+    "1": {
+      "parsed": 2281,
+      "keys": 1454,
+      "common_cpu": 0.01602820699999996,
+      "index_cpu": 0.0003882969999999819,
+      "memo_keys": 73
+    },
+    "2": {
+      "parsed": 4520,
+      "keys": 2849,
+      "common_cpu": 0.035686378000000074,
+      "index_cpu": 0.0027798729999999328,
+      "memo_keys": 86
+    },
+    "3": {
+      "parsed": 18070,
+      "keys": 10944,
+      "common_cpu": 0.15415815199999994,
+      "index_cpu": 0.009944613000000047,
+      "memo_keys": 70
+    }
+  },
+  "scorer_RSS_kib": 128216,
+  "audit_RSS_kib": 128308,
+  "audit_cpu_seconds": 0.6857519499999999
+}
