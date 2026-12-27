@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 407 |
+| `experiments` | 408 |
 | `discoveries` | 47 |
 | `runs` | 402 |
-| `preregistrations` | 407 |
+| `preregistrations` | 408 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 407 (7 planned, 60 development completed, 47 held-out completed). Runs: 402 (391 completed, 10 aborted).
+Experiments: 408 (8 planned, 60 development completed, 47 held-out completed). Runs: 402 (391 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -467,3 +467,4 @@ A negative result is retained; it is not a missing experiment.
 | X405 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Cached grant and atomic grant only | Provider transaction and independent delayed predecessor | completed | not recorded | [protocol](provider-fenced-recovery.md) |
 | X406 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | X405 fenced actual-process trace | Formal provider-side fenced recovery transition | completed | not recorded | [protocol](formal-provider-fence.md) |
 | X407 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Atomic current grant with cached receipt | Provider lock contention and worker crash recovery | completed | not recorded | [protocol](provider-lock-crash.md) |
+| X408 | — | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control | Key-only and scope-only receipt identity | Scope and payload bound recovery under lock contention | planned | — | planned; no run |
