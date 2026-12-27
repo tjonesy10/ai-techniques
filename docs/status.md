@@ -22,6 +22,8 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X347 compact neural span transfer](../runs/X347-heldout-001/README.md): matched SQuAD2 always-exact 103/128 vs X345 learned 10/128 and lexical 8/128; calibrated held 94 correct/56 wrong, transfer 8/14; 3/7 gates, 512 actual reader forwards. Calibration threshold not adopted.
 
+- [Faithful world models and decision readouts](faithful-world-models-and-decision-readouts.md): four primary papers; runnable POSGs can be structurally wrong, exact VM results require faithful serialization, answerable accuracy differs from abstention, and autonomous action differs from human prediction. Author evidence, not local replication.
+
 - [X342 semantic option stability](../runs/X342-heldout-001/README.md): dory1: base 5/16, stable permutation 1, stable augmentation 1 correct; composite base/perm/aug 11/5/5, 3/6 gates; inkling3: base 6/16, stable permutation 4, stable augmentation 3 correct; composite base/perm/aug 10/2/3, 3/6 gates. 96 real forwards audited.
 
 - [X343 scoped selective-risk bounds](../runs/X343-dev-001/README.md): raw nominal 0.3, robust None, 2/6 gates; calibrated nominal 0.9, robust None, 2/6 gates. No deployment certification.
