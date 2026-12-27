@@ -1,0 +1,3 @@
+# Pre-score representation repair
+
+The frozen first attempted source load exited before building any decision/receipt because original source uses `basic_economy` (649 reservations), while the policy's label is "basic economy". [Failed measured attempt](preflight-failure.json). Source structure was checked independently: cabin counts 649 basic_economy, 676 economy, 675 business; insurance yes/no only. Normalize exact source spelling to policy spelling in scorer and independent auditor before typed state construction; no rule, source, mutation, scope, label, metric or gate changes. No scored results existed. Include failed preflight cost separately. Original implementation retained in Git history.

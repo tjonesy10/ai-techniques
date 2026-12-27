@@ -9,7 +9,7 @@ def states(path,mix):
     raw=(path/"db.json").read_bytes();assert h(raw)=="1af9fea6e03ca7ca15a22bb3fcaf3e351393e3fc9070b6777947da8996f7531b"
     d=json.loads(raw);lookup={(n,day):f["status"] for n,flight in d["flights"].items() for day,f in flight["dates"].items()}
     for rid,r in sorted(d["reservations"].items()):
-        s=[r["cabin"],r["created_at"],r["insurance"],r["total_baggages"],tuple(lookup[f["flight_number"],f["date"]] for f in r["flights"]),
+        s=[r["cabin"].replace("_"," "),r["created_at"],r["insurance"],r["total_baggages"],tuple(lookup[f["flight_number"],f["date"]] for f in r["flights"]),
            ("plan","airline","health","weather","other")[bytes.fromhex(h("x369:reason:"+rid))[0]%5]]
         j=int(h("x369:segment:"+rid),16)%len(s[4])
         yield h(rid),tuple(s)

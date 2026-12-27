@@ -31,12 +31,12 @@ def source(path):
     result=[]
     for rid,r in sorted(d["reservations"].items()):
         assert rid==r["reservation_id"]
-        assert r["cabin"] in ("basic economy","economy","business") and r["insurance"] in ("yes","no")
+        assert r["cabin"] in ("basic_economy","economy","business") and r["insurance"] in ("yes","no")
         status=tuple(d["flights"][f["flight_number"]]["dates"][f["date"]]["status"] for f in r["flights"])
         assert status and set(status)<=STATUSES
         created=dt.datetime.fromisoformat(r["created_at"]);assert created.tzinfo is None
         reason=REASONS[int(sha("x369:reason:"+rid)[:2],16)%5]
-        state=State(r["cabin"],created,r["insurance"]=="yes",r["total_baggages"],status,reason)
+        state=State(r["cabin"].replace("_"," "),created,r["insurance"]=="yes",r["total_baggages"],status,reason)
         result.append((sha(rid),int(sha("x369:segment:"+rid),16)%len(status),state))
     return result
 
