@@ -1,0 +1,129 @@
+{
+  "repo": "https://github.com/JevBench/jevbench",
+  "commit": "e18733694623aa93058e279c3534f8b8e2edefa3",
+  "license": "Apache-2.0",
+  "files": {
+    "LICENSE": {
+      "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "data/gold.jsonl": {
+      "blob": "b46c4e4ce42373886d1ad39eed537f844ac42141",
+      "sha256": "25438a91d951ccc97fa05cc796fd74fec75f34ceae39c347f4e4ba6d4e3fe83a"
+    },
+    "src/jevbench/suites/jevbench-240/cases.jsonl": {
+      "blob": "fb41758188a9005b9abd59068108a520eaa17a9e",
+      "sha256": "7725c67da08b335fd708621205b6444a9ac087b4ea1f76b745c5e5596fe226c5"
+    },
+    "src/jevbench/suites/jevbench-240/tests.jsonl.gz": {
+      "blob": "6b18936c0ed22a3c755cdb233e5e1f01444e7f78",
+      "sha256": "9acc75335065f537a1ec2fa0caa9cdb7a9c3984741ebfd9a3ab184f73a86a377"
+    }
+  },
+  "splits": {
+    "customer_support": {
+      "fit": [
+        "customer_support-029",
+        "customer_support-005",
+        "customer_support-042",
+        "customer_support-039",
+        "customer_support-013",
+        "customer_support-031",
+        "customer_support-038",
+        "customer_support-006",
+        "customer_support-004",
+        "customer_support-034"
+      ],
+      "held": [
+        "customer_support-008",
+        "customer_support-043",
+        "customer_support-009",
+        "customer_support-003",
+        "customer_support-037",
+        "customer_support-010",
+        "customer_support-028",
+        "customer_support-045",
+        "customer_support-022",
+        "customer_support-007"
+      ]
+    },
+    "ecommerce_returns": {
+      "fit": [
+        "ecommerce_returns-001",
+        "ecommerce_returns-019",
+        "ecommerce_returns-027",
+        "ecommerce_returns-008",
+        "ecommerce_returns-007",
+        "ecommerce_returns-025",
+        "ecommerce_returns-023",
+        "ecommerce_returns-018",
+        "ecommerce_returns-021",
+        "ecommerce_returns-020"
+      ],
+      "held": [
+        "ecommerce_returns-014",
+        "ecommerce_returns-013",
+        "ecommerce_returns-028",
+        "ecommerce_returns-006",
+        "ecommerce_returns-004",
+        "ecommerce_returns-012",
+        "ecommerce_returns-003",
+        "ecommerce_returns-005",
+        "ecommerce_returns-002",
+        "ecommerce_returns-016"
+      ]
+    },
+    "it_incidents": {
+      "fit": [
+        "it_incidents-016",
+        "it_incidents-021",
+        "it_incidents-020",
+        "it_incidents-022",
+        "it_incidents-003",
+        "it_incidents-012",
+        "it_incidents-002",
+        "it_incidents-013",
+        "it_incidents-008",
+        "it_incidents-019"
+      ],
+      "held": [
+        "it_incidents-015",
+        "it_incidents-006",
+        "it_incidents-007",
+        "it_incidents-014",
+        "it_incidents-017",
+        "it_incidents-009",
+        "it_incidents-001",
+        "it_incidents-005",
+        "it_incidents-018",
+        "it_incidents-004"
+      ]
+    },
+    "logistics": {
+      "fit": [
+        "logistics-016",
+        "logistics-020",
+        "logistics-009",
+        "logistics-004",
+        "logistics-015",
+        "logistics-006",
+        "logistics-026",
+        "logistics-001",
+        "logistics-018",
+        "logistics-013"
+      ],
+      "held": [
+        "logistics-002",
+        "logistics-019",
+        "logistics-014",
+        "logistics-025",
+        "logistics-007",
+        "logistics-008",
+        "logistics-012",
+        "logistics-024",
+        "logistics-005",
+        "logistics-021"
+      ]
+    }
+  }
+}
