@@ -619,6 +619,8 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Next priorities
 
+- Verified compound AI runtime: [implementation specification](verified-compound-ai-spec.md) defines the proposed Rust/Lean runtime backlog and MVP. Begin M0/M1 with a typed IR/reference fixture; integrate existing ledger and recovery evidence before larger framework work.
+
 - Maintainer supplied tiny model gain examples; [tiny model improvement](tiny-model-improvement.md) checks ten primary papers plus FunctionGemma model card, completed X106 and X107; X108 completed. Prioritize narrow specialization, full tool trajectories, checked search and measured stopping; no model size alone as efficiency claim.
 
 - Maintainer scope: text and code first across the whole lab; multimodal second. Deepen [world models](world-models.md) as a core track (six selected primary reviews, X101 and X102 complete; misspecification/noisy evidence next); [sparse autoencoders](sparse-autoencoders.md) X100 completed rare-factor recovery with random controls.
