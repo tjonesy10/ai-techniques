@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 405 |
+| `experiments` | 406 |
 | `discoveries` | 46 |
-| `runs` | 400 |
-| `preregistrations` | 405 |
+| `runs` | 401 |
+| `preregistrations` | 406 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 405 (7 planned, 60 development completed, 47 held-out completed). Runs: 400 (389 completed, 10 aborted).
+Experiments: 406 (7 planned, 60 development completed, 47 held-out completed). Runs: 401 (390 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -465,3 +465,4 @@ A negative result is retained; it is not a missing experiment.
 | X403 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Cached fresh retry and stable-key write recheck using X401 Rust decision | Native process-exit recovery across separate SQLite stores | completed | not recorded | [protocol](native-exit-recovery.md) |
 | X404 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Kind-only and identity-bound admission-time gate | Scope and dispatch-time recovery authorization | completed | not recorded | [protocol](scoped-recovery-dispatch.md) |
 | X405 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Cached grant and atomic grant only | Provider transaction and independent delayed predecessor | completed | not recorded | [protocol](provider-fenced-recovery.md) |
+| X406 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | X405 fenced actual-process trace | Formal provider-side fenced recovery transition | completed | not recorded | [protocol](formal-provider-fence.md) |

@@ -1,5 +1,7 @@
 # Current state and next work
 
+- Latest: [X406](../runs/X406-dev-001/README.md) formal provider transition: first compile error preserved, syntax/proof repair; 8 checked Lean theorems, all 216 X405 fenced events matched, 3 corruptions rejected. All three gates passed. Atomic and authentic receipt assumptions remain; next actual lock overlap and abrupt exits.
+
 Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
 - [X405 provider transaction and delayed predecessor](../runs/X405-dev-001/README.md): 6/6 gates, 216 real-process local transaction histories audited. Fenced recovery 49/49 feasible, zero unauthorized/excess effects; cached grants six/nine, atomic current grant zero/ten. Five stale predecessor attempts fenced, 13 revoked-write historical receipts settled. Deterministically serialized transaction boundaries; no overlapping writes or distributed guarantee. Next formalize linearization and test overlap/crash.
