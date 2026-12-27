@@ -1,0 +1,58 @@
+{
+  "audit_cpu": 1.6677807660000001,
+  "bags": {
+    "factor_atoms": 4483,
+    "factor_exact": 589,
+    "factor_overlap": 4192,
+    "gold_atoms": 4839,
+    "nearest_atoms": 4353,
+    "nearest_exact": 416,
+    "nearest_overlap": 3379
+  },
+  "corruptions": {
+    "disconnected_graph": true,
+    "future_dependency": true,
+    "unknown_operation": true
+  },
+  "counts": {
+    "beam": {
+      "bytes": 87110,
+      "exact": 577,
+      "proposals": 863,
+      "queries": 1000,
+      "unseen": 19,
+      "unseen_exact": 2,
+      "valid": 863,
+      "valid_wrong": 286
+    },
+    "greedy": {
+      "bytes": 102007,
+      "exact": 442,
+      "proposals": 1000,
+      "queries": 1000,
+      "unseen": 19,
+      "unseen_exact": 0,
+      "valid": 717,
+      "valid_wrong": 275
+    },
+    "nearest": {
+      "bytes": 100152,
+      "exact": 409,
+      "proposals": 1000,
+      "queries": 1000,
+      "unseen": 19,
+      "unseen_exact": 0,
+      "valid": 1000,
+      "valid_wrong": 591
+    }
+  },
+  "errors": [],
+  "gates": {
+    "bag_gain": true,
+    "beam_gain": true,
+    "cost_per_correct": false,
+    "integrity": true,
+    "unseen_gain": false,
+    "validity_gain": true
+  }
+}

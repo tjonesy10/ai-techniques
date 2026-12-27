@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 126 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 387 |
+| `experiments` | 388 |
 | `discoveries` | 43 |
-| `runs` | 382 |
-| `preregistrations` | 387 |
+| `runs` | 383 |
+| `preregistrations` | 388 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 387 (7 planned, 60 development completed, 47 held-out completed). Runs: 382 (371 completed, 10 aborted).
+Experiments: 388 (7 planned, 60 development completed, 47 held-out completed). Runs: 383 (372 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -447,3 +447,4 @@ A negative result is retained; it is not a missing experiment.
 | X385 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | First chronological match and reverse chronological match | FactConsolidation single-hop exact revision projection | completed | not recorded | [protocol](fact-consolidation-projection.md) |
 | X386 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | First and reverse chronological scans; full latest projection | Multi-hop chronological memory: lazy memo vs full projection | completed | not recorded | [protocol](multihop-chronological-memory.md) |
 | X387 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Cosine nearest training question signature | CFQ compositional predicate interpretation by factorized counts | completed | not recorded | [protocol](cfq-predicate-composition.md) |
+| X388 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Cosine nearest full annotated operation topology; unrestricted greedy decoder | KQA Pro factorized operation topology and constrained decoding | completed | not recorded | [protocol](kqa-pro-topology.md) |

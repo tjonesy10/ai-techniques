@@ -198,3 +198,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 ## ResearchTree composition horizon
 
 - [ResearchTree/ResearchTree](https://huggingface.co/datasets/ResearchTree/ResearchTree/tree/2d60ec52cffc27c365d5aa01621b6d55bb481495) (Apache-2.0 declared, ungated API metadata). Author-reported 40 theoretical paper trees and 2,065 problems, with answer/judgment parquet and per-paper tree JSON; no rows downloaded. [Review](scope-composition-calibration.md). Split by paper and use an independently checkable benign derivation; do not equate reference coverage with proof or research autonomy.
+
+## KQA Pro annotated semantic parsing
+
+- [Hugging Face source mirror](https://huggingface.co/datasets/caobiao24/kqa_pro/tree/aed43b4fca43c24751d88b20d4fb70eb37b2d77c) and [ACL paper](https://aclanthology.org/2022.acl-long.422/), MIT declared. [Pinned source hashes](../benchmarks/kqa-pro/x388-source.json); train and validation files used in [X388](../runs/X388-heldout-001/README.md) to test projected operation topology without argument values. No KB download or query execution. Same-corpus validation is not an independently collected compositional split.
