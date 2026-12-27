@@ -1,14 +1,16 @@
 # Current state and next work
 
-Checkpoint: 2026-12-26 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
+Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashboard. Inspect `main`, issues/PRs and JSONL records before using it. Update this file when critical dependencies or validated conclusions change.
 
 - [X321 transactional public mock world state](../runs/X321-dev-001/README.md): 223 oracle effects each across two fresh campaigns, 446 actual process exits, all canonical results/state recovered, 446 duplicate/stale/conflicting event checks of each type and 100+100 corrupted checkpoints/receipts rejected over both campaigns. Blind retry changed 107 outputs/1 world state per campaign. All eight gates; mock local atomicity only.
 
 - [X317 BFCL clarification transfer](../runs/X317-heldout-001/README.md): 144 actual Dory forwards across 12 source pairs. Restricted full triples active 0/12 vs history 0/12; false READY either order 5/12 vs 6/12, 0/5 gates. 288 decisions audited; proxy labels only.
 
-- [X333 capacity-guarded replay](capacity-checked-model-replay-protocol.md): registered and underway, same 24 inputs/model at 1,024 tokens, tokenizer preflight before logits. Dory completed successfully; recovered ASCII preflight receipts after wrapper encoding failure without rerunning it (parser-only correction committed). Inkling now processing. Finish and audit both; then run [X334 fact reading and exact composition](read-compose-mock-tree-protocol.md), frozen 8 unique BFCL mock trees, 24 prompts/model.
-
 - [Decision composition and on-job learning](decision-composition-and-on-job-learning.md): reviewed 3 primary preprints. Matched-compute rule decomposition beats direct in source paper; weak continual-learning transfer and overcalling require regression gates; shared consequence simulators reduce tool calls but use extra compute and large extraction service. Next model test explicitly includes exact parser.
+
+- [X337 screened procedural transfer](../runs/X337-dev-001/README.md): reset 90/320 correct, 20/64 shifts, 0 false verified releases; guarded 173/320 correct, 11/64 shifts, 0 false verified releases; screen_global 256/320 correct, 64/64 shifts, 0 false verified releases; screen_prior 256/320 correct, 64/64 shifts, 0 false verified releases.
+
+- [X336 natural-text composition](../runs/X336-dev-001/README.md): dory1 direct 1→5/8, 13/16 facts, 4/5 gates; inkling3 direct 2→2/8, 8/16 facts, 2/5 gates; lexical 2/8. 48 real forwards; audit passed.
 
 - [X335 guarded procedural transfer](../runs/X335-dev-001/README.md): 1,536 rows, 29,064 actual fits, guarded 170 vs fixed 168 correct with 22.3% fewer transfer fits; shift 13 vs reset 23 correct, four false releases, 3/5 gates. All outside-grammar unsolved.
 
