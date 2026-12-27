@@ -1,0 +1,109 @@
+{
+  "metrics": {
+    "session": {
+      "all": {
+        "count": 127,
+        "complete": 89,
+        "hits": 89,
+        "references": 127,
+        "bytes": 2000636
+      },
+      "single-session-user": {
+        "count": 54,
+        "complete": 37,
+        "hits": 37,
+        "references": 54,
+        "bytes": 851858
+      },
+      "single-session-preference": {
+        "count": 23,
+        "complete": 2,
+        "hits": 2,
+        "references": 23,
+        "bytes": 363971
+      },
+      "single-session-assistant": {
+        "count": 50,
+        "complete": 50,
+        "hits": 50,
+        "references": 50,
+        "bytes": 784807
+      }
+    },
+    "turn": {
+      "all": {
+        "count": 127,
+        "complete": 90,
+        "hits": 90,
+        "references": 127,
+        "bytes": 2003301
+      },
+      "single-session-user": {
+        "count": 54,
+        "complete": 37,
+        "hits": 37,
+        "references": 54,
+        "bytes": 849804
+      },
+      "single-session-preference": {
+        "count": 23,
+        "complete": 3,
+        "hits": 3,
+        "references": 23,
+        "bytes": 362093
+      },
+      "single-session-assistant": {
+        "count": 50,
+        "complete": 50,
+        "hits": 50,
+        "references": 50,
+        "bytes": 791404
+      }
+    },
+    "neighbor": {
+      "all": {
+        "count": 127,
+        "complete": 90,
+        "hits": 90,
+        "references": 127,
+        "bytes": 2006550
+      },
+      "single-session-user": {
+        "count": 54,
+        "complete": 37,
+        "hits": 37,
+        "references": 54,
+        "bytes": 852649
+      },
+      "single-session-preference": {
+        "count": 23,
+        "complete": 3,
+        "hits": 3,
+        "references": 23,
+        "bytes": 362325
+      },
+      "single-session-assistant": {
+        "count": 50,
+        "complete": 50,
+        "hits": 50,
+        "references": 50,
+        "bytes": 791576
+      }
+    }
+  },
+  "gates": {
+    "complete_gain": false,
+    "recall": true,
+    "cpu_session": true,
+    "cpu_turn": true,
+    "hard_budget": true,
+    "audit": true,
+    "corruptions": true
+  },
+  "corruptions": {
+    "selected": true,
+    "bytes": true,
+    "digest": true
+  },
+  "receipts": 381
+}
