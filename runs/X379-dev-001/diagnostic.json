@@ -1,0 +1,90 @@
+{
+  "policies": 436,
+  "pairs": 18244,
+  "class_false": 0,
+  "class_missed": 3396,
+  "naive_false": 0,
+  "independent_replays": 460,
+  "read_only_equal": 6,
+  "overwrite_diff": 6,
+  "branches": 6,
+  "corrupt_rejected": true,
+  "per_seed": {
+    "37901": [
+      {
+        "depth": 3,
+        "class_false": 0,
+        "class_missed": 2,
+        "naive_false": 0,
+        "pairs": 6
+      },
+      {
+        "depth": 4,
+        "class_false": 0,
+        "class_missed": 14,
+        "naive_false": 0,
+        "pairs": 55
+      },
+      {
+        "depth": 5,
+        "class_false": 0,
+        "class_missed": 70,
+        "naive_false": 0,
+        "pairs": 325
+      },
+      {
+        "depth": 6,
+        "class_false": 0,
+        "class_missed": 310,
+        "naive_false": 0,
+        "pairs": 1596
+      },
+      {
+        "depth": 7,
+        "class_false": 0,
+        "class_missed": 1302,
+        "naive_false": 0,
+        "pairs": 7140
+      }
+    ],
+    "37902": [
+      {
+        "depth": 3,
+        "class_false": 0,
+        "class_missed": 2,
+        "naive_false": 0,
+        "pairs": 6
+      },
+      {
+        "depth": 4,
+        "class_false": 0,
+        "class_missed": 14,
+        "naive_false": 0,
+        "pairs": 55
+      },
+      {
+        "depth": 5,
+        "class_false": 0,
+        "class_missed": 70,
+        "naive_false": 0,
+        "pairs": 325
+      },
+      {
+        "depth": 6,
+        "class_false": 0,
+        "class_missed": 310,
+        "naive_false": 0,
+        "pairs": 1596
+      },
+      {
+        "depth": 7,
+        "class_false": 0,
+        "class_missed": 1302,
+        "naive_false": 0,
+        "pairs": 7140
+      }
+    ]
+  },
+  "registered_gate_pass": false,
+  "diagnosis": "One attention layer writes K,V before reading same-pass history; no later layer within that pass can carry its changed read into a saved write. Through-last-pass key is conservative but overpartitions."
+}

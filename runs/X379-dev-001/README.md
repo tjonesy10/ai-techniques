@@ -1,0 +1,9 @@
+# X379: Writer-aware prefix identity — registered gate failed
+
+[Protocol](../../docs/looped-kv-prefix-protocol.md), [fixture](../../benchmarks/looped-kv/x379-v1.json), [preregistration](preregistration.json). Two synthetic campaigns, 436 policy runs and 18,244 pair checks. The proposed class key admits no incorrect share, but unnecessarily separates 3,396 identical prefixes. Slot-only keys have zero false shares in this particular fixture, so its advantage is not demonstrated. All six read-only depth extensions exactly match their shallow-prefix counterpart within 1e-10; all six terminal overwrite comparisons differ.
+
+The original audit independently recomputed first-seed results then exited on the preregistered naive-false-share gate (zero rather than nonzero). Preserve that failure; the subsequent explicitly post-hoc [diagnostic](diagnostic.json) completes both seeds using the frozen independent NumPy evaluator (460 replays including extension arms) and rejects a corrupted scalar. It does not change the registered gate.
+
+The source theorem concerns a shared stack with multiple attention layers. Here each recurrent pass contains only one attention layer; its K,V are formed *before* its same-pass history read, so the read in the final saved pass cannot change that pass's K,V. This explains conservative overpartitioning and defines a useful boundary, not a contradiction of the paper. Next: two-layer frozen fixture and hybrid persistent-state negative control, then compatible actual model. Do not infer speed, RAM or model quality.
+
+Raw output preserved as [gzip/base64](report.json.gz.b64): decode with `base64 -d report.json.gz.b64 | gzip -d > /tmp/x379-report.json`. The original audit is expected to exit nonzero; the post-hoc diagnostic is independently reproducible on that decoded file.

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 123 |
 | `architectures` | 66 |
 | `relationships` | 69 |
-| `experiments` | 378 |
+| `experiments` | 379 |
 | `discoveries` | 41 |
-| `runs` | 373 |
-| `preregistrations` | 378 |
+| `runs` | 374 |
+| `preregistrations` | 379 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 378 (7 planned, 60 development completed, 47 held-out completed). Runs: 373 (362 completed, 10 aborted).
+Experiments: 379 (7 planned, 60 development completed, 47 held-out completed). Runs: 374 (363 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -438,3 +438,4 @@ A negative result is retained; it is not a missing experiment.
 | X376 | D | — | Q07 Persistent work; Q09 Initiative and coordination; Q10 Trust and control; Q1… | Correct finite model against stale-authority and split-receipt mutants; Lean positive theorems against false stale-publish claim. | TLA+ finite fencing model and Lean publication proof | completed | not recorded | [run](../runs/X376-heldout-001/README.md) · [protocol](formal-fencing-protocol.md) |
 | X377 | D | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q09 Initiat… | Full least fixed point versus stale cached, addition-only, reverse-cone repair. | Evidence packet route withdrawal with alternate supports | completed | not recorded | [protocol](evidence-route-closure-protocol.md) |
 | X378 | D | — | Q13 Computational and operational efficiency; Q14 Cost-effectiveness; Q20 Capab… | Native contiguous NumPy BLAS; compare uncached and cached single-level Strassen. | Cached single-level Strassen CPU projections | completed | not recorded | [protocol](subcubic-cpu-protocol.md) |
+| X379 | D | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q19… | Slot-only prefix identity and terminal overwrite; compare writer-aware identity and read-only extension. | Writer-aware recurrent cache identity on synthetic causal attention | completed | not recorded | [protocol](looped-kv-prefix-protocol.md) |
