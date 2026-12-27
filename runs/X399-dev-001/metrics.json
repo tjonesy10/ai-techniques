@@ -1,0 +1,31 @@
+{
+  "corruptions": {
+    "decision": true,
+    "receipt": true,
+    "total": true
+  },
+  "counts": {
+    "accepted": 2168,
+    "cap": 1508,
+    "conflict": 860,
+    "fresh": 1738,
+    "rejected": 2368,
+    "retry": 430
+  },
+  "transitions": 4536,
+  "proof_theorems": 5,
+  "proof_axioms": [
+    "propext"
+  ],
+  "positive_exit": 0,
+  "negative_exit": 1,
+  "enumerate_exit": 0,
+  "audit_exit": 0,
+  "trace_sha256": "be8dadd17f59608723d548fa331e0962f6d2e73612099a26ef4409b0d1304a40",
+  "gates": {
+    "five_proofs": true,
+    "negative": true,
+    "trace_correspondence": true,
+    "corruption_rejection": true
+  }
+}
