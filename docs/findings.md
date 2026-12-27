@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 69 |
 | `experiments` | 371 |
 | `discoveries` | 41 |
-| `runs` | 362 |
+| `runs` | 363 |
 | `preregistrations` | 371 |
 | `replications` | 5 |
-| `frontier_points` | 517 |
+| `frontier_points` | 523 |
 
-Experiments: 371 (11 planned, 60 development completed, 47 held-out completed). Runs: 362 (351 completed, 10 aborted).
+Experiments: 371 (10 planned, 60 development completed, 47 held-out completed). Runs: 363 (352 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -427,7 +427,7 @@ A negative result is retained; it is not a missing experiment.
 | X365 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 S… | Global cumulative, exact cumulative, exact latest, scoped revision; same 3 distinct attempts. | Outcome-bound scoped revisions on independent listing-derived policy stream | completed | not recorded | [run](../runs/X365-heldout-001/README.md) · [protocol](hidden-policy-revision-stream-protocol.md) |
 | X366 | D | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Unchanged raw X359 interpreter vs strict format-only adapter. | Format-only transfer of frozen bounded interpreter to LiveCodeBench execution-v2 | completed | not recorded | [run](../runs/X366-heldout-001/README.md) · [protocol](livecodebench-format-transfer-protocol.md) |
 | X367 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | X366 raw and strict fragment parser; corrected complete-call parser. | Complete-call binding correction and frozen interpreter transfer | completed | not recorded | [run](../runs/X367-heldout-001/README.md) · [protocol](livecodebench-complete-call-transfer-protocol.md) |
-| X368 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Interpreter-only vs actual eager Dory/Inkling and lazy hybrid; equal source cases and two label orders. | Actual isolated eager versus lazy inference on two LiveCodeBench mixes | planned | — | planned; no run |
+| X368 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Interpreter-only vs actual eager Dory/Inkling and lazy hybrid; equal source cases and two label orders. | Actual isolated eager versus lazy inference on two LiveCodeBench mixes | completed | not recorded | [run](../runs/X368-heldout-001/README.md) · [protocol](livecodebench-cold-routing-protocol.md) |
 | X369 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Full recomputation, blind initial cache, full-snapshot invalidation vs scoped witness revalidation. | Scope-bound cancellation eligibility certificates under changed synthetic airline state | planned | — | planned; no run |
 | X370 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Current-graph closure vs prior selection then refresh, stale closure, current fact BM25 at matched record count. | Current relation closure on FactConsolidation held-out lengths | planned | — | planned; no run |
 | X371 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Full short-circuit recomputation, exact affected-scope indexing, predicate witness subscription and blind cache. | Event-driven decision memory with shared flight state and changing policy | planned | — | planned; no run |

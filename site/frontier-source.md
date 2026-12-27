@@ -1233,6 +1233,30 @@ Scope: Same 1244 HiTab quantity-answer mapped questions, known matrix, TagOp-onl
 | tree@5 | [X176](../runs/) / RUN-X176-heldout-001 | 811 complete_quantity_answer_cell_count | 6220 cells | measured | yes | — |
 | tree@10 | [X176](../runs/) / RUN-X176-heldout-001 | 1006 complete_quantity_answer_cell_count | 12440 cells | measured | yes | — |
 
+## x368-dory1-pooled-cpu
+
+![x368-dory1-pooled-cpu frontier](frontier/x368-dory1-pooled-cpu.svg)
+
+Scope: Same engineered 12 source cases, two label orders per model, fresh instances; CPU includes per-arm source parse and load, excludes prep. Interpreter-only may abstain. No wattage..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| eager | [X368](../runs/) / RUN-X368-heldout-001 | 9 correct_paired_choices_or_typed_outputs | 499.65204800000004 CPU seconds | measured | no | FP-X368-dory1-lazy |
+| lazy | [X368](../runs/) / RUN-X368-heldout-001 | 10 correct_paired_choices_or_typed_outputs | 171.119867 CPU seconds | measured | yes | — |
+| interpreter-only | [X368](../runs/) / RUN-X368-heldout-001 | 8 correct_paired_choices_or_typed_outputs | 1.107912 CPU seconds | measured | yes | — |
+
+## x368-inkling3-pooled-cpu
+
+![x368-inkling3-pooled-cpu frontier](frontier/x368-inkling3-pooled-cpu.svg)
+
+Scope: Same engineered 12 source cases, two label orders per model, fresh instances; CPU includes per-arm source parse and load, excludes prep. Interpreter-only may abstain. No wattage..
+
+| Point | Experiment | Quality | Cost | Cost kind | Frontier | Dominated by |
+|---|---|---|---|---|---|---|
+| eager | [X368](../runs/) / RUN-X368-heldout-001 | 9 correct_paired_choices_or_typed_outputs | 2950.185108 CPU seconds | measured | no | FP-X368-inkling3-lazy |
+| lazy | [X368](../runs/) / RUN-X368-heldout-001 | 11 correct_paired_choices_or_typed_outputs | 913.786762 CPU seconds | measured | yes | — |
+| interpreter-only | [X368](../runs/) / RUN-X368-heldout-001 | 8 correct_paired_choices_or_typed_outputs | 1.107912 CPU seconds | measured | yes | — |
+
 ## x99-retrieval-build
 
 ![x99-retrieval-build frontier](frontier/x99-retrieval-build.svg)
