@@ -42,6 +42,10 @@ Checkpoint: 2026-12-27 UTC. This is a dated handoff, not a live execution dashbo
 
 - [X356 typed question specialists](../runs/X356-heldout-001/README.md): held 199 scores; fit-only selector wins accuracy 103 vs 96 and Brier against cross-key, but loses Brier/log loss against pooled prior; no specialist adoption.
 
+- [X354 real frozen-model probability forecasts](../runs/X354-heldout-001/README.md): 96 actual forwards, dory1: average MSE 0.2875 vs type prior 0.0960, 0/5 gates; inkling3: average MSE 0.2341 vs type prior 0.0960, 0/5 gates.
+
+- [X357 compact decision encoder](../runs/X357-heldout-001/README.md): 244 actual forwards, fresh posterior MSE 0.7256 Verdict raw, 0.1301 calibrated, 0.3483 E5 raw, 0.1362 type prior; 4/5 gates.
+
 - [X342 semantic option stability](../runs/X342-heldout-001/README.md): dory1: base 5/16, stable permutation 1, stable augmentation 1 correct; composite base/perm/aug 11/5/5, 3/6 gates; inkling3: base 6/16, stable permutation 4, stable augmentation 3 correct; composite base/perm/aug 10/2/3, 3/6 gates. 96 real forwards audited.
 
 - [X343 scoped selective-risk bounds](../runs/X343-dev-001/README.md): raw nominal 0.3, robust None, 2/6 gates; calibrated nominal 0.9, robust None, 2/6 gates. No deployment certification.

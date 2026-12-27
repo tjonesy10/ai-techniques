@@ -1,0 +1,79 @@
+{
+  "e5-small": {
+    "files": {
+      "1_Pooling/config.json": {
+        "bytes": 200,
+        "git_blob": "acbd4014202bf4dbc6c03229bcbeef7c4feafb58",
+        "sha256": "987f7a67a38fa564c849bb5d277c52ab9088a84368fc0be31a354125aebb12a0"
+      },
+      "config.json": {
+        "bytes": 655,
+        "git_blob": "60a2a84020f1d74cc53ea9e8c4e91cf4af6c2b68",
+        "sha256": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959"
+      },
+      "modules.json": {
+        "bytes": 387,
+        "git_blob": "ac2039abdf6ff023b27c919bb9675cfe378cb10f",
+        "sha256": "c6e29747481e8b5dd2b58401966aeac910de39092f90cda9a704b1545f902b04"
+      },
+      "onnx/model_qint8_avx512_vnni.onnx": {
+        "bytes": 118346824,
+        "git_blob": "93d054f3dab6f4088e81383667bf030f4c93c9ef",
+        "sha256": "dd476dd0c2514e9b9be83aeb3853fac0763e0bdf4a71645407587d77c48a2d88"
+      },
+      "tokenizer.json": {
+        "bytes": 17082730,
+        "git_blob": "c9b2fea3119ca8886380e5f47bffc5ea7a6e0ffa",
+        "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+      }
+    },
+    "repo": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+  },
+  "verdict-small": {
+    "files": {
+      "1_Pooling/config.json": {
+        "bytes": 90,
+        "git_blob": "94d474b9070ba9fc99173baea0778c09ae667f30",
+        "sha256": "4fef0a7e8c8ee36e74c0fad89bab60ade72324442d43f559ea219bb7c2580710"
+      },
+      "2_Normalize/config.json": {
+        "bytes": 97,
+        "git_blob": "8babba92405167e8718211dc51f44fb117e423e4",
+        "sha256": "cdb09dfca347a56aa2d691744e38d5ad3c7cbc2834e7181272b9a15328b82524"
+      },
+      "README.md": {
+        "bytes": 3683,
+        "git_blob": "dd33edadf93717dba942e0d6dad2d01b7fa3dba1",
+        "sha256": "1fafb0b7b89b6e87f5f547587f0664eccb667c4261d45f8cf84452c31aab2aa5"
+      },
+      "config.json": {
+        "bytes": 756,
+        "git_blob": "83144a2f87832e96c7c9c0be9042fad8af66f20f",
+        "sha256": "86b060dde794ff01a1a69ae82c9be1e59eff692f3011ec10d4d9f89e65337568"
+      },
+      "modules.json": {
+        "bytes": 413,
+        "git_blob": "1ab20c8ab29b8338488b415e5c09af14b742fe3d",
+        "sha256": "3d02572a0455b832de67fb8e63a54981bc7e8b46e337c95e917bd8122a533bfd"
+      },
+      "onnx/model_quantized.onnx": {
+        "bytes": 118070929,
+        "git_blob": "e23317f30439f8b4407adce30c139f62b59bc5f9",
+        "sha256": "2d1e4fc7da536425e6ec017a803ec6164b7f4331254be84d022fb94adc4b5179"
+      },
+      "sentence_bert_config.json": {
+        "bytes": 241,
+        "git_blob": "d2cd15826913bba6e43310063d75883bb0b7b842",
+        "sha256": "3084164002c0bca01b0259c5327123803fce32e660a57feb93184ffead186fc8"
+      },
+      "tokenizer.json": {
+        "bytes": 17082987,
+        "git_blob": "58ae0e88b96a48c61666f498f40601bca0cf7676",
+        "sha256": "f0ce1e901d4fad64a397355e6887839a3a617f2da68f49c393dd6a7388c1f7db"
+      }
+    },
+    "repo": "Manav2op/verdict-small",
+    "revision": "085a41e0ea269f00483dd202a286cfb68f7aa63a"
+  }
+}
