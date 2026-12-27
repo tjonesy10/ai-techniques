@@ -52,3 +52,7 @@ Priority sequence:
 5. **Frontier reference**: HLE-Diamond, FrontierMath, GDPx, MirrorCode/FrontierSWE, ARC-AGI-3, OSWorld; track exact release and external resource scope, no implied local run.
 
 Published HF metadata for the pinned candidate data is in [resource registry](../resources/huggingface.jsonl). BEAM's actual Viewer split name is `100K` (20 chat rows, 5.4 MB parquet); other two are `500K` (35, 34.0 MB) and `1M` (35, 66.2 MB). Separate BEAM-10M dataset is 10 rows, 343.8 MB stored parquet, estimated 962 MB decoded. The paper describes nominal lengths; count tokens with the chosen tokenizer instead of assuming split names exact. MemoryArena metadata has 701 test rows across five configs, of which 40 are formal-reasoning math; standalone source author evaluation may use richer environment and subtask metrics, so not equivalent to 701 independent one-shot questions.
+
+### First measured external pilot (X382)
+
+[BEAM 100K coordinate retrieval](../runs/X382-heldout-001/README.md), 19 source-disjoint held-out conversations (first row development), 337 scorable probes: flat BM25 retrieves all annotated turn IDs in 108/337 vs window/fusion 113/337. Fusion misses quality and CPU gates; 35 reference sets exceed the fixed byte/turn budget, and none of the event-order or summarization probes recover all annotated turns. A reader cannot repair missing evidence reliably; proceed to span-level retrieval/order on disjoint 500K chats. These are publisher-reference coverage counts, not official BEAM answer accuracy.
