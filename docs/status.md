@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X409 typed Rust workflow admission](../runs/X409-dev-001/README.md): first M0/M1 spec implementation; 6/6 gates, 302 synthetic cases, typed 68 accepted vs graph-only 83, 15 port-invalid graphs rejected, every decision independently matched, all 50 positive base/permutations and three audit corruptions checked. Structural validation only, no authority or runtime proof. Next pure transition kernel RUN-01/02 and DEC-01; see [ADR/trust register](verified-runtime-ir.md).
+
+- [X408 scoped payload recovery](../runs/X408-dev-001/README.md): 8/8 gates, 288 local contention histories, 192 abrupt exits; scoped payload binding prevents receipt mismatches and missed independent effects.
+
 - [20:30 alphaXiv scan](research-scans/2026-12-27-2030.md): seven primary reviews on permission provenance, persistent memory admission and cross-context KV decision fidelity. CapProof and PerMIT support narrow checked boundaries; ResidualAuth shows why current permission alone is insufficient; aggregate KV accuracy can hide individual failures.
 
 - Latest: [X407](../runs/X407-dev-001/README.md) actual lock contention: initial 198-history partial failure preserved (holder busy at commit). Bounded wait repair, all seven gates, 432 actual SQLITE_BUSY events, 288 abrupt exits. Fenced zero duplicates/unauthorized vs grant-only 24 duplicates; four lost predecessor acknowledgements retained. Next multiple concurrent recovery workers across action scopes.
