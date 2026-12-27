@@ -1,0 +1,1354 @@
+{
+  "build_cpu_s": 1.4214685739999946,
+  "gates": {
+    "full_comparisons": true,
+    "full_coverage": true,
+    "full_recall": true,
+    "full_scope": true,
+    "leaveout_recall": true,
+    "leaveout_scope": true,
+    "unknown": true
+  },
+  "groups": {
+    "full": {
+      "exact": {
+        "age": {
+          "historical": {
+            "n": 214,
+            "recall": 0.8940809968847353,
+            "scope_errors": 0
+          },
+          "latest": {
+            "n": 114,
+            "recall": 0.9064327485380117,
+            "scope_errors": 0
+          }
+        },
+        "all": 0.8292682926829268,
+        "ceiling": 1.0,
+        "comparisons": 2032,
+        "cpu_s": 0.023342159999999126,
+        "emitted": 328,
+        "hit": 0.9725609756097561,
+        "library": {
+          "django": {
+            "n": 10,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "falcon": {
+            "n": 21,
+            "recall": 0.9523809523809523,
+            "scope_errors": 0
+          },
+          "flask": {
+            "n": 22,
+            "recall": 0.6136363636363636,
+            "scope_errors": 0
+          },
+          "geopandas": {
+            "n": 8,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "gradio": {
+            "n": 7,
+            "recall": 0.9523809523809524,
+            "scope_errors": 0
+          },
+          "jinja2": {
+            "n": 4,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "kymatio": {
+            "n": 1,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "librosa": {
+            "n": 42,
+            "recall": 0.6547619047619048,
+            "scope_errors": 0
+          },
+          "lightgbm": {
+            "n": 9,
+            "recall": 0.8888888888888888,
+            "scope_errors": 0
+          },
+          "matplotlib": {
+            "n": 6,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "mitmproxy": {
+            "n": 10,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "networkx": {
+            "n": 9,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "nltk": {
+            "n": 6,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "numpy": {
+            "n": 15,
+            "recall": 0.9333333333333333,
+            "scope_errors": 0
+          },
+          "pandas": {
+            "n": 10,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "pillow": {
+            "n": 6,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "plotly": {
+            "n": 9,
+            "recall": 0.8888888888888888,
+            "scope_errors": 0
+          },
+          "pytest": {
+            "n": 9,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "scikit-learn": {
+            "n": 12,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "scipy": {
+            "n": 40,
+            "recall": 0.925,
+            "scope_errors": 0
+          },
+          "seaborn": {
+            "n": 8,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "spacy": {
+            "n": 3,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "sympy": {
+            "n": 33,
+            "recall": 0.9090909090909091,
+            "scope_errors": 0
+          },
+          "torch": {
+            "n": 18,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "tornado": {
+            "n": 8,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "tqdm": {
+            "n": 2,
+            "recall": 1.0,
+            "scope_errors": 0
+          }
+        },
+        "mrr": 0.8932926829268293,
+        "n": 328,
+        "no_recoverable": 0,
+        "queries_exposed": 0,
+        "recall": 0.8983739837398375,
+        "record_count": 884,
+        "scope_errors": 0
+      },
+      "global": {
+        "age": {
+          "historical": {
+            "n": 214,
+            "recall": 0.8271028037383178,
+            "scope_errors": 215
+          },
+          "latest": {
+            "n": 114,
+            "recall": 0.8742690058479533,
+            "scope_errors": 118
+          }
+        },
+        "all": 0.7591463414634146,
+        "ceiling": 1.0,
+        "comparisons": 92496,
+        "cpu_s": 0.40703778700000054,
+        "emitted": 328,
+        "hit": 0.9359756097560976,
+        "library": {
+          "django": {
+            "n": 10,
+            "recall": 0.9666666666666666,
+            "scope_errors": 11
+          },
+          "falcon": {
+            "n": 21,
+            "recall": 0.8571428571428571,
+            "scope_errors": 12
+          },
+          "flask": {
+            "n": 22,
+            "recall": 0.5,
+            "scope_errors": 33
+          },
+          "geopandas": {
+            "n": 8,
+            "recall": 1.0,
+            "scope_errors": 9
+          },
+          "gradio": {
+            "n": 7,
+            "recall": 0.7857142857142857,
+            "scope_errors": 3
+          },
+          "jinja2": {
+            "n": 4,
+            "recall": 1.0,
+            "scope_errors": 7
+          },
+          "kymatio": {
+            "n": 1,
+            "recall": 1.0,
+            "scope_errors": 2
+          },
+          "librosa": {
+            "n": 42,
+            "recall": 0.4880952380952381,
+            "scope_errors": 42
+          },
+          "lightgbm": {
+            "n": 9,
+            "recall": 0.8888888888888888,
+            "scope_errors": 8
+          },
+          "matplotlib": {
+            "n": 6,
+            "recall": 1.0,
+            "scope_errors": 10
+          },
+          "mitmproxy": {
+            "n": 10,
+            "recall": 1.0,
+            "scope_errors": 10
+          },
+          "networkx": {
+            "n": 9,
+            "recall": 1.0,
+            "scope_errors": 15
+          },
+          "nltk": {
+            "n": 6,
+            "recall": 1.0,
+            "scope_errors": 4
+          },
+          "numpy": {
+            "n": 15,
+            "recall": 0.9333333333333333,
+            "scope_errors": 2
+          },
+          "pandas": {
+            "n": 10,
+            "recall": 0.9,
+            "scope_errors": 12
+          },
+          "pillow": {
+            "n": 6,
+            "recall": 1.0,
+            "scope_errors": 6
+          },
+          "plotly": {
+            "n": 9,
+            "recall": 0.7222222222222222,
+            "scope_errors": 9
+          },
+          "pytest": {
+            "n": 9,
+            "recall": 0.9444444444444444,
+            "scope_errors": 4
+          },
+          "scikit-learn": {
+            "n": 12,
+            "recall": 1.0,
+            "scope_errors": 18
+          },
+          "scipy": {
+            "n": 40,
+            "recall": 0.85,
+            "scope_errors": 52
+          },
+          "seaborn": {
+            "n": 8,
+            "recall": 0.9375,
+            "scope_errors": 8
+          },
+          "spacy": {
+            "n": 3,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "sympy": {
+            "n": 33,
+            "recall": 0.9545454545454546,
+            "scope_errors": 18
+          },
+          "torch": {
+            "n": 18,
+            "recall": 1.0,
+            "scope_errors": 24
+          },
+          "tornado": {
+            "n": 8,
+            "recall": 1.0,
+            "scope_errors": 12
+          },
+          "tqdm": {
+            "n": 2,
+            "recall": 1.0,
+            "scope_errors": 2
+          }
+        },
+        "mrr": 0.8556910569105691,
+        "n": 328,
+        "no_recoverable": 0,
+        "queries_exposed": 248,
+        "recall": 0.8434959349593496,
+        "record_count": 984,
+        "scope_errors": 333
+      },
+      "latest": {
+        "age": {
+          "historical": {
+            "n": 214,
+            "recall": 0.2601246105919003,
+            "scope_errors": 547
+          },
+          "latest": {
+            "n": 114,
+            "recall": 0.9064327485380117,
+            "scope_errors": 0
+          }
+        },
+        "all": 0.3445121951219512,
+        "ceiling": 1.0,
+        "comparisons": 1515,
+        "cpu_s": 0.023948719000000618,
+        "emitted": 328,
+        "hit": 0.6280487804878049,
+        "library": {
+          "django": {
+            "n": 10,
+            "recall": 0.5666666666666667,
+            "scope_errors": 15
+          },
+          "falcon": {
+            "n": 21,
+            "recall": 0.6904761904761905,
+            "scope_errors": 21
+          },
+          "flask": {
+            "n": 22,
+            "recall": 0.49242424242424243,
+            "scope_errors": 33
+          },
+          "geopandas": {
+            "n": 8,
+            "recall": 0.125,
+            "scope_errors": 7
+          },
+          "gradio": {
+            "n": 7,
+            "recall": 0.7142857142857143,
+            "scope_errors": 15
+          },
+          "jinja2": {
+            "n": 4,
+            "recall": 1.0,
+            "scope_errors": 4
+          },
+          "kymatio": {
+            "n": 1,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "librosa": {
+            "n": 42,
+            "recall": 0.5595238095238095,
+            "scope_errors": 111
+          },
+          "lightgbm": {
+            "n": 9,
+            "recall": 0.3888888888888889,
+            "scope_errors": 6
+          },
+          "matplotlib": {
+            "n": 6,
+            "recall": 0.16666666666666666,
+            "scope_errors": 10
+          },
+          "mitmproxy": {
+            "n": 10,
+            "recall": 0.6,
+            "scope_errors": 16
+          },
+          "networkx": {
+            "n": 9,
+            "recall": 0.2222222222222222,
+            "scope_errors": 14
+          },
+          "nltk": {
+            "n": 6,
+            "recall": 0.5,
+            "scope_errors": 9
+          },
+          "numpy": {
+            "n": 15,
+            "recall": 0.4,
+            "scope_errors": 27
+          },
+          "pandas": {
+            "n": 10,
+            "recall": 0.4,
+            "scope_errors": 12
+          },
+          "pillow": {
+            "n": 6,
+            "recall": 1.0,
+            "scope_errors": 9
+          },
+          "plotly": {
+            "n": 9,
+            "recall": 0.6666666666666666,
+            "scope_errors": 21
+          },
+          "pytest": {
+            "n": 9,
+            "recall": 0.5555555555555556,
+            "scope_errors": 16
+          },
+          "scikit-learn": {
+            "n": 12,
+            "recall": 0.25,
+            "scope_errors": 27
+          },
+          "scipy": {
+            "n": 40,
+            "recall": 0.275,
+            "scope_errors": 87
+          },
+          "seaborn": {
+            "n": 8,
+            "recall": 0.75,
+            "scope_errors": 6
+          },
+          "spacy": {
+            "n": 3,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "sympy": {
+            "n": 33,
+            "recall": 0.5757575757575758,
+            "scope_errors": 54
+          },
+          "torch": {
+            "n": 18,
+            "recall": 0.1111111111111111,
+            "scope_errors": 16
+          },
+          "tornado": {
+            "n": 8,
+            "recall": 0.625,
+            "scope_errors": 9
+          },
+          "tqdm": {
+            "n": 2,
+            "recall": 1.0,
+            "scope_errors": 2
+          }
+        },
+        "mrr": 0.5558943089430894,
+        "n": 328,
+        "no_recoverable": 0,
+        "queries_exposed": 214,
+        "recall": 0.4847560975609756,
+        "record_count": 862,
+        "scope_errors": 547
+      },
+      "library": {
+        "age": {
+          "historical": {
+            "n": 214,
+            "recall": 0.8387850467289719,
+            "scope_errors": 193
+          },
+          "latest": {
+            "n": 114,
+            "recall": 0.8874269005847953,
+            "scope_errors": 104
+          }
+        },
+        "all": 0.7713414634146342,
+        "ceiling": 1.0,
+        "comparisons": 5780,
+        "cpu_s": 0.043941211999999966,
+        "emitted": 328,
+        "hit": 0.948170731707317,
+        "library": {
+          "django": {
+            "n": 10,
+            "recall": 0.9666666666666666,
+            "scope_errors": 11
+          },
+          "falcon": {
+            "n": 21,
+            "recall": 0.8809523809523809,
+            "scope_errors": 11
+          },
+          "flask": {
+            "n": 22,
+            "recall": 0.5227272727272727,
+            "scope_errors": 26
+          },
+          "geopandas": {
+            "n": 8,
+            "recall": 1.0,
+            "scope_errors": 9
+          },
+          "gradio": {
+            "n": 7,
+            "recall": 0.7857142857142857,
+            "scope_errors": 3
+          },
+          "jinja2": {
+            "n": 4,
+            "recall": 1.0,
+            "scope_errors": 6
+          },
+          "kymatio": {
+            "n": 1,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "librosa": {
+            "n": 42,
+            "recall": 0.4880952380952381,
+            "scope_errors": 42
+          },
+          "lightgbm": {
+            "n": 9,
+            "recall": 0.8888888888888888,
+            "scope_errors": 8
+          },
+          "matplotlib": {
+            "n": 6,
+            "recall": 1.0,
+            "scope_errors": 10
+          },
+          "mitmproxy": {
+            "n": 10,
+            "recall": 1.0,
+            "scope_errors": 8
+          },
+          "networkx": {
+            "n": 9,
+            "recall": 1.0,
+            "scope_errors": 15
+          },
+          "nltk": {
+            "n": 6,
+            "recall": 1.0,
+            "scope_errors": 4
+          },
+          "numpy": {
+            "n": 15,
+            "recall": 0.9333333333333333,
+            "scope_errors": 2
+          },
+          "pandas": {
+            "n": 10,
+            "recall": 0.9,
+            "scope_errors": 12
+          },
+          "pillow": {
+            "n": 6,
+            "recall": 1.0,
+            "scope_errors": 6
+          },
+          "plotly": {
+            "n": 9,
+            "recall": 0.7222222222222222,
+            "scope_errors": 9
+          },
+          "pytest": {
+            "n": 9,
+            "recall": 1.0,
+            "scope_errors": 3
+          },
+          "scikit-learn": {
+            "n": 12,
+            "recall": 1.0,
+            "scope_errors": 18
+          },
+          "scipy": {
+            "n": 40,
+            "recall": 0.9,
+            "scope_errors": 40
+          },
+          "seaborn": {
+            "n": 8,
+            "recall": 1.0,
+            "scope_errors": 2
+          },
+          "spacy": {
+            "n": 3,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "sympy": {
+            "n": 33,
+            "recall": 0.9545454545454546,
+            "scope_errors": 18
+          },
+          "torch": {
+            "n": 18,
+            "recall": 1.0,
+            "scope_errors": 21
+          },
+          "tornado": {
+            "n": 8,
+            "recall": 1.0,
+            "scope_errors": 11
+          },
+          "tqdm": {
+            "n": 2,
+            "recall": 1.0,
+            "scope_errors": 2
+          }
+        },
+        "mrr": 0.866869918699187,
+        "n": 328,
+        "no_recoverable": 0,
+        "queries_exposed": 232,
+        "recall": 0.8556910569105691,
+        "record_count": 982,
+        "scope_errors": 297
+      }
+    },
+    "leaveout": {
+      "exact": {
+        "age": {
+          "historical": {
+            "n": 214,
+            "recall": 0.5070093457943925,
+            "scope_errors": 0
+          },
+          "latest": {
+            "n": 114,
+            "recall": 0.5409356725146198,
+            "scope_errors": 0
+          }
+        },
+        "all": 0.3780487804878049,
+        "ceiling": 0.5985772357723578,
+        "comparisons": 1835,
+        "cpu_s": 0.025555736999999024,
+        "emitted": 304,
+        "hit": 0.6646341463414634,
+        "library": {
+          "django": {
+            "n": 10,
+            "recall": 0.2,
+            "scope_errors": 0
+          },
+          "falcon": {
+            "n": 21,
+            "recall": 0.7857142857142857,
+            "scope_errors": 0
+          },
+          "flask": {
+            "n": 22,
+            "recall": 0.4772727272727273,
+            "scope_errors": 0
+          },
+          "geopandas": {
+            "n": 8,
+            "recall": 0.625,
+            "scope_errors": 0
+          },
+          "gradio": {
+            "n": 7,
+            "recall": 0.3095238095238095,
+            "scope_errors": 0
+          },
+          "jinja2": {
+            "n": 4,
+            "recall": 1.0,
+            "scope_errors": 0
+          },
+          "kymatio": {
+            "n": 1,
+            "recall": 0.0,
+            "scope_errors": 0
+          },
+          "librosa": {
+            "n": 42,
+            "recall": 0.44047619047619047,
+            "scope_errors": 0
+          },
+          "lightgbm": {
+            "n": 9,
+            "recall": 0.6666666666666666,
+            "scope_errors": 0
+          },
+          "matplotlib": {
+            "n": 6,
+            "recall": 0.0,
+            "scope_errors": 0
+          },
+          "mitmproxy": {
+            "n": 10,
+            "recall": 0.85,
+            "scope_errors": 0
+          },
+          "networkx": {
+            "n": 9,
+            "recall": 0.3333333333333333,
+            "scope_errors": 0
+          },
+          "nltk": {
+            "n": 6,
+            "recall": 0.0,
+            "scope_errors": 0
+          },
+          "numpy": {
+            "n": 15,
+            "recall": 0.6666666666666666,
+            "scope_errors": 0
+          },
+          "pandas": {
+            "n": 10,
+            "recall": 0.9,
+            "scope_errors": 0
+          },
+          "pillow": {
+            "n": 6,
+            "recall": 0.0,
+            "scope_errors": 0
+          },
+          "plotly": {
+            "n": 9,
+            "recall": 0.3333333333333333,
+            "scope_errors": 0
+          },
+          "pytest": {
+            "n": 9,
+            "recall": 0.8888888888888888,
+            "scope_errors": 0
+          },
+          "scikit-learn": {
+            "n": 12,
+            "recall": 0.16666666666666666,
+            "scope_errors": 0
+          },
+          "scipy": {
+            "n": 40,
+            "recall": 0.5,
+            "scope_errors": 0
+          },
+          "seaborn": {
+            "n": 8,
+            "recall": 0.75,
+            "scope_errors": 0
+          },
+          "spacy": {
+            "n": 3,
+            "recall": 0.8333333333333334,
+            "scope_errors": 0
+          },
+          "sympy": {
+            "n": 33,
+            "recall": 0.5303030303030303,
+            "scope_errors": 0
+          },
+          "torch": {
+            "n": 18,
+            "recall": 0.7777777777777778,
+            "scope_errors": 0
+          },
+          "tornado": {
+            "n": 8,
+            "recall": 0.25,
+            "scope_errors": 0
+          },
+          "tqdm": {
+            "n": 2,
+            "recall": 0.0,
+            "scope_errors": 0
+          }
+        },
+        "mrr": 0.5152439024390244,
+        "n": 328,
+        "no_recoverable": 88,
+        "queries_exposed": 0,
+        "recall": 0.5188008130081301,
+        "record_count": 804,
+        "scope_errors": 0
+      },
+      "global": {
+        "age": {
+          "historical": {
+            "n": 214,
+            "recall": 0.48598130841121495,
+            "scope_errors": 308
+          },
+          "latest": {
+            "n": 114,
+            "recall": 0.5467836257309941,
+            "scope_errors": 163
+          }
+        },
+        "all": 0.3719512195121951,
+        "ceiling": 0.5985772357723578,
+        "comparisons": 92299,
+        "cpu_s": 0.3912636479999996,
+        "emitted": 328,
+        "hit": 0.6524390243902439,
+        "library": {
+          "django": {
+            "n": 10,
+            "recall": 0.26666666666666666,
+            "scope_errors": 16
+          },
+          "falcon": {
+            "n": 21,
+            "recall": 0.6428571428571429,
+            "scope_errors": 19
+          },
+          "flask": {
+            "n": 22,
+            "recall": 0.446969696969697,
+            "scope_errors": 43
+          },
+          "geopandas": {
+            "n": 8,
+            "recall": 0.625,
+            "scope_errors": 12
+          },
+          "gradio": {
+            "n": 7,
+            "recall": 0.619047619047619,
+            "scope_errors": 12
+          },
+          "jinja2": {
+            "n": 4,
+            "recall": 1.0,
+            "scope_errors": 8
+          },
+          "kymatio": {
+            "n": 1,
+            "recall": 0.0,
+            "scope_errors": 3
+          },
+          "librosa": {
+            "n": 42,
+            "recall": 0.40476190476190477,
+            "scope_errors": 54
+          },
+          "lightgbm": {
+            "n": 9,
+            "recall": 0.7222222222222222,
+            "scope_errors": 8
+          },
+          "matplotlib": {
+            "n": 6,
+            "recall": 0.5,
+            "scope_errors": 14
+          },
+          "mitmproxy": {
+            "n": 10,
+            "recall": 0.7,
+            "scope_errors": 17
+          },
+          "networkx": {
+            "n": 9,
+            "recall": 0.3333333333333333,
+            "scope_errors": 20
+          },
+          "nltk": {
+            "n": 6,
+            "recall": 0.0,
+            "scope_errors": 10
+          },
+          "numpy": {
+            "n": 15,
+            "recall": 0.6666666666666666,
+            "scope_errors": 2
+          },
+          "pandas": {
+            "n": 10,
+            "recall": 0.55,
+            "scope_errors": 19
+          },
+          "pillow": {
+            "n": 6,
+            "recall": 1.0,
+            "scope_errors": 10
+          },
+          "plotly": {
+            "n": 9,
+            "recall": 0.3333333333333333,
+            "scope_errors": 19
+          },
+          "pytest": {
+            "n": 9,
+            "recall": 0.8333333333333334,
+            "scope_errors": 7
+          },
+          "scikit-learn": {
+            "n": 12,
+            "recall": 0.16666666666666666,
+            "scope_errors": 20
+          },
+          "scipy": {
+            "n": 40,
+            "recall": 0.375,
+            "scope_errors": 60
+          },
+          "seaborn": {
+            "n": 8,
+            "recall": 0.5,
+            "scope_errors": 15
+          },
+          "spacy": {
+            "n": 3,
+            "recall": 0.8333333333333334,
+            "scope_errors": 1
+          },
+          "sympy": {
+            "n": 33,
+            "recall": 0.5757575757575758,
+            "scope_errors": 30
+          },
+          "torch": {
+            "n": 18,
+            "recall": 0.6666666666666666,
+            "scope_errors": 29
+          },
+          "tornado": {
+            "n": 8,
+            "recall": 0.25,
+            "scope_errors": 17
+          },
+          "tqdm": {
+            "n": 2,
+            "recall": 1.0,
+            "scope_errors": 6
+          }
+        },
+        "mrr": 0.5111788617886178,
+        "n": 328,
+        "no_recoverable": 88,
+        "queries_exposed": 271,
+        "recall": 0.5071138211382115,
+        "record_count": 984,
+        "scope_errors": 471
+      },
+      "latest": {
+        "age": {
+          "historical": {
+            "n": 214,
+            "recall": 0.2601246105919003,
+            "scope_errors": 547
+          },
+          "latest": {
+            "n": 114,
+            "recall": 0.554093567251462,
+            "scope_errors": 9
+          }
+        },
+        "all": 0.19817073170731708,
+        "ceiling": 0.5985772357723578,
+        "comparisons": 1466,
+        "cpu_s": 0.023826240000000998,
+        "emitted": 327,
+        "hit": 0.5304878048780488,
+        "library": {
+          "django": {
+            "n": 10,
+            "recall": 0.16666666666666666,
+            "scope_errors": 15
+          },
+          "falcon": {
+            "n": 21,
+            "recall": 0.5714285714285714,
+            "scope_errors": 21
+          },
+          "flask": {
+            "n": 22,
+            "recall": 0.446969696969697,
+            "scope_errors": 33
+          },
+          "geopandas": {
+            "n": 8,
+            "recall": 0.0,
+            "scope_errors": 9
+          },
+          "gradio": {
+            "n": 7,
+            "recall": 0.5476190476190476,
+            "scope_errors": 15
+          },
+          "jinja2": {
+            "n": 4,
+            "recall": 1.0,
+            "scope_errors": 4
+          },
+          "kymatio": {
+            "n": 1,
+            "recall": 0.0,
+            "scope_errors": 0
+          },
+          "librosa": {
+            "n": 42,
+            "recall": 0.5119047619047619,
+            "scope_errors": 111
+          },
+          "lightgbm": {
+            "n": 9,
+            "recall": 0.3888888888888889,
+            "scope_errors": 6
+          },
+          "matplotlib": {
+            "n": 6,
+            "recall": 0.0,
+            "scope_errors": 12
+          },
+          "mitmproxy": {
+            "n": 10,
+            "recall": 0.6,
+            "scope_errors": 16
+          },
+          "networkx": {
+            "n": 9,
+            "recall": 0.0,
+            "scope_errors": 14
+          },
+          "nltk": {
+            "n": 6,
+            "recall": 0.0,
+            "scope_errors": 9
+          },
+          "numpy": {
+            "n": 15,
+            "recall": 0.3333333333333333,
+            "scope_errors": 27
+          },
+          "pandas": {
+            "n": 10,
+            "recall": 0.4,
+            "scope_errors": 12
+          },
+          "pillow": {
+            "n": 6,
+            "recall": 0.5,
+            "scope_errors": 9
+          },
+          "plotly": {
+            "n": 9,
+            "recall": 0.5555555555555556,
+            "scope_errors": 21
+          },
+          "pytest": {
+            "n": 9,
+            "recall": 0.5,
+            "scope_errors": 19
+          },
+          "scikit-learn": {
+            "n": 12,
+            "recall": 0.0,
+            "scope_errors": 27
+          },
+          "scipy": {
+            "n": 40,
+            "recall": 0.175,
+            "scope_errors": 87
+          },
+          "seaborn": {
+            "n": 8,
+            "recall": 0.625,
+            "scope_errors": 6
+          },
+          "spacy": {
+            "n": 3,
+            "recall": 0.8333333333333334,
+            "scope_errors": 0
+          },
+          "sympy": {
+            "n": 33,
+            "recall": 0.4393939393939394,
+            "scope_errors": 54
+          },
+          "torch": {
+            "n": 18,
+            "recall": 0.1111111111111111,
+            "scope_errors": 16
+          },
+          "tornado": {
+            "n": 8,
+            "recall": 0.25,
+            "scope_errors": 9
+          },
+          "tqdm": {
+            "n": 2,
+            "recall": 1.0,
+            "scope_errors": 4
+          }
+        },
+        "mrr": 0.44664634146341464,
+        "n": 328,
+        "no_recoverable": 88,
+        "queries_exposed": 218,
+        "recall": 0.3622967479674797,
+        "record_count": 847,
+        "scope_errors": 556
+      },
+      "library": {
+        "age": {
+          "historical": {
+            "n": 214,
+            "recall": 0.5132398753894081,
+            "scope_errors": 273
+          },
+          "latest": {
+            "n": 114,
+            "recall": 0.5906432748538011,
+            "scope_errors": 137
+          }
+        },
+        "all": 0.39939024390243905,
+        "ceiling": 0.5985772357723578,
+        "comparisons": 5583,
+        "cpu_s": 0.03944687399999969,
+        "emitted": 327,
+        "hit": 0.6920731707317073,
+        "library": {
+          "django": {
+            "n": 10,
+            "recall": 0.26666666666666666,
+            "scope_errors": 14
+          },
+          "falcon": {
+            "n": 21,
+            "recall": 0.6428571428571429,
+            "scope_errors": 17
+          },
+          "flask": {
+            "n": 22,
+            "recall": 0.5075757575757576,
+            "scope_errors": 33
+          },
+          "geopandas": {
+            "n": 8,
+            "recall": 0.625,
+            "scope_errors": 12
+          },
+          "gradio": {
+            "n": 7,
+            "recall": 0.619047619047619,
+            "scope_errors": 12
+          },
+          "jinja2": {
+            "n": 4,
+            "recall": 1.0,
+            "scope_errors": 6
+          },
+          "kymatio": {
+            "n": 1,
+            "recall": 0.0,
+            "scope_errors": 0
+          },
+          "librosa": {
+            "n": 42,
+            "recall": 0.40476190476190477,
+            "scope_errors": 53
+          },
+          "lightgbm": {
+            "n": 9,
+            "recall": 0.7222222222222222,
+            "scope_errors": 8
+          },
+          "matplotlib": {
+            "n": 6,
+            "recall": 0.5,
+            "scope_errors": 14
+          },
+          "mitmproxy": {
+            "n": 10,
+            "recall": 0.8,
+            "scope_errors": 14
+          },
+          "networkx": {
+            "n": 9,
+            "recall": 0.3333333333333333,
+            "scope_errors": 20
+          },
+          "nltk": {
+            "n": 6,
+            "recall": 0.0,
+            "scope_errors": 10
+          },
+          "numpy": {
+            "n": 15,
+            "recall": 0.6666666666666666,
+            "scope_errors": 2
+          },
+          "pandas": {
+            "n": 10,
+            "recall": 0.55,
+            "scope_errors": 19
+          },
+          "pillow": {
+            "n": 6,
+            "recall": 1.0,
+            "scope_errors": 10
+          },
+          "plotly": {
+            "n": 9,
+            "recall": 0.3333333333333333,
+            "scope_errors": 19
+          },
+          "pytest": {
+            "n": 9,
+            "recall": 0.9444444444444444,
+            "scope_errors": 7
+          },
+          "scikit-learn": {
+            "n": 12,
+            "recall": 0.16666666666666666,
+            "scope_errors": 20
+          },
+          "scipy": {
+            "n": 40,
+            "recall": 0.45,
+            "scope_errors": 43
+          },
+          "seaborn": {
+            "n": 8,
+            "recall": 0.75,
+            "scope_errors": 4
+          },
+          "spacy": {
+            "n": 3,
+            "recall": 0.8333333333333334,
+            "scope_errors": 0
+          },
+          "sympy": {
+            "n": 33,
+            "recall": 0.5909090909090909,
+            "scope_errors": 29
+          },
+          "torch": {
+            "n": 18,
+            "recall": 0.7777777777777778,
+            "scope_errors": 25
+          },
+          "tornado": {
+            "n": 8,
+            "recall": 0.25,
+            "scope_errors": 15
+          },
+          "tqdm": {
+            "n": 2,
+            "recall": 1.0,
+            "scope_errors": 4
+          }
+        },
+        "mrr": 0.5355691056910569,
+        "n": 328,
+        "no_recoverable": 88,
+        "queries_exposed": 254,
+        "recall": 0.5401422764227642,
+        "record_count": 978,
+        "scope_errors": 410
+      }
+    },
+    "unknown": {
+      "exact": {
+        "all": null,
+        "ceiling": null,
+        "comparisons": 0,
+        "cpu_s": 0.0007533870000004939,
+        "emitted": 0,
+        "hit": null,
+        "mrr": null,
+        "n": 26,
+        "no_recoverable": 0,
+        "queries_exposed": 0,
+        "recall": null,
+        "record_count": 0,
+        "scope_errors": 0
+      },
+      "global": {
+        "all": null,
+        "ceiling": null,
+        "comparisons": 7332,
+        "cpu_s": 0.029122175999999556,
+        "emitted": 26,
+        "hit": null,
+        "mrr": null,
+        "n": 26,
+        "no_recoverable": 0,
+        "queries_exposed": 26,
+        "recall": null,
+        "record_count": 78,
+        "scope_errors": 78
+      },
+      "latest": {
+        "all": null,
+        "ceiling": null,
+        "comparisons": 92,
+        "cpu_s": 0.0036013110000001625,
+        "emitted": 26,
+        "hit": null,
+        "mrr": null,
+        "n": 26,
+        "no_recoverable": 0,
+        "queries_exposed": 26,
+        "recall": null,
+        "record_count": 63,
+        "scope_errors": 63
+      },
+      "library": {
+        "all": null,
+        "ceiling": null,
+        "comparisons": 282,
+        "cpu_s": 0.0022350419999992432,
+        "emitted": 26,
+        "hit": null,
+        "mrr": null,
+        "n": 26,
+        "no_recoverable": 0,
+        "queries_exposed": 26,
+        "recall": null,
+        "record_count": 76,
+        "scope_errors": 76
+      }
+    }
+  },
+  "scope_records": 282,
+  "score_and_build_cpu_s": 2.609673243
+}

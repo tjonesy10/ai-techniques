@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 69 |
 | `experiments` | 365 |
 | `discoveries` | 41 |
-| `runs` | 358 |
+| `runs` | 360 |
 | `preregistrations` | 365 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 365 (9 planned, 60 development completed, 47 held-out completed). Runs: 358 (347 completed, 10 aborted).
+Experiments: 365 (7 planned, 60 development completed, 47 held-out completed). Runs: 360 (349 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -423,5 +423,5 @@ A negative result is retained; it is not a missing experiment.
 | X361 | D | — | Q04 Critical thinking; Q06 Continual learning; Q07 Persistent work; Q12 Self-im… | Frozen conventional syntax; same unchanged bounded interpreter. | Frozen formal language rule adaptation on translated and fuzzed programs | completed | not recorded | [run](../runs/X361-heldout-001/README.md) · [protocol](frozen-language-semantics-transfer-protocol.md) |
 | X362 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 Self-improvem… | Always no, factual-treatment versus observations-only abduction, naive forward clamp and weighted binary majority. | Exact counterfactual world enumeration from templated causal text | completed | not recorded | [run](../runs/X362-heldout-001/README.md) · [protocol](counterfactual-rule-world-protocol.md) |
 | X363 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 Self-improvem… | Verbatim original text, both label orders; compare both frozen X362 symbolic interpretations separately. | Frozen Dory and Inkling: verbal versus explicit causal rules | completed | not recorded | [run](../runs/X363-heldout-001/README.md) · [protocol](causal-small-model-representation-protocol.md) |
-| X364 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 S… | Global, library-only, latest-only BM25, full archive vs leave-one-example-out. | Version-scoped documentation memory on real changing-library tasks | planned | — | planned; no run |
-| X365 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 S… | Global cumulative, exact cumulative, exact latest, scoped revision; same 3 distinct attempts. | Outcome-bound scoped revisions on independent listing-derived policy stream | planned | — | planned; no run |
+| X364 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 S… | Global, library-only, latest-only BM25, full archive vs leave-one-example-out. | Version-scoped documentation memory on real changing-library tasks | completed | not recorded | [run](../runs/X364-heldout-001/README.md) · [protocol](version-scoped-code-memory-protocol.md) |
+| X365 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q12 S… | Global cumulative, exact cumulative, exact latest, scoped revision; same 3 distinct attempts. | Outcome-bound scoped revisions on independent listing-derived policy stream | completed | not recorded | [run](../runs/X365-heldout-001/README.md) · [protocol](hidden-policy-revision-stream-protocol.md) |
