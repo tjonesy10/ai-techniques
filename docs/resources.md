@@ -180,3 +180,8 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - [QuAC](https://huggingface.co/datasets/allenai/quac/tree/2c1b73f07a629a338127b6a9761c64bf3e969179) (card MIT, original Wikipedia terms distinct): pinned author validation JSON; [X347 compact neural evidence extraction](compact-neural-span-transfer.md) uses first-turn unanimous answerability and valid spans, no raw text publication.
 
 - [ChatRAG-Bench, DoQA-derived files](https://huggingface.co/datasets/nvidia/ChatRAG-Bench/tree/22ece8bb870ddcf3f7aacfd5b6b0446d112a1e92/data/doqa) (original DoQA CC BY-SA 4.0; author server HTTP 503). [X349 protocol](domain-local-span-calibration.md) uses source-disjoint paired follow-up history and separate calibration/certification/held groups.
+
+## Code semantics and execution reasoning
+
+- [CRUXEval](https://huggingface.co/datasets/cruxeval-org/cruxeval/tree/b96af0450242eb4da433032b90998f25588a5d0f), MIT declared, 800 code-output/input reasoning tasks. X359 uses the pinned original [GitHub source](https://github.com/facebookresearch/cruxeval/tree/190faf16d175b5847b0af05d937872b1fb395942); restricted AST interpretation, never source execution.
+- [PLSemanticsBench](https://huggingface.co/datasets/EngineeringSoftware/PLSemanticsBench/tree/58dc818ddeae7cd63247470074627078fd69b267), CC BY 4.0 declared. X360 uses 162 paired human-written source programs in three surface-language regimes, K/SOS PredState reference labels; [source hashes](../runs/X360-heldout-001/source-manifest.json) and [protocol](explicit-language-semantics-adapter-protocol.md). Formal rules and code treated as inert data.
