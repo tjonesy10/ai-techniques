@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X400",
+  "experiment_id": "X400",
+  "registered_at": "2026-12-27T16:33:36Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "A std-only Rust checked-integer transition matches Lean local ledger semantics within u64 domain and rejects overflow.",
+  "primary_metric": "4536 normal and 6144 edge transitions; three corruptions; six malformed inputs",
+  "baseline": "Frozen X399 Lean output and independent Python arbitrary-precision reconstruction",
+  "heldout_split": "Synthetic development exhaustive finite traces; X399 historical digest and new u64 endpoint corpus",
+  "success_threshold": "All five preregistered gates pass",
+  "analysis_plan": "# X400: Rust local ledger correspondence\n\nPort X399's pure local charge semantics using only Rust std. No model inference, paid compute, real external dispatch, persistence or concurrency. Use u64 cap/amount/ID and checked addition; overflow cannot be admitted. In-domain fresh total always representable if it meets cap. Receipts are private to the constructed state; IDs are caller-scoped, not authenticated. Rejection leaves state unchanged.\n\nFreeze implementation and evaluator before compilation/scoring. Pin rustc and rust-std 1.101.0 x86_64-unknown-linux-gnu distribution dated 2026-12-24 and verify SHA256 against official Rust release manifest. Rust compiler SHA256 e4b015cbd2cc8abd44ab79e97f813e9f6053069ef1cb3093829d2f25e1a6baed; std 6114df92459b012144a6cdefd7779549344a115cb145d55541a51cba7719b3b4. Use rustc --edition=2024 -O. No dependency install scripts.\n\nGates:\n1. The 4,536 normal transition lines (1,512 traces) exactly match the frozen X399 actual Lean output SHA256 be8dadd17f59608723d548fa331e0962f6d2e73612099a26ef4409b0d1304a40.\n2. Reuse the independent X399 arbitrary-precision reconstruction checker on all normal lines.\n3. Compare all 6,144 edge transitions (2,048 traces with four caps, two IDs and four amounts, length three) against a separate Python arbitrary-precision dictionary oracle. Require at least one mathematical overflow rejected, all decisions, totals and reverse-order receipts identical.\n4. Reject three deliberate decision, total and receipt corruptions in edge output.\n5. Six malformed/out-of-range inputs fail closed with nonzero status and no emitted decision.\n\nNo change after observing results; preserve compilation or measurement failure and any subsequent corrections separately. This is executable correspondence on a finite synthetic corpus and a historical digest, not a formal proof of Rust, general equivalence, or safe payment/accounting. Do not infer power, model capability or speed.\n",
+  "protocol_path": "docs/rust-ledger-correspondence.md",
+  "frozen_hash": "cfe9a3c20607f893764e142d59e85849e1c7d7795f2a65fdbc2a51e765c0c052"
+}
