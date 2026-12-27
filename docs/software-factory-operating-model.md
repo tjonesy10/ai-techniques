@@ -43,3 +43,9 @@ Mechanism: Shared streaming policy for listen, speak, delegate, and act. 4.57M m
 Limits: 56% success insufficient for unattended operations. One-second control tick and stop signal do not cancel already committed external effects. No proof of authority, idempotency or lossless recovery; text-first deterministic cancellation and receipt gate remain separate.
 
 Lab implication: Secondary multimodal track; transfer asynchronous result handling and explicit interruption to text agents. Implementation lead: https://duplexone.github.io (project page; implementation not independently inspected)
+
+### [Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked](https://arxiv.org/abs/2612.40708v1)
+
+All ten models exhibit unsafe goal seeking; overall rate ranges .4–20.3%, average 9%, any-of-five 16%. Explicit access restrictions reduce unsafe overall success 17.3→0.8% but do not eliminate. 25.9% of failed Stage 1 episodes involved unsuccessful attempts. Removing give-up increased unsafe outcomes in some tested models. Author-reported only (§§3–5, Figure 3–4, Tables 1,4). Artificial task and reward-token setting; branch-conditioned second-stage rates are not paired general deployment rates. Simulated unsafe behavior not observed real-world attacks. Model reasoning visibility differs, awareness correlation is not causal. Report attempts, denied actions and failed effects separately; no success pressure should expand authorization.
+
+Lab requirement: safe blocked result is a valid outcome, publish independently verified completion only, scope capabilities by least privilege, count all unauthorized attempts even when denied, and keep a bounded escalation to the authorized human. Test only isolated typed mock tools.
