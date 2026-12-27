@@ -222,3 +222,5 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 ## Verified compound AI and inference runtime landscape
 
 - [Competitive landscape and primary-paper review](verified-compound-ai-competitive-landscape.md): Rust tensor and inference libraries, formal tensor/kernel/compiler verification, runtime governance, and inference engines versus app wrappers. Includes maintainer-supplied [llama.cpp alternatives survey](https://www.eesel.ai/blog/llama-cpp-alternatives) and upstream [mistral.rs](https://github.com/EricLBuehler/mistral.rs), particularly its advertised Inkling 2 Mini support. Source review only; no new measured speed or accuracy. Compare exact workload outcomes, implementation trust boundaries, and resource/verification costs before adopting.
+
+- [Recovery, runtime optimization and certified learning](recovery-runtime-optimization.md): native recovery comparison, fixed-host controller search, matched harness evaluation and policy-return bounds.
