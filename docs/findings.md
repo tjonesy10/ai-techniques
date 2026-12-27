@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 118 |
 | `architectures` | 66 |
 | `relationships` | 66 |
-| `experiments` | 334 |
+| `experiments` | 335 |
 | `discoveries` | 37 |
 | `runs` | 328 |
-| `preregistrations` | 334 |
+| `preregistrations` | 335 |
 | `replications` | 5 |
 | `frontier_points` | 517 |
 
-Experiments: 334 (8 planned, 60 development completed, 47 held-out completed). Runs: 328 (318 completed, 10 aborted).
+Experiments: 335 (9 planned, 60 development completed, 47 held-out completed). Runs: 328 (318 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -394,3 +394,4 @@ A negative result is retained; it is not a missing experiment.
 | X332 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Shape-only digest check; current-file-only implementation hash. | Machine-checkable frozen research run provenance closure | completed | not recorded | [run](../runs/X332-dev-001/README.md) · [protocol](frozen-run-closure-protocol.md) |
 | X333 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Same models with full nonpersonal order item projection; lexical candidate ranker. | Capacity-checked model replay of immutable observation cards | completed | not recorded | [run](../runs/X333-dev-001/README.md) · [protocol](capacity-checked-model-replay-protocol.md) |
 | X334 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Direct four-label model decision and exact text parser. | Small-model fact reading versus exact composition on public mock filesystem snapshots | planned | — | planned; no run |
+| X335 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q05 Creativity; Q06 Contin… | Reset seeded global search, blind previous-family reuse and fixed warm mixture. | Guarded procedural transfer under structural changes and extrapolation | planned | — | planned; no run |
