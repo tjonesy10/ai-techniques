@@ -1,0 +1,284 @@
+{
+  "gates": {
+    "fuzzer_KeywordObf_agreement": false,
+    "fuzzer_KeywordObf_coverage": false,
+    "fuzzer_KeywordObf_gain": false,
+    "fuzzer_KeywordSwap_agreement": false,
+    "fuzzer_KeywordSwap_coverage": false,
+    "fuzzer_KeywordSwap_gain": false,
+    "fuzzer_Standard_agreement": false,
+    "fuzzer_Standard_coverage": false,
+    "translated_KeywordObf_agreement": true,
+    "translated_KeywordObf_coverage": true,
+    "translated_KeywordObf_gain": true,
+    "translated_KeywordSwap_agreement": true,
+    "translated_KeywordSwap_coverage": true,
+    "translated_KeywordSwap_gain": true,
+    "translated_Standard_agreement": false,
+    "translated_Standard_coverage": true
+  },
+  "overlap": {
+    "fuzzer": {
+      "distinct_programs": 165,
+      "exact_programs": 0,
+      "filenames": 0
+    },
+    "translated": {
+      "distinct_programs": 158,
+      "exact_programs": 0,
+      "filenames": 0
+    }
+  },
+  "results": {
+    "fuzzer": {
+      "KeywordObf": {
+        "adapted": {
+          "agreement": 1.0,
+          "correct": 3,
+          "cpu_s": 0.07176964400000241,
+          "emitted": 3,
+          "n": 165,
+          "reasons": {
+            "ok": 3,
+            "program_size": 130,
+            "token_limit": 32
+          },
+          "wrong": 0
+        },
+        "fixed": {
+          "agreement": 0.0,
+          "correct": 0,
+          "cpu_s": 0.005599205999998524,
+          "emitted": 0,
+          "n": 165,
+          "reasons": {
+            "program_size": 130,
+            "unknown_token": 35
+          },
+          "wrong": 0
+        }
+      },
+      "KeywordSwap": {
+        "adapted": {
+          "agreement": 1.0,
+          "correct": 3,
+          "cpu_s": 0.06565600600000021,
+          "emitted": 3,
+          "n": 165,
+          "reasons": {
+            "ok": 3,
+            "program_size": 130,
+            "token_limit": 32
+          },
+          "wrong": 0
+        },
+        "fixed": {
+          "agreement": 0.0,
+          "correct": 0,
+          "cpu_s": 0.062367077000000215,
+          "emitted": 0,
+          "n": 165,
+          "reasons": {
+            "division_zero": 3,
+            "program_size": 130,
+            "token_limit": 32
+          },
+          "wrong": 0
+        }
+      },
+      "Standard": {
+        "adapted": {
+          "agreement": 1.0,
+          "correct": 3,
+          "cpu_s": 0.06834772099999853,
+          "emitted": 3,
+          "n": 165,
+          "reasons": {
+            "ok": 3,
+            "program_size": 130,
+            "token_limit": 32
+          },
+          "wrong": 0
+        },
+        "fixed": {
+          "agreement": 1.0,
+          "correct": 3,
+          "cpu_s": 0.06405049200000423,
+          "emitted": 3,
+          "n": 165,
+          "reasons": {
+            "ok": 3,
+            "program_size": 130,
+            "token_limit": 32
+          },
+          "wrong": 0
+        }
+      }
+    },
+    "translated": {
+      "KeywordObf": {
+        "adapted": {
+          "agreement": 1.0,
+          "correct": 155,
+          "cpu_s": 0.2568036449999993,
+          "emitted": 155,
+          "n": 165,
+          "reasons": {
+            "integer_limit": 10,
+            "ok": 155
+          },
+          "wrong": 0
+        },
+        "fixed": {
+          "agreement": 1.0,
+          "correct": 1,
+          "cpu_s": 0.021882215000002425,
+          "emitted": 1,
+          "n": 165,
+          "reasons": {
+            "ok": 1,
+            "unknown_token": 164
+          },
+          "wrong": 0
+        }
+      },
+      "KeywordSwap": {
+        "adapted": {
+          "agreement": 1.0,
+          "correct": 155,
+          "cpu_s": 0.21860360899999964,
+          "emitted": 155,
+          "n": 165,
+          "reasons": {
+            "integer_limit": 10,
+            "ok": 155
+          },
+          "wrong": 0
+        },
+        "fixed": {
+          "agreement": 0.032467532467532464,
+          "correct": 5,
+          "cpu_s": 0.1307321529999994,
+          "emitted": 154,
+          "n": 165,
+          "reasons": {
+            "division_zero": 8,
+            "integer_limit": 3,
+            "ok": 154
+          },
+          "wrong": 149
+        }
+      },
+      "Standard": {
+        "adapted": {
+          "agreement": 0.9870967741935484,
+          "correct": 153,
+          "cpu_s": 0.3114474560000011,
+          "emitted": 155,
+          "n": 165,
+          "reasons": {
+            "integer_limit": 10,
+            "ok": 155
+          },
+          "wrong": 2
+        },
+        "fixed": {
+          "agreement": 0.9870967741935484,
+          "correct": 153,
+          "cpu_s": 0.26622730300000086,
+          "emitted": 155,
+          "n": 165,
+          "reasons": {
+            "integer_limit": 10,
+            "ok": 155
+          },
+          "wrong": 2
+        }
+      }
+    }
+  },
+  "score_cpu_s": 2.589529709,
+  "specs": {
+    "2b7da0a282b310ecfe62fb56588a5c237305eecad266bf6389afa13810a0c1ee": {
+      "cpu_s": 0.00020694200000015428,
+      "table": {
+        "!": "!",
+        "!=": "==",
+        "%": "%",
+        "&&": "||",
+        "*": "/",
+        "+": "-",
+        "-": "+",
+        "/": "*",
+        "<": ">",
+        "<=": ">=",
+        "=": "=",
+        "==": "!=",
+        ">": "<",
+        ">=": "<=",
+        "break": "break",
+        "continue": "continue",
+        "else": "else",
+        "halt": "halt",
+        "if": "if",
+        "int": "int",
+        "while": "while",
+        "||": "&&"
+      }
+    },
+    "568e5e760072b3922bb75ea660c618942338fa0c543e579324d137264f2fed2b": {
+      "cpu_s": 0.00017924100000010768,
+      "table": {
+        "!": "!",
+        "!=": "!=",
+        "%": "%",
+        "&&": "&&",
+        "*": "*",
+        "+": "+",
+        "-": "-",
+        "/": "/",
+        "<": "<",
+        "<=": "<=",
+        "=": "=",
+        "==": "==",
+        ">": ">",
+        ">=": ">=",
+        "break": "break",
+        "continue": "continue",
+        "else": "else",
+        "halt": "halt",
+        "if": "if",
+        "int": "int",
+        "while": "while",
+        "||": "||"
+      }
+    },
+    "6b686b2d96d3059983deda4ca729df7438fb5ba92d430dbc8cd38c02f02d5a27": {
+      "cpu_s": 0.000578616999999948,
+      "table": {
+        "int": "int",
+        "𐔰": "!",
+        "𐔱": "halt",
+        "𐔲": "continue",
+        "𐔳": "<",
+        "𐔷": "<=",
+        "𐔸": "if",
+        "𐔻": "||",
+        "𐔾": "break",
+        "𐕀": "!=",
+        "𐕂": "=",
+        "𐕃": ">",
+        "𐕊": "*",
+        "𐕎": "else",
+        "𐕏": "/",
+        "𐕐": "+",
+        "𐕕": "while",
+        "𐕖": "%",
+        "𐕙": "-",
+        "𐕛": ">=",
+        "𐕜": "&&",
+        "𐕟": "=="
+      }
+    }
+  }
+}
