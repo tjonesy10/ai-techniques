@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 71 |
 | `experiments` | 435 |
 | `discoveries` | 52 |
-| `runs` | 429 |
+| `runs` | 430 |
 | `preregistrations` | 435 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 435 (9 planned, 61 development completed, 47 held-out completed). Runs: 429 (418 completed, 10 aborted).
+Experiments: 435 (8 planned, 61 development completed, 47 held-out completed). Runs: 430 (419 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -494,4 +494,4 @@ A negative result is retained; it is not a missing experiment.
 | X432 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same Dory Q4 at one loop with identical prompt, grammar and executor | Nested tool trajectories at recurrent depths one and four | completed | not recorded | [protocol](nestful-depth-experiment.md) |
 | X433 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same Dory one loop whole-plan raw and position-aware grammar | Nested tool position grammar versus incremental feedback | completed | not recorded | [protocol](nestful-incremental-experiment.md) |
 | X434 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Independent bitmask oracle for admitted receipt/revision combinations | Rust and Lean authenticated receipt release predicate | completed | not recorded | [protocol](verified-runtime-authenticated-gate.md) |
-| X435 | — | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Independent scenario oracle with manual HMAC and expected durable rows | Authenticated SQLite receipt replay with Rust gate and crash faults | planned | — | planned; no run |
+| X435 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Independent scenario oracle with manual HMAC and expected durable rows | Authenticated SQLite receipt replay with Rust gate and crash faults | completed | not recorded | [protocol](verified-runtime-signed-receipts.md) |
