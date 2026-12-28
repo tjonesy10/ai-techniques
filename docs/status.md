@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X451 external SQUALL counts](../runs/X451-heldout-001/README.md): 496 eligible human-authored questions, binary projection supports just 77 (15.5% coverage fails); 71 top1, six simulated typed corrections, 154 exact live reports, stale/altered receipts held; five of six gates. Next generic schema-addressed plan catalog with actual column/value binding, not further binary tuning.
+
 - [X450 correction-aware live reports](../runs/X450-dev-001/README.md): six gates; explicit typed correction 48/48 vs listed-only 24/48; 240 independent live SQL reports, 96 none holds, 48 equal-valued stale source receipts blocked, 16 actual process exits. Intent approval survives source-only revision, output does not; changing request/grant blocks prior approval. Trusted fixture facade only; next actual text proposals and single ingress/tool gate, not a claim of general intent verification.
 
 - [X449 recorded clarification](../runs/X449-heldout-001/README.md): 152 recorded replies across 39 disjoint ClariQ topics; cheap answer lexical 118/152 vs learned 121; top2 135/152 misses coverage, seven identical replies and only two resolved correctly. Four of six gates. Preserve explicit corrections and avoid confident guesses.

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 130 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 450 |
+| `experiments` | 451 |
 | `discoveries` | 56 |
-| `runs` | 445 |
-| `preregistrations` | 450 |
+| `runs` | 446 |
+| `preregistrations` | 451 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 450 (8 planned, 61 development completed, 47 held-out completed). Runs: 445 (434 completed, 10 aborted).
+Experiments: 451 (8 planned, 61 development completed, 47 held-out completed). Runs: 446 (435 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -510,3 +510,4 @@ A negative result is retained; it is not a missing experiment.
 | X448 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Raw top1 and confirmed fixed top1/2/3/full lists | Compact multiclass intent sets and scoped confirmation | completed | not recorded | RUN-X448-heldout-001 |
 | X449 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Sorted prior, request/answer lexical, request-only classifier | Recorded human clarification and bounded intent recovery | completed | not recorded | RUN-X449-heldout-001 |
 | X450 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Naive first-listed proposal and shortlist-only confirmation | Correction-aware authenticated intent and live report integration | completed | not recorded | RUN-X450-dev-001 |
+| X451 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | First-ranked lexical plan and shortlist-only confirmation | External SQUALL text to correction-aware live table counts | completed | not recorded | RUN-X451-heldout-001 |
