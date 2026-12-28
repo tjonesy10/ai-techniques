@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X427 external SParC text transfer](../runs/X427-dev-001/README.md): Both external transfer gates fail: exact and execution candidate coverage 2/24 and 2/24. Dory full→contract 2→2 useful SQL; Inkling 1→1. Neither usable for deployment. Next new candidate grammar and fresh split.
+
 - [Vincent Koc source review](vincent-koc-project-review.md): prioritize public ShellBench work fixtures and reproducible Autoresearch Swarm campaign boundaries; QwenGameBoy suggests compiled exact transitions, not learned simulator claims. No reproduction yet.
 
 - [X425 Rust/Lean current-report gate](../runs/X425-dev-001/README.md): 5 abstract proofs after proof-only repair, all 1,536 Lean/Rust/oracle cases and 7 malformed controls pass. Actual pinned tools restored. No runtime refinement proof. [X426 integration](../runs/X426-dev-001/README.md) runs the real kernel inside the SQLite daily boundary: both traces byte-identical to X423, five malformed kernel controls roll back. Next W2 external text/workload test.

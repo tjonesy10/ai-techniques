@@ -1,0 +1,158 @@
+{
+  "selection": {
+    "eligible": 67,
+    "skipped": 354,
+    "dbs": 17,
+    "selection": [
+      275,
+      247,
+      217,
+      131,
+      63,
+      136,
+      202,
+      397,
+      346,
+      333,
+      315,
+      18,
+      295,
+      302,
+      153,
+      40,
+      363,
+      288,
+      235,
+      221,
+      123,
+      69,
+      401,
+      321
+    ],
+    "setup_cpu_s": 0.100762716
+  },
+  "backends": {
+    "dory1": {
+      "baseline": {
+        "cases": 24,
+        "candidate_exact_coverage": 2,
+        "lexical_exact": 2,
+        "none_exact": 22,
+        "gold_executable": 24,
+        "lexical_execution_match": 2,
+        "candidate_execution_coverage": 2
+      },
+      "arms": {
+        "full": {
+          "count": 24,
+          "exact": 6,
+          "exact_sql": 2,
+          "correct_none": 4,
+          "wrong_sql": 18,
+          "wrong_none": 0,
+          "execution_match": 2,
+          "raw_exact": 6,
+          "raw_invalid": 0,
+          "cpu_s": 242.88474000000005,
+          "tokens": 3052
+        },
+        "contract": {
+          "count": 24,
+          "exact": 6,
+          "exact_sql": 2,
+          "correct_none": 4,
+          "wrong_sql": 18,
+          "wrong_none": 0,
+          "execution_match": 2,
+          "raw_exact": 6,
+          "raw_invalid": 0,
+          "cpu_s": 191.22654999999997,
+          "tokens": 2320
+        }
+      },
+      "audit_cpu_s": 0.034421089999999994,
+      "receipt": {
+        "exit": 0,
+        "wall_s": 76.08109743000023,
+        "cpu_s": 437.316963,
+        "peak_rss_kib": 3243824
+      },
+      "useful_gains": 0,
+      "useful_regressions": 0,
+      "cpu_per_useful": {
+        "full": 121.44237000000003,
+        "contract": 95.61327499999999
+      },
+      "gates": {
+        "all_outputs": true,
+        "candidate_coverage": false,
+        "useful_gain": false,
+        "no_regression": true,
+        "wrong_sql_nonincrease": true,
+        "lower_cpu_per_useful": true
+      },
+      "passed": false
+    },
+    "inkling3": {
+      "baseline": {
+        "cases": 24,
+        "candidate_exact_coverage": 2,
+        "lexical_exact": 2,
+        "none_exact": 22,
+        "gold_executable": 24,
+        "lexical_execution_match": 2,
+        "candidate_execution_coverage": 2
+      },
+      "arms": {
+        "full": {
+          "count": 24,
+          "exact": 8,
+          "exact_sql": 1,
+          "correct_none": 7,
+          "wrong_sql": 16,
+          "wrong_none": 0,
+          "execution_match": 2,
+          "raw_exact": 1,
+          "raw_invalid": 15,
+          "cpu_s": 909.3647999999998,
+          "tokens": 3088
+        },
+        "contract": {
+          "count": 24,
+          "exact": 11,
+          "exact_sql": 1,
+          "correct_none": 10,
+          "wrong_sql": 13,
+          "wrong_none": 0,
+          "execution_match": 2,
+          "raw_exact": 3,
+          "raw_invalid": 17,
+          "cpu_s": 745.1481999999999,
+          "tokens": 2339
+        }
+      },
+      "audit_cpu_s": 0.025316014,
+      "receipt": {
+        "exit": 0,
+        "wall_s": 289.77708481399986,
+        "cpu_s": 1657.222294,
+        "peak_rss_kib": 7553820
+      },
+      "useful_gains": 0,
+      "useful_regressions": 0,
+      "cpu_per_useful": {
+        "full": 909.3647999999998,
+        "contract": 745.1481999999999
+      },
+      "gates": {
+        "all_outputs": true,
+        "candidate_coverage": false,
+        "useful_gain": false,
+        "no_regression": true,
+        "wrong_sql_nonincrease": true,
+        "lower_cpu_per_useful": true
+      },
+      "passed": false
+    }
+  }
+}

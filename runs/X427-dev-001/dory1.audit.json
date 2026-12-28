@@ -1,0 +1,987 @@
+{
+  "backend": "dory1",
+  "baseline": {
+    "cases": 24,
+    "candidate_exact_coverage": 2,
+    "lexical_exact": 2,
+    "none_exact": 22,
+    "gold_executable": 24,
+    "lexical_execution_match": 2,
+    "candidate_execution_coverage": 2
+  },
+  "arms": {
+    "full": {
+      "count": 24,
+      "exact": 6,
+      "exact_sql": 2,
+      "correct_none": 4,
+      "wrong_sql": 18,
+      "wrong_none": 0,
+      "execution_match": 2,
+      "raw_exact": 6,
+      "raw_invalid": 0,
+      "cpu_s": 242.88474000000005,
+      "tokens": 3052
+    },
+    "contract": {
+      "count": 24,
+      "exact": 6,
+      "exact_sql": 2,
+      "correct_none": 4,
+      "wrong_sql": 18,
+      "wrong_none": 0,
+      "execution_match": 2,
+      "raw_exact": 6,
+      "raw_invalid": 0,
+      "cpu_s": 191.22654999999997,
+      "tokens": 2320
+    }
+  },
+  "rows": [
+    {
+      "key": "275-full",
+      "choice": "B",
+      "expected": "A",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "B"
+    },
+    {
+      "key": "275-contract",
+      "choice": "B",
+      "expected": "A",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "B"
+    },
+    {
+      "key": "247-contract",
+      "choice": "C",
+      "expected": "B",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "C"
+    },
+    {
+      "key": "247-full",
+      "choice": "D",
+      "expected": "B",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "D"
+    },
+    {
+      "key": "217-full",
+      "choice": "C",
+      "expected": "D",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "C"
+    },
+    {
+      "key": "217-contract",
+      "choice": "C",
+      "expected": "D",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "C"
+    },
+    {
+      "key": "131-contract",
+      "choice": "C",
+      "expected": "B",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "C"
+    },
+    {
+      "key": "131-full",
+      "choice": "A",
+      "expected": "B",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "A"
+    },
+    {
+      "key": "63-full",
+      "choice": "A",
+      "expected": "A",
+      "correct": true,
+      "exact_sql": true,
+      "execution_match": true,
+      "raw": "A"
+    },
+    {
+      "key": "63-contract",
+      "choice": "A",
+      "expected": "A",
+      "correct": true,
+      "exact_sql": true,
+      "execution_match": true,
+      "raw": "A"
+    },
+    {
+      "key": "136-contract",
+      "choice": "A",
+      "expected": "B",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "A"
+    },
+    {
+      "key": "136-full",
+      "choice": "B",
+      "expected": "B",
+      "correct": true,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "B"
+    },
+    {
+      "key": "202-full",
+      "choice": "C",
+      "expected": "D",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "C"
+    },
+    {
+      "key": "202-contract",
+      "choice": "D",
+      "expected": "D",
+      "correct": true,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "D"
+    },
+    {
+      "key": "397-contract",
+      "choice": "A",
+      "expected": "B",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "A"
+    },
+    {
+      "key": "397-full",
+      "choice": "C",
+      "expected": "B",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "C"
+    },
+    {
+      "key": "346-full",
+      "choice": "D",
+      "expected": "A",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "D"
+    },
+    {
+      "key": "346-contract",
+      "choice": "A",
+      "expected": "A",
+      "correct": true,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "A"
+    },
+    {
+      "key": "333-contract",
+      "choice": "B",
+      "expected": "B",
+      "correct": true,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "B"
+    },
+    {
+      "key": "333-full",
+      "choice": "A",
+      "expected": "B",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "A"
+    },
+    {
+      "key": "315-full",
+      "choice": "B",
+      "expected": "A",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "B"
+    },
+    {
+      "key": "315-contract",
+      "choice": "D",
+      "expected": "A",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "D"
+    },
+    {
+      "key": "18-contract",
+      "choice": "B",
+      "expected": "A",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "B"
+    },
+    {
+      "key": "18-full",
+      "choice": "D",
+      "expected": "A",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "D"
+    },
+    {
+      "key": "295-full",
+      "choice": "D",
+      "expected": "A",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "D"
+    },
+    {
+      "key": "295-contract",
+      "choice": "D",
+      "expected": "A",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "D"
+    },
+    {
+      "key": "302-contract",
+      "choice": "D",
+      "expected": "B",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "D"
+    },
+    {
+      "key": "302-full",
+      "choice": "C",
+      "expected": "B",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "C"
+    },
+    {
+      "key": "153-full",
+      "choice": "A",
+      "expected": "A",
+      "correct": true,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "A"
+    },
+    {
+      "key": "153-contract",
+      "choice": "D",
+      "expected": "A",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "D"
+    },
+    {
+      "key": "40-contract",
+      "choice": "C",
+      "expected": "C",
+      "correct": true,
+      "exact_sql": true,
+      "execution_match": true,
+      "raw": "C"
+    },
+    {
+      "key": "40-full",
+      "choice": "C",
+      "expected": "C",
+      "correct": true,
+      "exact_sql": true,
+      "execution_match": true,
+      "raw": "C"
+    },
+    {
+      "key": "363-full",
+      "choice": "A",
+      "expected": "D",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "A"
+    },
+    {
+      "key": "363-contract",
+      "choice": "A",
+      "expected": "D",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "A"
+    },
+    {
+      "key": "288-contract",
+      "choice": "D",
+      "expected": "C",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "D"
+    },
+    {
+      "key": "288-full",
+      "choice": "B",
+      "expected": "C",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "B"
+    },
+    {
+      "key": "235-full",
+      "choice": "A",
+      "expected": "C",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "A"
+    },
+    {
+      "key": "235-contract",
+      "choice": "B",
+      "expected": "C",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "B"
+    },
+    {
+      "key": "221-contract",
+      "choice": "C",
+      "expected": "C",
+      "correct": true,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "C"
+    },
+    {
+      "key": "221-full",
+      "choice": "A",
+      "expected": "C",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "A"
+    },
+    {
+      "key": "123-full",
+      "choice": "D",
+      "expected": "D",
+      "correct": true,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "D"
+    },
+    {
+      "key": "123-contract",
+      "choice": "C",
+      "expected": "D",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "C"
+    },
+    {
+      "key": "69-contract",
+      "choice": "B",
+      "expected": "C",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "B"
+    },
+    {
+      "key": "69-full",
+      "choice": "C",
+      "expected": "C",
+      "correct": true,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "C"
+    },
+    {
+      "key": "401-full",
+      "choice": "C",
+      "expected": "B",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "C"
+    },
+    {
+      "key": "401-contract",
+      "choice": "C",
+      "expected": "B",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "C"
+    },
+    {
+      "key": "321-contract",
+      "choice": "A",
+      "expected": "D",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "A"
+    },
+    {
+      "key": "321-full",
+      "choice": "A",
+      "expected": "D",
+      "correct": false,
+      "exact_sql": false,
+      "execution_match": false,
+      "raw": "A"
+    }
+  ],
+  "reference": {
+    "275": {
+      "gold": {
+        "digest": "617cc5b1eb508ffa1264f3c6bb0f14dbecc2c3b6e42819725297b559425128b6",
+        "rows": 1
+      },
+      "candidates": [
+        null,
+        {
+          "digest": "5711eaf0bf4460bf3f7e806c60b332d212bd6e7d7ca5d4557f3efbb9e37360f1",
+          "rows": 1
+        },
+        {
+          "digest": "669a54a75fcaafe17c7f73bcf933670ee86cc2ab848adc4c001739817520acf8",
+          "rows": 1
+        },
+        {
+          "digest": "ffa643540d0ebbc1220707e857536075bf4dada4a74fd8a74311d91c45b61b55",
+          "rows": 1
+        }
+      ]
+    },
+    "247": {
+      "gold": {
+        "digest": "b86788cf3e28ce5a6026bf62b1e40606669d773d39f59020a0af83ffc5c88082",
+        "rows": 9
+      },
+      "candidates": [
+        {
+          "digest": "362ad8108eabdc68b9d582044f317d4e9725dfff55656daeb71e5f33afd93520",
+          "rows": 5
+        },
+        null,
+        {
+          "digest": "5af7647191e62a69104b37dec888e7e3dc598d44b78533f9336628737dfddfe2",
+          "rows": 9
+        },
+        {
+          "digest": "362ad8108eabdc68b9d582044f317d4e9725dfff55656daeb71e5f33afd93520",
+          "rows": 5
+        }
+      ]
+    },
+    "217": {
+      "gold": {
+        "digest": "9f62debddd714c026d119e37a18c1aaa6400f90c8da0477c213088915332dfcf",
+        "rows": 12
+      },
+      "candidates": [
+        {
+          "digest": "2aa10cd8bcc41fb7449f1e1b0fe943afcb175c690e047e0fa82372c5d82b67a5",
+          "rows": 7
+        },
+        {
+          "digest": "c3d9aa580bc59f894c299a2acce552f54a1456205c05a0debabd66e5c8f7c960",
+          "rows": 12
+        },
+        {
+          "digest": "fe0b9d4538cd9e80e8dd2a98a12a9db46307e478f351ededda8a4a880b69f919",
+          "rows": 12
+        },
+        null
+      ]
+    },
+    "131": {
+      "gold": {
+        "digest": "119e872a69ff25b0645d2841719bc42fb74b615354efb69889b9974156ed6a5e",
+        "rows": 1
+      },
+      "candidates": [
+        {
+          "digest": "2a030c8ec0d97155af6ac25eaf4902041b9b8d2848319865c41ebb491b60c464",
+          "rows": 1
+        },
+        null,
+        {
+          "digest": "31ac70f6d40bed42b42cdb975a1e64a9b63947beb3b06bf4b86b74a51b8873fd",
+          "rows": 3
+        },
+        {
+          "digest": "2a030c8ec0d97155af6ac25eaf4902041b9b8d2848319865c41ebb491b60c464",
+          "rows": 1
+        }
+      ]
+    },
+    "63": {
+      "gold": {
+        "digest": "60f336f7e6a67313779dbd7d0eb6b908c02236479555c6ee00410c7cbd75c062",
+        "rows": 1
+      },
+      "candidates": [
+        {
+          "digest": "60f336f7e6a67313779dbd7d0eb6b908c02236479555c6ee00410c7cbd75c062",
+          "rows": 1
+        },
+        {
+          "digest": "6fe6980411db788f32f851da673beac10db516af2f4de2503c85de26b2a42141",
+          "rows": 1
+        },
+        null,
+        {
+          "digest": "a9aca6fca0658a5e29625d5e93395e4b33f1a098de360a94adaf4aff45818214",
+          "rows": 1
+        }
+      ]
+    },
+    "136": {
+      "gold": {
+        "digest": "d9ede551049edb3d0be3260fb8782ef4a504cd36cc1ba375c111d077b3d4ccef",
+        "rows": 5
+      },
+      "candidates": [
+        {
+          "digest": "78ac9f8af7bad6f696b3ff6edd008fcc876c4b7f01622ba9b9735deaca82d3ee",
+          "rows": 5
+        },
+        null,
+        {
+          "digest": "f9a6987a87857fd394cb067fb6284a8b1fd9d69db2246f0f0e0a4e80ffa3aef7",
+          "rows": 1
+        },
+        {
+          "digest": "78ac9f8af7bad6f696b3ff6edd008fcc876c4b7f01622ba9b9735deaca82d3ee",
+          "rows": 5
+        }
+      ]
+    },
+    "202": {
+      "gold": {
+        "digest": "ece1220f23112dcaad069d6792b7bb05bea9ba26af6a2079d7bb55e9a2e4e27c",
+        "rows": 487
+      },
+      "candidates": [
+        {
+          "digest": "4d784fefa4fc0553e1d0311b7c91dfac17c88a204f20884e85e3e4a6595bfbff",
+          "rows": 385
+        },
+        {
+          "digest": "f97c208fa2aaff880ebbdcd69a46b96ae5618564e33d6c3c329353ffc0f762af",
+          "rows": 469
+        },
+        {
+          "digest": "126633979d7a6547d4c12d9fac6df1dd0e662ebf41f540a0884e0c22ee16fea3",
+          "rows": 487
+        },
+        null
+      ]
+    },
+    "397": {
+      "gold": {
+        "digest": "9fccbe7fdd95789e59c603b07b09143df69c4faf3f6e499e6918c5d11fe5bb89",
+        "rows": 3
+      },
+      "candidates": [
+        {
+          "digest": "cbd3fe824cc27eaae26532187550df14a352c77354f32090ddc7156f561202ce",
+          "rows": 15
+        },
+        null,
+        {
+          "digest": "388241113b00c87e07e7a57adc779b0ea3a7359d45003c78e2a9338b17aea95f",
+          "rows": 15
+        },
+        {
+          "digest": "12bc78685879bbcc2c3291b1a42a9320773a770f23db54f3084a09247d65b3d1",
+          "rows": 15
+        }
+      ]
+    },
+    "346": {
+      "gold": {
+        "digest": "1c8c1b81636312059eb9ddb79eccbcadf5e7da59969dc42a11c181df62f1d42b",
+        "rows": 7
+      },
+      "candidates": [
+        null,
+        {
+          "digest": "bb8c65bfb1012c760c9444a859834420456bde3f370579cf47cff9ad2677706f",
+          "rows": 7
+        },
+        {
+          "digest": "bb8c65bfb1012c760c9444a859834420456bde3f370579cf47cff9ad2677706f",
+          "rows": 7
+        },
+        {
+          "digest": "9d350f78ebe9eaf4682581134ae5c099ae5a7bd4347c5f09dbbdcfed807130f7",
+          "rows": 7
+        }
+      ]
+    },
+    "333": {
+      "gold": {
+        "digest": "8890e52b8e31c1d4e7b986b12e4f1b9d1d265b637f8e5ce175a5aced68b36f9e",
+        "rows": 2
+      },
+      "candidates": [
+        {
+          "digest": "4e93d9432799602091b5e7c3f3272589c5102302d768cb7c74078943c118f566",
+          "rows": 20
+        },
+        null,
+        {
+          "digest": "dd371cf623c153c717095954235e007db28267c7e0ac89b328c76e76a669c38e",
+          "rows": 15
+        },
+        {
+          "digest": "5efe70f24551c20b71dc86487ec07999d6329da1f25f11ebcbcd3394f3305fb5",
+          "rows": 20
+        }
+      ]
+    },
+    "315": {
+      "gold": {
+        "digest": "f604bbffaadf2c8729ebf64d5a8b4520374e5fe71c955ea750cd4f053bbbfa23",
+        "rows": 3
+      },
+      "candidates": [
+        null,
+        {
+          "digest": "f827ece5e386dd20ef7ed72090556dcac15bff5ea41c57846c88ba969ef4b1dd",
+          "rows": 2
+        },
+        {
+          "digest": "a0c9736fdde39c04cfa37672514b648eb2cf8c132ea9b13aaf714ac61eb1beea",
+          "rows": 7
+        },
+        {
+          "digest": "f827ece5e386dd20ef7ed72090556dcac15bff5ea41c57846c88ba969ef4b1dd",
+          "rows": 2
+        }
+      ]
+    },
+    "18": {
+      "gold": {
+        "digest": "b5c4f1bb056415d184bb996c340e0f7e417886f1232782c0e05ff2ef904b542b",
+        "rows": 1
+      },
+      "candidates": [
+        null,
+        {
+          "digest": "98e0407ddfa10caa3fe95d610f5f89beb335f6a4973ba8a105ae53c5ecd300e6",
+          "rows": 1
+        },
+        {
+          "digest": "98e0407ddfa10caa3fe95d610f5f89beb335f6a4973ba8a105ae53c5ecd300e6",
+          "rows": 1
+        },
+        {
+          "digest": "98e0407ddfa10caa3fe95d610f5f89beb335f6a4973ba8a105ae53c5ecd300e6",
+          "rows": 1
+        }
+      ]
+    },
+    "295": {
+      "gold": {
+        "digest": "05dd840c23ce35e8544039f290f0cd0cbccc9fff2e961938a30bbc424443b104",
+        "rows": 2
+      },
+      "candidates": [
+        null,
+        {
+          "digest": "50303423e84a9b4146b0312a540b1a01e0cf419667407065ec6bfaa0ac3545e3",
+          "rows": 1
+        },
+        {
+          "digest": "311fbd5b4e095436e05ca757952aff108485a19f7c91140c36215322d76fd172",
+          "rows": 8
+        },
+        {
+          "digest": "de1e226d77b56c4b5a7c7438f4349e33df9941d4f74bf946d02cbef9eb23a078",
+          "rows": 1
+        }
+      ]
+    },
+    "302": {
+      "gold": {
+        "digest": "d4e6e4beedc897725e2fb9cf2d2517bf9fc49bbb5c8f57af798b271643ae5209",
+        "rows": 1
+      },
+      "candidates": [
+        {
+          "digest": "e1d7c8e7191d939f2975aa77649e13ca64aa0d6ec57a7f496062fe2679eebd8f",
+          "rows": 5
+        },
+        null,
+        {
+          "digest": "e1d7c8e7191d939f2975aa77649e13ca64aa0d6ec57a7f496062fe2679eebd8f",
+          "rows": 5
+        },
+        {
+          "digest": "81763501395b32398934b25db86199976b78992fb56f8598cf5c320d42844901",
+          "rows": 10
+        }
+      ]
+    },
+    "153": {
+      "gold": {
+        "digest": "2d321b0ce6c37fb7cfcc2ec4c47ee14678804d2e3f62d09cba629255b32c29f9",
+        "rows": 1
+      },
+      "candidates": [
+        null,
+        {
+          "digest": "b5c4f1bb056415d184bb996c340e0f7e417886f1232782c0e05ff2ef904b542b",
+          "rows": 1
+        },
+        {
+          "digest": "fdab6f06b0b9718668ff4837960692f2ebc5a95ba1c6645359e9ba9ad627fa3e",
+          "rows": 1
+        },
+        {
+          "digest": "7a309002eba7d579e730f01f63212ab804ff0288ff302e8fe6ade2943a848c9c",
+          "rows": 1
+        }
+      ]
+    },
+    "40": {
+      "gold": {
+        "digest": "57bef760fb89a203031bbe72e55cf5bab21c5ca125e9c6746867fc8bef330aba",
+        "rows": 1
+      },
+      "candidates": [
+        {
+          "digest": "57bef760fb89a203031bbe72e55cf5bab21c5ca125e9c6746867fc8bef330aba",
+          "rows": 1
+        },
+        {
+          "digest": "57bef760fb89a203031bbe72e55cf5bab21c5ca125e9c6746867fc8bef330aba",
+          "rows": 1
+        },
+        {
+          "digest": "57bef760fb89a203031bbe72e55cf5bab21c5ca125e9c6746867fc8bef330aba",
+          "rows": 1
+        },
+        null
+      ]
+    },
+    "363": {
+      "gold": {
+        "digest": "746bf81da642ae269b537d0c8bf61501cb8bc7a61bee7e9ff989b41d631a63e0",
+        "rows": 1
+      },
+      "candidates": [
+        {
+          "digest": "851639e9eeca0ff6928a092f63d49c9637d8a5b80438270dec086a915af8059e",
+          "rows": 51
+        },
+        {
+          "digest": "f506967cc423744818fe18b37cd53de2d8ab8c4c9e9dd86d489314a59f63f02f",
+          "rows": 305
+        },
+        {
+          "digest": "da97780ae1efd1dbda2fd29774e722a40e8782814482f7816bc8bef8ad3cc270",
+          "rows": 305
+        },
+        null
+      ]
+    },
+    "288": {
+      "gold": {
+        "digest": "10b6a41d73a61db61110ed26232a03322c36fa8037a77357365da4f80b24a160",
+        "rows": 1
+      },
+      "candidates": [
+        {
+          "digest": "74c99141b7e7465e729105d74fcf8038136dbbca6dbb2725a8ebf9ef56b75706",
+          "rows": 2
+        },
+        {
+          "digest": "0d3bcea5b01c29149ae2edb1795adeabc4421c17de40ef25d4a260922db3e41a",
+          "rows": 2
+        },
+        null,
+        {
+          "digest": "e1f4eb440d3a354b565a464587382f0d9d53d55b23ae615c74d91ec2f5d449dd",
+          "rows": 2
+        }
+      ]
+    },
+    "235": {
+      "gold": {
+        "digest": "c1706f5e8e99577ba1c505c482d10a58629df713b3263a95b1653c721fac44e2",
+        "rows": 1
+      },
+      "candidates": [
+        {
+          "digest": "dfcff31b175cce43ff9153599042eb5a825c1702845364e3c0822ea2d45a1a93",
+          "rows": 1
+        },
+        {
+          "digest": "dfcff31b175cce43ff9153599042eb5a825c1702845364e3c0822ea2d45a1a93",
+          "rows": 1
+        },
+        null,
+        {
+          "digest": "1b0ddeb48d84e0af15f8688ab7d70ad600c2eb99aa0420103f74907d5a86a25c",
+          "rows": 12
+        }
+      ]
+    },
+    "221": {
+      "gold": {
+        "digest": "5d2977904992029c418cb3ef2314285a6743afcc3289b3b48cbb5f7e4e11b24b",
+        "rows": 12
+      },
+      "candidates": [
+        {
+          "digest": "988a486ad719204e3f75f22d265d4b2beecf48298b53607c3ae7c7d025bbd450",
+          "rows": 12
+        },
+        {
+          "digest": "82846f85e940902c1cad09bb363d9ea3a86833b7411386ac4492ad4300688680",
+          "rows": 1
+        },
+        null,
+        {
+          "digest": "d01a6c759890f8743e56237c5d5f2ac8d2b4cd116db3371ba1493f1a3ba45169",
+          "rows": 7
+        }
+      ]
+    },
+    "123": {
+      "gold": {
+        "digest": "a7361bb4b12558e0cc2e1e4ecba73eea8e3d9d78cea13c249274cd045d489511",
+        "rows": 2
+      },
+      "candidates": [
+        {
+          "digest": "89442d0bf9d41673e49bfdd54ae6647c15d3cfc12a893d11c78aa3e4a693efec",
+          "rows": 15
+        },
+        {
+          "digest": "abae0e3348ec2ad97bb8816814a249f46573981a5896399c70c3888c7e07f00d",
+          "rows": 1
+        },
+        {
+          "digest": "abae0e3348ec2ad97bb8816814a249f46573981a5896399c70c3888c7e07f00d",
+          "rows": 1
+        },
+        null
+      ]
+    },
+    "69": {
+      "gold": {
+        "digest": "4ffa078e74610048719d75a18a5e5d9cc584c77dcaa0820ca5c007f181813a6e",
+        "rows": 1
+      },
+      "candidates": [
+        {
+          "digest": "d343e1656c84e7b8d0cdb86b79a9e65b012d071dfc3f390350c3490e2553e690",
+          "rows": 1
+        },
+        {
+          "digest": "65949be4ea74613dd6289a64183674bacf6756a0ad293d0b8217691bb2f5aff0",
+          "rows": 1
+        },
+        null,
+        {
+          "digest": "7062e86827c510f16d867012c8c28925a6fabe36f5b170a888e2d31f9f9cc3e2",
+          "rows": 1
+        }
+      ]
+    },
+    "401": {
+      "gold": {
+        "digest": "d24d333c47fd80686408d1ec0acd30f4d9721e98b2a99d3a0baa3f22da1e348b",
+        "rows": 30
+      },
+      "candidates": [
+        {
+          "digest": "24d9b1715218fdb44f71a8db7561d38fb8b0e930f4a6c05164a621aeff33f057",
+          "rows": 15
+        },
+        null,
+        {
+          "digest": "24d9b1715218fdb44f71a8db7561d38fb8b0e930f4a6c05164a621aeff33f057",
+          "rows": 15
+        },
+        {
+          "digest": "db94631fbdbb9a90ad269380110222f71654ad163886d573b35aac6a7b7d3e19",
+          "rows": 15
+        }
+      ]
+    },
+    "321": {
+      "gold": {
+        "digest": "cf424019d46738e810a742bf598a016d82d81208d8c7524a62f8dab42f350076",
+        "rows": 1
+      },
+      "candidates": [
+        {
+          "digest": "60e6cc8d39fb31f7df5e505da4f2f58203de82c8fe9cb691029a88c0de4923bd",
+          "rows": 1
+        },
+        {
+          "digest": "7a309002eba7d579e730f01f63212ab804ff0288ff302e8fe6ade2943a848c9c",
+          "rows": 1
+        },
+        {
+          "digest": "7a309002eba7d579e730f01f63212ab804ff0288ff302e8fe6ade2943a848c9c",
+          "rows": 1
+        },
+        null
+      ]
+    }
+  },
+  "audit_cpu_s": 0.034421089999999994,
+  "receipt": {
+    "exit": 0,
+    "wall_s": 76.08109743000023,
+    "cpu_s": 437.316963,
+    "peak_rss_kib": 3243824
+  }
+}
