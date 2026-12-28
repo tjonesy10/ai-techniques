@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [20:30 alphaXiv scan](research-scans/2026-12-28-2030.md): Keel CPU harness corroborates trace-first capacity substitution; typed correction state improves repeated-choice personalization but not changing-item transfer; graph next-step scores overstate rollout reliability. MobileLLM-R2 and Coco inform future model and text observer choices. Next fresh structured-query cohort with independent intent and source verification.
+
 - [Mixed-column source view repair](mixed-source-column-views.md): preserve raw values and stable explicit text/integer views with source and schema revision binding. Retrospective regression of all 12 X453 structural misses: 24 exact SQL reports, raw-only changes invalidate stale receipts, exact repeat. No language ranking or new held-out gain. Next fresh source-disjoint SUM/COUNT test, not retuning X453.
 
 - [X453 external numeric COUNT/SUM](../runs/X453-heldout-001/README.md): 82 fresh table-disjoint eligible, 70 supported (85.4%), 31 top1, 48 top5, 22 simulated corrections, 140 exact SQL reports and stale holds. Three of six gates; all 12 structural misses arise from mixed numeric/other source cells, and only five SUM cases. Fix raw+nullable typed views with focused regressions before fresh transfer; no model or real human.
