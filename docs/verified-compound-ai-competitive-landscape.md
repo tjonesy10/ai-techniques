@@ -76,3 +76,5 @@ The hypothesis fails if ordinary typed orchestration plus current engines is equ
 ## KiroLean, TAP, state-transfer audit and Leanified Hoare Logic (December 28 scan)
 
 [Primary-source comparative review](harness-contracts-and-transfer-audit.md): contract-mediated agent governance and Lean-assisted harness repair are already established research directions. TAP's held-out compliance and KiroLean's reported merged fixes are important comparators; neither establishes whole-system production refinement. Differentiate with durable evidence, scoped reconciliation, current authority, semantic acceptance and interoperable contracts rather than claiming a first formally verified agent harness.
+
+See [Ult Rust/Lean inference review](ult-rust-lean-inference.md) for the corrected RTX 3060 benchmark evidence, abstract proof scope and runtime correspondence opportunities.
