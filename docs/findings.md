@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 130 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 452 |
+| `experiments` | 453 |
 | `discoveries` | 56 |
-| `runs` | 447 |
-| `preregistrations` | 452 |
+| `runs` | 448 |
+| `preregistrations` | 453 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 452 (8 planned, 61 development completed, 47 held-out completed). Runs: 447 (436 completed, 10 aborted).
+Experiments: 453 (8 planned, 61 development completed, 47 held-out completed). Runs: 448 (437 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -512,3 +512,4 @@ A negative result is retained; it is not a missing experiment.
 | X450 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Naive first-listed proposal and shortlist-only confirmation | Correction-aware authenticated intent and live report integration | completed | not recorded | RUN-X450-dev-001 |
 | X451 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | First-ranked lexical plan and shortlist-only confirmation | External SQUALL text to correction-aware live table counts | completed | not recorded | RUN-X451-heldout-001 |
 | X452 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Listed-only confirmation over explicit typed catalog | Schema-addressed typed live reports with explicit correction | completed | not recorded | RUN-X452-dev-001 |
+| X453 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Top-five lexical proposal without typed correction | Fresh table-disjoint numeric count and sum schema transfer | completed | not recorded | RUN-X453-heldout-001 |

@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X453 external numeric COUNT/SUM](../runs/X453-heldout-001/README.md): 82 fresh table-disjoint eligible, 70 supported (85.4%), 31 top1, 48 top5, 22 simulated corrections, 140 exact SQL reports and stale holds. Three of six gates; all 12 structural misses arise from mixed numeric/other source cells, and only five SUM cases. Fix raw+nullable typed views with focused regressions before fresh transfer; no model or real human.
+
 - [Error-driven evaluation](error-driven-evaluation.md): retrospectively audited all 496 X451 source cases. Of 419 structurally inaccessible cases, 418 reference nonbinary columns; all 496 typed count plans fit X452. Only 417 have uniquely highest lexical score, with 59 tied and 20 lower. Prioritize fresh disjoint semantic proposal transfer, not another binary-projection evaluation.
 
 - [X452 schema-addressed reports](../runs/X452-dev-001/README.md): six gates; 64 synthetic histories, 4,728 typed plans, 320 exact reports, 704 holds and 64 schema rebindings. Independent fixture signer, not text understanding. Next fresh external numeric-equality/SUM queries and actual new-boundary crash tests.
