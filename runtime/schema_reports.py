@@ -50,9 +50,13 @@ def rows_ok(s,rows):
             and all(v is None or value_ok(v,t) for v,(_,t) in zip(r,s["columns"])) for r in rows))
 def plan_ok(s,p):
     if type(p) is not dict or set(p)!={"filter","value","agg","measure"}:return False
-    if type(p["filter"]) is not str or type(p["agg"]) is not str:return False
+    if type(p["agg"]) is not str:return False
     types=dict(s["columns"])
-    if p["filter"] not in types or not value_ok(p["value"],types[p["filter"]]):return False
+    # Explicit whole-table scope uses a distinct, signed null/null pair.
+    # Missing, misspelled or null-valued equality predicates do not widen scope.
+    if p["filter"] is None:
+        if p["value"] is not None:return False
+    elif type(p["filter"]) is not str or p["filter"] not in types or not value_ok(p["value"],types[p["filter"]]):return False
     return ((p["agg"]=="count" and p["measure"] is None) or
             (p["agg"]=="sum" and type(p["measure"]) is str and types.get(p["measure"])=="int"))
 def catalog(s,rows):
@@ -148,14 +152,18 @@ def eligible(c,task):
     return src,b
 
 def compute(c,src,b,task):
-    v,s,dig,rows=src;p=b["plan"];cols=[x[0] for x in s["columns"]];i=cols.index(p["filter"])
-    where=f"json_extract(payload,'$[{i}]') = ?"
-    selected=[r for r in rows if r[i]==p["value"]]
+    v,s,dig,rows=src;p=b["plan"];cols=[x[0] for x in s["columns"]]
+    if p["filter"] is None:
+        where="";params=();selected=rows
+    else:
+        i=cols.index(p["filter"])
+        where=f" WHERE json_extract(payload,'$[{i}]') = ?";params=(p["value"],)
+        selected=[r for r in rows if r[i]==p["value"]]
     if p["agg"]=="count":expr="COUNT(*)";expected=len(selected)
     else:
         j=cols.index(p["measure"]);expr=f"SUM(json_extract(payload,'$[{j}]'))"
         vals=[r[j] for r in selected if r[j] is not None];expected=sum(vals) if vals else None
-    value=c.execute("SELECT "+expr+" FROM source_rows WHERE "+where,(p["value"],)).fetchone()[0]
+    value=c.execute("SELECT "+expr+" FROM source_rows"+where,params).fetchone()[0]
     if type(value) is not type(expected) or value!=expected:raise ValueError("reference disagreement")
     report=dict(task=task,rev=b["rev"],version=v,schema=hash_of(s),source=dig,plan=p,value=value,approval=hash_of(b))
     return dict(report,receipt=hash_of(report))

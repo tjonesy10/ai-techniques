@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [Explicit whole-table report scope](whole-table-report-scope.md): typed null/null pair distinct from equality, zero/negative/null aggregation; 12 focused live reports, 320 previous receipts byte-identical. BIRD grammar preflight too sparse; remaining Spider database-disjoint whole-table annotations offer 17+7 SUM matches before bounds/dedup. Next freeze combined scope and test both scope and measure without supplying gold.
+
 - [Factored proposal repair](factored-report-proposals.md): exact top-five order preserved on 51 supported X454 traces; 154,690-plan cap failure repaired with 61,876 representatives and 11 finalists; explicit supplied literal repairs empty-source zero count. Four exact reports, stale/unsigned held, exact repeated trace. Retrospective, not new held-out accuracy. Next fresh SUM-rich workload and typed whole-table scope if needed.
 
 - [X454 Spider database transfer](../runs/X454-heldout-001/README.md): 53 fresh eligible cases, 51 supported (96.2%), 46 top5 (86.8%), 102 exact reports, five of six gates; only two SUM. One absent zero-count literal and one catalog-size bound. Next factored proposal ranking and explicit unobserved literals, no guessed enum equivalents; seek adequate SUM evidence.
