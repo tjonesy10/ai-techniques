@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 419 |
+| `experiments` | 420 |
 | `discoveries` | 51 |
 | `runs` | 414 |
-| `preregistrations` | 419 |
+| `preregistrations` | 420 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 419 (7 planned, 60 development completed, 47 held-out completed). Runs: 414 (403 completed, 10 aborted).
+Experiments: 420 (8 planned, 60 development completed, 47 held-out completed). Runs: 414 (403 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -479,3 +479,4 @@ A negative result is retained; it is not a missing experiment.
 | X417 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Cached settlement existence (modeled counterfactual), X415 post-dispatch fixture | Current read-authorized immutable receipt release | completed | not recorded | [protocol](verified-runtime-receipt-release.md) |
 | X418 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Ticket-only and naive notification-to-ticket, common worker and verifier | Proactive typed work discovery under noisy signals | completed | not recorded | [protocol](factory-signal-discovery.md) |
 | X419 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Final action and scalar value comparison on identical proposals | Analytics answer contracts and fault isolation | completed | not recorded | [protocol](analytics-contract-fault-isolation.md) |
+| X420 | — | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Original answer hash equality and exact typed slots | Counterfactual analytics answer checks on archived public queries | planned | — | planned; no run |
