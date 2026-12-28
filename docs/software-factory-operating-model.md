@@ -68,3 +68,5 @@ An autonomous worker must also discover work from authorized observations, not m
 - Freeze case expectations and a separately implemented observable-state checker before running. Include unseen combinations of signal types and negative candidate edits. Passing on typed synthetic events establishes neither real-world discovery nor general natural-language reasoning.
 
 This complements X375's release gate: a valid commit is not by itself evidence that the worker noticed the right problem. No new service or bot is required.
+
+[X418 initial typed signal replay](../runs/X418-dev-001/README.md) passed the narrow offline development gate: all 96 needed tasks recovered, 112 attempts versus 432 naive, zero extra attempts and 16 necessary questions. Both proactive policies used the same verifier; no question-count improvement. Next test incomplete streaming observations and claim invalidation.

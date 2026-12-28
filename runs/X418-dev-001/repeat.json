@@ -1,0 +1,29 @@
+{
+  "wall_s": 0.0743426349999936,
+  "child_cpu_s": 0.073446,
+  "exact_receipts": true,
+  "exact_audit": true,
+  "second_run_metrics": {
+    "wall_s": 0.0018915360000164583,
+    "cpu_s": 0.0018899049999999973,
+    "arm_worker_timing": {
+      "ticket": {
+        "cpu_s": 7.002600000000775e-05,
+        "wall_s": 8.197299962375837e-05
+      },
+      "naive": {
+        "cpu_s": 0.00043158199999999633,
+        "wall_s": 0.0004426159997592549
+      },
+      "typed": {
+        "cpu_s": 0.0003680389999999936,
+        "wall_s": 0.0003787930002090434
+      }
+    },
+    "checker_controls": [
+      true,
+      true,
+      true
+    ]
+  }
+}
