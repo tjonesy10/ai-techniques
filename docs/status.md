@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X436 held-out decision risk](../runs/X436-dev-001/README.md): 63,490 replay decisions across seven public model traces; four-way agreement 4.89% pooled risk, only 23/42 folds ≤5%, severe domain-specific errors; adaptive fails risk and correct-coverage gates. No blanket confidence authorization; independently check proposals, calibrate per domain.
+
+- [X435 authenticated settlement](../runs/X435-dev-001/README.md): 78 real local SQLite/Rust histories repeated exactly; four abrupt exits, two lock contentions, five malformed gate outputs and six immutable-row mutations. Local fixture, public HMAC keys only; not distributed exact-once. Next integrate untrusted proposal envelopes with typed acceptance and authority boundary.
+
 - [X434 Rust/Lean authenticated receipt gate](../runs/X434-dev-001/README.md): six abstract theorems (propext only), 16,384 identical decisions, eleven malformed and three corruption controls; all gates. Next actual trusted signature and revision snapshot adapter, provider-first SQLite and crash/revocation tests.
 
 - [X433 NESTful incremental](../runs/X433-dev-001/README.md): 64 actual Dory forwards on eight fresh cases; position constraints executable 5→8, numeric 1→1, feedback 0 numeric at 3.15x CPU; zero strict accepts in all arms. Four of six gates. Stop scaffold inflation; test competence first on different feasible text task, retain structural constraints.

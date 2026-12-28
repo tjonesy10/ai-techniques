@@ -1,0 +1,144 @@
+{
+  "source_pin": "c204bc98c2a0b2a6f5f01ed9d7434fe4cda82fa9",
+  "items": 1814,
+  "domains": [
+    "Factuality",
+    "Focus",
+    "Math",
+    "Precise IF",
+    "Safety",
+    "Ties"
+  ],
+  "models": 7,
+  "folds": 42,
+  "rows": 210,
+  "scored_policies": 63490,
+  "controls": 11,
+  "diagnostics": {
+    "jev": {
+      "recorded_attempts": 7257,
+      "invalid_attempts": 7,
+      "conflicting_success_requests": 0,
+      "valid_orderings": 7250,
+      "missing_or_invalid_orderings": 6
+    },
+    "jev114": {
+      "recorded_attempts": 7256,
+      "invalid_attempts": 6,
+      "conflicting_success_requests": 0,
+      "valid_orderings": 7250,
+      "missing_or_invalid_orderings": 6
+    },
+    "decisions": {
+      "recorded_attempts": 7256,
+      "invalid_attempts": 89,
+      "conflicting_success_requests": 0,
+      "valid_orderings": 7167,
+      "missing_or_invalid_orderings": 89
+    },
+    "clef-flash": {
+      "recorded_attempts": 8278,
+      "invalid_attempts": 1022,
+      "conflicting_success_requests": 0,
+      "valid_orderings": 7256,
+      "missing_or_invalid_orderings": 0
+    },
+    "msd1": {
+      "recorded_attempts": 7294,
+      "invalid_attempts": 38,
+      "conflicting_success_requests": 0,
+      "valid_orderings": 7256,
+      "missing_or_invalid_orderings": 0
+    },
+    "rune": {
+      "recorded_attempts": 7260,
+      "invalid_attempts": 4,
+      "conflicting_success_requests": 0,
+      "valid_orderings": 7256,
+      "missing_or_invalid_orderings": 0
+    },
+    "subq": {
+      "recorded_attempts": 7299,
+      "invalid_attempts": 43,
+      "conflicting_success_requests": 0,
+      "valid_orderings": 7256,
+      "missing_or_invalid_orderings": 0
+    }
+  },
+  "wall_s": 21.83254967800002,
+  "cpu_s": 21.816432508000002,
+  "aggregate": {
+    "first_unrestricted": {
+      "n": 12698,
+      "accepted": 12670,
+      "wrong": 3180,
+      "calls": 12698,
+      "risk": 0.2509865824782952,
+      "correct": 9490,
+      "correct_per_call": 0.7473617892581509,
+      "nonempty_folds": 42,
+      "risk_le5_folds": 7,
+      "risk_gt10_folds": 32
+    },
+    "one": {
+      "n": 12698,
+      "accepted": 4771,
+      "wrong": 250,
+      "calls": 12698,
+      "risk": 0.05239991616013415,
+      "correct": 4521,
+      "correct_per_call": 0.3560403213104426,
+      "nonempty_folds": 31,
+      "risk_le5_folds": 15,
+      "risk_gt10_folds": 8
+    },
+    "two": {
+      "n": 12698,
+      "accepted": 5143,
+      "wrong": 271,
+      "calls": 25396,
+      "risk": 0.052692980750534704,
+      "correct": 4872,
+      "correct_per_call": 0.1918412348401323,
+      "nonempty_folds": 33,
+      "risk_le5_folds": 16,
+      "risk_gt10_folds": 6
+    },
+    "four": {
+      "n": 12698,
+      "accepted": 5970,
+      "wrong": 292,
+      "calls": 50792,
+      "risk": 0.048911222780569516,
+      "correct": 5678,
+      "correct_per_call": 0.1117892581508899,
+      "nonempty_folds": 40,
+      "risk_le5_folds": 23,
+      "risk_gt10_folds": 8
+    },
+    "adaptive": {
+      "n": 12698,
+      "accepted": 5251,
+      "wrong": 311,
+      "calls": 22131,
+      "risk": 0.059226813940201864,
+      "correct": 4940,
+      "correct_per_call": 0.22321630292350098,
+      "nonempty_folds": 33,
+      "risk_le5_folds": 15,
+      "risk_gt10_folds": 9
+    }
+  },
+  "adaptive_correct_vs_best_fixed": 0.8700246565692145,
+  "repeat_exact": true,
+  "repeat_wall_s": 20.640601315000026,
+  "folds_sha256": "0bc9316d0bbc893c306e933567dbfa3fee6d6ca5e7d0b86c3756f2774c8c5a21",
+  "gates": {
+    "census": true,
+    "audit_controls": true,
+    "transfer_risk": false,
+    "correct_and_calls": false,
+    "worst_domain": false,
+    "repeat": true
+  }
+}

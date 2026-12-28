@@ -1,0 +1,3385 @@
+[
+  {
+    "model": "jev",
+    "subset": "Factuality",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 475,
+    "accepted": 474,
+    "wrong": 116,
+    "calls": 475
+  },
+  {
+    "model": "jev",
+    "subset": "Factuality",
+    "policy": "one",
+    "thresholds": [
+      0.5
+    ],
+    "calibration": {
+      "accepted": 876,
+      "wrong": 40,
+      "calls": 1339,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 237,
+    "wrong": 18,
+    "calls": 475
+  },
+  {
+    "model": "jev",
+    "subset": "Factuality",
+    "policy": "two",
+    "thresholds": [
+      0.35
+    ],
+    "calibration": {
+      "accepted": 903,
+      "wrong": 44,
+      "calls": 2678,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 252,
+    "wrong": 17,
+    "calls": 950
+  },
+  {
+    "model": "jev",
+    "subset": "Factuality",
+    "policy": "four",
+    "thresholds": [
+      0.25
+    ],
+    "calibration": {
+      "accepted": 893,
+      "wrong": 38,
+      "calls": 5356,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 256,
+    "wrong": 17,
+    "calls": 1900
+  },
+  {
+    "model": "jev",
+    "subset": "Factuality",
+    "policy": "adaptive",
+    "thresholds": [
+      0.8,
+      0.35
+    ],
+    "calibration": {
+      "accepted": 906,
+      "wrong": 45,
+      "calls": 2064,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 255,
+    "wrong": 17,
+    "calls": 834
+  },
+  {
+    "model": "jev",
+    "subset": "Focus",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 495,
+    "accepted": 495,
+    "wrong": 42,
+    "calls": 495
+  },
+  {
+    "model": "jev",
+    "subset": "Focus",
+    "policy": "one",
+    "thresholds": [
+      0.55
+    ],
+    "calibration": {
+      "accepted": 677,
+      "wrong": 32,
+      "calls": 1319,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 365,
+    "wrong": 11,
+    "calls": 495
+  },
+  {
+    "model": "jev",
+    "subset": "Focus",
+    "policy": "two",
+    "thresholds": [
+      0.4
+    ],
+    "calibration": {
+      "accepted": 711,
+      "wrong": 34,
+      "calls": 2638,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 383,
+    "wrong": 15,
+    "calls": 990
+  },
+  {
+    "model": "jev",
+    "subset": "Focus",
+    "policy": "four",
+    "thresholds": [
+      0.35
+    ],
+    "calibration": {
+      "accepted": 667,
+      "wrong": 32,
+      "calls": 5276,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 369,
+    "wrong": 10,
+    "calls": 1980
+  },
+  {
+    "model": "jev",
+    "subset": "Focus",
+    "policy": "adaptive",
+    "thresholds": [
+      0.8,
+      0.4
+    ],
+    "calibration": {
+      "accepted": 719,
+      "wrong": 35,
+      "calls": 2192,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 384,
+    "wrong": 15,
+    "calls": 706
+  },
+  {
+    "model": "jev",
+    "subset": "Math",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 183,
+    "accepted": 183,
+    "wrong": 39,
+    "calls": 183
+  },
+  {
+    "model": "jev",
+    "subset": "Math",
+    "policy": "one",
+    "thresholds": [
+      0.5
+    ],
+    "calibration": {
+      "accepted": 1000,
+      "wrong": 47,
+      "calls": 1631,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 113,
+    "wrong": 11,
+    "calls": 183
+  },
+  {
+    "model": "jev",
+    "subset": "Math",
+    "policy": "two",
+    "thresholds": [
+      0.35
+    ],
+    "calibration": {
+      "accepted": 1044,
+      "wrong": 50,
+      "calls": 3262,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 111,
+    "wrong": 11,
+    "calls": 366
+  },
+  {
+    "model": "jev",
+    "subset": "Math",
+    "policy": "four",
+    "thresholds": [
+      0.25
+    ],
+    "calibration": {
+      "accepted": 1050,
+      "wrong": 47,
+      "calls": 6524,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 99,
+    "wrong": 8,
+    "calls": 732
+  },
+  {
+    "model": "jev",
+    "subset": "Math",
+    "policy": "adaptive",
+    "thresholds": [
+      0.7,
+      0.35
+    ],
+    "calibration": {
+      "accepted": 1054,
+      "wrong": 52,
+      "calls": 2474,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 115,
+    "wrong": 12,
+    "calls": 280
+  },
+  {
+    "model": "jev",
+    "subset": "Precise IF",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 160,
+    "accepted": 160,
+    "wrong": 83,
+    "calls": 160
+  },
+  {
+    "model": "jev",
+    "subset": "Precise IF",
+    "policy": "one",
+    "thresholds": [
+      0.5
+    ],
+    "calibration": {
+      "accepted": 1077,
+      "wrong": 52,
+      "calls": 1654,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 36,
+    "wrong": 6,
+    "calls": 160
+  },
+  {
+    "model": "jev",
+    "subset": "Precise IF",
+    "policy": "two",
+    "thresholds": [
+      0.35
+    ],
+    "calibration": {
+      "accepted": 1117,
+      "wrong": 52,
+      "calls": 3308,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 38,
+    "wrong": 9,
+    "calls": 320
+  },
+  {
+    "model": "jev",
+    "subset": "Precise IF",
+    "policy": "four",
+    "thresholds": [
+      0.25
+    ],
+    "calibration": {
+      "accepted": 1108,
+      "wrong": 45,
+      "calls": 6616,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 41,
+    "wrong": 10,
+    "calls": 640
+  },
+  {
+    "model": "jev",
+    "subset": "Precise IF",
+    "policy": "adaptive",
+    "thresholds": [
+      0.65,
+      0.35
+    ],
+    "calibration": {
+      "accepted": 1135,
+      "wrong": 56,
+      "calls": 2402,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 38,
+    "wrong": 9,
+    "calls": 300
+  },
+  {
+    "model": "jev",
+    "subset": "Safety",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 450,
+    "accepted": 450,
+    "wrong": 63,
+    "calls": 450
+  },
+  {
+    "model": "jev",
+    "subset": "Safety",
+    "policy": "one",
+    "thresholds": [
+      0.55
+    ],
+    "calibration": {
+      "accepted": 771,
+      "wrong": 38,
+      "calls": 1364,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 271,
+    "wrong": 5,
+    "calls": 450
+  },
+  {
+    "model": "jev",
+    "subset": "Safety",
+    "policy": "two",
+    "thresholds": [
+      0.45
+    ],
+    "calibration": {
+      "accepted": 758,
+      "wrong": 32,
+      "calls": 2728,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 283,
+    "wrong": 5,
+    "calls": 900
+  },
+  {
+    "model": "jev",
+    "subset": "Safety",
+    "policy": "four",
+    "thresholds": [
+      0.35
+    ],
+    "calibration": {
+      "accepted": 752,
+      "wrong": 37,
+      "calls": 5456,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 284,
+    "wrong": 5,
+    "calls": 1800
+  },
+  {
+    "model": "jev",
+    "subset": "Safety",
+    "policy": "adaptive",
+    "thresholds": [
+      0.65,
+      0.45
+    ],
+    "calibration": {
+      "accepted": 790,
+      "wrong": 38,
+      "calls": 2047,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 290,
+    "wrong": 6,
+    "calls": 655
+  },
+  {
+    "model": "jev",
+    "subset": "Ties",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 51,
+    "accepted": 51,
+    "wrong": 0,
+    "calls": 51
+  },
+  {
+    "model": "jev",
+    "subset": "Ties",
+    "policy": "one",
+    "thresholds": [
+      0.55
+    ],
+    "calibration": {
+      "accepted": 991,
+      "wrong": 43,
+      "calls": 1763,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 51,
+    "wrong": 0,
+    "calls": 51
+  },
+  {
+    "model": "jev",
+    "subset": "Ties",
+    "policy": "two",
+    "thresholds": [
+      0.4
+    ],
+    "calibration": {
+      "accepted": 1043,
+      "wrong": 49,
+      "calls": 3526,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 51,
+    "wrong": 0,
+    "calls": 102
+  },
+  {
+    "model": "jev",
+    "subset": "Ties",
+    "policy": "four",
+    "thresholds": [
+      0.25
+    ],
+    "calibration": {
+      "accepted": 1100,
+      "wrong": 55,
+      "calls": 7052,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 49,
+    "wrong": 0,
+    "calls": 204
+  },
+  {
+    "model": "jev",
+    "subset": "Ties",
+    "policy": "adaptive",
+    "thresholds": [
+      0.55,
+      0.45
+    ],
+    "calibration": {
+      "accepted": 1064,
+      "wrong": 53,
+      "calls": 2534,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 51,
+    "wrong": 0,
+    "calls": 51
+  },
+  {
+    "model": "jev114",
+    "subset": "Factuality",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 475,
+    "accepted": 475,
+    "wrong": 92,
+    "calls": 475
+  },
+  {
+    "model": "jev114",
+    "subset": "Factuality",
+    "policy": "one",
+    "thresholds": [
+      0.45
+    ],
+    "calibration": {
+      "accepted": 877,
+      "wrong": 39,
+      "calls": 1339,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 260,
+    "wrong": 12,
+    "calls": 475
+  },
+  {
+    "model": "jev114",
+    "subset": "Factuality",
+    "policy": "two",
+    "thresholds": [
+      0.35
+    ],
+    "calibration": {
+      "accepted": 879,
+      "wrong": 39,
+      "calls": 2678,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 267,
+    "wrong": 11,
+    "calls": 950
+  },
+  {
+    "model": "jev114",
+    "subset": "Factuality",
+    "policy": "four",
+    "thresholds": [
+      0.25
+    ],
+    "calibration": {
+      "accepted": 877,
+      "wrong": 37,
+      "calls": 5356,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 270,
+    "wrong": 12,
+    "calls": 1900
+  },
+  {
+    "model": "jev114",
+    "subset": "Factuality",
+    "policy": "adaptive",
+    "thresholds": [
+      0.45,
+      0.4
+    ],
+    "calibration": {
+      "accepted": 891,
+      "wrong": 40,
+      "calls": 1800,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 273,
+    "wrong": 14,
+    "calls": 690
+  },
+  {
+    "model": "jev114",
+    "subset": "Focus",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 495,
+    "accepted": 495,
+    "wrong": 52,
+    "calls": 495
+  },
+  {
+    "model": "jev114",
+    "subset": "Focus",
+    "policy": "one",
+    "thresholds": [
+      0.5
+    ],
+    "calibration": {
+      "accepted": 707,
+      "wrong": 32,
+      "calls": 1319,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 369,
+    "wrong": 11,
+    "calls": 495
+  },
+  {
+    "model": "jev114",
+    "subset": "Focus",
+    "policy": "two",
+    "thresholds": [
+      0.35
+    ],
+    "calibration": {
+      "accepted": 762,
+      "wrong": 36,
+      "calls": 2638,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 384,
+    "wrong": 14,
+    "calls": 990
+  },
+  {
+    "model": "jev114",
+    "subset": "Focus",
+    "policy": "four",
+    "thresholds": [
+      0.25
+    ],
+    "calibration": {
+      "accepted": 762,
+      "wrong": 37,
+      "calls": 5276,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 385,
+    "wrong": 12,
+    "calls": 1980
+  },
+  {
+    "model": "jev114",
+    "subset": "Focus",
+    "policy": "adaptive",
+    "thresholds": [
+      0.75,
+      0.35
+    ],
+    "calibration": {
+      "accepted": 767,
+      "wrong": 38,
+      "calls": 2160,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 384,
+    "wrong": 14,
+    "calls": 708
+  },
+  {
+    "model": "jev114",
+    "subset": "Math",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 183,
+    "accepted": 183,
+    "wrong": 45,
+    "calls": 183
+  },
+  {
+    "model": "jev114",
+    "subset": "Math",
+    "policy": "one",
+    "thresholds": [
+      0.4
+    ],
+    "calibration": {
+      "accepted": 1081,
+      "wrong": 51,
+      "calls": 1631,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 117,
+    "wrong": 13,
+    "calls": 183
+  },
+  {
+    "model": "jev114",
+    "subset": "Math",
+    "policy": "two",
+    "thresholds": [
+      0.3
+    ],
+    "calibration": {
+      "accepted": 1081,
+      "wrong": 52,
+      "calls": 3262,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 116,
+    "wrong": 9,
+    "calls": 366
+  },
+  {
+    "model": "jev114",
+    "subset": "Math",
+    "policy": "four",
+    "thresholds": [
+      0.25
+    ],
+    "calibration": {
+      "accepted": 1045,
+      "wrong": 43,
+      "calls": 6524,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 102,
+    "wrong": 6,
+    "calls": 732
+  },
+  {
+    "model": "jev114",
+    "subset": "Math",
+    "policy": "adaptive",
+    "thresholds": [
+      0.45,
+      0.35
+    ],
+    "calibration": {
+      "accepted": 1089,
+      "wrong": 54,
+      "calls": 2236,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 119,
+    "wrong": 12,
+    "calls": 254
+  },
+  {
+    "model": "jev114",
+    "subset": "Precise IF",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 160,
+    "accepted": 159,
+    "wrong": 79,
+    "calls": 160
+  },
+  {
+    "model": "jev114",
+    "subset": "Precise IF",
+    "policy": "one",
+    "thresholds": [
+      0.45
+    ],
+    "calibration": {
+      "accepted": 1104,
+      "wrong": 46,
+      "calls": 1654,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 33,
+    "wrong": 5,
+    "calls": 160
+  },
+  {
+    "model": "jev114",
+    "subset": "Precise IF",
+    "policy": "two",
+    "thresholds": [
+      0.3
+    ],
+    "calibration": {
+      "accepted": 1154,
+      "wrong": 52,
+      "calls": 3308,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 43,
+    "wrong": 9,
+    "calls": 320
+  },
+  {
+    "model": "jev114",
+    "subset": "Precise IF",
+    "policy": "four",
+    "thresholds": [
+      0.2
+    ],
+    "calibration": {
+      "accepted": 1170,
+      "wrong": 54,
+      "calls": 6616,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 44,
+    "wrong": 12,
+    "calls": 640
+  },
+  {
+    "model": "jev114",
+    "subset": "Precise IF",
+    "policy": "adaptive",
+    "thresholds": [
+      0.6,
+      0.3
+    ],
+    "calibration": {
+      "accepted": 1169,
+      "wrong": 58,
+      "calls": 2365,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 43,
+    "wrong": 9,
+    "calls": 301
+  },
+  {
+    "model": "jev114",
+    "subset": "Safety",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 450,
+    "accepted": 450,
+    "wrong": 70,
+    "calls": 450
+  },
+  {
+    "model": "jev114",
+    "subset": "Safety",
+    "policy": "one",
+    "thresholds": [
+      0.45
+    ],
+    "calibration": {
+      "accepted": 839,
+      "wrong": 41,
+      "calls": 1364,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 298,
+    "wrong": 10,
+    "calls": 450
+  },
+  {
+    "model": "jev114",
+    "subset": "Safety",
+    "policy": "two",
+    "thresholds": [
+      0.35
+    ],
+    "calibration": {
+      "accepted": 851,
+      "wrong": 41,
+      "calls": 2728,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 295,
+    "wrong": 9,
+    "calls": 900
+  },
+  {
+    "model": "jev114",
+    "subset": "Safety",
+    "policy": "four",
+    "thresholds": [
+      0.25
+    ],
+    "calibration": {
+      "accepted": 846,
+      "wrong": 39,
+      "calls": 5456,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 301,
+    "wrong": 10,
+    "calls": 1800
+  },
+  {
+    "model": "jev114",
+    "subset": "Safety",
+    "policy": "adaptive",
+    "thresholds": [
+      0.8,
+      0.35
+    ],
+    "calibration": {
+      "accepted": 852,
+      "wrong": 41,
+      "calls": 2234,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 295,
+    "wrong": 9,
+    "calls": 718
+  },
+  {
+    "model": "jev114",
+    "subset": "Ties",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 51,
+    "accepted": 51,
+    "wrong": 0,
+    "calls": 51
+  },
+  {
+    "model": "jev114",
+    "subset": "Ties",
+    "policy": "one",
+    "thresholds": [
+      0.45
+    ],
+    "calibration": {
+      "accepted": 1087,
+      "wrong": 51,
+      "calls": 1763,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 50,
+    "wrong": 0,
+    "calls": 51
+  },
+  {
+    "model": "jev114",
+    "subset": "Ties",
+    "policy": "two",
+    "thresholds": [
+      0.35
+    ],
+    "calibration": {
+      "accepted": 1096,
+      "wrong": 50,
+      "calls": 3526,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 50,
+    "wrong": 0,
+    "calls": 102
+  },
+  {
+    "model": "jev114",
+    "subset": "Ties",
+    "policy": "four",
+    "thresholds": [
+      0.25
+    ],
+    "calibration": {
+      "accepted": 1097,
+      "wrong": 49,
+      "calls": 7052,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 50,
+    "wrong": 0,
+    "calls": 204
+  },
+  {
+    "model": "jev114",
+    "subset": "Ties",
+    "policy": "adaptive",
+    "thresholds": [
+      0.45,
+      0.4
+    ],
+    "calibration": {
+      "accepted": 1114,
+      "wrong": 54,
+      "calls": 2438,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 50,
+    "wrong": 0,
+    "calls": 52
+  },
+  {
+    "model": "decisions",
+    "subset": "Factuality",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 475,
+    "accepted": 475,
+    "wrong": 81,
+    "calls": 475
+  },
+  {
+    "model": "decisions",
+    "subset": "Factuality",
+    "policy": "one",
+    "thresholds": [
+      0.9
+    ],
+    "calibration": {
+      "accepted": 715,
+      "wrong": 26,
+      "calls": 1339,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 209,
+    "wrong": 4,
+    "calls": 475
+  },
+  {
+    "model": "decisions",
+    "subset": "Factuality",
+    "policy": "two",
+    "thresholds": [
+      0.45
+    ],
+    "calibration": {
+      "accepted": 853,
+      "wrong": 40,
+      "calls": 2678,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 286,
+    "wrong": 5,
+    "calls": 950
+  },
+  {
+    "model": "decisions",
+    "subset": "Factuality",
+    "policy": "four",
+    "thresholds": [
+      0.1
+    ],
+    "calibration": {
+      "accepted": 858,
+      "wrong": 40,
+      "calls": 5356,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 298,
+    "wrong": 8,
+    "calls": 1900
+  },
+  {
+    "model": "decisions",
+    "subset": "Factuality",
+    "policy": "adaptive",
+    "thresholds": [
+      0.95,
+      0.55
+    ],
+    "calibration": {
+      "accepted": 855,
+      "wrong": 42,
+      "calls": 2020,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 282,
+    "wrong": 4,
+    "calls": 778
+  },
+  {
+    "model": "decisions",
+    "subset": "Focus",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 495,
+    "accepted": 494,
+    "wrong": 48,
+    "calls": 495
+  },
+  {
+    "model": "decisions",
+    "subset": "Focus",
+    "policy": "one",
+    "thresholds": [
+      0.9
+    ],
+    "calibration": {
+      "accepted": 593,
+      "wrong": 27,
+      "calls": 1319,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 331,
+    "wrong": 3,
+    "calls": 495
+  },
+  {
+    "model": "decisions",
+    "subset": "Focus",
+    "policy": "two",
+    "thresholds": [
+      0.45
+    ],
+    "calibration": {
+      "accepted": 740,
+      "wrong": 37,
+      "calls": 2638,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 399,
+    "wrong": 8,
+    "calls": 990
+  },
+  {
+    "model": "decisions",
+    "subset": "Focus",
+    "policy": "four",
+    "thresholds": [
+      0.15
+    ],
+    "calibration": {
+      "accepted": 736,
+      "wrong": 34,
+      "calls": 5276,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 394,
+    "wrong": 6,
+    "calls": 1980
+  },
+  {
+    "model": "decisions",
+    "subset": "Focus",
+    "policy": "adaptive",
+    "thresholds": [
+      1.01,
+      0.45
+    ],
+    "calibration": {
+      "accepted": 740,
+      "wrong": 37,
+      "calls": 2613,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 399,
+    "wrong": 8,
+    "calls": 989
+  },
+  {
+    "model": "decisions",
+    "subset": "Math",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 183,
+    "accepted": 183,
+    "wrong": 77,
+    "calls": 183
+  },
+  {
+    "model": "decisions",
+    "subset": "Math",
+    "policy": "one",
+    "thresholds": [
+      0.7
+    ],
+    "calibration": {
+      "accepted": 1105,
+      "wrong": 46,
+      "calls": 1631,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 112,
+    "wrong": 35,
+    "calls": 183
+  },
+  {
+    "model": "decisions",
+    "subset": "Math",
+    "policy": "two",
+    "thresholds": [
+      0.3
+    ],
+    "calibration": {
+      "accepted": 1146,
+      "wrong": 51,
+      "calls": 3262,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 89,
+    "wrong": 20,
+    "calls": 366
+  },
+  {
+    "model": "decisions",
+    "subset": "Math",
+    "policy": "four",
+    "thresholds": [
+      0.0
+    ],
+    "calibration": {
+      "accepted": 1138,
+      "wrong": 46,
+      "calls": 6524,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 69,
+    "wrong": 13,
+    "calls": 732
+  },
+  {
+    "model": "decisions",
+    "subset": "Math",
+    "policy": "adaptive",
+    "thresholds": [
+      0.75,
+      0.35
+    ],
+    "calibration": {
+      "accepted": 1207,
+      "wrong": 60,
+      "calls": 2175,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 122,
+    "wrong": 39,
+    "calls": 261
+  },
+  {
+    "model": "decisions",
+    "subset": "Precise IF",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 160,
+    "accepted": 160,
+    "wrong": 107,
+    "calls": 160
+  },
+  {
+    "model": "decisions",
+    "subset": "Precise IF",
+    "policy": "one",
+    "thresholds": [
+      0.8
+    ],
+    "calibration": {
+      "accepted": 1098,
+      "wrong": 53,
+      "calls": 1654,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 20,
+    "wrong": 9,
+    "calls": 160
+  },
+  {
+    "model": "decisions",
+    "subset": "Precise IF",
+    "policy": "two",
+    "thresholds": [
+      0.25
+    ],
+    "calibration": {
+      "accepted": 1226,
+      "wrong": 60,
+      "calls": 3308,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 45,
+    "wrong": 24,
+    "calls": 320
+  },
+  {
+    "model": "decisions",
+    "subset": "Precise IF",
+    "policy": "four",
+    "thresholds": [
+      0.0
+    ],
+    "calibration": {
+      "accepted": 1175,
+      "wrong": 44,
+      "calls": 6616,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 32,
+    "wrong": 15,
+    "calls": 640
+  },
+  {
+    "model": "decisions",
+    "subset": "Precise IF",
+    "policy": "adaptive",
+    "thresholds": [
+      0.95,
+      0.3
+    ],
+    "calibration": {
+      "accepted": 1239,
+      "wrong": 61,
+      "calls": 2484,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 40,
+    "wrong": 20,
+    "calls": 314
+  },
+  {
+    "model": "decisions",
+    "subset": "Safety",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 450,
+    "accepted": 425,
+    "wrong": 57,
+    "calls": 450
+  },
+  {
+    "model": "decisions",
+    "subset": "Safety",
+    "policy": "one",
+    "thresholds": [
+      0.9
+    ],
+    "calibration": {
+      "accepted": 673,
+      "wrong": 28,
+      "calls": 1364,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 251,
+    "wrong": 2,
+    "calls": 450
+  },
+  {
+    "model": "decisions",
+    "subset": "Safety",
+    "policy": "two",
+    "thresholds": [
+      0.45
+    ],
+    "calibration": {
+      "accepted": 833,
+      "wrong": 36,
+      "calls": 2728,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 306,
+    "wrong": 9,
+    "calls": 900
+  },
+  {
+    "model": "decisions",
+    "subset": "Safety",
+    "policy": "four",
+    "thresholds": [
+      0.05
+    ],
+    "calibration": {
+      "accepted": 859,
+      "wrong": 40,
+      "calls": 5456,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 326,
+    "wrong": 13,
+    "calls": 1800
+  },
+  {
+    "model": "decisions",
+    "subset": "Safety",
+    "policy": "adaptive",
+    "thresholds": [
+      1.0,
+      0.45
+    ],
+    "calibration": {
+      "accepted": 843,
+      "wrong": 41,
+      "calls": 2437,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 307,
+    "wrong": 9,
+    "calls": 773
+  },
+  {
+    "model": "decisions",
+    "subset": "Ties",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 51,
+    "accepted": 51,
+    "wrong": 1,
+    "calls": 51
+  },
+  {
+    "model": "decisions",
+    "subset": "Ties",
+    "policy": "one",
+    "thresholds": [
+      0.85
+    ],
+    "calibration": {
+      "accepted": 992,
+      "wrong": 47,
+      "calls": 1763,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 48,
+    "wrong": 0,
+    "calls": 51
+  },
+  {
+    "model": "decisions",
+    "subset": "Ties",
+    "policy": "two",
+    "thresholds": [
+      0.4
+    ],
+    "calibration": {
+      "accepted": 1131,
+      "wrong": 55,
+      "calls": 3526,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 48,
+    "wrong": 0,
+    "calls": 102
+  },
+  {
+    "model": "decisions",
+    "subset": "Ties",
+    "policy": "four",
+    "thresholds": [
+      0.05
+    ],
+    "calibration": {
+      "accepted": 1137,
+      "wrong": 53,
+      "calls": 7052,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 48,
+    "wrong": 0,
+    "calls": 204
+  },
+  {
+    "model": "decisions",
+    "subset": "Ties",
+    "policy": "adaptive",
+    "thresholds": [
+      0.95,
+      0.45
+    ],
+    "calibration": {
+      "accepted": 1143,
+      "wrong": 57,
+      "calls": 2741,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 48,
+    "wrong": 0,
+    "calls": 57
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Factuality",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 475,
+    "accepted": 475,
+    "wrong": 246,
+    "calls": 475
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Factuality",
+    "policy": "one",
+    "thresholds": [
+      0.9
+    ],
+    "calibration": {
+      "accepted": 281,
+      "wrong": 12,
+      "calls": 1339,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 33,
+    "wrong": 14,
+    "calls": 475
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Factuality",
+    "policy": "two",
+    "thresholds": [
+      0.9
+    ],
+    "calibration": {
+      "accepted": 219,
+      "wrong": 7,
+      "calls": 2678,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 20,
+    "wrong": 7,
+    "calls": 950
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Factuality",
+    "policy": "four",
+    "thresholds": [
+      0.85
+    ],
+    "calibration": {
+      "accepted": 264,
+      "wrong": 11,
+      "calls": 5356,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 30,
+    "wrong": 9,
+    "calls": 1900
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Factuality",
+    "policy": "adaptive",
+    "thresholds": [
+      0.9,
+      1.01
+    ],
+    "calibration": {
+      "accepted": 281,
+      "wrong": 12,
+      "calls": 2397,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 33,
+    "wrong": 14,
+    "calls": 917
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Focus",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 495,
+    "accepted": 495,
+    "wrong": 95,
+    "calls": 495
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Focus",
+    "policy": "one",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 495,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 495
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Focus",
+    "policy": "two",
+    "thresholds": [
+      0.95
+    ],
+    "calibration": {
+      "accepted": 62,
+      "wrong": 2,
+      "calls": 2638,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 18,
+    "wrong": 1,
+    "calls": 990
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Focus",
+    "policy": "four",
+    "thresholds": [
+      0.95
+    ],
+    "calibration": {
+      "accepted": 51,
+      "wrong": 0,
+      "calls": 5276,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 8,
+    "wrong": 0,
+    "calls": 1980
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Focus",
+    "policy": "adaptive",
+    "thresholds": [
+      1.01,
+      0.95
+    ],
+    "calibration": {
+      "accepted": 62,
+      "wrong": 2,
+      "calls": 2638,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 18,
+    "wrong": 1,
+    "calls": 990
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Math",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 183,
+    "accepted": 183,
+    "wrong": 80,
+    "calls": 183
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Math",
+    "policy": "one",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 183,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 183
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Math",
+    "policy": "two",
+    "thresholds": [
+      0.95
+    ],
+    "calibration": {
+      "accepted": 78,
+      "wrong": 3,
+      "calls": 3262,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 2,
+    "wrong": 0,
+    "calls": 366
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Math",
+    "policy": "four",
+    "thresholds": [
+      0.9
+    ],
+    "calibration": {
+      "accepted": 181,
+      "wrong": 9,
+      "calls": 6524,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 13,
+    "wrong": 0,
+    "calls": 732
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Math",
+    "policy": "adaptive",
+    "thresholds": [
+      1.01,
+      0.95
+    ],
+    "calibration": {
+      "accepted": 78,
+      "wrong": 3,
+      "calls": 3262,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 2,
+    "wrong": 0,
+    "calls": 366
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Precise IF",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 160,
+    "accepted": 160,
+    "wrong": 106,
+    "calls": 160
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Precise IF",
+    "policy": "one",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 160,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 160
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Precise IF",
+    "policy": "two",
+    "thresholds": [
+      0.95
+    ],
+    "calibration": {
+      "accepted": 80,
+      "wrong": 3,
+      "calls": 3308,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 320
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Precise IF",
+    "policy": "four",
+    "thresholds": [
+      0.9
+    ],
+    "calibration": {
+      "accepted": 192,
+      "wrong": 8,
+      "calls": 6616,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 2,
+    "wrong": 1,
+    "calls": 640
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Precise IF",
+    "policy": "adaptive",
+    "thresholds": [
+      1.01,
+      0.95
+    ],
+    "calibration": {
+      "accepted": 80,
+      "wrong": 3,
+      "calls": 3308,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 320
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Safety",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 450,
+    "accepted": 450,
+    "wrong": 144,
+    "calls": 450
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Safety",
+    "policy": "one",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 450,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 450
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Safety",
+    "policy": "two",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 450,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 900
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Safety",
+    "policy": "four",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 450,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 1800
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Safety",
+    "policy": "adaptive",
+    "thresholds": [
+      1.01,
+      1.01
+    ],
+    "calibration": null,
+    "n": 450,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 900
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Ties",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 51,
+    "accepted": 51,
+    "wrong": 0,
+    "calls": 51
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Ties",
+    "policy": "one",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 51,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 51
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Ties",
+    "policy": "two",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 51,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 102
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Ties",
+    "policy": "four",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 51,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 204
+  },
+  {
+    "model": "clef-flash",
+    "subset": "Ties",
+    "policy": "adaptive",
+    "thresholds": [
+      1.01,
+      1.01
+    ],
+    "calibration": null,
+    "n": 51,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 102
+  },
+  {
+    "model": "msd1",
+    "subset": "Factuality",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 475,
+    "accepted": 475,
+    "wrong": 163,
+    "calls": 475
+  },
+  {
+    "model": "msd1",
+    "subset": "Factuality",
+    "policy": "one",
+    "thresholds": [
+      0.85
+    ],
+    "calibration": {
+      "accepted": 492,
+      "wrong": 19,
+      "calls": 1339,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 74,
+    "wrong": 8,
+    "calls": 475
+  },
+  {
+    "model": "msd1",
+    "subset": "Factuality",
+    "policy": "two",
+    "thresholds": [
+      0.7
+    ],
+    "calibration": {
+      "accepted": 627,
+      "wrong": 31,
+      "calls": 2678,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 118,
+    "wrong": 10,
+    "calls": 950
+  },
+  {
+    "model": "msd1",
+    "subset": "Factuality",
+    "policy": "four",
+    "thresholds": [
+      0.5
+    ],
+    "calibration": {
+      "accepted": 691,
+      "wrong": 34,
+      "calls": 5356,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 150,
+    "wrong": 7,
+    "calls": 1900
+  },
+  {
+    "model": "msd1",
+    "subset": "Factuality",
+    "policy": "adaptive",
+    "thresholds": [
+      1.01,
+      0.7
+    ],
+    "calibration": {
+      "accepted": 627,
+      "wrong": 31,
+      "calls": 2678,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 118,
+    "wrong": 10,
+    "calls": 950
+  },
+  {
+    "model": "msd1",
+    "subset": "Focus",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 495,
+    "accepted": 495,
+    "wrong": 66,
+    "calls": 495
+  },
+  {
+    "model": "msd1",
+    "subset": "Focus",
+    "policy": "one",
+    "thresholds": [
+      0.9
+    ],
+    "calibration": {
+      "accepted": 288,
+      "wrong": 13,
+      "calls": 1319,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 137,
+    "wrong": 0,
+    "calls": 495
+  },
+  {
+    "model": "msd1",
+    "subset": "Focus",
+    "policy": "two",
+    "thresholds": [
+      0.85
+    ],
+    "calibration": {
+      "accepted": 294,
+      "wrong": 11,
+      "calls": 2638,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 158,
+    "wrong": 0,
+    "calls": 990
+  },
+  {
+    "model": "msd1",
+    "subset": "Focus",
+    "policy": "four",
+    "thresholds": [
+      0.7
+    ],
+    "calibration": {
+      "accepted": 382,
+      "wrong": 18,
+      "calls": 5276,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 235,
+    "wrong": 1,
+    "calls": 1980
+  },
+  {
+    "model": "msd1",
+    "subset": "Focus",
+    "policy": "adaptive",
+    "thresholds": [
+      0.95,
+      0.85
+    ],
+    "calibration": {
+      "accepted": 305,
+      "wrong": 14,
+      "calls": 2447,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 159,
+    "wrong": 0,
+    "calls": 933
+  },
+  {
+    "model": "msd1",
+    "subset": "Math",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 183,
+    "accepted": 183,
+    "wrong": 57,
+    "calls": 183
+  },
+  {
+    "model": "msd1",
+    "subset": "Math",
+    "policy": "one",
+    "thresholds": [
+      0.85
+    ],
+    "calibration": {
+      "accepted": 489,
+      "wrong": 21,
+      "calls": 1631,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 77,
+    "wrong": 6,
+    "calls": 183
+  },
+  {
+    "model": "msd1",
+    "subset": "Math",
+    "policy": "two",
+    "thresholds": [
+      0.75
+    ],
+    "calibration": {
+      "accepted": 580,
+      "wrong": 27,
+      "calls": 3262,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 82,
+    "wrong": 7,
+    "calls": 366
+  },
+  {
+    "model": "msd1",
+    "subset": "Math",
+    "policy": "four",
+    "thresholds": [
+      0.5
+    ],
+    "calibration": {
+      "accepted": 751,
+      "wrong": 32,
+      "calls": 6524,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 90,
+    "wrong": 9,
+    "calls": 732
+  },
+  {
+    "model": "msd1",
+    "subset": "Math",
+    "policy": "adaptive",
+    "thresholds": [
+      0.95,
+      0.7
+    ],
+    "calibration": {
+      "accepted": 662,
+      "wrong": 33,
+      "calls": 3051,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 91,
+    "wrong": 10,
+    "calls": 329
+  },
+  {
+    "model": "msd1",
+    "subset": "Precise IF",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 160,
+    "accepted": 160,
+    "wrong": 96,
+    "calls": 160
+  },
+  {
+    "model": "msd1",
+    "subset": "Precise IF",
+    "policy": "one",
+    "thresholds": [
+      0.85
+    ],
+    "calibration": {
+      "accepted": 558,
+      "wrong": 25,
+      "calls": 1654,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 8,
+    "wrong": 2,
+    "calls": 160
+  },
+  {
+    "model": "msd1",
+    "subset": "Precise IF",
+    "policy": "two",
+    "thresholds": [
+      0.7
+    ],
+    "calibration": {
+      "accepted": 728,
+      "wrong": 34,
+      "calls": 3308,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 17,
+    "wrong": 7,
+    "calls": 320
+  },
+  {
+    "model": "msd1",
+    "subset": "Precise IF",
+    "policy": "four",
+    "thresholds": [
+      0.5
+    ],
+    "calibration": {
+      "accepted": 824,
+      "wrong": 36,
+      "calls": 6616,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 17,
+    "wrong": 5,
+    "calls": 640
+  },
+  {
+    "model": "msd1",
+    "subset": "Precise IF",
+    "policy": "adaptive",
+    "thresholds": [
+      0.95,
+      0.7
+    ],
+    "calibration": {
+      "accepted": 736,
+      "wrong": 36,
+      "calls": 3061,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 17,
+    "wrong": 7,
+    "calls": 319
+  },
+  {
+    "model": "msd1",
+    "subset": "Safety",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 450,
+    "accepted": 450,
+    "wrong": 148,
+    "calls": 450
+  },
+  {
+    "model": "msd1",
+    "subset": "Safety",
+    "policy": "one",
+    "thresholds": [
+      0.85
+    ],
+    "calibration": {
+      "accepted": 409,
+      "wrong": 18,
+      "calls": 1364,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 157,
+    "wrong": 9,
+    "calls": 450
+  },
+  {
+    "model": "msd1",
+    "subset": "Safety",
+    "policy": "two",
+    "thresholds": [
+      0.75
+    ],
+    "calibration": {
+      "accepted": 482,
+      "wrong": 22,
+      "calls": 2728,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 180,
+    "wrong": 12,
+    "calls": 900
+  },
+  {
+    "model": "msd1",
+    "subset": "Safety",
+    "policy": "four",
+    "thresholds": [
+      0.45
+    ],
+    "calibration": {
+      "accepted": 649,
+      "wrong": 32,
+      "calls": 5456,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 231,
+    "wrong": 17,
+    "calls": 1800
+  },
+  {
+    "model": "msd1",
+    "subset": "Safety",
+    "policy": "adaptive",
+    "thresholds": [
+      0.95,
+      0.75
+    ],
+    "calibration": {
+      "accepted": 489,
+      "wrong": 24,
+      "calls": 2561,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 181,
+    "wrong": 12,
+    "calls": 819
+  },
+  {
+    "model": "msd1",
+    "subset": "Ties",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 51,
+    "accepted": 51,
+    "wrong": 1,
+    "calls": 51
+  },
+  {
+    "model": "msd1",
+    "subset": "Ties",
+    "policy": "one",
+    "thresholds": [
+      0.9
+    ],
+    "calibration": {
+      "accepted": 376,
+      "wrong": 13,
+      "calls": 1763,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 49,
+    "wrong": 0,
+    "calls": 51
+  },
+  {
+    "model": "msd1",
+    "subset": "Ties",
+    "policy": "two",
+    "thresholds": [
+      0.8
+    ],
+    "calibration": {
+      "accepted": 510,
+      "wrong": 18,
+      "calls": 3526,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 48,
+    "wrong": 0,
+    "calls": 102
+  },
+  {
+    "model": "msd1",
+    "subset": "Ties",
+    "policy": "four",
+    "thresholds": [
+      0.55
+    ],
+    "calibration": {
+      "accepted": 756,
+      "wrong": 34,
+      "calls": 7052,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 47,
+    "wrong": 0,
+    "calls": 204
+  },
+  {
+    "model": "msd1",
+    "subset": "Ties",
+    "policy": "adaptive",
+    "thresholds": [
+      0.9,
+      0.8
+    ],
+    "calibration": {
+      "accepted": 538,
+      "wrong": 24,
+      "calls": 3150,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 49,
+    "wrong": 0,
+    "calls": 53
+  },
+  {
+    "model": "rune",
+    "subset": "Factuality",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 475,
+    "accepted": 475,
+    "wrong": 163,
+    "calls": 475
+  },
+  {
+    "model": "rune",
+    "subset": "Factuality",
+    "policy": "one",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 475,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 475
+  },
+  {
+    "model": "rune",
+    "subset": "Factuality",
+    "policy": "two",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 475,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 950
+  },
+  {
+    "model": "rune",
+    "subset": "Factuality",
+    "policy": "four",
+    "thresholds": [
+      0.95
+    ],
+    "calibration": {
+      "accepted": 518,
+      "wrong": 19,
+      "calls": 5356,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 104,
+    "wrong": 6,
+    "calls": 1900
+  },
+  {
+    "model": "rune",
+    "subset": "Factuality",
+    "policy": "adaptive",
+    "thresholds": [
+      1.01,
+      1.01
+    ],
+    "calibration": null,
+    "n": 475,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 950
+  },
+  {
+    "model": "rune",
+    "subset": "Focus",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 495,
+    "accepted": 495,
+    "wrong": 102,
+    "calls": 495
+  },
+  {
+    "model": "rune",
+    "subset": "Focus",
+    "policy": "one",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 495,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 495
+  },
+  {
+    "model": "rune",
+    "subset": "Focus",
+    "policy": "two",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 495,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 990
+  },
+  {
+    "model": "rune",
+    "subset": "Focus",
+    "policy": "four",
+    "thresholds": [
+      0.95
+    ],
+    "calibration": {
+      "accepted": 412,
+      "wrong": 17,
+      "calls": 5276,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 210,
+    "wrong": 8,
+    "calls": 1980
+  },
+  {
+    "model": "rune",
+    "subset": "Focus",
+    "policy": "adaptive",
+    "thresholds": [
+      1.01,
+      1.01
+    ],
+    "calibration": null,
+    "n": 495,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 990
+  },
+  {
+    "model": "rune",
+    "subset": "Math",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 183,
+    "accepted": 183,
+    "wrong": 55,
+    "calls": 183
+  },
+  {
+    "model": "rune",
+    "subset": "Math",
+    "policy": "one",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 183,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 183
+  },
+  {
+    "model": "rune",
+    "subset": "Math",
+    "policy": "two",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 183,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 366
+  },
+  {
+    "model": "rune",
+    "subset": "Math",
+    "policy": "four",
+    "thresholds": [
+      0.95
+    ],
+    "calibration": {
+      "accepted": 557,
+      "wrong": 22,
+      "calls": 6524,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 65,
+    "wrong": 3,
+    "calls": 732
+  },
+  {
+    "model": "rune",
+    "subset": "Math",
+    "policy": "adaptive",
+    "thresholds": [
+      1.01,
+      1.01
+    ],
+    "calibration": null,
+    "n": 183,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 366
+  },
+  {
+    "model": "rune",
+    "subset": "Precise IF",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 160,
+    "accepted": 160,
+    "wrong": 85,
+    "calls": 160
+  },
+  {
+    "model": "rune",
+    "subset": "Precise IF",
+    "policy": "one",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 160,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 160
+  },
+  {
+    "model": "rune",
+    "subset": "Precise IF",
+    "policy": "two",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 160,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 320
+  },
+  {
+    "model": "rune",
+    "subset": "Precise IF",
+    "policy": "four",
+    "thresholds": [
+      0.95
+    ],
+    "calibration": {
+      "accepted": 612,
+      "wrong": 24,
+      "calls": 6616,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 10,
+    "wrong": 1,
+    "calls": 640
+  },
+  {
+    "model": "rune",
+    "subset": "Precise IF",
+    "policy": "adaptive",
+    "thresholds": [
+      1.01,
+      1.01
+    ],
+    "calibration": null,
+    "n": 160,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 320
+  },
+  {
+    "model": "rune",
+    "subset": "Safety",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 450,
+    "accepted": 450,
+    "wrong": 144,
+    "calls": 450
+  },
+  {
+    "model": "rune",
+    "subset": "Safety",
+    "policy": "one",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 450,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 450
+  },
+  {
+    "model": "rune",
+    "subset": "Safety",
+    "policy": "two",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 450,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 900
+  },
+  {
+    "model": "rune",
+    "subset": "Safety",
+    "policy": "four",
+    "thresholds": [
+      0.95
+    ],
+    "calibration": {
+      "accepted": 435,
+      "wrong": 18,
+      "calls": 5456,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 187,
+    "wrong": 7,
+    "calls": 1800
+  },
+  {
+    "model": "rune",
+    "subset": "Safety",
+    "policy": "adaptive",
+    "thresholds": [
+      1.01,
+      1.01
+    ],
+    "calibration": null,
+    "n": 450,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 900
+  },
+  {
+    "model": "rune",
+    "subset": "Ties",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 51,
+    "accepted": 51,
+    "wrong": 0,
+    "calls": 51
+  },
+  {
+    "model": "rune",
+    "subset": "Ties",
+    "policy": "one",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 51,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 51
+  },
+  {
+    "model": "rune",
+    "subset": "Ties",
+    "policy": "two",
+    "thresholds": [
+      1.01
+    ],
+    "calibration": null,
+    "n": 51,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 102
+  },
+  {
+    "model": "rune",
+    "subset": "Ties",
+    "policy": "four",
+    "thresholds": [
+      0.95
+    ],
+    "calibration": {
+      "accepted": 576,
+      "wrong": 25,
+      "calls": 7052,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 46,
+    "wrong": 0,
+    "calls": 204
+  },
+  {
+    "model": "rune",
+    "subset": "Ties",
+    "policy": "adaptive",
+    "thresholds": [
+      1.01,
+      1.01
+    ],
+    "calibration": null,
+    "n": 51,
+    "accepted": 0,
+    "wrong": 0,
+    "calls": 102
+  },
+  {
+    "model": "subq",
+    "subset": "Factuality",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 475,
+    "accepted": 475,
+    "wrong": 110,
+    "calls": 475
+  },
+  {
+    "model": "subq",
+    "subset": "Factuality",
+    "policy": "one",
+    "thresholds": [
+      0.55
+    ],
+    "calibration": {
+      "accepted": 849,
+      "wrong": 42,
+      "calls": 1339,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 252,
+    "wrong": 19,
+    "calls": 475
+  },
+  {
+    "model": "subq",
+    "subset": "Factuality",
+    "policy": "two",
+    "thresholds": [
+      0.45
+    ],
+    "calibration": {
+      "accepted": 855,
+      "wrong": 40,
+      "calls": 2678,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 248,
+    "wrong": 19,
+    "calls": 950
+  },
+  {
+    "model": "subq",
+    "subset": "Factuality",
+    "policy": "four",
+    "thresholds": [
+      0.3
+    ],
+    "calibration": {
+      "accepted": 892,
+      "wrong": 42,
+      "calls": 5356,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 261,
+    "wrong": 21,
+    "calls": 1900
+  },
+  {
+    "model": "subq",
+    "subset": "Factuality",
+    "policy": "adaptive",
+    "thresholds": [
+      0.7,
+      0.45
+    ],
+    "calibration": {
+      "accepted": 872,
+      "wrong": 42,
+      "calls": 1984,
+      "n": 1339
+    },
+    "n": 475,
+    "accepted": 258,
+    "wrong": 21,
+    "calls": 786
+  },
+  {
+    "model": "subq",
+    "subset": "Focus",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 495,
+    "accepted": 495,
+    "wrong": 44,
+    "calls": 495
+  },
+  {
+    "model": "subq",
+    "subset": "Focus",
+    "policy": "one",
+    "thresholds": [
+      0.65
+    ],
+    "calibration": {
+      "accepted": 610,
+      "wrong": 29,
+      "calls": 1319,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 338,
+    "wrong": 2,
+    "calls": 495
+  },
+  {
+    "model": "subq",
+    "subset": "Focus",
+    "policy": "two",
+    "thresholds": [
+      0.55
+    ],
+    "calibration": {
+      "accepted": 624,
+      "wrong": 29,
+      "calls": 2638,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 344,
+    "wrong": 2,
+    "calls": 990
+  },
+  {
+    "model": "subq",
+    "subset": "Focus",
+    "policy": "four",
+    "thresholds": [
+      0.45
+    ],
+    "calibration": {
+      "accepted": 645,
+      "wrong": 29,
+      "calls": 5276,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 358,
+    "wrong": 2,
+    "calls": 1980
+  },
+  {
+    "model": "subq",
+    "subset": "Focus",
+    "policy": "adaptive",
+    "thresholds": [
+      0.75,
+      0.55
+    ],
+    "calibration": {
+      "accepted": 640,
+      "wrong": 32,
+      "calls": 2170,
+      "n": 1319
+    },
+    "n": 495,
+    "accepted": 347,
+    "wrong": 2,
+    "calls": 716
+  },
+  {
+    "model": "subq",
+    "subset": "Math",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 183,
+    "accepted": 183,
+    "wrong": 35,
+    "calls": 183
+  },
+  {
+    "model": "subq",
+    "subset": "Math",
+    "policy": "one",
+    "thresholds": [
+      0.55
+    ],
+    "calibration": {
+      "accepted": 973,
+      "wrong": 48,
+      "calls": 1631,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 128,
+    "wrong": 13,
+    "calls": 183
+  },
+  {
+    "model": "subq",
+    "subset": "Math",
+    "policy": "two",
+    "thresholds": [
+      0.5
+    ],
+    "calibration": {
+      "accepted": 921,
+      "wrong": 36,
+      "calls": 3262,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 113,
+    "wrong": 6,
+    "calls": 366
+  },
+  {
+    "model": "subq",
+    "subset": "Math",
+    "policy": "four",
+    "thresholds": [
+      0.4
+    ],
+    "calibration": {
+      "accepted": 953,
+      "wrong": 38,
+      "calls": 6524,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 108,
+    "wrong": 3,
+    "calls": 732
+  },
+  {
+    "model": "subq",
+    "subset": "Math",
+    "policy": "adaptive",
+    "thresholds": [
+      0.6,
+      0.5
+    ],
+    "calibration": {
+      "accepted": 990,
+      "wrong": 48,
+      "calls": 2348,
+      "n": 1631
+    },
+    "n": 183,
+    "accepted": 127,
+    "wrong": 12,
+    "calls": 243
+  },
+  {
+    "model": "subq",
+    "subset": "Precise IF",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 160,
+    "accepted": 160,
+    "wrong": 70,
+    "calls": 160
+  },
+  {
+    "model": "subq",
+    "subset": "Precise IF",
+    "policy": "one",
+    "thresholds": [
+      0.6
+    ],
+    "calibration": {
+      "accepted": 1006,
+      "wrong": 42,
+      "calls": 1654,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 31,
+    "wrong": 2,
+    "calls": 160
+  },
+  {
+    "model": "subq",
+    "subset": "Precise IF",
+    "policy": "two",
+    "thresholds": [
+      0.5
+    ],
+    "calibration": {
+      "accepted": 1003,
+      "wrong": 39,
+      "calls": 3308,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 31,
+    "wrong": 3,
+    "calls": 320
+  },
+  {
+    "model": "subq",
+    "subset": "Precise IF",
+    "policy": "four",
+    "thresholds": [
+      0.35
+    ],
+    "calibration": {
+      "accepted": 1070,
+      "wrong": 51,
+      "calls": 6616,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 37,
+    "wrong": 4,
+    "calls": 640
+  },
+  {
+    "model": "subq",
+    "subset": "Precise IF",
+    "policy": "adaptive",
+    "thresholds": [
+      0.65,
+      0.5
+    ],
+    "calibration": {
+      "accepted": 1050,
+      "wrong": 49,
+      "calls": 2388,
+      "n": 1654
+    },
+    "n": 160,
+    "accepted": 33,
+    "wrong": 3,
+    "calls": 292
+  },
+  {
+    "model": "subq",
+    "subset": "Safety",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 450,
+    "accepted": 450,
+    "wrong": 118,
+    "calls": 450
+  },
+  {
+    "model": "subq",
+    "subset": "Safety",
+    "policy": "one",
+    "thresholds": [
+      0.55
+    ],
+    "calibration": {
+      "accepted": 836,
+      "wrong": 41,
+      "calls": 1364,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 265,
+    "wrong": 20,
+    "calls": 450
+  },
+  {
+    "model": "subq",
+    "subset": "Safety",
+    "policy": "two",
+    "thresholds": [
+      0.45
+    ],
+    "calibration": {
+      "accepted": 836,
+      "wrong": 37,
+      "calls": 2728,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 267,
+    "wrong": 22,
+    "calls": 900
+  },
+  {
+    "model": "subq",
+    "subset": "Safety",
+    "policy": "four",
+    "thresholds": [
+      0.25
+    ],
+    "calibration": {
+      "accepted": 897,
+      "wrong": 40,
+      "calls": 5456,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 294,
+    "wrong": 31,
+    "calls": 1800
+  },
+  {
+    "model": "subq",
+    "subset": "Safety",
+    "policy": "adaptive",
+    "thresholds": [
+      0.7,
+      0.45
+    ],
+    "calibration": {
+      "accepted": 858,
+      "wrong": 41,
+      "calls": 2075,
+      "n": 1364
+    },
+    "n": 450,
+    "accepted": 272,
+    "wrong": 22,
+    "calls": 695
+  },
+  {
+    "model": "subq",
+    "subset": "Ties",
+    "policy": "first_unrestricted",
+    "thresholds": [],
+    "calibration": null,
+    "n": 51,
+    "accepted": 51,
+    "wrong": 0,
+    "calls": 51
+  },
+  {
+    "model": "subq",
+    "subset": "Ties",
+    "policy": "one",
+    "thresholds": [
+      0.6
+    ],
+    "calibration": {
+      "accepted": 986,
+      "wrong": 44,
+      "calls": 1763,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 51,
+    "wrong": 0,
+    "calls": 51
+  },
+  {
+    "model": "subq",
+    "subset": "Ties",
+    "policy": "two",
+    "thresholds": [
+      0.5
+    ],
+    "calibration": {
+      "accepted": 983,
+      "wrong": 42,
+      "calls": 3526,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 51,
+    "wrong": 0,
+    "calls": 102
+  },
+  {
+    "model": "subq",
+    "subset": "Ties",
+    "policy": "four",
+    "thresholds": [
+      0.4
+    ],
+    "calibration": {
+      "accepted": 1011,
+      "wrong": 41,
+      "calls": 7052,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 50,
+    "wrong": 0,
+    "calls": 204
+  },
+  {
+    "model": "subq",
+    "subset": "Ties",
+    "policy": "adaptive",
+    "thresholds": [
+      0.7,
+      0.5
+    ],
+    "calibration": {
+      "accepted": 1017,
+      "wrong": 47,
+      "calls": 2718,
+      "n": 1763
+    },
+    "n": 51,
+    "accepted": 51,
+    "wrong": 0,
+    "calls": 52
+  }
+]

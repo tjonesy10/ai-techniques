@@ -51,3 +51,7 @@ The [MCP service-contract review](agent-facing-service-contracts.md) defines a m
 [X433 incremental result feedback](../runs/X433-dev-001/README.md) on fresh NESTful tasks: position-aware grammar removes 3/8 self/forward cases and gives 8/8 executable vs raw 5/8; numeric outcome stays 1/8. Feedback gives 0/8 numeric, stops at six steps on every case, 3.15x CPU vs position. No strict accept in any arm. Move away from scaffold inflation; first establish task competence and keep structural constraints separate from semantic acceptance.
 
 [X434 typed receipt eligibility](../runs/X434-dev-001/README.md) extends W3: six Lean theorems and 16,384 Rust/Lean/oracle cases on authenticated receipt/current read binding. Actual cryptography, concurrent authority and persistence remain separate trusted boundaries. Next integrate into local mock HMAC+SQLite.
+
+[X435 authenticated receipt adapter](../runs/X435-dev-001/README.md) progresses W3: 78 exact local mock histories repeated; real SQLite lock/crash boundaries and HMAC verification, not a deployed trust root.
+
+[X436 decision-model domain risk](../runs/X436-dev-001/README.md) extends W2 external evidence: seven public model outputs, 1,814 cases, six held-out domains and five policies. Consensus pooled risk is misleading; require independent semantic acceptance and separate current authority.
