@@ -256,3 +256,8 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - **Resource ID:** R-raschka-architecture-gallery
 - **Source:** [Live LLM Architecture Gallery](https://sebastianraschka.com/llm-architecture-gallery/), [public quarterly metadata snapshot](https://github.com/rasbt/llm-architecture-gallery/tree/660cc1886a9d2a009c46ecc8e17e98b1075f58b2) (Apache-2.0), [Best Articles by Topic](https://sebastianraschka.com/best-articles/). The live gallery displays 152 entries; the pinned YAML has 120, inspected as data only.
 - **Use:** [Reviewed reading map and architecture-aware test plan](raschka-architecture-resources.md) for Q02/Q04/Q06/Q10/Q13/Q14/Q19/Q20. Separate configuration-derived geometry from real runtime allocation; compare LFM3 local specialists with existing Dory/Inkling and prioritize independent Rust/Lean reference contracts. No new model runs or training.
+
+## WeightSmith and local mixed-tier inference
+
+- [WeightSmith](https://github.com/matt-quant-heads-io/weightsmith/tree/724f1d73f369f05ca52e54449b78e62b812e3e56): [weight-space programming review and retrospective audit](weight-space-programming-review.md), distinguishes exact algorithm transcription from learned generalization, fractional ties from unique answers, and teacher cost from student optimizer steps.
+- [LocalMaxxer](https://github.com/LocalMaxxer/LocalMaxxer/tree/9e79fe7884d0c8d0e74fcb51e85db691d7022f88): [source and claims review](localmaxxer-review.md), Rust/Vulkan MoE tiering, speculative decode and approximate experts; distinguish exact reference from Turbo and do not infer whole-system RAM/power from VRAM.
