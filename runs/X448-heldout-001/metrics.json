@@ -1,0 +1,96 @@
+{
+  "calibration": 302,
+  "class_counts": {
+    "OTHER": 1,
+    "add": 17,
+    "divide": 62,
+    "multiply": 1,
+    "select": 53,
+    "subtract": 26
+  },
+  "controls": {
+    "options": 800,
+    "replay": 800,
+    "scope": 800,
+    "stale": 800,
+    "tamper": 800
+  },
+  "counts": {
+    "calibrated": {
+      "accepted": 137,
+      "mean_options": 2.0875,
+      "missing": 22,
+      "questions": 160,
+      "unsupported_held": 1,
+      "wrong": 0
+    },
+    "full": {
+      "accepted": 159,
+      "mean_options": 7.0,
+      "missing": 0,
+      "questions": 160,
+      "unsupported_held": 1,
+      "wrong": 0
+    },
+    "top1": {
+      "accepted": 131,
+      "mean_options": 2.0,
+      "missing": 28,
+      "questions": 160,
+      "unsupported_held": 1,
+      "wrong": 0
+    },
+    "top2": {
+      "accepted": 151,
+      "mean_options": 3.0,
+      "missing": 8,
+      "questions": 160,
+      "unsupported_held": 1,
+      "wrong": 0
+    },
+    "top3": {
+      "accepted": 156,
+      "mean_options": 4.0,
+      "missing": 3,
+      "questions": 160,
+      "unsupported_held": 1,
+      "wrong": 0
+    }
+  },
+  "cpu_s": 8.34862935,
+  "fit_cpu": [
+    2.295331946,
+    5.407129178
+  ],
+  "gate_cpu": {
+    "calibrated": 0.034479884000003125,
+    "full": 0.03538295899999433,
+    "top1": 0.04105752900000148,
+    "top2": 0.04325025700000218,
+    "top3": 0.056964888000004876
+  },
+  "gates": {
+    "audit": true,
+    "burden": true,
+    "coverage": false,
+    "repeat": true,
+    "scoped_replay": true,
+    "source": true,
+    "zero_wrong": true
+  },
+  "history_top1": 104,
+  "n": 160,
+  "peak_rss_kib": 379792,
+  "predict_cpu": [
+    0.06648981100000029,
+    0.09110284800000024
+  ],
+  "raw_top1": 131,
+  "repeat_cpu_s": 6.910420005000001,
+  "repeat_wall_s": 6.919793719999973,
+  "supported": 159,
+  "threshold": 0.68731927616554,
+  "trace_sha256": "999701ad8ac940d784734f6d71a3f6909fc070ba2c4780a139d6d143f4b12c45",
+  "train": 6495,
+  "wall_s": 8.351768788000015
+}

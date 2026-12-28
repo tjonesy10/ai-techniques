@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X448 scoped intent confirmation](../runs/X448-heldout-001/README.md): 160 report-disjoint later turns; current specialist 131/160 vs recent history 104/160. Confirmed top2 151/159 supported with 3 choices incl none vs full 159/159 with 7; calibrated 137/159 misses coverage. 3,200 tamper/stale holds and 800 replay matches, six of seven gates. Simulated source-label authority only; next other source with genuine ambiguity and correction + W0 integration.
+
+- [16:30 alphaXiv scan](research-scans/2026-12-28-1630.md): five primary reviews of WDM, actor/judge/teacher roles, ClarifyVA, DCRM and adversarial speculation. Adapt typed confirmation, state-aware decision and hindsight progress experiments; no production deployment.
+
 - [X447 external conversational intent](../runs/X447-heldout-001/README.md): 78 actual Dory prefills, always B (12/24 in each arm, label reversal consensus holds all); compact current-question specialist 24/24 vs history 19/24, lexical 13/24. Three of six gates; contextual model CPU/correct 257.1x specialist. Narrow balanced source-disjoint slice, no authority. Next fresh multiclass intent with ambiguous cases and independent confirmation, not retune label bias.
 
 - [X446 capacity utilization text scope](../runs/X446-dev-001/README.md): 405 decisions per arm, permissive 180 correct and 138 wrong-intent settlements despite valid typed computations; strict 333 correct, zero wrong-intent and 72 false abstentions, coverage gate failed. Six of seven gates. Actual public source cells, authored texts, no model. Next external language/correction cases with Dory and separate intent acceptance.
