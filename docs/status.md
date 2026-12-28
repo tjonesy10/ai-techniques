@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [22:30 alphaXiv scan](research-scans/2026-12-28-2230.md): five primary reviews on recurrent branching, delta projection reuse, NPU scheduling, whole-loop pruning and depth-specific distillation. Prefer complete-loop depth baselines, measured cost per accepted task and verified student-compatible trajectories; none establishes a local Dory/Inkling speedup. Next fresh combined-scope external SQL transfer.
+
 - [Explicit whole-table report scope](whole-table-report-scope.md): typed null/null pair distinct from equality, zero/negative/null aggregation; 12 focused live reports, 320 previous receipts byte-identical. BIRD grammar preflight too sparse; remaining Spider database-disjoint whole-table annotations offer 17+7 SUM matches before bounds/dedup. Next freeze combined scope and test both scope and measure without supplying gold.
 
 - [Factored proposal repair](factored-report-proposals.md): exact top-five order preserved on 51 supported X454 traces; 154,690-plan cap failure repaired with 61,876 representatives and 11 finalists; explicit supplied literal repairs empty-source zero count. Four exact reports, stale/unsigned held, exact repeated trace. Retrospective, not new held-out accuracy. Next fresh SUM-rich workload and typed whole-table scope if needed.
