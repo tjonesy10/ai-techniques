@@ -279,3 +279,8 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 ## Pedagogical reinforcement learning
 
 - [Author thread](https://threadreaderapp.com/thread/2135073982063808520.html) and [December paper](https://oasys-lab.org/papers/pedagogical-rl.pdf): answer-conditioned teacher planning, reachable demonstrations, conjunctive spike-aware reward and student imitation. [Review and proposed CPU-first tests](pedagogical-rl.md); no reproduced training.
+
+## Inkling Thinkingless and robust adaptation
+
+- [Thinkingless model card, matched GGUF adapters and audit](inkling-thinkingless.md): pinned 106 KiB adapters with verified rank-one geometry and orthogonal control. Plan same-base paired test; no inference result yet.
+- [Sampling reliability and multi-teacher distillation](sampling-reliability-and-multi-teacher.md): primary paper reviews, repeated-draw honesty evaluation and domain-specialist integration with matched-cost and regression gates.

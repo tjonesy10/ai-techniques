@@ -36,3 +36,7 @@ See [Frontier SFT and bottleneck upsampling](frontier-sft.md) for task coverage,
 See [reasoning versus memorization](reasoning-versus-memorization.md) for procedural pretraining, MoE scaling, curvature editing, hierarchical parametric memory and adversarial logical transfer. A small model with exact tools and memory is a composition hypothesis, not a proven universal substitute for wider active computation.
 
 See [Pedagogical RL](pedagogical-rl.md) for training a privileged same-model teacher to find correct demonstrations reachable without privileged information. Compare exact admissible procedures and verified demonstrations before expensive neural RL.
+
+## Specialist consolidation and directional efficiency
+
+See [MOPD and repeated-sampling evaluation](sampling-reliability-and-multi-teacher.md) for on-policy domain-teacher integration and its teacher divergence limits. [Inkling Thinkingless](inkling-thinkingless.md) provides a small directional adapter/control pair for a same-base inference comparison; fewer tokens alone do not establish quality or cost.

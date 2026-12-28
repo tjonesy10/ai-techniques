@@ -1,0 +1,59 @@
+{
+  "sha256": {
+    "thinkingless_lora.gguf": "4f5fe0c24f1f129ad275f05c7601a97b4de94b2ec438ca53905d6e5d0134778c",
+    "thinkingless_control.gguf": "f9744cc0b22654a960661fd47e8ccf0461b31a14886178e796a0de1b0e7281df"
+  },
+  "bytes_each": 108512,
+  "metadata": {
+    "general.architecture": "inkling2_loop",
+    "general.type": "adapter",
+    "adapter.type": "lora",
+    "general.name": "Inkling-2-Mini-Thinkingless-LoRA",
+    "adapter.lora.alpha": 8.0
+  },
+  "control_metadata": {
+    "general.architecture": "inkling2_loop",
+    "general.type": "adapter",
+    "adapter.type": "lora",
+    "general.name": "Inkling-2-Mini-Thinkingless-Control-LoRA",
+    "adapter.lora.alpha": 8.0
+  },
+  "rows": [
+    {
+      "layer": 0,
+      "input_factor_identical": true,
+      "output_norm_ratio": 0.9999999993199015,
+      "output_cosine": -4.5490403854678755e-10,
+      "alpha_scaled_update_frobenius": 0.13680623483494903
+    },
+    {
+      "layer": 11,
+      "input_factor_identical": true,
+      "output_norm_ratio": 0.9999999991118128,
+      "output_cosine": -4.865491369576953e-10,
+      "alpha_scaled_update_frobenius": 1.927473729538474
+    },
+    {
+      "layer": 12,
+      "input_factor_identical": true,
+      "output_norm_ratio": 1.0000000010599863,
+      "output_cosine": 2.6180252497498714e-10,
+      "alpha_scaled_update_frobenius": 0.5858571887997847
+    },
+    {
+      "layer": 16,
+      "input_factor_identical": true,
+      "output_norm_ratio": 1.000000001957922,
+      "output_cosine": 2.8671770536967537e-10,
+      "alpha_scaled_update_frobenius": 0.6273527374341772
+    },
+    {
+      "layer": 17,
+      "input_factor_identical": true,
+      "output_norm_ratio": 0.9999999994627883,
+      "output_cosine": 1.8206028208594382e-10,
+      "alpha_scaled_update_frobenius": 0.8285513310559364
+    }
+  ],
+  "scope": "artifact structure and directional control only; no model inference"
+}
