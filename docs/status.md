@@ -1,5 +1,7 @@
 # Current state and next work
 
+- **New maintainer priority (Dec 28 22:54 UTC):** [weight-space programming and looped transformers](weight-space-looped-focus.md). Begin with a generic recurrent attention/MLP compiler for bounded finite-state sequence programs, frozen independent trace and corruption checks, and exact-code cost baseline. Preserve X429 calendar and regular scans; defer the next Spider transfer. Prior X298–X302 reproduced released specialists but did not establish neural efficiency or model routing.
+
 - [22:30 alphaXiv scan](research-scans/2026-12-28-2230.md): five primary reviews on recurrent branching, delta projection reuse, NPU scheduling, whole-loop pruning and depth-specific distillation. Prefer complete-loop depth baselines, measured cost per accepted task and verified student-compatible trajectories; none establishes a local Dory/Inkling speedup. Next fresh combined-scope external SQL transfer.
 
 - [Explicit whole-table report scope](whole-table-report-scope.md): typed null/null pair distinct from equality, zero/negative/null aggregation; 12 focused live reports, 320 previous receipts byte-identical. BIRD grammar preflight too sparse; remaining Spider database-disjoint whole-table annotations offer 17+7 SUM matches before bounds/dedup. Next freeze combined scope and test both scope and measure without supplying gold.
