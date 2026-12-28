@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 417 |
+| `experiments` | 418 |
 | `discoveries` | 51 |
 | `runs` | 412 |
-| `preregistrations` | 417 |
+| `preregistrations` | 418 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 417 (7 planned, 60 development completed, 47 held-out completed). Runs: 412 (401 completed, 10 aborted).
+Experiments: 418 (8 planned, 60 development completed, 47 held-out completed). Runs: 412 (401 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -477,3 +477,4 @@ A negative result is retained; it is not a missing experiment.
 | X415 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Independent closed-form oracle, blind retry and assume-success counterfactuals | Opaque provider ambiguity and positive audit reconciliation | completed | not recorded | [protocol](verified-runtime-opaque-provider.md) |
 | X416 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Pinned unmodified IQ1_S and independently inspected orthogonal adapter | Paired Inkling Thinkingless adapter sampled output test | completed | not recorded | [protocol](inkling-thinkingless-paired-protocol.md) |
 | X417 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Cached settlement existence (modeled counterfactual), X415 post-dispatch fixture | Current read-authorized immutable receipt release | completed | not recorded | [protocol](verified-runtime-receipt-release.md) |
+| X418 | — | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Ticket-only and naive notification-to-ticket, common worker and verifier | Proactive typed work discovery under noisy signals | planned | — | planned; no run |
