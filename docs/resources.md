@@ -296,3 +296,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 ## Description-conditioned specialist masks
 
 - [Ide's primary research blog](https://kohsukeide.github.io/blog/posts/carve-an-ability/) and [pinned code](https://github.com/KohsukeIde/carve-an-ability/tree/20ff00c532b13d7d56cb27829158f4f0654b4cc5): [review and small-model control plan](carve-an-ability-review.md). Distinguish reversible masks, weight-changing refits, and actual physical serving compression. Author-reported results only.
+
+## Nested tool sequences
+
+- [NESTful pinned HF metadata](https://huggingface.co/datasets/ibm-research/nestful/tree/f1ed64619bc1babce637267673937d39c269fa07), [EMNLP 2025 primary paper](https://aclanthology.org/2025.emnlp-main.1702/): 1,861 publisher sequences. [X432](../runs/X432-dev-001/README.md) uses separately pinned Apache-2.0 GitHub JSONL, 12 scalar arithmetic tasks. Full sequence and terminal outcome are different; no arbitrary upstream execution, no blind holdout.

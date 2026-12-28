@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 71 |
 | `experiments` | 432 |
 | `discoveries` | 52 |
-| `runs` | 426 |
+| `runs` | 427 |
 | `preregistrations` | 432 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 432 (9 planned, 61 development completed, 47 held-out completed). Runs: 426 (415 completed, 10 aborted).
+Experiments: 432 (8 planned, 61 development completed, 47 held-out completed). Runs: 427 (416 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -491,4 +491,4 @@ A negative result is retained; it is not a missing experiment.
 | X429 | — | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Full rebuild with previous accepted report | Actual calendar-week persistent laboratory evidence monitor | planned | — | planned; no run |
 | X430 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same Dory with bare schema prompt and independent labeled-line parser | External Project90 field-card skill transfer | completed | not recorded | [protocol](project90-field-card-experiment.md) |
 | X431 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same frozen Dory constrained raw JSON, deterministic candidate ranker | Source-span identifiers for external field extraction | completed | not recorded | [protocol](indexed-field-evidence.md) |
-| X432 | — | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same Dory Q4 at one loop with identical prompt, grammar and executor | Nested tool trajectories at recurrent depths one and four | planned | — | planned; no run |
+| X432 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same Dory Q4 at one loop with identical prompt, grammar and executor | Nested tool trajectories at recurrent depths one and four | completed | not recorded | [protocol](nestful-depth-experiment.md) |
