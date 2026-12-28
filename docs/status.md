@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X420 counterfactual analytics](../runs/X420-dev-001/README.md): archived 4,000 public WikiSQL proposals, 72,000 SELECTs, all gates. Coincident wrong-slot matches 365→182→168; 2,846 exact retained. Exploratory 158 survivors are non-null COUNT equivalents, ten unresolved. Exact replay and independent Python outcomes. Next invariant-aware equivalence and trusted query lineage.
+
 - [X419 analytics contracts](../runs/X419-dev-001/README.md): all registered gates; 16 inappropriate scalar passes (14 correct number with wrong lineage), zero typed inappropriate passes, all four valid outcomes retained, 132 exact mixed-fault classifications, six corruptions rejected. Real tiny SQLite queries, synthetic typed proposals. Next independently sourced metric families and executed lineage, then real model tests.
 
 - [X418 proactive discovery](../runs/X418-dev-001/README.md): all seven combined gates on 32 synthetic scenarios. Typed recovered all 96 needed tasks vs 32 ticket-only, 112 attempts vs 432 naive, zero extra attempts, 16 relevant questions, 14 unfiled independent progress histories during blocker. No real work or natural-language discovery tested. Next streaming missed/conflicting notifications and invalidation between claim and acceptance.
