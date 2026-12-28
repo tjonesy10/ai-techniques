@@ -1,0 +1,5 @@
+Published freeze ccbc0e743c84e04ae39b47555ec56f543932681a.
+Initial preparation failed before generating candidates or reading final labels:
+tools/x428_sparc_candidates.py:121 assert len(chosen)==24.
+Eligibility-only audit: 43 eligible across 11 DBs; max two per DB yields 19; max three yields 25.
+Repair: use third hash-ranked eligible dialogue only where needed, preserving fixed salt, disjointness, selection order, total 24, all metrics and gates. No outcome has been measured.

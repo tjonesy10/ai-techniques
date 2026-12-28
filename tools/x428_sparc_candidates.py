@@ -113,7 +113,7 @@ def prepare(root,out):
         if parsed:by[row["db_id"]].append((sha(SALT+str(i)),i,parsed))
     for v in by.values():v.sort()
     chosen=[]
-    for rank in range(2):
+    for rank in range(3):
         for db in sorted(by,key=lambda d:sha(SALT+d)):
             if len(by[db])>rank:chosen.append(by[db][rank])
             if len(chosen)==24:break
