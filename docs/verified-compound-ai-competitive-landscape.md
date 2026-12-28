@@ -72,3 +72,7 @@ The hypothesis fails if ordinary typed orchestration plus current engines is equ
 ## Rakazo (December 28 review)
 
 [Documentation review](rakazo-review.md): existing self-hosted assistant, model selection, sandbox abstraction, routines and group chat. Useful as a delivery surface or adapter baseline; human/model approval and sandbox provisioning do not establish formally checked authority, recovery or semantic equivalence. Keep the runtime's verification and durable effect handling independent.
+
+## KiroLean, TAP, state-transfer audit and Leanified Hoare Logic (December 28 scan)
+
+[Primary-source comparative review](harness-contracts-and-transfer-audit.md): contract-mediated agent governance and Lean-assisted harness repair are already established research directions. TAP's held-out compliance and KiroLean's reported merged fixes are important comparators; neither establishes whole-system production refinement. Differentiate with durable evidence, scoped reconciliation, current authority, semantic acceptance and interoperable contracts rather than claiming a first formally verified agent harness.

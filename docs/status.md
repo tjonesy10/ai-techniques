@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [02:30 alphaXiv scan](research-scans/2026-12-28-0230.md): four primary reviews: TAP scoped SOP guards, KiroLean contract/counterexample workflow, state-transfer auditing and Leanified Hoare Logic. Strong direct competitors; prioritize contract-and-receipt interoperability, independent stateful authority and end-to-end outcome evidence. No source results independently reproduced.
+
 - [X416 Thinkingless adapters](../runs/X416-dev-001/README.md): 72 actual forwards; 3/6 gates. Both adapters loaded on Inkling IQ1_S; no native final within 24 tokens (0/12 each arm), forced final-role 9/12 base, 10/12 control, 11/12 target. 370.6s wall, 7.52 GiB peak RSS. No adoption; longer native budget and separately sourced tasks needed.
 
 - [X415 opaque provider](../runs/X415-dev-001/README.md): 7/7 gates, 24 histories, eight abrupt exits, 14 exact mock effects and settlements, ten unresolved reservations. Ordinary recovery holds uncertainty rather than retrying; independent positive audit only, wrong evidence and revoked read blocked. Next retain evidence identity, recheck read grant on cached release, test concurrent revocation and independent final acceptance.
