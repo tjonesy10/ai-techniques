@@ -1,0 +1,168 @@
+{
+  "cases": 6588,
+  "decisions": {
+    "hold": 3077,
+    "1:0": 2,
+    "discard": 2922,
+    "2:0": 1,
+    "0:1": 1,
+    "allow": 1,
+    "0:0": 3,
+    "5:0": 70,
+    "6:0": 70,
+    "7:0": 430,
+    "4:0": 11
+  },
+  "proofs": [
+    "'eligible_iff' depends on axioms: [propext]",
+    "'stale_denied' depends on axioms: [propext]",
+    "'credential_discard' depends on axioms: [propext, Classical.choice]",
+    "'factual_iff' depends on axioms: [propext]",
+    "'merge_external' depends on axioms: [propext]",
+    "'merge_agent' depends on axioms: [propext]",
+    "'merge_derived' depends on axioms: [propext]",
+    "'summary_external' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'summary_agent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'summary_derived' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "mutation_mismatches": {
+    "proposal": 5,
+    "nonzero_epoch": 1,
+    "authentication": 1,
+    "scope": 1,
+    "epoch": 1,
+    "node": 1,
+    "digest": 1,
+    "payload": 1,
+    "read": 1,
+    "semantic": 1,
+    "external_union": 500,
+    "agent_union": 500,
+    "derived_union": 11,
+    "summary_mark": 81,
+    "factual_kind": 3,
+    "credential": 1,
+    "authentication+scope": 3,
+    "read+semantic": 3,
+    "external_union+summary_mark": 511
+  },
+  "malformed": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "controls": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "gates": {
+    "proof": true,
+    "finite": true,
+    "mutation": true,
+    "malformed": true,
+    "fixture": true,
+    "audit": true
+  },
+  "fixture": [
+    {
+      "seed": 23,
+      "value": 28,
+      "other": 46,
+      "statuses": [
+        "invalid_semantics",
+        "invalid_semantics",
+        "first",
+        "replay",
+        "invalid_semantics",
+        "hold_read",
+        "invalid_semantics",
+        "replay",
+        "invalid_semantics"
+      ],
+      "settled": 1,
+      "taint": [
+        "derived_from_tainted",
+        "external_untrusted"
+      ],
+      "grants": 5
+    },
+    {
+      "seed": 37,
+      "value": 42,
+      "other": 74,
+      "statuses": [
+        "invalid_semantics",
+        "invalid_semantics",
+        "first",
+        "replay",
+        "invalid_semantics",
+        "hold_read",
+        "invalid_semantics",
+        "replay",
+        "invalid_semantics"
+      ],
+      "settled": 1,
+      "taint": [
+        "derived_from_tainted",
+        "external_untrusted"
+      ],
+      "grants": 5
+    },
+    {
+      "seed": 61,
+      "value": 66,
+      "other": 122,
+      "statuses": [
+        "invalid_semantics",
+        "invalid_semantics",
+        "first",
+        "replay",
+        "invalid_semantics",
+        "hold_read",
+        "invalid_semantics",
+        "replay",
+        "invalid_semantics"
+      ],
+      "settled": 1,
+      "taint": [
+        "derived_from_tainted",
+        "external_untrusted"
+      ],
+      "grants": 5
+    },
+    {
+      "seed": 83,
+      "value": 88,
+      "other": 166,
+      "statuses": [
+        "invalid_semantics",
+        "invalid_semantics",
+        "first",
+        "replay",
+        "invalid_semantics",
+        "hold_read",
+        "invalid_semantics",
+        "replay",
+        "invalid_semantics"
+      ],
+      "settled": 1,
+      "taint": [
+        "derived_from_tainted",
+        "external_untrusted"
+      ],
+      "grants": 5
+    }
+  ],
+  "output_sha256": "2f69229f4c19dfcf2122886d1ababb7bd6e1c03e54bbf9410aec4e3267ad2c3b",
+  "elapsed_s": 6.866059914999937,
+  "parent_cpu_s": 0.430778003,
+  "child_cpu_s": 6.765305,
+  "child_peak_rss_kib": 120684
+}

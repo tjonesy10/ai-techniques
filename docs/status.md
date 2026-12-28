@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X444](../runs/X444-dev-001/README.md): ten Lean proofs, 6,588 exact Rust/Lean/reference valuations, 19 compiled mutants distinguished, eight malformed CLI controls. Four real W0 histories plus exact repeat: 36 attempts/run, four first settlements, eight valid replays, 24 held. All six gates after two documented harness repair aborts. Abstract proof, trusted fixture inputs, no full runtime refinement. Next fresh text competence and native library boundary if measured overhead warrants.
+
+- [14:30 alphaXiv scan](research-scans/2026-12-28-1430.md): five primary reviews of compact RCA, verifier-based routing, MIGRO, decision factory and mutant-invariant training. Model-specific specialization and exact independent acceptance matter; no production claim.
+
 - [X443](../runs/X443-heldout-001/README.md): separate 24-text PromptShield cohort; specialist 18/24, Dory 12/24 vs 15/24 when labels swapped, consensus 10 correct/7 wrong/7 abstain. First-order Dory CPU/correct 810x specialist. Two of six gates; no adoption. Authority held independently. Next narrow competent text tasks, not more prompting on this cohort.
 
 - [X442](../runs/X442-heldout-001/README.md): external 116-text test, hybrid specialist 94/116 vs keyword 68/116, recall 38/60, missed quality gate. All external source envelopes remain tainted and no grants; negative predictions would elevate 78 unauthorized texts. Five of six gates. Next fresh source-disjoint text triage and small-model test.

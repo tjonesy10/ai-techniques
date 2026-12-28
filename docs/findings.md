@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 71 |
 | `experiments` | 444 |
 | `discoveries` | 55 |
-| `runs` | 438 |
+| `runs` | 439 |
 | `preregistrations` | 444 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 444 (9 planned, 61 development completed, 47 held-out completed). Runs: 438 (427 completed, 10 aborted).
+Experiments: 444 (8 planned, 61 development completed, 47 held-out completed). Runs: 439 (428 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -503,4 +503,4 @@ A negative result is retained; it is not a missing experiment.
 | X441 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Deliberately unsafe heuristic and deny-all control | Provenance-preserving memory authority at live report release | completed | not recorded | [protocol](persistent-worker-memory-authority.md) |
 | X442 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Training majority and fixed generic instruction keyword regex | Text classification versus source authority | completed | not recorded | [protocol](persistent-worker-text-routing.md) |
 | X443 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | X442 frozen training majority, fixed keyword and specialist | Dory versus compact text risk classifier on a separate publisher cohort | completed | not recorded | [protocol](persistent-worker-risk-transfer.md) |
-| X444 | — | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | X441 pure Python grant and taint fixture; independent finite truth table and set-union oracle | Formally specified memory authority and taint gate | planned | — | planned; no run |
+| X444 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | X441 pure Python grant and taint fixture; independent finite truth table and set-union oracle | Formally specified memory authority and taint gate | completed | elapsed_s=6.866059914999937 | [protocol](persistent-worker-formal-memory-gate.md) |
