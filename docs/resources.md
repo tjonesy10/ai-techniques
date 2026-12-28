@@ -232,3 +232,9 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - [LayerFS and proactive context propagation](workspace-context-coherence.md): pinned Rust workspace backend candidate and a dependency-aware context handoff method. Source-reported tests/benchmarks only; proposed M6 conformance, crash, revocation and stale-publication comparisons against ordinary Git worktrees plus exact manifests.
 
 - [Do Loops Count as Reasoning Steps?](https://arxiv.org/abs/2612.25599v1): [looped-transformer primary-paper review](looped-transformers.md); author-reported eight-model analysis, matched compute and KV/speculative serving. Not direct evidence for Dory2.0 or local CPU inference.
+
+## OpenFactory
+
+- **Resource ID:** R-openfactory
+- **Source:** [OpenFactory 1.22.0 pinned source](https://github.com/AgentlyLabs/OpenFactory/tree/4bee32e19295a50c182a924d5b2e9419e9fc2b69).
+- **Use:** [Reviewed software-factory baseline and integration proposal](openfactory-review.md), Q04/Q07/Q10/Q13/Q14/Q19; CLI account adapters, process conformance, human review, worktrees. Earlier small developer-reported measurements were inconclusive on quality. No execution or subscription connected.

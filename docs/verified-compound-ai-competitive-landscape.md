@@ -60,3 +60,7 @@ First tranche:
 5. Only after a useful measured gain, extend to proof-checked graph/kernel transformations (SuperTensor-lean/KCert/FloatLib as foundations) and engine selection. Keep exact state/provenance independent of model internals.
 
 The hypothesis fails if ordinary typed orchestration plus current engines is equally correct and cheaper, formal certificates cannot be tied to runtime execution, or extra complexity erases the savings. No advantage over the surveyed tools is claimed.
+
+## OpenFactory (December 28 review)
+
+[OpenFactory review](openfactory-review.md) identifies an existing project-level workflow, multi-CLI worker selection and audit interface. Treat it as a practical comparison or adapter, not a formally verified effect boundary. Use measured accepted results and independent checks rather than mandatory duplicated reviews.
