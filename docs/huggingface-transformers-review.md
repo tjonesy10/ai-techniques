@@ -1,0 +1,35 @@
+# Hugging Face Transformers as a model-level reference
+
+Reviewed 2026-12-28 from the maintainer's [shared repository](https://github.com/huggingface/transformers). Pin stable release **v5.27.0**, peeled commit `dbe0f7546e32e2dc3fdc19123b303289908d2e90` (annotated tag object `083a8d3cdd33fe2443634c53f1ad26667a8a9a75`). Source files inspected directly at the commit. Library license Apache-2.0; individual checkpoints, tokenizers and data have separate terms. Static review, not a build, model download, runtime benchmark or external proof check.
+
+## Why this matters for our existing lab
+
+Transformers is the Python/PyTorch model-definition layer. It is a useful numerical and semantic reference for the Rust compound-AI host, not a replacement for its authorization, exact memory, durable receipts or symbolic state. The [official documentation](https://huggingface.co/docs/transformers/v5.27.0/index) and pinned source distinguish model definition from execution backends. Do not assume any implementation is an error-free oracle.
+
+| Pinned source | Observed design | Lab application |
+|---|---|---|
+| [Auto model registry](https://github.com/huggingface/transformers/blob/dbe0f7546e32e2dc3fdc19123b303289908d2e90/src/transformers/models/auto/modeling_auto.py) | Native causal LM mappings for Dory, Inkling2 text and Inkling2 loop text. | Study exactly the two model families already exercised in X271; inspect checkpoint configs before claiming compatibility. |
+| [Attention interface](https://github.com/huggingface/transformers/blob/dbe0f7546e32e2dc3fdc19123b303289908d2e90/src/transformers/modeling_utils.py#L5315) | Registered attention implementations, including eager fallback, SDPA, FlashAttention and FlexAttention; backend selection validated. | Prototype a cache/attention change without rewriting every model. Verify actual support and numerical equivalence for each architecture. |
+| [Cache classes](https://github.com/huggingface/transformers/blob/dbe0f7546e32e2dc3fdc19123b303289908d2e90/src/transformers/cache_utils.py) and [generation](https://github.com/huggingface/transformers/blob/dbe0f7546e32e2dc3fdc19123b303289908d2e90/src/transformers/generation/utils.py#L3922) | Dynamic, static and quantized cache abstractions; layer-specific past recording, cropping, reorder and reset; assisted decoding records rollback state. | Differential tests of state reuse and speculative rollback must include every cache layer and non-KV state. |
+| [Gemma3n](https://github.com/huggingface/transformers/blob/dbe0f7546e32e2dc3fdc19123b303289908d2e90/src/transformers/models/gemma3n/modeling_gemma3n.py#L1742) | Per-token lookup reshaped into per-layer embeddings, combined with projected and normalized input embeddings. | Reference for PLE/conditional-memory work; the model code alone does not establish DRAM/SSD offload performance. |
+
+## Directly relevant model-specific observations
+
+- [Dory implementation](https://github.com/huggingface/transformers/blob/dbe0f7546e32e2dc3fdc19123b303289908d2e90/src/transformers/models/dory/modeling_dory.py#L513) distinguishes `per_loop` (additional cache copies per recurrent pass) and `last_loop` (earlier passes use a read-only wrapper over the recurrent cache and the last pass writes). The wrapper only supports the explicitly listed dynamic/static layer types. Therefore, last-loop storage is not automatically interchangeable with quantized caches. Loop count, cache mode, physical layer count and effective depth must be explicit in receipts, and reduced storage is not itself quality preservation.
+- [Inkling2 loop implementation](https://github.com/huggingface/transformers/blob/dbe0f7546e32e2dc3fdc19123b303289908d2e90/src/transformers/models/inkling2_loop/modeling_inkling2_loop.py#L1444) reads previous-pass hidden/block states and uses separate loop-cache offsets. Do not implement Inkling loops by simply repeating a Dory cache rule. Native mappings confirm model-family code exists, not successful loading of every community checkpoint or GGUF variant.
+- In this release [assisted decoding](https://github.com/huggingface/transformers/blob/dbe0f7546e32e2dc3fdc19123b303289908d2e90/src/transformers/generation/utils.py#L4186) passes a negative removal count to cache crop, not an absolute target size. Even crop(0) may trim sliding or recurrent states. Sliding-window rollback after the window is full requires past recording. Bind the actual version and operation semantics; a generic token-length invariant is insufficient.
+
+## Candidate next experiments (not registered as completed)
+
+1. **Backend correspondence before speed:** use a small native text checkpoint or a locally initialized tiny config; freeze token IDs, masks, dtype, seed, architecture revision, loop/cache modes and inputs. Compare eager no-cache forward vs incremental cached forward and accepted-token continuation. Include exact shape/state checks and explicit numerical tolerances. Distinguish same-checkpoint same-precision equivalence from quantized system quality.
+2. **Loop/cache ablation:** use Dory when memory permits, starting with native small-config fixture tests. Compare per-loop vs last-loop, then the existing llama.cpp quantized Dory baseline as a different system. Reject invalid cache-type combinations, and compare output quality against independently graded tasks, full prefill/decode cost and peak process memory. Include loop changes, long-context boundary, rejected speculative tokens, cancellation and resumption. Native full Dory and Inkling weights may exceed the current CPU worker's memory/storage; do not silently substitute incompatible quantization.
+3. **Verified backend request contract:** use pinned tokenizer, checkpoint, chat template, model config, runtime, precision, loop schedule and cache policy digests; distinguish reusable cache identity from semantic answer verification and real-world action authority. Extend the [verified runtime spec](verified-compound-ai-spec.md) and [Ult review](ult-rust-lean-inference.md) with trace-to-reference correspondence. Any new kernel or model variant must requalify. Keep model-produced proposals outside the authoritative Rust state until independently checked.
+
+Use approved local dependencies, no unreviewed Hub code; `trust_remote_code=False` unless specific implementation has been inspected and authorized. [Auto factory](https://github.com/huggingface/transformers/blob/dbe0f7546e32e2dc3fdc19123b303289908d2e90/src/transformers/models/auto/auto_factory.py) has a separate dynamic module loading branch, so package pinning alone does not establish safety. No paid GPU or real model comparison was performed for this review.
+
+Source SHA-256 for key downloaded files at the pinned commit:
+
+- cache_utils.py: `ecba41a19b244632e40e74569747deaa3128ea3ac16c1271dd07da6e0dfb6a2f`
+- generation/utils.py: `be73709c567e5ef1ff4cba55ae28ea49f702316c124926390f1bb3500ae6cde9`
+- modeling_dory.py: `c106ee316e302a9c971e8bab2c8802e6b8cd6db39ef06967b65aeabfcf2c22de`
+- modeling_inkling2_loop.py: `ce9e8398b96e2fd0a4afb4eab5dd182dc4eda810f9e849a3ba7fb3cc29fd387d`

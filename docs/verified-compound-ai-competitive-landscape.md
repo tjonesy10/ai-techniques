@@ -78,3 +78,7 @@ The hypothesis fails if ordinary typed orchestration plus current engines is equ
 [Primary-source comparative review](harness-contracts-and-transfer-audit.md): contract-mediated agent governance and Lean-assisted harness repair are already established research directions. TAP's held-out compliance and KiroLean's reported merged fixes are important comparators; neither establishes whole-system production refinement. Differentiate with durable evidence, scoped reconciliation, current authority, semantic acceptance and interoperable contracts rather than claiming a first formally verified agent harness.
 
 See [Ult Rust/Lean inference review](ult-rust-lean-inference.md) for the corrected RTX 3060 benchmark evidence, abstract proof scope and runtime correspondence opportunities.
+
+## Hugging Face Transformers (December 28 review)
+
+[Source review](huggingface-transformers-review.md) identifies a complementary pinned PyTorch model-definition reference, including native Dory and Inkling2 loop models. Reuse it for model/cache-level differential testing instead of reproducing the research ecosystem in Rust. Its cache API illustrates architecture- and version-specific rollback requirements; model definitions do not establish verified agent authority or end-to-end correctness.

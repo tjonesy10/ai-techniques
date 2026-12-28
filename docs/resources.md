@@ -314,3 +314,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 ## Conversational financial intent
 
 - [ConvFinQA pinned author repository](https://github.com/czyssrs/ConvFinQA/tree/cf3eed2d5984960bf06bb8145bcea5e80b0222a6) (MIT repository; underlying reports retain provenance). Archive digest and split rules in [X447 protocol](persistent-worker-convfinqa-intent.md). Includes annotated dialogue turns and executable programs; derives from FinQA. Dev labels available, test labels private. [X447](../runs/X447-heldout-001/README.md) uses a narrow balanced held-out last-operator diagnostic with 24 distinct reports, not full dialogue solving. Keep raw source text local.
+
+## Model implementation reference
+
+- [Hugging Face Transformers source review](huggingface-transformers-review.md): pinned Apache-2.0 v5.27.0 model-definition framework, including native Dory and Inkling2 loop implementations, attention and cache interfaces, and model-specific rollback semantics. Candidate reference for small-model backend correspondence and verified cache contracts; no native model run or performance claim.
