@@ -44,3 +44,5 @@ See [MOPD and repeated-sampling evaluation](sampling-reliability-and-multi-teach
 See [Teacher-generated curricula](teacher-generated-curriculum.md) for the maintainer’s domain-cycling idea: original synthetic pretraining material, independent checks, licensed anchors, and matched-token student comparisons rather than presumed training-corpus recovery.
 
 See [Community model surgery](community-model-surgery.md) for expert transplantation, evolutionary merging, activation alignment, Inkling pruning and trajectory distillation, mixed precision, and attention-only stopping adaptation. Match whole-system cost and task correctness before adoption.
+
+See [Minico M2.1 budgeted reasoning](minico-budgeted-reasoning.md) for a 1.7B same-family stopping adaptation, prompt-only confounding, and a proposed hard-budget transfer test.
