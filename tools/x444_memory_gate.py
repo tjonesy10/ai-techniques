@@ -14,7 +14,7 @@ import tempfile
 import time
 
 from runtime.verified.adapters import authenticated_receipt_fixture as auth
-from runtime.verified.adapters import live_report_fixture as live
+from tools import x439_live_report_audit as live
 from runtime.verified.adapters import memory_authority_fixture as m
 from runtime.verified.adapters import memory_gate_fixture as mg
 from runtime import persistent_worker as worker

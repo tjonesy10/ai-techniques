@@ -1,0 +1,3 @@
+First frozen attempt reached the end of finite enumeration and mutant compilation but aborted before fixture scoring:
+AttributeError: module 'runtime.verified.adapters.live_report_fixture' has no attribute 'init'
+The fixture helper belongs to tools.x439_live_report_audit. Only harness import corrected before repeat. No gate or comparator or source implementation changed. No completed scores retained from first attempt. The proof receipt and start and freeze IDs are preserved. Finite enumeration/mutant compilation were executed, but lack persisted first attempt results; not counted as independent repeat.
