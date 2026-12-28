@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 130 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 438 |
+| `experiments` | 439 |
 | `discoveries` | 53 |
 | `runs` | 433 |
-| `preregistrations` | 438 |
+| `preregistrations` | 439 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 438 (8 planned, 61 development completed, 47 held-out completed). Runs: 433 (422 completed, 10 aborted).
+Experiments: 439 (9 planned, 61 development completed, 47 held-out completed). Runs: 433 (422 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -498,3 +498,4 @@ A negative result is retained; it is not a missing experiment.
 | X436 | C | — | Q04 Critical thinking; Q09 Initiative and coordination; Q13 Computational and o… | Unrestricted first and fixed one/two/four-order empirical risk gates | Cross-domain selective decision risk on recorded public outputs | completed | not recorded | [protocol](decision-risk-domain-transfer.md) |
 | X437 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Recorded peer approval and weak message-presence gate | Independent literal peer-evidence gate on long-horizon agent traces | completed | not recorded | [protocol](peer-evidence-gate.md) |
 | X438 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Recorded peer verdict; independent reference equality diagnostic | Authenticated proposal settlement over fresh external extraction answers | completed | not recorded | [protocol](verified-runtime-proposal-acceptance.md) |
+| X439 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coor… | W0 X423 actual persistent report generation and X438 frozen-reference settlement | Authenticated current report settlement on evolving persistent worker SQLite state | planned | — | planned; no run |
