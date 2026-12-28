@@ -244,3 +244,5 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - **Resource ID:** R-reporails-q3-2026
 - **Source:** [Reporails Q3 2026 primary report](https://reporails.com/articles/state-of-ai-instruction-quality-q3-2026), [pinned public companion aggregates](https://github.com/reporails/reports/tree/14d9b8491f8549cc5247cbb7fb6d2f86453f9462/2026-Q3).
 - **Use:** [Agent instruction quality review and conformance proposal](agent-instruction-quality.md); structural lint and source-level observations, not causal task-outcome evidence. Metadata and aggregate arithmetic verified, no checker execution.
+
+- **System Prompt Index / AISPA:** [Gallery](https://systempromptindex.ai/gallery) and [primary paper v2](https://arxiv.org/abs/2607.28617v2); [instruction-quality review](agent-instruction-quality.md#system-prompt-index-and-aispa). Use the user-protection taxonomy and original benign synthetic conformance cases, not scraped third-party prompt text; source authenticity, license, sample bias and behavior-level validity require separate checks.
