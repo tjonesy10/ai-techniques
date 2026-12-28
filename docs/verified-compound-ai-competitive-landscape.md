@@ -64,3 +64,7 @@ The hypothesis fails if ordinary typed orchestration plus current engines is equ
 ## OpenFactory (December 28 review)
 
 [OpenFactory review](openfactory-review.md) identifies an existing project-level workflow, multi-CLI worker selection and audit interface. Treat it as a practical comparison or adapter, not a formally verified effect boundary. Use measured accepted results and independent checks rather than mandatory duplicated reviews.
+
+## Noether (December 28 review)
+
+[Noether](noether-review.md) is a concrete JAX-to-Lean route for numerical contracts: traced typed IR, generated theorems, correspondence tests, and opt-in operation-level rounded arithmetic. It is not a PyTorch replacement or a verified agent runtime. Its trust boundary and explicit failed property in a trained neural example are instructive. Reuse its approach as a numerical contract layer underneath the Rust host, with proof applicability and runtime correspondence enforced separately.

@@ -261,3 +261,8 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 
 - [WeightSmith](https://github.com/matt-quant-heads-io/weightsmith/tree/724f1d73f369f05ca52e54449b78e62b812e3e56): [weight-space programming review and retrospective audit](weight-space-programming-review.md), distinguishes exact algorithm transcription from learned generalization, fractional ties from unique answers, and teacher cost from student optimizer steps.
 - [LocalMaxxer](https://github.com/LocalMaxxer/LocalMaxxer/tree/9e79fe7884d0c8d0e74fcb51e85db691d7022f88): [source and claims review](localmaxxer-review.md), Rust/Vulkan MoE tiering, speculative decode and approximate experts; distinguish exact reference from Turbo and do not infer whole-system RAM/power from VRAM.
+
+## Noether: JAX-to-Lean numerical verification
+
+- **Resource:** [pmocz/noether](https://github.com/pmocz/noether/tree/c56764e9809e27294014a8361bae5c25744e8339), user-supplied; source inspected 2026-12-28 UTC, Apache-2.0. Typed traced IR, generated Lean obligations, correspondence tests, optional rounded-arithmetic model and trust ledger.
+- **Use:** Proof-bearing numerical operators and transformation contracts for the text-first compound AI runtime; distinguish mathematical, floating-point and executable guarantees. No code executed or proof independently replayed. See [review and proposed pilots](noether-review.md).

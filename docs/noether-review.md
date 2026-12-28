@@ -1,0 +1,41 @@
+# Noether: numerical contracts for executable ML kernels
+
+Reviewed 2026-12-28 UTC from user-supplied [pmocz/noether](https://github.com/pmocz/noether), Apache-2.0, [revision c56764e](https://github.com/pmocz/noether/tree/c56764e9809e27294014a8361bae5c25744e8339). Source inspection only: no install, upstream script execution, Lean build, independent proof replay or runtime benchmark. This complements the [verified-compound-AI landscape](verified-compound-ai-competitive-landscape.md), particularly the numerical contract layer, not the durable orchestration layer.
+
+## Mechanism and evidence
+
+- Annotate a Python/JAX function with mathematical properties and shape declarations. Trace via `jax.make_jaxpr`, recover higher-level array idioms, translate into a typed, shape-checked intermediate representation, and generate Lean definitions and theorem obligations. Unsupported primitives fail rather than becoming silently proved. The tool uses a bounded tactic/library repertoire; it is not a general-purpose autoformalizer.
+- Independently compare the source function against a NumPy IR interpreter; for a restricted exact fragment, evaluate selected rational instances in Lean. These are correspondence checks, not a proof of translation or of XLA lowering. Symbolic shapes in the theorem need not mean all rectangular combinations were tested: the default validation sweep ties symbolic dimensions to one size (1, 2, 5, 8), with eight trials per size. It excludes some nonfinite, nonterminating or high-growth samples. Count these exclusions explicitly.
+- Examples cover algebraic equivalence, distribution/softmax properties, monotonicity, bounds, idempotence, custom adjoint correctness against a reference derivative, and rematerialization equivalence of primal/pullback. Loop invariants do not prove termination; opaque root-solver results do not prove convergence.
+- The main semantics are mathematical reals, not machine floats. An opt-in rounded semantics uses FloatLib for operation-level rounding in binary16, bfloat16, binary32 and binary64. Error bounds track propagated radii; division needs a denominator bounded away from zero. The format abstraction does not cover all overflow, NaN, subnormal/flush-to-zero, FMA, transcendental, reduction, loop or compiler-reassociation behavior. A theorem over that model cannot certify an arbitrary optimized GPU kernel.
+- The [design](https://github.com/pmocz/noether/blob/c56764e9809e27294014a8361bae5c25744e8339/DESIGN.md) reports mirror symmetry in a Rusanov update broken in 380/500 random JIT-compiled CPU states while NumPy/eager JAX preserved it in all 500. This is an author-reported demonstration of the semantic gap, not our reproduction.
+- The [neural flux limiter](https://github.com/pmocz/noether/blob/c56764e9809e27294014a8361bae5c25744e8339/examples/multiphysics/NEURAL_FLD.md) is a particularly informative example: a trained 1→8→1 ReLU net with dyadic weights, nine affine cells and Lean CROWN bounds. Authors report strict positivity and monotonicity/upper-realizability certificates; the lower-realizability property is actually false at zero (the diffusion limit is missed by the factor 1+167/524288). A known, independently demonstrable failure is more valuable than simply testing that a tactic fails. Exact weight representability does not establish exact floating-point intermediate calculations. These examples establish scoped mathematical properties, not general neural accuracy or reasoning quality.
+
+## Trust boundary
+
+| Layer | Appropriate evidence | Does not establish |
+|---|---|---|
+| Intended contract | Reviewed property, explicit domains, shape and dtype, nonvacuous witnesses | All important business or model requirements |
+| Mathematical operator | Checked Lean theorem, pinned imported lemmas, audited admitted axioms | Fidelity of JAX tracing, actual runtime arithmetic |
+| Float abstraction | Operation-level rounded proof or forward-error bound under explicit format/range conditions | Arbitrary XLA/CUDA/quantized implementation |
+| Executable mapping | Independent differential tests, mutation controls, pinned artifacts and compiler flags | Universal equivalence unless translation/refinement is proved |
+| Compound system | Enforced applicability, reference fallback, durable receipts, independent task scoring | Correctness of every model output or external side effect |
+
+Noether's trust ledger distinguishes admitted obligations, assumptions and unresolved results. Our runtime must preserve those distinctions. A proof timeout is unknown, not a counterexample; a passed sample is not a theorem. Check that preconditions are satisfiable; independently construct witnesses for known mutations. Refuse a proof-bearing optimization if the actual artifact, domain or semantics differ; a proof of an idealized operator is not authorization to bypass output validation.
+
+## Opportunity for the research lab
+
+Adopt the pattern rather than rewrite PyTorch or port the entire library. Noether is a promising upstream experiment and comparison for proof-producing numerical operators. Rust/Lean orchestration can enforce the chosen implementation, contracts, artifact hashes and authority; JAX/Python remains a useful reference and experimental front end. KCert, Revolta and LePallas cover related compiler/kernel transformations; use the existing numerical verifiers instead of rebuilding them.
+
+Proposed bounded pilots (not yet registered or run):
+
+1. **Exact cache indexing:** prove shape/index bounds and preservation of key/value association under gather/reindex/eviction; compare exact reference and actual implementation including duplicate keys, rectangular heads and empty/masked states. Distinguish cache identity from attention quality.
+2. **Numerical attention/gating:** specify softmax shift invariance and gate range over reals; test compiled arithmetic across dtype, extreme logits, masked rows, tied logits, reduction order and nonfinite values. Prove applicable bounded arithmetic separately and report unsupported cases. Start with small CPU kernels and text-model attention traces; no paid compute.
+3. **Quantization contract:** separate storage, decode arithmetic, attention-score error and end-to-end task quality. For approximation with each score error bounded by epsilon, an original unique argmax with gap strictly greater than 2*epsilon remains the unique argmax. This only applies when the bound holds for every candidate; no guarantee for ties, altered candidate sets or subsequent autoregressive steps. Verify the contract on witnessed margin cases, use a trusted reference when not applicable, and measure quality/resource/fallback frequency.
+4. **Verified composition:** a typed artifact declares the reference, candidate, proof kind, domain, actual implementation hash, compiler/environment, assumptions and independent witness checks. The Rust host only uses a candidate when its contract applies. Keep numeric certification separate from proof of a state transition, from authority for side effects, and from empirical task success.
+
+Freeze exact fixtures and preregister gates before evaluation. Compare ordinary typed code with tests, real-arithmetic proof plus correspondence tests, and bounded machine-arithmetic verification. Include unsupported operators, shapes, stale hashes, false properties with independently known counterexamples, solver timeouts, proof/rebuild/maintenance costs and current runtime overhead. Use rectangular and zero/one-sized dimensions independently, rather than treating the default size sweep as coverage. Count skipped/unknown cases and compare compiler modes, not just eager arithmetic. Fail closed for admitted/stale obligations; run uncached proof replay in CI if adopting. A candidate that is not faster or more reliable at its required domain/quality is not an improvement.
+
+## Reproduction pins
+
+The reviewed source declares Lean 4.37.0, Mathlib b19a33db3379b26e9dd8e640ee93c4f0548fca0a, FloatLib 1f57cff33a33aceea760e09002b1166733c25356; Python package noether-jax 0.4.3 (alpha). SHA-256 of the inspected README: ada790597b199031e17c0b2c1a91333ce5372787c1c0c08037f84d5d73a60566; DESIGN: 862ff837890ce24b30ffa770253ec7782d5bbc1ae0106f5394d79ea60cf9a057. Reassess license, dependencies and toolchain before reproducible execution. No production guarantee claimed.
