@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 130 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 437 |
+| `experiments` | 438 |
 | `discoveries` | 53 |
 | `runs` | 432 |
-| `preregistrations` | 437 |
+| `preregistrations` | 438 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 437 (8 planned, 61 development completed, 47 held-out completed). Runs: 432 (421 completed, 10 aborted).
+Experiments: 438 (9 planned, 61 development completed, 47 held-out completed). Runs: 432 (421 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -497,3 +497,4 @@ A negative result is retained; it is not a missing experiment.
 | X435 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Independent scenario oracle with manual HMAC and expected durable rows | Authenticated SQLite receipt replay with Rust gate and crash faults | completed | not recorded | [protocol](verified-runtime-signed-receipts.md) |
 | X436 | C | — | Q04 Critical thinking; Q09 Initiative and coordination; Q13 Computational and o… | Unrestricted first and fixed one/two/four-order empirical risk gates | Cross-domain selective decision risk on recorded public outputs | completed | not recorded | [protocol](decision-risk-domain-transfer.md) |
 | X437 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Recorded peer approval and weak message-presence gate | Independent literal peer-evidence gate on long-horizon agent traces | completed | not recorded | [protocol](peer-evidence-gate.md) |
+| X438 | — | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Recorded peer verdict; independent reference equality diagnostic | Authenticated proposal settlement over fresh external extraction answers | planned | — | planned; no run |

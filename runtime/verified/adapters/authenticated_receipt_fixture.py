@@ -55,7 +55,7 @@ def reference_decision(expected,actor,rev,g,obs,auth,prior):
     if not auth or tuple(obs[:4])!=tuple(expected) or obs[4]<=0:return "invalid_evidence"
     if prior is None:return "first"
     return "replay" if tuple(prior[:5])==tuple(obs[:5]) else "conflict"
-def publish(local,provider,gate,dispatch,actor,env,hook=None,crash=False):
+def publish(local,provider,gate,dispatch,actor,env,hook=None,crash=False,semantic_check=None):
     """Linearize current-read decision through local commit under provider lock.
 
     Locks are provider-first. A later revocation cannot unsend output; this is
@@ -87,6 +87,13 @@ def publish(local,provider,gate,dispatch,actor,env,hook=None,crash=False):
         independent=reference_decision(expected,actor,rev,g,env,auth,prior)
         if result.stdout!=independent+"\n" or decision!=independent:return {"status":"kernel_error"}
         if decision not in ("first","replay"):return {"status":decision}
+        # Internal trusted callback, evaluated under both locks, after current
+        # read authority and authenticated identity, before any durable write.
+        if semantic_check is not None:
+            try:
+                if semantic_check(p,expected,env) is not True:return {"status":"invalid_semantics"}
+            except (ValueError,TypeError,KeyError,UnicodeError,RecursionError,sqlite3.Error):
+                return {"status":"invalid_semantics"}
         if decision=="first":
             l.execute("INSERT INTO settled VALUES(?,?,?,?,?,?,?)",(*env,rev))
             first=rev
