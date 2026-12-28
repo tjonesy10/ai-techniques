@@ -1,0 +1,65 @@
+{
+  "cases": 120,
+  "child_cpu_s": 5.270542,
+  "controls": 3,
+  "counts": {
+    "n": 120,
+    "peer_accept": 89,
+    "peer_correct": 60,
+    "peer_wrong": 29,
+    "reference_match": 120,
+    "source_correct": 85,
+    "verified_accept": 85,
+    "verified_correct": 85,
+    "verified_wrong": 0
+  },
+  "crashes": [
+    [
+      false,
+      false,
+      93,
+      true
+    ],
+    [
+      false,
+      true,
+      93,
+      true
+    ],
+    [
+      true,
+      false,
+      93,
+      true
+    ],
+    [
+      true,
+      true,
+      93,
+      true
+    ]
+  ],
+  "gates": {
+    "census": true,
+    "crashes": true,
+    "mutations": true,
+    "repeat": true,
+    "replay_revocation": true,
+    "source_and_quality": true
+  },
+  "histories": 840,
+  "outcomes": {
+    "clean/first": 85,
+    "clean/invalid_semantics": 35,
+    "denied/hold_read": 120,
+    "duplicate/invalid_semantics": 120,
+    "signed_wrong/invalid_semantics": 120,
+    "stale/invalid_semantics": 120,
+    "tampered/invalid_semantics": 120,
+    "wrong_scope/invalid_evidence": 120
+  },
+  "parent_cpu_s": 3.3988879690000005,
+  "repeat_wall_s": 5.05468192699999,
+  "trace_sha256": "5c20c1c44057d6e6a651a2c7e550e4dd9d5fcced32b3a0e7ee9e26cd667099f7",
+  "wall_s": 5.4929798349999714
+}

@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X438 authenticated semantic proposals](../runs/X438-dev-001/README.md): actual Rust+SQLite+HMAC, 120 fresh recorded extraction answers, exact reference accepts 85 correct/0 wrong vs peer 60 correct/29 wrong, all 720 corruption histories held and four real crashes recovered, six gates. Privileged reference, not learned general verifier. X435 regression exact; next live SQL report snapshot semantics.
+
 - [X437 peer evidence](../runs/X437-dev-001/README.md): 12,000 actual recorded directional verdicts; all 7,420 constrained peer accepts lack exact delivery, including 6,707 correct. Unconstrained strict holds many and accepts 203 wrong; 8,160 independently recomputed reference labels match source; five of six gates. Trusted side-channel receipts + independent semantic checker, not peer messages alone.
 
 - [X436 held-out decision risk](../runs/X436-dev-001/README.md): 63,490 replay decisions across seven public model traces; four-way agreement 4.89% pooled risk, only 23/42 folds ≤5%, severe domain-specific errors; adaptive fails risk and correct-coverage gates. No blanket confidence authorization; independently check proposals, calibrate per domain.
