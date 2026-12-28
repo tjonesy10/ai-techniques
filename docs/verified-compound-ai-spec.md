@@ -56,6 +56,8 @@ Priority P0 = first usable vertical slice; P1 = subsequent verified compound run
 | DEC-03 | P2 | Calibrated belief updates, active information gathering, decision policies and uncertainty-aware planning; benchmark against exact rules and cheap baselines. |
 | AGT-01 | P1 | Multiple agents/groups share immutable task/evidence references, not uncontrolled full context. Claims, ownership, handoff, reviewer and message provenance explicit. |
 | AGT-02 | P1 | Proactive work uses bounded triggers, explicit goals, budgets, stopping rules and review conditions. No infinite self-triggered loops; schedule only authorized actions. |
+| AGT-03 | P1 | Isolated writable workspaces over pinned snapshots, independent branches, scoped merge/publication, exact artifact manifests and recoverable checkpoints. Compare interchangeable backends; never imply external effects are undone by restoring local files. |
+| AGT-04 | P1 | Record source versions and transitive read dependencies, propagate authorized invalidations before inference, retain provenance during compaction, and fence stale publications against current scope/revision/policy at the actual commit boundary. Unknown dependency coverage or lost acknowledgement holds rather than authorizes. |
 | BUD-01 | P0 | Hard limits for steps, tool calls, tokens where available, concurrency, and integer cost units. Reserve before dispatch; reconcile actual costs, including errors and retries. Unknown cost is not zero. |
 | BUD-02 | P0 | Durable cost ledger with overflow-safe arithmetic, idempotent receipts and invariant total <= bound for reserved work. If provider can overrun estimates, document and constrain adapter, not a false guarantee. |
 | BUD-03 | P1 | Measure CPU-seconds, wall time, peak RSS, bytes, model/tool usage, costs with price/date evidence and human review minutes. Retain failures and setup in denominator. |
@@ -119,7 +121,7 @@ Prove each property in the abstract system with explicit assumptions; identify u
 | M3 | Lean transition semantics and INV-01 through INV-06/08/09 proofs for implemented subset, negative propositions, Rust differential checker. | M1/2; state proof assumptions and any residual mismatch. |
 | M4 | End-to-end onboarding fixture, independent scorer, reference/Rust/proof-backed comparison and reproducible release instructions. | M2/3; meet MVP gate or publish failed gates. |
 | M5 | Pinned local LLM adapter, alternative specialist, typed retrieval, memory controller and quality/cost routing; compare model/engine outputs. | M4; frozen text tasks and memory/authority tests. |
-| M6 | Multiple agent groups, bounded schedules, scoped messages, operator review, concurrency and delegation semantics (TLA+ where useful). | M4/5; crash/interleaving and audience isolation tests. |
+| M6 | Multiple agent groups, bounded schedules, scoped messages, operator review, concurrency and delegation semantics (TLA+ where useful). | M4/5; crash/interleaving and audience isolation tests; [workspace and context conformance](workspace-context-coherence.md). |
 | M7 | Proof-checked composition/optimization, world-model and continual-learning experiments, optional kernel/quantization research. | Demonstrated system value; each candidate independently evaluated. |
 
 Agent assignments should be one bounded milestone slice; parallelize independent pure code/proofs/fixture design on scoped branches, not concurrent edits to the same module. Define shared IR/types and acceptance first. No agent may change public interfaces silently; update ADR and consumers/tests together.

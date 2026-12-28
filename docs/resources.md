@@ -226,3 +226,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - [Recovery, runtime optimization and certified learning](recovery-runtime-optimization.md): native recovery comparison, fixed-host controller search, matched harness evaluation and policy-return bounds.
 
 - [Agent-ready verified compound AI runtime specification](verified-compound-ai-spec.md): proposed P0–P2 requirements, interfaces, formal obligations, acceptance criteria, milestones and contribution instructions.
+
+## Workspace and proactive context coherence
+
+- [LayerFS and proactive context propagation](workspace-context-coherence.md): pinned Rust workspace backend candidate and a dependency-aware context handoff method. Source-reported tests/benchmarks only; proposed M6 conformance, crash, revocation and stale-publication comparisons against ordinary Git worktrees plus exact manifests.

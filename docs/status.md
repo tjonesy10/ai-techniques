@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [LayerFS and proactive context propagation](workspace-context-coherence.md): two complementary M6 candidates; AGT-03/04 added for snapshot isolation and version-aware read dependencies. Source review only; compare with minimal Git worktree and exact manifest baseline after M2–M4.
+
 - [00:30 alphaXiv scan](research-scans/2026-12-28-0030.md): direct span/decision heads, diffusion RL reveal orders, shift-stratified continual RL, decision-aligned forecasting, and conceptual world-model/harness co-revision. Results source-reported, not reproduced. M2 remains critical path.
 
 - [X413 mock effect gateway](../runs/X413-dev-001/README.md): 6/6 gates across 120 distinct local/provider DB pairs, 14 abrupt exits, 21 exact committed mock effects and 20 settlements, zero ineligible effects. Actual Rust Approved prefix, separate provider authority, durable reservation and scoped settlement via Python/SQLite. Next multiple scoped keys under shared cap and overlapping contention; opaque-provider recovery and independent final acceptance.
