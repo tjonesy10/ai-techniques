@@ -55,3 +55,5 @@ The [MCP service-contract review](agent-facing-service-contracts.md) defines a m
 [X435 authenticated receipt adapter](../runs/X435-dev-001/README.md) progresses W3: 78 exact local mock histories repeated; real SQLite lock/crash boundaries and HMAC verification, not a deployed trust root.
 
 [X436 decision-model domain risk](../runs/X436-dev-001/README.md) extends W2 external evidence: seven public model outputs, 1,814 cases, six held-out domains and five policies. Consensus pooled risk is misleading; require independent semantic acceptance and separate current authority.
+
+[X437 peer evidence gate](../runs/X437-dev-001/README.md) extends W2/W3 on real published traces: exact log delivery blocks unsupported approval but destroys useful coverage on the constrained channel and still admits 203 source-wrong outputs unconstrained. Reference regrading agrees 8,160/8,160. Next integrate trusted evidence side channel with typed reference checks and current authority independently of peer messages.

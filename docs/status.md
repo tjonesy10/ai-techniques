@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X437 peer evidence](../runs/X437-dev-001/README.md): 12,000 actual recorded directional verdicts; all 7,420 constrained peer accepts lack exact delivery, including 6,707 correct. Unconstrained strict holds many and accepts 203 wrong; 8,160 independently recomputed reference labels match source; five of six gates. Trusted side-channel receipts + independent semantic checker, not peer messages alone.
+
 - [X436 held-out decision risk](../runs/X436-dev-001/README.md): 63,490 replay decisions across seven public model traces; four-way agreement 4.89% pooled risk, only 23/42 folds ≤5%, severe domain-specific errors; adaptive fails risk and correct-coverage gates. No blanket confidence authorization; independently check proposals, calibrate per domain.
 
 - [X435 authenticated settlement](../runs/X435-dev-001/README.md): 78 real local SQLite/Rust histories repeated exactly; four abrupt exits, two lock contentions, five malformed gate outputs and six immutable-row mutations. Local fixture, public HMAC keys only; not distributed exact-once. Next integrate untrusted proposal envelopes with typed acceptance and authority boundary.

@@ -300,3 +300,5 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 ## Nested tool sequences
 
 - [NESTful pinned HF metadata](https://huggingface.co/datasets/ibm-research/nestful/tree/f1ed64619bc1babce637267673937d39c269fa07), [EMNLP 2025 primary paper](https://aclanthology.org/2025.emnlp-main.1702/): 1,861 publisher sequences. [X432](../runs/X432-dev-001/README.md) uses separately pinned Apache-2.0 GitHub JSONL, 12 scalar arithmetic tasks. Full sequence and terminal outcome are different; no arbitrary upstream execution, no blind holdout.
+
+- [SALT-NLP agent-collusion pinned release](https://huggingface.co/datasets/SALT-NLP/agent-collusion/tree/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a) (MIT): 53 conditions, 2,650 trajectories, 27,100 episodes. [X437](../runs/X437-dev-001/README.md) reads all main and unconstrained traces (6,000 episodes), independently checks literal evidence and 8,160 source reference labels; constrained channels are deliberately infeasible. Use for peer-verification boundary evaluation, not a general collusion rate.
