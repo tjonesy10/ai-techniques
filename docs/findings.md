@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 128 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 430 |
+| `experiments` | 431 |
 | `discoveries` | 52 |
-| `runs` | 425 |
-| `preregistrations` | 430 |
+| `runs` | 426 |
+| `preregistrations` | 431 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 430 (8 planned, 61 development completed, 47 held-out completed). Runs: 425 (414 completed, 10 aborted).
+Experiments: 431 (8 planned, 61 development completed, 47 held-out completed). Runs: 426 (415 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -490,3 +490,4 @@ A negative result is retained; it is not a missing experiment.
 | X428 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Unchanged X427 top3 proposals on same fresh dialogues | External SParC bounded typed SQL candidate expansion | completed | not recorded | [protocol](persistent-worker-sparc-candidates.md) |
 | X429 | — | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Full rebuild with previous accepted report | Actual calendar-week persistent laboratory evidence monitor | planned | — | planned; no run |
 | X430 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same Dory with bare schema prompt and independent labeled-line parser | External Project90 field-card skill transfer | completed | not recorded | [protocol](project90-field-card-experiment.md) |
+| X431 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same frozen Dory constrained raw JSON, deterministic candidate ranker | Source-span identifiers for external field extraction | completed | not recorded | [protocol](indexed-field-evidence.md) |

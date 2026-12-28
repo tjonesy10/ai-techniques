@@ -1,0 +1,762 @@
+{
+  "arms": {
+    "raw": {
+      "cases": 18,
+      "exact": 5,
+      "fields": 74,
+      "well_typed": 17,
+      "grounded": 7,
+      "grounded_wrong": 2,
+      "strong": 5,
+      "strong_wrong": 0,
+      "cpu_s": 1222.518,
+      "input_tokens": 2994,
+      "output_tokens": 1332
+    },
+    "index": {
+      "cases": 18,
+      "exact": 17,
+      "fields": 107,
+      "well_typed": 18,
+      "grounded": 18,
+      "grounded_wrong": 1,
+      "strong": 17,
+      "strong_wrong": 0,
+      "cpu_s": 836.4459,
+      "input_tokens": 6029,
+      "output_tokens": 545
+    },
+    "parser": {
+      "cases": 18,
+      "exact": 18,
+      "fields": 108,
+      "well_typed": 18,
+      "grounded": 18,
+      "grounded_wrong": 0,
+      "strong": 18,
+      "strong_wrong": 0,
+      "cpu_s": 2.3674000000008244e-05,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "totals": {
+    "candidate_fields": 108,
+    "all_candidates": 18,
+    "non_null_fields": 86,
+    "non_null_covered": 86,
+    "controls": 11,
+    "weak_accepted": 11,
+    "strong_accepted": 0,
+    "strict_rejected": 11,
+    "invalid_indices_rejected": 18,
+    "duplicate_rejected": 18,
+    "regressions": 0,
+    "gains": 12
+  },
+  "gates": {
+    "candidate_coverage": true,
+    "index_gain": true,
+    "no_regression": true,
+    "cpu": true,
+    "parser_beaten": false,
+    "controls": true,
+    "strong_gate": true
+  },
+  "cases": {
+    "heldout-01-signature-us": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 1,
+        "amount": 0,
+        "date": 0,
+        "id": 0,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": false,
+          "fields": 3,
+          "grounded": false,
+          "strong": false
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-02-invoice-us": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 1,
+        "amount": 3,
+        "date": 1,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": false,
+          "fields": 4,
+          "grounded": false,
+          "strong": false
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-03-address-ca": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 1,
+        "amount": 0,
+        "date": 0,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": false,
+          "fields": 4,
+          "grounded": false,
+          "strong": false
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-04-invoice-gb": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 1,
+        "amount": 1,
+        "date": 1,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-05-letter-de": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 1,
+        "amount": 1,
+        "date": 1,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-06-invoice-fr": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 1,
+        "amount": 1,
+        "date": 1,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-07-receipt-us": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 0,
+        "amount": 1,
+        "date": 1,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": false,
+          "fields": 0,
+          "grounded": false,
+          "strong": false
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-08-multiple-us": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 2,
+        "phone": 2,
+        "amount": 2,
+        "date": 2,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": false,
+          "fields": 5,
+          "grounded": false,
+          "strong": false
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-09-note-phone-only": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 0,
+        "phone": 1,
+        "amount": 0,
+        "date": 0,
+        "id": 0,
+        "postal": 0
+      },
+      "scores": {
+        "raw": {
+          "exact": false,
+          "fields": 1,
+          "grounded": false,
+          "strong": false
+        },
+        "index": {
+          "exact": false,
+          "fields": 5,
+          "grounded": true,
+          "strong": false
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-10-po-us": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 1,
+        "amount": 1,
+        "date": 1,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-11-address-gb": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 1,
+        "amount": 0,
+        "date": 0,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": false,
+          "fields": 4,
+          "grounded": false,
+          "strong": false
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-12-invoice-au": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 1,
+        "amount": 1,
+        "date": 1,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": false,
+          "fields": 5,
+          "grounded": true,
+          "strong": false
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-13-letter-nl": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 1,
+        "amount": 1,
+        "date": 1,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-14-receipt-de": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 1,
+        "amount": 1,
+        "date": 1,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": false,
+          "fields": 4,
+          "grounded": false,
+          "strong": false
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-15-signature-ca": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 1,
+        "amount": 0,
+        "date": 0,
+        "id": 0,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": false,
+          "fields": 3,
+          "grounded": false,
+          "strong": false
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-16-invoice-no-email": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 0,
+        "phone": 1,
+        "amount": 1,
+        "date": 1,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": false,
+          "fields": 5,
+          "grounded": false,
+          "strong": false
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-17-multiple-gb": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 2,
+        "phone": 2,
+        "amount": 3,
+        "date": 2,
+        "id": 1,
+        "postal": 1
+      },
+      "scores": {
+        "raw": {
+          "exact": false,
+          "fields": 5,
+          "grounded": true,
+          "strong": false
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    },
+    "heldout-18-note-email-only": {
+      "covered": {
+        "email": true,
+        "phone": true,
+        "amount": true,
+        "date": true,
+        "id": true,
+        "postal": true
+      },
+      "candidate_counts": {
+        "email": 1,
+        "phone": 0,
+        "amount": 0,
+        "date": 0,
+        "id": 0,
+        "postal": 0
+      },
+      "scores": {
+        "raw": {
+          "exact": false,
+          "fields": 1,
+          "grounded": false,
+          "strong": false
+        },
+        "index": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        },
+        "parser": {
+          "exact": true,
+          "fields": 6,
+          "grounded": true,
+          "strong": true
+        }
+      }
+    }
+  },
+  "load_cpu_wall": [
+    1.04034,
+    1.04045
+  ],
+  "audit_cpu_s": 0.008256033999999995,
+  "exit": 0,
+  "wall_s": 366.44988366999996,
+  "child_cpu_s": 2061.232126,
+  "child_peak_rss_kib": 3437960,
+  "source_cpu_s": 0.004508803000000228
+}
