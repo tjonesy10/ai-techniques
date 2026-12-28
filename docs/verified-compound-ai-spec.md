@@ -150,3 +150,7 @@ Existing experiments are evidence for design decisions, not a finished product. 
 6. Hand off with exact commit, changed files, reproducible commands, test counts, observed metrics, guarantees and assumptions, failures, blockers and recommended fix, next executable task. A new agent must be able to continue without private conversation or memory.
 
 **First task to claim:** M0/M1 — pin the existing ledger, fenced-provider and scoped-dispatch evidence; define minimal provider-neutral IR and task/attempt types; implement reference validator with a fixed synthetic onboarding fixture and preregistered adversarial checks. Do not jump to a full framework or GPU framework rewrite.
+
+### Read-only adversarial audit
+
+Before selecting a repair, use the [production fault audit matrix](adversarial-code-audit.md). Record reachable counterexamples and independent efforts to disprove each proposed finding. Keep discovery separate from repair and acceptance; a second model's agreement is not a proof.

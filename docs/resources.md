@@ -266,3 +266,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 
 - **Resource:** [pmocz/noether](https://github.com/pmocz/noether/tree/c56764e9809e27294014a8361bae5c25744e8339), user-supplied; source inspected 2026-12-28 UTC, Apache-2.0. Typed traced IR, generated Lean obligations, correspondence tests, optional rounded-arithmetic model and trust ledger.
 - **Use:** Proof-bearing numerical operators and transformation contracts for the text-first compound AI runtime; distinguish mathematical, floating-point and executable guarantees. No code executed or proof independently replayed. See [review and proposed pilots](noether-review.md).
+
+## Targeted adversarial production audits
+
+- [Marko Marinovic's December 26 post](https://x.com/markomarinovic/status/2136861596882231364), exact post identified through an accessible secondary editorial summary; original body inaccessible. [Our review and six-family audit matrix](adversarial-code-audit.md) connect read-only targeted discovery, independent disconfirmation and executable witness tests to verified runtime research. No local experiment yet.
