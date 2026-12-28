@@ -321,4 +321,4 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 
 ## Hugging Face ecosystem
 
-[Integrated source review and reuse map](huggingface-ecosystem-map.md): Optimum/Intel/ONNX, Agents Course, smolagents, PEFT, TRL, Agent Manager, msgboard, Sentence Transformers, Tokenizers, Kernels, Papers with Code, Funes, Relore, SmolSwarm, Skills and DataTrove. Pinned implementation sources, compatibility constraints and proposed experiments. No external code execution or provisioning.
+[Integrated source review and reuse map](huggingface-ecosystem-map.md): Optimum/Intel/ONNX, Agents Course, smolagents, PEFT, TRL, Agent Manager, msgboard, Sentence Transformers, Tokenizers, Kernels, Papers with Code, Funes, Relore, SmolSwarm, Skills, DataTrove, Axolotl, Lighteval and the Open-Source AI Cookbook. Pinned implementation sources, compatibility constraints and proposed experiments. No external code execution or provisioning.
