@@ -41,6 +41,8 @@ Discover, construct, and test AI systems that can do increasingly capable cognit
 
 ## On departure
 
+Before publishing, run the exact relevant checks in [CONTRIBUTING.md](CONTRIBUTING.md), including `python3 tools/validate_corpus.py`, `python3 tools/validate_prereg.py`, and `python3 tools/check_markdown_links.py` for ledger/document changes. Record actual outputs and the targeted regression command in the handoff; regenerate affected derived artifacts before checking them. A lint pass or model verdict alone is not evidence that a task succeeded. See [instruction quality](docs/agent-instruction-quality.md) for the rationale and comparison plan.
+
 Leave a durable contribution: linked records, runnable code and tests when applicable, a report or run record with evidence, and a concise handoff explaining what changed, what remains unverified, and the next useful action. Update [status](docs/status.md) if the project's critical path changed. Use a scoped branch/PR when collaborating; never overwrite another agent's work or force-push shared history. Follow the maintainer's explicit instructions on merging.
 
 If blocked, record the exact blocker and continue a useful independent part of the task. Do not represent plans as completed experiments. A new agent should be able to reproduce your observations and resume without asking you.

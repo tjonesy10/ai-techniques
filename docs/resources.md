@@ -238,3 +238,9 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - **Resource ID:** R-openfactory
 - **Source:** [OpenFactory 1.22.0 pinned source](https://github.com/AgentlyLabs/OpenFactory/tree/4bee32e19295a50c182a924d5b2e9419e9fc2b69).
 - **Use:** [Reviewed software-factory baseline and integration proposal](openfactory-review.md), Q04/Q07/Q10/Q13/Q14/Q19; CLI account adapters, process conformance, human review, worktrees. Earlier small developer-reported measurements were inconclusive on quality. No execution or subscription connected.
+
+## Agent instruction quality
+
+- **Resource ID:** R-reporails-q3-2026
+- **Source:** [Reporails Q3 2026 primary report](https://reporails.com/articles/state-of-ai-instruction-quality-q3-2026), [pinned public companion aggregates](https://github.com/reporails/reports/tree/14d9b8491f8549cc5247cbb7fb6d2f86453f9462/2026-Q3).
+- **Use:** [Agent instruction quality review and conformance proposal](agent-instruction-quality.md); structural lint and source-level observations, not causal task-outcome evidence. Metadata and aggregate arithmetic verified, no checker execution.
