@@ -80,3 +80,7 @@ Lab direction: test small 2×2 shared-state cell recurrence vs single-state loop
 On BF16 L20X GPU serving, mid-depth speculative drafts reduced single-request time per token 8–37%, while five checkpoints slowed 6–12% at maximum shared concurrency. Later-loop cache sharing improved throughput in 23/24 resource settings, but the first-loop cache cost 5–48 accuracy points; later-cache quality still varied. The paper uses Dory **1.0**, not our Dory2.0, and the variable-loop Inkling checkpoint differs from our fixed-loop Mini. No CPU or power replication. See records P-loops-reasoning-steps / T-loops-predictive-refinement.
 
 Proposed controlled test: on fresh text reasoning cases, compare depth, explicit reasoning budget, and exact solver/tool routing with matched CPU time and accepted-answer count; inspect completion and invalid-response rates, not just the token stream. First, retain exact per-loop KV as control. A stable top token is not sufficient to skip later context computation, since later tokens use late-loop states. Do not interpret hidden-state convergence as correctness.
+
+## Loop-aware serving (December 28 review)
+
+See [looped and hybrid serving](looped-serving-frontier.md) for five primary-source reviews covering per-cell precision, loop-axis vector quantization, prefill exit, two-dimensional speculation (including Inkling 2 Mini), and recurrent/attention state division. Separate target equivalence, task quality, cache payload and actual process memory.
