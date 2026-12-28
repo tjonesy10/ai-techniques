@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 128 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 427 |
+| `experiments` | 428 |
 | `discoveries` | 52 |
 | `runs` | 423 |
-| `preregistrations` | 427 |
+| `preregistrations` | 428 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 427 (7 planned, 61 development completed, 47 held-out completed). Runs: 423 (412 completed, 10 aborted).
+Experiments: 428 (8 planned, 61 development completed, 47 held-out completed). Runs: 423 (412 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -487,3 +487,4 @@ A negative result is retained; it is not a missing experiment.
 | X425 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Python X423 typed current-state decision | Persistent worker Rust and Lean analytics eligibility gate | completed | not recorded | [protocol](persistent-worker-formal-gate.md) |
 | X426 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X423 Python exact trace | Rust eligibility gate integrated into SQLite worker | completed | not recorded | [protocol](persistent-worker-kernel-integration.md) |
 | X427 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Full history plus same accepted prior SQL and candidates; lexical top candidate and always NONE | External SParC analytics contract-memory proposal comparison | completed | not recorded | [protocol](persistent-worker-sparc.md) |
+| X428 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Unchanged X427 top3 proposals on same fresh dialogues | External SParC bounded typed SQL candidate expansion | planned | — | planned; no run |
