@@ -68,3 +68,7 @@ The hypothesis fails if ordinary typed orchestration plus current engines is equ
 ## Noether (December 28 review)
 
 [Noether](noether-review.md) is a concrete JAX-to-Lean route for numerical contracts: traced typed IR, generated theorems, correspondence tests, and opt-in operation-level rounded arithmetic. It is not a PyTorch replacement or a verified agent runtime. Its trust boundary and explicit failed property in a trained neural example are instructive. Reuse its approach as a numerical contract layer underneath the Rust host, with proof applicability and runtime correspondence enforced separately.
+
+## Rakazo (December 28 review)
+
+[Documentation review](rakazo-review.md): existing self-hosted assistant, model selection, sandbox abstraction, routines and group chat. Useful as a delivery surface or adapter baseline; human/model approval and sandbox provisioning do not establish formally checked authority, recovery or semantic equivalence. Keep the runtime's verification and durable effect handling independent.

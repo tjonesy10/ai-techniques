@@ -288,3 +288,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 ## Liquid software and reusable conformance contracts
 
 - Georgios Konstantopoulos, [Dec 17 author thread](https://threadreaderapp.com/thread/2133596759859327200.html) ([Paradigm article](https://www.paradigm.xyz/writing/liquid-software), inaccessible during review). [Research interpretation and controlled experiment proposal](liquid-software-review.md): interchangeable implementations behind versioned contracts, independently protected acceptance checks, scoped state and staged release. Conceptual source; no empirical claim adopted.
+
+## Rakazo personal assistant baseline
+
+- [Pinned Rakazo repository](https://github.com/elie222/rakazo/tree/79fdc3b9a301afd4f54583875df49a3735bad18c): self-hosted model/sandbox selection, bots with routines, memory and group chat. [Review and trust boundaries](rakazo-review.md), Q04/Q07/Q13/Q14/Q19. Documentation review only; no install or account connection.
