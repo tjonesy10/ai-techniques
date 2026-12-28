@@ -29,3 +29,7 @@ The user supplied [Swarm Scaling Laws](swarm-scaling-review.md) after approving 
 ## Skill distillation extension (W2)
 
 [Project 90 review](project-90-review.md) records an independently authored small-model skill corpus and acceptance-contract audit. Reuse audited skills and test them on fresh, never-tuned text and structured cases with matched tool/scaffold access, direct deterministic baselines and adversarial per-field verification before integrating them. W4 measures real task frequency and accepted outcomes, not taxonomy coverage.
+
+## Agent-facing service extension
+
+The [MCP service-contract review](agent-facing-service-contracts.md) defines a mock provider benchmark for versioned affordances, deterministic pricing estimates, stale/ambiguous errors, scoped previews, actual receipts and consent-gated feedback. Evaluate under the same independent outcome gates in W2/W3; no external service writes.
