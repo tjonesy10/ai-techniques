@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X441](../runs/X441-dev-001/README.md) integrated scoped memory promotion with W0 authenticated report release: 84 category tests, 72 negative releases blocked, 12 authorized promotions, 72 malformed grant controls, 12 revocations and actual 12 process exits. Six gates passed; typed fixture only, not semantic or arbitrary secret detection. Next genuine text ingress classification, preserving authority boundary.
+
 - [X439 integrated authenticated report worker](../runs/X439-dev-001/README.md): actual W0 SQL, Rust analytics and receipt kernels, HMAC/local settlement. 168/168 task decisions, 96 settlements, 264 stale holds (40 numerically equal), 384 corruptions denied, 8 lock probes and 12 process exits, exact repeat and six gates. Synthetic local fixture. Next formal current-report semantics and external mixed text adapter.
 
 - [X438 authenticated semantic proposals](../runs/X438-dev-001/README.md): actual Rust+SQLite+HMAC, 120 fresh recorded extraction answers, exact reference accepts 85 correct/0 wrong vs peer 60 correct/29 wrong, all 720 corruption histories held and four real crashes recovered, six gates. Privileged reference, not learned general verifier. X435 regression exact; next live SQL report snapshot semantics.
