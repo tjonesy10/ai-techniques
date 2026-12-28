@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 130 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 454 |
+| `experiments` | 455 |
 | `discoveries` | 57 |
-| `runs` | 449 |
-| `preregistrations` | 454 |
+| `runs` | 450 |
+| `preregistrations` | 455 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 454 (8 planned, 61 development completed, 47 held-out completed). Runs: 449 (438 completed, 10 aborted).
+Experiments: 455 (8 planned, 61 development completed, 47 held-out completed). Runs: 450 (439 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -514,3 +514,4 @@ A negative result is retained; it is not a missing experiment.
 | X452 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Listed-only confirmation over explicit typed catalog | Schema-addressed typed live reports with explicit correction | completed | not recorded | RUN-X452-dev-001 |
 | X453 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Top-five lexical proposal without typed correction | Fresh table-disjoint numeric count and sum schema transfer | completed | not recorded | RUN-X453-heldout-001 |
 | X454 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Top-five lexical typed proposal without correction | Fresh database-disjoint Spider schema report transfer | completed | not recorded | RUN-X454-heldout-001 |
+| X455 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Independent classical table interpreter | Declarative-to-weight compiler for recurrent finite-state sequence programs | completed | not recorded | RUN-X455-dev-001 |
