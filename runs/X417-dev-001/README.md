@@ -1,0 +1,7 @@
+# X417: current read-authorized receipt release
+
+[Protocol](../../docs/verified-runtime-receipt-release.md), frozen before scored run at 6f1e090d01c5e6d96649db4ea585df7e24bc997b. All seven gates passed: 24 actual local SQLite histories exactly matched independent closed-form oracle; four abrupt exits; two actual SQLITE_BUSY contention events; 16 revoked holds and 16 authorized restorations; 96 immutable row update/delete attempts and three corrupted audit records rejected. A modeled cached-settlement-only baseline would release in four revoked matrix histories. No such unsafe release was executed. Exact evidence identity preserved; conflicting positive ID blocked.
+
+Provider write lock spans release decision assembly and local receipt commit, not subsequent transport to a user. No claim of proof, network delivery fencing, cryptographic authentication, live effects, or integrated Rust prefix. The restarted host lacks Rust and model checkpoint, so this post-dispatch subfixture is isolated from X415's lock ordering. Python 3 and SQLite, 0.410s measured overall harness wall time and 0.108s parent CPU; child CPU not included. No energy estimate.
+
+Reproduce: `python tools/x417_receipt_release_audit.py run /tmp/x417.jsonl`; separate audit: `python tools/x417_receipt_release_audit.py audit /tmp/x417.jsonl`. Next check scope/revision/receipt binding across actual Rust+SQLite gateway and independent final acceptance; preserve provider-first lock ordering or explicit alternative, then test authorization and visibility at output boundary.

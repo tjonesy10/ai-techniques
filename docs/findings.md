@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 416 |
+| `experiments` | 417 |
 | `discoveries` | 51 |
-| `runs` | 411 |
-| `preregistrations` | 416 |
+| `runs` | 412 |
+| `preregistrations` | 417 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 416 (7 planned, 60 development completed, 47 held-out completed). Runs: 411 (400 completed, 10 aborted).
+Experiments: 417 (7 planned, 60 development completed, 47 held-out completed). Runs: 412 (401 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -476,3 +476,4 @@ A negative result is retained; it is not a missing experiment.
 | X414 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Independent set oracle | Persistent shared effect cap under overlapping workers | completed | not recorded | [protocol](verified-runtime-shared-cap.md) |
 | X415 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Independent closed-form oracle, blind retry and assume-success counterfactuals | Opaque provider ambiguity and positive audit reconciliation | completed | not recorded | [protocol](verified-runtime-opaque-provider.md) |
 | X416 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Pinned unmodified IQ1_S and independently inspected orthogonal adapter | Paired Inkling Thinkingless adapter sampled output test | completed | not recorded | [protocol](inkling-thinkingless-paired-protocol.md) |
+| X417 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Cached settlement existence (modeled counterfactual), X415 post-dispatch fixture | Current read-authorized immutable receipt release | completed | not recorded | [protocol](verified-runtime-receipt-release.md) |
