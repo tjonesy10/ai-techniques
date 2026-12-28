@@ -31,11 +31,14 @@ theorem act_iff (xs : List Spec) (source : Option Nat) (s : Scope) (m : Metric) 
     | nil =>
       cases x with
       | mk scope metric =>
-        cases scope <;> cases source <;> simp [classify]
+        cases scope <;> cases source <;> simp [classify, and_assoc]
     | cons y ys => simp [classify]
 
 theorem conflict_holds (x y : Spec) (xs : List Spec) (source : Option Nat) :
-    classify (x :: y :: xs) source = .hold .conflict := by rfl
+    classify (x :: y :: xs) source = .hold .conflict := by
+  cases x with
+  | mk scope metric =>
+    cases scope <;> simp [classify]
 
 theorem unspecified_holds (m : Metric) (source : Option Nat) :
     classify [⟨none, m⟩] source = .hold .missingScope := by rfl

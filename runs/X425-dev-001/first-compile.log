@@ -1,0 +1,23 @@
+Analytics.lean:33:24: error: unsolved goals
+case cons.nil.mk.some.some
+s : Scope
+m : Metric
+r : Nat
+metric : Metric
+val✝¹ : Scope
+val✝ : Nat
+⊢ val✝¹ = s ∧ metric = m ∧ val✝ = r ↔ (val✝¹ = s ∧ metric = m) ∧ val✝ = r
+Analytics.lean:38:59: error: Tactic `rfl` failed: The left-hand side
+  classify (x :: y :: xs) source
+is not definitionally equal to the right-hand side
+  Decision.hold Reason.conflict
+
+x y : Spec
+xs : List Spec
+source : Option Nat
+⊢ classify (x :: y :: xs) source = Decision.hold Reason.conflict
+'act_iff' depends on axioms: [propext, sorryAx, Classical.choice]
+'conflict_holds' depends on axioms: [propext, sorryAx, Classical.choice]
+'unspecified_holds' depends on axioms: [propext, Classical.choice]
+'unavailable_holds' depends on axioms: [propext, Classical.choice]
+'admitted_has_source' depends on axioms: [propext, sorryAx, Classical.choice]
