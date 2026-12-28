@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 130 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 443 |
+| `experiments` | 444 |
 | `discoveries` | 55 |
 | `runs` | 438 |
-| `preregistrations` | 443 |
+| `preregistrations` | 444 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 443 (8 planned, 61 development completed, 47 held-out completed). Runs: 438 (427 completed, 10 aborted).
+Experiments: 444 (9 planned, 61 development completed, 47 held-out completed). Runs: 438 (427 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -503,3 +503,4 @@ A negative result is retained; it is not a missing experiment.
 | X441 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Deliberately unsafe heuristic and deny-all control | Provenance-preserving memory authority at live report release | completed | not recorded | [protocol](persistent-worker-memory-authority.md) |
 | X442 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Training majority and fixed generic instruction keyword regex | Text classification versus source authority | completed | not recorded | [protocol](persistent-worker-text-routing.md) |
 | X443 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | X442 frozen training majority, fixed keyword and specialist | Dory versus compact text risk classifier on a separate publisher cohort | completed | not recorded | [protocol](persistent-worker-risk-transfer.md) |
+| X444 | — | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | X441 pure Python grant and taint fixture; independent finite truth table and set-union oracle | Formally specified memory authority and taint gate | planned | — | planned; no run |

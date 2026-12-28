@@ -132,3 +132,4 @@ pub mod evaluator;
 
 pub mod analytics;
 pub mod receipt;
+pub mod memory;
