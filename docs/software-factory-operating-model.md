@@ -57,3 +57,14 @@ Treat a partially successful repository state as its own problem: preserve achie
 ## Liquid implementations, controlled contracts
 
 [Review of Konstantopoulos's liquid-software thesis](liquid-software-review.md) adds a testable replacement architecture: a versioned domain contract, protected oracle and durable state stay under separate authority; implementations compete as replaceable artifacts. Start with a read-only semantic-equivalence experiment, measure full change and assurance cost, and only later investigate stateful migration. This is a hypothesis rather than evidence that generation or verification is free.
+
+## Before the ticket exists
+
+An autonomous worker must also discover work from authorized observations, not merely claim assigned issues. Add a second offline evaluation to the ticket-fed fixture:
+
+- Replay a pinned release log containing a candidate awaiting independent acceptance, mismatched source/report revisions, test regressions, unchanged-content events, duplicate/out-of-order notices, conflicting requirements, and one real dependency blocker. Ignore observations outside authorized scope. Do not apply changes to live systems.
+- Compare a ticket-only policy, naive event-to-ticket policy, and typed signal-driven policy using identical worker actions and verifier. Keep task discovery separate from authorization and acceptance.
+- Front-load the requirements exchange; after scope is established, distinguish necessary clarification from routine progress. Continue independent work while one item is blocked. Report only meaningful final acceptance or a blocker requiring human input. Measure questions per accepted task, unnecessary/late questions, missed discoveries, noisy or duplicate tickets, independently verified outcomes, human-review burden, and all compute including failed attempts. Simulate the human response schedule; do not pretend modeled minutes were measured human time.
+- Freeze case expectations and a separately implemented observable-state checker before running. Include unseen combinations of signal types and negative candidate edits. Passing on typed synthetic events establishes neither real-world discovery nor general natural-language reasoning.
+
+This complements X375's release gate: a valid commit is not by itself evidence that the worker noticed the right problem. No new service or bot is required.

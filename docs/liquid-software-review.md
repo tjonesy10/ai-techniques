@@ -33,3 +33,9 @@ Advance from pure read-only implementations to stateful migration only after pas
 ## Research opportunity
 
 A Rust control plane and Lean semantics become a reusable foundation for controlled implementation replacement. The durable unit of reuse could be a **contract package**: typed interface, reference semantics, invariants, proof obligations and conformance suite plus cost limits. A proof checker or trusted evaluator can reject proposed rewrites from any implementation language. Require the actual artifact evaluated to equal the artifact released, and verify current authority at the release boundary. The value proposition is less expensive reliable change, not simply more code generated.
+
+## External fixture packaging precedent
+
+[Bowtie](https://json-schema.org/blog/posts/bowtie-intro) exposes a stable dialect-specific adapter for implementations of JSON Schema. Its [implementation protocol](https://docs.bowtie.report/en/stable/implementers/) is a precedent for keeping the contract and fixture runner outside every replaceable candidate.
+
+For the replacement checker, calibrate on the public [JSON Schema Test Suite commit 5010d02](https://github.com/json-schema-org/JSON-Schema-Test-Suite/tree/5010d028b8ad1ae1cce4ee85e495730cd38f374a/validation/tests): Draft 2020-12 required, const, conditional and additional-properties fixtures. Freeze the exact fixture groups, dialect and two implementations; expose only schema/instance to the candidate, retain the expected verdict in the runner, and separate unsupported cases, execution errors and incorrect results. Always-valid and inverted-verdict negative controls must be detected. Public regression cases are a harness calibration, not a blinded model benchmark or proof of private business behavior. Follow with independently authored held-out business cases under the same candidate interface; certificate/receipt checks still require separate stateful verification.
