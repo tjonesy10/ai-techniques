@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [Factored proposal repair](factored-report-proposals.md): exact top-five order preserved on 51 supported X454 traces; 154,690-plan cap failure repaired with 61,876 representatives and 11 finalists; explicit supplied literal repairs empty-source zero count. Four exact reports, stale/unsigned held, exact repeated trace. Retrospective, not new held-out accuracy. Next fresh SUM-rich workload and typed whole-table scope if needed.
+
 - [X454 Spider database transfer](../runs/X454-heldout-001/README.md): 53 fresh eligible cases, 51 supported (96.2%), 46 top5 (86.8%), 102 exact reports, five of six gates; only two SUM. One absent zero-count literal and one catalog-size bound. Next factored proposal ranking and explicit unobserved literals, no guessed enum equivalents; seek adequate SUM evidence.
 
 - [20:30 alphaXiv scan](research-scans/2026-12-28-2030.md): Keel CPU harness corroborates trace-first capacity substitution; typed correction state improves repeated-choice personalization but not changing-item transfer; graph next-step scores overstate rollout reliability. MobileLLM-R2 and Coco inform future model and text observer choices. Next fresh structured-query cohort with independent intent and source verification.
