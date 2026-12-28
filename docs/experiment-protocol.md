@@ -2,6 +2,10 @@
 
 This is the common experimental standard for the comparisons defined in [data/experiments.jsonl](../data/experiments.jsonl). The [record contract](record-contract.md) governs stored results. A plan is not a run; existing validated runs provide bounded baselines, not a general-purpose result.
 
+## 0. Decide whether a new evaluation is justified
+
+Follow [error-driven evaluation](error-driven-evaluation.md): review actual traces, count and attribute first broken contracts, fix deterministic defects with focused regression checks, and reserve costly iterative evaluations for high-impact recurring uncertainty. Keep hard safety/integrity guards independent of observed failure frequency. Retrospective diagnostics are development evidence, not new held-out measurements.
+
 ## 1. Register before executing
 
 Create or update an experiment record with a stable ID, research question IDs, hypothesis, candidate technique IDs, baseline, design, metrics, acceptance and stop conditions. Link a detailed protocol if needed. Declare:

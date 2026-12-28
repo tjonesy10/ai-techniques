@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [Error-driven evaluation](error-driven-evaluation.md): retrospectively audited all 496 X451 source cases. Of 419 structurally inaccessible cases, 418 reference nonbinary columns; all 496 typed count plans fit X452. Only 417 have uniquely highest lexical score, with 59 tied and 20 lower. Prioritize fresh disjoint semantic proposal transfer, not another binary-projection evaluation.
+
 - [X452 schema-addressed reports](../runs/X452-dev-001/README.md): six gates; 64 synthetic histories, 4,728 typed plans, 320 exact reports, 704 holds and 64 schema rebindings. Independent fixture signer, not text understanding. Next fresh external numeric-equality/SUM queries and actual new-boundary crash tests.
 
 - [18:30 alphaXiv scan](research-scans/2026-12-28-1830.md): five primary reviews, schema-linked diversity, Align-SQL representations, VeriPIE Lean query sketch, negative decomposition pilot and MEM-SQL hierarchical history. Prioritize typed schema identities and verified reusable query templates.
