@@ -129,3 +129,5 @@ pub fn baseline_accepts(input:&str)->bool {parse(input).and_then(|d|graph(&d,fal
 
 pub mod transition;
 pub mod evaluator;
+
+pub mod analytics;
