@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X439 integrated authenticated report worker](../runs/X439-dev-001/README.md): actual W0 SQL, Rust analytics and receipt kernels, HMAC/local settlement. 168/168 task decisions, 96 settlements, 264 stale holds (40 numerically equal), 384 corruptions denied, 8 lock probes and 12 process exits, exact repeat and six gates. Synthetic local fixture. Next formal current-report semantics and external mixed text adapter.
+
 - [X438 authenticated semantic proposals](../runs/X438-dev-001/README.md): actual Rust+SQLite+HMAC, 120 fresh recorded extraction answers, exact reference accepts 85 correct/0 wrong vs peer 60 correct/29 wrong, all 720 corruption histories held and four real crashes recovered, six gates. Privileged reference, not learned general verifier. X435 regression exact; next live SQL report snapshot semantics.
 
 - [X437 peer evidence](../runs/X437-dev-001/README.md): 12,000 actual recorded directional verdicts; all 7,420 constrained peer accepts lack exact delivery, including 6,707 correct. Unconstrained strict holds many and accepts 203 wrong; 8,160 independently recomputed reference labels match source; five of six gates. Trusted side-channel receipts + independent semantic checker, not peer messages alone.
