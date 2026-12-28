@@ -1,0 +1,58 @@
+{
+  "campaign": {
+    "kernel_failure_controls": 5,
+    "histories": 4,
+    "days": 28,
+    "decisions": 84,
+    "child_cpu_s": 3.905941,
+    "child_peak_rss_kib": 14208,
+    "parent_cpu_s": 0.098302886,
+    "wall_s": 3.9852360909999334
+  },
+  "repeat": {
+    "kernel_failure_controls": 5,
+    "histories": 4,
+    "days": 28,
+    "decisions": 84,
+    "child_cpu_s": 3.553998,
+    "child_peak_rss_kib": 13824,
+    "parent_cpu_s": 0.097142914,
+    "wall_s": 3.629695533000131
+  },
+  "audit": {
+    "counts": {
+      "publish": 48,
+      "reuse": 24,
+      "ask": 12,
+      "wait": 0
+    },
+    "controls_rejected": 4,
+    "gates": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "cpu_s": 0.0033722950000000043,
+    "wall_s": 0.0033818870001596224
+  },
+  "audit-repeat": {
+    "counts": {
+      "publish": 48,
+      "reuse": 24,
+      "ask": 12,
+      "wait": 0
+    },
+    "controls_rejected": 4,
+    "gates": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "cpu_s": 0.0035601439999999977,
+    "wall_s": 0.0035659640000176296
+  }
+}

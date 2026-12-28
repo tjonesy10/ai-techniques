@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 128 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 425 |
+| `experiments` | 426 |
 | `discoveries` | 52 |
-| `runs` | 421 |
-| `preregistrations` | 425 |
+| `runs` | 422 |
+| `preregistrations` | 426 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 425 (7 planned, 61 development completed, 47 held-out completed). Runs: 421 (410 completed, 10 aborted).
+Experiments: 426 (7 planned, 61 development completed, 47 held-out completed). Runs: 422 (411 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -485,3 +485,4 @@ A negative result is retained; it is not a missing experiment.
 | X423 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Independent full-history exact oracle | Integrated persistent worker accelerated analytics week | completed | not recorded | [protocol](persistent-worker-week-replay.md) |
 | X424 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Matched full-history model and grammar alone | Persistent worker text proposal adapter and revision projection | development_completed | not recorded | [protocol](persistent-worker-text-adapter.md) |
 | X425 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Python X423 typed current-state decision | Persistent worker Rust and Lean analytics eligibility gate | completed | not recorded | [protocol](persistent-worker-formal-gate.md) |
+| X426 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | X423 Python exact trace | Rust eligibility gate integrated into SQLite worker | completed | not recorded | [protocol](persistent-worker-kernel-integration.md) |

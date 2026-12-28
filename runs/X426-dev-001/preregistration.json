@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X426",
+  "experiment_id": "X426",
+  "registered_at": "2026-12-28T05:57:56Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "The Rust gate preserves complete persistent work traces and fails closed on malformed or misbound replies.",
+  "primary_metric": "Exact complete trace and fail-closed transaction",
+  "baseline": "X423 Python exact trace",
+  "heldout_split": "Frozen X423 synthetic weeks; five new negative controls",
+  "success_threshold": "84 exact decisions, all X423 controls, 5 kernel reply controls roll back, repeat identical",
+  "analysis_plan": "# X426: Rust eligibility inside the persistent worker\n\nW3 integration of X425's actual compiled Rust kernel into the X423 SQLite daily transaction. The Python classifier remains the default and a fail-closed correspondence check when a kernel is selected. Batch exactly the current trusted spec and source projections through one process per new day; reject missing, extra, nonzero, malformed or wrongly bound replies before any receipt or question can commit. Do not claim SQLite or the Python adapter is formally verified: Lean proves only the abstract gate, and Rust correspondence is exhaustive on the earlier bounded domain.\n\nUse the same four frozen X423 seven-day scenarios and existing independent full history audit. Compare byte-identical trace to archived X423 and a second kernel replay. All 84 decisions, 48 report receipts, 24 reuses, 12 questions, 28 retries, four crashes and four conflicting retries must match. Five fake kernel controls (empty, nonzero, wrong binding, extra row, false hold) must roll back even newly ingested data and allow correct retry. Measure wall, parent/child CPU and peak child RSS; do not claim speed advantage, compare timing only descriptively. Run timeout 60s each campaign; no paid compute, no model or external effects. Frozen Rust binary compiled from X425 source with pinned Rust, X425 Lean proof check already recorded.\n",
+  "protocol_path": "docs/persistent-worker-kernel-integration.md",
+  "frozen_hash": "7a25e3a1d849acd342d8ce11f31801591adc78338c7cee7ca6effd2622e89e1e"
+}
