@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X419 analytics contracts](../runs/X419-dev-001/README.md): all registered gates; 16 inappropriate scalar passes (14 correct number with wrong lineage), zero typed inappropriate passes, all four valid outcomes retained, 132 exact mixed-fault classifications, six corruptions rejected. Real tiny SQLite queries, synthetic typed proposals. Next independently sourced metric families and executed lineage, then real model tests.
+
 - [X418 proactive discovery](../runs/X418-dev-001/README.md): all seven combined gates on 32 synthetic scenarios. Typed recovered all 96 needed tasks vs 32 ticket-only, 112 attempts vs 432 naive, zero extra attempts, 16 relevant questions, 14 unfiled independent progress histories during blocker. No real work or natural-language discovery tested. Next streaming missed/conflicting notifications and invalidation between claim and acceptance.
 
 - [X417 read-authorized receipt release](../runs/X417-dev-001/README.md): 7/7 gates, 24 post-dispatch mock histories, four abrupt exits, two actual busy events, 96 immutable mutations, 16 revoked holds and 16 restorations. Positive ID persisted and exact conflict rejected. Provider-first lock protects decision, not delivery; no Rust integration in reset host. Next integrate and validate final acceptance.
