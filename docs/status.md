@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [00:30 alphaXiv scan](research-scans/2026-12-28-0030.md): direct span/decision heads, diffusion RL reveal orders, shift-stratified continual RL, decision-aligned forecasting, and conceptual world-model/harness co-revision. Results source-reported, not reproduced. M2 remains critical path.
+
 - [X413 mock effect gateway](../runs/X413-dev-001/README.md): 6/6 gates across 120 distinct local/provider DB pairs, 14 abrupt exits, 21 exact committed mock effects and 20 settlements, zero ineligible effects. Actual Rust Approved prefix, separate provider authority, durable reservation and scoped settlement via Python/SQLite. Next multiple scoped keys under shared cap and overlapping contention; opaque-provider recovery and independent final acceptance.
 
 - [X412 SQLite receipt bridge](../runs/X412-dev-001/README.md): 6/6 gates, 144 independently audited reopened databases, 96 actual pre/postcommit exits, 54 conflicting reuse rejections, 72 independent keys and 18 exact final replays; all 288 immutable mutation checks and three audit corruptions. Actual Rust evaluator via Python SQLite adapter, pure modeled traces only. Next per-effect durable intent/reservation, independent provider authority and recovery.
