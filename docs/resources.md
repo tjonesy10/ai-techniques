@@ -246,3 +246,5 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - **Use:** [Agent instruction quality review and conformance proposal](agent-instruction-quality.md); structural lint and source-level observations, not causal task-outcome evidence. Metadata and aggregate arithmetic verified, no checker execution.
 
 - **System Prompt Index / AISPA:** [Gallery](https://systempromptindex.ai/gallery) and [primary paper v2](https://arxiv.org/abs/2607.28617v2); [instruction-quality review](agent-instruction-quality.md#system-prompt-index-and-aispa). Use the user-protection taxonomy and original benign synthetic conformance cases, not scraped third-party prompt text; source authenticity, license, sample bias and behavior-level validity require separate checks.
+
+- **Skydive Index:** [catalog](https://realtimeagents.org/skydive-index/), [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/?version=1.5), [review and text-first experiment direction](realtime-agent-index.md). Candidate real-time agent interfaces and interruption tests; leaderboard figures source-reported, not measured by this lab.
