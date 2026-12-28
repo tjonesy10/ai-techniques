@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 415 |
+| `experiments` | 416 |
 | `discoveries` | 50 |
 | `runs` | 410 |
-| `preregistrations` | 415 |
+| `preregistrations` | 416 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 415 (7 planned, 60 development completed, 47 held-out completed). Runs: 410 (399 completed, 10 aborted).
+Experiments: 416 (8 planned, 60 development completed, 47 held-out completed). Runs: 410 (399 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -475,3 +475,4 @@ A negative result is retained; it is not a missing experiment.
 | X413 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Independent phase and authority oracle | Durable mock effect gateway after Rust admission | completed | not recorded | [protocol](verified-runtime-effect-gateway.md) |
 | X414 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Independent set oracle | Persistent shared effect cap under overlapping workers | completed | not recorded | [protocol](verified-runtime-shared-cap.md) |
 | X415 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Independent closed-form oracle, blind retry and assume-success counterfactuals | Opaque provider ambiguity and positive audit reconciliation | completed | not recorded | [protocol](verified-runtime-opaque-provider.md) |
+| X416 | — | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Pinned unmodified IQ1_S and independently inspected orthogonal adapter | Paired Inkling Thinkingless adapter sampled output test | planned | — | planned; no run |
