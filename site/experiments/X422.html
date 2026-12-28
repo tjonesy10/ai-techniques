@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>X422: Actual SQLite snapshot execution receipts</title>
+<link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+<header>
+  <p class="muted">ai-techniques laboratory</p>
+  <h1>X422: Actual SQLite snapshot execution receipts</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../findings.html">Findings</a>
+    <a href="../frontier.html">Frontier</a>
+    <a href="../replications.html">Replications</a>
+    <a href="../experiments.html">Experiments</a>
+  </nav>
+</header>
+<main>
+<p class='muted'>Grade C — C development with independent verification</p>
+<div class='card'><h2>Hypothesis</h2><p>Actual SQLite snapshot and query lineage receipts reject coincidental wrong queries, stale receipts and duplicate acceptance.</p>
+<p><strong>Baseline.</strong> Coincident scalar equality</p>
+<p><strong>Acceptance.</strong> 36 unique snapshot histories; 288 alterations, 36 wrong queries and 36 cross-request receipts rejected; 12 current accepts and replays, 24 stale holds, 24 intervening commits; 3 audit controls rejected, exact replay</p></div>
+<div class='card'><h2>Questions</h2><ul><li>Q02: Which combinations of dense, sparse, recurrent, state-space, symbolic and specialist components beat a monolithic model at equal budgets?</li><li>Q04: Can a system detect wrong premises, critique reasoning, calibrate uncertainty and verify conclusions?</li><li>Q07: Can AI complete long tasks reliably, recover from interruptions, and report trustworthy progress?</li><li>Q10: Can it respect authorization, privacy and safety while remaining inspectable and correctable?</li></ul></div>
+<div class='card'><h2>Latest run</h2><p><code>RUN-X422-dev-001</code></p><p></p><p class='muted'>Report: </p><p class='muted'>Protocol: docs/analytics-snapshot-receipts.md</p><p>Wall power: ; energy joules: </p></div>
+</main>
+<footer class="muted">Generated from the JSONL ledgers. Not an independent scientific review. Wall power remains unmeasured.</footer>
+</body>
+</html>

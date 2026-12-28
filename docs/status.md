@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X422 live SQLite snapshot receipts](../runs/X422-dev-001/README.md): seven gates and exact repeat across 36 actual WAL histories. All 24 concurrent data/DDL revisions held, 12 current accepted and replayed once, 36 coincident wrong-plan receipts and 288 alterations blocked. Public test HMAC, trusted revision writer, no production authentication. Next apply X421 equivalence using actual catalog; test independent provider revision and final delivery.
+
 - [X421 schema-bound COUNT equivalence](../runs/X421-dev-001/README.md): 7/7 gates; 900 current query pairs, 134 proven (74 different slots), 766 counterexamples (334 coincidental base matches), 1,800 stale/false schema cases held, three corruptions rejected, exact replay. Synthetic narrow grammar. Next trusted live schema and query execution receipt under concurrent revision.
 
 - [X420 counterfactual analytics](../runs/X420-dev-001/README.md): archived 4,000 public WikiSQL proposals, 72,000 SELECTs, all gates. Coincident wrong-slot matches 365→182→168; 2,846 exact retained. Exploratory 158 survivors are non-null COUNT equivalents, ten unresolved. Exact replay and independent Python outcomes. Next invariant-aware equivalence and trusted query lineage.
