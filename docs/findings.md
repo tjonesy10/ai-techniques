@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 128 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 436 |
+| `experiments` | 437 |
 | `discoveries` | 53 |
 | `runs` | 431 |
-| `preregistrations` | 436 |
+| `preregistrations` | 437 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 436 (8 planned, 61 development completed, 47 held-out completed). Runs: 431 (420 completed, 10 aborted).
+Experiments: 437 (9 planned, 61 development completed, 47 held-out completed). Runs: 431 (420 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -496,3 +496,4 @@ A negative result is retained; it is not a missing experiment.
 | X434 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Independent bitmask oracle for admitted receipt/revision combinations | Rust and Lean authenticated receipt release predicate | completed | not recorded | [protocol](verified-runtime-authenticated-gate.md) |
 | X435 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Independent scenario oracle with manual HMAC and expected durable rows | Authenticated SQLite receipt replay with Rust gate and crash faults | completed | not recorded | [protocol](verified-runtime-signed-receipts.md) |
 | X436 | C | — | Q04 Critical thinking; Q09 Initiative and coordination; Q13 Computational and o… | Unrestricted first and fixed one/two/four-order empirical risk gates | Cross-domain selective decision risk on recorded public outputs | completed | not recorded | [protocol](decision-risk-domain-transfer.md) |
+| X437 | — | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Recorded peer approval and weak message-presence gate | Independent literal peer-evidence gate on long-horizon agent traces | planned | — | planned; no run |
