@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X425",
+  "experiment_id": "X425",
+  "registered_at": "2026-12-28T05:51:49Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "A tiny pure Rust current-report gate and Lean semantics can enforce eligibility independently of neural proposals.",
+  "primary_metric": "Proven abstract eligibility and exact trace correspondence",
+  "baseline": "Python X423 typed current-state decision",
+  "heldout_split": "Exhaustive synthetic current-spec sets",
+  "success_threshold": "5 Lean theorems no sorryAx; 1536 matching Rust/Lean/independent cases; 7 malformed input envelopes rejected",
+  "analysis_plan": "# X425: formal current-report eligibility boundary\n\nW3 preparatory slice for the [persistent worker](persistent-worker-milestone.md). Introduce a pure Rust analytics decision module and Lean semantics for a trusted current-revision, deduplicated specification set, not full worker verification. The caller must authenticate observations, project the greatest revision, enforce positive source revision, bind exact source/plan identity, and persist results. The kernel decides only whether a known unique current scope/metric and present source revision permit a proposal. No report execution or external authorization occurs here.\n\nFreeze source, evaluator and protocol. Rust 1.101.0 official SHA-pinned toolchain (see [X400](rust-ledger-correspondence.md)); Lean 4.37.1 official release asset sha256 dd354d8f12414de3ca9c53290c70c38f4272bd6d6c9b659da24fd3438873bea1. Five abstract theorems: act iff a single known-scope plan and present source, multiple current specs hold, missing scope holds, missing source holds, act implies source. No sorryAx; inspect printed axioms. The scope of Lean natural numbers is larger than positive u64; correspondence covers admitted Rust values only. Duplicate spec envelopes rejected by CLI, not a theorem about raw history.\n\nEnumerate every subset of nine potential current specifications (missing/north/south scopes \u00d7 units/amount/count) under three source states (none,1,2), 1,536 cases. Independent Python oracle verifies every case identity, coverage and result; check Rust output against each Lean output and independent reference; seven malformed input envelopes fail closed. Gates: all five proofs compile, no sorryAx/unexpected axioms, 1,536 cases exactly agree, malformed controls rejected. 60-second compile and enumeration each, 30-second audit. Record first compile failures and repairs without changing propositions or gates. No claim of runtime formal refinement, performance or power. Next wire admitted kernel into the actual W0 SQLite projection transaction and compare full week receipts, including process failure.\n",
+  "protocol_path": "docs/persistent-worker-formal-gate.md",
+  "frozen_hash": "18d9a0e02a1e8479eb5e8d7323f0b86de51f2829ceabf48db81e5f9e32c5cacd"
+}
