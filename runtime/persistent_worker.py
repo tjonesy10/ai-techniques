@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 import sqlite3
+import subprocess
 from pathlib import Path
 
 def canon(x):
@@ -51,12 +52,30 @@ def ingest(c,e):
                   (e["task"],e["rev"],canon([e["scope"],e["metric"]])))
     else: raise ValueError("unknown event")
 
-def decide(c,task,rev,specs,source):
+def classify_python(specs,source):
+    if len(specs)!=1:return ("hold","conflict")
+    if specs[0][0] is None:return ("hold","missing_scope")
+    if source is None:return ("hold","missing_source")
+    return ("act",specs[0][0],specs[0][1],str(source))
+
+def classify_batch(current,source,gate):
+    """Send current projections to one trusted kernel; malformed reply rolls back the day."""
+    if gate is None:return [classify_python(specs,source) for _,_,specs in current]
+    envelope="".join((str(source) if source is not None else "?")+"\t"+",".join((scope or "?")+":"+metric for scope,metric in specs)+"\n" for _,_,specs in current)
+    proc=subprocess.run([str(gate)],input=envelope,text=True,capture_output=True,check=True,timeout=5)
+    replies=[tuple(line.split("\t")) for line in proc.stdout.splitlines()]
+    if len(replies)!=len(current):raise ValueError("kernel reply cardinality")
+    for (_,_,specs),reply in zip(current,replies):
+        # The Rust binary is trusted, but a bad reply can never expand authority.
+        if reply!=classify_python(specs,source):raise ValueError("kernel reply binding")
+    return replies
+
+def decide(c,task,rev,specs,source,classification=None):
     """Pure eligibility choice; an unresolved premise may never reach SQL."""
-    if len(specs)!=1: reason="conflict"
-    elif specs[0][0] is None:reason="missing_scope"
-    elif source is None:reason="missing_source"
-    else:return dict(task=task,rev=rev,decision="act",scope=specs[0][0],metric=specs[0][1],source_rev=source)
+    classification=classification or classify_python(specs,source)
+    if classification[0]=="act":
+        return dict(task=task,rev=rev,decision="act",scope=classification[1],metric=classification[2],source_rev=source)
+    reason=classification[1]
     created=c.execute("INSERT OR IGNORE INTO questions VALUES(?,?,?)",(task,rev,reason)).rowcount
     return dict(task=task,rev=rev,decision="ask" if created else "wait",reason=reason)
 
@@ -77,7 +96,7 @@ def execute(c,p):
     c.execute("INSERT INTO reports VALUES(?,?,?,?,?,?)",(*key,value,receipt))
     return dict(p,decision="publish",value=value,receipt=receipt)
 
-def run_day(path,day,events,crash=False):
+def run_day(path,day,events,crash=False,gate=None):
     c=connect(path)
     try:
         c.execute("BEGIN IMMEDIATE")
@@ -93,9 +112,12 @@ def run_day(path,day,events,crash=False):
         for e in events:ingest(c,e)
         source=c.execute("SELECT MAX(version) FROM source").fetchone()[0]
         results=[]
+        current=[]
         for task,rev in c.execute("SELECT task,MAX(rev) FROM requirements GROUP BY task ORDER BY task").fetchall():
             specs=[json.loads(s[0]) for s in c.execute("SELECT spec FROM requirements WHERE task=? AND rev=? ORDER BY spec",(task,rev))]
-            p=decide(c,task,rev,specs,source)
+            current.append((task,rev,specs))
+        for (task,rev,specs),classification in zip(current,classify_batch(current,source,gate)):
+            p=decide(c,task,rev,specs,source,classification)
             results.append(execute(c,p) if p["decision"]=="act" else p)
         c.execute("INSERT INTO days VALUES(?,?,?)",(day,dig,canon(results)))
         if crash:os._exit(77)  # after all writes, before COMMIT
@@ -113,6 +135,7 @@ def inspect(path):
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("db",type=Path); p.add_argument("day",type=int);p.add_argument("events",type=Path);p.add_argument("--crash",action="store_true")
+    p.add_argument("--gate",type=Path)
     a=p.parse_args()
-    print(canon(run_day(a.db,a.day,json.loads(a.events.read_text()),a.crash)))
+    print(canon(run_day(a.db,a.day,json.loads(a.events.read_text()),a.crash,a.gate)))
 if __name__=="__main__":main()
