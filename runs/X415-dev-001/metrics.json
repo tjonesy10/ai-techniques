@@ -1,0 +1,33 @@
+{
+  "ambiguous": 6,
+  "assume_success_false": 4,
+  "blind_retry_duplicate": 2,
+  "cap_conflicts": 24,
+  "cases": 24,
+  "corruptions_rejected": 3,
+  "exact_effects": 14,
+  "exits": 8,
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "gates_passed": 7,
+  "immutable": 32,
+  "regressions": {
+    "X413": {
+      "cases": 120,
+      "gates_passed": 6
+    },
+    "X414": {
+      "cases": 36,
+      "gates_passed": 6
+    }
+  },
+  "settlements": 14,
+  "unknown": 10
+}

@@ -1,0 +1,14 @@
+# X415 — opaque provider: uncertainty survives restart
+
+All seven frozen gates passed across 24 fresh local/service database pairs. Eight actual abrupt exits (four after the durable dispatch marker, two after provider effect, two after settlement) reached the intended boundaries. In the six marker/provider ambiguity cases, the ordinary recovery path did not retry or claim completion. Counterfactually, retrying blindly would duplicate two already-applied effects and assuming success would falsely settle four unsent attempts (assuming a still-authorized invocation for the duplicate counterfactual). The separate positive audit reconciled only matching actual effects with fresh read authorization. Across all histories, 14 exact committed mock rows and 14 settlements, ten unresolved first-key marker reservations (including denied operations), no duplicate effects, no false settlement and no shared cap overrun. Wrong payload and receipt ID rejected; read revocation prevented audit disclosure/settlement. All 24 cap mismatches, 32 marker mutation attempts on existing rows and three deliberately corrupted audit receipts rejected. X413 and X414 regressions both passed all six gates.
+
+Reproduce:
+```sh
+rustc --edition=2024 -O runtime/verified/src/bin/evaluate.rs -o /tmp/verified-eval
+python tools/x415_opaque_effect_audit.py run /tmp/x415.jsonl
+python tools/x415_opaque_effect_audit.py audit /tmp/x415.jsonl
+```
+
+The local marker is durable before dispatch, meaning an operation can be lost rather than duplicated; **at-most-once attempts are not exactly-once effects or liveness**. A positive out-of-band audit channel is a fixture capability distinct from the opaque provider's normal interface; real opaque services may not have it. The fixture uses trusted SQLite files, an atomic provider write grant, single-host transactions and no external effects. No proof against concurrent revocation or distributed failure. Settlements record exact payload but not the separate evidence sequence; bind authenticated evidence identity and visibility to the immutable settlement in a follow-up. Ordinary replay returns a cached settlement status without rechecking read grant; post-revocation ordinary replay was not evaluated here and is not a grant to expose historical result data. Keep existing denial and unknown holds charged; a negative absence receipt cannot authorize retry without a provider fencing guarantee. The local namespace is isolated by test convention, not production migration protection.
+
+Next M2: immutable evidence provenance and fresh read-authorized replay, revocation between evidence observation and release, actual independently checked output acceptance separate from effect settlement, then native Rust storage. See [frozen protocol](../../docs/verified-runtime-opaque-provider.md), [adapter](../../runtime/verified/adapters/opaque_effect_fixture.py), and [audit](../../tools/x415_opaque_effect_audit.py).
