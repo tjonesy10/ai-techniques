@@ -82,3 +82,7 @@ See [Ult Rust/Lean inference review](ult-rust-lean-inference.md) for the correct
 ## Hugging Face Transformers (December 28 review)
 
 [Source review](huggingface-transformers-review.md) identifies a complementary pinned PyTorch model-definition reference, including native Dory and Inkling2 loop models. Reuse it for model/cache-level differential testing instead of reproducing the research ecosystem in Rust. Its cache API illustrates architecture- and version-specific rollback requirements; model definitions do not establish verified agent authority or end-to-end correctness.
+
+## Hugging Face ecosystem (December 28 review)
+
+[Integrated reuse map](huggingface-ecosystem-map.md) identifies model/training/export components and direct adjacent coordination competitors (Agent Manager, msgboard, Funes, Relore, SmolSwarm). Practical delivery and memory infrastructure already exists; differentiate at checked intent, authority, effect settlement and efficiency rather than recreating a message board, terminal manager or model training framework.

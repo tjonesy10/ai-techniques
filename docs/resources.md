@@ -318,3 +318,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 ## Model implementation reference
 
 - [Hugging Face Transformers source review](huggingface-transformers-review.md): pinned Apache-2.0 v5.27.0 model-definition framework, including native Dory and Inkling2 loop implementations, attention and cache interfaces, and model-specific rollback semantics. Candidate reference for small-model backend correspondence and verified cache contracts; no native model run or performance claim.
+
+## Hugging Face ecosystem
+
+[Integrated source review and reuse map](huggingface-ecosystem-map.md): Optimum/Intel/ONNX, Agents Course, smolagents, PEFT, TRL, Agent Manager, msgboard, Sentence Transformers, Tokenizers, Kernels, Papers with Code, Funes, Relore, SmolSwarm, Skills and DataTrove. Pinned implementation sources, compatibility constraints and proposed experiments. No external code execution or provisioning.
