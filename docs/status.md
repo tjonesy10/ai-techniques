@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X433 NESTful incremental](../runs/X433-dev-001/README.md): 64 actual Dory forwards on eight fresh cases; position constraints executable 5→8, numeric 1→1, feedback 0 numeric at 3.15x CPU; zero strict accepts in all arms. Four of six gates. Stop scaffold inflation; test competence first on different feasible text task, retain structural constraints.
+
 - [X432 external NESTful](../runs/X432-dev-001/README.md): actual 24 Dory forwards, 1→4 loops 0→1/12 strict accepted, 10→7 executable, CPU +99.9%; four of six gates. All 12 reference answers reproduced; all 36 structural and 12 semantic corruption checks reject appropriately. Next fresh cohort incremental execution and typed reference routing, not depth inflation.
 
 - [X431 constrained source indices](../runs/X431-dev-001/README.md): 36 Dory forwards, raw 5/18 vs index 17/18, parser 18/18; 6/7 gates, index CPU/correct −79.9%, no adopted model over parser. Next independent mixed corrections or dependent tool workflows, not retuning this cohort.

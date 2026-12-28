@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 71 |
 | `experiments` | 433 |
 | `discoveries` | 52 |
-| `runs` | 427 |
+| `runs` | 428 |
 | `preregistrations` | 433 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 433 (9 planned, 61 development completed, 47 held-out completed). Runs: 427 (416 completed, 10 aborted).
+Experiments: 433 (8 planned, 61 development completed, 47 held-out completed). Runs: 428 (417 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -492,4 +492,4 @@ A negative result is retained; it is not a missing experiment.
 | X430 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same Dory with bare schema prompt and independent labeled-line parser | External Project90 field-card skill transfer | completed | not recorded | [protocol](project90-field-card-experiment.md) |
 | X431 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same frozen Dory constrained raw JSON, deterministic candidate ranker | Source-span identifiers for external field extraction | completed | not recorded | [protocol](indexed-field-evidence.md) |
 | X432 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same Dory Q4 at one loop with identical prompt, grammar and executor | Nested tool trajectories at recurrent depths one and four | completed | not recorded | [protocol](nestful-depth-experiment.md) |
-| X433 | — | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same Dory one loop whole-plan raw and position-aware grammar | Nested tool position grammar versus incremental feedback | planned | — | planned; no run |
+| X433 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same Dory one loop whole-plan raw and position-aware grammar | Nested tool position grammar versus incremental feedback | completed | not recorded | [protocol](nestful-incremental-experiment.md) |
