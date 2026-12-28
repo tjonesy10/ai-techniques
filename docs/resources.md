@@ -230,3 +230,5 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 ## Workspace and proactive context coherence
 
 - [LayerFS and proactive context propagation](workspace-context-coherence.md): pinned Rust workspace backend candidate and a dependency-aware context handoff method. Source-reported tests/benchmarks only; proposed M6 conformance, crash, revocation and stale-publication comparisons against ordinary Git worktrees plus exact manifests.
+
+- [Do Loops Count as Reasoning Steps?](https://arxiv.org/abs/2612.25599v1): [looped-transformer primary-paper review](looped-transformers.md); author-reported eight-model analysis, matched compute and KV/speculative serving. Not direct evidence for Dory2.0 or local CPU inference.
