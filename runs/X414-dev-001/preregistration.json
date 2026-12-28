@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X414",
+  "experiment_id": "X414",
+  "registered_at": "2026-12-28T01:07:46Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "A persisted immutable cap and atomic reservations prevent multiple genuinely overlapping admitted requests from exceeding one local modeled effect budget.",
+  "primary_metric": "Exact scoped projections and six frozen gates",
+  "baseline": "Independent set oracle",
+  "heldout_split": "36 synthetic overlapping two-worker database pairs",
+  "success_threshold": "All six gates and exact oracle",
+  "analysis_plan": "# X414: persistent shared mock-effect cap under overlapping processes\n\nPartial M2 BUD-02, EFF-01, EFF-02. Extend the X413 transitional SQLite adapter to store one immutable local pool limit (0, 1 or 2 modeled units) and reserve distinct scoped intents in the same write transaction. Reject later cap mismatches without changing the effect projection, including replay. Refuse implicit cap migration on nonempty legacy DBs. One pool applies across all scoped keys in this fixture; trusted configuration, not a general authorization policy. Unresolved intents remain charged. Local/provider databases and Rust evaluator are trusted; no real dispatch or spending, no distributed cap or system-wide energy claim.\n\n## Frozen evaluation\n\n36 new database pairs: caps 0/1/2, duplicate exact request versus different run or scope, first worker normal or three abrupt exits (after intent, provider or settlement). Both workers execute the real Rust evaluator and rendezvous before local reservation. A holds an actual write transaction until B observes SQLITE_BUSY; B retries under SQLite's normal timeout. Verify exact statuses and row payloads against a separate closed-form set oracle, after overlapping workers exit and after both retries. For the same key both workers may reconcile one provider row. In each history attempt replay with a different cap and reject update/delete of immutable cap; repeat recovery without projection changes. Independent audit also rejects three corrupted records. Six frozen gates: 36 exact histories, 36 observed BUSY results, 18 actual abrupt exits, 36 incompatible cap rejections and 72 immutable-row checks, three injected audit corruptions rejected, final reservation never exceeds cap. Oracle exactness is mandatory. 120s compilation, 180s run, 30s audit; rerun X413, X412 and X411 if feasible. No claims about arbitrary provider exactly-once semantics or adversarial DB writes.\n",
+  "protocol_path": "docs/verified-runtime-shared-cap.md",
+  "frozen_hash": "0d3ceb668302b98c4423bbfead1ff24d0f755b4a400d062ef6d94cf1f38fbac7"
+}
