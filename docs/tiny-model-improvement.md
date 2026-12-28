@@ -42,3 +42,5 @@ See [Pedagogical RL](pedagogical-rl.md) for training a privileged same-model tea
 See [MOPD and repeated-sampling evaluation](sampling-reliability-and-multi-teacher.md) for on-policy domain-teacher integration and its teacher divergence limits. [Inkling Thinkingless](inkling-thinkingless.md) provides a small directional adapter/control pair for a same-base inference comparison; fewer tokens alone do not establish quality or cost.
 
 See [Teacher-generated curricula](teacher-generated-curriculum.md) for the maintainer’s domain-cycling idea: original synthetic pretraining material, independent checks, licensed anchors, and matched-token student comparisons rather than presumed training-corpus recovery.
+
+See [Community model surgery](community-model-surgery.md) for expert transplantation, evolutionary merging, activation alignment, Inkling pruning and trajectory distillation, mixed precision, and attention-only stopping adaptation. Match whole-system cost and task correctness before adoption.
