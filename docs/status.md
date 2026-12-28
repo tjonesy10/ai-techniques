@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X421 schema-bound COUNT equivalence](../runs/X421-dev-001/README.md): 7/7 gates; 900 current query pairs, 134 proven (74 different slots), 766 counterexamples (334 coincidental base matches), 1,800 stale/false schema cases held, three corruptions rejected, exact replay. Synthetic narrow grammar. Next trusted live schema and query execution receipt under concurrent revision.
+
 - [X420 counterfactual analytics](../runs/X420-dev-001/README.md): archived 4,000 public WikiSQL proposals, 72,000 SELECTs, all gates. Coincident wrong-slot matches 365→182→168; 2,846 exact retained. Exploratory 158 survivors are non-null COUNT equivalents, ten unresolved. Exact replay and independent Python outcomes. Next invariant-aware equivalence and trusted query lineage.
 
 - [X419 analytics contracts](../runs/X419-dev-001/README.md): all registered gates; 16 inappropriate scalar passes (14 correct number with wrong lineage), zero typed inappropriate passes, all four valid outcomes retained, 132 exact mixed-fault classifications, six corruptions rejected. Real tiny SQLite queries, synthetic typed proposals. Next independently sourced metric families and executed lineage, then real model tests.

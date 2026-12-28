@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 420 |
+| `experiments` | 421 |
 | `discoveries` | 52 |
-| `runs` | 415 |
-| `preregistrations` | 420 |
+| `runs` | 416 |
+| `preregistrations` | 421 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 420 (7 planned, 60 development completed, 47 held-out completed). Runs: 415 (404 completed, 10 aborted).
+Experiments: 421 (7 planned, 60 development completed, 47 held-out completed). Runs: 416 (405 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -480,3 +480,4 @@ A negative result is retained; it is not a missing experiment.
 | X418 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Ticket-only and naive notification-to-ticket, common worker and verifier | Proactive typed work discovery under noisy signals | completed | not recorded | [protocol](factory-signal-discovery.md) |
 | X419 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Final action and scalar value comparison on identical proposals | Analytics answer contracts and fault isolation | completed | not recorded | [protocol](analytics-contract-fault-isolation.md) |
 | X420 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Original answer hash equality and exact typed slots | Counterfactual analytics answer checks on archived public queries | completed | not recorded | [protocol](wikisql-counterfactual-answers.md) |
+| X421 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Single observed answer equality and exact typed slots | Schema-bound COUNT equivalence | completed | not recorded | [protocol](count-equivalence-contract.md) |
