@@ -1,8 +1,10 @@
 # Current state and next work
 
-- [X425 Rust/Lean current-report gate](../runs/X425-dev-001/README.md): 5 abstract proofs after proof-only repair, all 1,536 Lean/Rust/oracle cases and 7 malformed controls pass. Actual pinned tools restored. No runtime refinement proof; next wire gate into X423 transaction and repeat complete week.
+- [Vincent Koc source review](vincent-koc-project-review.md): prioritize public ShellBench work fixtures and reproducible Autoresearch Swarm campaign boundaries; QwenGameBoy suggests compiled exact transitions, not learned simulator claims. No reproduction yet.
 
-- [X424 Dory W1 text adapter](../runs/X424-dory-dev-001/README.md): 36 actual forwards; full 8/18, current revision 10/18 with lower CPU/correct, no regression; zero incorrect admits but exact grammar 13/18, so exact-first route and model only on unknown. Inkling paired arm pending; no general adoption.
+- [X425 Rust/Lean current-report gate](../runs/X425-dev-001/README.md): 5 abstract proofs after proof-only repair, all 1,536 Lean/Rust/oracle cases and 7 malformed controls pass. Actual pinned tools restored. No runtime refinement proof. [X426 integration](../runs/X426-dev-001/README.md) runs the real kernel inside the SQLite daily boundary: both traces byte-identical to X423, five malformed kernel controls roll back. Next W2 external text/workload test.
+
+- [X424 Dory W1 text adapter](../runs/X424-dory-dev-001/README.md): 36 actual forwards; full 8/18, current revision 10/18 with lower CPU/correct, no regression; zero incorrect admits but exact grammar 13/18, so exact-first route and model only on unknown. [Inkling paired arm](../runs/X424-inkling-dev-001/README.md) 11→15/18 with one regression, strict gate fails; no general adoption.
 
 - **New priority: [persistent AI worker milestone](persistent-worker-milestone.md)**. X423 W0 integrated local week replay: 84/84 exact decisions, 48 report receipts, 24 reuses, 12 questions; four actual abrupt exits and four conflicting replays safely handled, all gates. Typed synthetic inputs only. W1 next actual text adapters Dory/Inkling, W2 matched comparison, W3 Rust/Lean, W4 calendar-week trial. [Run](../runs/X423-dev-001/README.md).
 
