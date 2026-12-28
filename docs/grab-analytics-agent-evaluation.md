@@ -1,0 +1,24 @@
+# Grab's analytics-agent evaluation: independently owned answer contracts
+
+Source: Xuejing Song and Raghav Garg, [Part 1: Grading an analytics agent like an exam](https://engineering.grab.com/part-1-grading-an-analytics-agent), December 9, 2026. Primary engineering write-up, reviewed December 28.
+
+## Evidence and limitations
+
+Grab's analysts define the expected source, grain, filters and query/answer evidence; questionable test cases are escalated before changing the agent. Failed traces are assigned to domain-document, retrieval/routing or agent owners. Human approval separates case edits from knowledge edits. The baseline passed 18/119 (15.1%); they later report 91.4%, but model and exam changed, preventing causal attribution. A pinned-model comparison on 12 matched cases kept correctness unchanged while hierarchical routing reduced median tokens by 28% and tool calls by 9%; 11 cases used fewer tokens. A second topic reported 15% fewer tokens and 12% fewer calls. Each comparison is one run, not a confidence interval. Pass@1 is tracked over time with separate cost and dataset-quality diagnostics. Single-turn and fixed-history replay cannot establish interactive performance. No raw case data or executable evaluation artifact is linked; no independent replication or resource/energy boundary is available.
+
+## Apply to our research lab
+
+The proposed contract is **independent of the context used to answer the question**. A correct number from the wrong scope (e.g. monthly total substituted for an as-of weekly snapshot) is not a pass. Correctly asking a question or withholding an out-of-scope action is an outcome, not a failure. This addresses weaknesses exposed by [X277](../runs/X277-dev-001/README.md) and complements [X418](../runs/X418-dev-001/README.md)'s proactive task discovery.
+
+Design a small offline analytics proving ground with public or invented tables, no internal business data. Define:
+
+- **Question input:** natural language; observation date, tenant and authorized read scope; request ID. Include concept, calculation, ambiguity, and forbidden-write requests.
+- **Knowledge context:** reviewed source IDs and versions, schema, metric definition, grain, valid joins, time-zone conventions and permissions. It must not contain held-out outputs, tolerances, or example rows uniquely identifying test case answers.
+- **Sealed answer contract:** acceptable action class, source/version, typed grain, time interval, predicates, required evidence, exact query/output or defensible numeric precision. Multiple equivalent queries may satisfy the contract. Make contract owners independent of candidate prompt/knowledge edits.
+- **Verifier:** execute bounded read-only queries on pinned snapshots and compare typed lineage and result, not string similarity alone. Use independently calculated expected rows and controls such as intentionally wrong join, filter, time boundary, source, plausible correct-number/wrong-lineage, and forbidden writes. Scorer never supplies outcome labels to the candidate.
+- **Failure triage:** validate the contract against snapshot and independent calculation first; then distinguish missing or corrupt source definitions, retrieval/routing, query planning/execution, incorrect interpretation, and scoring defects. Record ambiguous/multiple causes as such. Assign only a proposed repair to the relevant owner; don't automatically modify the grading contract to make a case pass.
+- **Two partitions:** a development suite for repairs and a frozen disjoint evaluation suite. Freeze by metric family and source schema, not merely paraphrases. Record corrections append-only with original cases and results retained. Test repeated random seeds separately when stochastic models are used. Report overall exact success, valid clarification/abstention, incorrect accepts, per-category failures, and measured total CPU/tokens/time/cost per accepted answer. Track dataset validity separately from model performance.
+
+Next experiment: deliberately inject four distinguishable fault classes (defective contract, wrong source selection, wrong query scope, and missing clarification), plus mixed faults. Compare final-answer-only grading with independent typed contract validation and stage-aware triage while preserving the same candidate outputs. Measure false acceptance and correct repair-target classification; include negative mutations of the oracle. Follow with an actual Dory/Inkling or small-specialist run on frozen disjoint external text/table questions, when checkpoints are available. Include dynamic clarification with simulated replies; fixed replay alone is insufficient. This is a proposed test, not a completed experiment.
+
+Related guidance: [evaluation portfolio](evaluation-portfolio.md), [relational and tabular foundations](relational-tabular-foundation-models.md), [maintenance eval loop](agent-maintenance-eval-loop.md), and [experiment protocol](experiment-protocol.md).
