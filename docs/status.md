@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X454 Spider database transfer](../runs/X454-heldout-001/README.md): 53 fresh eligible cases, 51 supported (96.2%), 46 top5 (86.8%), 102 exact reports, five of six gates; only two SUM. One absent zero-count literal and one catalog-size bound. Next factored proposal ranking and explicit unobserved literals, no guessed enum equivalents; seek adequate SUM evidence.
+
 - [20:30 alphaXiv scan](research-scans/2026-12-28-2030.md): Keel CPU harness corroborates trace-first capacity substitution; typed correction state improves repeated-choice personalization but not changing-item transfer; graph next-step scores overstate rollout reliability. MobileLLM-R2 and Coco inform future model and text observer choices. Next fresh structured-query cohort with independent intent and source verification.
 
 - [Mixed-column source view repair](mixed-source-column-views.md): preserve raw values and stable explicit text/integer views with source and schema revision binding. Retrospective regression of all 12 X453 structural misses: 24 exact SQL reports, raw-only changes invalidate stale receipts, exact repeat. No language ranking or new held-out gain. Next fresh source-disjoint SUM/COUNT test, not retuning X453.
