@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 71 |
 | `experiments` | 434 |
 | `discoveries` | 52 |
-| `runs` | 428 |
+| `runs` | 429 |
 | `preregistrations` | 434 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 434 (9 planned, 61 development completed, 47 held-out completed). Runs: 428 (417 completed, 10 aborted).
+Experiments: 434 (8 planned, 61 development completed, 47 held-out completed). Runs: 429 (418 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -493,4 +493,4 @@ A negative result is retained; it is not a missing experiment.
 | X431 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same frozen Dory constrained raw JSON, deterministic candidate ranker | Source-span identifiers for external field extraction | completed | not recorded | [protocol](indexed-field-evidence.md) |
 | X432 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same Dory Q4 at one loop with identical prompt, grammar and executor | Nested tool trajectories at recurrent depths one and four | completed | not recorded | [protocol](nestful-depth-experiment.md) |
 | X433 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same Dory one loop whole-plan raw and position-aware grammar | Nested tool position grammar versus incremental feedback | completed | not recorded | [protocol](nestful-incremental-experiment.md) |
-| X434 | — | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Independent bitmask oracle for admitted receipt/revision combinations | Rust and Lean authenticated receipt release predicate | planned | — | planned; no run |
+| X434 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Independent bitmask oracle for admitted receipt/revision combinations | Rust and Lean authenticated receipt release predicate | completed | not recorded | [protocol](verified-runtime-authenticated-gate.md) |
