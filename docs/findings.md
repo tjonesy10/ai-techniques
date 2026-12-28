@@ -10,10 +10,10 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 378 |
-| `techniques` | 375 |
-| `results` | 373 |
-| `limitations` | 323 |
+| `papers` | 379 |
+| `techniques` | 376 |
+| `results` | 377 |
+| `limitations` | 324 |
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |

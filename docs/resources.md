@@ -292,3 +292,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 ## Rakazo personal assistant baseline
 
 - [Pinned Rakazo repository](https://github.com/elie222/rakazo/tree/79fdc3b9a301afd4f54583875df49a3735bad18c): self-hosted model/sandbox selection, bots with routines, memory and group chat. [Review and trust boundaries](rakazo-review.md), Q04/Q07/Q13/Q14/Q19. Documentation review only; no install or account connection.
+
+## Description-conditioned specialist masks
+
+- [Ide's primary research blog](https://kohsukeide.github.io/blog/posts/carve-an-ability/) and [pinned code](https://github.com/KohsukeIde/carve-an-ability/tree/20ff00c532b13d7d56cb27829158f4f0654b4cc5): [review and small-model control plan](carve-an-ability-review.md). Distinguish reversible masks, weight-changing refits, and actual physical serving compression. Author-reported results only.
