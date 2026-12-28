@@ -28,7 +28,7 @@ def db_path(root,db):
     return root/"spider_data/database"/db/(db+".sqlite")
 def schema(root,db,table):
     with sqlite3.connect(db_path(root,db).as_uri()+"?mode=ro",uri=True) as c:
-        return [(r[1],r[2]) for r in c.execute("SELECT name,type FROM pragma_table_info(?)",(table,))]
+        return [(r[0],r[1]) for r in c.execute("SELECT name,type FROM pragma_table_info(?)",(table,))]
 def eligible(row,root):
     utterances=row["interaction_utterance"]
     queries=row["interaction_query"]
