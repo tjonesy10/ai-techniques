@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 71 |
 | `experiments` | 424 |
 | `discoveries` | 52 |
-| `runs` | 418 |
+| `runs` | 419 |
 | `preregistrations` | 424 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 424 (8 planned, 60 development completed, 47 held-out completed). Runs: 418 (407 completed, 10 aborted).
+Experiments: 424 (7 planned, 61 development completed, 47 held-out completed). Runs: 419 (408 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -483,4 +483,4 @@ A negative result is retained; it is not a missing experiment.
 | X421 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Single observed answer equality and exact typed slots | Schema-bound COUNT equivalence | completed | not recorded | [protocol](count-equivalence-contract.md) |
 | X422 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Coincident scalar equality | Actual SQLite snapshot execution receipts | completed | not recorded | [protocol](analytics-snapshot-receipts.md) |
 | X423 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 W… | Independent full-history exact oracle | Integrated persistent worker accelerated analytics week | completed | not recorded | [protocol](persistent-worker-week-replay.md) |
-| X424 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Matched full-history model and grammar alone | Persistent worker text proposal adapter and revision projection | planned | — | planned; no run |
+| X424 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Matched full-history model and grammar alone | Persistent worker text proposal adapter and revision projection | development_completed | not recorded | [protocol](persistent-worker-text-adapter.md) |

@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X424 Dory W1 text adapter](../runs/X424-dory-dev-001/README.md): 36 actual forwards; full 8/18, current revision 10/18 with lower CPU/correct, no regression; zero incorrect admits but exact grammar 13/18, so exact-first route and model only on unknown. Inkling paired arm pending; no general adoption.
+
 - **New priority: [persistent AI worker milestone](persistent-worker-milestone.md)**. X423 W0 integrated local week replay: 84/84 exact decisions, 48 report receipts, 24 reuses, 12 questions; four actual abrupt exits and four conflicting replays safely handled, all gates. Typed synthetic inputs only. W1 next actual text adapters Dory/Inkling, W2 matched comparison, W3 Rust/Lean, W4 calendar-week trial. [Run](../runs/X423-dev-001/README.md).
 
 - [Swarm scaling review](swarm-scaling-review.md): preserve durable authority and evidence while resetting exploratory worker scratch; compare relay, fleet, swarm and diverse archive at equal budget. Author-reported optimization data, not reproduced.
