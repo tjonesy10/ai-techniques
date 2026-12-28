@@ -1,0 +1,46 @@
+{
+  "transactions": 48,
+  "reversals": 48,
+  "finite": 3276,
+  "sequences": 864,
+  "exact": 4140,
+  "controls": 624,
+  "times_cpu_s": {
+    "source": 0.0014224479999992712,
+    "compile": 0.0023386470000000825,
+    "sparse": 0.0003997110000001636,
+    "checked": 0.01650237400000021
+  },
+  "dense_bytes": [
+    5088,
+    56328
+  ],
+  "changed_scalar_bytes": [
+    8,
+    32
+  ],
+  "digest": "6400ce7c18d6b9fe0bcd85351937a6b63cf3b0fc5c7c0a5454a16dca1e8bb602",
+  "cpu_s": 0.92182507,
+  "wall_s": 0.9246450589999995,
+  "peak_rss_kib": 26796,
+  "gates": {
+    "exact": true,
+    "limited_diff": true,
+    "controls": true,
+    "immutable": true,
+    "canonical": true,
+    "repeat": true
+  },
+  "repeat": {
+    "times_cpu_s": {
+      "source": 0.0008711120000000488,
+      "compile": 0.004370968000000086,
+      "sparse": 0.0004101120000002678,
+      "checked": 0.016565030999999703
+    },
+    "digest": "6400ce7c18d6b9fe0bcd85351937a6b63cf3b0fc5c7c0a5454a16dca1e8bb602",
+    "cpu_s": 0.9094065979999999,
+    "wall_s": 0.9095032920000108,
+    "peak_rss_kib": 26528
+  }
+}

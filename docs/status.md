@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X456 restricted weight edits](../runs/X456-dev-001/README.md): six gates, 48 updates/reversals, 4,140 exact numerical traces, 624 controls, four scalar entries per edit pair. Full checked transaction ~7x bare compile; sparse patch payload is not a speedup. Next model-proposed typed edits under independently specified behavioral requirements.
+
 - [X455 recurrent weight compiler](../runs/X455-dev-001/README.md): six frozen gates, 432 exact full traces across 144 sequences/three dtypes, 774 finite transitions, all 36 weight mutations and eight malformed inputs rejected; independent tensor byte audit 16,704 rows, exact repeat. Neural trace CPU per case ~17.6x exact code; not a speed advantage. Next restricted weight edits and composable learned/programmed state interface.
 
 - **New maintainer priority (Dec 28 22:54 UTC):** [weight-space programming and looped transformers](weight-space-looped-focus.md). Begin with a generic recurrent attention/MLP compiler for bounded finite-state sequence programs, frozen independent trace and corruption checks, and exact-code cost baseline. Preserve X429 calendar and regular scans; defer the next Spider transfer. Prior X298–X302 reproduced released specialists but did not establish neural efficiency or model routing.
