@@ -1,5 +1,7 @@
 # Experimental modular runtime
 
+[Persistent worker milestone](../docs/persistent-worker-milestone.md): [persistent_worker.py](persistent_worker.py) integrates typed goal/source observations, revision-aware decision routing, actual SQL, local receipts and transactional day recovery. See [X423 accelerated week](../runs/X423-dev-001/README.md). Deterministic reference only; text/model adapter and verified Rust integration follow.
+
 The first reusable resource-authority component is [compute_credit.py](compute_credit.py). Its local SQLite state binds immutable registered jobs to an owning team, trusted fixed credit bound, attempts, worker receipts, and released results. Two team limits and one root limit are checked together in an immediate transaction before dispatch; a completed authoritative receipt can be recovered without new work. Use `reconcile` (default); `post` and `reserve` are explicit benchmark controls.
 
 ```python

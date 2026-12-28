@@ -1,5 +1,9 @@
 # Current state and next work
 
+- **New priority: [persistent AI worker milestone](persistent-worker-milestone.md)**. X423 W0 integrated local week replay: 84/84 exact decisions, 48 report receipts, 24 reuses, 12 questions; four actual abrupt exits and four conflicting replays safely handled, all gates. Typed synthetic inputs only. W1 next actual text adapters Dory/Inkling, W2 matched comparison, W3 Rust/Lean, W4 calendar-week trial. [Run](../runs/X423-dev-001/README.md).
+
+- [Swarm scaling review](swarm-scaling-review.md): preserve durable authority and evidence while resetting exploratory worker scratch; compare relay, fleet, swarm and diverse archive at equal budget. Author-reported optimization data, not reproduced.
+
 - [X422 live SQLite snapshot receipts](../runs/X422-dev-001/README.md): seven gates and exact repeat across 36 actual WAL histories. All 24 concurrent data/DDL revisions held, 12 current accepted and replayed once, 36 coincident wrong-plan receipts and 288 alterations blocked. Public test HMAC, trusted revision writer, no production authentication. Next apply X421 equivalence using actual catalog; test independent provider revision and final delivery.
 
 - [X421 schema-bound COUNT equivalence](../runs/X421-dev-001/README.md): 7/7 gates; 900 current query pairs, 134 proven (74 different slots), 766 counterexamples (334 coincidental base matches), 1,800 stale/false schema cases held, three corruptions rejected, exact replay. Synthetic narrow grammar. Next trusted live schema and query execution receipt under concurrent revision.

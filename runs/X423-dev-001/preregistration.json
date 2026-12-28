@@ -1,0 +1,14 @@
+{
+  "id": "PRE-X423",
+  "experiment_id": "X423",
+  "registered_at": "2026-12-28T05:40:20Z",
+  "registration_kind": "contemporaneous",
+  "hypothesis": "Integrated persistent worker can exactly complete typed seven-day analytics obligations under data/goal change, contradictory input and process interruption.",
+  "primary_metric": "Independent correctness of all report decisions and persistent state",
+  "baseline": "Independent full-history exact oracle",
+  "heldout_split": "Synthetic development four fixed seeds, seven logical days",
+  "success_threshold": "84 exact decisions and state counts; 12 necessary questions; publications and reuse; 28 idempotent retries; 4 forced exits roll back, 4 conflicting retries and 4 audit corruptions rejected, exact repeat",
+  "analysis_plan": "# X423: persistent worker, accelerated seven-day analytics replay\n\nFirst W0 slice of [integrated milestone](persistent-worker-milestone.md). Freeze four synthetic seeds, three independent report obligations, seven logical days each. Data rows are randomized by a fixed seed; missing scope, same-revision contradiction, stale requirement, changes to source values, corrections, and duplicate daily input are explicitly scheduled. Actual COUNT/SUM SQL operates on SQLite rows. One worker process per day; duplicate replay runs a second process. Day 5 first attempt exits abruptly after writing but before commit; verify all counts remain previous and retry normally. After day 7 reject a conflicting retry. Four histories, 28 days, 84 decisions. This does not measure language understanding, true calendar-duration operation, production authorization, or real model quality. The full-history oracle sees the same typed event stream, independently recalculates the current plan and value and matches every decision/receipt and state count. It is also the strong deterministic outcome reference; no performance comparison with an LLM and no claim of improvement from an artificial weak baseline.\n\nGates: all 84 decisions exactly match full-history oracle and all persisted counts match; three distinct necessary clarifications per week (12 total), at least one actual publication and one reuse; every day exact retry with no duplicate receipt, all four actual forced exits leave prior counts intact, all four conflicting day replays rejected; replace a value, a decision, a receipt or a source revision in the trace and reject each; repeated campaign trace byte-identical. Complete generator wall, parent and child CPU, peak child RSS, audit wall/CPU; no measurement of power. 120 seconds per campaign, no paid inference. Later freeze independent text input cohort with equal model access and compare plain LLM, typed-state, and exact baselines.\n",
+  "protocol_path": "docs/persistent-worker-week-replay.md",
+  "frozen_hash": "c2cd73e474cfc02691867eada70c596e6d5a8d9cae3620cbf25ceb9b95c64a49"
+}

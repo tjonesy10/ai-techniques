@@ -21,3 +21,7 @@ The input side is a trusted fixture event log with unique event IDs and monotoni
 SQLite persists ingested events, source rows, current source revision, current task observations, report receipts, questions and daily outcomes. Day processing is atomic; retry checks the exact day digest. The worker derives obligations rather than relying on a list of requested follow-up tasks. A same-day conflicting replay is an error. Read-only templated SQL uses only admitted scopes and aggregate names. Acceptance must recompute from current source within the same transaction; a proposal is not authority. Independent audit uses a separate Python interpretation of the fixture and source rows, not the worker implementation.
 
 The deterministic candidate is a reference for the eventual model adapters. It always receives structured fixture events, not natural language; no claim of understanding. The world state/decision/verification boundaries are intentionally small. The event log is exact, working state is a projection, and receipts constitute episodic outcomes; no neural retrieval or new learned policy yet.
+
+## Relay exploration extension
+
+The user supplied [Swarm Scaling Laws](swarm-scaling-review.md) after approving this milestone. Test disposable exploration legs with verified artifact handoff where an objective optimization task stalls; maintain authoritative operational memory and budgets outside every leg. This is a separate W2/W3 experiment, not a change to W0 gates.
