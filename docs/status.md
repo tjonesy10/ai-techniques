@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X428 bounded SQL candidate expansion](../runs/X428-dev-001/README.md): Four of seven gates passed; exact pool 6/24 but top10 only 1/24 (old top3 1/24), diagnostic execution recall 2/24 vs 4/24. Stop broad enumeration; new schema-linked typed proposals on a fresh cohort.
+
 - [X427 external SParC text transfer](../runs/X427-dev-001/README.md): Both external transfer gates fail: exact and execution candidate coverage 2/24 and 2/24. Dory full→contract 2→2 useful SQL; Inkling 1→1. Neither usable for deployment. Next new candidate grammar and fresh split.
 
 - [Vincent Koc source review](vincent-koc-project-review.md): prioritize public ShellBench work fixtures and reproducible Autoresearch Swarm campaign boundaries; QwenGameBoy suggests compiled exact transitions, not learned simulator claims. No reproduction yet.

@@ -1,0 +1,27 @@
+{
+  "cases": 24,
+  "eligible": 43,
+  "old_exact3": 1,
+  "expanded_exact1": 0,
+  "expanded_exact3": 1,
+  "expanded_exact10": 1,
+  "expanded_exact_pool": 6,
+  "old_exec3": 4,
+  "expanded_exec10": 2,
+  "gold_executable": 22,
+  "old_lost": 0,
+  "errors": 4,
+  "generation_cpu_s": 3.400180502,
+  "generation_peak_rss_kib": 51848,
+  "audit_cpu_s": 1.235895387,
+  "audit_peak_rss_kib": 39188,
+  "gates": {
+    "cohort": true,
+    "gold_executable": false,
+    "pool": false,
+    "top10": false,
+    "top3": true,
+    "no_old_lost": true,
+    "budget": true
+  }
+}

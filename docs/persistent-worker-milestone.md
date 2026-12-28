@@ -33,3 +33,7 @@ The user supplied [Swarm Scaling Laws](swarm-scaling-review.md) after approving 
 ## Agent-facing service extension
 
 The [MCP service-contract review](agent-facing-service-contracts.md) defines a mock provider benchmark for versioned affordances, deterministic pricing estimates, stale/ambiguous errors, scoped previews, actual receipts and consent-gated feedback. Evaluate under the same independent outcome gates in W2/W3; no external service writes.
+
+## W2 external proposal bottleneck
+
+[X428](../runs/X428-dev-001/README.md) expanded lexical SQL enumeration to 5,000 candidates per case. Exact pool coverage reached 6/24; top ten remained 1/24, so no further forced-choice model test is justified on that grammar. Next use schema-linked typed AST edits or direct model proposals, independent structural and outcome checks, and a new disjoint text workload.
