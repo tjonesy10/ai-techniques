@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [Mixed-column source view repair](mixed-source-column-views.md): preserve raw values and stable explicit text/integer views with source and schema revision binding. Retrospective regression of all 12 X453 structural misses: 24 exact SQL reports, raw-only changes invalidate stale receipts, exact repeat. No language ranking or new held-out gain. Next fresh source-disjoint SUM/COUNT test, not retuning X453.
+
 - [X453 external numeric COUNT/SUM](../runs/X453-heldout-001/README.md): 82 fresh table-disjoint eligible, 70 supported (85.4%), 31 top1, 48 top5, 22 simulated corrections, 140 exact SQL reports and stale holds. Three of six gates; all 12 structural misses arise from mixed numeric/other source cells, and only five SUM cases. Fix raw+nullable typed views with focused regressions before fresh transfer; no model or real human.
 
 - [Error-driven evaluation](error-driven-evaluation.md): retrospectively audited all 496 X451 source cases. Of 419 structurally inaccessible cases, 418 reference nonbinary columns; all 496 typed count plans fit X452. Only 417 have uniquely highest lexical score, with 59 tied and 20 lower. Prioritize fresh disjoint semantic proposal transfer, not another binary-projection evaluation.

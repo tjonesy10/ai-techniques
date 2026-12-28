@@ -22,3 +22,5 @@ python3 -m tools.audit_x453_failures /tmp/x451/squall.json /tmp/x451/wtq.zip run
 [Metrics](metrics.json), [receipts](receipts.json). Trace hash: 5b979dac48dfd015b303d3e8798934018346cb59756ffd0648577e272e1bef1e.
 
 All 451 existing regression tests ran: 450 passed, one skipped; the two focused X453 regression tests also passed. Corpus/preregistration/resource/link validation passed.
+
+Post-run repair: [mixed source column views](../../docs/mixed-source-column-views.md) and [focused regression](mixed-view-regression.json) address all twelve known representation failures. The original scores and preregistered gates remain unchanged.
