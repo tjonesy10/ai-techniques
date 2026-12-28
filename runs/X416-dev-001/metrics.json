@@ -1,0 +1,87 @@
+{
+  "receipt": {
+    "exit": 0,
+    "wall_s": 370.5972159979999,
+    "cpu_s": 2184.948633,
+    "peak_rss_kib": 7881428
+  },
+  "load_cpu_wall": [
+    0.628918,
+    0.630629
+  ],
+  "rows": 72,
+  "missing": 0,
+  "arms": {
+    "prefill-base": {
+      "rows": 12,
+      "correct": 9,
+      "all_three": 2,
+      "no_final": 0,
+      "invalid": 3,
+      "tokens": 39,
+      "cpu_s": 267.8202,
+      "cpu_per_correct": 29.7578
+    },
+    "prefill-control": {
+      "rows": 12,
+      "correct": 10,
+      "all_three": 2,
+      "no_final": 0,
+      "invalid": 2,
+      "tokens": 38,
+      "cpu_s": 269.1728,
+      "cpu_per_correct": 26.917279999999998
+    },
+    "prefill-target": {
+      "rows": 12,
+      "correct": 11,
+      "all_three": 3,
+      "no_final": 0,
+      "invalid": 1,
+      "tokens": 37,
+      "cpu_s": 266.3207,
+      "cpu_per_correct": 24.210972727272726
+    },
+    "native-base": {
+      "rows": 12,
+      "correct": 0,
+      "all_three": 0,
+      "no_final": 12,
+      "invalid": 0,
+      "tokens": 288,
+      "cpu_s": 465.0757,
+      "cpu_per_correct": null
+    },
+    "native-control": {
+      "rows": 12,
+      "correct": 0,
+      "all_three": 0,
+      "no_final": 12,
+      "invalid": 0,
+      "tokens": 288,
+      "cpu_s": 461.5936,
+      "cpu_per_correct": null
+    },
+    "native-target": {
+      "rows": 12,
+      "correct": 0,
+      "all_three": 0,
+      "no_final": 12,
+      "invalid": 0,
+      "tokens": 288,
+      "cpu_s": 450.9604,
+      "cpu_per_correct": null
+    }
+  },
+  "native_base_correct_regressions": 0,
+  "gates": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+  ],
+  "gates_passed": 3,
+  "scorer_controls": 5
+}

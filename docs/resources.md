@@ -282,7 +282,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 
 ## Inkling Thinkingless and robust adaptation
 
-- [Thinkingless model card, matched GGUF adapters and audit](inkling-thinkingless.md): pinned 106 KiB adapters with verified rank-one geometry and orthogonal control. Plan same-base paired test; no inference result yet.
+- [Thinkingless model card, matched GGUF adapters and audit](inkling-thinkingless.md): pinned 106 KiB adapters with verified rank-one geometry and orthogonal control. [X416 same-base test](../runs/X416-dev-001/README.md) completed; three of six gates passed, native cap yielded no final answers in any arm.
 - [Sampling reliability and multi-teacher distillation](sampling-reliability-and-multi-teacher.md): primary paper reviews, repeated-draw honesty evaluation and domain-specialist integration with matched-cost and regression gates.
 
 ## Liquid software and reusable conformance contracts
