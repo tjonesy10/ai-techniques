@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X414 persistent shared effect cap](../runs/X414-dev-001/README.md): 6/6 gates, 36 actual SQLite contention histories, 18 abrupt exits, 32 exact mock effects and settlements, all 36 cap mismatch attempts and 72 cap mutation attempts rejected. No overspend across distinct keys or double reservation on replay. Next opaque provider, authority revocation during reconciliation and independent final acceptance.
+
 - [LayerFS and proactive context propagation](workspace-context-coherence.md): two complementary M6 candidates; AGT-03/04 added for snapshot isolation and version-aware read dependencies. Source review only; compare with minimal Git worktree and exact manifest baseline after M2–M4.
 
 - [00:30 alphaXiv scan](research-scans/2026-12-28-0030.md): direct span/decision heads, diffusion RL reveal orders, shift-stratified continual RL, decision-aligned forecasting, and conceptual world-model/harness co-revision. Results source-reported, not reproduced. M2 remains critical path.
@@ -635,7 +637,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Next priorities
 
-- Verified compound AI runtime: [implementation specification](verified-compound-ai-spec.md) defines the proposed Rust/Lean runtime backlog and MVP. M0/M1 admission, pure transition and two-shape fake-model evaluator implemented (X409–X411); X412 adds the pure trace/charge SQLite bridge; X413 connects a local mock effect gateway. Next shared cap, concurrent scoped recovery, opaque providers and independent final acceptance.
+- Verified compound AI runtime: [implementation specification](verified-compound-ai-spec.md) defines the proposed Rust/Lean runtime backlog and MVP. M0/M1 admission, pure transition and two-shape fake-model evaluator implemented (X409–X411); X412 adds the pure trace/charge SQLite bridge; X413 connects a local mock effect gateway. X414 adds immutable shared cap and overlapping scoped recovery. Next opaque providers and independent final acceptance.
 
 - Maintainer supplied tiny model gain examples; [tiny model improvement](tiny-model-improvement.md) checks ten primary papers plus FunctionGemma model card, completed X106 and X107; X108 completed. Prioritize narrow specialization, full tool trajectories, checked search and measured stopping; no model size alone as efficiency claim.
 
