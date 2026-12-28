@@ -250,3 +250,9 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - **Skydive Index:** [catalog](https://realtimeagents.org/skydive-index/), [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/?version=1.5), [review and text-first experiment direction](realtime-agent-index.md). Candidate real-time agent interfaces and interruption tests; leaderboard figures source-reported, not measured by this lab.
 
 - **Frontier SFT recipe / CDUP:** [practitioner recipe](https://timxsy.com/blog/frontier-sft/), [primary CDUP paper](https://arxiv.org/abs/2612.38896v1), [review and text-first experiment direction](frontier-sft.md). Fixed-pass bottleneck-aware training, hidden-hint leakage and harness transfer; author-reported results, no local training.
+
+## Architecture gallery and hands-on AI engineering
+
+- **Resource ID:** R-raschka-architecture-gallery
+- **Source:** [Live LLM Architecture Gallery](https://sebastianraschka.com/llm-architecture-gallery/), [public quarterly metadata snapshot](https://github.com/rasbt/llm-architecture-gallery/tree/660cc1886a9d2a009c46ecc8e17e98b1075f58b2) (Apache-2.0), [Best Articles by Topic](https://sebastianraschka.com/best-articles/). The live gallery displays 152 entries; the pinned YAML has 120, inspected as data only.
+- **Use:** [Reviewed reading map and architecture-aware test plan](raschka-architecture-resources.md) for Q02/Q04/Q06/Q10/Q13/Q14/Q19/Q20. Separate configuration-derived geometry from real runtime allocation; compare LFM3 local specialists with existing Dory/Inkling and prioritize independent Rust/Lean reference contracts. No new model runs or training.
