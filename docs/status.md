@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X450 correction-aware live reports](../runs/X450-dev-001/README.md): six gates; explicit typed correction 48/48 vs listed-only 24/48; 240 independent live SQL reports, 96 none holds, 48 equal-valued stale source receipts blocked, 16 actual process exits. Intent approval survives source-only revision, output does not; changing request/grant blocks prior approval. Trusted fixture facade only; next actual text proposals and single ingress/tool gate, not a claim of general intent verification.
+
+- [X449 recorded clarification](../runs/X449-heldout-001/README.md): 152 recorded replies across 39 disjoint ClariQ topics; cheap answer lexical 118/152 vs learned 121; top2 135/152 misses coverage, seven identical replies and only two resolved correctly. Four of six gates. Preserve explicit corrections and avoid confident guesses.
+
 - [X448 scoped intent confirmation](../runs/X448-heldout-001/README.md): 160 report-disjoint later turns; current specialist 131/160 vs recent history 104/160. Confirmed top2 151/159 supported with 3 choices incl none vs full 159/159 with 7; calibrated 137/159 misses coverage. 3,200 tamper/stale holds and 800 replay matches, six of seven gates. Simulated source-label authority only; next other source with genuine ambiguity and correction + W0 integration.
 
 - [16:30 alphaXiv scan](research-scans/2026-12-28-1630.md): five primary reviews of WDM, actor/judge/teacher roles, ClarifyVA, DCRM and adversarial speculation. Adapt typed confirmation, state-aware decision and hindsight progress experiments; no production deployment.

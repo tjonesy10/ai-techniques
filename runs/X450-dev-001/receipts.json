@@ -1,0 +1,6914 @@
+[
+  {
+    "seed": 45001,
+    "index": 0,
+    "task": "task-45001-0",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 120,
+        "scope": "north",
+        "receipt": "5378bf3b7ff96729b9ca564efa3f15c658c95260fb64f682be24b03a2aa5720a",
+        "task": "task-45001-0"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 120,
+        "scope": "north",
+        "receipt": "8ae83d81b7a91bf54056c3e7a0c6b72e3393218388aa7d8eacf8828347ba4cf1",
+        "task": "task-45001-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "north",
+        "receipt": "9d98c31678679885649f4d11ebf1877bdd0f71a41015ed763eefbf976182e1f2",
+        "task": "task-45001-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "north",
+        "receipt": "a37fd445632fac715c6ec0c3716063992f12dbb55b0b81b12bd590b6c1a36a31",
+        "task": "task-45001-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "north",
+        "receipt": "c6290984f5012304ed1f1c8a0b5216d454dfc48b49a3f9d42072e6d80b2e3a6a",
+        "task": "task-45001-0"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45001-0",
+        1,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45001-0",
+        2,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45001-0",
+        3,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45001-0",
+        4,
+        "[\"north\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "ad2bbc21b6b2c1aa7c72b57c05fe21d60ee8e1b0e6a7925f8404f2b0a41c6824",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "b588639e085ce2f9771962834a34f3f75fd2baef8a345c51f404370943228344",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "f1538b35b64eff546252750a8bec4827e79ee75914a7089e2c201eaee77d2d8e",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-0"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "64bf3045abd77a66508e5af071a2f80928e41796757d0e5a57333f58be80d266",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-0"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45001,
+    "index": 1,
+    "task": "task-45001-1",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "2bb439081296a22a0823f015b12b3149621357d7251bcdcbdaec2d524a329e06",
+        "task": "task-45001-1"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "6218d0985d0ff579cdc282c8844e29389634719e03d4eaa74cc3f7b61e464e05",
+        "task": "task-45001-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 109,
+        "scope": "north",
+        "receipt": "8e8e3e118b0000af2f9cca71917c54d3de73f1fc347dd2dc82fa0ab9662b4068",
+        "task": "task-45001-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 109,
+        "scope": "north",
+        "receipt": "c7c481452b12dec711f107d3ed00ce994b6e3efb17440828fcc44cf12aaf3e2a",
+        "task": "task-45001-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 109,
+        "scope": "north",
+        "receipt": "d69fdbc71e50eaa5edb0d907cb6698b218a1f27248241626bbcba15083af398f",
+        "task": "task-45001-1"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45001-1",
+        1,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45001-1",
+        2,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45001-1",
+        3,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45001-1",
+        4,
+        "[\"north\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "eff10ee94704221d1f779f983ec770e83867aa0d234cb66f12d90a58f9cb75f9",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "150621b62b46b28bfadee9aa2888fada7c9d60347a32961848f514c5f41206c5",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "5b3b2dcdd77e2a15db3c59367c615e1fb609e12ac3cb405a2fc64e56939a6168",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-1"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "c178c86a7e8fe9754602f946292dced422b0fec63d4407e63771e73c81ecebbd",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-1"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45001,
+    "index": 2,
+    "task": "task-45001-2",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 109,
+        "scope": "north",
+        "receipt": "363b227df34383dc824d298ee371b092550dcdca894fc753f4ca6184bf9525fd",
+        "task": "task-45001-2"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 109,
+        "scope": "north",
+        "receipt": "28e0b83ed76632410ee24ab70a07ff1a08eac2fae0cf439eae1217523a2e8b18",
+        "task": "task-45001-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 179,
+        "scope": "south",
+        "receipt": "b8e5212564b43ec10b7cdcab5986977bcb058ae012fbdfb0c7e71292b21f1739",
+        "task": "task-45001-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 179,
+        "scope": "south",
+        "receipt": "80c18f805d9671ee2debc5347030f3a8a89ab63fcf0c34272bd4002e32d397f5",
+        "task": "task-45001-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 179,
+        "scope": "south",
+        "receipt": "f7dd92397c5971baa76acc6eb767b718590e9f9fdba470b3e2c5c3266a5899ae",
+        "task": "task-45001-2"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45001-2",
+        1,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45001-2",
+        2,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45001-2",
+        3,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45001-2",
+        4,
+        "[\"south\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "aa1b4423c0ccd01169a194d6496109192970482b5510167bdca1c1e4d2aa7153",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "c21469d08cd0bcf32b641105701e5c3fbb6414177e225250d649847aee1c090c",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "83e433e7e8681e6a35881cbbd4534067a8caef1ca9c0112cd6ce3c1ed0f582d7",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-2"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "51770b4f0b8b8ecf6232ae38513ba5f9073ea6f43e59576bd322e9bf13d08d6f",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-2"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45001,
+    "index": 3,
+    "task": "task-45001-3",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 179,
+        "scope": "south",
+        "receipt": "1b55e27e74ff78abd08aad6a5981ce4035131e4bd6473849b6d95ff908474343",
+        "task": "task-45001-3"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 179,
+        "scope": "south",
+        "receipt": "c85b79844fbecc592edb4ee8f2c6bd5b8a7461203ee66eb616efbdc08694b7f5",
+        "task": "task-45001-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "south",
+        "receipt": "09319e481a81cfe248f7fbdb95a417e3fb2757b06e5339f4eaf847f2c0ee3399",
+        "task": "task-45001-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "south",
+        "receipt": "e2c75b55885132b5b3d97460ea0e659ebb578fb1901bd05cf80ed0689b00fdd2",
+        "task": "task-45001-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "south",
+        "receipt": "313d6455c9c1112965d4c0d40c32b4423096e32fdfc63c25248d55c755ca0980",
+        "task": "task-45001-3"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45001-3",
+        1,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45001-3",
+        2,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45001-3",
+        3,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45001-3",
+        4,
+        "[\"south\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "441855c2eda19f60be4f03e5184b7936fa5a12bd2b15a9a54d43e91786e21003",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "ed4fb360098a7d033709c1c6fda6fc6fd1ef8ecb0ea232bbe6c40b14217b6a0e",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "4d28944e93e53629a0dfe7eb6f8d0972ec2248d17449d4b9dee2a3bf7606ee62",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-3"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "427869bc4bbd2962f1cdb681eba097b8eb6273a977bf2badb75f0885b494a016",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-3"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45001,
+    "index": 4,
+    "task": "task-45001-4",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "2ca8c977188488cfc7b0e6de1ec0cfe50889e5f5c9f44f2a1f9547fbe8525c17",
+        "task": "task-45001-4"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "767e69665ad89a50cf477bd1c888a05cc5579a63d010ced5583da3241485e789",
+        "task": "task-45001-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 128,
+        "scope": "south",
+        "receipt": "394cce0cfb24a255bbe5fe03ce4316d9a18d2be82237c8e2b03897b079e1330a",
+        "task": "task-45001-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 128,
+        "scope": "south",
+        "receipt": "40cacc23f1fb32a6f010f2466ff2dd5d85f805aa79e0c6d2873ca5c3da1fe525",
+        "task": "task-45001-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 128,
+        "scope": "south",
+        "receipt": "160257d7a2c2c57eaf7aacccb23261144898981c303bd8df2dc4703fe56acd23",
+        "task": "task-45001-4"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45001-4",
+        1,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45001-4",
+        2,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45001-4",
+        3,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45001-4",
+        4,
+        "[\"south\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "d56ca66404dffcd4a028f4d2bc10ee795185427dce1fb36d58ba08482da63b07",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "f61239ea50213cd53dd7256980192504546d8194a3f96aa22949818cd76ea7e8",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "9b80fa36071be77b94b0473b7b5a781b7b4a2c470aafeaa7aaa84bb102565114",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-4"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "9677a3ddb0cdeadddab1ffebc86744c9d3bf46f1151ed1aa717742bd168c554f",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-4"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45001,
+    "index": 5,
+    "task": "task-45001-5",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 128,
+        "scope": "south",
+        "receipt": "019bdb12aed8270ec0fb4727598792aa9e7b6989a980aba2c182a53afca305e2",
+        "task": "task-45001-5"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 128,
+        "scope": "south",
+        "receipt": "5198a6084f8a2b526c0973b3892e3421ca454a3ff4b013ee08a17d6841cf9aa5",
+        "task": "task-45001-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 120,
+        "scope": "north",
+        "receipt": "840bb5930fd9a752dea866e8cb7c618a6a1497d8fe53e90747a79b05e942fa65",
+        "task": "task-45001-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 120,
+        "scope": "north",
+        "receipt": "ea038fd2b5eeeb956744b6c1c9bc59d267c7c591ffeafd87761eb0aeebb008d7",
+        "task": "task-45001-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 120,
+        "scope": "north",
+        "receipt": "1b16af542184c663a419aedbf33647fea75f90da09e332dabf384127f1113a0d",
+        "task": "task-45001-5"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45001-5",
+        1,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45001-5",
+        2,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45001-5",
+        3,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45001-5",
+        4,
+        "[\"north\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "c619504c849a04a6a94b41ae4954e730c9fb1c577609b60cce73fc83842eec34",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "d310f6a573caad8c1b60c2cc1068e44aa281d227b5a64586d723b3a36ed1992b",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "db5aecc29a3e8dd20b56f94bd31656e0d2419bb9db2b94828d7a54a6e88d411c",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-5"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "2d87266efc61165f22b78b64179b279f61bed3e79839952c492ba99c92924dfe",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45001-5"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45017,
+    "index": 0,
+    "task": "task-45017-0",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 119,
+        "scope": "north",
+        "receipt": "97bfca7b45310d49820c585d00440a85001523498adc9844deb50b69ba6eae18",
+        "task": "task-45017-0"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 119,
+        "scope": "north",
+        "receipt": "2fa3e57457ff0cf5f1d746bf0b8fdd620ff8b6f2ee91e7d4d2137fc1c40fb62a",
+        "task": "task-45017-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "north",
+        "receipt": "3c4188497ef937a1f673b0df831667484a4afea6e5605f26560f2854341b86cd",
+        "task": "task-45017-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "north",
+        "receipt": "ab2df700fd3bc3167cc784e0a4441d736b5404e1f05aa6b464fdd5cde216f9a0",
+        "task": "task-45017-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "north",
+        "receipt": "632a6ff8fcdd47681f693d8de76dd99f29314c4eaf6560aa1ca832cda6600337",
+        "task": "task-45017-0"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45017-0",
+        1,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45017-0",
+        2,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45017-0",
+        3,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45017-0",
+        4,
+        "[\"north\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "84bb7a8a0de3be2c4a106a511803099b9a43285bf1a165193380bd536fc20cd8",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "2a51999f71124d1588fd6dd3178f244b3438c28163231bf6ceb238db1bf37d41",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "ccd0931b779d5d809991224949174b36f9d80fe171ed8ed483083314dfa9afae",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-0"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "7fb8f4f164d816ba3ee4001c4b130492f4a8b6315e96b693a5aed8113f699930",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-0"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45017,
+    "index": 1,
+    "task": "task-45017-1",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "74cecfbfe0cf77218251c486932bac450a27ab99dc7689cefa584da3ee816045",
+        "task": "task-45017-1"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "f7e2bc937c3b5cf794c24b03c2bd849b238a11996b166fdf22bc46cfb663a240",
+        "task": "task-45017-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 143,
+        "scope": "north",
+        "receipt": "1faf523de97ed290fc835c2ef25d2e745f610168d004658a9c1550ebc58d54fe",
+        "task": "task-45017-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 143,
+        "scope": "north",
+        "receipt": "363bca16a702870d7d5bba80ec7cf47627e412513f8e4fdacf0e235b6fd15efa",
+        "task": "task-45017-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 143,
+        "scope": "north",
+        "receipt": "68cf938f50fec78d9fcfdd6d1494a71968babe7edf91698f009b7be144fa2ee7",
+        "task": "task-45017-1"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45017-1",
+        1,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45017-1",
+        2,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45017-1",
+        3,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45017-1",
+        4,
+        "[\"north\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "788ff3c9c28840e2a7154f33db45ce290486934e2edff1dd096c6a95e2b63590",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "fdf279bda5c07893c7b47bae190000d882a30914197bddd43dbd2d0254da63e7",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "997eb0f740e7b554e5b461de5d7d227183eec72f9272bf687cee9291463dbe53",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-1"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "d75283ec6f3e5b3646d991911a172466c0d5c6c681dd515ec8a55d1177feb925",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-1"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45017,
+    "index": 2,
+    "task": "task-45017-2",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 143,
+        "scope": "north",
+        "receipt": "98cb522775aef32bbcf9b0097ab21c1b0dcdfc22f72001a49e0d8517c322e2c8",
+        "task": "task-45017-2"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 143,
+        "scope": "north",
+        "receipt": "040d79de53d1c6f41b4248b56c38da0dd12515a8f340aaf05432021bdd5e4d12",
+        "task": "task-45017-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 161,
+        "scope": "south",
+        "receipt": "718c262d96d6273dffbc5746e5190be45b93cbc1c733af62bcbfb3e0d5ac9488",
+        "task": "task-45017-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 161,
+        "scope": "south",
+        "receipt": "33a450b1ccc15b2285abf49e2263a6926a314d298387e14ead0dbc584711e594",
+        "task": "task-45017-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 161,
+        "scope": "south",
+        "receipt": "af19a35ce76718bcdb75cf91bf1da2d0e7ba242c84388bef797f84622e110ff3",
+        "task": "task-45017-2"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45017-2",
+        1,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45017-2",
+        2,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45017-2",
+        3,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45017-2",
+        4,
+        "[\"south\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "e047ffa78b3e95b56152930ff99a090c3bd165a9dc7d44ce6e67fdac1b2020f2",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "894ea3af00ea67c06f7b1f248603f831b76f78ea8dc62638d89ebbd419c2c4f8",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "243985072408b41cbc9d531d55d37a308249fd5d048f8a1e7840f3b28ec78513",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-2"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "8edc0e406dd20d1f63ad93f2d1d7d2b0721c56eaaa2c180ca8de36d0ea622980",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-2"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45017,
+    "index": 3,
+    "task": "task-45017-3",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 161,
+        "scope": "south",
+        "receipt": "f7771518bfe533774fb71bec0b308bc3c5d4b4a678192c6e02481aafa08be68e",
+        "task": "task-45017-3"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 161,
+        "scope": "south",
+        "receipt": "9b0b1e701f62eb778933ca5dc503e77e7a3c0082c79e382731d6f441128d9371",
+        "task": "task-45017-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "south",
+        "receipt": "d4aeb81363f17e30fff499cba0a9324706564d12092f5c0a2265960194d9ec9f",
+        "task": "task-45017-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "south",
+        "receipt": "4c0c223e23ad8b1d532303dd071ca579ead4dce4a23c18a815754cabea6d1b2a",
+        "task": "task-45017-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "south",
+        "receipt": "9befef9665ae504180ea413ed2ebca72ef8e962b464371869f2dc92067c5ff6b",
+        "task": "task-45017-3"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45017-3",
+        1,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45017-3",
+        2,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45017-3",
+        3,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45017-3",
+        4,
+        "[\"south\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "e36a268e7f357fb7ec426e2cee474147f66414cb38ca3fccdba0853800cfc2a5",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "45950ea8605f805fa25913cc0a7e01cba9db8a0e1acb66ebad6372749e08c934",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "e8653bffb57d6b811fcc84af2fbf7451755df01b76554e2b162cb5e4ccab66b7",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-3"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "28a4fc4399cd8a965beca1b61f99cc03bc511fbc2d9fdab5a62d656a26b9546d",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-3"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45017,
+    "index": 4,
+    "task": "task-45017-4",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "b1e13d88c8b8f06596693675bdf1c80068e2d980d4193824c303992936ffa10b",
+        "task": "task-45017-4"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "b1f31b99fb87c3fe985d6f41b0b6ac121b3259e6e34991d9e4464556f21e90da",
+        "task": "task-45017-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 199,
+        "scope": "south",
+        "receipt": "02ffeab99dce933e2924857bd6216bde9c171e31477d776b6650159fe1a40698",
+        "task": "task-45017-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 199,
+        "scope": "south",
+        "receipt": "ab189d0cdd6c937fe1868fe63efe5fffece9e95b0ecb786133a51c15c3b675f0",
+        "task": "task-45017-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 199,
+        "scope": "south",
+        "receipt": "ac2276abf4717ef4836b38902759fd8f891f78aaa1a4e73188cf18404a08032b",
+        "task": "task-45017-4"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45017-4",
+        1,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45017-4",
+        2,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45017-4",
+        3,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45017-4",
+        4,
+        "[\"south\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "a9d18fe9018d061e174e92ee6fa077dc0e8211f03ae0cc02becdde7f4e174c3f",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "fe02205495c13afe2f986d4b09f80095d33b46b12af59614f3bbd04dfdd2262f",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "aa633fd13d3d085c319d8e3818415bec04524033f1ecc134d73ac2da8ba7676a",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-4"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "a04d6252de5f2f5163ba186377e7bad1ab37dfd1c27dfeda011f8f466af64ef0",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-4"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45017,
+    "index": 5,
+    "task": "task-45017-5",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 199,
+        "scope": "south",
+        "receipt": "73576de2406813e252666e4278ced264a669e5152daa465dc6305eed8f2518fb",
+        "task": "task-45017-5"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 199,
+        "scope": "south",
+        "receipt": "3f801541681f1a1be95a79213e73698930a9dda1481982497769e5b5d6851a8e",
+        "task": "task-45017-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 119,
+        "scope": "north",
+        "receipt": "d7002b2b68fe62d23222956c1494827979b8e122b3e93276dd193169e61c011d",
+        "task": "task-45017-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 119,
+        "scope": "north",
+        "receipt": "605fe5943b42171001aafe95dc01da81ea925b8a4032a00419da9b3556cdd78f",
+        "task": "task-45017-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 119,
+        "scope": "north",
+        "receipt": "b75c76978bf5ce8c99f42ac4d528f6acd6c1377d6edf0e2c35abf86e0d2a3ce4",
+        "task": "task-45017-5"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45017-5",
+        1,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45017-5",
+        2,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45017-5",
+        3,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45017-5",
+        4,
+        "[\"north\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "6db695972044fc0e7ef4a64dff8d693d8c9242869303e17ef14512b66e907485",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "a9bc2badc1565b7bfd224de0855ea3667e7722acbc2fe6e78996f13c3720458f",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "272a80515e37375608be7a7a68e579f5e39882c7d3076f88a2da31f024cb11bb",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-5"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "6460cb3557de97bfad1a516f9212b65088d3ac5a544ff36b61135fe1f688eeb9",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45017-5"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45031,
+    "index": 0,
+    "task": "task-45031-0",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 218,
+        "scope": "north",
+        "receipt": "bc404a87e372dd92a385072d88721107498043ebe45346137cbf5da808d7b428",
+        "task": "task-45031-0"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 218,
+        "scope": "north",
+        "receipt": "662e1cfacfc7e81ecf5a9b576ef8e297fc6ce132f8b73f21379b8145e38c6ec8",
+        "task": "task-45031-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "north",
+        "receipt": "8a0d622dcae295a55c9631ba405974874ae5d1bd3849b1d84c6c5f9eae0402b6",
+        "task": "task-45031-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "north",
+        "receipt": "8aac9741a5cbb71ca0e862b5bbc7f50cab300508835f8b3e3626196f160e303c",
+        "task": "task-45031-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "north",
+        "receipt": "e19ef88ee521676fa3de5ea67a45c1bcb291503488f87ecabe284cb0ab2b7ae1",
+        "task": "task-45031-0"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45031-0",
+        1,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45031-0",
+        2,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45031-0",
+        3,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45031-0",
+        4,
+        "[\"north\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "5a15ce92a2c1aa1568676f3ba670e59ea7022aec91c9617f903cfacf359543c7",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "bb3d11f9109ace2bc54426af678a3a03a91c90d41d9e4a3357b8c5f77a9f1c8d",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "2349153d3448e91b9e0127fc4ad6a2c698db183b13021df6420a9d6dd9c8076e",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-0"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "2b0d69bbf3b9cd4c48e83a11d0e1bbbafb688cce1e2af4619d04de53c841f6e7",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-0"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45031,
+    "index": 1,
+    "task": "task-45031-1",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "06d683600af4b4d55e9942c3654e3b28be4c83c5b42660d134f1ae7c86df11d7",
+        "task": "task-45031-1"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "d1f73478c63195c8e848ee20a5a411cac835a052b6c593467f114721f1ec8869",
+        "task": "task-45031-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 86,
+        "scope": "north",
+        "receipt": "1595d8324bd7de6a27104316fd3358fea1d8035668c1588196f7a599604430d6",
+        "task": "task-45031-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 86,
+        "scope": "north",
+        "receipt": "31e123e6fe0c60ded56dba2c0a742a6c4d439110cdd16e7fecc97ca8fa025914",
+        "task": "task-45031-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 86,
+        "scope": "north",
+        "receipt": "95b10589e79fb8d7bd1f690c9d9ca6a46eaa62cb612e069c23a1182e6cf6e934",
+        "task": "task-45031-1"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45031-1",
+        1,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45031-1",
+        2,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45031-1",
+        3,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45031-1",
+        4,
+        "[\"north\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "0e1a711e28311240ac1d4e6dae469637733d3747a0eb7c82489955ed53e74d1e",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "6cf5995a0b02f2429b8022734d45684f3ee7e41ba7f7c00dfdf4e0d17e9ef237",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "63395c2a3b64c379429a5faad2c6c4bb38641a61ebffa535acff02dbea3035a6",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-1"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "f09c8d099a2b5c7716808e9d78f64c00efbfc4538e0e6c4c7a5570837dcc9d76",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-1"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45031,
+    "index": 2,
+    "task": "task-45031-2",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 86,
+        "scope": "north",
+        "receipt": "82e762a9790726e861a37b094ae184286875ac5cf95788aa7428dac138a6a735",
+        "task": "task-45031-2"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 86,
+        "scope": "north",
+        "receipt": "32107f8ba112cb32f4dfce59a6deb7ce1083a62e59a3347340bf72b3e6d091eb",
+        "task": "task-45031-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 137,
+        "scope": "south",
+        "receipt": "e09ef7cda6bc63d8b8cb2855ae379a5ec4c75601d14cfe877e3fc90d9612e361",
+        "task": "task-45031-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 137,
+        "scope": "south",
+        "receipt": "46e6da287abd6fb8417562ba4c2133496effe79efda6ff687b1fb8a63a003e5e",
+        "task": "task-45031-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 137,
+        "scope": "south",
+        "receipt": "99674e910ab9e9ab354cf3d89598b115c457a3fb67d04d7a3ee4ddba15e6aa15",
+        "task": "task-45031-2"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45031-2",
+        1,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45031-2",
+        2,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45031-2",
+        3,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45031-2",
+        4,
+        "[\"south\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "5974c28f7b41b67f8258fd6774f6446be62ca9e5f73c823795f58953a6baeffd",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "6e557a37656df1970ce5c4a3e0082485b8d0dd60d15b3f4d8096e7c08c469cb9",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "452d4d085f644c44ca605b7ed22449cf27bd1acc292eae6b2a88fc8f720a0901",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-2"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "64c168d59c91cdb7e76143ec3e2ae504db6114a951653b7124798bd740b34f36",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-2"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45031,
+    "index": 3,
+    "task": "task-45031-3",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 137,
+        "scope": "south",
+        "receipt": "d9dcd13d502310359e1f91d416d55ede68f8df4f5ed1b909ce0fa818d79a037d",
+        "task": "task-45031-3"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 137,
+        "scope": "south",
+        "receipt": "fa93fa9f8427fe2733baf627a44f2d714337b9c80b92597b92ef519bb9d763ae",
+        "task": "task-45031-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "south",
+        "receipt": "d50b6d38b47a0f92d9dc1654478d4b85407146a03a03c1865e7cf2567dddd3db",
+        "task": "task-45031-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "south",
+        "receipt": "49fdac937e6b561ff17c9f2fbcb68ca1fa3194d92fa531fc61cb1b80e50d54bc",
+        "task": "task-45031-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "south",
+        "receipt": "50b2990bf00858500f91f81bf48e5379663f264466913d7bd25d84d8abccd767",
+        "task": "task-45031-3"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45031-3",
+        1,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45031-3",
+        2,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45031-3",
+        3,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45031-3",
+        4,
+        "[\"south\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "a4c35089ae339b8d7e77f44dc9e41c190a0c8109aa45167b766d4064d31664a7",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "9225be12a3b745eb598c4804c811521e8912a6fb5387fc084c649f8f34e832e7",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "1cf735443d50620d276ca348f62bf02f5b80b399f2edaef418c6dda9d8039fbd",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-3"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "8272d7f0c0be8f8af0fe2d84cc8cd1e18cc59f7896554635e10e7ec3c6fed9a5",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-3"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45031,
+    "index": 4,
+    "task": "task-45031-4",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "8d9cc940aecf692d3694b4d3760779cacf30d1660b67f467e96a98946bd12260",
+        "task": "task-45031-4"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "e08ead158f8b347df290d255420701e9183701781e2635d9d906f6d450e1563c",
+        "task": "task-45031-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 222,
+        "scope": "south",
+        "receipt": "101496db88b03c7a9b6747a0368c29172bd2ace7053739040e59f87efc196409",
+        "task": "task-45031-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 222,
+        "scope": "south",
+        "receipt": "d2148bdabfcc9e76d6f243be206a5866d747a930fb3494acb0dde356c55e902c",
+        "task": "task-45031-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 222,
+        "scope": "south",
+        "receipt": "44b6cfbcf3a27e2cfdef8a4fb0cb376403b8d9523da76769d6ebbfd43f866f52",
+        "task": "task-45031-4"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45031-4",
+        1,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45031-4",
+        2,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45031-4",
+        3,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45031-4",
+        4,
+        "[\"south\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "1f9f1a5ffc3e5dcabcc68911f32f881f49b247e9803c9baa8a2ba28e2313a926",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "0c0c9ca6641052b8d4cf09efc90c20e39ac98ba6d595ee67066738e35dafadcf",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "a131d25c42d0d1340437d82e686fdf64850c9f9fab0d091c51b8f1b1dc28a394",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-4"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "fabb38d75c267fead4f58e9d87b92b584b4f303384f74499930f75ba5d713495",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-4"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45031,
+    "index": 5,
+    "task": "task-45031-5",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 222,
+        "scope": "south",
+        "receipt": "c0dc72c150aa2453179355973004d90e17da4390c4f5f67a1acf7fd342b2f475",
+        "task": "task-45031-5"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 222,
+        "scope": "south",
+        "receipt": "0c18f6aa36ea8afb0819c075278ec07d924b7712db099c4daf80a747312d1917",
+        "task": "task-45031-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 218,
+        "scope": "north",
+        "receipt": "bb957e183431269af65ad65c09d2d67396332f910607e620bddd7743faa3c22e",
+        "task": "task-45031-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 218,
+        "scope": "north",
+        "receipt": "a03a8cd3a15c0aaa3df946a67d1477661937d3d391a66c3c3487f72a2bf2a88a",
+        "task": "task-45031-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 218,
+        "scope": "north",
+        "receipt": "68eca4210d5f8f6b46ad9d2100542facb12ab3306c2bbd3c5f35082ead1a5db3",
+        "task": "task-45031-5"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45031-5",
+        1,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45031-5",
+        2,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45031-5",
+        3,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45031-5",
+        4,
+        "[\"north\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "cda041bc47eb33bebad63f641a4cd7f64a973a4d8668b7da78192d9d4cba8cf1",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "cee329f502b8290fcd8c599c66426bf03d25d9ca575604f0c6c27bf40f596064",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "eda6837cf699037fb7c05bdb94c73e1ac2de51b902e717427e89c1eff4cbbec1",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-5"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "2faedde5e0effae431de4c8e53f2984b79fd8f4606da568d1de3624bb28bdd5c",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45031-5"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45053,
+    "index": 0,
+    "task": "task-45053-0",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 45,
+        "scope": "north",
+        "receipt": "869e7b2bc9e6ee998bd4a90bc7e2f0a5ea5fe969e29c4e029932175782627234",
+        "task": "task-45053-0"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 45,
+        "scope": "north",
+        "receipt": "fdd030057461e7bbd67fece20b35e98cdd91314aff78f7533758948865fc37fd",
+        "task": "task-45053-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "north",
+        "receipt": "567095caf55456d6484afb009252b7c4d392342ecc37ef50cf0e8682deda1cd2",
+        "task": "task-45053-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "north",
+        "receipt": "ff45115c834a88da7807df3ae9af03f06164059e591a38d93a5748dfaa399d5e",
+        "task": "task-45053-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "north",
+        "receipt": "6c47245d622f365691660ba652a874dc63b510f31f41a1290db56ace586a3604",
+        "task": "task-45053-0"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45053-0",
+        1,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45053-0",
+        2,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45053-0",
+        3,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45053-0",
+        4,
+        "[\"north\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "9df878106593bb3856473373c2f1eb4027591b51aff76e9f85d883a6f94f3a31",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "69ade55618a0d294fa339b76a6fd3f7fdb32b6ac3fbcc531e20b81bc1e5816a7",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "68e6622b90644f9c670e1dbcceb87c748acfd2731d18249171ea8bb5d4a3b138",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-0"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "b89b7bba1ec1380656b46964abb1684f8da2b2b7da1ed67a1fc61d9f675c624c",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-0"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45053,
+    "index": 1,
+    "task": "task-45053-1",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "dcee548d7f32108ea5a2070747431d9988caccd3c4301451bdf670b95963796b",
+        "task": "task-45053-1"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "3fa7c3a94e56f2a75b57cbd3a15cddf84847bb956404d49af787b638b7890b1b",
+        "task": "task-45053-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 168,
+        "scope": "north",
+        "receipt": "cc46a0a3a4415994c570c47fdfcd82e78cad22c821a70c1240427fef2324cb5d",
+        "task": "task-45053-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 168,
+        "scope": "north",
+        "receipt": "46d6332c31c108dde981b62f24fe00ba876722dcd17b4009df1b12c09ef1a1e6",
+        "task": "task-45053-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 168,
+        "scope": "north",
+        "receipt": "341be34f092a7f1c3376b3bf89978a6519359d5321f07d79cf25ee3b3e49c80a",
+        "task": "task-45053-1"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45053-1",
+        1,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45053-1",
+        2,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45053-1",
+        3,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45053-1",
+        4,
+        "[\"north\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "160065e1b9ca34674aa86a9da2d7d06de3c2f25f3973f58dfd6d3fac236aea32",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "babad0f3cbe737054d8ce3639ecfec4b3a7902b9e745435bf2c7a6cddafa80ed",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "77f8d39bf36c49c2fdec5dceec2e4b97221aa45fb048e30c0299a06af54bd59e",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-1"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "19a3f6d8d64058cc026620ca09ac079371a80e483a738c74a3e8e671414cce2c",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-1"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45053,
+    "index": 2,
+    "task": "task-45053-2",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 168,
+        "scope": "north",
+        "receipt": "6645b6a8bef810a97a403226f06831cf2b9de50832909c244719d9d24d90284d",
+        "task": "task-45053-2"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 168,
+        "scope": "north",
+        "receipt": "455c3bed8de8c93021074dbeab1cdbd7ef30c7712d345029405375d0f46b4ab0",
+        "task": "task-45053-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 125,
+        "scope": "south",
+        "receipt": "0358d546f9686c0d6a8ac307ee5467668241c83dcd3b4bd0462a81e1fd6c1882",
+        "task": "task-45053-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 125,
+        "scope": "south",
+        "receipt": "b614d55efd0ef70430fb3bc1550ee1e484f784bcb502b5a58f08a23079a717a5",
+        "task": "task-45053-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 125,
+        "scope": "south",
+        "receipt": "bff53983d1153d6d962efa9a2f4b676d0d47995bb421310b13344a026a4a5eee",
+        "task": "task-45053-2"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45053-2",
+        1,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45053-2",
+        2,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45053-2",
+        3,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45053-2",
+        4,
+        "[\"south\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "fcdfd3fd548ff3e84ac6f58bfe87bd463498d50e17668b5724f80683ca3523e6",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "920d646952cb259b3cb0da71ea2b26acf1ba8dece16830cc4a28b89a41e6459a",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "db91762de6d0133c48a51dcf4db39600d087621a22ed3f7d9e48885dbcf61bc6",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-2"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "a36b440186c505e8b59c9297ac1dc8680430f25342784653fc502c32dfefee2f",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-2"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45053,
+    "index": 3,
+    "task": "task-45053-3",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 125,
+        "scope": "south",
+        "receipt": "fc2883bad602b0100daf09788893f916f18b3e14569ba3e3c889327009e6c31e",
+        "task": "task-45053-3"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 125,
+        "scope": "south",
+        "receipt": "490e936def03922270824692e886632571e1063e1c6bdc2403aab858525ee9ac",
+        "task": "task-45053-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "south",
+        "receipt": "c9273ecdfb33374dbec8f20504142d890e571528b3a240a127bfe28633c0fd92",
+        "task": "task-45053-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "south",
+        "receipt": "3fbebf13b559af6ecb1d787aeaced5b4502407d627aa11a5448b15982304af45",
+        "task": "task-45053-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "south",
+        "receipt": "9f1e0f73196baa7cdb4c4847b30aed02bb7175f87c580fb2e5502728b46495c9",
+        "task": "task-45053-3"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45053-3",
+        1,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45053-3",
+        2,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45053-3",
+        3,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45053-3",
+        4,
+        "[\"south\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "4f9ce5f8b41971a36107782727c085042ea50dffbdd7ce1f62f1a3d9fe6724a6",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "6e75abdfc29da3bb231e92311ad12465b1816e7ac9c05799485432bc8f82f670",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "262d5f6f7287d4ebdf2c873a7eb22c6843d5be472538ef39b04a0e40df2b24c1",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-3"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "a63a157afebc703b0d04ff4e00e09eb0a609bff1bb7951731dbf8f7848a28912",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-3"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45053,
+    "index": 4,
+    "task": "task-45053-4",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "e86e66386d2b474b2c5b0e64ee998574e20c527ce4198b16ceef2145a51f3935",
+        "task": "task-45053-4"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "04ffde333b4fc20b79510d8b446167cbb2c0d73b8a2cbc6389c9945075fd7f10",
+        "task": "task-45053-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 254,
+        "scope": "south",
+        "receipt": "9e0f32b02bc4d401c719e6d40e36cd8c306550055268f08c4d8cab47f587671d",
+        "task": "task-45053-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 254,
+        "scope": "south",
+        "receipt": "df6d46c2d950de9a8fb03d2b579290058a7f4b20d50ff1d071131e1d89a4d9ee",
+        "task": "task-45053-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 254,
+        "scope": "south",
+        "receipt": "2edab0c1949834b98d9f6dd7f28d8955e4e6fc76af75e78251768c6d2a6ad8bc",
+        "task": "task-45053-4"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45053-4",
+        1,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45053-4",
+        2,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45053-4",
+        3,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45053-4",
+        4,
+        "[\"south\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "f5abc99bbd35764c67996b409627b7d8b0eb5e96df96e8bcb0234947dcbeab32",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "68ffea88c44ab54e6e7449de8021245ed7909cf5cd0d23e9fbfe287feae98bfe",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "1bcaafc8328e7998077e29c4c85418b4e1ec2c508feaa0c76563285fbd83791c",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-4"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "af1fb5a50df23e355e730681750ddc5edba6d92d541d6c1e4c2503e6f223fe00",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-4"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45053,
+    "index": 5,
+    "task": "task-45053-5",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 254,
+        "scope": "south",
+        "receipt": "ac9bb212efb1f49eacd207483c343f036a3c2f434d83182c804698a3053d0e07",
+        "task": "task-45053-5"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 254,
+        "scope": "south",
+        "receipt": "9759dd6593e09fed88b2556d5f4b87bc2e3552535fa17e893e36d668cefe7841",
+        "task": "task-45053-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 45,
+        "scope": "north",
+        "receipt": "a28c43ee58a80ad1c214641f0ef830169e57abea966e122115cf979adbfd84f4",
+        "task": "task-45053-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 45,
+        "scope": "north",
+        "receipt": "4160038bf0783293064be9a206069c6e86ec47e4870b9dcd7a6e21d03d469e1b",
+        "task": "task-45053-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 45,
+        "scope": "north",
+        "receipt": "f9060a1ccd8716ce1185b61f20c25663159680db8b2e4a66f0bd1e369d941025",
+        "task": "task-45053-5"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45053-5",
+        1,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45053-5",
+        2,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45053-5",
+        3,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45053-5",
+        4,
+        "[\"north\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "abc63c677d798539df7402c15884a67bc931decfcf29f677c5f8b559c7002b7c",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "748b7feb825a9734484db09c1971f845c3a126c5e57e89cba38a0d25857617d1",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "0457b00eec14cb05e0b02d0ce482bf60c51111290cab240fcc508caa2ff77e30",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-5"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "c11bfea6f39746b9e14da45d1a92dc7e40812e0689bcb5f7d2602fef67a4e6c0",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45053-5"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45061,
+    "index": 0,
+    "task": "task-45061-0",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 183,
+        "scope": "north",
+        "receipt": "fa4bd0f667942e4ebb3c13c1e7e4688275f201172aefce96d25966584b68071b",
+        "task": "task-45061-0"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 183,
+        "scope": "north",
+        "receipt": "85b4b83b78f97c55ad41e0cf8332a2359d66ccb4dc6b1148fd55c6d800505f8c",
+        "task": "task-45061-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "north",
+        "receipt": "fe08d044d728df5bf916fcad7d2cca1d62ae6cb6a05986fa2ac1dafe6521d400",
+        "task": "task-45061-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "north",
+        "receipt": "e7f9834b4ae1ab90dff740667b0cb11b3661f923150dbe9a94eaf635f529a93a",
+        "task": "task-45061-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "north",
+        "receipt": "ea6cb8fcb7cae7f47361c3dc2afc6fee332c8217f36c32bce826b06a3efde358",
+        "task": "task-45061-0"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45061-0",
+        1,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45061-0",
+        2,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45061-0",
+        3,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45061-0",
+        4,
+        "[\"north\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "3cbef6fee3fcc7f3881e0278fc41be689494f3a97364d784732ba3a6ab3ca8ba",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "12e29a75b8efada954b02c44f7bb3d3e86948cd0b04e8258bc4068ac7843b9d6",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "9141eae809e8df4da4fcb0c215b0212dcc1737cfaa1e1b38501bcc2b00ecfe94",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-0"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "4148735ba04a3a80ad06a571de5614ab07e52599cfe431aa73fd7e8b3f66df5c",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-0"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45061,
+    "index": 1,
+    "task": "task-45061-1",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "ec0e1bbb0e0e39527e878a1e1b5afe6d69febc6eb291444fd580960bca52c8c7",
+        "task": "task-45061-1"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "abeaa6c7219f8434065c08d11b0685802ed9a423429b545393ba3b2344a512ea",
+        "task": "task-45061-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 124,
+        "scope": "north",
+        "receipt": "2cfaf119958016070c5f616d67c3c7f9ec5858d0da1637be9318c7ea04bc8d24",
+        "task": "task-45061-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 124,
+        "scope": "north",
+        "receipt": "45679309555022d68edfdaf7ff67530791cc27f234ce4867d3ae2f033eec1052",
+        "task": "task-45061-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 124,
+        "scope": "north",
+        "receipt": "351045ca7a9c5b4cffe8155e10475c932861c52c9ed54522b3a8e2bd53b31cfc",
+        "task": "task-45061-1"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45061-1",
+        1,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45061-1",
+        2,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45061-1",
+        3,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45061-1",
+        4,
+        "[\"north\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "10fe7880899c02dc52592cec1f849d3c286d8b760b561cde6d56bcf41a4b4cab",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "d2d2785a17136bc8278238c9e2b4fa76ce7b9d6253c8d6b9ffdc616fe83af1f4",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "13f32883a8c503ecd11e7e53f2893e0766df48173e44fa9b60a3f188734026ed",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-1"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "9e00b654d4ad6d67fbaafbd6a4e029b6a2993df3a9152c7ccde6bf8ef869bfec",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-1"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45061,
+    "index": 2,
+    "task": "task-45061-2",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 124,
+        "scope": "north",
+        "receipt": "9cc9f1df4387d31fb38791a2959160357f27db6ed84a2cad025e3c607690fa00",
+        "task": "task-45061-2"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 124,
+        "scope": "north",
+        "receipt": "c35d5ba42dec17add7dceed7c150e2ffc0fd93291f0959e7468758c88ce29b21",
+        "task": "task-45061-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 143,
+        "scope": "south",
+        "receipt": "58980826f3b60e79853360834f62fba160c80e0d750e9344b15f34c13caaadf2",
+        "task": "task-45061-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 143,
+        "scope": "south",
+        "receipt": "eab44e5faeaaf289d895068ccb763408ed0d635033bc328009bc3be25368e5ca",
+        "task": "task-45061-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 143,
+        "scope": "south",
+        "receipt": "cff5ddf4b903421bc995e9b2162723e1110e5bbc2cc975b7dd1e60c697e8274e",
+        "task": "task-45061-2"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45061-2",
+        1,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45061-2",
+        2,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45061-2",
+        3,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45061-2",
+        4,
+        "[\"south\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "20ca1cc1fbe7e0d095ec63a117c97e9fe9f975b6a50c074c78c82de21c352f8a",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "7c664a797fd860fe3125ec03a5e3a32716f6628abd936082e47fedfdb1b2562e",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "24c9cf9556c78be26471630cc98d77be9c3d94bb19cd830b4a66ac10290142da",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-2"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "36cd0e892b0e52a9ead33d1ce529352ce06ad2502223c1acead2975856942b83",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-2"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45061,
+    "index": 3,
+    "task": "task-45061-3",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 143,
+        "scope": "south",
+        "receipt": "686fd3d29618c54e9bb9ddf8d9fa0ff4c493ef03b0bf01c11c47c356059c3abe",
+        "task": "task-45061-3"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 143,
+        "scope": "south",
+        "receipt": "0556c88fb35b40125597ece0e50210766a75e5d5cedc92e515d94ca8447d365d",
+        "task": "task-45061-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "south",
+        "receipt": "b09ba7408853a28a86f18d926bb6451a9a15688903740d78c6a1872ea651269a",
+        "task": "task-45061-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "south",
+        "receipt": "0553065d0e1dd4897362cfa75725e73804d979f94b306a82868e56a318efb916",
+        "task": "task-45061-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "south",
+        "receipt": "8d14b2985dbee9f3139a16c2dbbc6e255e73bd5e7faecdd40f1e61ddbc03cc92",
+        "task": "task-45061-3"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45061-3",
+        1,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45061-3",
+        2,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45061-3",
+        3,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45061-3",
+        4,
+        "[\"south\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "a91cb5461acd267cb70e8f1e7b28fada4a2039be93b198f82b12831b75d93384",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "9ff13b5ee7e6c41c32106442270c06b8d8754312d2293bb0f346a4866758118b",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "67d49d841c6f63b13fad53961d22ea357b14d3fd8a6d6db02f0ad7f60fcc7646",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-3"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "a4442083aa86f190c877ba2efca097b8959adf92445f27be0aa0e45a2a408c06",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-3"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45061,
+    "index": 4,
+    "task": "task-45061-4",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "19a680fb24917186f3acac7ec4f24b788c6d0d8e6f561c23e41c96dc8e902e41",
+        "task": "task-45061-4"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "f88ce0b90d01cbdbc479be197c9757e88d40cc4455bd6370fc0bbc8a965b158b",
+        "task": "task-45061-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 149,
+        "scope": "south",
+        "receipt": "1c31fdb6f746ca571da21538bcd9054cec634e8f7ffdeaedd30d03e5f2cc5229",
+        "task": "task-45061-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 149,
+        "scope": "south",
+        "receipt": "a767a7b12eb1a610b29e2c5810143706d63ff5b7ef2716f6b19c553190a01e7c",
+        "task": "task-45061-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 149,
+        "scope": "south",
+        "receipt": "1ab1f298c07df318dfaacfba45464855bb5f29acca9c10886332eeeeed6143f2",
+        "task": "task-45061-4"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45061-4",
+        1,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45061-4",
+        2,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45061-4",
+        3,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45061-4",
+        4,
+        "[\"south\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "e908a06b8b3ea27d50f43a3ff13290920a2014dcd04c000d98288e151f5271d3",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "f1e8db1bc73419134e16a6fc5c128c2ea290106221e6925511264c02ee6b5cb8",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "fb489d498df34337d9a0425d783d61791f903d8ccfb4e6cbdf7d17ae9272a5b6",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-4"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "9c0e874ecf6b9de93f5202a260d4123eca7a74801117baf635407f7274d5c0dd",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-4"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45061,
+    "index": 5,
+    "task": "task-45061-5",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 149,
+        "scope": "south",
+        "receipt": "f8de69c6495547db2fcaa995aaec5189eacb4d15647c9eed75d9810c627e92aa",
+        "task": "task-45061-5"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 149,
+        "scope": "south",
+        "receipt": "bd5b5dd25e39c1fb90d30be8113c8b61639fa696a54cd7ad89d2e48d734afd88",
+        "task": "task-45061-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 183,
+        "scope": "north",
+        "receipt": "2b686372094030644d119217c3278418b16f3cd8d58b4cc19a0ce4a9348d4977",
+        "task": "task-45061-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 183,
+        "scope": "north",
+        "receipt": "2c7cfb80b0542ad937d44fcd9da7f738b13d4f4c58be17380245be65aa368566",
+        "task": "task-45061-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 183,
+        "scope": "north",
+        "receipt": "00cc352278ec19444ecfa122447316921b535a8a7f1a7750474e5d14390625d4",
+        "task": "task-45061-5"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45061-5",
+        1,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45061-5",
+        2,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45061-5",
+        3,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45061-5",
+        4,
+        "[\"north\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "9a0bd2e27a4b65d50c0b7fd45fc97b6677b30ec6fb51bbb1996a3877eb91d751",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "cf2ae12eaf515a64c3b1201b903d5f297d799c15538ee6ca80921b9805ff0a5c",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "118c9b92f52ecb4a08134fa21988ee484fc98e4dbdad70bea5df9c15a63d7f0a",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-5"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "e9964dc903cce6c1d9e3a125877ef34ed2e276b88c95b23dda72b7f6131deda4",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45061-5"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45077,
+    "index": 0,
+    "task": "task-45077-0",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 206,
+        "scope": "north",
+        "receipt": "3c0d0eee95d7a846400deb921a9c1e2700262e7e892bc85328bbaae7e9a70fab",
+        "task": "task-45077-0"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 206,
+        "scope": "north",
+        "receipt": "15525ad0662d7378b000252eb9435e9e737eceac8275402855db3d78dd6123b6",
+        "task": "task-45077-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "north",
+        "receipt": "3ba427adb808b2edaab12477700d610086fd1bd8ea79bac1ca4729ffdd2b05fd",
+        "task": "task-45077-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "north",
+        "receipt": "332e8d102c9690a001d5d84b8e3c159ff17db9b4c06f2c06cef4f8b1f2ab0761",
+        "task": "task-45077-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "north",
+        "receipt": "227c851a5160ad2dd183c56c5cabf5bbb940bbf1237e95077c1cb0280021aba3",
+        "task": "task-45077-0"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45077-0",
+        1,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45077-0",
+        2,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45077-0",
+        3,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45077-0",
+        4,
+        "[\"north\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "edc55d484b7ac30a26c84aaf84e2f164875a447780b3f761c29b942bf3761324",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "615cabdbad0d5736d6abf40d455f824b2f4519af07c5095f4e88d92b454901b5",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "76403b7163daabecb0b67dd52fc6284ec50500efda5998ad01c2cc84e499ef6c",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-0"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "1c08091c41bb50114443c1b7f1c2306265bde0b618022f469dec0f7402e7db23",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-0"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45077,
+    "index": 1,
+    "task": "task-45077-1",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "a6695b69a834098bdf5ce9139d32e3e4ff2f5643929d34e0be2d6c0b20001671",
+        "task": "task-45077-1"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "7de89d9007252504fc5ffa650f8823f387c258c411e0191d8095218c48e159ab",
+        "task": "task-45077-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 129,
+        "scope": "north",
+        "receipt": "7b97d3a2efc49ba481ae1163ce5fba6142915e96effbb2ddc80b4a1dc290b18c",
+        "task": "task-45077-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 129,
+        "scope": "north",
+        "receipt": "2a1ab95ed2f7e6b15c8f84cd44aae95b802527c5eadd54d2969ab23fbc41906c",
+        "task": "task-45077-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 129,
+        "scope": "north",
+        "receipt": "9dd947641215e71770fb74e5d20abde1420cf916f55506e90bea60f916846497",
+        "task": "task-45077-1"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45077-1",
+        1,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45077-1",
+        2,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45077-1",
+        3,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45077-1",
+        4,
+        "[\"north\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "2ea82032f38bbefdedf7d1897572d7bbd94a0b37c1c23c06441e1232969d47e8",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "5d8e9ac676e35fde5fba30a2363e8142aff2051a8a46ea44da0afeeecc82c9c4",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "6dcdc4649cb3c5488fa86ff2f2fc80e21e1d76bf8e3dd9e90d1ec10b9928cf4c",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-1"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "7a1db7deb48f35b2c2c3aa73d4484dcb16e4dac61113130ff182221eb146d463",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-1"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45077,
+    "index": 2,
+    "task": "task-45077-2",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 129,
+        "scope": "north",
+        "receipt": "1afdf85fa5ac99a3c7893920663637d49b12f296676eb510e6197d8d2cee355c",
+        "task": "task-45077-2"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 129,
+        "scope": "north",
+        "receipt": "dc5ce3ef36732f7067fefb18d1a11ef295401df1e84d62d6587f6fc17efe76ae",
+        "task": "task-45077-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 152,
+        "scope": "south",
+        "receipt": "e09632cd8437b35f4c07012b46c4e5ebcd2e33abe43542f873cdb594d1519b13",
+        "task": "task-45077-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 152,
+        "scope": "south",
+        "receipt": "6385b797cffed10d69369e524da52924954dbd0781475d52982d59e76664f09a",
+        "task": "task-45077-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 152,
+        "scope": "south",
+        "receipt": "2b7742c0860b5ff059010a8942951678046c1149c6c9c260e3a65d025105856b",
+        "task": "task-45077-2"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45077-2",
+        1,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45077-2",
+        2,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45077-2",
+        3,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45077-2",
+        4,
+        "[\"south\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "5ccb2e7554ff4445cd3d3063751a0293fcdad5ab31e7307956e8b006ae8ca523",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "40138866a603060048a0710986a818cc4091818d97938e4c2889f3d4cdd2d00f",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "da8593dcd3b507687fa933f2a866215b7f6dc9c74e4c7e37b848778eace5640a",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-2"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "e280e47bc2cab0f7aff0b8dcb98b47aff7309fea55ea134998470e6a6f402754",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-2"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45077,
+    "index": 3,
+    "task": "task-45077-3",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 152,
+        "scope": "south",
+        "receipt": "c09362ac2b15961b95fd2e9db35bb3282ca1b5528b4aa151bd3439af3a6d1522",
+        "task": "task-45077-3"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 152,
+        "scope": "south",
+        "receipt": "099f336733c888d288872c9d7d5e844c7dcfd954dda2d4348a9c6b9daeac78df",
+        "task": "task-45077-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "south",
+        "receipt": "e2aad4ce01e045a8ad63f8d4e6f6035fd9cef49fe50003647960762b325eec7d",
+        "task": "task-45077-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "south",
+        "receipt": "0e07f6053ddf01ec5937bada57308b9841a62c4c01f46bb5616abf5a70e61fa4",
+        "task": "task-45077-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "south",
+        "receipt": "8a022b58070418ac8815aa1cfef8f62de8bde8db59f5c858eaec4070341c8781",
+        "task": "task-45077-3"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45077-3",
+        1,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45077-3",
+        2,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45077-3",
+        3,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45077-3",
+        4,
+        "[\"south\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "d3f16c2298560e72c1f8d98acc06799db9f00a788a50e85399ce9888ab22f41a",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "d9d4491bcc80c0b00540130c55dd6d870b4794f4074a1b2c0a3ac763c41a0374",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "4430af5960887d86c2a610ac28a5e0b49905f49d0c7f64c83366b7ee2db33f69",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-3"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "cc53795bbd171ec76f3181fab94b6153cff7b1753f04330f4d553ad91ad9f17c",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-3"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45077,
+    "index": 4,
+    "task": "task-45077-4",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "ac617828dc000c1376f3233a89e276e8ec9ec41ed7be73e208a9b208517210f7",
+        "task": "task-45077-4"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "aa12ce01e59e9b4c2a8ac4a36bdab87c20e00ec358c9265ee431cc5796bdf15c",
+        "task": "task-45077-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 155,
+        "scope": "south",
+        "receipt": "0cee4d9d67acfc16ba6c16260fb75a2b1b995bd3d026cf9335ade112ad876b26",
+        "task": "task-45077-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 155,
+        "scope": "south",
+        "receipt": "f91637b3de5fec23eb3be33dca5c5918964accbb4a592fb90fea13fe4d05cb55",
+        "task": "task-45077-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 155,
+        "scope": "south",
+        "receipt": "a2ac47ad8a8b5109a294990a7d8d580dd49526de73a1bc49c891944162ff102c",
+        "task": "task-45077-4"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45077-4",
+        1,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45077-4",
+        2,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45077-4",
+        3,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45077-4",
+        4,
+        "[\"south\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "e7f9782c72df5fc4d956e56d9cab0412a4497b729a91cd8c837f5b8af4e55e4e",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "9ffe2759437203b92e68443c7c688bee74db1b6a9389fe6a01fc3e9d755cb333",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "6d168c8588e7ac7414014b9a44185a260e5b619755e2d304ed873e276a8d0f08",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-4"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "251b289ca1029371653fb5243c8fb6e31144c279c0124279b85e3d85ee1edb0f",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-4"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45077,
+    "index": 5,
+    "task": "task-45077-5",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 155,
+        "scope": "south",
+        "receipt": "eb7fd567c4c60d511494f66981b9e3711375b1a309c8dd49033dd1193d1c3745",
+        "task": "task-45077-5"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 155,
+        "scope": "south",
+        "receipt": "26851d4e9b0374b4a0e1a3243e904ea95a7d5ddc362045b9c8ac50bbc7b4db58",
+        "task": "task-45077-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 206,
+        "scope": "north",
+        "receipt": "26b96989a3f6b411bfbdb0a0b0f1c3e556991fc6bde47328016c5bfd797ae25a",
+        "task": "task-45077-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 206,
+        "scope": "north",
+        "receipt": "4b4e9e9cde95100fc3ebf897127c6a8d751f380f2ea99ccb007d7b93216ab6ac",
+        "task": "task-45077-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 206,
+        "scope": "north",
+        "receipt": "6e5af0804b31bab07b7ea1a0fdfab9f393d772ab0772571ad37334ed0972bad5",
+        "task": "task-45077-5"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45077-5",
+        1,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45077-5",
+        2,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45077-5",
+        3,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45077-5",
+        4,
+        "[\"north\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "4984e2bebc6631c1ab148316df85d2d7c11d240f5d8d25a5d1f822db94aa53db",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "999774224c0f66363aca107b0183af660e1b1a71c3cee2b2973e10342345516b",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "a2f90bd81323a337bfefb76ef480cbd5437b47f80d1abf6abea8c5aa0dfe8795",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-5"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "68eff3df325d9cc67a9a0733e47fc365d819b4419f6e328cadb1b0fd1cd3c89b",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45077-5"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45083,
+    "index": 0,
+    "task": "task-45083-0",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 200,
+        "scope": "north",
+        "receipt": "167b0e9b303fcf7dee47879407489bc80567ae38460c6a69b133f171ea4e3178",
+        "task": "task-45083-0"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 200,
+        "scope": "north",
+        "receipt": "584abbe035b1cbf2b310e024e20a93997b24b1bbd4f509c85749ff747e91be72",
+        "task": "task-45083-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "north",
+        "receipt": "648cefec9575e857b1e2de448828e6c77e06ee54252db88de1c2ee2fad8aec38",
+        "task": "task-45083-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "north",
+        "receipt": "441e45d2787b5bcd62035b5d129f8c1431e2460aac706648b022823076202f00",
+        "task": "task-45083-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "north",
+        "receipt": "46ed596ad18ec5a63760667a8c25e7b7362e240f051f763d6494dce0be356f18",
+        "task": "task-45083-0"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45083-0",
+        1,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45083-0",
+        2,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45083-0",
+        3,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45083-0",
+        4,
+        "[\"north\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "8955413a122e886683cfe7895fbf174ae39d6d5e4b7b21a6a44e2e51c19d805b",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "896df09187ef5c9f3e6f5949358293cfd16568d1cca751ca93a60372d630bfee",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "92401c79983b89541f7342887a0925b8342c8ec2f7575bf404935bdccdfaf0ea",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-0"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "4d23f5ecb65717f1e3c02eee3a9758ef9b9f5efb5fb89e719776f6e3eb6f28b6",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-0"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45083,
+    "index": 1,
+    "task": "task-45083-1",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "c980b63793068b7f5d9a58a6449441af5d49f16b67bdf9bface385e3199554c9",
+        "task": "task-45083-1"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "52b29c64987581d0e27dd16b524b73447c5473d16f3c012d315b75e26031a00c",
+        "task": "task-45083-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 129,
+        "scope": "north",
+        "receipt": "57e800570b91ebdc08e50525b4398249326966ef0c50e146a7230f1a7f1bda81",
+        "task": "task-45083-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 129,
+        "scope": "north",
+        "receipt": "c3494b81a05867e45276e55680e283e25c73ae025c37329184cde250fbf33b65",
+        "task": "task-45083-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 129,
+        "scope": "north",
+        "receipt": "873defcaa0cd16053daf2a6209e1f98f516b71d4dd3daa6d0e60ff4a791e1d1a",
+        "task": "task-45083-1"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45083-1",
+        1,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45083-1",
+        2,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45083-1",
+        3,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45083-1",
+        4,
+        "[\"north\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "582e9904e1e47d75ea65b9b41ace9d9525f8b1a04697f3966e42f3f775034bd7",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "17b2dca1d283187618f463d2127e31b9f24f8631f3a80f8fab170dc3913b3202",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "52f0f4df1944807de39107a756f38ef7a3391ad8aae3ffe52348069a7392243c",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-1"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "bf95492acb5421e1efec3d8309e35203beea2c389d1fb125538c19ea74fd8758",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-1"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45083,
+    "index": 2,
+    "task": "task-45083-2",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 129,
+        "scope": "north",
+        "receipt": "0a0f9af4a21ef55ed76d0034089accfe0e7a1ee4180a6303be507bd6c91fdf4a",
+        "task": "task-45083-2"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 129,
+        "scope": "north",
+        "receipt": "aea31d9713c809066bb5651b70ca27f495b005edac34aa552305c28a132ff70b",
+        "task": "task-45083-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 158,
+        "scope": "south",
+        "receipt": "ef0f2cd12c2cf0b37142f87b9e5c046db4e1de7e282a6a938584590be585f584",
+        "task": "task-45083-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 158,
+        "scope": "south",
+        "receipt": "859c45db535645cccedd6699cd3289706a334269c5544d78ca4d172f5fc403cc",
+        "task": "task-45083-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 158,
+        "scope": "south",
+        "receipt": "058129372cf1c7b345fc445a2abac0e2f0bc6d596d3620ff4c61f205518502c5",
+        "task": "task-45083-2"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45083-2",
+        1,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45083-2",
+        2,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45083-2",
+        3,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45083-2",
+        4,
+        "[\"south\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "31f6f4c46e0d18c432ffe48099995cffd19d6643b74d8d60b241b39b26417e56",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "78bf84edaeb0ac449bbe1f3cf5d955c77e50a103ccbbbf36f5950cd2f993411a",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "fdfbbb911c58d5c1841d88af6bccb3ec9546b2c9d5ee3429c9ad82331b031d5e",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-2"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "2c6d0f89f568e6862e3e7b3bb4a9527a04235fbe4a14b7de941ac3d8a05a4bde",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-2"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45083,
+    "index": 3,
+    "task": "task-45083-3",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 158,
+        "scope": "south",
+        "receipt": "d29c724a63c8e9f94fb739d9dd2233267fb607e34280346bd9f78a0df2bbb313",
+        "task": "task-45083-3"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 158,
+        "scope": "south",
+        "receipt": "990b5aad5c42971430dd054b0921945dbbe43023a6fc666debeb86f49ce5135c",
+        "task": "task-45083-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "south",
+        "receipt": "fa6ee60efc162cc3970ac47e923a80850727142df5f2fb0559c658a9fb146986",
+        "task": "task-45083-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "south",
+        "receipt": "bb7040c516d27a7c6b9095892726e563143b82f98c60c07e285554c4bb4b4de8",
+        "task": "task-45083-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "south",
+        "receipt": "896ab5d01bd3d0514b91bc6cb5ced2503f7c0fb9abbcc0dea06d7a36dfc22a7c",
+        "task": "task-45083-3"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45083-3",
+        1,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45083-3",
+        2,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45083-3",
+        3,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45083-3",
+        4,
+        "[\"south\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "974150e0f2630a3b23c94950443cd567b70a540b2035a9c3773954b6af6952e9",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "9880c6f90accc6cb9b12698e260823274711d7e70fc6b8b53cce6c10a9175efc",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "9c63864242cdac8f3de502bc6629e41850268622353fc8d573e855c539940cd5",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-3"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "3ea5ad13d7c9a029e8e5d7438361fd3712eb9021bffe2b6b6e12fdaabe57a513",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-3"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45083,
+    "index": 4,
+    "task": "task-45083-4",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "80095d59546811b11dcdd4300348a25d8e996fb0eb5afecb43681c2a6d51c82b",
+        "task": "task-45083-4"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "e6824536408143438d30353ada208da2b3626ca7d254bce5dc74fad018956471",
+        "task": "task-45083-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 147,
+        "scope": "south",
+        "receipt": "26db1e9db93bc9db9924cfc73fad09a80f5bdfdfd7644a5874328a32bca3c4a2",
+        "task": "task-45083-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 147,
+        "scope": "south",
+        "receipt": "e53e716dd50e89cc38d3f51858640a5f0c8377185906d343073e68683bf21ec6",
+        "task": "task-45083-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 147,
+        "scope": "south",
+        "receipt": "2858523e719db86499219cd1b508d24add734dd724321c536dc19fecc347e140",
+        "task": "task-45083-4"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45083-4",
+        1,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45083-4",
+        2,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45083-4",
+        3,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45083-4",
+        4,
+        "[\"south\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "e55d74db2363a2ed608f4011487d73f1273735c3c2853d47350b0bca4eb404a4",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "6c9520d314b2c33eb9f58572ea1f0bf352ee70355e1800fb5ad4222fb27c44f9",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "8ee208ec522be67945b93317f91aab1bfccce262d7053231ce7a43417f72d8df",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-4"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "ec4752fba13f80fa2e6e2319ded23f143ea79632c5724d9332f274b071921c5c",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-4"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45083,
+    "index": 5,
+    "task": "task-45083-5",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 147,
+        "scope": "south",
+        "receipt": "6082256ae06698697477396be65855059aab9a8576fa857403a1da1a13a90178",
+        "task": "task-45083-5"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 147,
+        "scope": "south",
+        "receipt": "e13a72dd93afaa92bf0dd814bb8b1916c493d22444f35afef5154fd7c5aa4744",
+        "task": "task-45083-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 200,
+        "scope": "north",
+        "receipt": "1ac8baa7f982da03dc543d7145d896e42fa9c925f400ef8fc23491d61d983c7d",
+        "task": "task-45083-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 200,
+        "scope": "north",
+        "receipt": "7b6285c6606da7868376fe5fc7684e5e30c21c770c975564606571a729df4db6",
+        "task": "task-45083-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 200,
+        "scope": "north",
+        "receipt": "d7728e3cf41bfb4c5219b83736a85e08aa3f6ba6d6cc7ebac295b7274ecf2ff4",
+        "task": "task-45083-5"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45083-5",
+        1,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45083-5",
+        2,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45083-5",
+        3,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45083-5",
+        4,
+        "[\"north\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "88cbf538f9aa4bce617ed7e47916164cad8cbee05c88b3a88643be7cb70e3c2f",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "9efcce5356c592053bf9605c75b0e843892e44273f7981d9d512802e0042a0e1",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "759869672f6c0cf6145006779d65d3d8f5c597b373efc9619bbc7cbbecad4154",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-5"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "5d051beb6f973865df9d41ba5de81af18d7e3d11260e739812c164e4f732a04e",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45083-5"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45101,
+    "index": 0,
+    "task": "task-45101-0",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 104,
+        "scope": "north",
+        "receipt": "8e860a55233a98d97e6a130df9fb9001b33287bd11b50891a933e3617d3ae0c0",
+        "task": "task-45101-0"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 104,
+        "scope": "north",
+        "receipt": "88725dda8c691e8077965614076bafce6febc0696563566127c7a67a8819dda5",
+        "task": "task-45101-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "north",
+        "receipt": "14d116da1a7106f619ae43198ede15a314f28577a9b19d9d0f151c8ba30ff7f9",
+        "task": "task-45101-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "north",
+        "receipt": "89bdd2a2cb1b513f8ba7c9cf5ead913fed746b302a97877b68edce4f218c6465",
+        "task": "task-45101-0"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "north",
+        "receipt": "e256058feb802ddc443ee85402ffe630a0e83c85835e9c7dfc781d91e8233715",
+        "task": "task-45101-0"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45101-0",
+        1,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45101-0",
+        2,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45101-0",
+        3,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45101-0",
+        4,
+        "[\"north\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "4bccc8bdd10843356583f71d63363cde27c51b8cff105f2da8e08aa6e1892f07",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "bbb934a8f80480aec9ce9dd800da3813a7443da206b5b0cf36e2a2a617348342",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-0"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "bc8ffc2ddf65fbe1027dbe6cbafd5d316fbad1be54f567bc7b54161fa1f00587",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-0"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "9727347189ac4e7a56dbbfa83bc21cf54cd2353fc4ea74980aded60478d40d04",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-0"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45101,
+    "index": 1,
+    "task": "task-45101-1",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "f7196011fe2dab2e7d0b8d6886edb7921c775631039a1a4215eea5472ce6c464",
+        "task": "task-45101-1"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "north",
+        "receipt": "a5f7c747e6f92990fe3845863124218448c95132df3636df402a529ff62762e3",
+        "task": "task-45101-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 246,
+        "scope": "north",
+        "receipt": "91136b7f95337226bc7daceb36b23acd40a32c6691ba66f35164408043c8aa96",
+        "task": "task-45101-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 246,
+        "scope": "north",
+        "receipt": "4a49b5287d4fcc307b2229e91069e83514a0fb1deb6d92daae3e2e23c5a8b4e1",
+        "task": "task-45101-1"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 246,
+        "scope": "north",
+        "receipt": "5e3b992d6009badb648bd58b473db98063606584e3f2287c6fd610810c04b0ca",
+        "task": "task-45101-1"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45101-1",
+        1,
+        "[\"north\",\"count\"]"
+      ],
+      [
+        "task-45101-1",
+        2,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45101-1",
+        3,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45101-1",
+        4,
+        "[\"north\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "34d19eab166e6ced3a0bb0c81e3654d807ad4d62b3a0dd39544b6179748e6d18",
+        "plan": [
+          "north",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "570071f6c19998e89a2e48f41c4634792004242527581edcf82ade87f2ea22d7",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-1"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "34d8cd081c7389cc51af7a162c5aab3c6fabe9d0ad1c36a58c8d99f0007d09e8",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-1"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "76d21020daeaf1e629e915e094d5b243e5755f1c78f371ac69435b44df6a6ac1",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-1"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45101,
+    "index": 2,
+    "task": "task-45101-2",
+    "shortlist": [
+      [
+        "north",
+        "units"
+      ],
+      [
+        "south",
+        "amount"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 246,
+        "scope": "north",
+        "receipt": "7826e5c56a2e49f4cfed2b935a344f30a76d26e7f22d779f09393d3dfadd953f",
+        "task": "task-45101-2"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 246,
+        "scope": "north",
+        "receipt": "8edeb0a1fd0d2e52d1a2d8e14b6d085bd1dc8f7f2d64abd697a63121d9baee06",
+        "task": "task-45101-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 95,
+        "scope": "south",
+        "receipt": "1e564bb5aa3eff39a25b8be137ea38f4afd510091b0c1db07394748fadaa0791",
+        "task": "task-45101-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 95,
+        "scope": "south",
+        "receipt": "1d3641e528d8d35217b7ed1d57513c0dc8e9144b08334710b6490668d69af48a",
+        "task": "task-45101-2"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 95,
+        "scope": "south",
+        "receipt": "29ce89c4eaebc89614ed3da250f82b2963a59fa32f9a953e82418c8e23a14f31",
+        "task": "task-45101-2"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45101-2",
+        1,
+        "[\"north\",\"units\"]"
+      ],
+      [
+        "task-45101-2",
+        2,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45101-2",
+        3,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45101-2",
+        4,
+        "[\"south\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "1c30ea44566b2313622c90c4275be8bc2b41443681f4a030fad9edac6aa946ba",
+        "plan": [
+          "north",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "a86848df9273006a8b09e3791bcf45b85eed6dc8ca6c9791314e615d2e6db9d5",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-2"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "9e168f5ee921f36859947682d77b1a7faef36454e7044dac9d57ecc8e402a7e3",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-2"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "f8b6fddb9a2fa01b22d689f0d2484173f287913640039b136dc27c43a39ed6d8",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-2"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45101,
+    "index": 3,
+    "task": "task-45101-3",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "amount",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 95,
+        "scope": "south",
+        "receipt": "dd97939f506211d0779e27fab5caa066a5d25cb6fd90f6aafa3eef124cbccd95",
+        "task": "task-45101-3"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 95,
+        "scope": "south",
+        "receipt": "57d5a00df1bfea22b8f73a224e9fbfd39c0051518fe6cfc0aa2dc4c6773bb5da",
+        "task": "task-45101-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 3,
+        "scope": "south",
+        "receipt": "b9b6ac128b6953a7662590bdec315c093272a86922d1e60d6b5d39c7e7c55265",
+        "task": "task-45101-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 3,
+        "scope": "south",
+        "receipt": "f8d4ac5693bed9d4a4438e612ad7c4806c3adfda5e5e2d8f1d55a668ce784e97",
+        "task": "task-45101-3"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 3,
+        "scope": "south",
+        "receipt": "800b5a84397e496bed21e7b8b5e2de0d241a7e57af87e1124715cca8c52aba03",
+        "task": "task-45101-3"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45101-3",
+        1,
+        "[\"south\",\"amount\"]"
+      ],
+      [
+        "task-45101-3",
+        2,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45101-3",
+        3,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45101-3",
+        4,
+        "[\"south\",\"count\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "9631d92b2dbea7c4587ebf8bafd405902ed68b4753390c012750f775a70d0a81",
+        "plan": [
+          "south",
+          "amount"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "2315c5b29d99d5b49eafaae542f6c27cde4c41aed4e8af913474f43c037e2f81",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-3"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "ee25a7a9e5b697a906cc706c2dcde095e0269febc7b01bd0ff586fdadaffba3a",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-3"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "21a6d5b45dcfcea53d8a5b33d32b7efa7721dd96e0e50109750c5556cdf925b6",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-3"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45101,
+    "index": 4,
+    "task": "task-45101-4",
+    "shortlist": [
+      [
+        "south",
+        "count"
+      ],
+      [
+        "south",
+        "units"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "count",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "ecc20987b6014c3bec682c31753f3a691ab84f56503b4d4430a0363e06e36a06",
+        "task": "task-45101-4"
+      },
+      {
+        "metric": "count",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 3,
+        "scope": "south",
+        "receipt": "99226853ca74211f4167d992d8d51de71185329f151d3a767666c1751193cd63",
+        "task": "task-45101-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 149,
+        "scope": "south",
+        "receipt": "f0ec4c704fc68f97b5fd3a491a27dff85a9ff9e0e6fddd46240d1fda06c2584e",
+        "task": "task-45101-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 149,
+        "scope": "south",
+        "receipt": "e2f93e31a8b543d2c1f072a388f6cfe4306513dd9448ead6b54859fec0c8a922",
+        "task": "task-45101-4"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 149,
+        "scope": "south",
+        "receipt": "552e5e33660a3ca7a2abfbd791f0dc19f65ae87df33ee317022780778f9beb4a",
+        "task": "task-45101-4"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45101-4",
+        1,
+        "[\"south\",\"count\"]"
+      ],
+      [
+        "task-45101-4",
+        2,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45101-4",
+        3,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45101-4",
+        4,
+        "[\"south\",\"units\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "select",
+        "offer": "86f3b832f174a61e67b2307d218eb7a15577d6c6f5befdf4e4d4e92de77accab",
+        "plan": [
+          "south",
+          "count"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "60eadc7ef6cf4bc3a206cbdfd818676ceb1674b76faa86435e75439f5e09cd35",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-4"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "990799c2e8d48f4d625144807d92650b325c6d61ca38748a2f17779b7dbb01ab",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-4"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "bf32428c0f1bbb57cf75a3163786c103095ae2e35fa5e96ad93e4a5bf9428604",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-4"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  },
+  {
+    "seed": 45101,
+    "index": 5,
+    "task": "task-45101-5",
+    "shortlist": [
+      [
+        "north",
+        "amount"
+      ],
+      [
+        "north",
+        "count"
+      ]
+    ],
+    "reports": [
+      {
+        "metric": "units",
+        "source_rev": 1,
+        "rev": 1,
+        "value": 149,
+        "scope": "south",
+        "receipt": "63388386d9ab239748c3497ed29f72e24b19d6c7a17cf4faea1a526e7a405c70",
+        "task": "task-45101-5"
+      },
+      {
+        "metric": "units",
+        "source_rev": 2,
+        "rev": 1,
+        "value": 149,
+        "scope": "south",
+        "receipt": "531e6422ec43347bdd24d21d359183012d39a7e9a426624f266164a4f8e1b155",
+        "task": "task-45101-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 2,
+        "value": 104,
+        "scope": "north",
+        "receipt": "3c9478d6534d76498194ff9fa5158ff314468e400a8404c07fc4bd4c06866070",
+        "task": "task-45101-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 3,
+        "value": 104,
+        "scope": "north",
+        "receipt": "1f259f5efddb1ca8cc384c105225ac7ff80a48550cc26e6822f9eff219f0f42b",
+        "task": "task-45101-5"
+      },
+      {
+        "metric": "amount",
+        "source_rev": 2,
+        "rev": 4,
+        "value": 104,
+        "scope": "north",
+        "receipt": "4994f0cb753317755cb28ea30cebc1ed2c8b911d22c7fcc8102a5816e0411e41",
+        "task": "task-45101-5"
+      }
+    ],
+    "requirements": [
+      [
+        "task-45101-5",
+        1,
+        "[\"south\",\"units\"]"
+      ],
+      [
+        "task-45101-5",
+        2,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45101-5",
+        3,
+        "[\"north\",\"amount\"]"
+      ],
+      [
+        "task-45101-5",
+        4,
+        "[\"north\",\"amount\"]"
+      ]
+    ],
+    "approvals": [
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "144b0fed575ab8c036acfffe30af685612d02f30754405505b6779a97e71c724",
+        "plan": [
+          "south",
+          "units"
+        ],
+        "rev": 1,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "31c8b9be615668d6e22d9b015a0ec87e8958c817edeeadc9443e321c7f8dc7fb",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 2,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-5"
+      },
+      {
+        "epoch": 1,
+        "mode": "correct",
+        "offer": "eb4c20016503376d88a832452b746e469c48b59de7449167bc4ede9aeb2b398b",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 3,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-5"
+      },
+      {
+        "epoch": 3,
+        "mode": "correct",
+        "offer": "c8fe9a28677d933f6025c782fbf617adead201b846f493d7185b89e904695781",
+        "plan": [
+          "north",
+          "amount"
+        ],
+        "rev": 4,
+        "signer": "fixture-reviewer",
+        "task": "task-45101-5"
+      }
+    ],
+    "durable": {
+      "intent_offers": 5,
+      "intent_approvals": 4,
+      "intent_grants": 1,
+      "events": 6,
+      "requirements": 4,
+      "reports": 5,
+      "source": 2,
+      "rows": 6
+    }
+  }
+]
