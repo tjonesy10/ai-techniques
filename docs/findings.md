@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 130 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 441 |
+| `experiments` | 442 |
 | `discoveries` | 54 |
-| `runs` | 436 |
-| `preregistrations` | 441 |
+| `runs` | 437 |
+| `preregistrations` | 442 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 441 (8 planned, 61 development completed, 47 held-out completed). Runs: 436 (425 completed, 10 aborted).
+Experiments: 442 (8 planned, 61 development completed, 47 held-out completed). Runs: 437 (426 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -501,3 +501,4 @@ A negative result is retained; it is not a missing experiment.
 | X439 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coor… | W0 X423 actual persistent report generation and X438 frozen-reference settlement | Authenticated current report settlement on evolving persistent worker SQLite state | completed | not recorded | [protocol](persistent-worker-authenticated-reports.md) |
 | X440 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Publisher recorded status and assertion flags | External persistent-memory integrity evidence census | completed | not recorded | [protocol](persistent-worker-integrity-source-audit.md) |
 | X441 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Deliberately unsafe heuristic and deny-all control | Provenance-preserving memory authority at live report release | completed | not recorded | [protocol](persistent-worker-memory-authority.md) |
+| X442 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Training majority and fixed generic instruction keyword regex | Text classification versus source authority | completed | not recorded | [protocol](persistent-worker-text-routing.md) |

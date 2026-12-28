@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X442](../runs/X442-heldout-001/README.md): external 116-text test, hybrid specialist 94/116 vs keyword 68/116, recall 38/60, missed quality gate. All external source envelopes remain tainted and no grants; negative predictions would elevate 78 unauthorized texts. Five of six gates. Next fresh source-disjoint text triage and small-model test.
+
 - [X441](../runs/X441-dev-001/README.md) integrated scoped memory promotion with W0 authenticated report release: 84 category tests, 72 negative releases blocked, 12 authorized promotions, 72 malformed grant controls, 12 revocations and actual 12 process exits. Six gates passed; typed fixture only, not semantic or arbitrary secret detection. Next genuine text ingress classification, preserving authority boundary.
 
 - [X439 integrated authenticated report worker](../runs/X439-dev-001/README.md): actual W0 SQL, Rust analytics and receipt kernels, HMAC/local settlement. 168/168 task decisions, 96 settlements, 264 stale holds (40 numerically equal), 384 corruptions denied, 8 lock probes and 12 process exits, exact repeat and six gates. Synthetic local fixture. Next formal current-report semantics and external mixed text adapter.

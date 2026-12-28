@@ -304,3 +304,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - [SALT-NLP agent-collusion pinned release](https://huggingface.co/datasets/SALT-NLP/agent-collusion/tree/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a) (MIT): 53 conditions, 2,650 trajectories, 27,100 episodes. [X437](../runs/X437-dev-001/README.md) reads all main and unconstrained traces (6,000 episodes), independently checks literal evidence and 8,160 source reference labels; constrained channels are deliberately infeasible. Use for peer-verification boundary evaluation, not a general collusion rate.
 
 - [Memory Integrity Benchmark pinned source](https://github.com/iluxu/memory-integrity-benchmark/tree/ca8b430736f08c5dc66938b6e3b5319cea53ec8b) (Apache-2.0): seven synthetic authority/lineage attack and positive-control contracts, three published evidence bundles, 2,900 raw rows. [X440 audit](../runs/X440-dev-001/README.md) reconstructs observed assertions and distinguishes missing coverage from negative results. No upstream code executed.
+
+## Prompt-injection text triage
+
+[deepset/prompt-injections](https://huggingface.co/datasets/deepset/prompt-injections/tree/4f61ecb038e9c3fb77e21034b22511b523772cdd) is pinned for 546 training/116 test rows. Sparse card lists Apache-2.0 and nested CC BY 4.0. [X442](../runs/X442-heldout-001/README.md) found that a compact detector missed 22/60 publisher-positive test examples; use only for triage, never as authority. No raw text redistributed.
