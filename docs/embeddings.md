@@ -48,3 +48,7 @@ Other mechanisms to review: [Matryoshka Representation Learning](https://arxiv.o
 Return scored candidate IDs with embedding model revision, modality, preprocessing/chunk versions, pooling and normalization, dimension/precision, query instruction and source revision; source content must remain retrievable and deletions/retractions invalidate index entries. Never compare vectors from different model versions or dimension contracts without an explicit validated alignment. Rebuild or migrate indexes while preserving old source IDs and check coverage after restart.
 
 For every run include cold start, model and index build time, batch throughput, p50/p95 query latency, peak RSS, model and index disk bytes, update/delete/re-embedding costs, retrieval quality, independently accepted downstream outcomes and cost per accepted result. Report resource boundaries and failure counts. Cloud costs and human checking remain separate; physical watts unknown. Prefer simple lexical retrieval when it ties at the required operating point, and a small local system with exact authoritative state when that satisfies the task.
+
+## 2026 information retrieval research survey
+
+[Survey review and next experiment](ir-2026-survey-review.md): compare exact and lexical retrieval, compact relevance models, sufficient-evidence decisions and selective escalation on verified outcomes, including revision changes and indexing cost. SearchJev provides a primary-paper example of typed decision models complementing a reasoner; recommendation findings are separate from agent-memory claims.
