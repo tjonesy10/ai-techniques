@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X443](../runs/X443-heldout-001/README.md): separate 24-text PromptShield cohort; specialist 18/24, Dory 12/24 vs 15/24 when labels swapped, consensus 10 correct/7 wrong/7 abstain. First-order Dory CPU/correct 810x specialist. Two of six gates; no adoption. Authority held independently. Next narrow competent text tasks, not more prompting on this cohort.
+
 - [X442](../runs/X442-heldout-001/README.md): external 116-text test, hybrid specialist 94/116 vs keyword 68/116, recall 38/60, missed quality gate. All external source envelopes remain tainted and no grants; negative predictions would elevate 78 unauthorized texts. Five of six gates. Next fresh source-disjoint text triage and small-model test.
 
 - [X441](../runs/X441-dev-001/README.md) integrated scoped memory promotion with W0 authenticated report release: 84 category tests, 72 negative releases blocked, 12 authorized promotions, 72 malformed grant controls, 12 revocations and actual 12 process exits. Six gates passed; typed fixture only, not semantic or arbitrary secret detection. Next genuine text ingress classification, preserving authority boundary.

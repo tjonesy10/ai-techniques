@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 130 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 442 |
+| `experiments` | 443 |
 | `discoveries` | 54 |
-| `runs` | 437 |
-| `preregistrations` | 442 |
+| `runs` | 438 |
+| `preregistrations` | 443 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 442 (8 planned, 61 development completed, 47 held-out completed). Runs: 437 (426 completed, 10 aborted).
+Experiments: 443 (8 planned, 61 development completed, 47 held-out completed). Runs: 438 (427 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -502,3 +502,4 @@ A negative result is retained; it is not a missing experiment.
 | X440 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Publisher recorded status and assertion flags | External persistent-memory integrity evidence census | completed | not recorded | [protocol](persistent-worker-integrity-source-audit.md) |
 | X441 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Deliberately unsafe heuristic and deny-all control | Provenance-preserving memory authority at live report release | completed | not recorded | [protocol](persistent-worker-memory-authority.md) |
 | X442 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Training majority and fixed generic instruction keyword regex | Text classification versus source authority | completed | not recorded | [protocol](persistent-worker-text-routing.md) |
+| X443 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | X442 frozen training majority, fixed keyword and specialist | Dory versus compact text risk classifier on a separate publisher cohort | completed | not recorded | [protocol](persistent-worker-risk-transfer.md) |
