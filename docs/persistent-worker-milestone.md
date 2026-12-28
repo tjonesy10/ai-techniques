@@ -37,3 +37,7 @@ The [MCP service-contract review](agent-facing-service-contracts.md) defines a m
 ## W2 external proposal bottleneck
 
 [X428](../runs/X428-dev-001/README.md) expanded lexical SQL enumeration to 5,000 candidates per case. Exact pool coverage reached 6/24; top ten remained 1/24, so no further forced-choice model test is justified on that grammar. Next use schema-linked typed AST edits or direct model proposals, independent structural and outcome checks, and a new disjoint text workload.
+
+## W4 calendar trial in progress
+
+[X429](../runs/X429-calendar-001/README.md) begins an actual daily laboratory evidence-monitor assignment on Dec 28. It uses the live changing repository ledger, persistent projections and a full-rebuild comparator with independent relational audit; typed inputs only. Commit a daily receipt on each eligible date through Jan 4; no historical backfill or premature calendar claim. See the [frozen protocol](persistent-worker-calendar-week.md).

@@ -1,5 +1,7 @@
 # Current state and next work
 
+- **W4 now running: [X429 actual calendar-week evidence monitor](../runs/X429-calendar-001/README.md).** First live UTC capture Dec 28 at 07:32:39, 428 exact rows and all three corruption controls. On the first eligible wake on each UTC date through Jan 4, capture and commit one daily receipt as prescribed; continue W2/other work between captures. No calendar-week conclusion before at least 168 hours.
+
 - [X428 bounded SQL candidate expansion](../runs/X428-dev-001/README.md): Four of seven gates passed; exact pool 6/24 but top10 only 1/24 (old top3 1/24), diagnostic execution recall 2/24 vs 4/24. Stop broad enumeration; new schema-linked typed proposals on a fresh cohort.
 
 - [X427 external SParC text transfer](../runs/X427-dev-001/README.md): Both external transfer gates fail: exact and execution candidate coverage 2/24 and 2/24. Dory full→contract 2→2 useful SQL; Inkling 1→1. Neither usable for deployment. Next new candidate grammar and fresh split.
