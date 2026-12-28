@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 128 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 429 |
+| `experiments` | 430 |
 | `discoveries` | 52 |
-| `runs` | 424 |
-| `preregistrations` | 429 |
+| `runs` | 425 |
+| `preregistrations` | 430 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 429 (8 planned, 61 development completed, 47 held-out completed). Runs: 424 (413 completed, 10 aborted).
+Experiments: 430 (8 planned, 61 development completed, 47 held-out completed). Runs: 425 (414 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -489,3 +489,4 @@ A negative result is retained; it is not a missing experiment.
 | X427 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Full history plus same accepted prior SQL and candidates; lexical top candidate and always NONE | External SParC analytics contract-memory proposal comparison | completed | not recorded | [protocol](persistent-worker-sparc.md) |
 | X428 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Unchanged X427 top3 proposals on same fresh dialogues | External SParC bounded typed SQL candidate expansion | completed | not recorded | [protocol](persistent-worker-sparc-candidates.md) |
 | X429 | — | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Full rebuild with previous accepted report | Actual calendar-week persistent laboratory evidence monitor | planned | — | planned; no run |
+| X430 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q19 Frozen… | Same Dory with bare schema prompt and independent labeled-line parser | External Project90 field-card skill transfer | completed | not recorded | [protocol](project90-field-card-experiment.md) |

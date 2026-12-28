@@ -41,3 +41,5 @@ The [MCP service-contract review](agent-facing-service-contracts.md) defines a m
 ## W4 calendar trial in progress
 
 [X429](../runs/X429-calendar-001/README.md) begins an actual daily laboratory evidence-monitor assignment on Dec 28. It uses the live changing repository ledger, persistent projections and a full-rebuild comparator with independent relational audit; typed inputs only. Commit a daily receipt on each eligible date through Jan 4; no historical backfill or premature calendar claim. See the [frozen protocol](persistent-worker-calendar-week.md).
+
+[X430 field cards](../runs/X430-dev-001/README.md) tests external Project90 text directly, not SQL enumeration. Brief skill improves Dory 5/14 to 8/14 exact but regresses two; weak source presence accepts 14/14 adversarial wrong fields, strict labeled match retains one. Next constrained JSON plus independently checked field spans and corrections on a fresh external set.

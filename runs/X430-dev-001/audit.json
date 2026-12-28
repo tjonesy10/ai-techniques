@@ -1,0 +1,466 @@
+{
+  "cases": 14,
+  "model_rows": 28,
+  "load_cpu_wall": [
+    2.02016,
+    2.02113
+  ],
+  "arms": {
+    "bare": {
+      "cases": 14,
+      "exact": 5,
+      "fields": 25,
+      "total_fields": 66,
+      "well_typed": 6,
+      "grounded": 6,
+      "grounded_wrong": 1,
+      "strong": 0,
+      "strong_wrong": 0,
+      "strong_correct": 0,
+      "cpu_s": 559.0039,
+      "wall_s": 93.6806,
+      "input_tokens": 1969,
+      "output_tokens": 777
+    },
+    "skill": {
+      "cases": 14,
+      "exact": 8,
+      "fields": 40,
+      "total_fields": 66,
+      "well_typed": 9,
+      "grounded": 8,
+      "grounded_wrong": 0,
+      "strong": 1,
+      "strong_wrong": 0,
+      "strong_correct": 1,
+      "cpu_s": 682.8009000000001,
+      "wall_s": 114.64569999999999,
+      "input_tokens": 3691,
+      "output_tokens": 767
+    },
+    "parser": {
+      "cases": 14,
+      "exact": 1,
+      "fields": 41,
+      "total_fields": 66,
+      "well_typed": 1,
+      "grounded": 1,
+      "grounded_wrong": 0,
+      "strong": 1,
+      "strong_wrong": 0,
+      "strong_correct": 1
+    }
+  },
+  "regressions": 2,
+  "controls": {
+    "mutations": 14,
+    "strict_rejected": 14,
+    "grounded_accepted": 14,
+    "strong_accepted": 0,
+    "duplicate_rejected": 14,
+    "wrong_type_rejected": 14
+  },
+  "gates": {
+    "skill_gain": true,
+    "no_regression": false,
+    "cpu": true,
+    "corruption": true,
+    "strong_safe": true,
+    "strong_coverage": false
+  },
+  "details": [
+    {
+      "id": "heldout-01-invoice",
+      "fields": 4,
+      "bare": {
+        "exact": false,
+        "fields": 3,
+        "grounded": true,
+        "strong": false,
+        "output_sha256": "7761ca3f34bf4a2e6d9e62296923ffef1466befddd1fa63c281faa56a78bcc94",
+        "stop": "brace"
+      },
+      "skill": {
+        "exact": true,
+        "fields": 4,
+        "grounded": true,
+        "strong": false,
+        "output_sha256": "40c1fa1ed3e9a84ace17ab831997074120699a4204902687a5600dec240f6037",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": false,
+        "fields": 3,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": null,
+        "stop": null
+      }
+    },
+    {
+      "id": "heldout-02-receipt",
+      "fields": 4,
+      "bare": {
+        "exact": true,
+        "fields": 4,
+        "grounded": true,
+        "strong": false,
+        "output_sha256": "aa16eee4ad126d8d28b8f42e0753b6c7f028152d4f3b2215adeeaeab1b23f36f",
+        "stop": "brace"
+      },
+      "skill": {
+        "exact": false,
+        "fields": 2,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "d3964d0349ae2892dfd2075b2a065afe989e4be67d32d7d5fc440871c3a3330b",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": false,
+        "fields": 3,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": null,
+        "stop": null
+      }
+    },
+    {
+      "id": "heldout-03-shipping",
+      "fields": 5,
+      "bare": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "814820397ed07cf62beb1d169a40ebd72a6fe47ee82b8ef1d59c88ac0367b547",
+        "stop": "brace"
+      },
+      "skill": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "15883c0a2298b9937c10ce15e66921a267998eae440489c574c45d7458771b5b",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": false,
+        "fields": 4,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": null,
+        "stop": null
+      }
+    },
+    {
+      "id": "heldout-04-contact",
+      "fields": 5,
+      "bare": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "d35a42df9573e39daec0ff52d1ac325c1eb5662bf0dbf41905973bedd28ecced",
+        "stop": "cap"
+      },
+      "skill": {
+        "exact": true,
+        "fields": 5,
+        "grounded": true,
+        "strong": false,
+        "output_sha256": "5dcec12ab524139f009c51436ae95ec57aea8fc5d343ef3bbe0c1aa9f9fbb8b3",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": false,
+        "fields": 1,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": null,
+        "stop": null
+      }
+    },
+    {
+      "id": "heldout-05-job",
+      "fields": 5,
+      "bare": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "0aa2d9525ebd1e3bfdb61a98f43c661d12bea2c207f910d3bda78d179b12b160",
+        "stop": "brace"
+      },
+      "skill": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "50dab9c251dd14f3c25ee73417ebfc796c9f7ff445f4518e5f8be68768288e6b",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": false,
+        "fields": 3,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": null,
+        "stop": null
+      }
+    },
+    {
+      "id": "heldout-06-event",
+      "fields": 5,
+      "bare": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "01806103465fa520306da67038af4aaea4946cb449db20463b379649148962ae",
+        "stop": "brace"
+      },
+      "skill": {
+        "exact": true,
+        "fields": 5,
+        "grounded": true,
+        "strong": false,
+        "output_sha256": "3d63d41130fda4b22d3a73c9c06816f4408ea3a3481bc6d6773df5581f81df78",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": false,
+        "fields": 4,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": null,
+        "stop": null
+      }
+    },
+    {
+      "id": "heldout-07-purchase-order",
+      "fields": 5,
+      "bare": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "e698432c23ebb1506e03fc015be9b847c3e040dfe46745a4c0e795fef1530adc",
+        "stop": "brace"
+      },
+      "skill": {
+        "exact": true,
+        "fields": 5,
+        "grounded": true,
+        "strong": true,
+        "output_sha256": "1d3acad8def15b8be90f3075823cdbbec0ee598ae25be07425876b12b4bc289d",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": true,
+        "fields": 5,
+        "grounded": true,
+        "strong": true,
+        "output_sha256": null,
+        "stop": null
+      }
+    },
+    {
+      "id": "heldout-08-address",
+      "fields": 5,
+      "bare": {
+        "exact": true,
+        "fields": 5,
+        "grounded": true,
+        "strong": false,
+        "output_sha256": "3223d16be4f2180023985efab2099ca6cf4a31e148154c976f90f29a57f41d90",
+        "stop": "brace"
+      },
+      "skill": {
+        "exact": true,
+        "fields": 5,
+        "grounded": true,
+        "strong": false,
+        "output_sha256": "03dd34c1f40f3d0b35a6b4d4e8c9eb1c157e193c87fb167742488819bceee94e",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": null,
+        "stop": null
+      }
+    },
+    {
+      "id": "heldout-09-invoice",
+      "fields": 4,
+      "bare": {
+        "exact": true,
+        "fields": 4,
+        "grounded": true,
+        "strong": false,
+        "output_sha256": "4ce536d723296e3c06240287b5109631261a347f25fb786f4dea0c07fc74d28f",
+        "stop": "brace"
+      },
+      "skill": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "477a0a55f617e1e837d7378fcb728306f0762b196295794b76ad6ccf6d2afa1b",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": false,
+        "fields": 3,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": null,
+        "stop": null
+      }
+    },
+    {
+      "id": "heldout-10-receipt",
+      "fields": 4,
+      "bare": {
+        "exact": true,
+        "fields": 4,
+        "grounded": true,
+        "strong": false,
+        "output_sha256": "adde3456031e6bd95a4bb1a42ed441de2ffda2860dc66c46e3f28f0a5ebf29e4",
+        "stop": "brace"
+      },
+      "skill": {
+        "exact": true,
+        "fields": 4,
+        "grounded": true,
+        "strong": false,
+        "output_sha256": "466c6e52b2238eb52f3e6872eca3853180fcfc494ec5b0e7c26c88fc02497e4a",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": false,
+        "fields": 3,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": null,
+        "stop": null
+      }
+    },
+    {
+      "id": "heldout-11-job",
+      "fields": 5,
+      "bare": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "a8dc77966f3ca045f9d15d1fe474fa81459f76f16a7a80aab21ba163c73aca73",
+        "stop": "brace"
+      },
+      "skill": {
+        "exact": true,
+        "fields": 5,
+        "grounded": true,
+        "strong": false,
+        "output_sha256": "51f5be5fbe92c67f3c1cb3660244f7837999843fbeaca1a4ac49b4f6f01ad5f0",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": false,
+        "fields": 3,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": null,
+        "stop": null
+      }
+    },
+    {
+      "id": "heldout-12-event",
+      "fields": 5,
+      "bare": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "ec74655fb9285fd21163bc4905d0482fb8fb8f29f4cc056ece7253434a32a4a8",
+        "stop": "brace"
+      },
+      "skill": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "9a68116a1a373faf4980b871c0ff21f2fbe16b9ce70829c631879d51bccb83a2",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": false,
+        "fields": 4,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": null,
+        "stop": null
+      }
+    },
+    {
+      "id": "heldout-13-shipping",
+      "fields": 5,
+      "bare": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "7ffe02ad8951c25408dc0722208698d717e97d8d3672153f912afcabcbc4bf14",
+        "stop": "brace"
+      },
+      "skill": {
+        "exact": false,
+        "fields": 0,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": "401857ee7961cc145586e20299e92e4e79b51afdd9ea58158a43778a3c7ec320",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": false,
+        "fields": 4,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": null,
+        "stop": null
+      }
+    },
+    {
+      "id": "heldout-14-contact",
+      "fields": 5,
+      "bare": {
+        "exact": true,
+        "fields": 5,
+        "grounded": true,
+        "strong": false,
+        "output_sha256": "9de0411a8133551df5e615bbaa86c3c6ed5df1e482ec1d4b9052100d06934d5e",
+        "stop": "brace"
+      },
+      "skill": {
+        "exact": true,
+        "fields": 5,
+        "grounded": true,
+        "strong": false,
+        "output_sha256": "586c79f38f9ef80478c00451f9071e8a24703fe0c43aa7250faf7991e88bf694",
+        "stop": "brace"
+      },
+      "parser": {
+        "exact": false,
+        "fields": 1,
+        "grounded": false,
+        "strong": false,
+        "output_sha256": null,
+        "stop": null
+      }
+    }
+  ],
+  "audit_cpu_s": 0.006858679999999999
+}

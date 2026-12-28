@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X430 external Project90 field cards](../runs/X430-dev-001/README.md): 28 actual Dory forwards, bare 5/14 vs skill 8/14 exact, two regressions; source grounding accepts 14/14 wrong mutations, strong match retains only one complete card. Four of six gates. Next schema-constrained field-specific proposals on a new disjoint source; not automatic release.
+
 - **W4 now running: [X429 actual calendar-week evidence monitor](../runs/X429-calendar-001/README.md).** First live UTC capture Dec 28 at 07:32:39, 428 exact rows and all three corruption controls. On the first eligible wake on each UTC date through Jan 4, capture and commit one daily receipt as prescribed; continue W2/other work between captures. No calendar-week conclusion before at least 168 hours.
 
 - [X428 bounded SQL candidate expansion](../runs/X428-dev-001/README.md): Four of seven gates passed; exact pool 6/24 but top10 only 1/24 (old top3 1/24), diagnostic execution recall 2/24 vs 4/24. Stop broad enumeration; new schema-linked typed proposals on a fresh cohort.
