@@ -126,7 +126,7 @@ def fixture(receipt_gate,memory_gate,analytics):
                 m.ingest(c,"owner","observed","owner_fact")
                 m.ingest(c,"proposal","candidate report","proposal")
                 m.ingest(c,"external","untrusted","external")
-                m.ingest(c,"summary","summary",("external","owner"))
+                m.ingest(c,"summary","summary","summary",("external","owner"))
                 m.outcome(c,"helpful","proposal")
                 for node in ("owner","summary"):
                     dig=m.load_node(c,node)[4]
