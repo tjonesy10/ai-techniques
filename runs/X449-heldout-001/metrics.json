@@ -1,0 +1,74 @@
+{
+  "train_replies": 8188,
+  "train_pairs": 34318,
+  "dev_replies": 152,
+  "train_audit": {
+    "eligible_topics": 157,
+    "incomplete_or_conflicting_questions": 6,
+    "insufficient_catalog_topics": 30
+  },
+  "dev_audit": {
+    "eligible_topics": 39,
+    "incomplete_or_conflicting_questions": 1,
+    "insufficient_catalog_topics": 11
+  },
+  "stats": {
+    "prior": {
+      "top1": 39,
+      "top2": 78,
+      "ties": 152,
+      "duplicate_reply_top1": 1,
+      "topic_macro": 0.2709401709401709
+    },
+    "request_lex": {
+      "top1": 39,
+      "top2": 78,
+      "ties": 0,
+      "duplicate_reply_top1": 1,
+      "topic_macro": 0.2709401709401709
+    },
+    "answer_lex": {
+      "top1": 118,
+      "top2": 132,
+      "ties": 20,
+      "duplicate_reply_top1": 2,
+      "topic_macro": 0.7884615384615383
+    },
+    "request_fit": {
+      "top1": 39,
+      "top2": 78,
+      "ties": 0,
+      "duplicate_reply_top1": 1,
+      "topic_macro": 0.2709401709401709
+    },
+    "full_fit": {
+      "top1": 121,
+      "top2": 135,
+      "ties": 0,
+      "duplicate_reply_top1": 2,
+      "topic_macro": 0.8042735042735043
+    }
+  },
+  "duplicate_replies": 7,
+  "full_mean_options": 5.105263157894737,
+  "top2_mean_options": 3.0,
+  "gates": {
+    "cohort": true,
+    "recount": true,
+    "request_gain": true,
+    "lexical_gain": false,
+    "coverage_choices": false,
+    "repeat": true
+  },
+  "receipt_digest": "ec61099e49b9cd71f329a388f2f14e315ccc696c6a8e4d66bd7af389be7b415e",
+  "cpu_s": 15.607646917,
+  "wall_s": 15.6278922409997,
+  "peak_rss_kib": 413920,
+  "repeat": {
+    "wall_s": 14.54441794100012,
+    "cpu_s": 14.511985966,
+    "peak_rss_kib": 424920,
+    "receipt_digest": "ec61099e49b9cd71f329a388f2f14e315ccc696c6a8e4d66bd7af389be7b415e"
+  },
+  "failed_attempt": "Initial execution reached serialization, then failed on a NumPy bool; converted to builtin bool only, without changing inputs, ranker, thresholds, or scoring. Failed-attempt CPU was not captured."
+}

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 130 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 448 |
+| `experiments` | 449 |
 | `discoveries` | 56 |
-| `runs` | 443 |
-| `preregistrations` | 448 |
+| `runs` | 444 |
+| `preregistrations` | 449 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 448 (8 planned, 61 development completed, 47 held-out completed). Runs: 443 (432 completed, 10 aborted).
+Experiments: 449 (8 planned, 61 development completed, 47 held-out completed). Runs: 444 (433 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -508,3 +508,4 @@ A negative result is retained; it is not a missing experiment.
 | X446 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Permissive first matching slot and missing-slot defaults | Capacity report text scope and typed receipt transfer | completed | not recorded | [protocol](persistent-worker-capacity-text.md) |
 | X447 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Current-only Dory and lexical and TF-IDF specialist | External conversational arithmetic intent routing | completed | not recorded | RUN-X447-heldout-001 |
 | X448 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Raw top1 and confirmed fixed top1/2/3/full lists | Compact multiclass intent sets and scoped confirmation | completed | not recorded | RUN-X448-heldout-001 |
+| X449 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Sorted prior, request/answer lexical, request-only classifier | Recorded human clarification and bounded intent recovery | completed | not recorded | RUN-X449-heldout-001 |
