@@ -25,3 +25,7 @@ The deterministic candidate is a reference for the eventual model adapters. It a
 ## Relay exploration extension
 
 The user supplied [Swarm Scaling Laws](swarm-scaling-review.md) after approving this milestone. Test disposable exploration legs with verified artifact handoff where an objective optimization task stalls; maintain authoritative operational memory and budgets outside every leg. This is a separate W2/W3 experiment, not a change to W0 gates.
+
+## Skill distillation extension (W2)
+
+[Project 90 review](project-90-review.md) records an independently authored small-model skill corpus and acceptance-contract audit. Reuse audited skills and test them on fresh, never-tuned text and structured cases with matched tool/scaffold access, direct deterministic baselines and adversarial per-field verification before integrating them. W4 measures real task frequency and accepted outcomes, not taxonomy coverage.
