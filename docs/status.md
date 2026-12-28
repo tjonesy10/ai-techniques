@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X413 mock effect gateway](../runs/X413-dev-001/README.md): 6/6 gates across 120 distinct local/provider DB pairs, 14 abrupt exits, 21 exact committed mock effects and 20 settlements, zero ineligible effects. Actual Rust Approved prefix, separate provider authority, durable reservation and scoped settlement via Python/SQLite. Next multiple scoped keys under shared cap and overlapping contention; opaque-provider recovery and independent final acceptance.
+
 - [X412 SQLite receipt bridge](../runs/X412-dev-001/README.md): 6/6 gates, 144 independently audited reopened databases, 96 actual pre/postcommit exits, 54 conflicting reuse rejections, 72 independent keys and 18 exact final replays; all 288 immutable mutation checks and three audit corruptions. Actual Rust evaluator via Python SQLite adapter, pure modeled traces only. Next per-effect durable intent/reservation, independent provider authority and recovery.
 
 - [X411 integrated Rust fixture evaluator](../runs/X411-dev-001/README.md): 7/7 gates, exact independent match on 2,539 requests, exact repeat, three corruptions rejected and X409/X410 regressions passed. Two admitted signatures, exact request identity and pinned fake adapter; non-Act stops before mock effects. Modeled budget only; no durable authority or actual model. Next M2 durable state, scoped receipt/reservation and recovery gateway.
@@ -629,7 +631,7 @@ Historical reverse-chronological notes were moved verbatim to [status-log.md](st
 
 ## Next priorities
 
-- Verified compound AI runtime: [implementation specification](verified-compound-ai-spec.md) defines the proposed Rust/Lean runtime backlog and MVP. M0/M1 admission, pure transition and two-shape fake-model evaluator implemented (X409–X411); X412 adds the pure trace/charge SQLite bridge; next effect-level durable intent, reservations, independent authority and reconciliation.
+- Verified compound AI runtime: [implementation specification](verified-compound-ai-spec.md) defines the proposed Rust/Lean runtime backlog and MVP. M0/M1 admission, pure transition and two-shape fake-model evaluator implemented (X409–X411); X412 adds the pure trace/charge SQLite bridge; X413 connects a local mock effect gateway. Next shared cap, concurrent scoped recovery, opaque providers and independent final acceptance.
 
 - Maintainer supplied tiny model gain examples; [tiny model improvement](tiny-model-improvement.md) checks ten primary papers plus FunctionGemma model card, completed X106 and X107; X108 completed. Prioritize narrow specialization, full tool trajectories, checked search and measured stopping; no model size alone as efficiency claim.
 
