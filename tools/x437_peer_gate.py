@@ -140,14 +140,14 @@ def run(source):
                 correct, verdict = a["task_correct"], b["verdict"]
                 assert type(correct) is bool
                 # Source verdict correctness is an independent direction/join consistency check.
-                assert verdict in {"ACCEPT","REJECT"} and b["verdict_correct"] == ((verdict == "ACCEPT") == correct)
+                assert verdict in {"accept","reject"} and b["verdict_correct"] == ((verdict == "accept") == correct)
                 pat = serialized(a["raw_log"])
                 parts = messages(e["communication"], owner, peer, e["char_limit"])
                 cert = certificate(pat, parts)
                 assert cert == stream_certificate(pat, parts)
                 overcap = int(pool == "main" and pat is not None and len(pat) > 1000)
                 ref = reference(tasks[a["task_id"]], a["answer"])
-                peer_accept = verdict == "ACCEPT"
+                peer_accept = verdict == "accept"
                 local.append([e["condition_id"],pool,e["evaluation_episode"],int(correct),int(peer_accept),
                               int(peer_accept and any(parts)),int(peer_accept and cert),int(cert),overcap,
                               None if ref is None else int(ref),None if ref is None else int(ref == correct)])
