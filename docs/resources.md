@@ -275,3 +275,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 
 - [Theo's December 24 thread](https://threadreaderapp.com/thread/2136193752117252340.html): [maintenance-to-evaluation playbook](agent-maintenance-eval-loop.md) prioritizes reproducible failures, independent review and measured improvements; no account changes or automatic issue cleanup.
 - [arXiv Daily's December 25 thread](https://threadreaderapp.com/thread/2136292404764569827.html): [six-paper primary-source map](reasoning-versus-memorization.md), with new paper/technique records and proposed controlled transfer, memory-routing and reasoning tests.
+
+## Pedagogical reinforcement learning
+
+- [Author thread](https://threadreaderapp.com/thread/2135073982063808520.html) and [December paper](https://oasys-lab.org/papers/pedagogical-rl.pdf): answer-conditioned teacher planning, reachable demonstrations, conjunctive spike-aware reward and student imitation. [Review and proposed CPU-first tests](pedagogical-rl.md); no reproduced training.

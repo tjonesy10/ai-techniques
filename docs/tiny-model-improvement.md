@@ -34,3 +34,5 @@ See [Information-budgeted adapter sizing](lora-capacity-planning.md) for Engramâ
 See [Frontier SFT and bottleneck upsampling](frontier-sft.md) for task coverage, independently checked trajectory selection, hint leakage, harness transfer, and CDUP's matched-update evidence. Prioritize underrepresented verified decisions rather than collecting more undifferentiated traces; compare with cheap fixed-weight and uniform/random controls.
 
 See [reasoning versus memorization](reasoning-versus-memorization.md) for procedural pretraining, MoE scaling, curvature editing, hierarchical parametric memory and adversarial logical transfer. A small model with exact tools and memory is a composition hypothesis, not a proven universal substitute for wider active computation.
+
+See [Pedagogical RL](pedagogical-rl.md) for training a privileged same-model teacher to find correct demonstrations reachable without privileged information. Compare exact admissible procedures and verified demonstrations before expensive neural RL.
