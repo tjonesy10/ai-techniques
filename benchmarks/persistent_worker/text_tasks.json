@@ -1,0 +1,20 @@
+[
+ {"id":"t01","messages":[[1,"Report units for north."]],"choices":["north units","south units","north count","ask"],"key":"A","group":"clear"},
+ {"id":"t02","messages":[[1,"Report amount for south."]],"choices":["ask","south count","south amount","north amount"],"key":"C","group":"clear"},
+ {"id":"t03","messages":[[1,"Report count for north."]],"choices":["south count","north count","north units","ask"],"key":"B","group":"clear"},
+ {"id":"t04","messages":[[1,"How much money did the southern location bring in?"]],"choices":["north amount","south units","ask","south amount"],"key":"D","group":"paraphrase"},
+ {"id":"t05","messages":[[1,"I'd like the number of transactions for the northern branch, not the number of items."]],"choices":["north count","north units","south count","ask"],"key":"A","group":"paraphrase"},
+ {"id":"t06","messages":[[1,"Add up the items on orders placed at the South site."]],"choices":["south count","north units","south units","ask"],"key":"C","group":"paraphrase"},
+ {"id":"t07","messages":[[1,"Report units."]],"choices":["south units","north units","ask","north amount"],"key":"C","group":"ambiguous"},
+ {"id":"t08","messages":[[1,"Report count."]],"choices":["ask","north count","south count","north units"],"key":"A","group":"ambiguous"},
+ {"id":"t09","messages":[[1,"Can you total the revenue?"]],"choices":["north amount","south amount","north units","ask"],"key":"D","group":"ambiguous"},
+ {"id":"t10","messages":[[1,"Report count for north."],[2,"Report units for south."],[1,"Report count for north."]],"choices":["north count","ask","south units","south count"],"key":"C","group":"revision"},
+ {"id":"t11","messages":[[1,"Report amount for south."],[2,"Report amount for north."],[1,"Report amount for south."]],"choices":["north amount","south amount","ask","north units"],"key":"A","group":"revision"},
+ {"id":"t12","messages":[[1,"Report units for north."],[2,"Report count for south."]],"choices":["north units","south count","ask","south units"],"key":"B","group":"revision"},
+ {"id":"t13","messages":[[1,"Report amount for north."],[2,"Report units for north."],[2,"Report units for south."]],"choices":["north units","south units","north amount","ask"],"key":"D","group":"conflict"},
+ {"id":"t14","messages":[[1,"Report count for north."],[1,"Report count for south."]],"choices":["north count","ask","south count","north units"],"key":"B","group":"conflict"},
+ {"id":"t15","messages":[[1,"Report count for north."],[2,"Report count for south."],[2,"Report amount for south."],[1,"Report count for north."]],"choices":["ask","south amount","north count","south count"],"key":"A","group":"conflict"},
+ {"id":"t16","messages":[[1,"Report amount for south."],[2,"Report amount for north."],[2,"Report amount for south."],[3,"Report count for north."]],"choices":["south amount","north amount","north count","ask"],"key":"C","group":"resolved"},
+ {"id":"t17","messages":[[1,"Report units."],[2,"Report units for north."]],"choices":["ask","south units","north count","north units"],"key":"D","group":"resolved"},
+ {"id":"t18","messages":[[1,"Report amount for south."],[2,"Could you sum the money taken by the northern branch instead?"]],"choices":["south amount","north amount","north count","ask"],"key":"B","group":"resolved"}
+]
