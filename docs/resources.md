@@ -284,3 +284,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 
 - [Thinkingless model card, matched GGUF adapters and audit](inkling-thinkingless.md): pinned 106 KiB adapters with verified rank-one geometry and orthogonal control. Plan same-base paired test; no inference result yet.
 - [Sampling reliability and multi-teacher distillation](sampling-reliability-and-multi-teacher.md): primary paper reviews, repeated-draw honesty evaluation and domain-specialist integration with matched-cost and regression gates.
+
+## Liquid software and reusable conformance contracts
+
+- Georgios Konstantopoulos, [Dec 17 author thread](https://threadreaderapp.com/thread/2133596759859327200.html) ([Paradigm article](https://www.paradigm.xyz/writing/liquid-software), inaccessible during review). [Research interpretation and controlled experiment proposal](liquid-software-review.md): interchangeable implementations behind versioned contracts, independently protected acceptance checks, scoped state and staged release. Conceptual source; no empirical claim adopted.
