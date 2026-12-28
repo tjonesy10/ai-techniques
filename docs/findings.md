@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 71 |
 | `experiments` | 425 |
 | `discoveries` | 52 |
-| `runs` | 420 |
+| `runs` | 421 |
 | `preregistrations` | 425 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 425 (7 planned, 61 development completed, 47 held-out completed). Runs: 420 (409 completed, 10 aborted).
+Experiments: 425 (7 planned, 61 development completed, 47 held-out completed). Runs: 421 (410 completed, 10 aborted).
 
 ## Negative and cautionary results
 

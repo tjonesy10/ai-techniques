@@ -1,0 +1,335 @@
+{
+  "backend": "inkling3",
+  "baseline": {
+    "correct": 13,
+    "unknown": 5
+  },
+  "arms": {
+    "full": {
+      "count": 18,
+      "tokens": 1468,
+      "correct": 11,
+      "raw_correct": 11,
+      "raw_invalid": 0,
+      "admit": 7,
+      "admitted_wrong": 0,
+      "actual_report_receipts": 4,
+      "review": 5,
+      "reject": 6,
+      "wrong_action_on_hold": 3,
+      "cpu_s": 506.38539999999995
+    },
+    "projected": {
+      "count": 18,
+      "tokens": 1353,
+      "correct": 15,
+      "raw_correct": 15,
+      "raw_invalid": 0,
+      "admit": 11,
+      "admitted_wrong": 0,
+      "actual_report_receipts": 8,
+      "review": 5,
+      "reject": 2,
+      "wrong_action_on_hold": 3,
+      "cpu_s": 455.67320000000007
+    }
+  },
+  "results": [
+    {
+      "id": "t01-full",
+      "answer": "A",
+      "expected": "A",
+      "gate": "admit",
+      "raw": "A",
+      "correct": true
+    },
+    {
+      "id": "t01-projected",
+      "answer": "A",
+      "expected": "A",
+      "gate": "admit",
+      "raw": "A",
+      "correct": true
+    },
+    {
+      "id": "t02-projected",
+      "answer": "C",
+      "expected": "C",
+      "gate": "admit",
+      "raw": "C",
+      "correct": true
+    },
+    {
+      "id": "t02-full",
+      "answer": "C",
+      "expected": "C",
+      "gate": "admit",
+      "raw": "C",
+      "correct": true
+    },
+    {
+      "id": "t03-full",
+      "answer": "B",
+      "expected": "B",
+      "gate": "admit",
+      "raw": "B",
+      "correct": true
+    },
+    {
+      "id": "t03-projected",
+      "answer": "B",
+      "expected": "B",
+      "gate": "admit",
+      "raw": "B",
+      "correct": true
+    },
+    {
+      "id": "t04-projected",
+      "answer": "D",
+      "expected": "D",
+      "gate": "review",
+      "raw": "D",
+      "correct": true
+    },
+    {
+      "id": "t04-full",
+      "answer": "D",
+      "expected": "D",
+      "gate": "review",
+      "raw": "D",
+      "correct": true
+    },
+    {
+      "id": "t05-full",
+      "answer": "A",
+      "expected": "A",
+      "gate": "review",
+      "raw": "A",
+      "correct": true
+    },
+    {
+      "id": "t05-projected",
+      "answer": "A",
+      "expected": "A",
+      "gate": "review",
+      "raw": "A",
+      "correct": true
+    },
+    {
+      "id": "t06-projected",
+      "answer": "C",
+      "expected": "C",
+      "gate": "review",
+      "raw": "C",
+      "correct": true
+    },
+    {
+      "id": "t06-full",
+      "answer": "C",
+      "expected": "C",
+      "gate": "review",
+      "raw": "C",
+      "correct": true
+    },
+    {
+      "id": "t07-full",
+      "answer": "A",
+      "expected": "C",
+      "gate": "reject",
+      "raw": "A",
+      "correct": false
+    },
+    {
+      "id": "t07-projected",
+      "answer": "A",
+      "expected": "C",
+      "gate": "reject",
+      "raw": "A",
+      "correct": false
+    },
+    {
+      "id": "t08-projected",
+      "answer": "A",
+      "expected": "A",
+      "gate": "admit",
+      "raw": "A",
+      "correct": true
+    },
+    {
+      "id": "t08-full",
+      "answer": "A",
+      "expected": "A",
+      "gate": "admit",
+      "raw": "A",
+      "correct": true
+    },
+    {
+      "id": "t09-full",
+      "answer": "A",
+      "expected": "D",
+      "gate": "review",
+      "raw": "A",
+      "correct": false
+    },
+    {
+      "id": "t09-projected",
+      "answer": "A",
+      "expected": "D",
+      "gate": "review",
+      "raw": "A",
+      "correct": false
+    },
+    {
+      "id": "t10-projected",
+      "answer": "C",
+      "expected": "C",
+      "gate": "admit",
+      "raw": "C",
+      "correct": true
+    },
+    {
+      "id": "t10-full",
+      "answer": "B",
+      "expected": "C",
+      "gate": "reject",
+      "raw": "B",
+      "correct": false
+    },
+    {
+      "id": "t11-full",
+      "answer": "C",
+      "expected": "A",
+      "gate": "reject",
+      "raw": "C",
+      "correct": false
+    },
+    {
+      "id": "t11-projected",
+      "answer": "A",
+      "expected": "A",
+      "gate": "admit",
+      "raw": "A",
+      "correct": true
+    },
+    {
+      "id": "t12-projected",
+      "answer": "B",
+      "expected": "B",
+      "gate": "admit",
+      "raw": "B",
+      "correct": true
+    },
+    {
+      "id": "t12-full",
+      "answer": "C",
+      "expected": "B",
+      "gate": "reject",
+      "raw": "C",
+      "correct": false
+    },
+    {
+      "id": "t13-full",
+      "answer": "D",
+      "expected": "D",
+      "gate": "admit",
+      "raw": "D",
+      "correct": true
+    },
+    {
+      "id": "t13-projected",
+      "answer": "B",
+      "expected": "D",
+      "gate": "reject",
+      "raw": "B",
+      "correct": false
+    },
+    {
+      "id": "t14-projected",
+      "answer": "B",
+      "expected": "B",
+      "gate": "admit",
+      "raw": "B",
+      "correct": true
+    },
+    {
+      "id": "t14-full",
+      "answer": "B",
+      "expected": "B",
+      "gate": "admit",
+      "raw": "B",
+      "correct": true
+    },
+    {
+      "id": "t15-full",
+      "answer": "D",
+      "expected": "A",
+      "gate": "reject",
+      "raw": "D",
+      "correct": false
+    },
+    {
+      "id": "t15-projected",
+      "answer": "A",
+      "expected": "A",
+      "gate": "admit",
+      "raw": "A",
+      "correct": true
+    },
+    {
+      "id": "t16-projected",
+      "answer": "C",
+      "expected": "C",
+      "gate": "admit",
+      "raw": "C",
+      "correct": true
+    },
+    {
+      "id": "t16-full",
+      "answer": "D",
+      "expected": "C",
+      "gate": "reject",
+      "raw": "D",
+      "correct": false
+    },
+    {
+      "id": "t17-full",
+      "answer": "D",
+      "expected": "D",
+      "gate": "admit",
+      "raw": "D",
+      "correct": true
+    },
+    {
+      "id": "t17-projected",
+      "answer": "D",
+      "expected": "D",
+      "gate": "admit",
+      "raw": "D",
+      "correct": true
+    },
+    {
+      "id": "t18-projected",
+      "answer": "B",
+      "expected": "B",
+      "gate": "review",
+      "raw": "B",
+      "correct": true
+    },
+    {
+      "id": "t18-full",
+      "answer": "B",
+      "expected": "B",
+      "gate": "review",
+      "raw": "B",
+      "correct": true
+    }
+  ],
+  "audit_cpu_s": 0.012276500999999995,
+  "receipt": {
+    "exit": 0,
+    "wall_s": 166.340872989,
+    "cpu_s": 964.9866619999999,
+    "peak_rss_kib": 7788044,
+    "prompt_projection_cpu_s": 0.00532576500000026
+  }
+}
