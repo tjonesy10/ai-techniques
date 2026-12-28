@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 127 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 414 |
+| `experiments` | 415 |
 | `discoveries` | 49 |
 | `runs` | 409 |
-| `preregistrations` | 414 |
+| `preregistrations` | 415 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 414 (7 planned, 60 development completed, 47 held-out completed). Runs: 409 (398 completed, 10 aborted).
+Experiments: 415 (8 planned, 60 development completed, 47 held-out completed). Runs: 409 (398 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -474,3 +474,4 @@ A negative result is retained; it is not a missing experiment.
 | X412 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Independent X411 prefix and scoped transaction oracle | Scoped SQLite receipt bridge for Rust fixture evaluator | completed | not recorded | [protocol](verified-runtime-journal.md) |
 | X413 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Independent phase and authority oracle | Durable mock effect gateway after Rust admission | completed | not recorded | [protocol](verified-runtime-effect-gateway.md) |
 | X414 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Independent set oracle | Persistent shared effect cap under overlapping workers | completed | not recorded | [protocol](verified-runtime-shared-cap.md) |
+| X415 | — | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Independent closed-form oracle, blind retry and assume-success counterfactuals | Opaque provider ambiguity and positive audit reconciliation | planned | — | planned; no run |
