@@ -310,3 +310,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 [deepset/prompt-injections](https://huggingface.co/datasets/deepset/prompt-injections/tree/4f61ecb038e9c3fb77e21034b22511b523772cdd) is pinned for 546 training/116 test rows. Sparse card lists Apache-2.0 and nested CC BY 4.0. [X442](../runs/X442-heldout-001/README.md) found that a compact detector missed 22/60 publisher-positive test examples; use only for triage, never as authority. No raw text redistributed.
 
 [PromptShield](https://huggingface.co/datasets/hendzh/PromptShield/tree/a5234cb1f5cdb256600cab64b8c961195b5e8404) contains 23,516 test texts under its Apache-2.0 card. X443 tested 24 short balanced items and found neither a frozen specialist nor Dory met transfer gates; see [report](../runs/X443-heldout-001/README.md).
+
+## Conversational financial intent
+
+- [ConvFinQA pinned author repository](https://github.com/czyssrs/ConvFinQA/tree/cf3eed2d5984960bf06bb8145bcea5e80b0222a6) (MIT repository; underlying reports retain provenance). Archive digest and split rules in [X447 protocol](persistent-worker-convfinqa-intent.md). Includes annotated dialogue turns and executable programs; derives from FinQA. Dev labels available, test labels private. [X447](../runs/X447-heldout-001/README.md) uses a narrow balanced held-out last-operator diagnostic with 24 distinct reports, not full dialogue solving. Keep raw source text local.

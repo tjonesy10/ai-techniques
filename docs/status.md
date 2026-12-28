@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X447 external conversational intent](../runs/X447-heldout-001/README.md): 78 actual Dory prefills, always B (12/24 in each arm, label reversal consensus holds all); compact current-question specialist 24/24 vs history 19/24, lexical 13/24. Three of six gates; contextual model CPU/correct 257.1x specialist. Narrow balanced source-disjoint slice, no authority. Next fresh multiclass intent with ambiguous cases and independent confirmation, not retune label bias.
+
 - [X446 capacity utilization text scope](../runs/X446-dev-001/README.md): 405 decisions per arm, permissive 180 correct and 138 wrong-intent settlements despite valid typed computations; strict 333 correct, zero wrong-intent and 72 false abstentions, coverage gate failed. Six of seven gates. Actual public source cells, authored texts, no model. Next external language/correction cases with Dory and separate intent acceptance.
 
 - [X445 Federal Reserve release vintage transfer](../runs/X445-heldout-001/README.md): six gates; real 80 source cells and 480 typed decisions, latest-only 320 correct, exact vintage 440, revision-aware 480. Rust/SQLite: 240 settlements, 80 stale holds (two unchanged printed values), 400 signed corruption holds, 40 historical replays. Exact repeat. No text inference. Next test independent text adapter on new source.

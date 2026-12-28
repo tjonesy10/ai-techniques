@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 130 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 446 |
+| `experiments` | 447 |
 | `discoveries` | 55 |
-| `runs` | 441 |
-| `preregistrations` | 446 |
+| `runs` | 442 |
+| `preregistrations` | 447 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 446 (8 planned, 61 development completed, 47 held-out completed). Runs: 441 (430 completed, 10 aborted).
+Experiments: 447 (8 planned, 61 development completed, 47 held-out completed). Runs: 442 (431 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -506,3 +506,4 @@ A negative result is retained; it is not a missing experiment.
 | X444 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | X441 pure Python grant and taint fixture; independent finite truth table and set-union oracle | Formally specified memory authority and taint gate | completed | elapsed_s=6.866059914999937 | [protocol](persistent-worker-formal-memory-gate.md) |
 | X445 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Latest ingested only and exact vintage without invalidation | Federal Reserve release revision transfer for persistent reporting | completed | not recorded | [protocol](persistent-worker-g17-vintage-transfer.md) |
 | X446 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Permissive first matching slot and missing-slot defaults | Capacity report text scope and typed receipt transfer | completed | not recorded | [protocol](persistent-worker-capacity-text.md) |
+| X447 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Current-only Dory and lexical and TF-IDF specialist | External conversational arithmetic intent routing | completed | not recorded | RUN-X447-heldout-001 |

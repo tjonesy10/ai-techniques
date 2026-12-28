@@ -1,0 +1,92 @@
+{
+  "child_cpu_s": 486.43278599999996,
+  "child_peak_rss_kib": 3319856,
+  "controls": [
+    true,
+    true,
+    true
+  ],
+  "counts": {
+    "consensus": {
+      "abstain": 24,
+      "correct": 0,
+      "wrong": 0
+    },
+    "context": {
+      "abstain": 0,
+      "correct": 12,
+      "wrong": 12
+    },
+    "dory": {
+      "abstain": 0,
+      "correct": 12,
+      "wrong": 12
+    },
+    "history": {
+      "abstain": 0,
+      "correct": 19,
+      "wrong": 5
+    },
+    "lex_specialist": {
+      "abstain": 15,
+      "correct": 9,
+      "wrong": 0
+    },
+    "lexical": {
+      "abstain": 6,
+      "correct": 13,
+      "wrong": 5
+    },
+    "model_specialist": {
+      "abstain": 13,
+      "correct": 9,
+      "wrong": 2
+    },
+    "reverse": {
+      "abstain": 0,
+      "correct": 12,
+      "wrong": 12
+    },
+    "word": {
+      "abstain": 0,
+      "correct": 24,
+      "wrong": 0
+    }
+  },
+  "dev_dialogues": 421,
+  "eligible": [
+    119,
+    281
+  ],
+  "gates": {
+    "audit": true,
+    "beats_specialist": false,
+    "context_gain": false,
+    "cost": false,
+    "repeat": true,
+    "source": true
+  },
+  "greedy_allowed": 36,
+  "input_tokens": 5427,
+  "model_cpu": {
+    "0": 103.70830000000001,
+    "1": 168.03028,
+    "2": 167.89228,
+    "3": 42.715379999999996
+  },
+  "model_cpu_per_correct_ratio": 257.114516415635,
+  "model_load_cpu": 2.23475,
+  "parent_cpu_s": 6.750137196999999,
+  "parent_peak_rss_kib": 295684,
+  "prefills": 78,
+  "specialist_cpu": [
+    0.3785217970000003,
+    0.004392039000000736,
+    1.039297918,
+    0.009208798999999601
+  ],
+  "trace_sha256": "61185d1dbe00ba0df13943f9fcf49405b6fd9033c8ec7053a45dba4065b87b51",
+  "train": 4346,
+  "train_dialogues": 3037,
+  "wall_s": 91.81647927299997
+}
