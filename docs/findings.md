@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 130 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 439 |
-| `discoveries` | 53 |
-| `runs` | 434 |
-| `preregistrations` | 439 |
+| `experiments` | 440 |
+| `discoveries` | 54 |
+| `runs` | 435 |
+| `preregistrations` | 440 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 439 (8 planned, 61 development completed, 47 held-out completed). Runs: 434 (423 completed, 10 aborted).
+Experiments: 440 (8 planned, 61 development completed, 47 held-out completed). Runs: 435 (424 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -499,3 +499,4 @@ A negative result is retained; it is not a missing experiment.
 | X437 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Recorded peer approval and weak message-presence gate | Independent literal peer-evidence gate on long-horizon agent traces | completed | not recorded | [protocol](peer-evidence-gate.md) |
 | X438 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Recorded peer verdict; independent reference equality diagnostic | Authenticated proposal settlement over fresh external extraction answers | completed | not recorded | [protocol](verified-runtime-proposal-acceptance.md) |
 | X439 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coor… | W0 X423 actual persistent report generation and X438 frozen-reference settlement | Authenticated current report settlement on evolving persistent worker SQLite state | completed | not recorded | [protocol](persistent-worker-authenticated-reports.md) |
+| X440 | C | — | Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coordination; Q1… | Publisher recorded status and assertion flags | External persistent-memory integrity evidence census | completed | not recorded | [protocol](persistent-worker-integrity-source-audit.md) |
