@@ -131,3 +131,4 @@ pub mod transition;
 pub mod evaluator;
 
 pub mod analytics;
+pub mod receipt;
