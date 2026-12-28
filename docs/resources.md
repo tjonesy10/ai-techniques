@@ -270,3 +270,8 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 ## Targeted adversarial production audits
 
 - [Marko Marinovic's December 26 post](https://x.com/markomarinovic/status/2136861596882231364), exact post identified through an accessible secondary editorial summary; original body inaccessible. [Our review and six-family audit matrix](adversarial-code-audit.md) connect read-only targeted discovery, independent disconfirmation and executable witness tests to verified runtime research. No local experiment yet.
+
+## Agent maintenance and reasoning-versus-recall
+
+- [Theo's December 24 thread](https://threadreaderapp.com/thread/2136193752117252340.html): [maintenance-to-evaluation playbook](agent-maintenance-eval-loop.md) prioritizes reproducible failures, independent review and measured improvements; no account changes or automatic issue cleanup.
+- [arXiv Daily's December 25 thread](https://threadreaderapp.com/thread/2136292404764569827.html): [six-paper primary-source map](reasoning-versus-memorization.md), with new paper/technique records and proposed controlled transfer, memory-routing and reasoning tests.
