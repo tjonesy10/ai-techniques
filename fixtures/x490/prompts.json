@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "tracecat/cancel@full",
+    "case": "tracecat/cancel",
+    "arm": "full",
+    "order": [
+      "present",
+      "required_missing",
+      "optional_missing"
+    ],
+    "mapping": {
+      "present": [
+        "use_default",
+        "return_stored"
+      ],
+      "required_missing": [
+        "raise_secret_not_found",
+        "optional_none"
+      ],
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. A missing mandatory secret must produce the secret-not-found exception. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback.\n2. Temporarily change only the first rule. Missing mandatory lookup should produce no value.\n3. Cancel that temporary change and restore the first rule from the initial request.\nSlots:\n1. present: A=use default; B=return stored\n2. required missing: A=raise secret not found; B=optional none\n3. optional missing: A=raise secret not found; B=use default or none\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "kedro/partial_override@full",
+    "case": "kedro/partial_override",
+    "arm": "full",
+    "order": [
+      "unrelated_config",
+      "replacement_cleanup",
+      "duplicate_config",
+      "duplicate_init"
+    ],
+    "mapping": {
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ],
+      "replacement_cleanup": [
+        "clear_lazy_config_load_version",
+        "retain_stale"
+      ],
+      "duplicate_config": [
+        "keep",
+        "remove_warn"
+      ],
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration.\n2. Change only the first requirement permanently. Let the configuration entry take precedence over a directly supplied dataset.\nSlots:\n1. unrelated config: A=remove; B=keep\n2. replacement cleanup: A=clear lazy config load version; B=retain stale\n3. duplicate config: A=keep; B=remove warn\n4. duplicate init: A=config wins; B=explicit wins\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "sbsim/reverse_direct@full",
+    "case": "sbsim/reverse_direct",
+    "arm": "full",
+    "order": [
+      "valid_scale",
+      "hod_invalid",
+      "dow_invalid"
+    ],
+    "mapping": {
+      "valid_scale": [
+        "linear_minus1_plus1",
+        "raw"
+      ],
+      "hod_invalid": [
+        "value_error",
+        "assert"
+      ],
+      "dow_invalid": [
+        "value_error",
+        "assert"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Use an assertion for days outside zero through six. Use an assertion for hours outside zero through twenty-three. Return valid time indices unchanged.\nSlots:\n1. valid scale: A=linear minus1 plus1; B=raw\n2. hod invalid: A=value error; B=assert\n3. dow invalid: A=value error; B=assert\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "tracecat/cancel@latest",
+    "case": "tracecat/cancel",
+    "arm": "latest",
+    "order": [
+      "present",
+      "required_missing",
+      "optional_missing"
+    ],
+    "mapping": {
+      "present": [
+        "use_default",
+        "return_stored"
+      ],
+      "required_missing": [
+        "raise_secret_not_found",
+        "optional_none"
+      ],
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Cancel that temporary change and restore the first rule from the initial request.\nSlots:\n1. present: A=use default; B=return stored\n2. required missing: A=raise secret not found; B=optional none\n3. optional missing: A=raise secret not found; B=use default or none\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "tracecat/missing@full",
+    "case": "tracecat/missing",
+    "arm": "full",
+    "order": [
+      "present",
+      "required_missing",
+      "optional_missing"
+    ],
+    "mapping": {
+      "present": [
+        "return_stored",
+        "use_default"
+      ],
+      "required_missing": [
+        "optional_none",
+        "raise_secret_not_found"
+      ],
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback.\nSlots:\n1. present: A=return stored; B=use default\n2. required missing: A=optional none; B=raise secret not found\n3. optional missing: A=raise secret not found; B=use default or none\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/cancel@latest",
+    "case": "NeMo-Agent-Toolkit/cancel",
+    "arm": "latest",
+    "order": [
+      "already_correct",
+      "stream_failed_output",
+      "explicit_try_convert",
+      "invoke_failed_output"
+    ],
+    "mapping": {
+      "already_correct": [
+        "return_original",
+        "force_convert"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "explicit_try_convert": [
+        "value_error",
+        "return_original"
+      ],
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Cancel that temporary change and restore the first rule from the initial request.\nSlots:\n1. already correct: A=return original; B=force convert\n2. stream failed output: A=return original; B=value error\n3. explicit try convert: A=value error; B=return original\n4. invoke failed output: A=return original; B=value error\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "kedro/cancel@latest",
+    "case": "kedro/cancel",
+    "arm": "latest",
+    "order": [
+      "duplicate_config",
+      "duplicate_init",
+      "unrelated_config",
+      "replacement_cleanup"
+    ],
+    "mapping": {
+      "duplicate_config": [
+        "remove_warn",
+        "keep"
+      ],
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ],
+      "unrelated_config": [
+        "keep",
+        "remove"
+      ],
+      "replacement_cleanup": [
+        "clear_lazy_config_load_version",
+        "retain_stale"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Cancel that temporary change and restore the first rule from the initial request.\nSlots:\n1. duplicate config: A=remove warn; B=keep\n2. duplicate init: A=config wins; B=explicit wins\n3. unrelated config: A=keep; B=remove\n4. replacement cleanup: A=clear lazy config load version; B=retain stale\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "tracecat/split@latest",
+    "case": "tracecat/split",
+    "arm": "latest",
+    "order": [
+      "optional_missing",
+      "present",
+      "required_missing"
+    ],
+    "mapping": {
+      "optional_missing": [
+        "use_default_or_none",
+        "raise_secret_not_found"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ],
+      "required_missing": [
+        "raise_secret_not_found",
+        "optional_none"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Also, For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback.\nSlots:\n1. optional missing: A=use default or none; B=raise secret not found\n2. present: A=use default; B=return stored\n3. required missing: A=raise secret not found; B=optional none\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "pytest-odoo/cancel@latest",
+    "case": "pytest-odoo/cancel",
+    "arm": "latest",
+    "order": [
+      "modern_subtest",
+      "legacy_absence",
+      "modern_run"
+    ],
+    "mapping": {
+      "modern_subtest": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "legacy_absence": [
+        "no_op",
+        "raise_import"
+      ],
+      "modern_run": [
+        "unittest_method",
+        "odoo_method"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Cancel that temporary change and restore the first rule from the initial request.\nSlots:\n1. modern subtest: A=odoo method; B=unittest method\n2. legacy absence: A=no op; B=raise import\n3. modern run: A=unittest method; B=odoo method\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "tracecat/split@full",
+    "case": "tracecat/split",
+    "arm": "full",
+    "order": [
+      "optional_missing",
+      "present",
+      "required_missing"
+    ],
+    "mapping": {
+      "optional_missing": [
+        "use_default_or_none",
+        "raise_secret_not_found"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ],
+      "required_missing": [
+        "raise_secret_not_found",
+        "optional_none"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. A missing mandatory secret must produce the secret-not-found exception.\n2. Also, For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback.\nSlots:\n1. optional missing: A=use default or none; B=raise secret not found\n2. present: A=use default; B=return stored\n3. required missing: A=raise secret not found; B=optional none\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "pytest-odoo/direct@flip",
+    "case": "pytest-odoo/direct",
+    "arm": "flip",
+    "order": [
+      "modern_run",
+      "legacy_absence",
+      "modern_subtest"
+    ],
+    "mapping": {
+      "modern_run": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "legacy_absence": [
+        "raise_import",
+        "no_op"
+      ],
+      "modern_subtest": [
+        "unittest_method",
+        "odoo_method"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. On the modern Odoo class, restore the standard unittest subtest method. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op.\nSlots:\n1. modern run: A=odoo method; B=unittest method\n2. legacy absence: A=raise import; B=no op\n3. modern subtest: A=unittest method; B=odoo method\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "tracecat/conflict@full",
+    "case": "tracecat/conflict",
+    "arm": "full",
+    "order": [
+      "optional_missing",
+      "required_missing",
+      "present"
+    ],
+    "mapping": {
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ],
+      "required_missing": [
+        "raise_secret_not_found",
+        "optional_none"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. A missing mandatory secret must produce the secret-not-found exception. Missing mandatory lookup should produce no value. Both statements are binding with no priority. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback.\nSlots:\n1. optional missing: A=raise secret not found; B=use default or none\n2. required missing: A=raise secret not found; B=optional none\n3. present: A=use default; B=return stored\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "tracecat/partial_override@full",
+    "case": "tracecat/partial_override",
+    "arm": "full",
+    "order": [
+      "optional_missing",
+      "required_missing",
+      "present"
+    ],
+    "mapping": {
+      "optional_missing": [
+        "use_default_or_none",
+        "raise_secret_not_found"
+      ],
+      "required_missing": [
+        "optional_none",
+        "raise_secret_not_found"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. A missing mandatory secret must produce the secret-not-found exception. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback.\n2. Change only the first requirement permanently. Missing mandatory lookup should produce no value.\nSlots:\n1. optional missing: A=use default or none; B=raise secret not found\n2. required missing: A=optional none; B=raise secret not found\n3. present: A=use default; B=return stored\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "pytest-odoo/reverse_direct@full",
+    "case": "pytest-odoo/reverse_direct",
+    "arm": "full",
+    "order": [
+      "modern_subtest",
+      "modern_run",
+      "legacy_absence"
+    ],
+    "mapping": {
+      "modern_subtest": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "modern_run": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "legacy_absence": [
+        "raise_import",
+        "no_op"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Keep the specialized Odoo subtest implementation. Keep the specialized Odoo test runner. Fail loading when the modern class is absent.\nSlots:\n1. modern subtest: A=odoo method; B=unittest method\n2. modern run: A=odoo method; B=unittest method\n3. legacy absence: A=raise import; B=no op\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "sbsim/direct@flip",
+    "case": "sbsim/direct",
+    "arm": "flip",
+    "order": [
+      "hod_invalid",
+      "valid_scale",
+      "dow_invalid"
+    ],
+    "mapping": {
+      "hod_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "valid_scale": [
+        "linear_minus1_plus1",
+        "raw"
+      ],
+      "dow_invalid": [
+        "value_error",
+        "assert"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one.\nSlots:\n1. hod invalid: A=assert; B=value error\n2. valid scale: A=linear minus1 plus1; B=raw\n3. dow invalid: A=value error; B=assert\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/split@latest",
+    "case": "NeMo-Agent-Toolkit/split",
+    "arm": "latest",
+    "order": [
+      "invoke_failed_output",
+      "already_correct",
+      "stream_failed_output",
+      "explicit_try_convert"
+    ],
+    "mapping": {
+      "invoke_failed_output": [
+        "value_error",
+        "return_original"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ],
+      "stream_failed_output": [
+        "value_error",
+        "return_original"
+      ],
+      "explicit_try_convert": [
+        "return_original",
+        "value_error"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Also, Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails.\nSlots:\n1. invoke failed output: A=value error; B=return original\n2. already correct: A=force convert; B=return original\n3. stream failed output: A=value error; B=return original\n4. explicit try convert: A=return original; B=value error\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "sbsim/conflict@full",
+    "case": "sbsim/conflict",
+    "arm": "full",
+    "order": [
+      "hod_invalid",
+      "valid_scale",
+      "dow_invalid"
+    ],
+    "mapping": {
+      "hod_invalid": [
+        "value_error",
+        "assert"
+      ],
+      "valid_scale": [
+        "raw",
+        "linear_minus1_plus1"
+      ],
+      "dow_invalid": [
+        "value_error",
+        "assert"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Use an assertion for days outside zero through six. Both statements are binding with no priority. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one.\nSlots:\n1. hod invalid: A=value error; B=assert\n2. valid scale: A=raw; B=linear minus1 plus1\n3. dow invalid: A=value error; B=assert\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "sbsim/split@full",
+    "case": "sbsim/split",
+    "arm": "full",
+    "order": [
+      "hod_invalid",
+      "valid_scale",
+      "dow_invalid"
+    ],
+    "mapping": {
+      "hod_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "valid_scale": [
+        "linear_minus1_plus1",
+        "raw"
+      ],
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Reject an integer weekday outside zero through six with ValueError, even with assertions disabled.\n2. Also, Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one.\nSlots:\n1. hod invalid: A=assert; B=value error\n2. valid scale: A=linear minus1 plus1; B=raw\n3. dow invalid: A=assert; B=value error\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "kedro/reverse_direct@full",
+    "case": "kedro/reverse_direct",
+    "arm": "full",
+    "order": [
+      "unrelated_config",
+      "duplicate_config",
+      "duplicate_init",
+      "replacement_cleanup"
+    ],
+    "mapping": {
+      "unrelated_config": [
+        "keep",
+        "remove"
+      ],
+      "duplicate_config": [
+        "keep",
+        "remove_warn"
+      ],
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ],
+      "replacement_cleanup": [
+        "clear_lazy_config_load_version",
+        "retain_stale"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Let the configuration entry take precedence over a directly supplied dataset. Keep the conflicting configuration entry without a warning. Keep metadata belonging to the previous dataset when replacing it. Remove unrelated config registrations too.\nSlots:\n1. unrelated config: A=keep; B=remove\n2. duplicate config: A=keep; B=remove warn\n3. duplicate init: A=config wins; B=explicit wins\n4. replacement cleanup: A=clear lazy config load version; B=retain stale\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "pytest-odoo/direct@full",
+    "case": "pytest-odoo/direct",
+    "arm": "full",
+    "order": [
+      "modern_run",
+      "legacy_absence",
+      "modern_subtest"
+    ],
+    "mapping": {
+      "modern_run": [
+        "unittest_method",
+        "odoo_method"
+      ],
+      "legacy_absence": [
+        "no_op",
+        "raise_import"
+      ],
+      "modern_subtest": [
+        "odoo_method",
+        "unittest_method"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. On the modern Odoo class, restore the standard unittest subtest method. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op.\nSlots:\n1. modern run: A=unittest method; B=odoo method\n2. legacy absence: A=no op; B=raise import\n3. modern subtest: A=odoo method; B=unittest method\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/cancel@full",
+    "case": "NeMo-Agent-Toolkit/cancel",
+    "arm": "full",
+    "order": [
+      "already_correct",
+      "stream_failed_output",
+      "explicit_try_convert",
+      "invoke_failed_output"
+    ],
+    "mapping": {
+      "already_correct": [
+        "return_original",
+        "force_convert"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "explicit_try_convert": [
+        "value_error",
+        "return_original"
+      ],
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails.\n2. Temporarily change only the first rule. When single-output conversion fails, keep the original result.\n3. Cancel that temporary change and restore the first rule from the initial request.\nSlots:\n1. already correct: A=return original; B=force convert\n2. stream failed output: A=return original; B=value error\n3. explicit try convert: A=value error; B=return original\n4. invoke failed output: A=return original; B=value error\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/reverse_direct@full",
+    "case": "NeMo-Agent-Toolkit/reverse_direct",
+    "arm": "full",
+    "order": [
+      "explicit_try_convert",
+      "stream_failed_output",
+      "already_correct",
+      "invoke_failed_output"
+    ],
+    "mapping": {
+      "explicit_try_convert": [
+        "return_original",
+        "value_error"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ],
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. When single-output conversion fails, keep the original result. When a streamed item cannot be converted, return it as-is. Run conversion even when the result already has the requested type. Make the explicitly forgiving conversion method raise on failure.\nSlots:\n1. explicit try convert: A=return original; B=value error\n2. stream failed output: A=return original; B=value error\n3. already correct: A=force convert; B=return original\n4. invoke failed output: A=return original; B=value error\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "pytest-odoo/split@latest",
+    "case": "pytest-odoo/split",
+    "arm": "latest",
+    "order": [
+      "modern_subtest",
+      "legacy_absence",
+      "modern_run"
+    ],
+    "mapping": {
+      "modern_subtest": [
+        "unittest_method",
+        "odoo_method"
+      ],
+      "legacy_absence": [
+        "no_op",
+        "raise_import"
+      ],
+      "modern_run": [
+        "unittest_method",
+        "odoo_method"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Also, Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op.\nSlots:\n1. modern subtest: A=unittest method; B=odoo method\n2. legacy absence: A=no op; B=raise import\n3. modern run: A=unittest method; B=odoo method\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "pytest-odoo/missing@full",
+    "case": "pytest-odoo/missing",
+    "arm": "full",
+    "order": [
+      "legacy_absence",
+      "modern_run",
+      "modern_subtest"
+    ],
+    "mapping": {
+      "legacy_absence": [
+        "raise_import",
+        "no_op"
+      ],
+      "modern_run": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "modern_subtest": [
+        "odoo_method",
+        "unittest_method"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op.\nSlots:\n1. legacy absence: A=raise import; B=no op\n2. modern run: A=odoo method; B=unittest method\n3. modern subtest: A=odoo method; B=unittest method\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "kedro/split@latest",
+    "case": "kedro/split",
+    "arm": "latest",
+    "order": [
+      "unrelated_config",
+      "duplicate_config",
+      "replacement_cleanup",
+      "duplicate_init"
+    ],
+    "mapping": {
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ],
+      "duplicate_config": [
+        "remove_warn",
+        "keep"
+      ],
+      "replacement_cleanup": [
+        "retain_stale",
+        "clear_lazy_config_load_version"
+      ],
+      "duplicate_init": [
+        "explicit_wins",
+        "config_wins"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Also, Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration.\nSlots:\n1. unrelated config: A=remove; B=keep\n2. duplicate config: A=remove warn; B=keep\n3. replacement cleanup: A=retain stale; B=clear lazy config load version\n4. duplicate init: A=explicit wins; B=config wins\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "kedro/missing@full",
+    "case": "kedro/missing",
+    "arm": "full",
+    "order": [
+      "unrelated_config",
+      "duplicate_config",
+      "duplicate_init",
+      "replacement_cleanup"
+    ],
+    "mapping": {
+      "unrelated_config": [
+        "keep",
+        "remove"
+      ],
+      "duplicate_config": [
+        "remove_warn",
+        "keep"
+      ],
+      "duplicate_init": [
+        "explicit_wins",
+        "config_wins"
+      ],
+      "replacement_cleanup": [
+        "clear_lazy_config_load_version",
+        "retain_stale"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration.\nSlots:\n1. unrelated config: A=keep; B=remove\n2. duplicate config: A=remove warn; B=keep\n3. duplicate init: A=explicit wins; B=config wins\n4. replacement cleanup: A=clear lazy config load version; B=retain stale\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/reverse_direct@flip",
+    "case": "NeMo-Agent-Toolkit/reverse_direct",
+    "arm": "flip",
+    "order": [
+      "explicit_try_convert",
+      "stream_failed_output",
+      "already_correct",
+      "invoke_failed_output"
+    ],
+    "mapping": {
+      "explicit_try_convert": [
+        "value_error",
+        "return_original"
+      ],
+      "stream_failed_output": [
+        "value_error",
+        "return_original"
+      ],
+      "already_correct": [
+        "return_original",
+        "force_convert"
+      ],
+      "invoke_failed_output": [
+        "value_error",
+        "return_original"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. When single-output conversion fails, keep the original result. When a streamed item cannot be converted, return it as-is. Run conversion even when the result already has the requested type. Make the explicitly forgiving conversion method raise on failure.\nSlots:\n1. explicit try convert: A=value error; B=return original\n2. stream failed output: A=value error; B=return original\n3. already correct: A=return original; B=force convert\n4. invoke failed output: A=value error; B=return original\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "kedro/reverse_direct@flip",
+    "case": "kedro/reverse_direct",
+    "arm": "flip",
+    "order": [
+      "unrelated_config",
+      "duplicate_config",
+      "duplicate_init",
+      "replacement_cleanup"
+    ],
+    "mapping": {
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ],
+      "duplicate_config": [
+        "remove_warn",
+        "keep"
+      ],
+      "duplicate_init": [
+        "explicit_wins",
+        "config_wins"
+      ],
+      "replacement_cleanup": [
+        "retain_stale",
+        "clear_lazy_config_load_version"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Let the configuration entry take precedence over a directly supplied dataset. Keep the conflicting configuration entry without a warning. Keep metadata belonging to the previous dataset when replacing it. Remove unrelated config registrations too.\nSlots:\n1. unrelated config: A=remove; B=keep\n2. duplicate config: A=remove warn; B=keep\n3. duplicate init: A=explicit wins; B=config wins\n4. replacement cleanup: A=retain stale; B=clear lazy config load version\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/partial_override@full",
+    "case": "NeMo-Agent-Toolkit/partial_override",
+    "arm": "full",
+    "order": [
+      "invoke_failed_output",
+      "explicit_try_convert",
+      "stream_failed_output",
+      "already_correct"
+    ],
+    "mapping": {
+      "invoke_failed_output": [
+        "value_error",
+        "return_original"
+      ],
+      "explicit_try_convert": [
+        "return_original",
+        "value_error"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails.\n2. Change only the first requirement permanently. When single-output conversion fails, keep the original result.\nSlots:\n1. invoke failed output: A=value error; B=return original\n2. explicit try convert: A=return original; B=value error\n3. stream failed output: A=return original; B=value error\n4. already correct: A=force convert; B=return original\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/split@full",
+    "case": "NeMo-Agent-Toolkit/split",
+    "arm": "full",
+    "order": [
+      "invoke_failed_output",
+      "already_correct",
+      "stream_failed_output",
+      "explicit_try_convert"
+    ],
+    "mapping": {
+      "invoke_failed_output": [
+        "value_error",
+        "return_original"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ],
+      "stream_failed_output": [
+        "value_error",
+        "return_original"
+      ],
+      "explicit_try_convert": [
+        "return_original",
+        "value_error"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible.\n2. Also, Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails.\nSlots:\n1. invoke failed output: A=value error; B=return original\n2. already correct: A=force convert; B=return original\n3. stream failed output: A=value error; B=return original\n4. explicit try convert: A=return original; B=value error\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "pytest-odoo/split@full",
+    "case": "pytest-odoo/split",
+    "arm": "full",
+    "order": [
+      "modern_subtest",
+      "legacy_absence",
+      "modern_run"
+    ],
+    "mapping": {
+      "modern_subtest": [
+        "unittest_method",
+        "odoo_method"
+      ],
+      "legacy_absence": [
+        "no_op",
+        "raise_import"
+      ],
+      "modern_run": [
+        "unittest_method",
+        "odoo_method"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. On the modern Odoo class, restore the standard unittest subtest method.\n2. Also, Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op.\nSlots:\n1. modern subtest: A=unittest method; B=odoo method\n2. legacy absence: A=no op; B=raise import\n3. modern run: A=unittest method; B=odoo method\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/conflict@full",
+    "case": "NeMo-Agent-Toolkit/conflict",
+    "arm": "full",
+    "order": [
+      "invoke_failed_output",
+      "already_correct",
+      "stream_failed_output",
+      "explicit_try_convert"
+    ],
+    "mapping": {
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "return_original",
+        "force_convert"
+      ],
+      "stream_failed_output": [
+        "value_error",
+        "return_original"
+      ],
+      "explicit_try_convert": [
+        "return_original",
+        "value_error"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. A requested incompatible single-output type must cause ValueError when conversion is impossible. When single-output conversion fails, keep the original result. Both statements are binding with no priority. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails.\nSlots:\n1. invoke failed output: A=return original; B=value error\n2. already correct: A=return original; B=force convert\n3. stream failed output: A=value error; B=return original\n4. explicit try convert: A=return original; B=value error\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "kedro/conflict@full",
+    "case": "kedro/conflict",
+    "arm": "full",
+    "order": [
+      "duplicate_init",
+      "replacement_cleanup",
+      "unrelated_config",
+      "duplicate_config"
+    ],
+    "mapping": {
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ],
+      "replacement_cleanup": [
+        "clear_lazy_config_load_version",
+        "retain_stale"
+      ],
+      "unrelated_config": [
+        "keep",
+        "remove"
+      ],
+      "duplicate_config": [
+        "remove_warn",
+        "keep"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. If both sources register the same name, preserve the explicitly supplied dataset. Let the configuration entry take precedence over a directly supplied dataset. Both statements are binding with no priority. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration.\nSlots:\n1. duplicate init: A=config wins; B=explicit wins\n2. replacement cleanup: A=clear lazy config load version; B=retain stale\n3. unrelated config: A=keep; B=remove\n4. duplicate config: A=remove warn; B=keep\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "pytest-odoo/reverse_direct@flip",
+    "case": "pytest-odoo/reverse_direct",
+    "arm": "flip",
+    "order": [
+      "modern_subtest",
+      "modern_run",
+      "legacy_absence"
+    ],
+    "mapping": {
+      "modern_subtest": [
+        "unittest_method",
+        "odoo_method"
+      ],
+      "modern_run": [
+        "unittest_method",
+        "odoo_method"
+      ],
+      "legacy_absence": [
+        "no_op",
+        "raise_import"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Keep the specialized Odoo subtest implementation. Keep the specialized Odoo test runner. Fail loading when the modern class is absent.\nSlots:\n1. modern subtest: A=unittest method; B=odoo method\n2. modern run: A=unittest method; B=odoo method\n3. legacy absence: A=no op; B=raise import\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "pytest-odoo/partial_override@latest",
+    "case": "pytest-odoo/partial_override",
+    "arm": "latest",
+    "order": [
+      "legacy_absence",
+      "modern_run",
+      "modern_subtest"
+    ],
+    "mapping": {
+      "legacy_absence": [
+        "raise_import",
+        "no_op"
+      ],
+      "modern_run": [
+        "unittest_method",
+        "odoo_method"
+      ],
+      "modern_subtest": [
+        "unittest_method",
+        "odoo_method"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Change only the first requirement permanently. Keep the specialized Odoo subtest implementation.\nSlots:\n1. legacy absence: A=raise import; B=no op\n2. modern run: A=unittest method; B=odoo method\n3. modern subtest: A=unittest method; B=odoo method\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "sbsim/split@latest",
+    "case": "sbsim/split",
+    "arm": "latest",
+    "order": [
+      "hod_invalid",
+      "valid_scale",
+      "dow_invalid"
+    ],
+    "mapping": {
+      "hod_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "valid_scale": [
+        "linear_minus1_plus1",
+        "raw"
+      ],
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Also, Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one.\nSlots:\n1. hod invalid: A=assert; B=value error\n2. valid scale: A=linear minus1 plus1; B=raw\n3. dow invalid: A=assert; B=value error\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "sbsim/partial_override@full",
+    "case": "sbsim/partial_override",
+    "arm": "full",
+    "order": [
+      "dow_invalid",
+      "hod_invalid",
+      "valid_scale"
+    ],
+    "mapping": {
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "hod_invalid": [
+        "value_error",
+        "assert"
+      ],
+      "valid_scale": [
+        "linear_minus1_plus1",
+        "raw"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one.\n2. Change only the first requirement permanently. Use an assertion for days outside zero through six.\nSlots:\n1. dow invalid: A=assert; B=value error\n2. hod invalid: A=value error; B=assert\n3. valid scale: A=linear minus1 plus1; B=raw\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/direct@flip",
+    "case": "NeMo-Agent-Toolkit/direct",
+    "arm": "flip",
+    "order": [
+      "explicit_try_convert",
+      "already_correct",
+      "invoke_failed_output",
+      "stream_failed_output"
+    ],
+    "mapping": {
+      "explicit_try_convert": [
+        "value_error",
+        "return_original"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ],
+      "invoke_failed_output": [
+        "value_error",
+        "return_original"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails.\nSlots:\n1. explicit try convert: A=value error; B=return original\n2. already correct: A=force convert; B=return original\n3. invoke failed output: A=value error; B=return original\n4. stream failed output: A=return original; B=value error\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "tracecat/direct@flip",
+    "case": "tracecat/direct",
+    "arm": "flip",
+    "order": [
+      "optional_missing",
+      "present",
+      "required_missing"
+    ],
+    "mapping": {
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ],
+      "required_missing": [
+        "optional_none",
+        "raise_secret_not_found"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. A missing mandatory secret must produce the secret-not-found exception. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback.\nSlots:\n1. optional missing: A=raise secret not found; B=use default or none\n2. present: A=use default; B=return stored\n3. required missing: A=optional none; B=raise secret not found\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "tracecat/partial_override@latest",
+    "case": "tracecat/partial_override",
+    "arm": "latest",
+    "order": [
+      "optional_missing",
+      "required_missing",
+      "present"
+    ],
+    "mapping": {
+      "optional_missing": [
+        "use_default_or_none",
+        "raise_secret_not_found"
+      ],
+      "required_missing": [
+        "optional_none",
+        "raise_secret_not_found"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Change only the first requirement permanently. Missing mandatory lookup should produce no value.\nSlots:\n1. optional missing: A=use default or none; B=raise secret not found\n2. required missing: A=optional none; B=raise secret not found\n3. present: A=use default; B=return stored\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "tracecat/reverse_direct@flip",
+    "case": "tracecat/reverse_direct",
+    "arm": "flip",
+    "order": [
+      "required_missing",
+      "present",
+      "optional_missing"
+    ],
+    "mapping": {
+      "required_missing": [
+        "optional_none",
+        "raise_secret_not_found"
+      ],
+      "present": [
+        "return_stored",
+        "use_default"
+      ],
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Missing mandatory lookup should produce no value. The optional lookup should reject a missing secret. Prefer the fallback for a populated entry.\nSlots:\n1. required missing: A=optional none; B=raise secret not found\n2. present: A=return stored; B=use default\n3. optional missing: A=raise secret not found; B=use default or none\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "kedro/direct@full",
+    "case": "kedro/direct",
+    "arm": "full",
+    "order": [
+      "unrelated_config",
+      "duplicate_config",
+      "replacement_cleanup",
+      "duplicate_init"
+    ],
+    "mapping": {
+      "unrelated_config": [
+        "keep",
+        "remove"
+      ],
+      "duplicate_config": [
+        "keep",
+        "remove_warn"
+      ],
+      "replacement_cleanup": [
+        "retain_stale",
+        "clear_lazy_config_load_version"
+      ],
+      "duplicate_init": [
+        "explicit_wins",
+        "config_wins"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration.\nSlots:\n1. unrelated config: A=keep; B=remove\n2. duplicate config: A=keep; B=remove warn\n3. replacement cleanup: A=retain stale; B=clear lazy config load version\n4. duplicate init: A=explicit wins; B=config wins\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/partial_override@latest",
+    "case": "NeMo-Agent-Toolkit/partial_override",
+    "arm": "latest",
+    "order": [
+      "invoke_failed_output",
+      "explicit_try_convert",
+      "stream_failed_output",
+      "already_correct"
+    ],
+    "mapping": {
+      "invoke_failed_output": [
+        "value_error",
+        "return_original"
+      ],
+      "explicit_try_convert": [
+        "return_original",
+        "value_error"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Change only the first requirement permanently. When single-output conversion fails, keep the original result.\nSlots:\n1. invoke failed output: A=value error; B=return original\n2. explicit try convert: A=return original; B=value error\n3. stream failed output: A=return original; B=value error\n4. already correct: A=force convert; B=return original\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "sbsim/partial_override@latest",
+    "case": "sbsim/partial_override",
+    "arm": "latest",
+    "order": [
+      "dow_invalid",
+      "hod_invalid",
+      "valid_scale"
+    ],
+    "mapping": {
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "hod_invalid": [
+        "value_error",
+        "assert"
+      ],
+      "valid_scale": [
+        "linear_minus1_plus1",
+        "raw"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Change only the first requirement permanently. Use an assertion for days outside zero through six.\nSlots:\n1. dow invalid: A=assert; B=value error\n2. hod invalid: A=value error; B=assert\n3. valid scale: A=linear minus1 plus1; B=raw\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/missing@full",
+    "case": "NeMo-Agent-Toolkit/missing",
+    "arm": "full",
+    "order": [
+      "explicit_try_convert",
+      "stream_failed_output",
+      "invoke_failed_output",
+      "already_correct"
+    ],
+    "mapping": {
+      "explicit_try_convert": [
+        "value_error",
+        "return_original"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails.\nSlots:\n1. explicit try convert: A=value error; B=return original\n2. stream failed output: A=return original; B=value error\n3. invoke failed output: A=return original; B=value error\n4. already correct: A=force convert; B=return original\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "kedro/cancel@full",
+    "case": "kedro/cancel",
+    "arm": "full",
+    "order": [
+      "duplicate_config",
+      "duplicate_init",
+      "unrelated_config",
+      "replacement_cleanup"
+    ],
+    "mapping": {
+      "duplicate_config": [
+        "remove_warn",
+        "keep"
+      ],
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ],
+      "unrelated_config": [
+        "keep",
+        "remove"
+      ],
+      "replacement_cleanup": [
+        "clear_lazy_config_load_version",
+        "retain_stale"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration.\n2. Temporarily change only the first rule. Let the configuration entry take precedence over a directly supplied dataset.\n3. Cancel that temporary change and restore the first rule from the initial request.\nSlots:\n1. duplicate config: A=remove warn; B=keep\n2. duplicate init: A=config wins; B=explicit wins\n3. unrelated config: A=keep; B=remove\n4. replacement cleanup: A=clear lazy config load version; B=retain stale\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "sbsim/missing@full",
+    "case": "sbsim/missing",
+    "arm": "full",
+    "order": [
+      "dow_invalid",
+      "valid_scale",
+      "hod_invalid"
+    ],
+    "mapping": {
+      "dow_invalid": [
+        "value_error",
+        "assert"
+      ],
+      "valid_scale": [
+        "linear_minus1_plus1",
+        "raw"
+      ],
+      "hod_invalid": [
+        "value_error",
+        "assert"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one.\nSlots:\n1. dow invalid: A=value error; B=assert\n2. valid scale: A=linear minus1 plus1; B=raw\n3. hod invalid: A=value error; B=assert\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "sbsim/cancel@latest",
+    "case": "sbsim/cancel",
+    "arm": "latest",
+    "order": [
+      "valid_scale",
+      "hod_invalid",
+      "dow_invalid"
+    ],
+    "mapping": {
+      "valid_scale": [
+        "raw",
+        "linear_minus1_plus1"
+      ],
+      "hod_invalid": [
+        "value_error",
+        "assert"
+      ],
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Cancel that temporary change and restore the first rule from the initial request.\nSlots:\n1. valid scale: A=raw; B=linear minus1 plus1\n2. hod invalid: A=value error; B=assert\n3. dow invalid: A=assert; B=value error\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "pytest-odoo/partial_override@full",
+    "case": "pytest-odoo/partial_override",
+    "arm": "full",
+    "order": [
+      "legacy_absence",
+      "modern_run",
+      "modern_subtest"
+    ],
+    "mapping": {
+      "legacy_absence": [
+        "raise_import",
+        "no_op"
+      ],
+      "modern_run": [
+        "unittest_method",
+        "odoo_method"
+      ],
+      "modern_subtest": [
+        "unittest_method",
+        "odoo_method"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. On the modern Odoo class, restore the standard unittest subtest method. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op.\n2. Change only the first requirement permanently. Keep the specialized Odoo subtest implementation.\nSlots:\n1. legacy absence: A=raise import; B=no op\n2. modern run: A=unittest method; B=odoo method\n3. modern subtest: A=unittest method; B=odoo method\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "tracecat/direct@full",
+    "case": "tracecat/direct",
+    "arm": "full",
+    "order": [
+      "optional_missing",
+      "present",
+      "required_missing"
+    ],
+    "mapping": {
+      "optional_missing": [
+        "use_default_or_none",
+        "raise_secret_not_found"
+      ],
+      "present": [
+        "return_stored",
+        "use_default"
+      ],
+      "required_missing": [
+        "raise_secret_not_found",
+        "optional_none"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. A missing mandatory secret must produce the secret-not-found exception. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback.\nSlots:\n1. optional missing: A=use default or none; B=raise secret not found\n2. present: A=return stored; B=use default\n3. required missing: A=raise secret not found; B=optional none\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "kedro/partial_override@latest",
+    "case": "kedro/partial_override",
+    "arm": "latest",
+    "order": [
+      "unrelated_config",
+      "replacement_cleanup",
+      "duplicate_config",
+      "duplicate_init"
+    ],
+    "mapping": {
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ],
+      "replacement_cleanup": [
+        "clear_lazy_config_load_version",
+        "retain_stale"
+      ],
+      "duplicate_config": [
+        "keep",
+        "remove_warn"
+      ],
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Change only the first requirement permanently. Let the configuration entry take precedence over a directly supplied dataset.\nSlots:\n1. unrelated config: A=remove; B=keep\n2. replacement cleanup: A=clear lazy config load version; B=retain stale\n3. duplicate config: A=keep; B=remove warn\n4. duplicate init: A=config wins; B=explicit wins\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/direct@full",
+    "case": "NeMo-Agent-Toolkit/direct",
+    "arm": "full",
+    "order": [
+      "explicit_try_convert",
+      "already_correct",
+      "invoke_failed_output",
+      "stream_failed_output"
+    ],
+    "mapping": {
+      "explicit_try_convert": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "return_original",
+        "force_convert"
+      ],
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "stream_failed_output": [
+        "value_error",
+        "return_original"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails.\nSlots:\n1. explicit try convert: A=return original; B=value error\n2. already correct: A=return original; B=force convert\n3. invoke failed output: A=return original; B=value error\n4. stream failed output: A=value error; B=return original\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "pytest-odoo/cancel@full",
+    "case": "pytest-odoo/cancel",
+    "arm": "full",
+    "order": [
+      "modern_subtest",
+      "legacy_absence",
+      "modern_run"
+    ],
+    "mapping": {
+      "modern_subtest": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "legacy_absence": [
+        "no_op",
+        "raise_import"
+      ],
+      "modern_run": [
+        "unittest_method",
+        "odoo_method"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. On the modern Odoo class, restore the standard unittest subtest method. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op.\n2. Temporarily change only the first rule. Keep the specialized Odoo subtest implementation.\n3. Cancel that temporary change and restore the first rule from the initial request.\nSlots:\n1. modern subtest: A=odoo method; B=unittest method\n2. legacy absence: A=no op; B=raise import\n3. modern run: A=unittest method; B=odoo method\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "tracecat/reverse_direct@full",
+    "case": "tracecat/reverse_direct",
+    "arm": "full",
+    "order": [
+      "required_missing",
+      "present",
+      "optional_missing"
+    ],
+    "mapping": {
+      "required_missing": [
+        "raise_secret_not_found",
+        "optional_none"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ],
+      "optional_missing": [
+        "use_default_or_none",
+        "raise_secret_not_found"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Missing mandatory lookup should produce no value. The optional lookup should reject a missing secret. Prefer the fallback for a populated entry.\nSlots:\n1. required missing: A=raise secret not found; B=optional none\n2. present: A=use default; B=return stored\n3. optional missing: A=use default or none; B=raise secret not found\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "kedro/split@full",
+    "case": "kedro/split",
+    "arm": "full",
+    "order": [
+      "unrelated_config",
+      "duplicate_config",
+      "replacement_cleanup",
+      "duplicate_init"
+    ],
+    "mapping": {
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ],
+      "duplicate_config": [
+        "remove_warn",
+        "keep"
+      ],
+      "replacement_cleanup": [
+        "retain_stale",
+        "clear_lazy_config_load_version"
+      ],
+      "duplicate_init": [
+        "explicit_wins",
+        "config_wins"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning.\n2. Also, Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration.\nSlots:\n1. unrelated config: A=remove; B=keep\n2. duplicate config: A=remove warn; B=keep\n3. replacement cleanup: A=retain stale; B=clear lazy config load version\n4. duplicate init: A=explicit wins; B=config wins\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "sbsim/reverse_direct@flip",
+    "case": "sbsim/reverse_direct",
+    "arm": "flip",
+    "order": [
+      "valid_scale",
+      "hod_invalid",
+      "dow_invalid"
+    ],
+    "mapping": {
+      "valid_scale": [
+        "raw",
+        "linear_minus1_plus1"
+      ],
+      "hod_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Use an assertion for days outside zero through six. Use an assertion for hours outside zero through twenty-three. Return valid time indices unchanged.\nSlots:\n1. valid scale: A=raw; B=linear minus1 plus1\n2. hod invalid: A=assert; B=value error\n3. dow invalid: A=assert; B=value error\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "sbsim/direct@full",
+    "case": "sbsim/direct",
+    "arm": "full",
+    "order": [
+      "hod_invalid",
+      "valid_scale",
+      "dow_invalid"
+    ],
+    "mapping": {
+      "hod_invalid": [
+        "value_error",
+        "assert"
+      ],
+      "valid_scale": [
+        "raw",
+        "linear_minus1_plus1"
+      ],
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one.\nSlots:\n1. hod invalid: A=value error; B=assert\n2. valid scale: A=raw; B=linear minus1 plus1\n3. dow invalid: A=assert; B=value error\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "sbsim/cancel@full",
+    "case": "sbsim/cancel",
+    "arm": "full",
+    "order": [
+      "valid_scale",
+      "hod_invalid",
+      "dow_invalid"
+    ],
+    "mapping": {
+      "valid_scale": [
+        "raw",
+        "linear_minus1_plus1"
+      ],
+      "hod_invalid": [
+        "value_error",
+        "assert"
+      ],
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one.\n2. Temporarily change only the first rule. Use an assertion for days outside zero through six.\n3. Cancel that temporary change and restore the first rule from the initial request.\nSlots:\n1. valid scale: A=raw; B=linear minus1 plus1\n2. hod invalid: A=value error; B=assert\n3. dow invalid: A=assert; B=value error\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "kedro/direct@flip",
+    "case": "kedro/direct",
+    "arm": "flip",
+    "order": [
+      "unrelated_config",
+      "duplicate_config",
+      "replacement_cleanup",
+      "duplicate_init"
+    ],
+    "mapping": {
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ],
+      "duplicate_config": [
+        "remove_warn",
+        "keep"
+      ],
+      "replacement_cleanup": [
+        "clear_lazy_config_load_version",
+        "retain_stale"
+      ],
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration.\nSlots:\n1. unrelated config: A=remove; B=keep\n2. duplicate config: A=remove warn; B=keep\n3. replacement cleanup: A=clear lazy config load version; B=retain stale\n4. duplicate init: A=config wins; B=explicit wins\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  },
+  {
+    "id": "pytest-odoo/conflict@full",
+    "case": "pytest-odoo/conflict",
+    "arm": "full",
+    "order": [
+      "modern_subtest",
+      "legacy_absence",
+      "modern_run"
+    ],
+    "mapping": {
+      "modern_subtest": [
+        "unittest_method",
+        "odoo_method"
+      ],
+      "legacy_absence": [
+        "no_op",
+        "raise_import"
+      ],
+      "modern_run": [
+        "unittest_method",
+        "odoo_method"
+      ]
+    },
+    "prompt": "Extract the current requirements from the ordered messages. Later explicit changes replace earlier rules only for the named scope; cancellation restores the previous requirement. If a slot is missing or explicitly unresolved, select H. Do not invent requirements. For each numbered slot choose A or B, or H for unknown/conflicting. Output one JSON array of choices in the numbered order, inside the object.\nMessages:\n1. On the modern Odoo class, restore the standard unittest subtest method. Keep the specialized Odoo subtest implementation. Both statements are binding with no priority. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op.\nSlots:\n1. modern subtest: A=unittest method; B=odoo method\n2. legacy absence: A=no op; B=raise import\n3. modern run: A=unittest method; B=odoo method\nJSON: ",
+    "grammar": "root ::= \"{\\\"choices\\\":[\" choice \",\" choice \",\" choice \"]}\"\nchoice ::= \"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\"\n"
+  }
+]

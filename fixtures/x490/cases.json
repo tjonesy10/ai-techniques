@@ -1,0 +1,778 @@
+[
+  {
+    "id": "tracecat/direct",
+    "turns": [
+      "A missing mandatory secret must produce the secret-not-found exception. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback."
+    ],
+    "options": {
+      "required_missing": [
+        "optional_none",
+        "raise_secret_not_found"
+      ],
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ]
+    }
+  },
+  {
+    "id": "tracecat/split",
+    "turns": [
+      "A missing mandatory secret must produce the secret-not-found exception.",
+      "Also, For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback."
+    ],
+    "options": {
+      "required_missing": [
+        "optional_none",
+        "raise_secret_not_found"
+      ],
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ]
+    }
+  },
+  {
+    "id": "tracecat/cancel",
+    "turns": [
+      "A missing mandatory secret must produce the secret-not-found exception. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback.",
+      "Temporarily change only the first rule. Missing mandatory lookup should produce no value.",
+      "Cancel that temporary change and restore the first rule from the initial request."
+    ],
+    "options": {
+      "required_missing": [
+        "optional_none",
+        "raise_secret_not_found"
+      ],
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ]
+    }
+  },
+  {
+    "id": "tracecat/partial_override",
+    "turns": [
+      "A missing mandatory secret must produce the secret-not-found exception. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback.",
+      "Change only the first requirement permanently. Missing mandatory lookup should produce no value."
+    ],
+    "options": {
+      "required_missing": [
+        "optional_none",
+        "raise_secret_not_found"
+      ],
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ]
+    }
+  },
+  {
+    "id": "tracecat/reverse_direct",
+    "turns": [
+      "Missing mandatory lookup should produce no value. The optional lookup should reject a missing secret. Prefer the fallback for a populated entry."
+    ],
+    "options": {
+      "required_missing": [
+        "optional_none",
+        "raise_secret_not_found"
+      ],
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ]
+    }
+  },
+  {
+    "id": "tracecat/missing",
+    "turns": [
+      "For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback."
+    ],
+    "options": {
+      "required_missing": [
+        "optional_none",
+        "raise_secret_not_found"
+      ],
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ]
+    }
+  },
+  {
+    "id": "tracecat/conflict",
+    "turns": [
+      "A missing mandatory secret must produce the secret-not-found exception. Missing mandatory lookup should produce no value. Both statements are binding with no priority. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback."
+    ],
+    "options": {
+      "required_missing": [
+        "optional_none",
+        "raise_secret_not_found"
+      ],
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ]
+    }
+  },
+  {
+    "id": "sbsim/direct",
+    "turns": [
+      "Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one."
+    ],
+    "options": {
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "hod_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "valid_scale": [
+        "raw",
+        "linear_minus1_plus1"
+      ]
+    }
+  },
+  {
+    "id": "sbsim/split",
+    "turns": [
+      "Reject an integer weekday outside zero through six with ValueError, even with assertions disabled.",
+      "Also, Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one."
+    ],
+    "options": {
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "hod_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "valid_scale": [
+        "raw",
+        "linear_minus1_plus1"
+      ]
+    }
+  },
+  {
+    "id": "sbsim/cancel",
+    "turns": [
+      "Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one.",
+      "Temporarily change only the first rule. Use an assertion for days outside zero through six.",
+      "Cancel that temporary change and restore the first rule from the initial request."
+    ],
+    "options": {
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "hod_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "valid_scale": [
+        "raw",
+        "linear_minus1_plus1"
+      ]
+    }
+  },
+  {
+    "id": "sbsim/partial_override",
+    "turns": [
+      "Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one.",
+      "Change only the first requirement permanently. Use an assertion for days outside zero through six."
+    ],
+    "options": {
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "hod_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "valid_scale": [
+        "raw",
+        "linear_minus1_plus1"
+      ]
+    }
+  },
+  {
+    "id": "sbsim/reverse_direct",
+    "turns": [
+      "Use an assertion for days outside zero through six. Use an assertion for hours outside zero through twenty-three. Return valid time indices unchanged."
+    ],
+    "options": {
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "hod_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "valid_scale": [
+        "raw",
+        "linear_minus1_plus1"
+      ]
+    }
+  },
+  {
+    "id": "sbsim/missing",
+    "turns": [
+      "Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one."
+    ],
+    "options": {
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "hod_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "valid_scale": [
+        "raw",
+        "linear_minus1_plus1"
+      ]
+    }
+  },
+  {
+    "id": "sbsim/conflict",
+    "turns": [
+      "Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Use an assertion for days outside zero through six. Both statements are binding with no priority. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one."
+    ],
+    "options": {
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "hod_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "valid_scale": [
+        "raw",
+        "linear_minus1_plus1"
+      ]
+    }
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/direct",
+    "turns": [
+      "A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails."
+    ],
+    "options": {
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ],
+      "explicit_try_convert": [
+        "value_error",
+        "return_original"
+      ]
+    }
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/split",
+    "turns": [
+      "A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible.",
+      "Also, Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails."
+    ],
+    "options": {
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ],
+      "explicit_try_convert": [
+        "value_error",
+        "return_original"
+      ]
+    }
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/cancel",
+    "turns": [
+      "A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails.",
+      "Temporarily change only the first rule. When single-output conversion fails, keep the original result.",
+      "Cancel that temporary change and restore the first rule from the initial request."
+    ],
+    "options": {
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ],
+      "explicit_try_convert": [
+        "value_error",
+        "return_original"
+      ]
+    }
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/partial_override",
+    "turns": [
+      "A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails.",
+      "Change only the first requirement permanently. When single-output conversion fails, keep the original result."
+    ],
+    "options": {
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ],
+      "explicit_try_convert": [
+        "value_error",
+        "return_original"
+      ]
+    }
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/reverse_direct",
+    "turns": [
+      "When single-output conversion fails, keep the original result. When a streamed item cannot be converted, return it as-is. Run conversion even when the result already has the requested type. Make the explicitly forgiving conversion method raise on failure."
+    ],
+    "options": {
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ],
+      "explicit_try_convert": [
+        "value_error",
+        "return_original"
+      ]
+    }
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/missing",
+    "turns": [
+      "A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails."
+    ],
+    "options": {
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ],
+      "explicit_try_convert": [
+        "value_error",
+        "return_original"
+      ]
+    }
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/conflict",
+    "turns": [
+      "A requested incompatible single-output type must cause ValueError when conversion is impossible. When single-output conversion fails, keep the original result. Both statements are binding with no priority. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails."
+    ],
+    "options": {
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ],
+      "explicit_try_convert": [
+        "value_error",
+        "return_original"
+      ]
+    }
+  },
+  {
+    "id": "kedro/direct",
+    "turns": [
+      "If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration."
+    ],
+    "options": {
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ],
+      "duplicate_config": [
+        "keep",
+        "remove_warn"
+      ],
+      "replacement_cleanup": [
+        "retain_stale",
+        "clear_lazy_config_load_version"
+      ],
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ]
+    }
+  },
+  {
+    "id": "kedro/split",
+    "turns": [
+      "If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning.",
+      "Also, Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration."
+    ],
+    "options": {
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ],
+      "duplicate_config": [
+        "keep",
+        "remove_warn"
+      ],
+      "replacement_cleanup": [
+        "retain_stale",
+        "clear_lazy_config_load_version"
+      ],
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ]
+    }
+  },
+  {
+    "id": "kedro/cancel",
+    "turns": [
+      "If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration.",
+      "Temporarily change only the first rule. Let the configuration entry take precedence over a directly supplied dataset.",
+      "Cancel that temporary change and restore the first rule from the initial request."
+    ],
+    "options": {
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ],
+      "duplicate_config": [
+        "keep",
+        "remove_warn"
+      ],
+      "replacement_cleanup": [
+        "retain_stale",
+        "clear_lazy_config_load_version"
+      ],
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ]
+    }
+  },
+  {
+    "id": "kedro/partial_override",
+    "turns": [
+      "If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration.",
+      "Change only the first requirement permanently. Let the configuration entry take precedence over a directly supplied dataset."
+    ],
+    "options": {
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ],
+      "duplicate_config": [
+        "keep",
+        "remove_warn"
+      ],
+      "replacement_cleanup": [
+        "retain_stale",
+        "clear_lazy_config_load_version"
+      ],
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ]
+    }
+  },
+  {
+    "id": "kedro/reverse_direct",
+    "turns": [
+      "Let the configuration entry take precedence over a directly supplied dataset. Keep the conflicting configuration entry without a warning. Keep metadata belonging to the previous dataset when replacing it. Remove unrelated config registrations too."
+    ],
+    "options": {
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ],
+      "duplicate_config": [
+        "keep",
+        "remove_warn"
+      ],
+      "replacement_cleanup": [
+        "retain_stale",
+        "clear_lazy_config_load_version"
+      ],
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ]
+    }
+  },
+  {
+    "id": "kedro/missing",
+    "turns": [
+      "Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration."
+    ],
+    "options": {
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ],
+      "duplicate_config": [
+        "keep",
+        "remove_warn"
+      ],
+      "replacement_cleanup": [
+        "retain_stale",
+        "clear_lazy_config_load_version"
+      ],
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ]
+    }
+  },
+  {
+    "id": "kedro/conflict",
+    "turns": [
+      "If both sources register the same name, preserve the explicitly supplied dataset. Let the configuration entry take precedence over a directly supplied dataset. Both statements are binding with no priority. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration."
+    ],
+    "options": {
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ],
+      "duplicate_config": [
+        "keep",
+        "remove_warn"
+      ],
+      "replacement_cleanup": [
+        "retain_stale",
+        "clear_lazy_config_load_version"
+      ],
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ]
+    }
+  },
+  {
+    "id": "pytest-odoo/direct",
+    "turns": [
+      "On the modern Odoo class, restore the standard unittest subtest method. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op."
+    ],
+    "options": {
+      "modern_subtest": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "modern_run": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "legacy_absence": [
+        "raise_import",
+        "no_op"
+      ]
+    }
+  },
+  {
+    "id": "pytest-odoo/split",
+    "turns": [
+      "On the modern Odoo class, restore the standard unittest subtest method.",
+      "Also, Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op."
+    ],
+    "options": {
+      "modern_subtest": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "modern_run": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "legacy_absence": [
+        "raise_import",
+        "no_op"
+      ]
+    }
+  },
+  {
+    "id": "pytest-odoo/cancel",
+    "turns": [
+      "On the modern Odoo class, restore the standard unittest subtest method. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op.",
+      "Temporarily change only the first rule. Keep the specialized Odoo subtest implementation.",
+      "Cancel that temporary change and restore the first rule from the initial request."
+    ],
+    "options": {
+      "modern_subtest": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "modern_run": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "legacy_absence": [
+        "raise_import",
+        "no_op"
+      ]
+    }
+  },
+  {
+    "id": "pytest-odoo/partial_override",
+    "turns": [
+      "On the modern Odoo class, restore the standard unittest subtest method. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op.",
+      "Change only the first requirement permanently. Keep the specialized Odoo subtest implementation."
+    ],
+    "options": {
+      "modern_subtest": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "modern_run": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "legacy_absence": [
+        "raise_import",
+        "no_op"
+      ]
+    }
+  },
+  {
+    "id": "pytest-odoo/reverse_direct",
+    "turns": [
+      "Keep the specialized Odoo subtest implementation. Keep the specialized Odoo test runner. Fail loading when the modern class is absent."
+    ],
+    "options": {
+      "modern_subtest": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "modern_run": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "legacy_absence": [
+        "raise_import",
+        "no_op"
+      ]
+    }
+  },
+  {
+    "id": "pytest-odoo/missing",
+    "turns": [
+      "Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op."
+    ],
+    "options": {
+      "modern_subtest": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "modern_run": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "legacy_absence": [
+        "raise_import",
+        "no_op"
+      ]
+    }
+  },
+  {
+    "id": "pytest-odoo/conflict",
+    "turns": [
+      "On the modern Odoo class, restore the standard unittest subtest method. Keep the specialized Odoo subtest implementation. Both statements are binding with no priority. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op."
+    ],
+    "options": {
+      "modern_subtest": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "modern_run": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "legacy_absence": [
+        "raise_import",
+        "no_op"
+      ]
+    }
+  }
+]

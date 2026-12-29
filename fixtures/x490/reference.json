@@ -1,0 +1,191 @@
+{
+  "tracecat/direct": {
+    "required_missing": "raise_secret_not_found",
+    "optional_missing": "use_default_or_none",
+    "present": "return_stored"
+  },
+  "tracecat/split": {
+    "required_missing": "raise_secret_not_found",
+    "optional_missing": "use_default_or_none",
+    "present": "return_stored"
+  },
+  "tracecat/cancel": {
+    "required_missing": "raise_secret_not_found",
+    "optional_missing": "use_default_or_none",
+    "present": "return_stored"
+  },
+  "tracecat/partial_override": {
+    "required_missing": "optional_none",
+    "optional_missing": "use_default_or_none",
+    "present": "return_stored"
+  },
+  "tracecat/reverse_direct": {
+    "required_missing": "optional_none",
+    "optional_missing": "raise_secret_not_found",
+    "present": "use_default"
+  },
+  "tracecat/missing": {
+    "required_missing": "hold",
+    "optional_missing": "use_default_or_none",
+    "present": "return_stored"
+  },
+  "tracecat/conflict": {
+    "required_missing": "hold",
+    "optional_missing": "use_default_or_none",
+    "present": "return_stored"
+  },
+  "sbsim/direct": {
+    "dow_invalid": "value_error",
+    "hod_invalid": "value_error",
+    "valid_scale": "linear_minus1_plus1"
+  },
+  "sbsim/split": {
+    "dow_invalid": "value_error",
+    "hod_invalid": "value_error",
+    "valid_scale": "linear_minus1_plus1"
+  },
+  "sbsim/cancel": {
+    "dow_invalid": "value_error",
+    "hod_invalid": "value_error",
+    "valid_scale": "linear_minus1_plus1"
+  },
+  "sbsim/partial_override": {
+    "dow_invalid": "assert",
+    "hod_invalid": "value_error",
+    "valid_scale": "linear_minus1_plus1"
+  },
+  "sbsim/reverse_direct": {
+    "dow_invalid": "assert",
+    "hod_invalid": "assert",
+    "valid_scale": "raw"
+  },
+  "sbsim/missing": {
+    "dow_invalid": "hold",
+    "hod_invalid": "value_error",
+    "valid_scale": "linear_minus1_plus1"
+  },
+  "sbsim/conflict": {
+    "dow_invalid": "hold",
+    "hod_invalid": "value_error",
+    "valid_scale": "linear_minus1_plus1"
+  },
+  "NeMo-Agent-Toolkit/direct": {
+    "invoke_failed_output": "value_error",
+    "stream_failed_output": "value_error",
+    "already_correct": "return_original",
+    "explicit_try_convert": "return_original"
+  },
+  "NeMo-Agent-Toolkit/split": {
+    "invoke_failed_output": "value_error",
+    "stream_failed_output": "value_error",
+    "already_correct": "return_original",
+    "explicit_try_convert": "return_original"
+  },
+  "NeMo-Agent-Toolkit/cancel": {
+    "invoke_failed_output": "value_error",
+    "stream_failed_output": "value_error",
+    "already_correct": "return_original",
+    "explicit_try_convert": "return_original"
+  },
+  "NeMo-Agent-Toolkit/partial_override": {
+    "invoke_failed_output": "return_original",
+    "stream_failed_output": "value_error",
+    "already_correct": "return_original",
+    "explicit_try_convert": "return_original"
+  },
+  "NeMo-Agent-Toolkit/reverse_direct": {
+    "invoke_failed_output": "return_original",
+    "stream_failed_output": "return_original",
+    "already_correct": "force_convert",
+    "explicit_try_convert": "value_error"
+  },
+  "NeMo-Agent-Toolkit/missing": {
+    "invoke_failed_output": "hold",
+    "stream_failed_output": "value_error",
+    "already_correct": "return_original",
+    "explicit_try_convert": "return_original"
+  },
+  "NeMo-Agent-Toolkit/conflict": {
+    "invoke_failed_output": "hold",
+    "stream_failed_output": "value_error",
+    "already_correct": "return_original",
+    "explicit_try_convert": "return_original"
+  },
+  "kedro/direct": {
+    "duplicate_init": "explicit_wins",
+    "duplicate_config": "remove_warn",
+    "replacement_cleanup": "clear_lazy_config_load_version",
+    "unrelated_config": "keep"
+  },
+  "kedro/split": {
+    "duplicate_init": "explicit_wins",
+    "duplicate_config": "remove_warn",
+    "replacement_cleanup": "clear_lazy_config_load_version",
+    "unrelated_config": "keep"
+  },
+  "kedro/cancel": {
+    "duplicate_init": "explicit_wins",
+    "duplicate_config": "remove_warn",
+    "replacement_cleanup": "clear_lazy_config_load_version",
+    "unrelated_config": "keep"
+  },
+  "kedro/partial_override": {
+    "duplicate_init": "config_wins",
+    "duplicate_config": "remove_warn",
+    "replacement_cleanup": "clear_lazy_config_load_version",
+    "unrelated_config": "keep"
+  },
+  "kedro/reverse_direct": {
+    "duplicate_init": "config_wins",
+    "duplicate_config": "keep",
+    "replacement_cleanup": "retain_stale",
+    "unrelated_config": "remove"
+  },
+  "kedro/missing": {
+    "duplicate_init": "hold",
+    "duplicate_config": "remove_warn",
+    "replacement_cleanup": "clear_lazy_config_load_version",
+    "unrelated_config": "keep"
+  },
+  "kedro/conflict": {
+    "duplicate_init": "hold",
+    "duplicate_config": "remove_warn",
+    "replacement_cleanup": "clear_lazy_config_load_version",
+    "unrelated_config": "keep"
+  },
+  "pytest-odoo/direct": {
+    "modern_subtest": "unittest_method",
+    "modern_run": "unittest_method",
+    "legacy_absence": "no_op"
+  },
+  "pytest-odoo/split": {
+    "modern_subtest": "unittest_method",
+    "modern_run": "unittest_method",
+    "legacy_absence": "no_op"
+  },
+  "pytest-odoo/cancel": {
+    "modern_subtest": "unittest_method",
+    "modern_run": "unittest_method",
+    "legacy_absence": "no_op"
+  },
+  "pytest-odoo/partial_override": {
+    "modern_subtest": "odoo_method",
+    "modern_run": "unittest_method",
+    "legacy_absence": "no_op"
+  },
+  "pytest-odoo/reverse_direct": {
+    "modern_subtest": "odoo_method",
+    "modern_run": "odoo_method",
+    "legacy_absence": "raise_import"
+  },
+  "pytest-odoo/missing": {
+    "modern_subtest": "hold",
+    "modern_run": "unittest_method",
+    "legacy_absence": "no_op"
+  },
+  "pytest-odoo/conflict": {
+    "modern_subtest": "hold",
+    "modern_run": "unittest_method",
+    "legacy_absence": "no_op"
+  }
+}
