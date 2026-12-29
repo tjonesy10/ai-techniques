@@ -53,3 +53,7 @@ Prioritize primary research on analytical transformer construction (including RA
 ## Offline capability discovery
 
 [Auto-evolved computational kits](auto-evolved-computational-kits.md) motivate evolving small reusable program portfolios against fixed independent objectives, then qualifying and routing them for new tasks. Start with the family-adequacy problem exposed by X459; compare portfolio-only and classical search alongside model-assisted selection and optional weight compilation. This is an experiment proposal, not a new measured result.
+
+## Operational self-model and dispatch
+
+[Callosum Arbor](callosum-arbor-review.md) suggests a distinct operational world model for resource state, dependency and cost-aware dispatch. In later stages C–E, profile actual costs, decompose typed work, estimate full-plan costs, assign only qualified specialists, and adapt from measured outcomes. Include fixed/simple policies, waiting, stale profiles, startup, cache residency and all verification costs. Preserve external truth and authority checks. This is a proposed follow-on, not a change to the current conformance experiment.

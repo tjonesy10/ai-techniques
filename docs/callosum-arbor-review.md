@@ -1,0 +1,37 @@
+# Callosum Arbor: orchestration informed by system state
+
+Reviewed 2026-12-29. Four linked vendor technical posts dated December 16, 2026, plus the February 26 foundational blog and April 8 preprint abstract. All measurements and simulations below are publisher-reported, not reproduced here. No runtime, hardware or paid service was used.
+
+## Evidence and limits
+
+- [I. Specialisation](https://www.callosum.com/blog/arbor-specialisation): on one HGX B200 node running FP4 GLM-5.3, vLLM versus SGLang yielded 998 versus 550 output tokens/s at a 25 tokens/s/user floor, but 192 versus 550 at a 100 floor (p90 initial-token latency ≤3 s). For Qwen3.8-27B, chip-specific speculative drafters gained 5–18% over stock across tested GPU loads. Cross-vendor 3.1× output/rated kW is a projection for an 8K/1K request, not a measured deployment. Network transfer and workload shape can reverse gains.
+- [II. Shared World Model](https://www.callosum.com/blog/arbor-world-model): a 12-hour coding-agent trace replay completed 641 sessions versus 164 for stock vLLM on four Blackwell Ultra GPUs; another stock configuration completed 204. Recomputed reusable tokens fell from 54% to 2% versus the same-device stock run. Admission waits were substantial (median 138 minutes); one run per arm, completion is a replay metric, not independently judged correctness. Harness session/dependency/completion signals inform cache residency. Forecast-based ordering can improve throughput but starve long sessions. Activation detectors are advisory, never permission gates.
+- [III. Continuous Adaptation](https://www.callosum.com/blog/arbor-adaptation): on 24 MI350X GPUs, dynamic capacity allocation reached 0.866× nominal synthetic load versus the calculated fixed ceiling of 0.600 at 95% latency-target attainment. Measured best static split reached about 0.50. The Inkling-2-Mini short-prompt sweep at 32 concurrent users improved 22.6→40.2 tokens/s/user on MI350X, but exact greedy outputs matched only 2/8 smoke tests. Treat this as a serving-performance result, not established semantic parity.
+- [IV. Primitive functions](https://www.callosum.com/blog/the-primitive-of-heterogeneous-compute): an idealized model organizes orchestration around component profiling, task decomposition, plan simulation and assignment. Across 24 demand profiles and 288 small systems, removing the functions cost respectively 17.8, 11.1, 5.1 and 20.5 percentage points of attainable performance; interactions explain 71% of variation. These are model outcomes with simplified operation demands, not measured inference gains. The accompanying paper is linked by the publisher; this review covers the blog's model and experiments, not a full proof audit.
+
+## Maximum heterogeneity (foundational model)
+
+[The Principle of Maximum Heterogeneity](https://www.callosum.com/blog/the-principle-of-maximum-heterogeneity) and [Artis, Akarca and Achterberg, arXiv:2604.07602v1](https://arxiv.org/abs/2604.07602v1) motivate layered specialist portfolios. The model uses skill/demand distributions, resource restrictions and communication topology; task coverage rather than raw operation count is the objective. Demand diversity limits the useful degree of specialization. The article argues for recursive diversity across algorithm and hardware layers; its claims depend on the idealized model and are not experimental evidence for a particular AI architecture. The preprint abstract and blog were reviewed; a full mathematical audit is deferred.
+
+For our experiment, vary capability diversity and routing cost independently. Compare a matched-capability homogeneous pool, a heterogeneous pool with fixed assignment, and the same heterogeneous pool with adaptive assignment. Hold total resource capacity and quality constraints fixed; measure effects of duplicated skills, poorly supported tasks, communication overhead and coordination cost. Test sharp workload changes and the case where one inexpensive exact executor dominates every specialist. The generalist-plus-specialists design is a candidate, not a prescription.
+
+## Implications for our research
+
+This is a closer analogy to the proposed verified compound runtime than a generic model router. It is **operational** world modeling: capability and occupancy, state location, cost, deadlines and dependencies. It is distinct from the external causal world model that establishes what is true about a user's task. Maintain them separately, join only by typed revision-bound interfaces.
+
+Extend stages C–E of the [weight-space/looped track](weight-space-looped-focus.md) with a controller that can choose ordinary code, learned text models, verified recurrent specialists and additional loops. A program's membership and conformance proofs establish its applicability only within known bounds. A scheduler must not interpret likelihood, speed, or a fitted probe as a certificate.
+
+Candidate contract:
+- Profile: measured backend, task/domain version, accepted result rate, setup/load/compile time, per-step cost distribution, resident state/bytes, freshness and uncertainty.
+- Decompose: explicit dependencies, permissible operation families, deadlines and independent acceptance criteria. Unknown requirements remain blocked.
+- Simulate: estimate whole-plan makespan, CPU and memory including qualification, cache miss, transfer, verification and failed attempts. Report uncertainty; an optimistic estimate cannot exceed hard budget.
+- Assign: select feasible candidate using only qualified capabilities; reserve resources, maintain receipts, account for preemption; validate actual trace and update estimates after measurement.
+- Adapt: change routing/loop count only for validated interfaces; test distribution drift and rollback. Distinguish cached memory from authoritative persistent state. For any external effect, existing permission/fencing checks remain mandatory.
+
+## Proposed bounded experiment (not yet run)
+
+After the current X460/X461 family-adequacy work, use disjoint text/symbolic jobs with varying sequence lengths, correction rates, state residency, cost of teacher consultation, and dependency graphs. Freeze mixes and budgets first. Include classical-only, fixed specialist, cost-oblivious routing, profile-aware routing without adaptation, and bounded adaptive controller. Give policies the same available observations, costs, authority and independent verifier. Include a small exact offline scheduling oracle only as a nondeployable reference.
+
+Primary metric: independently accepted jobs per complete CPU-second, with fixed maximum RAM and no unauthorized or stale result. Secondary: per-job latency/deadline misses (including queued time), completion count, fallback/hold rates, profiling time, cache recomputation, construction amortization and tail starvation. Stress with inaccurate cost estimates, abrupt workload mix changes, stale programs and cache eviction; fence every result. Compare with a simple earliest-ready strategy and exact code before introducing a more sophisticated controller. Measure the smallest scale first; no assumption that datacenter results transfer to a laptop, that heterogeneity is always advantageous, or that source rated-power numbers establish our 20 W target.
+
+The decision: adopt adaptive dispatch only if its full cost wins with preserved acceptance and deadline gates. Otherwise retain the simplest feasible executor. No physical power tests or paid compute in this proposal.

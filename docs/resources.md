@@ -327,3 +327,4 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 
 - [Learner-1 specialized memory consolidation](learner-1-dreaming.md): vendor-reported private cost/accuracy curve, typed delta training and proposed independently gated dreamer-to-program pipeline; no direct model run.
 - [Auto-evolved computational kits](auto-evolved-computational-kits.md): primary methodology review; proposed verified finite-state skill library with offline reflective optimization and ordinary-code baseline.
+- [Callosum Arbor four-part series](callosum-arbor-review.md): operational state, inference specialisation, adaptive serving and idealized orchestration model. Compare quality-gated adaptive dispatch against simple exact baselines; no local reproduction.
