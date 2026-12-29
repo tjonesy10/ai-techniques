@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 479 |
+| `experiments` | 480 |
 | `discoveries` | 63 |
-| `runs` | 474 |
-| `preregistrations` | 479 |
+| `runs` | 475 |
+| `preregistrations` | 480 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 479 (8 planned, 61 development completed, 47 held-out completed). Runs: 474 (463 completed, 10 aborted).
+Experiments: 480 (8 planned, 61 development completed, 47 held-out completed). Runs: 475 (464 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -539,3 +539,4 @@ A negative result is retained; it is not a missing experiment.
 | X477 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Independent exact integer stack and same trace hashing | Shared recurrent weight program for nested typed binding | completed | not recorded | RUN-X477-heldout-001 |
 | X478 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Subject-first, object-first and train-only lexical frame policy; independent annotation audit | Source-anchored controlled subjects from external human-authored text | completed | not recorded | RUN-X478-heldout-001 |
 | X479 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | First demonstration constant and lowest-cost single fitting atom | Demonstration-to-typed text program transfer | completed | not recorded | RUN-X479-heldout-001 |
+| X480 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Exact regex interpreter and independent character-run scanner, identical ASCII admission | Shared recurrent text program execution | completed | not recorded | RUN-X480-heldout-001 |
