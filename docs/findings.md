@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 136 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 464 |
+| `experiments` | 465 |
 | `discoveries` | 60 |
-| `runs` | 459 |
-| `preregistrations` | 464 |
+| `runs` | 460 |
+| `preregistrations` | 465 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 464 (8 planned, 61 development completed, 47 held-out completed). Runs: 459 (448 completed, 10 aborted).
+Experiments: 465 (8 planned, 61 development completed, 47 held-out completed). Runs: 460 (449 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -524,3 +524,4 @@ A negative result is retained; it is not a missing experiment.
 | X462 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Untrusted nearest guess, passive source resolution, full trusted source scan. | Source-bound uncertain observation synthesis | completed | not recorded | RUN-X462-dev-001 |
 | X463 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Stale program, blind evidence reuse, cold active re-identification. | Revision-aware repair of compiled behavioral specialists | completed | not recorded | RUN-X463-dev-001 |
 | X464 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Fact only, fixed-depth 1/2/4, direct set closure. | External ProofWriter rulebooks into recurrent weights | completed | not recorded | RUN-X464-heldout-001 |
+| X465 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Explicit facts, fixed1/2/4, direct set closure, dense compiled recurrence | External relational English and sparse recurrent rule weights | completed | not recorded | RUN-X465-heldout-001 |

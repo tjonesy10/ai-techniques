@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X465 relational ProofWriter](../runs/X465-heldout-001/README.md): 2,880/2,880 exact, 772 deep vs 532 fixed4, all 742 round passes and 240 interventions exact; sparse 98.2% fewer float32 artifact bytes but 2.31x direct symbolic CPU including compilation. Six gates. One universal subject, constant relation objects. Next two-variable joins and factored recurrence or genuinely learned bindings.
+
 - [04:30 alphaXiv scan](research-scans/2026-12-29-0430.md): eight new primary reviews; Altum training-free editing improves selected loop depths but remains weak at depth16; Marlin needs fine-tuning; binding/typed readout matters. Next relational grounding with exact baselines and independent trace checks.
 
 - [X464 external ProofWriter](../runs/X464-heldout-001/README.md): 120 test theories, 2,292/2,292 exact vs 2,052 fixed4; all 851 deep answers vs 611 fixed4. Both numerical precisions exact all rounds, 240 interventions/373 changed conclusions, six gates. Template unary English, direct symbolic faster. Next relational and hand-written transfer or learned text proposals.

@@ -1,0 +1,52 @@
+{
+  "cases": 120,
+  "cpu_s": 1.1263844109999999,
+  "deep": {
+    "adaptive": 772,
+    "fact": 52,
+    "fixed1": 52,
+    "fixed2": 52,
+    "fixed4": 532,
+    "questions": 772
+  },
+  "load_cpu_s": 0.779791525,
+  "peak_rss_kib": 182596,
+  "receipt_sha256": "048a7ed41eef35764ff638ef21dfa66889e264358001acb232b0b334f8ddb3f6",
+  "scores": {
+    "adaptive": 2880,
+    "fact": 1680,
+    "fixed1": 1920,
+    "fixed2": 2160,
+    "fixed4": 2640,
+    "questions": 2880,
+    "supported": 120
+  },
+  "sizes": {
+    "adaptive_loops": 742,
+    "atoms": 11092,
+    "bytes_float16": 1300798,
+    "bytes_float32": 2601596,
+    "mutation_changed": 260,
+    "mutation_traces": 240,
+    "rules": 3459,
+    "sparse_bytes_float16": 40238,
+    "sparse_bytes_float32": 47156
+  },
+  "source_hashes": [
+    "34281c119af707a0f13878a1938c3522750852869ae897a5a0ee3a5b97cc0ff4",
+    "2d94b734fd431bf1ccc780ba3ca56a8bbe190e640f5dc062f764520019e534de"
+  ],
+  "times": {
+    "compile_float16": 0.004564291000001219,
+    "compile_float32": 0.006210653999999982,
+    "direct": 0.009616175999998866,
+    "parse": 0.03458344600000052,
+    "run_float16": 0.03577274300000055,
+    "run_float32": 0.018594374000000746,
+    "sparse_compile_float16": 0.005691357999999758,
+    "sparse_compile_float32": 0.007095634999999989,
+    "sparse_run_float16": 0.013829867999999301,
+    "sparse_run_float32": 0.015167879999997913
+  },
+  "wall_s": 1.1286198319999698
+}
