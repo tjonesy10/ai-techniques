@@ -339,3 +339,5 @@ See [causal evaluation benchmarks](causal-evaluation-benchmarks.md) for eight pr
 - [Future AGI and TrajectDB](future-agi-trajectdb-review.md): pinned Rust trajectory store and open-core evaluation platform, judge calibration and causal evaluation resources. Candidate offline trace/replay and error-analysis adapters, with explicit durability, license and independent authority boundaries.
 
 - [Natural-language causal evaluation](natural-language-causal-evaluation.md): COPA, e-CARE, CRASS, TimeTravel, Tübingen, formal narrative and anti-commonsense probes. Fresh grouped intervention/invariance proposal, with X362/X363 negative and mixed results retained.
+
+- **FOLIO:** [newer gated HF revision](https://huggingface.co/datasets/yale-nlp/FOLIO/tree/4c1f14bf39ca6a6de242bd8f75ef313b4b436818) returned HTTP 401; [original author release](https://github.com/Yale-LILY/FOLIO/tree/5d7bb84c7edab3fb358e057d2807f19cf5cf5e2d) CC BY-SA 4.0 tested in [X468](../runs/X468-heldout-001/README.md). Human-written natural language and annotated first-order formulas; source alignment defects and restricted signed Horn shape must be reported. Do not bypass access restrictions.

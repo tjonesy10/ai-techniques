@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X468 FOLIO human-authored shape transfer](../runs/X468-heldout-001/README.md): 343 aligned validation premises, 224 supported; recurrent 79/224 vs logistic 131 and nearest 106, logistic top5 183. All 11 multivariable fail; recurrent .90 gate 43 correct/14 wrong. 224 gold and 609 candidate traces independently exact. Three gates, no adoption. Next compositional typed binding outputs or pretrained proposals on disjoint text.
+
 - [X467 learned recurrent binding](../runs/X467-heldout-001/README.md): 2,019 parameters, known 64/64 vs bag 28, recombined 42/64 vs 6, novel 4/64 vs 2, invalid held 14/64. 132 wrong executable proposals; authored directional cues 192/192 valid, 64/64 invalid holds. Three of six gates, no adoption. Next externally authored compositional text or stronger learned proposal/independent abstention, not retuning.
 
 - [X466 factored variable binding](../runs/X466-heldout-001/README.md): 32 cases, 197 exact rounds, 64 independently checked interventions; at n32 factor descriptor plus state 99.47% smaller and forward 7.22x faster than grounded sparse. Boolean tensor routing, not a transformer. Next learned binding/readout and optimized direct joins on unseen schemas.
