@@ -43,3 +43,7 @@ cmp /tmp/x451/error-analysis.json runs/X451-heldout-001/diagnostics/error-analys
 ```
 
 No model calls, new scored cohort, additional runtime release, or power measurement.
+
+## Trace-based evaluation infrastructure
+
+[Future AGI and TrajectDB review](future-agi-trajectdb-review.md): consider an optional offline trajectory store and typed failure-replay adapter. Preserve pending/skipped/failed evaluations rather than silently passing missing scores. Independently verify source and scope, reconstruct environment state or hold, and retain hard deterministic gates outside learned or composite judges. Assess actual ingestion, restore and review effort before adding infrastructure.

@@ -86,3 +86,7 @@ See [Ult Rust/Lean inference review](ult-rust-lean-inference.md) for the correct
 ## Hugging Face ecosystem (December 28 review)
 
 [Integrated reuse map](huggingface-ecosystem-map.md) identifies model/training/export components and direct adjacent coordination competitors (Agent Manager, msgboard, Funes, Relore, SmolSwarm). Practical delivery and memory infrastructure already exists; differentiate at checked intent, authority, effect settlement and efficiency rather than recreating a message board, terminal manager or model training framework.
+
+## Future AGI and TrajectDB
+
+[Architecture/source review](future-agi-trajectdb-review.md) identifies a direct adjacent Rust trajectory database and an open-core evaluation/simulation platform. Reuse trace transport, offline diagnostics and scenario interfaces where measured value justifies them; do not replace exact authority, provider fencing and independent verifier contracts with replay plans or aggregate eval scores. The platform's enterprise features and model services have separate licensing/access requirements.
