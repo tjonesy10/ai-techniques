@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 505 |
 | `discoveries` | 67 |
-| `runs` | 499 |
+| `runs` | 500 |
 | `preregistrations` | 505 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 505 (9 planned, 61 development completed, 47 held-out completed). Runs: 499 (488 completed, 10 aborted).
+Experiments: 505 (8 planned, 61 development completed, 47 held-out completed). Runs: 500 (489 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -564,4 +564,4 @@ A negative result is retained; it is not a missing experiment.
 | X503 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Hash, length, missing code/doc coverage, objective-only and objective+doc logistic | Unseen program-family failure priority | completed | not recorded | RUN-X503-heldout-001 |
 | X504 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Full frozen SmolLM2 and per-layer norm-bin-matched random masks | Frozen MLP channel necessity and compact sufficiency | completed | not recorded | RUN-X504-heldout-001 |
 | X505 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Frozen Qwen 0.5B, raw and chat formats; exact source and arithmetic gold | Stronger frozen specialist checkpoint development admission | completed | not recorded | RUN-X505-dev-001 |
-| X506 | — | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q19… | Fixed lexical operation/operand rules and direct one-loop Dory numeric answers; exact source formula ceiling | Source-bound arithmetic program proposals using looped Dory | planned | — | planned; no run |
+| X506 | C | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q19… | Fixed lexical operation/operand rules and direct one-loop Dory numeric answers; exact source formula ceiling | Source-bound arithmetic program proposals using looped Dory | completed | not recorded | RUN-X506-dev-001 |

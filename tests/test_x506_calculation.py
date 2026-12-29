@@ -12,3 +12,12 @@ class CalculationTest(unittest.TestCase):
     def test_missing(self):
         v=self.v|{'order':'missing'}
         self.assertEqual(execute(v,'div A B'),(4,False))
+    def test_runner_rejects_alias_without_truncation(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from tools.x506_run_models import run
+        with TemporaryDirectory() as d:
+            p=Path(d);f=p/'direct.tsv';f.write_text('frozen')
+            with self.assertRaises(ValueError):
+                run(p,p/'probe',p/'weight','direct',1,'direct.tsv')
+            self.assertEqual(f.read_text(),'frozen')

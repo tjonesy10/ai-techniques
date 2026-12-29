@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X506 typed calculation programs](../runs/X506-dev-001/README.md): 2/6 gates. Actual Dory one/two passes 10/32 and 9/32 exact vs lexical 12/32, both-order 2/16 vs 6/16; direct 0/16. Correct arithmetic cannot verify semantic program. 124 independent recounts and 496 mutations rejected. No adoption; stop generic depth sweeps, next group-disjoint typed candidate ranker and targeted clarification.
+
 - [X505 stronger frozen checkpoint qualification](../runs/X505-dev-001/README.md): Qwen2.5-0.5B-Instruct, verified full weights. 64 new development groups with four views each; factual both-order correct 28/32 raw and 29/32 chat, arithmetic 3/32 raw and 0/32 chat. All 256 unrestricted top choices agree; 1,024 corrupt receipts rejected. Admission fails, no edits. Stop prompt/model fishing; use exact specialists and independently test real semantic dispatch/looped model routing.
 
 - [22:00 alphaXiv scan](research-scans/2026-12-29-2200.md): four primary reviews, two discovery queries, unchanged hot feed. Matched description–weight training solves 400/400 simple networks yet 0/10 harder WEBench cases; independent replication favors program compilation over blind neural generation; sparsity-matched PCA beats SAEs on 9/10 tabular layers. Arithmetic format and competence need independent development qualification before new held-out edits.

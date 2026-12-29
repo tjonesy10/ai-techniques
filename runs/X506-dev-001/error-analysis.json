@@ -1,0 +1,94 @@
+{
+  "lexical": {
+    "counts": {
+      "exact": 12,
+      "wrong_operands": 8,
+      "missing_not_hold": 4,
+      "wrong_order": 2,
+      "wrong_operator": 10
+    },
+    "by_source_op": {
+      "add": {
+        "True": 4,
+        "False": 4
+      },
+      "sub": {
+        "False": 8
+      },
+      "mul": {
+        "True": 8
+      },
+      "div": {
+        "False": 8
+      }
+    }
+  },
+  "dory1": {
+    "counts": {
+      "exact": 10,
+      "wrong_operator": 3,
+      "wrong_hold": 15,
+      "missing_hold": 4,
+      "wrong_order": 4
+    },
+    "by_source_op": {
+      "add": {
+        "True": 3,
+        "False": 5
+      },
+      "sub": {
+        "False": 6,
+        "True": 2
+      },
+      "mul": {
+        "False": 6,
+        "True": 2
+      },
+      "div": {
+        "True": 3,
+        "False": 5
+      }
+    }
+  },
+  "dory2": {
+    "counts": {
+      "exact": 9,
+      "wrong_hold": 10,
+      "wrong_operator": 6,
+      "missing_hold": 3,
+      "wrong_order": 4,
+      "wrong_operands": 3,
+      "missing_not_hold": 1
+    },
+    "by_source_op": {
+      "add": {
+        "True": 3,
+        "False": 5
+      },
+      "sub": {
+        "False": 6,
+        "True": 2
+      },
+      "mul": {
+        "False": 5,
+        "True": 3
+      },
+      "div": {
+        "True": 1,
+        "False": 7
+      }
+    }
+  },
+  "direct": {
+    "counts": {
+      "answer 0": 8,
+      "answer 2": 2,
+      "answer 11": 1,
+      "answer 45": 2,
+      "answer 189": 1,
+      "answer 42": 1,
+      "answer 420": 1
+    },
+    "by_source_op": {}
+  }
+}
