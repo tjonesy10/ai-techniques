@@ -101,7 +101,10 @@ def main():
             assert preds==[infer(v,head) for v in vlist]
             for p in (0,4,7,HEADER.size,HEADER.size+4,len(artifact)-33,len(artifact)-1,20):
                 bad=bytearray(artifact);bad[p]^=1;assert check_reject(lambda:unpack(bytes(bad),rev,trusted_sha));mutations+=1
-                body=bytes(bad[:-32]);assert check_reject(lambda:unpack(body+sha(body),rev,trusted_sha))
+                body=bytes(bad[:-32])
+                # Restoring a checksum-only mutation legitimately reproduces the original bytes.
+                if p<len(artifact)-32:assert check_reject(lambda:unpack(body+sha(body),rev,trusted_sha))
+                else:assert body+sha(body)==artifact
             assert check_reject(lambda:unpack(artifact,bytes(32),trusted_sha))
             for bad in (np.zeros(D-1),np.full(D,np.nan),np.ones(D)):
                 assert check_reject(lambda:infer(bad,head))
