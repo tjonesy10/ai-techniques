@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X482 shape and hidden-rule queries](../runs/X482-heldout-001/README.md): 4/6 gates; hybrid guarded 311 correct/35 wrong vs active 160/12, visible branch all held but hidden 138/35. Full 175/0/365. Every shape-first policy exhausted two labels on shape novelty, missing same-shape rule. All 108 mutants rejected, exact repeat; no adoption. Next category-aware alternative conditional families and independent semantic checks.
+
 - [12:30 alphaXiv scan](research-scans/2026-12-29-1230.md): six primary reviews. Separate sampled exactness, representability and learned program fidelity; semantic vote stability is conditional; recursive split can overfit. LoopMax reported 9.90x greedy H200 speedup after target-trained draft components, not a local CPU measurement.
 
 - [X481 active skill revisions](../runs/X481-heldout-001/README.md): 4/6 gates, 10 tasks/136 untouched rows; active 113 correct/23 wrong ties shortest, hash 96/1/39 held. Active consensus 110/132 released vs initial 86/86; all 22 wrong on one misspecified/search-limited task, full labels hold all 39. 122 version updates (610 checks), 162 audited history rows, 40 corruptions rejected, exact repeat; no adoption. Next shape-diversity and family-misspecification queries on disjoint corpus.
