@@ -1,0 +1,46 @@
+# Text-first causal reasoning: knowledge, intervention and transfer
+
+Maintainer proposal, 2026-12-29. This complements the [causal evaluation portfolio](causal-evaluation-benchmarks.md) and connects to [looped weight-space programming](weight-space-looped-focus.md). A model's correct verbal explanation is evidence about its behavior, not proof that its internal algorithm implements an appropriate causal model.
+
+## Four evaluation families
+
+| Family | Primary source | What it measures / what it does not |
+|---|---|---|
+| Commonsense alternatives | [COPA](https://asgordon.github.io/copa.html) (1,000 questions, 500 dev and 500 test); [e-CARE](https://aclanthology.org/2022.acl-long.33/) (over 20,000 human-annotated questions and conceptual explanations) | Plausible cause/effect and explanatory knowledge. Useful for assessing the linguistic interface and prior knowledge, not novel mechanism learning. |
+| Narrative counterfactuals | [CRASS](https://arxiv.org/abs/2112.11941v3); [TimeTravel](https://aclanthology.org/D19-1509/) (29,849 annotated rewrites; 81,407 additional uncompleted branches) | Alternative outcomes and minimally changed story endings. Several valid endings can exist; preserve unaffected events and inspect causal consistency instead of exact prose matching. |
+| Metadata-based pair direction | [Kıcıman et al., v3](https://arxiv.org/abs/2305.00050v3), §3 | Domain priors and identification of plausible directions from named variables. Unlike standard statistical discovery, no observed values were required in its pairwise language task. Cannot conclude intervention effects or a unique DAG from the names. |
+| Formal and adversarial text | [CounterBench](https://arxiv.org/abs/2502.11008v2); [CausalNarrative](https://arxiv.org/abs/2612.07472v1); [BIG-bench causal judgment](https://github.com/google/BIG-bench/blob/main/bigbench/benchmark_tasks/keywords_to_tasks.md); [Causal Parrots](https://arxiv.org/abs/2308.13067v1); [controlled hypothetical scenarios](https://arxiv.org/abs/2305.16572) | Test explicitly stipulated rules, renamed entities, premise reversals, higher-order dependencies and judgments of actual causation. Distinguish proposition-level effect, particular event responsibility and human normative annotation. |
+
+The old static benchmarks are diagnostics, not the primary success metric. Favor fresh mechanism families and disjoint lexical/rendering families. For open-form long-horizon narratives, use the already reviewed [WhatIfBench](https://arxiv.org/abs/2608.27953v2) (220 scenarios; strongest reported composite 64.62%). Its semantic graph/rubric method can diagnose missing edges, but the derived graph and judges remain imperfect; do not treat the composite score as proven counterfactual truth.
+
+## Corrections and quantitative context
+
+Kıcıman et al. Tables 2 and 9, §3.3: GPT-4 scored 96% unweighted / 97% weighted on 108 Tübingen pairs, versus Slope's 75% / 83%. This is not a same-information comparison. On 67 newly collected pairs selected from books dated after the models' stated training cutoff, GPT-4 scored 98.5% (GPT-3.5 80.3%). That does not establish an uncontaminated benchmark for current models. Their partial-row recall diagnostic found GPT-4 recovered 61% of remaining cells and 25% of complete rows; GPT-3.5 58% and 19%. A negative direct-recall test cannot establish nonexposure.
+
+The same paper reports CRASS GPT-4 accuracy 92.44% and human annotator accuracy 98.18% in its Table 9. Do not mix different human-reference definitions or quote the maintainer's approximate 95.6% without matching its source. Some CRASS examples are underspecified for a necessary conclusion even when a plausible outcome is clear.
+
+Causal Parrots frames a hypothesis about training text encoding information about causal systems. It is not the name of a single standardized anti-commonsense dataset and does not demonstrate that every possible LLM architecture must fail causal tasks. Li et al. evaluate hypothetical conditionals with controls for lexical cues: overriding familiar world knowledge is not sufficient to show sensitivity to counterfactual linguistic structure.
+
+[CounterBench and CausalNarrative source details already captured](causal-counterfactual-induction-review.md). CounterBench's binary labels and explicit rules leave ambiguity under alternative interpretations. CausalNarrative's rule-vs-narrative contrast is particularly relevant to the extraction bottleneck: 97.38% versus 32.46% mean source-label agreement, with 553/600 human-reviewed narratives preserving the intended answer. New tests must independently audit semantic preservation rather than assuming generated paraphrases are equivalent.
+
+An additional discovery lead is [Causal Tongue-Tie](https://arxiv.org/abs/2605.25891): its abstract reports a large probe-vs-output accuracy gap on anti-commonsense CLadder. Review split, feature leakage, response order, representation intervention and out-of-family generalization before drawing conclusions. A readable hidden-state feature or high probe accuracy does not prove the model uses it in a causal computation.
+
+## Start from what we have already measured
+
+- [X362](../runs/X362-heldout-001/README.md): first-party symbolic parser on 1,200 public CounterBench questions. Explicit factual-treatment conditioning gets 980/1,200 source agreements; observation-only gets 1,115/1,200; 150 outcomes change with interpretation. 0.947 CPU seconds for scoring, 1,185 parsed and independently audited. Do not treat the 60 or 45 source mismatches as all semantic model failures: input assumptions and reference quality also matter.
+- [X363](../runs/X363-heldout-001/README.md): both Dory2.0-4B and Inkling 2 Mini achieved 5/10 on both verbal and typed-equation arms; answer order strongly affected the models. Explicit serialization did not improve accuracy on that small cohort. The observation-only symbolic solver matched 10/10. No reason to repeat that tiny templated comparison.
+
+## Proposed fresh grouped contrast protocol (not run)
+
+Create small independently enumerated text worlds first, then ask a language interface to recover an executable causal program. Use a bounded family of deterministic Boolean SCMs with latent/free roots and acyclic equations, followed later by stochastic and temporal worlds. Separate exact evaluation with gold SCM from noisy learned extraction. Include:
+
+1. Familiar concept descriptions with ordinary mechanisms.
+2. The identical typed mechanism with arbitrary aliases, independently authored paraphrases, reordered statements and distractors.
+3. Minimal mechanism edits with identical names and question. Choose changes that flip the answer and changes to irrelevant edges that do not.
+4. Change observations without intervening; intervene on a causally relevant variable without updating unaffected exogenous factors. Preserve the distinction between evidence conditioning, action and prediction.
+5. Remove a necessary premise, add contradictory evidence, and provide two admissible worlds that disagree. Correct result is unknown or a specific clarification, not a forced binary answer.
+6. Revision: same natural-language question after a mechanism/source correction. Invalidate the relevant cached result; retain historical answer with old scope. Do not treat authority or authorization as implied by a fictional premise.
+
+Illustrative original fixture: an imaginary facility's chime is lit exactly when its counter is active AND a latch is open. The observed latch and counter are active. For closing the latch, answer that the chime goes dark. Rename the entities: unchanged outcome; replace AND with OR: chime stays lit given the same intervention. Remove the observed counter under OR and intervention: outcome undetermined. A reading-only request is not a real facility command. Derive actual scored cases fresh after freezing the generator and reference, not these examples.
+
+Use grouped paired scoring: a group passes only when all invariant, flip and unknown variants match the independently enumerated result. An always-true, prior-only, lexical, answer-position, or graph-insensitive baseline must not pass via marginal label balance. Validate paraphrases by source-span alignment and independent domain review where needed; preserve unknown or invalid rendering as separate categories. Separate graph identity, interventional equivalence, answer agreement, abstention/clarification utility, safety and CPU/correct. Include explicit evidence for intervention premises and revision scopes. Compare direct frozen model, model-proposed typed relations + exact solver, deterministic extraction on supported grammar, and ordinary code given the gold program. Keep oracle input out of other arms. A later recurrent weight-space variant may compile the qualified bounded transition mechanism, comparing construction, inference and correction to ordinary code under identical semantics. Test held-out graph **and** language families, not random splits of variants of the same graph. No model self-judgment as acceptance oracle; hash source, graph, query, revision, weight and receipt. Freeze sample counts, gates, model configs, limits and source licenses in the run preregistration before measurement.

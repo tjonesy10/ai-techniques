@@ -36,3 +36,7 @@ Three HF entries above have been registered with immutable revisions and public-
 - **Error-driven expansion:** CausalDS fresh graph/proxy exam after generator and ground truth review; count unsupported estimates separately from false abstentions. Gate on no invalid release under controlled fully specified assumptions, useful coverage of identifiable cases, and cost per accepted result. Evaluate calibration empirically, not as a permission mechanism.
 
 Keep current WSP work and calendar-week receipts advancing. These benchmarks are a new evaluation resource track, not evidence that a causal inference engine is already built.
+
+## Natural-language causal reasoning
+
+[Separate text-first benchmark and contrast protocol](natural-language-causal-evaluation.md): commonsense prior, narrative counterfactual, metadata-based direction, and stated-rule/adversarial reasoning. Prefer grouped mechanism reversals, alias/paraphrase invariance, explicit unknown outcomes and source revisions over static answer accuracy.

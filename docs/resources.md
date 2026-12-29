@@ -337,3 +337,5 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 See [causal evaluation benchmarks](causal-evaluation-benchmarks.md) for eight primary paper reviews, two further scope references, pinned CausalReasoningBenchmark, CLadder and Corr2Cause metadata, and staged graph/real-data evaluation designs. License review and independent label audit required before use.
 
 - [Future AGI and TrajectDB](future-agi-trajectdb-review.md): pinned Rust trajectory store and open-core evaluation platform, judge calibration and causal evaluation resources. Candidate offline trace/replay and error-analysis adapters, with explicit durability, license and independent authority boundaries.
+
+- [Natural-language causal evaluation](natural-language-causal-evaluation.md): COPA, e-CARE, CRASS, TimeTravel, Tübingen, formal narrative and anti-commonsense probes. Fresh grouped intervention/invariance proposal, with X362/X363 negative and mixed results retained.
