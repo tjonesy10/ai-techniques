@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X501 outcome-blind source preflight](../runs/X501-source-preflight-001/README.md): 24 checksum-verified shards, 243 MB, 68,493 rows but only 759 exact normalized stem groups after overlap exclusion. Matched/shifted test 37/34, validation 32 (16/16 tune/cal); independent-group admission fails. No labels opened or model fitted. Next spread evaluation across all stems and freeze an amended source-only sampling plan, preserving the group gate.
+
 - [Ten independent decision-model research seeks](research-scans/2026-12-29-ten-seek-decision-models.md): all evidence packets complete, including the user-supplied Double Dissociation paper and contrary weight-space evidence. Dedicated [Sol 6.2 xhigh synthesis](research-scans/2026-12-29-sol-decision-synthesis.md) completed before experimentation: grouped proxy routing first, verified state independent of model confidence, separate weight-space sufficiency and resource scheduling tracks.
 
 - [X500 open catalog review](../runs/X500-heldout-001/README.md): 4/6 gates. 1,215 independent source groups, 2,430 paired views, 14,580 receipts, 43,740 mutations rejected. Full review discovers 1,139 novel annotated outcomes; equal-budget singleton-first retains 325, hash 600, multi-first 834. Original NQ coverage 1,652→1,828 full; no adoption. Next [SWE-Decision](resources.md#swe-decision-calibrated-decision-models-and-independently-recorded-outcomes) gold-versus-ensemble decision routing and [Arbor](callosum-arbor-review.md#december-29-thread-follow-up) session-aware cache scheduling.

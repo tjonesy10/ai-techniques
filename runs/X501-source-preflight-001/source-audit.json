@@ -1,0 +1,594 @@
+{
+  "source_rows": 68493,
+  "raw_groups": {
+    "train": 658,
+    "validation": 32,
+    "matched": 37,
+    "shifted": 34
+  },
+  "cross_group_excluded": {
+    "shifted": 0,
+    "matched": 0,
+    "validation": 0,
+    "train": 2
+  },
+  "selected_groups": {
+    "shifted": 34,
+    "matched": 37,
+    "validation": 32,
+    "train": 656
+  },
+  "calibration_groups": 16,
+  "tuning_groups": 16,
+  "selected_cluster_counts": {
+    "shifted": {
+      "a7a65bf446f055a0": 7,
+      "03c16fadf2aa134e": 8,
+      "847d7b82898e662e": 4,
+      "8ae82ec012f9e00a": 3,
+      "1a8366c87d29e654": 6,
+      "eaa36208d1e0b0b6": 6
+    },
+    "matched": {
+      "007f3f665df74460": 10,
+      "b54178b7879b8dfd": 5,
+      "8bb1fbadf8fe5406": 6,
+      "2af37228f6a7bd35": 5,
+      "39edb1b1ae7286a0": 4,
+      "62a8dc2d9d0d8c0c": 7
+    },
+    "validation": {
+      "007f3f665df74460": 2,
+      "62a8dc2d9d0d8c0c": 9,
+      "39edb1b1ae7286a0": 7,
+      "8bb1fbadf8fe5406": 7,
+      "b54178b7879b8dfd": 5,
+      "2af37228f6a7bd35": 2
+    },
+    "train": {
+      "39edb1b1ae7286a0": 113,
+      "2af37228f6a7bd35": 104,
+      "8bb1fbadf8fe5406": 115,
+      "007f3f665df74460": 108,
+      "62a8dc2d9d0d8c0c": 112,
+      "b54178b7879b8dfd": 104
+    }
+  },
+  "shards": [
+    {
+      "path": "data/train/routing-007f3f665df74460-0000.parquet",
+      "arm": "train",
+      "counts": {
+        "rows": 10000,
+        "structured_choices": 10000
+      },
+      "subjects": [
+        "abstract_algebra",
+        "anatomy",
+        "astronomy",
+        "clinical_knowledge",
+        "college_biology",
+        "college_chemistry",
+        "college_computer_science",
+        "college_medicine",
+        "college_physics",
+        "computer_security",
+        "conceptual_physics",
+        "elementary_mathematics",
+        "global_facts",
+        "high_school_biology",
+        "high_school_chemistry",
+        "high_school_european_history",
+        "high_school_geography",
+        "high_school_government_and_politics",
+        "high_school_macroeconomics",
+        "high_school_mathematics",
+        "high_school_physics",
+        "high_school_psychology",
+        "high_school_statistics",
+        "high_school_us_history",
+        "high_school_world_history",
+        "human_aging",
+        "human_sexuality",
+        "jurisprudence",
+        "logical_fallacies",
+        "machine_learning",
+        "management",
+        "marketing",
+        "medical_genetics",
+        "miscellaneous",
+        "moral_disputes",
+        "nutrition",
+        "philosophy",
+        "prehistory",
+        "professional_accounting",
+        "professional_law",
+        "professional_medicine",
+        "professional_psychology",
+        "security_studies",
+        "us_foreign_policy",
+        "virology",
+        "world_religions"
+      ]
+    },
+    {
+      "path": "data/validation/routing-007f3f665df74460-0000.parquet",
+      "arm": "validation",
+      "counts": {
+        "rows": 110,
+        "structured_choices": 110
+      },
+      "subjects": [
+        "miscellaneous",
+        "virology"
+      ]
+    },
+    {
+      "path": "data/test/routing-007f3f665df74460-0000.parquet",
+      "arm": "matched",
+      "counts": {
+        "rows": 880,
+        "structured_choices": 880
+      },
+      "subjects": [
+        "astronomy",
+        "high_school_government_and_politics",
+        "high_school_psychology",
+        "moral_scenarios",
+        "prehistory",
+        "professional_law",
+        "professional_psychology",
+        "security_studies"
+      ]
+    },
+    {
+      "path": "data/train/routing-8bb1fbadf8fe5406-0000.parquet",
+      "arm": "train",
+      "counts": {
+        "rows": 10000,
+        "structured_choices": 8720,
+        "raw_body": 1280
+      },
+      "subjects": [
+        "arc_challenge:harness|arc:challenge|25",
+        "bbh:bbh_boolean_expressions",
+        "bbh:bbh_causal_judgement",
+        "bbh:bbh_date_understanding",
+        "bbh:bbh_disambiguation_qa",
+        "bbh:bbh_geometric_shapes",
+        "bbh:bbh_hyperbaton",
+        "bbh:bbh_logical_deduction_five_objects",
+        "bbh:bbh_logical_deduction_seven_objects",
+        "bbh:bbh_logical_deduction_three_objects",
+        "bbh:bbh_movie_recommendation",
+        "bbh:bbh_navigate",
+        "bbh:bbh_object_counting",
+        "bbh:bbh_reasoning_about_colored_objects",
+        "bbh:bbh_salient_translation_error_detection",
+        "bbh:bbh_sports_understanding",
+        "bbh:bbh_temporal_sequences",
+        "bbh:bbh_tracking_shuffled_objects_three_objects",
+        "bbh:bbh_web_of_lies",
+        "gpqa:gpqa_extended",
+        "hellaswag:harness|hellaswag|10",
+        "mmlu_pro:mmlu_pro",
+        "musr:musr_object_placements",
+        "musr:musr_team_allocation",
+        "truthfulqa:harness|truthfulqa:mc|0",
+        "winogrande:harness|winogrande|5"
+      ]
+    },
+    {
+      "path": "data/validation/routing-8bb1fbadf8fe5406-0000.parquet",
+      "arm": "validation",
+      "counts": {
+        "rows": 527,
+        "raw_body": 57,
+        "structured_choices": 470
+      },
+      "subjects": [
+        "arc_challenge:harness|arc:challenge|25",
+        "bbh:bbh_boolean_expressions",
+        "bbh:bbh_tracking_shuffled_objects_five_objects",
+        "hellaswag:harness|hellaswag|10"
+      ]
+    },
+    {
+      "path": "data/test/routing-8bb1fbadf8fe5406-0000.parquet",
+      "arm": "matched",
+      "counts": {
+        "rows": 444,
+        "structured_choices": 444
+      },
+      "subjects": [
+        "hellaswag:harness|hellaswag|10",
+        "mmlu_pro:mmlu_pro",
+        "winogrande:harness|winogrande|5"
+      ]
+    },
+    {
+      "path": "data/train/routing-b54178b7879b8dfd-0000.parquet",
+      "arm": "train",
+      "counts": {
+        "rows": 10000,
+        "structured_choices": 10000
+      },
+      "subjects": [
+        "abstract_algebra",
+        "clinical_knowledge",
+        "college_biology",
+        "college_chemistry",
+        "college_computer_science",
+        "conceptual_physics",
+        "econometrics",
+        "electrical_engineering",
+        "elementary_mathematics",
+        "formal_logic",
+        "high_school_biology",
+        "high_school_chemistry",
+        "high_school_european_history",
+        "high_school_geography",
+        "high_school_government_and_politics",
+        "high_school_macroeconomics",
+        "high_school_mathematics",
+        "high_school_microeconomics",
+        "high_school_psychology",
+        "high_school_statistics",
+        "high_school_us_history",
+        "high_school_world_history",
+        "human_aging",
+        "human_sexuality",
+        "jurisprudence",
+        "machine_learning",
+        "management",
+        "marketing",
+        "medical_genetics",
+        "miscellaneous",
+        "moral_disputes",
+        "moral_scenarios",
+        "nutrition",
+        "philosophy",
+        "prehistory",
+        "professional_accounting",
+        "professional_law",
+        "professional_medicine",
+        "professional_psychology",
+        "public_relations",
+        "security_studies",
+        "sociology",
+        "us_foreign_policy",
+        "world_religions"
+      ]
+    },
+    {
+      "path": "data/validation/routing-b54178b7879b8dfd-0000.parquet",
+      "arm": "validation",
+      "counts": {
+        "rows": 430,
+        "structured_choices": 430
+      },
+      "subjects": [
+        "abstract_algebra",
+        "high_school_biology",
+        "high_school_psychology",
+        "miscellaneous",
+        "virology"
+      ]
+    },
+    {
+      "path": "data/test/routing-b54178b7879b8dfd-0000.parquet",
+      "arm": "matched",
+      "counts": {
+        "rows": 410,
+        "structured_choices": 410
+      },
+      "subjects": [
+        "high_school_government_and_politics",
+        "high_school_mathematics",
+        "moral_disputes",
+        "nutrition",
+        "professional_law"
+      ]
+    },
+    {
+      "path": "data/train/routing-62a8dc2d9d0d8c0c-0000.parquet",
+      "arm": "train",
+      "counts": {
+        "rows": 10000,
+        "structured_choices": 9172,
+        "raw_body": 828
+      },
+      "subjects": [
+        "arc_challenge:harness|arc:challenge|25",
+        "bbh:bbh_boolean_expressions",
+        "bbh:bbh_date_understanding",
+        "bbh:bbh_formal_fallacies",
+        "bbh:bbh_geometric_shapes",
+        "bbh:bbh_hyperbaton",
+        "bbh:bbh_logical_deduction_five_objects",
+        "bbh:bbh_logical_deduction_three_objects",
+        "bbh:bbh_movie_recommendation",
+        "bbh:bbh_navigate",
+        "bbh:bbh_object_counting",
+        "bbh:bbh_penguins_in_a_table",
+        "bbh:bbh_reasoning_about_colored_objects",
+        "bbh:bbh_ruin_names",
+        "bbh:bbh_salient_translation_error_detection",
+        "bbh:bbh_sports_understanding",
+        "bbh:bbh_temporal_sequences",
+        "bbh:bbh_tracking_shuffled_objects_seven_objects",
+        "bbh:bbh_tracking_shuffled_objects_three_objects",
+        "gpqa:gpqa_extended",
+        "hellaswag:harness|hellaswag|10",
+        "mmlu_pro:mmlu_pro",
+        "musr:musr_murder_mysteries",
+        "musr:musr_object_placements",
+        "musr:musr_team_allocation",
+        "truthfulqa:harness|truthfulqa:mc|0",
+        "winogrande:harness|winogrande|5"
+      ]
+    },
+    {
+      "path": "data/validation/routing-62a8dc2d9d0d8c0c-0000.parquet",
+      "arm": "validation",
+      "counts": {
+        "rows": 682,
+        "structured_choices": 682
+      },
+      "subjects": [
+        "bbh:bbh_date_understanding",
+        "bbh:bbh_ruin_names",
+        "bbh:bbh_tracking_shuffled_objects_seven_objects",
+        "gpqa:gpqa_main",
+        "hellaswag:harness|hellaswag|10",
+        "mmlu_pro:mmlu_pro"
+      ]
+    },
+    {
+      "path": "data/test/routing-62a8dc2d9d0d8c0c-0000.parquet",
+      "arm": "matched",
+      "counts": {
+        "rows": 606,
+        "structured_choices": 606
+      },
+      "subjects": [
+        "bbh:bbh_logical_deduction_seven_objects",
+        "bbh:bbh_tracking_shuffled_objects_five_objects",
+        "hellaswag:harness|hellaswag|10",
+        "mmlu_pro:mmlu_pro"
+      ]
+    },
+    {
+      "path": "data/train/routing-39edb1b1ae7286a0-0000.parquet",
+      "arm": "train",
+      "counts": {
+        "rows": 10000,
+        "structured_choices": 9041,
+        "raw_body": 959
+      },
+      "subjects": [
+        "arc_challenge:harness|arc:challenge|25",
+        "bbh:bbh_boolean_expressions",
+        "bbh:bbh_causal_judgement",
+        "bbh:bbh_date_understanding",
+        "bbh:bbh_disambiguation_qa",
+        "bbh:bbh_formal_fallacies",
+        "bbh:bbh_hyperbaton",
+        "bbh:bbh_logical_deduction_seven_objects",
+        "bbh:bbh_logical_deduction_three_objects",
+        "bbh:bbh_navigate",
+        "bbh:bbh_penguins_in_a_table",
+        "bbh:bbh_reasoning_about_colored_objects",
+        "bbh:bbh_snarks",
+        "bbh:bbh_sports_understanding",
+        "bbh:bbh_temporal_sequences",
+        "bbh:bbh_tracking_shuffled_objects_five_objects",
+        "bbh:bbh_tracking_shuffled_objects_seven_objects",
+        "gpqa:gpqa_extended",
+        "gpqa:gpqa_main",
+        "hellaswag:harness|hellaswag|10",
+        "mmlu_pro:mmlu_pro",
+        "musr:musr_murder_mysteries",
+        "musr:musr_object_placements",
+        "musr:musr_team_allocation",
+        "truthfulqa:harness|truthfulqa:mc|0",
+        "winogrande:harness|winogrande|5"
+      ]
+    },
+    {
+      "path": "data/validation/routing-39edb1b1ae7286a0-0000.parquet",
+      "arm": "validation",
+      "counts": {
+        "rows": 519,
+        "structured_choices": 519
+      },
+      "subjects": [
+        "bbh:bbh_reasoning_about_colored_objects",
+        "hellaswag:harness|hellaswag|10",
+        "mmlu_pro:mmlu_pro"
+      ]
+    },
+    {
+      "path": "data/test/routing-39edb1b1ae7286a0-0000.parquet",
+      "arm": "matched",
+      "counts": {
+        "rows": 400,
+        "raw_body": 111,
+        "structured_choices": 289
+      },
+      "subjects": [
+        "arc_challenge:harness|arc:challenge|25",
+        "bbh:bbh_causal_judgement",
+        "hellaswag:harness|hellaswag|10",
+        "truthfulqa:harness|truthfulqa:mc|0"
+      ]
+    },
+    {
+      "path": "data/train/routing-2af37228f6a7bd35-0000.parquet",
+      "arm": "train",
+      "counts": {
+        "rows": 10000,
+        "structured_choices": 10000
+      },
+      "subjects": [
+        "astronomy",
+        "business_ethics",
+        "clinical_knowledge",
+        "college_chemistry",
+        "college_mathematics",
+        "college_medicine",
+        "college_physics",
+        "conceptual_physics",
+        "econometrics",
+        "elementary_mathematics",
+        "formal_logic",
+        "high_school_biology",
+        "high_school_chemistry",
+        "high_school_computer_science",
+        "high_school_geography",
+        "high_school_macroeconomics",
+        "high_school_mathematics",
+        "high_school_microeconomics",
+        "high_school_physics",
+        "high_school_psychology",
+        "high_school_statistics",
+        "high_school_us_history",
+        "high_school_world_history",
+        "human_aging",
+        "human_sexuality",
+        "international_law",
+        "jurisprudence",
+        "machine_learning",
+        "medical_genetics",
+        "miscellaneous",
+        "moral_disputes",
+        "moral_scenarios",
+        "nutrition",
+        "philosophy",
+        "professional_accounting",
+        "professional_law",
+        "professional_medicine",
+        "professional_psychology",
+        "public_relations",
+        "security_studies",
+        "sociology",
+        "virology",
+        "world_religions"
+      ]
+    },
+    {
+      "path": "data/validation/routing-2af37228f6a7bd35-0000.parquet",
+      "arm": "validation",
+      "counts": {
+        "rows": 201,
+        "structured_choices": 201
+      },
+      "subjects": [
+        "electrical_engineering",
+        "logical_fallacies"
+      ]
+    },
+    {
+      "path": "data/test/routing-2af37228f6a7bd35-0000.parquet",
+      "arm": "matched",
+      "counts": {
+        "rows": 378,
+        "structured_choices": 378
+      },
+      "subjects": [
+        "econometrics",
+        "high_school_psychology",
+        "high_school_statistics",
+        "professional_law"
+      ]
+    },
+    {
+      "path": "data/test/routing-1a8366c87d29e654-0000.parquet",
+      "arm": "shifted",
+      "counts": {
+        "rows": 414,
+        "structured_choices": 306,
+        "raw_body": 108
+      },
+      "subjects": [
+        "arc_challenge:harness|arc:challenge|25",
+        "bbh:bbh_movie_recommendation",
+        "hellaswag:harness|hellaswag|10",
+        "musr:musr_murder_mysteries",
+        "truthfulqa:harness|truthfulqa:mc|0"
+      ]
+    },
+    {
+      "path": "data/test/routing-03c16fadf2aa134e-0000.parquet",
+      "arm": "shifted",
+      "counts": {
+        "rows": 688,
+        "structured_choices": 688
+      },
+      "subjects": [
+        "bbh:bbh_hyperbaton",
+        "hellaswag:harness|hellaswag|10",
+        "mmlu_pro:mmlu_pro",
+        "truthfulqa:harness|truthfulqa:mc|0",
+        "winogrande:harness|winogrande|5"
+      ]
+    },
+    {
+      "path": "data/test/routing-847d7b82898e662e-0000.parquet",
+      "arm": "shifted",
+      "counts": {
+        "rows": 377,
+        "structured_choices": 377
+      },
+      "subjects": [
+        "bbh:bbh_ruin_names",
+        "hellaswag:harness|hellaswag|10",
+        "mmlu_pro:mmlu_pro"
+      ]
+    },
+    {
+      "path": "data/test/routing-eaa36208d1e0b0b6-0000.parquet",
+      "arm": "shifted",
+      "counts": {
+        "rows": 548,
+        "structured_choices": 548
+      },
+      "subjects": [
+        "bbh:bbh_snarks",
+        "gpqa:gpqa_main",
+        "hellaswag:harness|hellaswag|10"
+      ]
+    },
+    {
+      "path": "data/test/routing-8ae82ec012f9e00a-0000.parquet",
+      "arm": "shifted",
+      "counts": {
+        "rows": 293,
+        "structured_choices": 293
+      },
+      "subjects": [
+        "moral_scenarios",
+        "prehistory",
+        "professional_law"
+      ]
+    },
+    {
+      "path": "data/test/routing-a7a65bf446f055a0-0000.parquet",
+      "arm": "shifted",
+      "counts": {
+        "rows": 586,
+        "structured_choices": 586
+      },
+      "subjects": [
+        "bbh:bbh_geometric_shapes",
+        "hellaswag:harness|hellaswag|10",
+        "mmlu_pro:mmlu_pro"
+      ]
+    }
+  ],
+  "admitted": false,
+  "limitations": [
+    "Exact normalized stem grouping only; near-duplicate and history overlap audit remains required before any fitted experiment.",
+    "No gold/target columns read; source-only admission is not outcome evaluation."
+  ]
+}
