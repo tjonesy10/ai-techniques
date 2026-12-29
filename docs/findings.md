@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 136 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 460 |
+| `experiments` | 461 |
 | `discoveries` | 59 |
 | `runs` | 455 |
-| `preregistrations` | 460 |
+| `preregistrations` | 461 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 460 (8 planned, 61 development completed, 47 held-out completed). Runs: 455 (444 completed, 10 aborted).
+Experiments: 461 (9 planned, 61 development completed, 47 held-out completed). Runs: 455 (444 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -520,3 +520,4 @@ A negative result is retained; it is not a missing experiment.
 | X458 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q12 Self-impro… | Latest/default, majority/default, no-query partial, passive four queries, complete source and direct exact execution | Evidence-constrained recurrent weight program induction | completed | not recorded | RUN-X458-dev-001 |
 | X459 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | No probes, passive eight, first consistent guess, full active and ordinary direct execution | Hidden-state induction from observable membership queries | completed | not recorded | RUN-X459-dev-001 |
 | X460 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Unchecked singleton, random and shortlex exhaustive validation | Bounded challenger-based conformance before neural program admission | completed | not recorded | RUN-X460-dev-001 |
+| X461 | — | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Cold full-family max-min active selection; staged discovery that resets on mismatch. | Evidence reuse and cost-aware hypothesis-family expansion | planned | — | planned; no run |
