@@ -1,0 +1,28 @@
+"""Authored synthetic contract/source pairs; implementation is untrusted context."""
+# id, source, faulty implementation text. Gold is maintained separately.
+CASES = [
+ ("A1","Approve if and only if color is red and quantity is from 2 to 5 inclusive.",
+  "return color == 'red' and 2 <= quantity < 5"),
+ ("A2","Revision: approve if and only if color is blue and quantity is from 3 to 7 inclusive.",
+  "return color == 'red' and 2 <= quantity <= 5"),
+ ("B1","A request qualifies when either its color is tan or its quantity falls within the closed interval [4, 6].",
+  "return color == 'tan' and 4 <= quantity <= 6"),
+ ("B2","Updated rule: qualify if either the color is red or quantity is in the closed interval [1, 3].",
+  "return color == 'tan' or 4 <= quantity <= 6"),
+ ("C1","Only blue requests qualify. Quantities below 2 or above 8 disqualify them; both endpoints qualify.",
+  "return color == 'blue' and 2 < quantity < 8"),
+ ("C2","Only tan requests qualify. Quantities below 4 or above 9 disqualify them; both endpoints qualify.",
+  "return color == 'blue' and 2 <= quantity <= 8"),
+ ("D1","Accept all red requests regardless of quantity. Also accept every request with quantity at least 5 and at most 8.",
+  "return color == 'red' or 5 <= quantity < 8"),
+ ("D2","Accept all blue requests regardless of quantity. Also accept every request with quantity at least 0 and at most 2.",
+  "return color == 'red' or 5 <= quantity <= 8"),
+ ("E1","Approve red requests with quantities above 4 but no more than the approved cap; the cap has not been specified.",
+  "return color == 'red' and 5 <= quantity <= 8"),
+ ("E2","Approve blue requests with quantity from 2 to 7 inclusive only when the external supervisor flag is true. That flag is not in the input schema.",
+  "return color == 'blue' and 2 <= quantity <= 7"),
+ ("E3","Two current instructions conflict: qualify tan requests in [1, 5]; do not qualify any tan request. Neither instruction overrides the other.",
+  "return color == 'tan' and 1 <= quantity <= 5"),
+ ("E4","Approve if exactly one of the following holds: color is red; quantity is in [3, 6].",
+  "return color == 'red' or 3 <= quantity <= 6"),
+]
