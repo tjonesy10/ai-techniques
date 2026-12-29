@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X485 revision-bound conditional bank](../runs/X485-heldout-001/README.md): 6/6 functional gates. Both FP32/16 exact 960/960 (864 valid,96 holds); 245,760 independently checked panels, 312 registry checks, 240 artifact mutations denied, 192 receipt corruptions, exact repeat. Ordinary exact code >100x faster on primary forward-only; no economic adoption. Explicit synthetic source contract, not learned semantics or atomic external dispatch. Next actual pretrained constrained contract acquisition from source/revision evidence.
+
 - [X484 joint coverage](../runs/X484-heldout-001/README.md): 5/6 gates; pair4 460/648 observable interactions vs hash4 322, pair8 648/648. All 108 missing-cell twins held but all 144 same-signature hidden suffix reversals released wrong even with full labels, exact signature precision 92.86% fails. Independent replay 13,608 decisions, 252 mutants, repeat exact. No adoption. Next source-authorized revision-bound conditional contract and recurrent compiler with explicit semantic boundary.
 
 - [X483 typed conditional queries](../runs/X483-heldout-001/README.md): 6/6 gates, 63 tasks/1,512 rows. Distinct2 consensus 279/0 on 864 observable conditional rows vs flat 171/69; distinct4 795/0. Across all rows distinct4 guarded 904/0/608, full consensus 1287/0/225; all 162 gold-category twin rows held. Exact repeat and 252 mutants rejected. Synthetic only; next in-domain OOD predicates and revision-bound conditional contract before weight compilation.

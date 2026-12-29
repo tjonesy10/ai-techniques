@@ -1,0 +1,104 @@
+{
+  "audit": {
+    "cpu_s": 3.55052982,
+    "digest": "725a0e6f88d3d43be8eb2981805af1ae95157d55083851bf93e81ecc892fc350",
+    "gate_checks": 312,
+    "panels": 245760,
+    "receipt_mutants": 192,
+    "rows": 1920,
+    "rss_kib": 25344,
+    "valid": 1728
+  },
+  "economic_adoption": false,
+  "gates": {
+    "cost": true,
+    "independent": true,
+    "output": true,
+    "panel": true,
+    "registry": true,
+    "sample": true
+  },
+  "primary": {
+    "core_bytes": {
+      "float16": 774,
+      "float32": 1548
+    },
+    "counts": {
+      "float16_bank_bytes": 39984,
+      "float16_gate_checks": 156,
+      "float16_gate_pass": 156,
+      "float16_held": 96,
+      "float16_matched": 960,
+      "float16_mutants_changed": 120,
+      "float16_mutants_denied": 120,
+      "float16_rows": 960,
+      "float32_bank_bytes": 79968,
+      "float32_gate_checks": 156,
+      "float32_gate_pass": 156,
+      "float32_held": 96,
+      "float32_matched": 960,
+      "float32_mutants_changed": 120,
+      "float32_mutants_denied": 120,
+      "float32_rows": 960
+    },
+    "cpu_s": 8.711759842000001,
+    "digest": "725a0e6f88d3d43be8eb2981805af1ae95157d55083851bf93e81ecc892fc350",
+    "rss_kib": 31044,
+    "timing_s": {
+      "float16_compile": 0.0,
+      "float16_encode": 0.009445930999999241,
+      "float16_exact": 0.003932675000000607,
+      "float16_forward": 0.602224660000001,
+      "float16_mutations": 3.614467545000003,
+      "float16_registry": 0.06679934099999851,
+      "float32_compile": 0.01877239400000008,
+      "float32_encode": 0.018621853000000188,
+      "float32_exact": 0.004541686999999683,
+      "float32_forward": 0.4951355590000005,
+      "float32_mutations": 3.6240070490000003,
+      "float32_registry": 0.030052878000000838
+    }
+  },
+  "repeat": {
+    "core_bytes": {
+      "float16": 774,
+      "float32": 1548
+    },
+    "counts": {
+      "float16_bank_bytes": 39984,
+      "float16_gate_checks": 156,
+      "float16_gate_pass": 156,
+      "float16_held": 96,
+      "float16_matched": 960,
+      "float16_mutants_changed": 120,
+      "float16_mutants_denied": 120,
+      "float16_rows": 960,
+      "float32_bank_bytes": 79968,
+      "float32_gate_checks": 156,
+      "float32_gate_pass": 156,
+      "float32_held": 96,
+      "float32_matched": 960,
+      "float32_mutants_changed": 120,
+      "float32_mutants_denied": 120,
+      "float32_rows": 960
+    },
+    "cpu_s": 8.176493483,
+    "digest": "725a0e6f88d3d43be8eb2981805af1ae95157d55083851bf93e81ecc892fc350",
+    "rss_kib": 31040,
+    "timing_s": {
+      "float16_compile": 0.016797078999999826,
+      "float16_encode": 0.02208412099999979,
+      "float16_exact": 0.003999474000000447,
+      "float16_forward": 0.6559367340000017,
+      "float16_mutations": 3.908923075999999,
+      "float16_registry": 0.03198686800000017,
+      "float32_compile": 0.0040051619999998955,
+      "float32_encode": 0.01990864699999964,
+      "float32_exact": 0.011897590999999874,
+      "float32_forward": 0.39108503800000005,
+      "float32_mutations": 2.840011981,
+      "float32_registry": 0.026578069999999898
+    }
+  },
+  "synthetic_only": true
+}
