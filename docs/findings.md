@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 496 |
+| `experiments` | 497 |
 | `discoveries` | 67 |
 | `runs` | 491 |
-| `preregistrations` | 496 |
+| `preregistrations` | 497 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 496 (8 planned, 61 development completed, 47 held-out completed). Runs: 491 (480 completed, 10 aborted).
+Experiments: 497 (9 planned, 61 development completed, 47 held-out completed). Runs: 491 (480 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -556,3 +556,4 @@ A negative result is retained; it is not a missing experiment.
 | X494 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q12 Self-impro… | Exact real FP64 learned head, FP32 head, unguarded int8/int4 sign | Certified finite-precision weight-space output-head compilation | completed | not recorded | RUN-X494-replay-001 |
 | X495 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q12 Self-impro… | X494 global int4/int8, block int4/int8, exact learned FP64 reference | Progressive certified weight-space readout | completed | not recorded | RUN-X495-stress-001 |
 | X496 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Exact ordinary stack, cold compile FP32, cached FP32/FP16, unsafe capacity blind diagnostic | Persistent recurrent skill deployment on BIG-bench Dyck text tasks | completed | not recorded | RUN-X496-heldout-001 |
+| X497 | — | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Exact canonical only; compact proposal; applicability gate; simulated explicit confirmation gate | Mixed external text specialist routing and authority confirmation | planned | — | planned; no run |
