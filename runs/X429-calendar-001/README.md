@@ -5,7 +5,8 @@
 | UTC date | Observation | Independent result |
 |---|---|---|
 | 2026-12-28 | [Day 0](2026-12-28.json), 07:32:39 UTC | 428 experiments, 413 completed runs, 162 explicitly independent-outcome-check runs, no dangling/undeclared run links or missing preregistration IDs. Full and incremental exact; three corruption controls rejected. |
-| Dec 29–Jan 3 | Pending | One daily receipt each, never backfill. |
+| 2026-12-29 | [Day 1](2026-12-29.json), 07:35:23 UTC | 471 experiments, 456 completed runs, 205 explicitly independent-outcome-check runs, 43 additions, no changed/removed rows or link/preregistration gaps. Exact full/incremental/repeat; three corruptions rejected. |
+| Dec 30–Jan 3 | Pending | One daily receipt each, never backfill. |
 | Jan 4 | Pending | Closing capture >=168 hours after first. |
 
 Both arms computed 428 rows on day 0; fresh-process CPU 0.243/0.202 seconds (full/incremental), approximately 29 MiB peak RSS. These cold singleton measurements are not evidence of a sustained efficiency gain. Same-day duplicate invocation rejected, unchanged receipt. No measured power or paid resources. Changes after preregistration remain excluded only for X429 itself; every other experiment is monitored. The typed report does not assert that claims are true or that legacy verification prose is false.
@@ -21,3 +22,5 @@ python3 tools/x429_calendar_day.py
 It compares exact source bytes to current upstream main, uses only the previous committed receipt, independently audits each new report, and refuses same-date replacement. Commit the new receipt and update this table; report actual missing dates and failures. Do not run it on every 30-minute wake if today already has an accepted receipt. Use later wakes for W2/other useful work. After the Jan 4 closing observation, compute the complete elapsed-time, quality and efficiency gates, append the completed run and update experiment status. No claim of seven elapsed days before the closing receipt. Source commit and file hashes allow independent replay, but reconstructed historical snapshots do not count as live observations.
 
 Day 0 repository checks: 378/378 unit tests passed, corpus 3,660 records valid, 51 pinned resources valid, preregistration and generated findings/frontier/site/link/diff checks passed. The receipt SHA256 is `898b56ac83321da3eb5c86c0c782310f2310acb6b67607ce1fa48ad7bf2e98b1`. The reported CPU is per isolated projection process including startup and output write; audit and Git acquisition costs are shared and not included in the arm CPU ratio. The receipt acquisition/completion timestamps cover overall orchestration wall time. The previous accepted checkpoint and Git history remain trusted; this is not a proof against a malicious repository rewrite.
+
+Day 1: recomputed 43/471 (9.13%) versus 471/471 full; isolated process CPU 0.327021 vs 0.316660 seconds (repeat 0.236026), peak RSS 31,100 vs 31,456 KiB. Three corruptions rejected, exact repeat; timing noise dominates and no efficiency conclusion before the closing receipt. Source commit eef786add9e0d0d0ce90789abff69e095da3c9c6. Receipt SHA256 `4b9dbe7cf1882093cecdfc439c2a2caa2003852047caba650ab628fa134afdde`.
