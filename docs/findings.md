@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 490 |
+| `experiments` | 491 |
 | `discoveries` | 66 |
-| `runs` | 485 |
-| `preregistrations` | 490 |
+| `runs` | 486 |
+| `preregistrations` | 491 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 490 (8 planned, 61 development completed, 47 held-out completed). Runs: 485 (474 completed, 10 aborted).
+Experiments: 491 (8 planned, 61 development completed, 47 held-out completed). Runs: 486 (475 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -550,3 +550,4 @@ A negative result is retained; it is not a missing experiment.
 | X488 | C | — | Q02 Architecture; Q03 Memory; Q06 Continual learning; Q13 Computational and ope… | Full authenticated snapshot reconstruction and direct exact comparison | Complete source revision certificates | completed | not recorded | RUN-X488-heldout-001 |
 | X489 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Latest-turn and first-assignment typed baselines; independent literal source domain oracle | Public source-grounded contract paths | completed | not recorded | RUN-X489-heldout-001 |
 | X490 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Literal explicit clause matcher; same Dory latest turn and flipped option labels | Dory prose contract path acquisition | completed | not recorded | RUN-X490-heldout-001 |
+| X491 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Same Dory opaque options and flipped semantic order; strict phrase matcher; native Python predicates | Named single-slot Dory predicate acquisition and recurrent bank | completed | not recorded | RUN-X491-heldout-001 |
