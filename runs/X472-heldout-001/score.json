@@ -1,0 +1,63 @@
+{
+  "loads": {
+    "loop1": [
+      {
+        "cpu_s": 1.99715,
+        "wall_s": 2.00185
+      },
+      {
+        "cpu_s": 0.803866,
+        "wall_s": 0.804807
+      }
+    ],
+    "loop2": [
+      {
+        "cpu_s": 0.991595,
+        "wall_s": 0.991685
+      },
+      {
+        "cpu_s": 0.594812,
+        "wall_s": 0.594835
+      }
+    ]
+  },
+  "metrics": {
+    "factor": {
+      "attempted": 12,
+      "invalid": 0,
+      "multi_exact": 0,
+      "supported_exact": 2,
+      "unsupported_held": 4,
+      "wrong": 1
+    },
+    "flat": {
+      "attempted": 12,
+      "invalid": 0,
+      "multi_exact": 0,
+      "supported_exact": 2,
+      "unsupported_held": 4,
+      "wrong": 1
+    },
+    "loop1": {
+      "attempted": 12,
+      "invalid": 2,
+      "multi_exact": 0,
+      "supported_exact": 0,
+      "unsupported_held": 2,
+      "wrong": 8
+    },
+    "loop2": {
+      "attempted": 12,
+      "invalid": 2,
+      "multi_exact": 0,
+      "supported_exact": 0,
+      "unsupported_held": 0,
+      "wrong": 8
+    }
+  },
+  "receipt_sha256": "8a088a63099892d78ac02faa50517e29786115fd527efade61edf4cf3390ae71",
+  "repeat_matches": {
+    "loop1": 12,
+    "loop2": 12
+  }
+}

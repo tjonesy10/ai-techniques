@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X472 Dory MALLS loop depth](../runs/X472-heldout-001/README.md): 48 actual generations, both depths 0/8 supported and 8 wrong executable; unsupported held 2/4 vs 0/4. Flat/factor each 2/8 supported, 4/4 holds, one wrong. 22 candidate traces independently exact, repeat and two corruptions checked; three gates, no adoption. Two-loop primary CPU 1423s vs 1070s. Next independently grounded binding/clarification and X471 stable clamp.
+
 - [Dory scoped runtime review](dory-runtime-review.md): reviewed fork diff and reachable build paths, verified official toolchain and GGUF hashes, built CPU-only library and local probe, passed one/two-loop constrained capital-city smoke. No paid compute or package-manager installs. Temporary local build; X472 fresh MALLS depth test frozen.
 
 - [X471 compact attention addresses](../runs/X471-heldout-001/README.md): primary strict FP32 state failure at n512. Unchanged diagnostic 448/648 exact, 200 failures; 90.625% n64 bank reduction; 3 digest corruptions rejected, repeat exact, two gates. Cancellation in saturated ReLU subtraction yields 0.9999998807907104. Next stable clamp regression then fresh disjoint test. No adoption.
