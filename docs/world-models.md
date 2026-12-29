@@ -15,6 +15,8 @@ Separate seven contracts:
 
 A model can operate over typed object state, a neural latent, or both. Ideally a learned parser identifies candidate facts/actions from text, exact state/belief machinery tracks stable invariants, a learned residual predictor handles unknown dynamics, and a planner selects cheap actions. A verifier checks actual effects against source records. This is an architecture hypothesis, not a requirement to use every component.
 
+For the causal evaluation track, see [causal evaluation benchmarks](causal-evaluation-benchmarks.md): identification, numerical estimation, graph encoding, and abstention are separate acceptance tests.
+
 ## Families to compare
 
 | Family | Representation and update | What to investigate |

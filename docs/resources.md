@@ -331,3 +331,7 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - [Rulings decision ledger](rulings-decision-ledger.md): pinned MIT implementation, original answer and supersession records, retrieval and integrity limitations; candidate source interface for the existing verified memory gate, not an authority system.
 
 - [Tortoise](https://github.com/daniel-ospina/tortoise/tree/955f50aaf8f7c17a6b5b9d08e7a222f4e9635d19): [epistemic graph review](tortoise-epistemic-graph.md), source-linked beliefs, copy-aware evidence, lifecycle/revision, multi-agent memory and explicit partial-graph refusal. BSL server, Apache client; no deployment or reproduction.
+
+## Causal evaluation benchmark suite (2026-12-29)
+
+See [causal evaluation benchmarks](causal-evaluation-benchmarks.md) for eight primary paper reviews, two further scope references, pinned CausalReasoningBenchmark, CLadder and Corr2Cause metadata, and staged graph/real-data evaluation designs. License review and independent label audit required before use.
