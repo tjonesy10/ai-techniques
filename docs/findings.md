@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 136 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 462 |
+| `experiments` | 463 |
 | `discoveries` | 59 |
-| `runs` | 457 |
-| `preregistrations` | 462 |
+| `runs` | 458 |
+| `preregistrations` | 463 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 462 (8 planned, 61 development completed, 47 held-out completed). Runs: 457 (446 completed, 10 aborted).
+Experiments: 463 (8 planned, 61 development completed, 47 held-out completed). Runs: 458 (447 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -522,3 +522,4 @@ A negative result is retained; it is not a missing experiment.
 | X460 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Unchecked singleton, random and shortlex exhaustive validation | Bounded challenger-based conformance before neural program admission | completed | not recorded | RUN-X460-dev-001 |
 | X461 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Cold full-family max-min active selection; staged discovery that resets on mismatch. | Evidence reuse and cost-aware hypothesis-family expansion | completed | not recorded | RUN-X461-dev-001 |
 | X462 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Untrusted nearest guess, passive source resolution, full trusted source scan. | Source-bound uncertain observation synthesis | completed | not recorded | RUN-X462-dev-001 |
+| X463 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Stale program, blind evidence reuse, cold active re-identification. | Revision-aware repair of compiled behavioral specialists | completed | not recorded | RUN-X463-dev-001 |

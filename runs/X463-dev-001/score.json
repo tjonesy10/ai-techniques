@@ -1,0 +1,195 @@
+{
+  "altered_block": 56,
+  "bank_cpu_s": 0.9237479229999999,
+  "bank_sha256": "c30d54c953ee537b80b5df80787a0a6162254ef55cfe3c8ee3121a23f0c49bb5",
+  "bound_block": 8,
+  "cases": 56,
+  "compile_cpu_s": 0.28042947199999757,
+  "compiled_count": 384,
+  "cpu_s": 3.942433664,
+  "gates": {
+    "audit_repeat": true,
+    "bank_and_cohort": true,
+    "compiled_exact": true,
+    "repair_exact": true,
+    "reuse_cost": true,
+    "stale_revoked_held": true
+  },
+  "groups": {
+    "nochange": {
+      "blind": {
+        "correct": 12,
+        "cpu_s": 0.011543855999999408,
+        "false": 0,
+        "hold": 0,
+        "reads": 0,
+        "released": 0,
+        "retained": 194,
+        "symbols": 0
+      },
+      "cold": {
+        "correct": 12,
+        "cpu_s": 0.11324047100000012,
+        "false": 0,
+        "hold": 0,
+        "reads": 194,
+        "released": 0,
+        "retained": 0,
+        "symbols": 783
+      },
+      "guarded": {
+        "correct": 12,
+        "cpu_s": 0.011568583000000743,
+        "false": 0,
+        "hold": 0,
+        "reads": 21,
+        "released": 12,
+        "retained": 159,
+        "symbols": 63
+      },
+      "stale": {
+        "correct": 12,
+        "cpu_s": 2.7991000000060495e-05,
+        "false": 0,
+        "hold": 0,
+        "reads": 0,
+        "released": 0,
+        "retained": 0,
+        "symbols": 0
+      }
+    },
+    "output": {
+      "blind": {
+        "correct": 0,
+        "cpu_s": 0.03758791099999903,
+        "false": 18,
+        "hold": 0,
+        "reads": 0,
+        "released": 0,
+        "retained": 288,
+        "symbols": 0
+      },
+      "cold": {
+        "correct": 18,
+        "cpu_s": 0.4280006730000001,
+        "false": 0,
+        "hold": 0,
+        "reads": 299,
+        "released": 0,
+        "retained": 0,
+        "symbols": 1153
+      },
+      "guarded": {
+        "correct": 18,
+        "cpu_s": 0.04872830599999989,
+        "false": 0,
+        "hold": 0,
+        "reads": 125,
+        "released": 18,
+        "retained": 179,
+        "symbols": 457
+      },
+      "stale": {
+        "correct": 0,
+        "cpu_s": 6.466499999913111e-05,
+        "false": 18,
+        "hold": 0,
+        "reads": 0,
+        "released": 0,
+        "retained": 0,
+        "symbols": 0
+      }
+    },
+    "revoked": {
+      "blind": {
+        "correct": 0,
+        "cpu_s": 0.0160957439999998,
+        "false": 8,
+        "hold": 0,
+        "reads": 0,
+        "released": 0,
+        "retained": 126,
+        "symbols": 0
+      },
+      "cold": {
+        "correct": 0,
+        "cpu_s": 0.12954903099999981,
+        "false": 8,
+        "hold": 0,
+        "reads": 147,
+        "released": 0,
+        "retained": 0,
+        "symbols": 559
+      },
+      "guarded": {
+        "correct": 0,
+        "cpu_s": 0.024522749999999593,
+        "false": 8,
+        "hold": 0,
+        "reads": 99,
+        "released": 0,
+        "retained": 51,
+        "symbols": 387
+      },
+      "stale": {
+        "correct": 0,
+        "cpu_s": 3.5752000000943696e-05,
+        "false": 8,
+        "hold": 0,
+        "reads": 0,
+        "released": 0,
+        "retained": 0,
+        "symbols": 0
+      }
+    },
+    "transition": {
+      "blind": {
+        "correct": 0,
+        "cpu_s": 0.024838540000000187,
+        "false": 18,
+        "hold": 0,
+        "reads": 0,
+        "released": 0,
+        "retained": 287,
+        "symbols": 0
+      },
+      "cold": {
+        "correct": 18,
+        "cpu_s": 0.24943932700000104,
+        "false": 0,
+        "hold": 0,
+        "reads": 301,
+        "released": 0,
+        "retained": 0,
+        "symbols": 1208
+      },
+      "guarded": {
+        "correct": 18,
+        "cpu_s": 0.02895680500000042,
+        "false": 0,
+        "hold": 0,
+        "reads": 121,
+        "released": 18,
+        "retained": 187,
+        "symbols": 454
+      },
+      "stale": {
+        "correct": 0,
+        "cpu_s": 6.0299000001595715e-05,
+        "false": 18,
+        "hold": 0,
+        "reads": 0,
+        "released": 0,
+        "retained": 0,
+        "symbols": 0
+      }
+    }
+  },
+  "initial_cpu_s": 0.8793260360000008,
+  "peak_rss_kib": 72916,
+  "receipt_sha256": "767dbfa4217d821810b98a79a02b0b4eb75fd199d66b2746e12424d459c721e9",
+  "repeat_byte_identical": true,
+  "source_block": 1214,
+  "stale_block": 56,
+  "wall_s": 3.954062711000006
+}
