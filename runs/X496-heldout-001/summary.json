@@ -1,0 +1,147 @@
+{
+  "results": {
+    "1": {
+      "direct": {
+        "cpu_s": 0.0032023630000000136,
+        "accepted": 181
+      },
+      "artifact": {
+        "32": {
+          "bytes": 1170,
+          "sha256": "4ee289e13c3d9818b64fd9a5db8109a8fad0e3cbfeb80576de08335af1e8aeaf"
+        },
+        "16": {
+          "bytes": 588,
+          "sha256": "4d5a112b2ea0c2eeff7ce2cc9343dcf1be0867f2e989cc31513a0c0f7a9a0588"
+        }
+      },
+      "32": {
+        "cpu_s": 1.127808597,
+        "compile_and_publish_cpu_s": 0.004278206000000007,
+        "accepted": 181,
+        "trace_checks": 6478,
+        "rejected_outcome_mutations": 362
+      },
+      "16": {
+        "cpu_s": 1.2026900710000001,
+        "compile_and_publish_cpu_s": 0.0018511420000000278,
+        "accepted": 181,
+        "trace_checks": 6478,
+        "rejected_outcome_mutations": 362
+      },
+      "cold32": {
+        "cpu_s": 1.11502949,
+        "accepted": 181
+      },
+      "capacity_blind": {
+        "wrong_release": 0,
+        "missed_supported": 0
+      }
+    },
+    "2": {
+      "direct": {
+        "cpu_s": 0.0038445540000000555,
+        "accepted": 256
+      },
+      "artifact": {
+        "32": {
+          "bytes": 13266,
+          "sha256": "ae1769a434a8a1be03bc76a896444bdbc26f49f8a550d33879eafbcef1196e15"
+        },
+        "16": {
+          "bytes": 6636,
+          "sha256": "02a50b1665dbf86df0d502b4ced945476ae5b5e7a80c0b13cb8eda4332915d79"
+        }
+      },
+      "32": {
+        "cpu_s": 0.9305859700000001,
+        "compile_and_publish_cpu_s": 0.0021394390000000207,
+        "accepted": 256,
+        "trace_checks": 6478,
+        "rejected_outcome_mutations": 512
+      },
+      "16": {
+        "cpu_s": 1.174764365999999,
+        "compile_and_publish_cpu_s": 0.0012149799999994215,
+        "accepted": 256,
+        "trace_checks": 6478,
+        "rejected_outcome_mutations": 512
+      },
+      "cold32": {
+        "cpu_s": 1.13112161,
+        "accepted": 256
+      },
+      "capacity_blind": {
+        "wrong_release": 0,
+        "missed_supported": 75
+      }
+    },
+    "3": {
+      "direct": {
+        "cpu_s": 0.002345544999999838,
+        "accepted": 93
+      },
+      "artifact": {
+        "32": {
+          "bytes": 498,
+          "sha256": "8fc97ff62c878f40982af1a08a49f3191bc4b2d847b7a7714ac7bdc902204335"
+        },
+        "16": {
+          "bytes": 252,
+          "sha256": "4b3a338b9bca1760d3359958f1cb9f0f6a5c658fae4c1a854263c680b92b3e10"
+        }
+      },
+      "32": {
+        "cpu_s": 0.9822111069999995,
+        "compile_and_publish_cpu_s": 0.001151144999999687,
+        "accepted": 93,
+        "trace_checks": 6478,
+        "rejected_outcome_mutations": 186
+      },
+      "16": {
+        "cpu_s": 1.0254388170000004,
+        "compile_and_publish_cpu_s": 0.0013167799999997953,
+        "accepted": 93,
+        "trace_checks": 6478,
+        "rejected_outcome_mutations": 186
+      },
+      "cold32": {
+        "cpu_s": 1.0127084159999988,
+        "accepted": 93
+      },
+      "capacity_blind": {
+        "wrong_release": 88,
+        "missed_supported": 0
+      }
+    }
+  },
+  "source_disagreements": [],
+  "artifact_mutations_rejected": 48,
+  "receipt_count": 2112,
+  "repeat_exact": true,
+  "artifact_digests": {
+    "1-32": "4ee289e13c3d9818b64fd9a5db8109a8fad0e3cbfeb80576de08335af1e8aeaf",
+    "1-16": "4d5a112b2ea0c2eeff7ce2cc9343dcf1be0867f2e989cc31513a0c0f7a9a0588",
+    "2-32": "ae1769a434a8a1be03bc76a896444bdbc26f49f8a550d33879eafbcef1196e15",
+    "2-16": "02a50b1665dbf86df0d502b4ced945476ae5b5e7a80c0b13cb8eda4332915d79",
+    "3-32": "8fc97ff62c878f40982af1a08a49f3191bc4b2d847b7a7714ac7bdc902204335",
+    "3-16": "4b3a338b9bca1760d3359958f1cb9f0f6a5c658fae4c1a854263c680b92b3e10"
+  },
+  "db_bytes": 12288,
+  "accepted": 530,
+  "cached32_cpu_s": 3.0406056739999996,
+  "cold32_cpu_s": 3.258859515999999,
+  "direct_cpu_s": 0.009392461999999907,
+  "cached_over_direct": 323.72829126165533,
+  "cached_over_cold": 0.9330275389508385,
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+  ],
+  "cpu_s": 19.272448674,
+  "rss_kib": 36704
+}

@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X496 durable recurrent bracket skill](../runs/X496-heldout-001/README.md): 4/6 gates; all 256 external BIG-bench reference rows, 2,112 independently audited receipts, 38,868 exact state checks at FP32/16, 48 payload corruptions and 32 receipt mutations rejected. Synthetic capacity contract changes: blind reuse misses 75 and offers 88 disallowed; revision-bound bank holds correctly. Cached neural CPU 323.73x direct; no adoption. Next fresh mixed text with uncertain intent; exact route and model fallback, verified contract and revision changes.
+
 - [X495 progressive readout](../runs/X495-stress-001/README.md): 4/6 gates; 1,600 independent rational numerical observations, 42 altered artifacts rejected, no incorrect reference-sign releases. Block8 288/320 vs global8 263/320; progressive 277/320, 252 refinements, no cost or adoption win. Synthetic vectors, actual X494 fitted heads, no new real-model inference. Stop isolated head compression tuning; next durable specialist router with revision-bound verified skills and fresh external text inputs.
 
 - [X494 compact weight-space heads](../runs/X494-replay-001/README.md): 4/6 gates. 704 exact rational score/guard observations; zero reference-wrong releases; 32 mutated artifacts rejected. Depth 1: int8 31/48 guarded, int4 0/48; Depth 2: int8 16/48 guarded, int4 0/48; no head-level adoption. Exact reference fidelity not label correctness; no backbone change. Next fresh independent task and efficient skill registry.
