@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [10:30 alphaXiv scan](research-scans/2026-12-29-1030.md): seven primary reviews; WSP gains often repair format rather than reasoning, constrained decoding matches all seven nonempty small-Qwen edits. U-Loop budget-matched schedules and tool-call recurrence merit precise testing. Next human-annotated binding transfer; preserve content-level controls and editor cost.
+
 - [X477 typed binding stack](../runs/X477-heldout-001/README.md): 6/6 functional gates: all 128 valid traces exact at FP32 and FP16, all 128 malformed held, 9040 panels per precision, 8 weight faults detected, 384 independent trace checks and exact repeat. Candidate two-arm execution ~88x exact stack CPU; no economic adoption. Next external language grounding.
 
 - [X476 local binding](../runs/X476-heldout-001/README.md): 6/6 gates for bounded COGS candidate frontend; 2999/3000 disjoint test vs 2880 whole sentence cascade, 17993/18000 lexical and 2985/3000 structural on already-seen gen diagnostic; 2999/3000 at each of three nested depths; zero wrong typed outputs. 33000 independently recounted rows, exact repeats. No neural claim; next compile typed recurrence contract.
