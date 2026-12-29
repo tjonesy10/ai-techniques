@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 494 |
+| `experiments` | 495 |
 | `discoveries` | 67 |
-| `runs` | 489 |
-| `preregistrations` | 494 |
+| `runs` | 490 |
+| `preregistrations` | 495 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 494 (8 planned, 61 development completed, 47 held-out completed). Runs: 489 (478 completed, 10 aborted).
+Experiments: 495 (8 planned, 61 development completed, 47 held-out completed). Runs: 490 (479 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -554,3 +554,4 @@ A negative result is retained; it is not a missing experiment.
 | X492 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q12 Self-impro… | Majority, orderless closed-form ridge, gated additive frozen-base patch, joint order-sensitive refit | PAWS-Wiki representation bottleneck and gated additive weight repair | completed | not recorded | RUN-X492-heldout-001 |
 | X493 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q12 Self-impro… | Exact-inventory tie; matched X492 order features ridge; prior X492 full-train joint coefficients; identical Dory one-loop vs two-loop reado… | Actual Dory output embedding separability of PAWS mixed-label inventory pairs | completed | not recorded | RUN-X493-heldout-001 |
 | X494 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q12 Self-impro… | Exact real FP64 learned head, FP32 head, unguarded int8/int4 sign | Certified finite-precision weight-space output-head compilation | completed | not recorded | RUN-X494-replay-001 |
+| X495 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q12 Self-impro… | X494 global int4/int8, block int4/int8, exact learned FP64 reference | Progressive certified weight-space readout | completed | not recorded | RUN-X495-stress-001 |
