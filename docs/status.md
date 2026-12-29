@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X504 frozen-model specialist admission](../runs/X504-heldout-001/README.md): actual pinned SmolLM2 135M reads 42/48 facts but 7/48 math; frozen >=29/48 each gate fails, no lesion or keep-only interventions. 120 source/token recounts, 480 controls, exact repeated predictions/masks. No necessity/sufficiency claim. Next competent checkpoint or fresh independently defined arithmetic task format, then norm-matched lesions and physically narrow SwiGLU.
+
 - [X503 unseen program-family test prioritization](../runs/X503-heldout-001/README.md): 4/5 gates. 132 fresh software projects, 99,883 distinct selected descriptions, recorded execution gold; full source-conditioned scorer +0.067pp macro (95% CI −0.248 to +0.419pp), 19,232 vs 19,178 failures at 25,025 tests. 2,112 independent rank/recounts, 8,448 control rejections and exact repeat. No adoption; stop tuning shallow source proxies. Next independently executable test-cost/trace fixtures or weight-space sufficiency.
 
 - [RouterEval source safety audit](research-scans/2026-12-29-routereval-source-audit.md): pinned score/prompt archives and a metadata-selected individual trace contain Python pickle; exact hashes checked, no unpickling or outcomes read. Seek safe serialized source or bounded data-only decoder. Continue independent program-family test prioritization in safe SWE-Decision Parquet. Full pinned-dependency regression: 520 tests passed.
