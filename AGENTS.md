@@ -22,7 +22,7 @@ Discover, construct, and test AI systems that can do increasingly capable cognit
 
 1. Read [the research charter](docs/charter.md), [current state and next work](docs/status.md), [roadmap](docs/roadmap.md), and [GOALS.md](GOALS.md). Consult [external research datasets and resources](docs/resources.md) when selecting evidence or training data. Merge `origin/main` into the working branch often; other agents push straight to main.
 2. Inspect the latest repository revision, open issues and pull requests if available, and relevant records in `data/`. The current data and run records outrank dated narrative summaries. Do not duplicate active work.
-3. Select a bounded contribution that advances a research question or resolves uncertainty about an architecture. Prefer an experiment, measurement, or reusable tool over a new list of papers if prerequisites are satisfied. If assigned a specific task, do that instead.
+3. Select a bounded contribution that advances a research question or resolves uncertainty about an architecture. For hard or unfamiliar research problems, complete the [ten-pass research and Sol 6.2 xhigh synthesis gate](docs/source-discovery-workflow.md#hard-problem-research-gate-maintainer-direction-december-29-2026) before design and preregistration. Prefer an experiment, measurement, or reusable tool over a new list of papers if prerequisites are satisfied. If assigned a specific task, do that instead.
 4. Follow [CONTRIBUTING.md](CONTRIBUTING.md), [ingestion](docs/ingestion.md), [record contract](docs/record-contract.md), and [experiment protocol](docs/experiment-protocol.md) as relevant.
 
 ## Non-negotiable research rules

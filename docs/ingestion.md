@@ -8,6 +8,8 @@
 4. If MCP is not available, use original arXiv/publisher sources, mark the actual route, and do not bypass access restrictions. Initial seed used original arXiv sources after an access denial. The official ChatGPT alphaXiv connector subsequently authenticated and discovery, PDF queries and implementation lookup succeeded. See data/discoveries.jsonl for search provenance. Do not retry denied access without corrected authorization.
 5. Verify referenced code/model/data, pin commits or versions and licenses when available. A linked artifact is not a runnable artifact.
 
+For difficult or unfamiliar targets, follow the [bounded source-discovery workflow](source-discovery-workflow.md): vary search paths, use primary-source link graphs, and compare unique verified findings rather than link counts.
+
 ## Extract and challenge
 
 Write one record per mechanism and reported result as appropriate. Capture exact locator and conditions, metric units, baseline, sample size, measurement boundary, limitations and artifacts. Mark abstract-only screen versus selected full-text inspection. Missing numbers remain null. Separate what authors measured from estimated claims, our interpretation and hypotheses for combinations.
