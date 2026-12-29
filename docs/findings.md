@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 487 |
+| `experiments` | 488 |
 | `discoveries` | 66 |
-| `runs` | 482 |
-| `preregistrations` | 487 |
+| `runs` | 483 |
+| `preregistrations` | 488 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 487 (8 planned, 61 development completed, 47 held-out completed). Runs: 482 (471 completed, 10 aborted).
+Experiments: 488 (8 planned, 61 development completed, 47 held-out completed). Runs: 483 (472 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -547,3 +547,4 @@ A negative result is retained; it is not a missing experiment.
 | X485 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Ordinary exact typed interpreter and current source registry | Source-bound recurrent conditional bank | completed | not recorded | RUN-X485-heldout-001 |
 | X486 | C | — | Q02 Architecture; Q03 Memory; Q06 Continual learning; Q13 Computational and ope… | Narrow regex holds outside explicit grammar; typed truth set ceiling | Dory source-grounded contract acquisition | completed | not recorded | RUN-X486-heldout-001 |
 | X487 | C | — | Q02 Architecture; Q03 Memory; Q06 Continual learning; Q13 Computational and ope… | Blind prior implementation, clause-only, passive/adaptive membership and full scan | Authoritative clause and counterexample clarification | completed | not recorded | RUN-X487-heldout-001 |
+| X488 | C | — | Q02 Architecture; Q03 Memory; Q06 Continual learning; Q13 Computational and ope… | Full authenticated snapshot reconstruction and direct exact comparison | Complete source revision certificates | completed | not recorded | RUN-X488-heldout-001 |
