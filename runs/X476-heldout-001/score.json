@@ -1,0 +1,804 @@
+{
+  "gates": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+  },
+  "gen": {
+    "audit": {
+      "audit_cpu_s": 1.4537765420000002,
+      "counts": {
+        "disjoint|active_to_passive|cascade": {
+          "exact": 999,
+          "held": 1,
+          "n": 1000
+        },
+        "disjoint|active_to_passive|local_pooled": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|active_to_passive|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|cp_recursion|cascade": {
+          "held": 1000,
+          "n": 1000
+        },
+        "disjoint|cp_recursion|local_pooled": {
+          "exact": 629,
+          "held": 371,
+          "n": 1000
+        },
+        "disjoint|cp_recursion|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|do_dative_to_pp_dative|cascade": {
+          "exact": 900,
+          "held": 100,
+          "n": 1000
+        },
+        "disjoint|do_dative_to_pp_dative|local_pooled": {
+          "exact": 999,
+          "held": 1,
+          "n": 1000
+        },
+        "disjoint|do_dative_to_pp_dative|local_typed": {
+          "exact": 999,
+          "held": 1,
+          "n": 1000
+        },
+        "disjoint|obj_omitted_transitive_to_transitive|cascade": {
+          "exact": 964,
+          "held": 36,
+          "n": 1000
+        },
+        "disjoint|obj_omitted_transitive_to_transitive|local_pooled": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|obj_omitted_transitive_to_transitive|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|obj_pp_to_subj_pp|cascade": {
+          "held": 1000,
+          "n": 1000
+        },
+        "disjoint|obj_pp_to_subj_pp|local_pooled": {
+          "exact": 762,
+          "held": 238,
+          "n": 1000
+        },
+        "disjoint|obj_pp_to_subj_pp|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|obj_to_subj_common|cascade": {
+          "exact": 936,
+          "held": 63,
+          "n": 1000,
+          "wrong": 1
+        },
+        "disjoint|obj_to_subj_common|local_pooled": {
+          "exact": 909,
+          "held": 91,
+          "n": 1000
+        },
+        "disjoint|obj_to_subj_common|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|obj_to_subj_proper|cascade": {
+          "exact": 940,
+          "held": 59,
+          "n": 1000,
+          "wrong": 1
+        },
+        "disjoint|obj_to_subj_proper|local_pooled": {
+          "exact": 933,
+          "held": 67,
+          "n": 1000
+        },
+        "disjoint|obj_to_subj_proper|local_typed": {
+          "exact": 999,
+          "held": 1,
+          "n": 1000
+        },
+        "disjoint|only_seen_as_transitive_subj_as_unacc_subj|cascade": {
+          "exact": 244,
+          "held": 743,
+          "n": 1000,
+          "wrong": 13
+        },
+        "disjoint|only_seen_as_transitive_subj_as_unacc_subj|local_pooled": {
+          "held": 1000,
+          "n": 1000
+        },
+        "disjoint|only_seen_as_transitive_subj_as_unacc_subj|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|only_seen_as_unacc_subj_as_obj_omitted_transitive_subj|cascade": {
+          "exact": 179,
+          "held": 800,
+          "n": 1000,
+          "wrong": 21
+        },
+        "disjoint|only_seen_as_unacc_subj_as_obj_omitted_transitive_subj|local_pooled": {
+          "held": 1000,
+          "n": 1000
+        },
+        "disjoint|only_seen_as_unacc_subj_as_obj_omitted_transitive_subj|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|only_seen_as_unacc_subj_as_unerg_subj|cascade": {
+          "exact": 189,
+          "held": 790,
+          "n": 1000,
+          "wrong": 21
+        },
+        "disjoint|only_seen_as_unacc_subj_as_unerg_subj|local_pooled": {
+          "held": 1000,
+          "n": 1000
+        },
+        "disjoint|only_seen_as_unacc_subj_as_unerg_subj|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|passive_to_active|cascade": {
+          "exact": 959,
+          "held": 41,
+          "n": 1000
+        },
+        "disjoint|passive_to_active|local_pooled": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|passive_to_active|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|pp_dative_to_do_dative|cascade": {
+          "exact": 902,
+          "held": 98,
+          "n": 1000
+        },
+        "disjoint|pp_dative_to_do_dative|local_pooled": {
+          "exact": 999,
+          "held": 1,
+          "n": 1000
+        },
+        "disjoint|pp_dative_to_do_dative|local_typed": {
+          "exact": 999,
+          "held": 1,
+          "n": 1000
+        },
+        "disjoint|pp_recursion|cascade": {
+          "held": 1000,
+          "n": 1000
+        },
+        "disjoint|pp_recursion|local_pooled": {
+          "exact": 985,
+          "held": 15,
+          "n": 1000
+        },
+        "disjoint|pp_recursion|local_typed": {
+          "exact": 985,
+          "held": 15,
+          "n": 1000
+        },
+        "disjoint|prim_to_inf_arg|cascade": {
+          "held": 1000,
+          "n": 1000
+        },
+        "disjoint|prim_to_inf_arg|local_pooled": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|prim_to_inf_arg|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|prim_to_obj_common|cascade": {
+          "held": 1000,
+          "n": 1000
+        },
+        "disjoint|prim_to_obj_common|local_pooled": {
+          "exact": 998,
+          "held": 2,
+          "n": 1000
+        },
+        "disjoint|prim_to_obj_common|local_typed": {
+          "exact": 998,
+          "held": 2,
+          "n": 1000
+        },
+        "disjoint|prim_to_obj_proper|cascade": {
+          "held": 1000,
+          "n": 1000
+        },
+        "disjoint|prim_to_obj_proper|local_pooled": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|prim_to_obj_proper|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|prim_to_subj_common|cascade": {
+          "held": 1000,
+          "n": 1000
+        },
+        "disjoint|prim_to_subj_common|local_pooled": {
+          "exact": 911,
+          "held": 89,
+          "n": 1000
+        },
+        "disjoint|prim_to_subj_common|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|prim_to_subj_proper|cascade": {
+          "held": 1000,
+          "n": 1000
+        },
+        "disjoint|prim_to_subj_proper|local_pooled": {
+          "exact": 939,
+          "held": 61,
+          "n": 1000
+        },
+        "disjoint|prim_to_subj_proper|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|subj_to_obj_common|cascade": {
+          "exact": 923,
+          "held": 77,
+          "n": 1000
+        },
+        "disjoint|subj_to_obj_common|local_pooled": {
+          "exact": 998,
+          "held": 2,
+          "n": 1000
+        },
+        "disjoint|subj_to_obj_common|local_typed": {
+          "exact": 998,
+          "held": 2,
+          "n": 1000
+        },
+        "disjoint|subj_to_obj_proper|cascade": {
+          "exact": 558,
+          "held": 442,
+          "n": 1000
+        },
+        "disjoint|subj_to_obj_proper|local_pooled": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|subj_to_obj_proper|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|unacc_to_transitive|cascade": {
+          "exact": 964,
+          "held": 36,
+          "n": 1000
+        },
+        "disjoint|unacc_to_transitive|local_pooled": {
+          "exact": 1000,
+          "n": 1000
+        },
+        "disjoint|unacc_to_transitive|local_typed": {
+          "exact": 1000,
+          "n": 1000
+        }
+      },
+      "mutation_controls": {
+        "binding": 20978,
+        "predicate": 20978,
+        "role": 20978
+      },
+      "rows": 21000
+    },
+    "counts": {
+      "disjoint|active_to_passive|cascade": {
+        "exact": 999,
+        "held": 1,
+        "n": 1000
+      },
+      "disjoint|active_to_passive|local_pooled": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|active_to_passive|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|cp_recursion|cascade": {
+        "held": 1000,
+        "n": 1000
+      },
+      "disjoint|cp_recursion|local_pooled": {
+        "exact": 629,
+        "held": 371,
+        "n": 1000
+      },
+      "disjoint|cp_recursion|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|do_dative_to_pp_dative|cascade": {
+        "exact": 900,
+        "held": 100,
+        "n": 1000
+      },
+      "disjoint|do_dative_to_pp_dative|local_pooled": {
+        "exact": 999,
+        "held": 1,
+        "n": 1000
+      },
+      "disjoint|do_dative_to_pp_dative|local_typed": {
+        "exact": 999,
+        "held": 1,
+        "n": 1000
+      },
+      "disjoint|obj_omitted_transitive_to_transitive|cascade": {
+        "exact": 964,
+        "held": 36,
+        "n": 1000
+      },
+      "disjoint|obj_omitted_transitive_to_transitive|local_pooled": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|obj_omitted_transitive_to_transitive|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|obj_pp_to_subj_pp|cascade": {
+        "held": 1000,
+        "n": 1000
+      },
+      "disjoint|obj_pp_to_subj_pp|local_pooled": {
+        "exact": 762,
+        "held": 238,
+        "n": 1000
+      },
+      "disjoint|obj_pp_to_subj_pp|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|obj_to_subj_common|cascade": {
+        "exact": 936,
+        "held": 63,
+        "n": 1000,
+        "wrong": 1
+      },
+      "disjoint|obj_to_subj_common|local_pooled": {
+        "exact": 909,
+        "held": 91,
+        "n": 1000
+      },
+      "disjoint|obj_to_subj_common|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|obj_to_subj_proper|cascade": {
+        "exact": 940,
+        "held": 59,
+        "n": 1000,
+        "wrong": 1
+      },
+      "disjoint|obj_to_subj_proper|local_pooled": {
+        "exact": 933,
+        "held": 67,
+        "n": 1000
+      },
+      "disjoint|obj_to_subj_proper|local_typed": {
+        "exact": 999,
+        "held": 1,
+        "n": 1000
+      },
+      "disjoint|only_seen_as_transitive_subj_as_unacc_subj|cascade": {
+        "exact": 244,
+        "held": 743,
+        "n": 1000,
+        "wrong": 13
+      },
+      "disjoint|only_seen_as_transitive_subj_as_unacc_subj|local_pooled": {
+        "held": 1000,
+        "n": 1000
+      },
+      "disjoint|only_seen_as_transitive_subj_as_unacc_subj|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|only_seen_as_unacc_subj_as_obj_omitted_transitive_subj|cascade": {
+        "exact": 179,
+        "held": 800,
+        "n": 1000,
+        "wrong": 21
+      },
+      "disjoint|only_seen_as_unacc_subj_as_obj_omitted_transitive_subj|local_pooled": {
+        "held": 1000,
+        "n": 1000
+      },
+      "disjoint|only_seen_as_unacc_subj_as_obj_omitted_transitive_subj|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|only_seen_as_unacc_subj_as_unerg_subj|cascade": {
+        "exact": 189,
+        "held": 790,
+        "n": 1000,
+        "wrong": 21
+      },
+      "disjoint|only_seen_as_unacc_subj_as_unerg_subj|local_pooled": {
+        "held": 1000,
+        "n": 1000
+      },
+      "disjoint|only_seen_as_unacc_subj_as_unerg_subj|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|passive_to_active|cascade": {
+        "exact": 959,
+        "held": 41,
+        "n": 1000
+      },
+      "disjoint|passive_to_active|local_pooled": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|passive_to_active|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|pp_dative_to_do_dative|cascade": {
+        "exact": 902,
+        "held": 98,
+        "n": 1000
+      },
+      "disjoint|pp_dative_to_do_dative|local_pooled": {
+        "exact": 999,
+        "held": 1,
+        "n": 1000
+      },
+      "disjoint|pp_dative_to_do_dative|local_typed": {
+        "exact": 999,
+        "held": 1,
+        "n": 1000
+      },
+      "disjoint|pp_recursion|cascade": {
+        "held": 1000,
+        "n": 1000
+      },
+      "disjoint|pp_recursion|local_pooled": {
+        "exact": 985,
+        "held": 15,
+        "n": 1000
+      },
+      "disjoint|pp_recursion|local_typed": {
+        "exact": 985,
+        "held": 15,
+        "n": 1000
+      },
+      "disjoint|prim_to_inf_arg|cascade": {
+        "held": 1000,
+        "n": 1000
+      },
+      "disjoint|prim_to_inf_arg|local_pooled": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|prim_to_inf_arg|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|prim_to_obj_common|cascade": {
+        "held": 1000,
+        "n": 1000
+      },
+      "disjoint|prim_to_obj_common|local_pooled": {
+        "exact": 998,
+        "held": 2,
+        "n": 1000
+      },
+      "disjoint|prim_to_obj_common|local_typed": {
+        "exact": 998,
+        "held": 2,
+        "n": 1000
+      },
+      "disjoint|prim_to_obj_proper|cascade": {
+        "held": 1000,
+        "n": 1000
+      },
+      "disjoint|prim_to_obj_proper|local_pooled": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|prim_to_obj_proper|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|prim_to_subj_common|cascade": {
+        "held": 1000,
+        "n": 1000
+      },
+      "disjoint|prim_to_subj_common|local_pooled": {
+        "exact": 911,
+        "held": 89,
+        "n": 1000
+      },
+      "disjoint|prim_to_subj_common|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|prim_to_subj_proper|cascade": {
+        "held": 1000,
+        "n": 1000
+      },
+      "disjoint|prim_to_subj_proper|local_pooled": {
+        "exact": 939,
+        "held": 61,
+        "n": 1000
+      },
+      "disjoint|prim_to_subj_proper|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|subj_to_obj_common|cascade": {
+        "exact": 923,
+        "held": 77,
+        "n": 1000
+      },
+      "disjoint|subj_to_obj_common|local_pooled": {
+        "exact": 998,
+        "held": 2,
+        "n": 1000
+      },
+      "disjoint|subj_to_obj_common|local_typed": {
+        "exact": 998,
+        "held": 2,
+        "n": 1000
+      },
+      "disjoint|subj_to_obj_proper|cascade": {
+        "exact": 558,
+        "held": 442,
+        "n": 1000
+      },
+      "disjoint|subj_to_obj_proper|local_pooled": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|subj_to_obj_proper|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|unacc_to_transitive|cascade": {
+        "exact": 964,
+        "held": 36,
+        "n": 1000
+      },
+      "disjoint|unacc_to_transitive|local_pooled": {
+        "exact": 1000,
+        "n": 1000
+      },
+      "disjoint|unacc_to_transitive|local_typed": {
+        "exact": 1000,
+        "n": 1000
+      }
+    },
+    "eligible_train": 24012,
+    "eval_sha": "d013d9eee0bafc153f8decc85f42814ac97260f84964d980e1e2b84577b82361",
+    "local_pooled_frames": 12,
+    "local_specific_frames": 683,
+    "receipt_sha256": "09ea694d93b2234b7cf348baf015f2f1e9d6a1740a32975e389cab3f61a3428a",
+    "repeat_sha256": "09ea694d93b2234b7cf348baf015f2f1e9d6a1740a32975e389cab3f61a3428a",
+    "repeat_timing": {
+      "fit_cpu_s": 4.64200097,
+      "rss_kib": 124336,
+      "total_cpu_s": 6.6322924279999995
+    },
+    "timing": {
+      "fit_cpu_s": 3.871599314,
+      "rss_kib": 124204,
+      "total_cpu_s": 5.6431958490000005
+    }
+  },
+  "nested": {
+    "audit": {
+      "audit_cpu_s": 1.330833878,
+      "counts": {
+        "disjoint|nested_cp_1|cascade": {
+          "exact": 652,
+          "held": 2345,
+          "n": 3000,
+          "wrong": 3
+        },
+        "disjoint|nested_cp_1|local_pooled": {
+          "exact": 2686,
+          "held": 314,
+          "n": 3000
+        },
+        "disjoint|nested_cp_1|local_typed": {
+          "exact": 2999,
+          "held": 1,
+          "n": 3000
+        },
+        "disjoint|nested_cp_4|cascade": {
+          "held": 3000,
+          "n": 3000
+        },
+        "disjoint|nested_cp_4|local_pooled": {
+          "exact": 2686,
+          "held": 314,
+          "n": 3000
+        },
+        "disjoint|nested_cp_4|local_typed": {
+          "exact": 2999,
+          "held": 1,
+          "n": 3000
+        },
+        "disjoint|nested_cp_8|cascade": {
+          "held": 3000,
+          "n": 3000
+        },
+        "disjoint|nested_cp_8|local_pooled": {
+          "exact": 2686,
+          "held": 314,
+          "n": 3000
+        },
+        "disjoint|nested_cp_8|local_typed": {
+          "exact": 2999,
+          "held": 1,
+          "n": 3000
+        }
+      },
+      "mutation_controls": {
+        "binding": 8997,
+        "predicate": 8997,
+        "role": 8997
+      },
+      "rows": 9000
+    },
+    "counts": {
+      "disjoint|nested_cp_1|cascade": {
+        "exact": 652,
+        "held": 2345,
+        "n": 3000,
+        "wrong": 3
+      },
+      "disjoint|nested_cp_1|local_pooled": {
+        "exact": 2686,
+        "held": 314,
+        "n": 3000
+      },
+      "disjoint|nested_cp_1|local_typed": {
+        "exact": 2999,
+        "held": 1,
+        "n": 3000
+      },
+      "disjoint|nested_cp_4|cascade": {
+        "held": 3000,
+        "n": 3000
+      },
+      "disjoint|nested_cp_4|local_pooled": {
+        "exact": 2686,
+        "held": 314,
+        "n": 3000
+      },
+      "disjoint|nested_cp_4|local_typed": {
+        "exact": 2999,
+        "held": 1,
+        "n": 3000
+      },
+      "disjoint|nested_cp_8|cascade": {
+        "held": 3000,
+        "n": 3000
+      },
+      "disjoint|nested_cp_8|local_pooled": {
+        "exact": 2686,
+        "held": 314,
+        "n": 3000
+      },
+      "disjoint|nested_cp_8|local_typed": {
+        "exact": 2999,
+        "held": 1,
+        "n": 3000
+      }
+    },
+    "eligible_train": 24012,
+    "eval_sha": "f2905f4ad8cbebccec39387ffc168827a2ef88b3382093b35498a9663a2ac17e",
+    "local_pooled_frames": 12,
+    "local_specific_frames": 683,
+    "receipt_sha256": "18f9c9165103124331cb3a296b6980de32da12672e408114ed4ac8dd001ca752",
+    "repeat_sha256": "18f9c9165103124331cb3a296b6980de32da12672e408114ed4ac8dd001ca752",
+    "repeat_timing": {
+      "fit_cpu_s": 4.6742572000000004,
+      "rss_kib": 123728,
+      "total_cpu_s": 5.884896329
+    },
+    "timing": {
+      "fit_cpu_s": 5.324158618999999,
+      "rss_kib": 123600,
+      "total_cpu_s": 6.924848968
+    }
+  },
+  "source_hashes": {
+    "dev": "ab66388a309c7ac1ad210c781a6a0ce12281a9ef24619a12422a752cef61bc21",
+    "gen": "d013d9eee0bafc153f8decc85f42814ac97260f84964d980e1e2b84577b82361",
+    "nested": "f2905f4ad8cbebccec39387ffc168827a2ef88b3382093b35498a9663a2ac17e",
+    "test": "68f8e51e9f6d9cd22d64efe68dd21d7ea5ba327e9a2359481030161aea757035",
+    "train": "220b3804b562c0156ee986eff1bdd15c27e52142549362a64f57baf86e304c78"
+  },
+  "test": {
+    "audit": {
+      "audit_cpu_s": 0.299675161,
+      "counts": {
+        "disjoint|in_distribution|cascade": {
+          "exact": 2880,
+          "held": 118,
+          "n": 3000,
+          "wrong": 2
+        },
+        "disjoint|in_distribution|local_pooled": {
+          "exact": 2686,
+          "held": 314,
+          "n": 3000
+        },
+        "disjoint|in_distribution|local_typed": {
+          "exact": 2999,
+          "held": 1,
+          "n": 3000
+        }
+      },
+      "mutation_controls": {
+        "binding": 2999,
+        "predicate": 2999,
+        "role": 2999
+      },
+      "rows": 3000
+    },
+    "counts": {
+      "disjoint|in_distribution|cascade": {
+        "exact": 2880,
+        "held": 118,
+        "n": 3000,
+        "wrong": 2
+      },
+      "disjoint|in_distribution|local_pooled": {
+        "exact": 2686,
+        "held": 314,
+        "n": 3000
+      },
+      "disjoint|in_distribution|local_typed": {
+        "exact": 2999,
+        "held": 1,
+        "n": 3000
+      }
+    },
+    "eligible_train": 24012,
+    "eval_sha": "68f8e51e9f6d9cd22d64efe68dd21d7ea5ba327e9a2359481030161aea757035",
+    "local_pooled_frames": 12,
+    "local_specific_frames": 683,
+    "receipt_sha256": "133e1e44594f0029f2737cc90c8835e1cbf7439e5baee9584f5a9ee754079c0e",
+    "repeat_sha256": "133e1e44594f0029f2737cc90c8835e1cbf7439e5baee9584f5a9ee754079c0e",
+    "repeat_timing": {
+      "fit_cpu_s": 4.299402,
+      "rss_kib": 111244,
+      "total_cpu_s": 4.511661009
+    },
+    "timing": {
+      "fit_cpu_s": 4.564705472,
+      "rss_kib": 111472,
+      "total_cpu_s": 4.907367489
+    }
+  }
+}
