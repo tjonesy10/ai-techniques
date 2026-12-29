@@ -1,0 +1,145 @@
+{
+  "groups": 608,
+  "split_groups": [
+    304,
+    152,
+    152
+  ],
+  "split_rows": [
+    886,
+    460,
+    415
+  ],
+  "split_digests": [
+    "c6c42ec469c180a78abac3d70b4a2d6838aa4d9ac1086539006b8b52d72211d6",
+    "7090bdbbbd34c8ab53a846906ad0d7de2181a31c909385b958a408092c0921c0",
+    "d857d70e104ad62321521d63e69b938ab9d1a98f5f7f1542568744540fee4235"
+  ],
+  "skips": {
+    "inconsistent": 3
+  },
+  "thresholds": {
+    "row": 0.0003002175819643779,
+    "group": 0.4359087905655881,
+    "outcome": 0.4359087905655881
+  },
+  "metrics": {
+    "prior": {
+      "rows": 415,
+      "intent_covered": 152,
+      "outcome_covered": 158,
+      "candidate_options": 830,
+      "outcome_options": 830,
+      "singleton_outcomes": 415,
+      "singleton_correct": 158,
+      "singleton_wrong": 257,
+      "groups": 152,
+      "all_intent_groups": 0,
+      "all_outcome_groups": 1
+    },
+    "response_lexical": {
+      "rows": 415,
+      "intent_covered": 360,
+      "outcome_covered": 361,
+      "candidate_options": 830,
+      "outcome_options": 830,
+      "singleton_outcomes": 415,
+      "singleton_correct": 361,
+      "singleton_wrong": 54,
+      "groups": 152,
+      "all_intent_groups": 108,
+      "all_outcome_groups": 108
+    },
+    "learned_top1": {
+      "rows": 415,
+      "intent_covered": 401,
+      "outcome_covered": 401,
+      "candidate_options": 830,
+      "outcome_options": 830,
+      "singleton_outcomes": 415,
+      "singleton_correct": 401,
+      "singleton_wrong": 14,
+      "groups": 152,
+      "all_intent_groups": 139,
+      "all_outcome_groups": 139
+    },
+    "learned_top2": {
+      "rows": 415,
+      "intent_covered": 414,
+      "outcome_covered": 414,
+      "candidate_options": 1245,
+      "outcome_options": 1232,
+      "singleton_outcomes": 13,
+      "singleton_correct": 13,
+      "singleton_wrong": 0,
+      "groups": 152,
+      "all_intent_groups": 151,
+      "all_outcome_groups": 151
+    },
+    "full": {
+      "rows": 415,
+      "intent_covered": 415,
+      "outcome_covered": 415,
+      "candidate_options": 1734,
+      "outcome_options": 1693,
+      "singleton_outcomes": 2,
+      "singleton_correct": 2,
+      "singleton_wrong": 0,
+      "groups": 152,
+      "all_intent_groups": 152,
+      "all_outcome_groups": 152
+    },
+    "row95": {
+      "rows": 415,
+      "intent_covered": 401,
+      "outcome_covered": 401,
+      "candidate_options": 830,
+      "outcome_options": 830,
+      "singleton_outcomes": 415,
+      "singleton_correct": 401,
+      "singleton_wrong": 14,
+      "groups": 152,
+      "all_intent_groups": 139,
+      "all_outcome_groups": 139
+    },
+    "group95": {
+      "rows": 415,
+      "intent_covered": 409,
+      "outcome_covered": 409,
+      "candidate_options": 974,
+      "outcome_options": 963,
+      "singleton_outcomes": 344,
+      "singleton_correct": 338,
+      "singleton_wrong": 6,
+      "groups": 152,
+      "all_intent_groups": 147,
+      "all_outcome_groups": 147
+    },
+    "outcome95": {
+      "rows": 415,
+      "intent_covered": 409,
+      "outcome_covered": 409,
+      "candidate_options": 985,
+      "outcome_options": 963,
+      "singleton_outcomes": 344,
+      "singleton_correct": 338,
+      "singleton_wrong": 6,
+      "groups": 152,
+      "all_intent_groups": 147,
+      "all_outcome_groups": 147
+    }
+  },
+  "mutations": 1245,
+  "gates": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    false
+  ],
+  "fit_cpu_s": 1.688143992,
+  "calibration_cpu_s": 0.6731216729999998,
+  "test_cpu_s": 0.5180029770000001,
+  "rss_kib": 169516
+}

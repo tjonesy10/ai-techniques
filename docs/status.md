@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X499 recorded human clarification](../runs/X499-heldout-001/README.md): 4/6 gates. 415 heldout replies across 152 groups; group calibrated sets cover 409/415 and 147/152 all-outcome groups, 43.1% fewer options than full, but 6 wrong singleton suggestions. Fixed top2 covers 414/415 and 151/152; no adoption. 3,320 source-bound receipts, 2,075 mutations, exact repeat. Known catalog only; next open-set candidate discovery with omitted distinctions, no probabilistic authority.
+
 - [X498 actual looped Dory semantic routing](../runs/X498-heldout-001/README.md): 4/6 gates, 64 real valid model generations across two depths, 32 distinct external references, 320 audit receipts, 186 mutants rejected. One/two passes 20/32 exact both; accepted 12/18 at 16/27 confirmations vs guarded lexical 15 accepted/15 asks (27/32 exact route). Two loops ~20,264x lexical CPU/correct; no adoption. Move from loop sweeps to error-driven targeted clarification on independent realistic requests; no model authority.
 
 - [X497 mixed specialist routing](../runs/X497-heldout-001/README.md): 4/6 gates; 256 external source references exact, 3,584 requests, 14,336 receipt recount. Applicability/verification still allows 576 negated or conflicting requests; explicit simulated consent holds all wrong, 960/1,152 valid versus exact 384, but 1,152 confirmations and 28.56x CPU/correct. No adoption. Next actual Dory on fresh disjoint wording and matched costs; do not treat synthetic confirmation as autonomous intent.
