@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 478 |
 | `discoveries` | 63 |
-| `runs` | 472 |
+| `runs` | 473 |
 | `preregistrations` | 478 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 478 (9 planned, 61 development completed, 47 held-out completed). Runs: 472 (461 completed, 10 aborted).
+Experiments: 478 (8 planned, 61 development completed, 47 held-out completed). Runs: 473 (462 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -537,4 +537,4 @@ A negative result is retained; it is not a missing experiment.
 | X475 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Pooled delexicalized and verb-specific singleton template lookup | COGS typed semantic template binding and compositional coverage | completed | not recorded | RUN-X475-heldout-001 |
 | X476 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | X475 whole-sentence cascade and pooled local frame | Local role-frame induction and recursive source binding | completed | not recorded | RUN-X476-heldout-001 |
 | X477 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Independent exact integer stack and same trace hashing | Shared recurrent weight program for nested typed binding | completed | not recorded | RUN-X477-heldout-001 |
-| X478 | — | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Subject-first, object-first and train-only lexical frame policy; independent annotation audit | Source-anchored controlled subjects from external human-authored text | planned | — | planned; no run |
+| X478 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Subject-first, object-first and train-only lexical frame policy; independent annotation audit | Source-anchored controlled subjects from external human-authored text | completed | not recorded | RUN-X478-heldout-001 |
