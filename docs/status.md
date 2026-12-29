@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [22:00 alphaXiv scan](research-scans/2026-12-29-2200.md): four primary reviews, two discovery queries, unchanged hot feed. Matched description–weight training solves 400/400 simple networks yet 0/10 harder WEBench cases; independent replication favors program compilation over blind neural generation; sparsity-matched PCA beats SAEs on 9/10 tabular layers. Arithmetic format and competence need independent development qualification before new held-out edits.
+
 - [X504 frozen-model specialist admission](../runs/X504-heldout-001/README.md): actual pinned SmolLM2 135M reads 42/48 facts but 7/48 math; frozen >=29/48 each gate fails, no lesion or keep-only interventions. 120 source/token recounts, 480 controls, exact repeated predictions/masks. No necessity/sufficiency claim. Next competent checkpoint or fresh independently defined arithmetic task format, then norm-matched lesions and physically narrow SwiGLU.
 
 - [X503 unseen program-family test prioritization](../runs/X503-heldout-001/README.md): 4/5 gates. 132 fresh software projects, 99,883 distinct selected descriptions, recorded execution gold; full source-conditioned scorer +0.067pp macro (95% CI −0.248 to +0.419pp), 19,232 vs 19,178 failures at 25,025 tests. 2,112 independent rank/recounts, 8,448 control rejections and exact repeat. No adoption; stop tuning shallow source proxies. Next independently executable test-cost/trace fixtures or weight-space sufficiency.
