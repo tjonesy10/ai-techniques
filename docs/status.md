@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X502 shared candidate scorer](../runs/X502-heldout-001/README.md): 4/5 gates. 197 distinct external question groups, 142 correct vs subject-history 135, +3.55pp (95% CI −1.02 to +8.12); no adoption, proxy label only. Gold NLL .756→.704; soft head 6/65 wrong at ≥.9, 1,576 exact receipts, 6,304 rehashed controls rejected. Next independently verify paired candidate outcomes and costs or program-family-disjoint test priority before neural specialization.
+
 - [X501 outcome-blind source preflight](../runs/X501-source-preflight-001/README.md): 24 checksum-verified shards, 243 MB, 68,493 rows but only 759 exact normalized stem groups after overlap exclusion. Matched/shifted test 37/34, validation 32 (16/16 tune/cal); independent-group admission fails. No labels opened or model fitted. Next spread evaluation across all stems and freeze an amended source-only sampling plan, preserving the group gate.
 
 - [Ten independent decision-model research seeks](research-scans/2026-12-29-ten-seek-decision-models.md): all evidence packets complete, including the user-supplied Double Dissociation paper and contrary weight-space evidence. Dedicated [Sol 6.2 xhigh synthesis](research-scans/2026-12-29-sol-decision-synthesis.md) completed before experimentation: grouped proxy routing first, verified state independent of model confidence, separate weight-space sufficiency and resource scheduling tracks.

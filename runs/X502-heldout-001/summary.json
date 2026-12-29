@@ -1,0 +1,1700 @@
+{
+  "incumbent": "subject",
+  "challenger": "soft-0.001",
+  "groups": 197,
+  "metrics": {
+    "raw": {
+      "count": 197,
+      "correct": 135,
+      "ties": 0,
+      "accuracy": 0.6852791878172588,
+      "gold_nll": 0.7495894435895495,
+      "gold_brier": 0.42651113722458867,
+      "teacher_ce": 1.1174654976942164,
+      "teacher_brier": 0.06998084636416992,
+      "by_cluster": {
+        "97230d617604bc15": {
+          "n": 6,
+          "correct": 3
+        },
+        "e0123db564d5fd6b": {
+          "n": 7,
+          "correct": 5
+        },
+        "95c6890264ef7217": {
+          "n": 6,
+          "correct": 5
+        },
+        "6ea96e7722fa6e3e": {
+          "n": 3,
+          "correct": 2
+        },
+        "8ae82ec012f9e00a": {
+          "n": 3,
+          "correct": 3
+        },
+        "eaa36208d1e0b0b6": {
+          "n": 5,
+          "correct": 5
+        },
+        "8433f9e366b13b03": {
+          "n": 3,
+          "correct": 2
+        },
+        "c9309ea117670a18": {
+          "n": 6,
+          "correct": 4
+        },
+        "701847fe9ac4193e": {
+          "n": 8,
+          "correct": 7
+        },
+        "07ad2d2c426f8669": {
+          "n": 5,
+          "correct": 2
+        },
+        "927a62d30facd72f": {
+          "n": 6,
+          "correct": 5
+        },
+        "9ff867c04b3e28f8": {
+          "n": 6,
+          "correct": 5
+        },
+        "202cea5d1881e34c": {
+          "n": 7,
+          "correct": 4
+        },
+        "0f25bbe50f563d7a": {
+          "n": 4,
+          "correct": 1
+        },
+        "23ca3588866d0cd3": {
+          "n": 5,
+          "correct": 3
+        },
+        "af877234c8ab7a9c": {
+          "n": 5,
+          "correct": 2
+        },
+        "7c54e869d70dec8a": {
+          "n": 2,
+          "correct": 1
+        },
+        "f5d98b994636ace2": {
+          "n": 6,
+          "correct": 4
+        },
+        "a6b7659c597e0db5": {
+          "n": 6,
+          "correct": 3
+        },
+        "baf42bdbe7e3e9bc": {
+          "n": 4,
+          "correct": 2
+        },
+        "b590bc0aa93080f8": {
+          "n": 2,
+          "correct": 2
+        },
+        "417020b4a6ebcac4": {
+          "n": 3,
+          "correct": 3
+        },
+        "9e1b59981de4a5c1": {
+          "n": 6,
+          "correct": 4
+        },
+        "f9c47bc2f83195b7": {
+          "n": 4,
+          "correct": 3
+        },
+        "3c329b65426c91d5": {
+          "n": 5,
+          "correct": 4
+        },
+        "7e18c9615f6ac41f": {
+          "n": 2,
+          "correct": 2
+        },
+        "a7a65bf446f055a0": {
+          "n": 7,
+          "correct": 5
+        },
+        "9a71cdda707fc900": {
+          "n": 5,
+          "correct": 3
+        },
+        "f614536bbc6ad193": {
+          "n": 8,
+          "correct": 6
+        },
+        "f094e0e8d0988b8f": {
+          "n": 4,
+          "correct": 3
+        },
+        "4c5b9e72b42863bc": {
+          "n": 7,
+          "correct": 4
+        },
+        "06ebfc05610b06dc": {
+          "n": 6,
+          "correct": 5
+        },
+        "66ad327347355975": {
+          "n": 8,
+          "correct": 6
+        },
+        "847d7b82898e662e": {
+          "n": 4,
+          "correct": 2
+        },
+        "4f81b4a6e01927af": {
+          "n": 3,
+          "correct": 0
+        },
+        "338364bdce28ef43": {
+          "n": 7,
+          "correct": 6
+        },
+        "e2ebf6b611a08950": {
+          "n": 3,
+          "correct": 2
+        },
+        "1651c8de067bec8e": {
+          "n": 2,
+          "correct": 1
+        },
+        "b1b82768393b4887": {
+          "n": 5,
+          "correct": 3
+        },
+        "8ab106e3bcc634bd": {
+          "n": 2,
+          "correct": 2
+        },
+        "b5289a9ab50ec7de": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "by_candidate_count": {
+        "4": {
+          "n": 70,
+          "correct": 38
+        },
+        "2": {
+          "n": 103,
+          "correct": 82
+        },
+        "8": {
+          "n": 24,
+          "correct": 15
+        }
+      },
+      "selective": {
+        "0.5": {
+          "covered": 151,
+          "wrong": 39
+        },
+        "0.7": {
+          "covered": 71,
+          "wrong": 6
+        },
+        "0.9": {
+          "covered": 16,
+          "wrong": 0
+        }
+      }
+    },
+    "shrink": {
+      "count": 197,
+      "correct": 135,
+      "ties": 0,
+      "accuracy": 0.6852791878172588,
+      "gold_nll": 0.8225359053610612,
+      "gold_brier": 0.4603352361026652,
+      "teacher_ce": 1.048454041512889,
+      "teacher_brier": 0.04084336746596499,
+      "by_cluster": {
+        "97230d617604bc15": {
+          "n": 6,
+          "correct": 3
+        },
+        "e0123db564d5fd6b": {
+          "n": 7,
+          "correct": 5
+        },
+        "95c6890264ef7217": {
+          "n": 6,
+          "correct": 5
+        },
+        "6ea96e7722fa6e3e": {
+          "n": 3,
+          "correct": 2
+        },
+        "8ae82ec012f9e00a": {
+          "n": 3,
+          "correct": 3
+        },
+        "eaa36208d1e0b0b6": {
+          "n": 5,
+          "correct": 5
+        },
+        "8433f9e366b13b03": {
+          "n": 3,
+          "correct": 2
+        },
+        "c9309ea117670a18": {
+          "n": 6,
+          "correct": 4
+        },
+        "701847fe9ac4193e": {
+          "n": 8,
+          "correct": 7
+        },
+        "07ad2d2c426f8669": {
+          "n": 5,
+          "correct": 2
+        },
+        "927a62d30facd72f": {
+          "n": 6,
+          "correct": 5
+        },
+        "9ff867c04b3e28f8": {
+          "n": 6,
+          "correct": 4
+        },
+        "202cea5d1881e34c": {
+          "n": 7,
+          "correct": 4
+        },
+        "0f25bbe50f563d7a": {
+          "n": 4,
+          "correct": 1
+        },
+        "23ca3588866d0cd3": {
+          "n": 5,
+          "correct": 3
+        },
+        "af877234c8ab7a9c": {
+          "n": 5,
+          "correct": 3
+        },
+        "7c54e869d70dec8a": {
+          "n": 2,
+          "correct": 1
+        },
+        "f5d98b994636ace2": {
+          "n": 6,
+          "correct": 4
+        },
+        "a6b7659c597e0db5": {
+          "n": 6,
+          "correct": 3
+        },
+        "baf42bdbe7e3e9bc": {
+          "n": 4,
+          "correct": 2
+        },
+        "b590bc0aa93080f8": {
+          "n": 2,
+          "correct": 2
+        },
+        "417020b4a6ebcac4": {
+          "n": 3,
+          "correct": 3
+        },
+        "9e1b59981de4a5c1": {
+          "n": 6,
+          "correct": 4
+        },
+        "f9c47bc2f83195b7": {
+          "n": 4,
+          "correct": 3
+        },
+        "3c329b65426c91d5": {
+          "n": 5,
+          "correct": 4
+        },
+        "7e18c9615f6ac41f": {
+          "n": 2,
+          "correct": 2
+        },
+        "a7a65bf446f055a0": {
+          "n": 7,
+          "correct": 5
+        },
+        "9a71cdda707fc900": {
+          "n": 5,
+          "correct": 3
+        },
+        "f614536bbc6ad193": {
+          "n": 8,
+          "correct": 6
+        },
+        "f094e0e8d0988b8f": {
+          "n": 4,
+          "correct": 3
+        },
+        "4c5b9e72b42863bc": {
+          "n": 7,
+          "correct": 4
+        },
+        "06ebfc05610b06dc": {
+          "n": 6,
+          "correct": 5
+        },
+        "66ad327347355975": {
+          "n": 8,
+          "correct": 6
+        },
+        "847d7b82898e662e": {
+          "n": 4,
+          "correct": 2
+        },
+        "4f81b4a6e01927af": {
+          "n": 3,
+          "correct": 0
+        },
+        "338364bdce28ef43": {
+          "n": 7,
+          "correct": 6
+        },
+        "e2ebf6b611a08950": {
+          "n": 3,
+          "correct": 2
+        },
+        "1651c8de067bec8e": {
+          "n": 2,
+          "correct": 1
+        },
+        "b1b82768393b4887": {
+          "n": 5,
+          "correct": 3
+        },
+        "8ab106e3bcc634bd": {
+          "n": 2,
+          "correct": 2
+        },
+        "b5289a9ab50ec7de": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "by_candidate_count": {
+        "4": {
+          "n": 70,
+          "correct": 37
+        },
+        "2": {
+          "n": 103,
+          "correct": 83
+        },
+        "8": {
+          "n": 24,
+          "correct": 15
+        }
+      },
+      "selective": {
+        "0.5": {
+          "covered": 122,
+          "wrong": 24
+        },
+        "0.7": {
+          "covered": 38,
+          "wrong": 1
+        },
+        "0.9": {
+          "covered": 2,
+          "wrong": 0
+        }
+      }
+    },
+    "subject": {
+      "count": 197,
+      "correct": 135,
+      "ties": 0,
+      "accuracy": 0.6852791878172588,
+      "gold_nll": 0.7556530761306742,
+      "gold_brier": 0.4266705723163673,
+      "teacher_ce": 1.1277372778628472,
+      "teacher_brier": 0.07377092708908065,
+      "by_cluster": {
+        "97230d617604bc15": {
+          "n": 6,
+          "correct": 3
+        },
+        "e0123db564d5fd6b": {
+          "n": 7,
+          "correct": 6
+        },
+        "95c6890264ef7217": {
+          "n": 6,
+          "correct": 5
+        },
+        "6ea96e7722fa6e3e": {
+          "n": 3,
+          "correct": 2
+        },
+        "8ae82ec012f9e00a": {
+          "n": 3,
+          "correct": 3
+        },
+        "eaa36208d1e0b0b6": {
+          "n": 5,
+          "correct": 4
+        },
+        "8433f9e366b13b03": {
+          "n": 3,
+          "correct": 2
+        },
+        "c9309ea117670a18": {
+          "n": 6,
+          "correct": 4
+        },
+        "701847fe9ac4193e": {
+          "n": 8,
+          "correct": 7
+        },
+        "07ad2d2c426f8669": {
+          "n": 5,
+          "correct": 2
+        },
+        "927a62d30facd72f": {
+          "n": 6,
+          "correct": 5
+        },
+        "9ff867c04b3e28f8": {
+          "n": 6,
+          "correct": 5
+        },
+        "202cea5d1881e34c": {
+          "n": 7,
+          "correct": 3
+        },
+        "0f25bbe50f563d7a": {
+          "n": 4,
+          "correct": 1
+        },
+        "23ca3588866d0cd3": {
+          "n": 5,
+          "correct": 3
+        },
+        "af877234c8ab7a9c": {
+          "n": 5,
+          "correct": 2
+        },
+        "7c54e869d70dec8a": {
+          "n": 2,
+          "correct": 1
+        },
+        "f5d98b994636ace2": {
+          "n": 6,
+          "correct": 4
+        },
+        "a6b7659c597e0db5": {
+          "n": 6,
+          "correct": 3
+        },
+        "baf42bdbe7e3e9bc": {
+          "n": 4,
+          "correct": 3
+        },
+        "b590bc0aa93080f8": {
+          "n": 2,
+          "correct": 2
+        },
+        "417020b4a6ebcac4": {
+          "n": 3,
+          "correct": 3
+        },
+        "9e1b59981de4a5c1": {
+          "n": 6,
+          "correct": 5
+        },
+        "f9c47bc2f83195b7": {
+          "n": 4,
+          "correct": 3
+        },
+        "3c329b65426c91d5": {
+          "n": 5,
+          "correct": 4
+        },
+        "7e18c9615f6ac41f": {
+          "n": 2,
+          "correct": 2
+        },
+        "a7a65bf446f055a0": {
+          "n": 7,
+          "correct": 4
+        },
+        "9a71cdda707fc900": {
+          "n": 5,
+          "correct": 3
+        },
+        "f614536bbc6ad193": {
+          "n": 8,
+          "correct": 6
+        },
+        "f094e0e8d0988b8f": {
+          "n": 4,
+          "correct": 3
+        },
+        "4c5b9e72b42863bc": {
+          "n": 7,
+          "correct": 4
+        },
+        "06ebfc05610b06dc": {
+          "n": 6,
+          "correct": 5
+        },
+        "66ad327347355975": {
+          "n": 8,
+          "correct": 6
+        },
+        "847d7b82898e662e": {
+          "n": 4,
+          "correct": 2
+        },
+        "4f81b4a6e01927af": {
+          "n": 3,
+          "correct": 0
+        },
+        "338364bdce28ef43": {
+          "n": 7,
+          "correct": 6
+        },
+        "e2ebf6b611a08950": {
+          "n": 3,
+          "correct": 2
+        },
+        "1651c8de067bec8e": {
+          "n": 2,
+          "correct": 1
+        },
+        "b1b82768393b4887": {
+          "n": 5,
+          "correct": 3
+        },
+        "8ab106e3bcc634bd": {
+          "n": 2,
+          "correct": 2
+        },
+        "b5289a9ab50ec7de": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "by_candidate_count": {
+        "4": {
+          "n": 70,
+          "correct": 38
+        },
+        "2": {
+          "n": 103,
+          "correct": 82
+        },
+        "8": {
+          "n": 24,
+          "correct": 15
+        }
+      },
+      "selective": {
+        "0.5": {
+          "covered": 153,
+          "wrong": 39
+        },
+        "0.7": {
+          "covered": 73,
+          "wrong": 7
+        },
+        "0.9": {
+          "covered": 16,
+          "wrong": 0
+        }
+      }
+    },
+    "domain": {
+      "count": 197,
+      "correct": 136,
+      "ties": 0,
+      "accuracy": 0.6903553299492385,
+      "gold_nll": 0.7530431724744131,
+      "gold_brier": 0.42582218398226196,
+      "teacher_ce": 1.1280744108390715,
+      "teacher_brier": 0.07435137487203163,
+      "by_cluster": {
+        "97230d617604bc15": {
+          "n": 6,
+          "correct": 3
+        },
+        "e0123db564d5fd6b": {
+          "n": 7,
+          "correct": 6
+        },
+        "95c6890264ef7217": {
+          "n": 6,
+          "correct": 5
+        },
+        "6ea96e7722fa6e3e": {
+          "n": 3,
+          "correct": 2
+        },
+        "8ae82ec012f9e00a": {
+          "n": 3,
+          "correct": 3
+        },
+        "eaa36208d1e0b0b6": {
+          "n": 5,
+          "correct": 4
+        },
+        "8433f9e366b13b03": {
+          "n": 3,
+          "correct": 2
+        },
+        "c9309ea117670a18": {
+          "n": 6,
+          "correct": 4
+        },
+        "701847fe9ac4193e": {
+          "n": 8,
+          "correct": 7
+        },
+        "07ad2d2c426f8669": {
+          "n": 5,
+          "correct": 2
+        },
+        "927a62d30facd72f": {
+          "n": 6,
+          "correct": 5
+        },
+        "9ff867c04b3e28f8": {
+          "n": 6,
+          "correct": 4
+        },
+        "202cea5d1881e34c": {
+          "n": 7,
+          "correct": 3
+        },
+        "0f25bbe50f563d7a": {
+          "n": 4,
+          "correct": 1
+        },
+        "23ca3588866d0cd3": {
+          "n": 5,
+          "correct": 3
+        },
+        "af877234c8ab7a9c": {
+          "n": 5,
+          "correct": 2
+        },
+        "7c54e869d70dec8a": {
+          "n": 2,
+          "correct": 1
+        },
+        "f5d98b994636ace2": {
+          "n": 6,
+          "correct": 4
+        },
+        "a6b7659c597e0db5": {
+          "n": 6,
+          "correct": 4
+        },
+        "baf42bdbe7e3e9bc": {
+          "n": 4,
+          "correct": 3
+        },
+        "b590bc0aa93080f8": {
+          "n": 2,
+          "correct": 2
+        },
+        "417020b4a6ebcac4": {
+          "n": 3,
+          "correct": 3
+        },
+        "9e1b59981de4a5c1": {
+          "n": 6,
+          "correct": 5
+        },
+        "f9c47bc2f83195b7": {
+          "n": 4,
+          "correct": 3
+        },
+        "3c329b65426c91d5": {
+          "n": 5,
+          "correct": 4
+        },
+        "7e18c9615f6ac41f": {
+          "n": 2,
+          "correct": 2
+        },
+        "a7a65bf446f055a0": {
+          "n": 7,
+          "correct": 4
+        },
+        "9a71cdda707fc900": {
+          "n": 5,
+          "correct": 3
+        },
+        "f614536bbc6ad193": {
+          "n": 8,
+          "correct": 6
+        },
+        "f094e0e8d0988b8f": {
+          "n": 4,
+          "correct": 3
+        },
+        "4c5b9e72b42863bc": {
+          "n": 7,
+          "correct": 5
+        },
+        "06ebfc05610b06dc": {
+          "n": 6,
+          "correct": 5
+        },
+        "66ad327347355975": {
+          "n": 8,
+          "correct": 6
+        },
+        "847d7b82898e662e": {
+          "n": 4,
+          "correct": 2
+        },
+        "4f81b4a6e01927af": {
+          "n": 3,
+          "correct": 0
+        },
+        "338364bdce28ef43": {
+          "n": 7,
+          "correct": 6
+        },
+        "e2ebf6b611a08950": {
+          "n": 3,
+          "correct": 2
+        },
+        "1651c8de067bec8e": {
+          "n": 2,
+          "correct": 1
+        },
+        "b1b82768393b4887": {
+          "n": 5,
+          "correct": 3
+        },
+        "8ab106e3bcc634bd": {
+          "n": 2,
+          "correct": 2
+        },
+        "b5289a9ab50ec7de": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "by_candidate_count": {
+        "4": {
+          "n": 70,
+          "correct": 38
+        },
+        "2": {
+          "n": 103,
+          "correct": 83
+        },
+        "8": {
+          "n": 24,
+          "correct": 15
+        }
+      },
+      "selective": {
+        "0.5": {
+          "covered": 154,
+          "wrong": 39
+        },
+        "0.7": {
+          "covered": 74,
+          "wrong": 8
+        },
+        "0.9": {
+          "covered": 16,
+          "wrong": 0
+        }
+      }
+    },
+    "lexical": {
+      "count": 197,
+      "correct": 121,
+      "ties": 1,
+      "accuracy": 0.6142131979695431,
+      "gold_nll": 0.9153289963018816,
+      "gold_brier": 0.514807074176203,
+      "teacher_ce": 1.122987773262781,
+      "teacher_brier": 0.08151846182591145,
+      "by_cluster": {
+        "97230d617604bc15": {
+          "n": 6,
+          "correct": 5
+        },
+        "e0123db564d5fd6b": {
+          "n": 7,
+          "correct": 4
+        },
+        "95c6890264ef7217": {
+          "n": 6,
+          "correct": 3
+        },
+        "6ea96e7722fa6e3e": {
+          "n": 3,
+          "correct": 1
+        },
+        "8ae82ec012f9e00a": {
+          "n": 3,
+          "correct": 3
+        },
+        "eaa36208d1e0b0b6": {
+          "n": 5,
+          "correct": 3
+        },
+        "8433f9e366b13b03": {
+          "n": 3,
+          "correct": 1
+        },
+        "c9309ea117670a18": {
+          "n": 6,
+          "correct": 3
+        },
+        "701847fe9ac4193e": {
+          "n": 8,
+          "correct": 5
+        },
+        "07ad2d2c426f8669": {
+          "n": 5,
+          "correct": 3
+        },
+        "927a62d30facd72f": {
+          "n": 6,
+          "correct": 3
+        },
+        "9ff867c04b3e28f8": {
+          "n": 6,
+          "correct": 4
+        },
+        "202cea5d1881e34c": {
+          "n": 7,
+          "correct": 5
+        },
+        "0f25bbe50f563d7a": {
+          "n": 4,
+          "correct": 2
+        },
+        "23ca3588866d0cd3": {
+          "n": 5,
+          "correct": 2
+        },
+        "af877234c8ab7a9c": {
+          "n": 5,
+          "correct": 2
+        },
+        "7c54e869d70dec8a": {
+          "n": 2,
+          "correct": 2
+        },
+        "f5d98b994636ace2": {
+          "n": 6,
+          "correct": 3
+        },
+        "a6b7659c597e0db5": {
+          "n": 6,
+          "correct": 3
+        },
+        "baf42bdbe7e3e9bc": {
+          "n": 4,
+          "correct": 3
+        },
+        "b590bc0aa93080f8": {
+          "n": 2,
+          "correct": 2
+        },
+        "417020b4a6ebcac4": {
+          "n": 3,
+          "correct": 2
+        },
+        "9e1b59981de4a5c1": {
+          "n": 6,
+          "correct": 4
+        },
+        "f9c47bc2f83195b7": {
+          "n": 4,
+          "correct": 2
+        },
+        "3c329b65426c91d5": {
+          "n": 5,
+          "correct": 3
+        },
+        "7e18c9615f6ac41f": {
+          "n": 2,
+          "correct": 1
+        },
+        "a7a65bf446f055a0": {
+          "n": 7,
+          "correct": 5
+        },
+        "9a71cdda707fc900": {
+          "n": 5,
+          "correct": 3
+        },
+        "f614536bbc6ad193": {
+          "n": 8,
+          "correct": 5
+        },
+        "f094e0e8d0988b8f": {
+          "n": 4,
+          "correct": 3
+        },
+        "4c5b9e72b42863bc": {
+          "n": 7,
+          "correct": 6
+        },
+        "06ebfc05610b06dc": {
+          "n": 6,
+          "correct": 3
+        },
+        "66ad327347355975": {
+          "n": 8,
+          "correct": 5
+        },
+        "847d7b82898e662e": {
+          "n": 4,
+          "correct": 3
+        },
+        "4f81b4a6e01927af": {
+          "n": 3,
+          "correct": 1
+        },
+        "338364bdce28ef43": {
+          "n": 7,
+          "correct": 5
+        },
+        "e2ebf6b611a08950": {
+          "n": 3,
+          "correct": 2
+        },
+        "1651c8de067bec8e": {
+          "n": 2,
+          "correct": 2
+        },
+        "b1b82768393b4887": {
+          "n": 5,
+          "correct": 2
+        },
+        "8ab106e3bcc634bd": {
+          "n": 2,
+          "correct": 1
+        },
+        "b5289a9ab50ec7de": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "by_candidate_count": {
+        "4": {
+          "n": 70,
+          "correct": 31
+        },
+        "2": {
+          "n": 103,
+          "correct": 81
+        },
+        "8": {
+          "n": 24,
+          "correct": 9
+        }
+      },
+      "selective": {
+        "0.5": {
+          "covered": 128,
+          "wrong": 34
+        },
+        "0.7": {
+          "covered": 46,
+          "wrong": 6
+        },
+        "0.9": {
+          "covered": 6,
+          "wrong": 0
+        }
+      }
+    },
+    "gold-0.001": {
+      "count": 197,
+      "correct": 141,
+      "ties": 0,
+      "accuracy": 0.7157360406091371,
+      "gold_nll": 0.709199258657774,
+      "gold_brier": 0.40851793225492605,
+      "teacher_ce": 1.3115178500860447,
+      "teacher_brier": 0.12156379369156996,
+      "by_cluster": {
+        "97230d617604bc15": {
+          "n": 6,
+          "correct": 5
+        },
+        "e0123db564d5fd6b": {
+          "n": 7,
+          "correct": 5
+        },
+        "95c6890264ef7217": {
+          "n": 6,
+          "correct": 4
+        },
+        "6ea96e7722fa6e3e": {
+          "n": 3,
+          "correct": 2
+        },
+        "8ae82ec012f9e00a": {
+          "n": 3,
+          "correct": 3
+        },
+        "eaa36208d1e0b0b6": {
+          "n": 5,
+          "correct": 4
+        },
+        "8433f9e366b13b03": {
+          "n": 3,
+          "correct": 2
+        },
+        "c9309ea117670a18": {
+          "n": 6,
+          "correct": 4
+        },
+        "701847fe9ac4193e": {
+          "n": 8,
+          "correct": 7
+        },
+        "07ad2d2c426f8669": {
+          "n": 5,
+          "correct": 3
+        },
+        "927a62d30facd72f": {
+          "n": 6,
+          "correct": 5
+        },
+        "9ff867c04b3e28f8": {
+          "n": 6,
+          "correct": 4
+        },
+        "202cea5d1881e34c": {
+          "n": 7,
+          "correct": 3
+        },
+        "0f25bbe50f563d7a": {
+          "n": 4,
+          "correct": 2
+        },
+        "23ca3588866d0cd3": {
+          "n": 5,
+          "correct": 3
+        },
+        "af877234c8ab7a9c": {
+          "n": 5,
+          "correct": 4
+        },
+        "7c54e869d70dec8a": {
+          "n": 2,
+          "correct": 1
+        },
+        "f5d98b994636ace2": {
+          "n": 6,
+          "correct": 3
+        },
+        "a6b7659c597e0db5": {
+          "n": 6,
+          "correct": 5
+        },
+        "baf42bdbe7e3e9bc": {
+          "n": 4,
+          "correct": 4
+        },
+        "b590bc0aa93080f8": {
+          "n": 2,
+          "correct": 2
+        },
+        "417020b4a6ebcac4": {
+          "n": 3,
+          "correct": 3
+        },
+        "9e1b59981de4a5c1": {
+          "n": 6,
+          "correct": 3
+        },
+        "f9c47bc2f83195b7": {
+          "n": 4,
+          "correct": 3
+        },
+        "3c329b65426c91d5": {
+          "n": 5,
+          "correct": 4
+        },
+        "7e18c9615f6ac41f": {
+          "n": 2,
+          "correct": 2
+        },
+        "a7a65bf446f055a0": {
+          "n": 7,
+          "correct": 4
+        },
+        "9a71cdda707fc900": {
+          "n": 5,
+          "correct": 3
+        },
+        "f614536bbc6ad193": {
+          "n": 8,
+          "correct": 6
+        },
+        "f094e0e8d0988b8f": {
+          "n": 4,
+          "correct": 3
+        },
+        "4c5b9e72b42863bc": {
+          "n": 7,
+          "correct": 5
+        },
+        "06ebfc05610b06dc": {
+          "n": 6,
+          "correct": 5
+        },
+        "66ad327347355975": {
+          "n": 8,
+          "correct": 7
+        },
+        "847d7b82898e662e": {
+          "n": 4,
+          "correct": 2
+        },
+        "4f81b4a6e01927af": {
+          "n": 3,
+          "correct": 0
+        },
+        "338364bdce28ef43": {
+          "n": 7,
+          "correct": 6
+        },
+        "e2ebf6b611a08950": {
+          "n": 3,
+          "correct": 2
+        },
+        "1651c8de067bec8e": {
+          "n": 2,
+          "correct": 1
+        },
+        "b1b82768393b4887": {
+          "n": 5,
+          "correct": 4
+        },
+        "8ab106e3bcc634bd": {
+          "n": 2,
+          "correct": 2
+        },
+        "b5289a9ab50ec7de": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "by_candidate_count": {
+        "4": {
+          "n": 70,
+          "correct": 42
+        },
+        "2": {
+          "n": 103,
+          "correct": 84
+        },
+        "8": {
+          "n": 24,
+          "correct": 15
+        }
+      },
+      "selective": {
+        "0.5": {
+          "covered": 173,
+          "wrong": 45
+        },
+        "0.7": {
+          "covered": 103,
+          "wrong": 16
+        },
+        "0.9": {
+          "covered": 42,
+          "wrong": 2
+        }
+      }
+    },
+    "soft-0.001": {
+      "count": 197,
+      "correct": 142,
+      "ties": 0,
+      "accuracy": 0.7208121827411168,
+      "gold_nll": 0.7042665783754806,
+      "gold_brier": 0.40291800418170054,
+      "teacher_ce": 1.4686810513862234,
+      "teacher_brier": 0.1551559204790985,
+      "by_cluster": {
+        "97230d617604bc15": {
+          "n": 6,
+          "correct": 5
+        },
+        "e0123db564d5fd6b": {
+          "n": 7,
+          "correct": 5
+        },
+        "95c6890264ef7217": {
+          "n": 6,
+          "correct": 4
+        },
+        "6ea96e7722fa6e3e": {
+          "n": 3,
+          "correct": 1
+        },
+        "8ae82ec012f9e00a": {
+          "n": 3,
+          "correct": 3
+        },
+        "eaa36208d1e0b0b6": {
+          "n": 5,
+          "correct": 4
+        },
+        "8433f9e366b13b03": {
+          "n": 3,
+          "correct": 2
+        },
+        "c9309ea117670a18": {
+          "n": 6,
+          "correct": 4
+        },
+        "701847fe9ac4193e": {
+          "n": 8,
+          "correct": 7
+        },
+        "07ad2d2c426f8669": {
+          "n": 5,
+          "correct": 4
+        },
+        "927a62d30facd72f": {
+          "n": 6,
+          "correct": 5
+        },
+        "9ff867c04b3e28f8": {
+          "n": 6,
+          "correct": 4
+        },
+        "202cea5d1881e34c": {
+          "n": 7,
+          "correct": 3
+        },
+        "0f25bbe50f563d7a": {
+          "n": 4,
+          "correct": 2
+        },
+        "23ca3588866d0cd3": {
+          "n": 5,
+          "correct": 3
+        },
+        "af877234c8ab7a9c": {
+          "n": 5,
+          "correct": 5
+        },
+        "7c54e869d70dec8a": {
+          "n": 2,
+          "correct": 1
+        },
+        "f5d98b994636ace2": {
+          "n": 6,
+          "correct": 4
+        },
+        "a6b7659c597e0db5": {
+          "n": 6,
+          "correct": 5
+        },
+        "baf42bdbe7e3e9bc": {
+          "n": 4,
+          "correct": 4
+        },
+        "b590bc0aa93080f8": {
+          "n": 2,
+          "correct": 2
+        },
+        "417020b4a6ebcac4": {
+          "n": 3,
+          "correct": 3
+        },
+        "9e1b59981de4a5c1": {
+          "n": 6,
+          "correct": 4
+        },
+        "f9c47bc2f83195b7": {
+          "n": 4,
+          "correct": 3
+        },
+        "3c329b65426c91d5": {
+          "n": 5,
+          "correct": 4
+        },
+        "7e18c9615f6ac41f": {
+          "n": 2,
+          "correct": 2
+        },
+        "a7a65bf446f055a0": {
+          "n": 7,
+          "correct": 4
+        },
+        "9a71cdda707fc900": {
+          "n": 5,
+          "correct": 3
+        },
+        "f614536bbc6ad193": {
+          "n": 8,
+          "correct": 5
+        },
+        "f094e0e8d0988b8f": {
+          "n": 4,
+          "correct": 4
+        },
+        "4c5b9e72b42863bc": {
+          "n": 7,
+          "correct": 5
+        },
+        "06ebfc05610b06dc": {
+          "n": 6,
+          "correct": 5
+        },
+        "66ad327347355975": {
+          "n": 8,
+          "correct": 6
+        },
+        "847d7b82898e662e": {
+          "n": 4,
+          "correct": 2
+        },
+        "4f81b4a6e01927af": {
+          "n": 3,
+          "correct": 0
+        },
+        "338364bdce28ef43": {
+          "n": 7,
+          "correct": 5
+        },
+        "e2ebf6b611a08950": {
+          "n": 3,
+          "correct": 2
+        },
+        "1651c8de067bec8e": {
+          "n": 2,
+          "correct": 1
+        },
+        "b1b82768393b4887": {
+          "n": 5,
+          "correct": 4
+        },
+        "8ab106e3bcc634bd": {
+          "n": 2,
+          "correct": 2
+        },
+        "b5289a9ab50ec7de": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "by_candidate_count": {
+        "4": {
+          "n": 70,
+          "correct": 42
+        },
+        "2": {
+          "n": 103,
+          "correct": 87
+        },
+        "8": {
+          "n": 24,
+          "correct": 13
+        }
+      },
+      "selective": {
+        "0.5": {
+          "covered": 174,
+          "wrong": 41
+        },
+        "0.7": {
+          "covered": 123,
+          "wrong": 25
+        },
+        "0.9": {
+          "covered": 65,
+          "wrong": 6
+        }
+      }
+    },
+    "blend-0.001": {
+      "count": 197,
+      "correct": 142,
+      "ties": 0,
+      "accuracy": 0.7208121827411168,
+      "gold_nll": 0.705056473387484,
+      "gold_brier": 0.4049823613511522,
+      "teacher_ce": 1.3690503327748056,
+      "teacher_brier": 0.13468883777288515,
+      "by_cluster": {
+        "97230d617604bc15": {
+          "n": 6,
+          "correct": 5
+        },
+        "e0123db564d5fd6b": {
+          "n": 7,
+          "correct": 5
+        },
+        "95c6890264ef7217": {
+          "n": 6,
+          "correct": 4
+        },
+        "6ea96e7722fa6e3e": {
+          "n": 3,
+          "correct": 2
+        },
+        "8ae82ec012f9e00a": {
+          "n": 3,
+          "correct": 3
+        },
+        "eaa36208d1e0b0b6": {
+          "n": 5,
+          "correct": 4
+        },
+        "8433f9e366b13b03": {
+          "n": 3,
+          "correct": 2
+        },
+        "c9309ea117670a18": {
+          "n": 6,
+          "correct": 4
+        },
+        "701847fe9ac4193e": {
+          "n": 8,
+          "correct": 7
+        },
+        "07ad2d2c426f8669": {
+          "n": 5,
+          "correct": 3
+        },
+        "927a62d30facd72f": {
+          "n": 6,
+          "correct": 5
+        },
+        "9ff867c04b3e28f8": {
+          "n": 6,
+          "correct": 4
+        },
+        "202cea5d1881e34c": {
+          "n": 7,
+          "correct": 3
+        },
+        "0f25bbe50f563d7a": {
+          "n": 4,
+          "correct": 2
+        },
+        "23ca3588866d0cd3": {
+          "n": 5,
+          "correct": 3
+        },
+        "af877234c8ab7a9c": {
+          "n": 5,
+          "correct": 4
+        },
+        "7c54e869d70dec8a": {
+          "n": 2,
+          "correct": 1
+        },
+        "f5d98b994636ace2": {
+          "n": 6,
+          "correct": 4
+        },
+        "a6b7659c597e0db5": {
+          "n": 6,
+          "correct": 5
+        },
+        "baf42bdbe7e3e9bc": {
+          "n": 4,
+          "correct": 4
+        },
+        "b590bc0aa93080f8": {
+          "n": 2,
+          "correct": 2
+        },
+        "417020b4a6ebcac4": {
+          "n": 3,
+          "correct": 3
+        },
+        "9e1b59981de4a5c1": {
+          "n": 6,
+          "correct": 3
+        },
+        "f9c47bc2f83195b7": {
+          "n": 4,
+          "correct": 3
+        },
+        "3c329b65426c91d5": {
+          "n": 5,
+          "correct": 4
+        },
+        "7e18c9615f6ac41f": {
+          "n": 2,
+          "correct": 2
+        },
+        "a7a65bf446f055a0": {
+          "n": 7,
+          "correct": 4
+        },
+        "9a71cdda707fc900": {
+          "n": 5,
+          "correct": 3
+        },
+        "f614536bbc6ad193": {
+          "n": 8,
+          "correct": 6
+        },
+        "f094e0e8d0988b8f": {
+          "n": 4,
+          "correct": 3
+        },
+        "4c5b9e72b42863bc": {
+          "n": 7,
+          "correct": 5
+        },
+        "06ebfc05610b06dc": {
+          "n": 6,
+          "correct": 5
+        },
+        "66ad327347355975": {
+          "n": 8,
+          "correct": 7
+        },
+        "847d7b82898e662e": {
+          "n": 4,
+          "correct": 2
+        },
+        "4f81b4a6e01927af": {
+          "n": 3,
+          "correct": 0
+        },
+        "338364bdce28ef43": {
+          "n": 7,
+          "correct": 6
+        },
+        "e2ebf6b611a08950": {
+          "n": 3,
+          "correct": 2
+        },
+        "1651c8de067bec8e": {
+          "n": 2,
+          "correct": 1
+        },
+        "b1b82768393b4887": {
+          "n": 5,
+          "correct": 4
+        },
+        "8ab106e3bcc634bd": {
+          "n": 2,
+          "correct": 2
+        },
+        "b5289a9ab50ec7de": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "by_candidate_count": {
+        "4": {
+          "n": 70,
+          "correct": 42
+        },
+        "2": {
+          "n": 103,
+          "correct": 85
+        },
+        "8": {
+          "n": 24,
+          "correct": 15
+        }
+      },
+      "selective": {
+        "0.5": {
+          "covered": 174,
+          "wrong": 44
+        },
+        "0.7": {
+          "covered": 110,
+          "wrong": 19
+        },
+        "0.9": {
+          "covered": 54,
+          "wrong": 4
+        }
+      }
+    }
+  },
+  "uniform_expected_accuracy": 0.36548223350253806,
+  "position_first_accuracy": 0.4213197969543147,
+  "teacher_gold_agreement": 0.8071065989847716,
+  "gain": 0.03553299492385787,
+  "gain_ci95": [
+    -0.01015228426395939,
+    0.08121827411167512
+  ],
+  "scorer_cpu_per_proxy_correct_ratio": 0.9774934238280195,
+  "receipts": 1576,
+  "mutations_rejected": 6304,
+  "gates": {
+    "independent_groups": true,
+    "receipts_and_corruptions": true,
+    "proxy_accuracy_gain": false,
+    "gold_nll_noninferiority": true,
+    "scorer_cost": true
+  },
+  "cluster_sensitivity": {
+    "06ebfc05610b06dc": 0.03664921465968586,
+    "07ad2d2c426f8669": 0.026041666666666668,
+    "0f25bbe50f563d7a": 0.031088082901554404,
+    "1651c8de067bec8e": 0.035897435897435895,
+    "202cea5d1881e34c": 0.03684210526315789,
+    "23ca3588866d0cd3": 0.036458333333333336,
+    "338364bdce28ef43": 0.042105263157894736,
+    "3c329b65426c91d5": 0.036458333333333336,
+    "417020b4a6ebcac4": 0.03608247422680412,
+    "4c5b9e72b42863bc": 0.031578947368421054,
+    "4f81b4a6e01927af": 0.03608247422680412,
+    "66ad327347355975": 0.037037037037037035,
+    "6ea96e7722fa6e3e": 0.041237113402061855,
+    "701847fe9ac4193e": 0.037037037037037035,
+    "7c54e869d70dec8a": 0.035897435897435895,
+    "7e18c9615f6ac41f": 0.035897435897435895,
+    "8433f9e366b13b03": 0.03608247422680412,
+    "847d7b82898e662e": 0.03626943005181347,
+    "8ab106e3bcc634bd": 0.035897435897435895,
+    "8ae82ec012f9e00a": 0.03608247422680412,
+    "927a62d30facd72f": 0.03664921465968586,
+    "95c6890264ef7217": 0.041884816753926704,
+    "97230d617604bc15": 0.02617801047120419,
+    "9a71cdda707fc900": 0.036458333333333336,
+    "9e1b59981de4a5c1": 0.041884816753926704,
+    "9ff867c04b3e28f8": 0.041884816753926704,
+    "a6b7659c597e0db5": 0.02617801047120419,
+    "a7a65bf446f055a0": 0.03684210526315789,
+    "af877234c8ab7a9c": 0.020833333333333332,
+    "b1b82768393b4887": 0.03125,
+    "b5289a9ab50ec7de": 0.03571428571428571,
+    "b590bc0aa93080f8": 0.035897435897435895,
+    "baf42bdbe7e3e9bc": 0.031088082901554404,
+    "c9309ea117670a18": 0.03664921465968586,
+    "e0123db564d5fd6b": 0.042105263157894736,
+    "e2ebf6b611a08950": 0.03608247422680412,
+    "eaa36208d1e0b0b6": 0.036458333333333336,
+    "f094e0e8d0988b8f": 0.031088082901554404,
+    "f5d98b994636ace2": 0.03664921465968586,
+    "f614536bbc6ad193": 0.042328042328042326,
+    "f9c47bc2f83195b7": 0.03626943005181347
+  }
+}

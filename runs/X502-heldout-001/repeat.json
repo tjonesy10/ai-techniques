@@ -1,0 +1,56 @@
+{
+  "feature_bytes_identical": true,
+  "prediction_bytes_identical": true,
+  "non_timing_score_identical": true,
+  "prediction_raw_sha256": "d90166f9349e40cc0aef99a70e3d89727551beadd8cfa56b3fd830ae86c6a502",
+  "repeat_fit_cpu_seconds": 1.4445638399999998,
+  "repeat_scorer_metrics": {
+    "raw": {
+      "cpu_seconds": 0.164108624,
+      "p95_ms": 0.6607419999999995,
+      "calls": 985
+    },
+    "shrink": {
+      "cpu_seconds": 0.129797834,
+      "p95_ms": 0.4995067999999992,
+      "calls": 985
+    },
+    "subject": {
+      "cpu_seconds": 0.112640316,
+      "p95_ms": 0.2840309999999997,
+      "calls": 985
+    },
+    "domain": {
+      "cpu_seconds": 0.108979774,
+      "p95_ms": 0.2837367999999997,
+      "calls": 985
+    },
+    "lexical": {
+      "cpu_seconds": 0.095981885,
+      "p95_ms": 0.2730797999999998,
+      "calls": 985
+    },
+    "gold-0.001": {
+      "cpu_seconds": 0.163375969,
+      "p95_ms": 0.5937515999999999,
+      "calls": 985
+    },
+    "soft-0.001": {
+      "cpu_seconds": 0.146500231,
+      "p95_ms": 0.3012341999999999,
+      "calls": 985
+    },
+    "blend-0.001": {
+      "cpu_seconds": 0.191954501,
+      "p95_ms": 0.7748947999999998,
+      "calls": 985
+    }
+  },
+  "repeat_gates": {
+    "independent_groups": true,
+    "receipts_and_corruptions": true,
+    "proxy_accuracy_gain": false,
+    "gold_nll_noninferiority": true,
+    "scorer_cost": true
+  }
+}
