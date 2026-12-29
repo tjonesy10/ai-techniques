@@ -1,0 +1,136 @@
+{
+  "bank_sha256": "c30d54c953ee537b80b5df80787a0a6162254ef55cfe3c8ee3121a23f0c49bb5",
+  "cases": 88,
+  "corruptions_rejected": 2,
+  "cpu_s": 6.567749120999999,
+  "histories": 352,
+  "receipt_sha256": "df387db9077dd3ee73060e3c04bfe3a9a393f2e7ff57a894a643b06bdc50b834",
+  "totals": {
+    "four": {
+      "cold": {
+        "calls": 759,
+        "correct": 48,
+        "false": 0,
+        "false_after_panel": 0,
+        "hold": 0,
+        "panel_reject": 0,
+        "repeat": 0,
+        "symbols": 3023
+      },
+      "cost": {
+        "calls": 781,
+        "correct": 48,
+        "false": 0,
+        "false_after_panel": 0,
+        "hold": 0,
+        "panel_reject": 0,
+        "repeat": 0,
+        "symbols": 2216
+      },
+      "reset": {
+        "calls": 1346,
+        "correct": 48,
+        "false": 0,
+        "false_after_panel": 0,
+        "hold": 0,
+        "panel_reject": 0,
+        "repeat": 219,
+        "symbols": 4883
+      },
+      "retained": {
+        "calls": 771,
+        "correct": 48,
+        "false": 0,
+        "false_after_panel": 0,
+        "hold": 0,
+        "panel_reject": 0,
+        "repeat": 0,
+        "symbols": 2577
+      }
+    },
+    "outside": {
+      "cold": {
+        "calls": 162,
+        "correct": 0,
+        "false": 8,
+        "false_after_panel": 1,
+        "hold": 0,
+        "panel_reject": 7,
+        "repeat": 0,
+        "symbols": 565
+      },
+      "cost": {
+        "calls": 151,
+        "correct": 0,
+        "false": 8,
+        "false_after_panel": 0,
+        "hold": 0,
+        "panel_reject": 8,
+        "repeat": 0,
+        "symbols": 438
+      },
+      "reset": {
+        "calls": 175,
+        "correct": 0,
+        "false": 8,
+        "false_after_panel": 1,
+        "hold": 0,
+        "panel_reject": 7,
+        "repeat": 18,
+        "symbols": 537
+      },
+      "retained": {
+        "calls": 139,
+        "correct": 0,
+        "false": 8,
+        "false_after_panel": 0,
+        "hold": 0,
+        "panel_reject": 8,
+        "repeat": 0,
+        "symbols": 434
+      }
+    },
+    "three": {
+      "cold": {
+        "calls": 521,
+        "correct": 32,
+        "false": 0,
+        "false_after_panel": 0,
+        "hold": 0,
+        "panel_reject": 0,
+        "repeat": 0,
+        "symbols": 2087
+      },
+      "cost": {
+        "calls": 549,
+        "correct": 32,
+        "false": 0,
+        "false_after_panel": 0,
+        "hold": 0,
+        "panel_reject": 0,
+        "repeat": 0,
+        "symbols": 1601
+      },
+      "reset": {
+        "calls": 482,
+        "correct": 32,
+        "false": 0,
+        "false_after_panel": 0,
+        "hold": 0,
+        "panel_reject": 0,
+        "repeat": 0,
+        "symbols": 1598
+      },
+      "retained": {
+        "calls": 482,
+        "correct": 32,
+        "false": 0,
+        "false_after_panel": 0,
+        "hold": 0,
+        "panel_reject": 0,
+        "repeat": 0,
+        "symbols": 1598
+      }
+    }
+  }
+}

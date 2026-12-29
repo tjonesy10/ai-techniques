@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X461 evidence reuse](../runs/X461-dev-001/README.md): all 80 in-family exact, 352 histories audited, six gates, retained 47.2% fewer symbols vs reset on four-state cohort; cost split 25.3% fewer symbols than cold total. All OOD singletons wrong; longer panel catches eight/eight for retained/cost, seven/eight cold/reset. Next typed uncertain observations into bounded synthesis, not repeat exact family search.
+
 - [Tortoise review](tortoise-epistemic-graph.md): copy-aware evidence graph and bounded belief propagation, explicit partial-graph and durability limits; source-available BSL server. Compare read-only ranking adapter with exact authority/revision state later. No deployment or new experiment.
 
 - [02:30 alphaXiv scan](research-scans/2026-12-29-0230.md): seven primary reviews. Sparse addressed WSP beats dense writing but not pretrained models; Wait-CS separates waiting drift from writes; L*, temporal-spec and conformal refinement support evidence-driven synthesis. No reproduction or new experiment. Next X461 family expansion.
