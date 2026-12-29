@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X481 active skill revisions](../runs/X481-heldout-001/README.md): 4/6 gates, 10 tasks/136 untouched rows; active 113 correct/23 wrong ties shortest, hash 96/1/39 held. Active consensus 110/132 released vs initial 86/86; all 22 wrong on one misspecified/search-limited task, full labels hold all 39. 122 version updates (610 checks), 162 audited history rows, 40 corruptions rejected, exact repeat; no adoption. Next shape-diversity and family-misspecification queries on disjoint corpus.
+
 - [X480 shared recurrent text execution](../runs/X480-heldout-001/README.md): six gates, 4,164 source and 921 fresh program rows exact in both FP32/FP16, 40,680 independently checked endpoint lanes; 20 mutation runs detected, repeat exact. Two additional source holds per policy (ASCII limit), original wrong composed output persists. FP32 execution ~87x slower than exact; no adoption. Next distinct synthetic source cohort for active counterexamples and revision-aware durable skill acquisition.
 
 - [X479 demonstration-to-text-program transfer](../runs/X479-heldout-001/README.md): 6/6 gates; 19 synthetic PROSE tasks, 524 held-out rows, composed 519 correct/1 wrong/4 held vs single atom 516/0/8 and agreement 517/1/6. Whole tasks 16/14/15 respectively; independent interpreter and 76 corruptions checked, repeat exact. Single atom safer; agreement is not verification. Next compile reusable recurrent text transform contract against exact baseline without oracle boundaries or output.
