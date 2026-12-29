@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X459 hidden-state behavior identification](../runs/X459-dev-001/README.md): 5,832 labeled machines collapse to 1,054 exact behaviors, active eight queries release 15/288 vs passive zero, full active 241 queries identifies all 24 and 288/288, 864 exact numerical traces. Six gates. A four-state count teacher falsely certifies as constant zero after ten adaptive probes; exhaustive query set rejects. Next targeted family-adequacy falsification, not just faster identification.
+
+- [Weave-8B review](weave-relational-model.md): joint learned pair states and graph recycling are a complementary route; structural consistency and probability thresholds do not establish source truth. No model run.
+
 - [X458 evidence-constrained induction](../runs/X458-dev-001/README.md): all six gates, 117/288 active vs 69/288 passive at 96 queries each, no wrong conservative releases under assumed singleton accuracy, 288/288 complete, 3,456 exact neural traces across precision. Direct lookup cheaper. Next infer hidden state from observable outputs and counterexample queries; do not assume typed observations prove truth.
 
 - [00:30 alphaXiv scan](research-scans/2026-12-29-0030.md): six primary reviews, new MIT compiler baseline already covers much broader known-rule compilation. Focus on evidence-to-program identification, safe partial execution, learning and retention, not rebuilding the upstream compiler. No external code executed.

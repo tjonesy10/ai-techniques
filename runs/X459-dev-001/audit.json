@@ -1,0 +1,59 @@
+{
+  "classes": 1054,
+  "corruptions_rejected": 2,
+  "groups": 96,
+  "labeled": 5832,
+  "ood_exhaustive_empty": true,
+  "ood_false_certified": true,
+  "receipt_sha256": "74b4c29bdbd1e2068492beea7479b643b94c50c6204a286e613f7d56b518eaa9",
+  "stats": {
+    "active": {
+      "correct": 15,
+      "guess_correct": 99,
+      "guess_wrong": 189,
+      "hold": 273,
+      "identified": 0,
+      "prefix": 1175,
+      "queries": 192,
+      "symbols": 493,
+      "traces": 0,
+      "wrong": 0
+    },
+    "full": {
+      "correct": 288,
+      "guess_correct": 288,
+      "hold": 0,
+      "identified": 24,
+      "prefix": 5616,
+      "queries": 241,
+      "symbols": 628,
+      "traces": 864,
+      "wrong": 0
+    },
+    "none": {
+      "correct": 0,
+      "guess_wrong": 288,
+      "hold": 288,
+      "identified": 0,
+      "prefix": 0,
+      "queries": 0,
+      "symbols": 0,
+      "traces": 0,
+      "wrong": 0
+    },
+    "passive": {
+      "correct": 0,
+      "guess_correct": 58,
+      "guess_wrong": 230,
+      "hold": 288,
+      "identified": 0,
+      "prefix": 89,
+      "queries": 192,
+      "symbols": 789,
+      "traces": 0,
+      "wrong": 0
+    }
+  },
+  "trace_hashes": 864,
+  "wrong_oracle_distinguished": true
+}

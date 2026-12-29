@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 72 |
 | `experiments` | 459 |
 | `discoveries` | 58 |
-| `runs` | 453 |
+| `runs` | 454 |
 | `preregistrations` | 459 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 459 (9 planned, 61 development completed, 47 held-out completed). Runs: 453 (442 completed, 10 aborted).
+Experiments: 459 (8 planned, 61 development completed, 47 held-out completed). Runs: 454 (443 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -518,4 +518,4 @@ A negative result is retained; it is not a missing experiment.
 | X456 | C | — | Q02 Architecture; Q06 Continual learning; Q07 Persistent work; Q12 Self-improve… | Full recompilation and direct source table mutation | Version-bound reversible sparse edits to recurrent neural programs | completed | not recorded | RUN-X456-dev-001 |
 | X457 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q12 Self-impro… | One-loop Dory, conservative literal parser, oracle typed source update | Dory loop-depth comparison for checked weight-program repairs from text | completed | not recorded | RUN-X457-dev-001 |
 | X458 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q12 Self-impro… | Latest/default, majority/default, no-query partial, passive four queries, complete source and direct exact execution | Evidence-constrained recurrent weight program induction | completed | not recorded | RUN-X458-dev-001 |
-| X459 | — | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | No probes, passive eight, first consistent guess, full active and ordinary direct execution | Hidden-state induction from observable membership queries | planned | — | planned; no run |
+| X459 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | No probes, passive eight, first consistent guess, full active and ordinary direct execution | Hidden-state induction from observable membership queries | completed | not recorded | RUN-X459-dev-001 |
