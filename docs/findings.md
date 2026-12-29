@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 498 |
 | `discoveries` | 67 |
-| `runs` | 492 |
+| `runs` | 493 |
 | `preregistrations` | 498 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 498 (9 planned, 61 development completed, 47 held-out completed). Runs: 492 (481 completed, 10 aborted).
+Experiments: 498 (8 planned, 61 development completed, 47 held-out completed). Runs: 493 (482 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -557,4 +557,4 @@ A negative result is retained; it is not a missing experiment.
 | X495 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q12 Self-impro… | X494 global int4/int8, block int4/int8, exact learned FP64 reference | Progressive certified weight-space readout | completed | not recorded | RUN-X495-stress-001 |
 | X496 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Exact ordinary stack, cold compile FP32, cached FP32/FP16, unsafe capacity blind diagnostic | Persistent recurrent skill deployment on BIG-bench Dyck text tasks | completed | not recorded | RUN-X496-heldout-001 |
 | X497 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Exact canonical only; compact proposal; applicability gate; simulated explicit confirmation gate | Mixed external text specialist routing and authority confirmation | completed | not recorded | RUN-X497-heldout-001 |
-| X498 | — | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Exact canonical-only, frozen X497 char ngram, conservative lexical guard, Dory one loop vs two | Actual Dory looped routing with independent outcome and consent gates | planned | — | planned; no run |
+| X498 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Exact canonical-only, frozen X497 char ngram, conservative lexical guard, Dory one loop vs two | Actual Dory looped routing with independent outcome and consent gates | completed | not recorded | RUN-X498-heldout-001 |

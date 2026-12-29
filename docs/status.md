@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X498 actual looped Dory semantic routing](../runs/X498-heldout-001/README.md): 4/6 gates, 64 real valid model generations across two depths, 32 distinct external references, 320 audit receipts, 186 mutants rejected. One/two passes 20/32 exact both; accepted 12/18 at 16/27 confirmations vs guarded lexical 15 accepted/15 asks (27/32 exact route). Two loops ~20,264x lexical CPU/correct; no adoption. Move from loop sweeps to error-driven targeted clarification on independent realistic requests; no model authority.
+
 - [X497 mixed specialist routing](../runs/X497-heldout-001/README.md): 4/6 gates; 256 external source references exact, 3,584 requests, 14,336 receipt recount. Applicability/verification still allows 576 negated or conflicting requests; explicit simulated consent holds all wrong, 960/1,152 valid versus exact 384, but 1,152 confirmations and 28.56x CPU/correct. No adoption. Next actual Dory on fresh disjoint wording and matched costs; do not treat synthetic confirmation as autonomous intent.
 
 - [20:00 alphaXiv scan](research-scans/2026-12-29-2000.md): seven primary reviews, 35 discovery IDs and 20 hot-feed leads. Retrieved skills need independent applicability checks; compact state must not erase receipts; heterogeneous execution helps one tested backbone and hurts two; deterministic conflict scoring is not concurrent convergence. Next mixed external semantic dispatch at matched execution policy, exact specialists versus cheap and actual-model routing with authority and independent outcome checks.
