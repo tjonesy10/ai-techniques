@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 136 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 468 |
+| `experiments` | 469 |
 | `discoveries` | 60 |
-| `runs` | 463 |
-| `preregistrations` | 468 |
+| `runs` | 464 |
+| `preregistrations` | 469 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 468 (8 planned, 61 development completed, 47 held-out completed). Runs: 463 (452 completed, 10 aborted).
+Experiments: 469 (8 planned, 61 development completed, 47 held-out completed). Runs: 464 (453 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -528,3 +528,4 @@ A negative result is retained; it is not a missing experiment.
 | X466 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Grounded sparse recurrent weights, direct relational Python and independent SQLite joins | Factored recurrent multi-variable relational binding | completed | not recorded | RUN-X466-heldout-001 |
 | X467 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Same-data bag logistic classifier, strict known grammar, order-aware cue parser, independent relational joins | Learned recurrent language-to-variable binding | completed | not recorded | RUN-X467-heldout-001 |
 | X468 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Train majority, same-feature nearest TF-IDF, word+character n-gram logistic, independent syntax parser and relational joins | FOLIO language-to-recurrent-rule shape transfer | completed | not recorded | RUN-X468-heldout-001 |
+| X469 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Same-data flat SGD shape classifier and independent factor argmax; independent syntax and indexed relational joins | Compositional binding readout on external MALLS | completed | not recorded | RUN-X469-heldout-001 |
