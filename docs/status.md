@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X462 uncertain observations](../runs/X462-dev-001/README.md): 52/64 exact vs 17 passive, equal to full source scan with 84.7% fewer reads; 416 exact compiled longer traces. No wrong in-family prediction, but 41 wrong unanimous predictions outside the declared family. Six gates. Next revision/revocation of previously released programs and misspecification detection, then real text observation transfer.
+
 - [X461 evidence reuse](../runs/X461-dev-001/README.md): all 80 in-family exact, 352 histories audited, six gates, retained 47.2% fewer symbols vs reset on four-state cohort; cost split 25.3% fewer symbols than cold total. All OOD singletons wrong; longer panel catches eight/eight for retained/cost, seven/eight cold/reset. Next typed uncertain observations into bounded synthesis, not repeat exact family search.
 
 - [Tortoise review](tortoise-epistemic-graph.md): copy-aware evidence graph and bounded belief propagation, explicit partial-graph and durability limits; source-available BSL server. Compare read-only ranking adapter with exact authority/revision state later. No deployment or new experiment.
