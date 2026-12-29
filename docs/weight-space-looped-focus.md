@@ -57,3 +57,7 @@ Prioritize primary research on analytical transformer construction (including RA
 ## Operational self-model and dispatch
 
 [Callosum Arbor](callosum-arbor-review.md) suggests a distinct operational world model for resource state, dependency and cost-aware dispatch. In later stages C–E, profile actual costs, decompose typed work, estimate full-plan costs, assign only qualified specialists, and adapt from measured outcomes. Include fixed/simple policies, waiting, stale profiles, startup, cache residency and all verification costs. Preserve external truth and authority checks. This is a proposed follow-on, not a change to the current conformance experiment.
+
+## Identification, interfaces and alternate compilation targets
+
+[Seven more primary reviews](research-scans/2026-12-29-0230.md) connect sparse associative-memory WSP, interpretability audits, learned waiting-state consistency, L* extraction, active temporal specifications, constrained conformal program learning and C-RASP verification. A good compiler can target a lookup table or ordinary code when cheaper; a neural module must earn its place. For C, separate observer uncertainty from recurrent state drift and measure wait/write/hold failure modes. Ranking hints never establish authorization or justify eliminating hypotheses. Move from full family enumeration to observation-table learning only with explicit equivalence assumptions and counterexample tests.

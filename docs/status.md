@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [02:30 alphaXiv scan](research-scans/2026-12-29-0230.md): seven primary reviews. Sparse addressed WSP beats dense writing but not pretrained models; Wait-CS separates waiting drift from writes; L*, temporal-spec and conformal refinement support evidence-driven synthesis. No reproduction or new experiment. Next X461 family expansion.
+
 - [X460 family conformance](../runs/X460-dev-001/README.md): exact 57,068 classes from independently enumerated 1,048,576 labeled machines; unchecked falsely certifies 52/52 strict four-state teachers. Full challenger 24 correct certificates + 52 rejects with 209 probes vs shortlex 1,110. Two five-state delayed teachers still falsely certify. Six gates conditional on bound. Next counterexample-led expansion and reuse of prior evidence.
 
 - [X459 hidden-state behavior identification](../runs/X459-dev-001/README.md): 5,832 labeled machines collapse to 1,054 exact behaviors, active eight queries release 15/288 vs passive zero, full active 241 queries identifies all 24 and 288/288, 864 exact numerical traces. Six gates. A four-state count teacher falsely certifies as constant zero after ten adaptive probes; exhaustive query set rejects. Next targeted family-adequacy falsification, not just faster identification.
