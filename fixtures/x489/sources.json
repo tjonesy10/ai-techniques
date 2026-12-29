@@ -1,0 +1,215 @@
+[
+  {
+    "family": "tracecat",
+    "repo": "TracecatHQ/tracecat",
+    "pr": 1245,
+    "url": "https://github.com/TracecatHQ/tracecat/pull/1245",
+    "base": "9c4d9a493beb85039300dcb78ac9fc7e2c21a04a",
+    "head": "347f909bbefd07e718abd8192207ff6a712713ef",
+    "merged": "503ba6b9b3f23a05b0895e0b6b077be0056efda3",
+    "merged_at": "2025-07-04T00:42:43Z",
+    "license_metadata": "AGPL-3.0",
+    "source_files": [
+      {
+        "path": "registry/tracecat_registry/_internal/secrets.py",
+        "blob": "2b6a2cc5b8bbf737fe40eba20750d227abd2364d",
+        "patch_sha256": "5bee2e2cbc2f07d7460edbcd9d5cb23395ae83be63a3875179180ba128909bb7"
+      },
+      {
+        "path": "tests/registry/test_secrets.py",
+        "blob": "e814f46babc177f3997c102eb776ee1613537325",
+        "patch_sha256": "217e22c37391db36e799736e1ab985a8d88e8458848fdc0d3d48ad77b2f7ef88"
+      },
+      {
+        "path": "tracecat/secrets/secrets_manager.py",
+        "blob": "a103f8a433431f72a4f6fa4eb8297294fd28c657",
+        "patch_sha256": "106781a9768eb0a7e2005f815c1d797a10fef849c05a25986091c4023e773145"
+      }
+    ],
+    "scope": "Reviewed PR description and selected changed source/tests; no package execution.",
+    "options": {
+      "required_missing": [
+        "optional_none",
+        "raise_secret_not_found"
+      ],
+      "optional_missing": [
+        "raise_secret_not_found",
+        "use_default_or_none"
+      ],
+      "present": [
+        "use_default",
+        "return_stored"
+      ]
+    }
+  },
+  {
+    "family": "sbsim",
+    "repo": "google/sbsim",
+    "pr": 113,
+    "url": "https://github.com/google/sbsim/pull/113",
+    "base": "c23069131e841a08d41102330eecde452861bcc6",
+    "head": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+    "merged": "25c814b5584430bbadfae64e5198451676f736c7",
+    "merged_at": "2026-01-30T16:36:35Z",
+    "license_metadata": "Apache-2.0",
+    "source_files": [
+      {
+        "path": "smart_control/utils/conversion_utils.py",
+        "blob": "8581fa5a436df6a737d353fdf0c2834093ea78d2",
+        "patch_sha256": "071a5635f5ac83e9fbacddba4bd037c04ca997d5ab81c9aa7095c666eeda7952"
+      },
+      {
+        "path": "smart_control/utils/conversion_utils_test.py",
+        "blob": "9c3beeadb1fa71b67e2788d17010e8ee67cc4dc2",
+        "patch_sha256": "567398e82133d73f2316b813e176d72dac32325f4104aa5c4bcf94dc9abb5c36"
+      }
+    ],
+    "scope": "Reviewed PR description and selected changed source/tests; no package execution.",
+    "options": {
+      "dow_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "hod_invalid": [
+        "assert",
+        "value_error"
+      ],
+      "valid_scale": [
+        "raw",
+        "linear_minus1_plus1"
+      ]
+    }
+  },
+  {
+    "family": "NeMo-Agent-Toolkit",
+    "repo": "NVIDIA/NeMo-Agent-Toolkit",
+    "pr": 513,
+    "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/513",
+    "base": "cfda91f9664f72862955f4061f00288dc76173a9",
+    "head": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+    "merged": "2e33633d4d551298f38cf80e8feb91875fc3acd1",
+    "merged_at": "2025-07-31T21:44:01Z",
+    "license_metadata": "Apache-2.0",
+    "source_files": [
+      {
+        "path": "src/aiq/builder/function.py",
+        "blob": "c9ec495e3a438ff9ce180345db1ee3dd9260f150",
+        "patch_sha256": "5171c54f1cab5c183be0dc9f013caf17196c8f6314032bb4617bc62ad0fa6525"
+      },
+      {
+        "path": "src/aiq/builder/function_base.py",
+        "blob": "6c8fbdf3d31ffa0d9b21de6ce6afaa037fff2d47",
+        "patch_sha256": "3b37516a05c52fae31fe54882bd704c90e7709076be5d06fa758354e759bf0fb"
+      },
+      {
+        "path": "src/aiq/utils/type_converter.py",
+        "blob": "bc9a09d7e22da829f6142d1cb03b6680aaf83177",
+        "patch_sha256": "237fe2487fd4d039e4462b3a5bd7b6f00e580234fca3948d7d493e7bd75f237b"
+      },
+      {
+        "path": "tests/aiq/builder/test_function.py",
+        "blob": "cbb4ac0ecb572d8b29b28e1bf6fb1855a79b95ba",
+        "patch_sha256": "55cb9726bc968d625ff8666e23dd518009aba43b1ca1c2edc18e0bfd3b9ed4bf"
+      }
+    ],
+    "scope": "Reviewed PR description and selected changed source/tests; no package execution.",
+    "options": {
+      "invoke_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "stream_failed_output": [
+        "return_original",
+        "value_error"
+      ],
+      "already_correct": [
+        "force_convert",
+        "return_original"
+      ],
+      "explicit_try_convert": [
+        "value_error",
+        "return_original"
+      ]
+    }
+  },
+  {
+    "family": "kedro",
+    "repo": "kedro-org/kedro",
+    "pr": 4958,
+    "url": "https://github.com/kedro-org/kedro/pull/4958",
+    "base": "e1e05b3004060d0be22a26eb681e19fa8b713abb",
+    "head": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+    "merged": "68b1f925307e05606437ebbcf6849c4f38742d44",
+    "merged_at": "2025-07-10T09:26:20Z",
+    "license_metadata": "NOASSERTION",
+    "source_files": [
+      {
+        "path": "kedro/io/data_catalog.py",
+        "blob": "b2a9fa337ec6b6a26a86bd879383373679d4037b",
+        "patch_sha256": "5884b3ecd9ee53f17ab80e0fc1b6091699b97301f6b2296f7eca7f97b0d8d0d0"
+      },
+      {
+        "path": "tests/io/test_data_catalog.py",
+        "blob": "5971e318c3585c99ace541b507e8bd1bae99f2f6",
+        "patch_sha256": "e2fb3147d3e259fc12fdbc82e0434b03bed819fe5e6d0492236a8a23cf869b33"
+      }
+    ],
+    "scope": "Reviewed PR description and selected changed source/tests; no package execution.",
+    "options": {
+      "duplicate_init": [
+        "config_wins",
+        "explicit_wins"
+      ],
+      "duplicate_config": [
+        "keep",
+        "remove_warn"
+      ],
+      "replacement_cleanup": [
+        "retain_stale",
+        "clear_lazy_config_load_version"
+      ],
+      "unrelated_config": [
+        "remove",
+        "keep"
+      ]
+    }
+  },
+  {
+    "family": "pytest-odoo",
+    "repo": "OCA/pytest-odoo",
+    "pr": 86,
+    "url": "https://github.com/OCA/pytest-odoo/pull/86",
+    "base": "68ab355567469516f43fb432d5742470a59f031b",
+    "head": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+    "merged": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+    "merged_at": "2026-06-12T09:38:51Z",
+    "license_metadata": "AGPL-3.0",
+    "source_files": [
+      {
+        "path": "pytest_odoo.py",
+        "blob": "34d05114ede61336a50fa912d48288b548c9a039",
+        "patch_sha256": "a92a8feb40bfd82c9f1a27b1b43b8d5728c1f616c86dca191f4da3f14eab7c96"
+      },
+      {
+        "path": "tests/test_pytest_odoo.py",
+        "blob": "7f9e62254ec5fb3c23230117c2c2d55cf0758157",
+        "patch_sha256": "262e927933800375862cc6617a0eb43751801f946ca682f6378643d624bc8192"
+      }
+    ],
+    "scope": "Reviewed PR description and selected changed source/tests; no package execution.",
+    "options": {
+      "modern_subtest": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "modern_run": [
+        "odoo_method",
+        "unittest_method"
+      ],
+      "legacy_absence": [
+        "raise_import",
+        "no_op"
+      ]
+    }
+  }
+]

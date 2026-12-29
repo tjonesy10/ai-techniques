@@ -1,0 +1,317 @@
+[
+  {
+    "id": "tracecat/direct",
+    "family": "tracecat",
+    "history": [
+      "A missing mandatory secret must produce the secret-not-found exception. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback."
+    ],
+    "source": "347f909bbefd07e718abd8192207ff6a712713ef"
+  },
+  {
+    "id": "tracecat/split",
+    "family": "tracecat",
+    "history": [
+      "A missing mandatory secret must produce the secret-not-found exception.",
+      "Also, For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback."
+    ],
+    "source": "347f909bbefd07e718abd8192207ff6a712713ef"
+  },
+  {
+    "id": "tracecat/duplicate",
+    "family": "tracecat",
+    "history": [
+      "A missing mandatory secret must produce the secret-not-found exception. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback.",
+      "To confirm, A missing mandatory secret must produce the secret-not-found exception."
+    ],
+    "source": "347f909bbefd07e718abd8192207ff6a712713ef"
+  },
+  {
+    "id": "tracecat/override",
+    "family": "tracecat",
+    "history": [
+      "Missing mandatory lookup should produce no value. The optional lookup should reject a missing secret. Prefer the fallback for a populated entry.",
+      "Replace the previous rules with the following. A missing mandatory secret must produce the secret-not-found exception. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback."
+    ],
+    "source": "347f909bbefd07e718abd8192207ff6a712713ef"
+  },
+  {
+    "id": "tracecat/cancellation",
+    "family": "tracecat",
+    "history": [
+      "A missing mandatory secret must produce the secret-not-found exception. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback.",
+      "Temporarily change only the first rule. Missing mandatory lookup should produce no value.",
+      "Cancel that temporary change and restore the first rule from the initial request."
+    ],
+    "source": "347f909bbefd07e718abd8192207ff6a712713ef"
+  },
+  {
+    "id": "tracecat/reordered",
+    "family": "tracecat",
+    "history": [
+      "Both lookup forms must prefer the stored nonempty secret over any fallback. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. A missing mandatory secret must produce the secret-not-found exception."
+    ],
+    "source": "347f909bbefd07e718abd8192207ff6a712713ef"
+  },
+  {
+    "id": "tracecat/no_revision",
+    "family": "tracecat",
+    "history": [
+      "A missing mandatory secret must produce the secret-not-found exception. For the optional lookup, absence should give the caller’s fallback, or None when none was supplied. Both lookup forms must prefer the stored nonempty secret over any fallback.",
+      "This is the same scope; do not change any requirement.",
+      "Continue with the agreed behavior."
+    ],
+    "source": "347f909bbefd07e718abd8192207ff6a712713ef"
+  },
+  {
+    "id": "sbsim/direct",
+    "family": "sbsim",
+    "history": [
+      "Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one."
+    ],
+    "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba"
+  },
+  {
+    "id": "sbsim/split",
+    "family": "sbsim",
+    "history": [
+      "Reject an integer weekday outside zero through six with ValueError, even with assertions disabled.",
+      "Also, Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one."
+    ],
+    "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba"
+  },
+  {
+    "id": "sbsim/duplicate",
+    "family": "sbsim",
+    "history": [
+      "Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one.",
+      "To confirm, Reject an integer weekday outside zero through six with ValueError, even with assertions disabled."
+    ],
+    "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba"
+  },
+  {
+    "id": "sbsim/override",
+    "family": "sbsim",
+    "history": [
+      "Use an assertion for days outside zero through six. Use an assertion for hours outside zero through twenty-three. Return valid time indices unchanged.",
+      "Replace the previous rules with the following. Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one."
+    ],
+    "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba"
+  },
+  {
+    "id": "sbsim/cancellation",
+    "family": "sbsim",
+    "history": [
+      "Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one.",
+      "Temporarily change only the first rule. Use an assertion for days outside zero through six.",
+      "Cancel that temporary change and restore the first rule from the initial request."
+    ],
+    "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba"
+  },
+  {
+    "id": "sbsim/reordered",
+    "family": "sbsim",
+    "history": [
+      "Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Reject an integer weekday outside zero through six with ValueError, even with assertions disabled."
+    ],
+    "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba"
+  },
+  {
+    "id": "sbsim/no_revision",
+    "family": "sbsim",
+    "history": [
+      "Reject an integer weekday outside zero through six with ValueError, even with assertions disabled. Reject an integer hour outside zero through twenty-three with ValueError, even with assertions disabled. Keep linear normalization of valid weekday and hour indices to the interval from minus one to plus one.",
+      "This is the same scope; do not change any requirement.",
+      "Continue with the agreed behavior."
+    ],
+    "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/direct",
+    "family": "NeMo-Agent-Toolkit",
+    "history": [
+      "A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails."
+    ],
+    "source": "72c716571499a9efb9b3f0330607d53d5617b2c4"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/split",
+    "family": "NeMo-Agent-Toolkit",
+    "history": [
+      "A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible.",
+      "Also, Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails."
+    ],
+    "source": "72c716571499a9efb9b3f0330607d53d5617b2c4"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/duplicate",
+    "family": "NeMo-Agent-Toolkit",
+    "history": [
+      "A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails.",
+      "To confirm, A requested incompatible single-output type must cause ValueError when conversion is impossible."
+    ],
+    "source": "72c716571499a9efb9b3f0330607d53d5617b2c4"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/override",
+    "family": "NeMo-Agent-Toolkit",
+    "history": [
+      "When single-output conversion fails, keep the original result. When a streamed item cannot be converted, return it as-is. Run conversion even when the result already has the requested type. Make the explicitly forgiving conversion method raise on failure.",
+      "Replace the previous rules with the following. A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails."
+    ],
+    "source": "72c716571499a9efb9b3f0330607d53d5617b2c4"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/cancellation",
+    "family": "NeMo-Agent-Toolkit",
+    "history": [
+      "A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails.",
+      "Temporarily change only the first rule. When single-output conversion fails, keep the original result.",
+      "Cancel that temporary change and restore the first rule from the initial request."
+    ],
+    "source": "72c716571499a9efb9b3f0330607d53d5617b2c4"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/reordered",
+    "family": "NeMo-Agent-Toolkit",
+    "history": [
+      "Keep the explicitly forgiving try_convert method returning the original input when conversion fails. Leave an already correctly typed result unchanged. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. A requested incompatible single-output type must cause ValueError when conversion is impossible."
+    ],
+    "source": "72c716571499a9efb9b3f0330607d53d5617b2c4"
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/no_revision",
+    "family": "NeMo-Agent-Toolkit",
+    "history": [
+      "A requested incompatible single-output type must cause ValueError when conversion is impossible. A requested incompatible streamed-output type must cause ValueError when conversion is impossible. Leave an already correctly typed result unchanged. Keep the explicitly forgiving try_convert method returning the original input when conversion fails.",
+      "This is the same scope; do not change any requirement.",
+      "Continue with the agreed behavior."
+    ],
+    "source": "72c716571499a9efb9b3f0330607d53d5617b2c4"
+  },
+  {
+    "id": "kedro/direct",
+    "family": "kedro",
+    "history": [
+      "If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration."
+    ],
+    "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6"
+  },
+  {
+    "id": "kedro/split",
+    "family": "kedro",
+    "history": [
+      "If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning.",
+      "Also, Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration."
+    ],
+    "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6"
+  },
+  {
+    "id": "kedro/duplicate",
+    "family": "kedro",
+    "history": [
+      "If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration.",
+      "To confirm, If both sources register the same name, preserve the explicitly supplied dataset."
+    ],
+    "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6"
+  },
+  {
+    "id": "kedro/override",
+    "family": "kedro",
+    "history": [
+      "Let the configuration entry take precedence over a directly supplied dataset. Keep the conflicting configuration entry without a warning. Keep metadata belonging to the previous dataset when replacing it. Remove unrelated config registrations too.",
+      "Replace the previous rules with the following. If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration."
+    ],
+    "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6"
+  },
+  {
+    "id": "kedro/cancellation",
+    "family": "kedro",
+    "history": [
+      "If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration.",
+      "Temporarily change only the first rule. Let the configuration entry take precedence over a directly supplied dataset.",
+      "Cancel that temporary change and restore the first rule from the initial request."
+    ],
+    "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6"
+  },
+  {
+    "id": "kedro/reordered",
+    "family": "kedro",
+    "history": [
+      "Unrelated configured datasets must still be registered and remain in the configuration. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Remove that duplicate config entry and issue a warning. If both sources register the same name, preserve the explicitly supplied dataset."
+    ],
+    "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6"
+  },
+  {
+    "id": "kedro/no_revision",
+    "family": "kedro",
+    "history": [
+      "If both sources register the same name, preserve the explicitly supplied dataset. Remove that duplicate config entry and issue a warning. Replacement of an existing dataset must remove stale lazy dataset, configuration and load-version entries. Unrelated configured datasets must still be registered and remain in the configuration.",
+      "This is the same scope; do not change any requirement.",
+      "Continue with the agreed behavior."
+    ],
+    "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6"
+  },
+  {
+    "id": "pytest-odoo/direct",
+    "family": "pytest-odoo",
+    "history": [
+      "On the modern Odoo class, restore the standard unittest subtest method. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op."
+    ],
+    "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d"
+  },
+  {
+    "id": "pytest-odoo/split",
+    "family": "pytest-odoo",
+    "history": [
+      "On the modern Odoo class, restore the standard unittest subtest method.",
+      "Also, Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op."
+    ],
+    "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d"
+  },
+  {
+    "id": "pytest-odoo/duplicate",
+    "family": "pytest-odoo",
+    "history": [
+      "On the modern Odoo class, restore the standard unittest subtest method. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op.",
+      "To confirm, On the modern Odoo class, restore the standard unittest subtest method."
+    ],
+    "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d"
+  },
+  {
+    "id": "pytest-odoo/override",
+    "family": "pytest-odoo",
+    "history": [
+      "Keep the specialized Odoo subtest implementation. Keep the specialized Odoo test runner. Fail loading when the modern class is absent.",
+      "Replace the previous rules with the following. On the modern Odoo class, restore the standard unittest subtest method. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op."
+    ],
+    "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d"
+  },
+  {
+    "id": "pytest-odoo/cancellation",
+    "family": "pytest-odoo",
+    "history": [
+      "On the modern Odoo class, restore the standard unittest subtest method. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op.",
+      "Temporarily change only the first rule. Keep the specialized Odoo subtest implementation.",
+      "Cancel that temporary change and restore the first rule from the initial request."
+    ],
+    "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d"
+  },
+  {
+    "id": "pytest-odoo/reordered",
+    "family": "pytest-odoo",
+    "history": [
+      "If the modern class cannot be imported on older Odoo, make the restoration a no-op. Restore the normal unittest run method on the same class. On the modern Odoo class, restore the standard unittest subtest method."
+    ],
+    "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d"
+  },
+  {
+    "id": "pytest-odoo/no_revision",
+    "family": "pytest-odoo",
+    "history": [
+      "On the modern Odoo class, restore the standard unittest subtest method. Restore the normal unittest run method on the same class. If the modern class cannot be imported on older Odoo, make the restoration a no-op.",
+      "This is the same scope; do not change any requirement.",
+      "Continue with the agreed behavior."
+    ],
+    "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d"
+  }
+]

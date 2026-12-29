@@ -1,0 +1,44 @@
+[
+  {
+    "family": "tracecat",
+    "expected": {
+      "required_missing": "raise_secret_not_found",
+      "optional_missing": "use_default_or_none",
+      "present": "return_stored"
+    }
+  },
+  {
+    "family": "sbsim",
+    "expected": {
+      "dow_invalid": "value_error",
+      "hod_invalid": "value_error",
+      "valid_scale": "linear_minus1_plus1"
+    }
+  },
+  {
+    "family": "NeMo-Agent-Toolkit",
+    "expected": {
+      "invoke_failed_output": "value_error",
+      "stream_failed_output": "value_error",
+      "already_correct": "return_original",
+      "explicit_try_convert": "return_original"
+    }
+  },
+  {
+    "family": "kedro",
+    "expected": {
+      "duplicate_init": "explicit_wins",
+      "duplicate_config": "remove_warn",
+      "replacement_cleanup": "clear_lazy_config_load_version",
+      "unrelated_config": "keep"
+    }
+  },
+  {
+    "family": "pytest-odoo",
+    "expected": {
+      "modern_subtest": "unittest_method",
+      "modern_run": "unittest_method",
+      "legacy_absence": "no_op"
+    }
+  }
+]

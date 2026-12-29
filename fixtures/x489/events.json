@@ -1,0 +1,1412 @@
+[
+  {
+    "id": "tracecat/direct",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": [
+          {
+            "key": "required_missing",
+            "before": null,
+            "after": "raise_secret_not_found"
+          },
+          {
+            "key": "optional_missing",
+            "before": null,
+            "after": "use_default_or_none"
+          },
+          {
+            "key": "present",
+            "before": null,
+            "after": "return_stored"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tracecat/split",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": [
+          {
+            "key": "required_missing",
+            "before": null,
+            "after": "raise_secret_not_found"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": [
+          {
+            "key": "optional_missing",
+            "before": null,
+            "after": "use_default_or_none"
+          },
+          {
+            "key": "present",
+            "before": null,
+            "after": "return_stored"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tracecat/duplicate",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": [
+          {
+            "key": "required_missing",
+            "before": null,
+            "after": "raise_secret_not_found"
+          },
+          {
+            "key": "optional_missing",
+            "before": null,
+            "after": "use_default_or_none"
+          },
+          {
+            "key": "present",
+            "before": null,
+            "after": "return_stored"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": [
+          {
+            "key": "required_missing",
+            "before": "raise_secret_not_found",
+            "after": "raise_secret_not_found"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tracecat/override",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": [
+          {
+            "key": "required_missing",
+            "before": null,
+            "after": "optional_none"
+          },
+          {
+            "key": "optional_missing",
+            "before": null,
+            "after": "raise_secret_not_found"
+          },
+          {
+            "key": "present",
+            "before": null,
+            "after": "use_default"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": [
+          {
+            "key": "required_missing",
+            "before": "optional_none",
+            "after": "raise_secret_not_found"
+          },
+          {
+            "key": "optional_missing",
+            "before": "raise_secret_not_found",
+            "after": "use_default_or_none"
+          },
+          {
+            "key": "present",
+            "before": "use_default",
+            "after": "return_stored"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tracecat/cancellation",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": [
+          {
+            "key": "required_missing",
+            "before": null,
+            "after": "raise_secret_not_found"
+          },
+          {
+            "key": "optional_missing",
+            "before": null,
+            "after": "use_default_or_none"
+          },
+          {
+            "key": "present",
+            "before": null,
+            "after": "return_stored"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": [
+          {
+            "key": "required_missing",
+            "before": "raise_secret_not_found",
+            "after": "optional_none"
+          }
+        ]
+      },
+      {
+        "seq": 3,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": [
+          {
+            "key": "required_missing",
+            "before": "optional_none",
+            "after": "raise_secret_not_found"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tracecat/reordered",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": [
+          {
+            "key": "present",
+            "before": null,
+            "after": "return_stored"
+          },
+          {
+            "key": "optional_missing",
+            "before": null,
+            "after": "use_default_or_none"
+          },
+          {
+            "key": "required_missing",
+            "before": null,
+            "after": "raise_secret_not_found"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tracecat/no_revision",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": [
+          {
+            "key": "required_missing",
+            "before": null,
+            "after": "raise_secret_not_found"
+          },
+          {
+            "key": "optional_missing",
+            "before": null,
+            "after": "use_default_or_none"
+          },
+          {
+            "key": "present",
+            "before": null,
+            "after": "return_stored"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": []
+      },
+      {
+        "seq": 3,
+        "scope": "tracecat",
+        "source": "347f909bbefd07e718abd8192207ff6a712713ef",
+        "changes": []
+      }
+    ]
+  },
+  {
+    "id": "sbsim/direct",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": [
+          {
+            "key": "dow_invalid",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "hod_invalid",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "valid_scale",
+            "before": null,
+            "after": "linear_minus1_plus1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sbsim/split",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": [
+          {
+            "key": "dow_invalid",
+            "before": null,
+            "after": "value_error"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": [
+          {
+            "key": "hod_invalid",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "valid_scale",
+            "before": null,
+            "after": "linear_minus1_plus1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sbsim/duplicate",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": [
+          {
+            "key": "dow_invalid",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "hod_invalid",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "valid_scale",
+            "before": null,
+            "after": "linear_minus1_plus1"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": [
+          {
+            "key": "dow_invalid",
+            "before": "value_error",
+            "after": "value_error"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sbsim/override",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": [
+          {
+            "key": "dow_invalid",
+            "before": null,
+            "after": "assert"
+          },
+          {
+            "key": "hod_invalid",
+            "before": null,
+            "after": "assert"
+          },
+          {
+            "key": "valid_scale",
+            "before": null,
+            "after": "raw"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": [
+          {
+            "key": "dow_invalid",
+            "before": "assert",
+            "after": "value_error"
+          },
+          {
+            "key": "hod_invalid",
+            "before": "assert",
+            "after": "value_error"
+          },
+          {
+            "key": "valid_scale",
+            "before": "raw",
+            "after": "linear_minus1_plus1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sbsim/cancellation",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": [
+          {
+            "key": "dow_invalid",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "hod_invalid",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "valid_scale",
+            "before": null,
+            "after": "linear_minus1_plus1"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": [
+          {
+            "key": "dow_invalid",
+            "before": "value_error",
+            "after": "assert"
+          }
+        ]
+      },
+      {
+        "seq": 3,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": [
+          {
+            "key": "dow_invalid",
+            "before": "assert",
+            "after": "value_error"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sbsim/reordered",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": [
+          {
+            "key": "valid_scale",
+            "before": null,
+            "after": "linear_minus1_plus1"
+          },
+          {
+            "key": "hod_invalid",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "dow_invalid",
+            "before": null,
+            "after": "value_error"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sbsim/no_revision",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": [
+          {
+            "key": "dow_invalid",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "hod_invalid",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "valid_scale",
+            "before": null,
+            "after": "linear_minus1_plus1"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": []
+      },
+      {
+        "seq": 3,
+        "scope": "sbsim",
+        "source": "74f27f6b79bcb67db1e49c6e9825a971d0ad8fba",
+        "changes": []
+      }
+    ]
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/direct",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": [
+          {
+            "key": "invoke_failed_output",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "stream_failed_output",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "already_correct",
+            "before": null,
+            "after": "return_original"
+          },
+          {
+            "key": "explicit_try_convert",
+            "before": null,
+            "after": "return_original"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/split",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": [
+          {
+            "key": "invoke_failed_output",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "stream_failed_output",
+            "before": null,
+            "after": "value_error"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": [
+          {
+            "key": "already_correct",
+            "before": null,
+            "after": "return_original"
+          },
+          {
+            "key": "explicit_try_convert",
+            "before": null,
+            "after": "return_original"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/duplicate",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": [
+          {
+            "key": "invoke_failed_output",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "stream_failed_output",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "already_correct",
+            "before": null,
+            "after": "return_original"
+          },
+          {
+            "key": "explicit_try_convert",
+            "before": null,
+            "after": "return_original"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": [
+          {
+            "key": "invoke_failed_output",
+            "before": "value_error",
+            "after": "value_error"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/override",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": [
+          {
+            "key": "invoke_failed_output",
+            "before": null,
+            "after": "return_original"
+          },
+          {
+            "key": "stream_failed_output",
+            "before": null,
+            "after": "return_original"
+          },
+          {
+            "key": "already_correct",
+            "before": null,
+            "after": "force_convert"
+          },
+          {
+            "key": "explicit_try_convert",
+            "before": null,
+            "after": "value_error"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": [
+          {
+            "key": "invoke_failed_output",
+            "before": "return_original",
+            "after": "value_error"
+          },
+          {
+            "key": "stream_failed_output",
+            "before": "return_original",
+            "after": "value_error"
+          },
+          {
+            "key": "already_correct",
+            "before": "force_convert",
+            "after": "return_original"
+          },
+          {
+            "key": "explicit_try_convert",
+            "before": "value_error",
+            "after": "return_original"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/cancellation",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": [
+          {
+            "key": "invoke_failed_output",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "stream_failed_output",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "already_correct",
+            "before": null,
+            "after": "return_original"
+          },
+          {
+            "key": "explicit_try_convert",
+            "before": null,
+            "after": "return_original"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": [
+          {
+            "key": "invoke_failed_output",
+            "before": "value_error",
+            "after": "return_original"
+          }
+        ]
+      },
+      {
+        "seq": 3,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": [
+          {
+            "key": "invoke_failed_output",
+            "before": "return_original",
+            "after": "value_error"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/reordered",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": [
+          {
+            "key": "explicit_try_convert",
+            "before": null,
+            "after": "return_original"
+          },
+          {
+            "key": "already_correct",
+            "before": null,
+            "after": "return_original"
+          },
+          {
+            "key": "stream_failed_output",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "invoke_failed_output",
+            "before": null,
+            "after": "value_error"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NeMo-Agent-Toolkit/no_revision",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": [
+          {
+            "key": "invoke_failed_output",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "stream_failed_output",
+            "before": null,
+            "after": "value_error"
+          },
+          {
+            "key": "already_correct",
+            "before": null,
+            "after": "return_original"
+          },
+          {
+            "key": "explicit_try_convert",
+            "before": null,
+            "after": "return_original"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": []
+      },
+      {
+        "seq": 3,
+        "scope": "NeMo-Agent-Toolkit",
+        "source": "72c716571499a9efb9b3f0330607d53d5617b2c4",
+        "changes": []
+      }
+    ]
+  },
+  {
+    "id": "kedro/direct",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": [
+          {
+            "key": "duplicate_init",
+            "before": null,
+            "after": "explicit_wins"
+          },
+          {
+            "key": "duplicate_config",
+            "before": null,
+            "after": "remove_warn"
+          },
+          {
+            "key": "replacement_cleanup",
+            "before": null,
+            "after": "clear_lazy_config_load_version"
+          },
+          {
+            "key": "unrelated_config",
+            "before": null,
+            "after": "keep"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kedro/split",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": [
+          {
+            "key": "duplicate_init",
+            "before": null,
+            "after": "explicit_wins"
+          },
+          {
+            "key": "duplicate_config",
+            "before": null,
+            "after": "remove_warn"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": [
+          {
+            "key": "replacement_cleanup",
+            "before": null,
+            "after": "clear_lazy_config_load_version"
+          },
+          {
+            "key": "unrelated_config",
+            "before": null,
+            "after": "keep"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kedro/duplicate",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": [
+          {
+            "key": "duplicate_init",
+            "before": null,
+            "after": "explicit_wins"
+          },
+          {
+            "key": "duplicate_config",
+            "before": null,
+            "after": "remove_warn"
+          },
+          {
+            "key": "replacement_cleanup",
+            "before": null,
+            "after": "clear_lazy_config_load_version"
+          },
+          {
+            "key": "unrelated_config",
+            "before": null,
+            "after": "keep"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": [
+          {
+            "key": "duplicate_init",
+            "before": "explicit_wins",
+            "after": "explicit_wins"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kedro/override",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": [
+          {
+            "key": "duplicate_init",
+            "before": null,
+            "after": "config_wins"
+          },
+          {
+            "key": "duplicate_config",
+            "before": null,
+            "after": "keep"
+          },
+          {
+            "key": "replacement_cleanup",
+            "before": null,
+            "after": "retain_stale"
+          },
+          {
+            "key": "unrelated_config",
+            "before": null,
+            "after": "remove"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": [
+          {
+            "key": "duplicate_init",
+            "before": "config_wins",
+            "after": "explicit_wins"
+          },
+          {
+            "key": "duplicate_config",
+            "before": "keep",
+            "after": "remove_warn"
+          },
+          {
+            "key": "replacement_cleanup",
+            "before": "retain_stale",
+            "after": "clear_lazy_config_load_version"
+          },
+          {
+            "key": "unrelated_config",
+            "before": "remove",
+            "after": "keep"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kedro/cancellation",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": [
+          {
+            "key": "duplicate_init",
+            "before": null,
+            "after": "explicit_wins"
+          },
+          {
+            "key": "duplicate_config",
+            "before": null,
+            "after": "remove_warn"
+          },
+          {
+            "key": "replacement_cleanup",
+            "before": null,
+            "after": "clear_lazy_config_load_version"
+          },
+          {
+            "key": "unrelated_config",
+            "before": null,
+            "after": "keep"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": [
+          {
+            "key": "duplicate_init",
+            "before": "explicit_wins",
+            "after": "config_wins"
+          }
+        ]
+      },
+      {
+        "seq": 3,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": [
+          {
+            "key": "duplicate_init",
+            "before": "config_wins",
+            "after": "explicit_wins"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kedro/reordered",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": [
+          {
+            "key": "unrelated_config",
+            "before": null,
+            "after": "keep"
+          },
+          {
+            "key": "replacement_cleanup",
+            "before": null,
+            "after": "clear_lazy_config_load_version"
+          },
+          {
+            "key": "duplicate_config",
+            "before": null,
+            "after": "remove_warn"
+          },
+          {
+            "key": "duplicate_init",
+            "before": null,
+            "after": "explicit_wins"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kedro/no_revision",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": [
+          {
+            "key": "duplicate_init",
+            "before": null,
+            "after": "explicit_wins"
+          },
+          {
+            "key": "duplicate_config",
+            "before": null,
+            "after": "remove_warn"
+          },
+          {
+            "key": "replacement_cleanup",
+            "before": null,
+            "after": "clear_lazy_config_load_version"
+          },
+          {
+            "key": "unrelated_config",
+            "before": null,
+            "after": "keep"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": []
+      },
+      {
+        "seq": 3,
+        "scope": "kedro",
+        "source": "070956fa5526fb3df8dc01ec1be27eeee364c9e6",
+        "changes": []
+      }
+    ]
+  },
+  {
+    "id": "pytest-odoo/direct",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": [
+          {
+            "key": "modern_subtest",
+            "before": null,
+            "after": "unittest_method"
+          },
+          {
+            "key": "modern_run",
+            "before": null,
+            "after": "unittest_method"
+          },
+          {
+            "key": "legacy_absence",
+            "before": null,
+            "after": "no_op"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pytest-odoo/split",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": [
+          {
+            "key": "modern_subtest",
+            "before": null,
+            "after": "unittest_method"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": [
+          {
+            "key": "modern_run",
+            "before": null,
+            "after": "unittest_method"
+          },
+          {
+            "key": "legacy_absence",
+            "before": null,
+            "after": "no_op"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pytest-odoo/duplicate",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": [
+          {
+            "key": "modern_subtest",
+            "before": null,
+            "after": "unittest_method"
+          },
+          {
+            "key": "modern_run",
+            "before": null,
+            "after": "unittest_method"
+          },
+          {
+            "key": "legacy_absence",
+            "before": null,
+            "after": "no_op"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": [
+          {
+            "key": "modern_subtest",
+            "before": "unittest_method",
+            "after": "unittest_method"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pytest-odoo/override",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": [
+          {
+            "key": "modern_subtest",
+            "before": null,
+            "after": "odoo_method"
+          },
+          {
+            "key": "modern_run",
+            "before": null,
+            "after": "odoo_method"
+          },
+          {
+            "key": "legacy_absence",
+            "before": null,
+            "after": "raise_import"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": [
+          {
+            "key": "modern_subtest",
+            "before": "odoo_method",
+            "after": "unittest_method"
+          },
+          {
+            "key": "modern_run",
+            "before": "odoo_method",
+            "after": "unittest_method"
+          },
+          {
+            "key": "legacy_absence",
+            "before": "raise_import",
+            "after": "no_op"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pytest-odoo/cancellation",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": [
+          {
+            "key": "modern_subtest",
+            "before": null,
+            "after": "unittest_method"
+          },
+          {
+            "key": "modern_run",
+            "before": null,
+            "after": "unittest_method"
+          },
+          {
+            "key": "legacy_absence",
+            "before": null,
+            "after": "no_op"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": [
+          {
+            "key": "modern_subtest",
+            "before": "unittest_method",
+            "after": "odoo_method"
+          }
+        ]
+      },
+      {
+        "seq": 3,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": [
+          {
+            "key": "modern_subtest",
+            "before": "odoo_method",
+            "after": "unittest_method"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pytest-odoo/reordered",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": [
+          {
+            "key": "legacy_absence",
+            "before": null,
+            "after": "no_op"
+          },
+          {
+            "key": "modern_run",
+            "before": null,
+            "after": "unittest_method"
+          },
+          {
+            "key": "modern_subtest",
+            "before": null,
+            "after": "unittest_method"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pytest-odoo/no_revision",
+    "typed_events": [
+      {
+        "seq": 1,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": [
+          {
+            "key": "modern_subtest",
+            "before": null,
+            "after": "unittest_method"
+          },
+          {
+            "key": "modern_run",
+            "before": null,
+            "after": "unittest_method"
+          },
+          {
+            "key": "legacy_absence",
+            "before": null,
+            "after": "no_op"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": []
+      },
+      {
+        "seq": 3,
+        "scope": "pytest-odoo",
+        "source": "d83793c6b5b5f6385ce5ece9dd45481280ba3a8d",
+        "changes": []
+      }
+    ]
+  }
+]
