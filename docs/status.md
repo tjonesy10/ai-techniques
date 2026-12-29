@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X503 unseen program-family test prioritization](../runs/X503-heldout-001/README.md): 4/5 gates. 132 fresh software projects, 99,883 distinct selected descriptions, recorded execution gold; full source-conditioned scorer +0.067pp macro (95% CI −0.248 to +0.419pp), 19,232 vs 19,178 failures at 25,025 tests. 2,112 independent rank/recounts, 8,448 control rejections and exact repeat. No adoption; stop tuning shallow source proxies. Next independently executable test-cost/trace fixtures or weight-space sufficiency.
+
 - [RouterEval source safety audit](research-scans/2026-12-29-routereval-source-audit.md): pinned score/prompt archives and a metadata-selected individual trace contain Python pickle; exact hashes checked, no unpickling or outcomes read. Seek safe serialized source or bounded data-only decoder. Continue independent program-family test prioritization in safe SWE-Decision Parquet. Full pinned-dependency regression: 520 tests passed.
 
 - [X502 shared candidate scorer](../runs/X502-heldout-001/README.md): 4/5 gates. 197 distinct external question groups, 142 correct vs subject-history 135, +3.55pp (95% CI −1.02 to +8.12); no adoption, proxy label only. Gold NLL .756→.704; soft head 6/65 wrong at ≥.9, 1,576 exact receipts, 6,304 rehashed controls rejected. Next independently verify paired candidate outcomes and costs or program-family-disjoint test priority before neural specialization.

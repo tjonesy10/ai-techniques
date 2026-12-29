@@ -1,0 +1,134 @@
+{
+  "incumbent": "doc-0.001",
+  "challenger": "full-0.01",
+  "diff": 0.0006716823630971759,
+  "ci": [
+    -0.0024830862134952282,
+    0.004194564952217955
+  ],
+  "gates": {
+    "scorer_cost": true,
+    "family_count": true,
+    "same_budget": true,
+    "effect": false
+  },
+  "rank_cpu_s": {
+    "doc-0.001": 0.35167579999999976,
+    "full-0.01": 0.3172369030000004
+  },
+  "rank_cpu_per_publisher_failure_ratio": 0.8995391743873375,
+  "metrics": {
+    "doc-0.001": {
+      "recall_macro": 0.2845095616091153,
+      "failing_families": 132,
+      "found": 19178,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "doc-0.01": {
+      "recall_macro": 0.28494697881905784,
+      "failing_families": 132,
+      "found": 19238,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "doc-0.1": {
+      "recall_macro": 0.2846117894075389,
+      "failing_families": 132,
+      "found": 19223,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "doc-1.0": {
+      "recall_macro": 0.2811522792667099,
+      "failing_families": 132,
+      "found": 19058,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "doc-missing": {
+      "recall_macro": 0.2802347503906704,
+      "failing_families": 132,
+      "found": 18653,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "full-0.001": {
+      "recall_macro": 0.283843484691502,
+      "failing_families": 132,
+      "found": 19072,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "full-0.01": {
+      "recall_macro": 0.2851812439722124,
+      "failing_families": 132,
+      "found": 19232,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "full-0.1": {
+      "recall_macro": 0.28482174905892976,
+      "failing_families": 132,
+      "found": 19231,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "full-1.0": {
+      "recall_macro": 0.2811267393922278,
+      "failing_families": 132,
+      "found": 19073,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "hash": {
+      "recall_macro": 0.2500859227581095,
+      "failing_families": 132,
+      "found": 17070,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "length": {
+      "recall_macro": 0.2811441121713573,
+      "failing_families": 132,
+      "found": 19077,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "missing": {
+      "recall_macro": 0.2758435205375089,
+      "failing_families": 132,
+      "found": 18559,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "objective-0.001": {
+      "recall_macro": 0.28243996271809046,
+      "failing_families": 132,
+      "found": 19080,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "objective-0.01": {
+      "recall_macro": 0.28227551102782394,
+      "failing_families": 132,
+      "found": 19086,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "objective-0.1": {
+      "recall_macro": 0.28077823780096794,
+      "failing_families": 132,
+      "found": 19001,
+      "failures": 68276,
+      "budget": 25025
+    },
+    "objective-1.0": {
+      "recall_macro": 0.2798602491948991,
+      "failing_families": 132,
+      "found": 18950,
+      "failures": 68276,
+      "budget": 25025
+    }
+  }
+}
