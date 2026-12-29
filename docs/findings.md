@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 483 |
+| `experiments` | 484 |
 | `discoveries` | 64 |
 | `runs` | 478 |
-| `preregistrations` | 483 |
+| `preregistrations` | 484 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 483 (8 planned, 61 development completed, 47 held-out completed). Runs: 478 (467 completed, 10 aborted).
+Experiments: 484 (9 planned, 61 development completed, 47 held-out completed). Runs: 478 (467 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -543,3 +543,4 @@ A negative result is retained; it is not a missing experiment.
 | X481 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Initial 3 demonstrations, hash and shortest-input two-query policies, full query pool refit | Active counterexamples and revision-bound text skills | completed | not recorded | RUN-X481-heldout-001 |
 | X482 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | X479 fitter; initial, hash, short, active, full information | Shape-diversity queries and unknown family holds | completed | not recorded | RUN-X482-heldout-001 |
 | X483 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Flat constant-operation active; raw-count conditional, hash, full information | Typed conditional version-space queries | completed | not recorded | RUN-X483-heldout-001 |
+| X484 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Single predicate exact acquisition; paired hash and full-budget controls | Joint coverage under conditional family shift | planned | — | planned; no run |
