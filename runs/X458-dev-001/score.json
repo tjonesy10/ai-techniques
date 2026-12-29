@@ -1,0 +1,85 @@
+{
+  "policies": {
+    "latest": {
+      "correct": 51,
+      "wrong": 237,
+      "holds": 0,
+      "prefix": 412,
+      "queries": 0,
+      "direct_cpu": 0.0004127949999939984,
+      "induction_cpu": 0.0005960349999964143,
+      "compile_cpu": 0.0,
+      "neural_cpu": 0.0,
+      "weight_bytes": 0,
+      "traces": 0
+    },
+    "majority": {
+      "correct": 58,
+      "wrong": 230,
+      "holds": 0,
+      "prefix": 331,
+      "queries": 0,
+      "direct_cpu": 0.00036066599999920457,
+      "induction_cpu": 0.0018524580000004176,
+      "compile_cpu": 0.0,
+      "neural_cpu": 0.0,
+      "weight_bytes": 0,
+      "traces": 0
+    },
+    "partial": {
+      "correct": 43,
+      "wrong": 0,
+      "holds": 245,
+      "prefix": 223,
+      "queries": 0,
+      "direct_cpu": 0.001099611999994421,
+      "induction_cpu": 0.0008328879999972838,
+      "compile_cpu": 0.007561863000000224,
+      "neural_cpu": 1.3071274210000061,
+      "weight_bytes": 3685234,
+      "traces": 864
+    },
+    "passive": {
+      "correct": 69,
+      "wrong": 0,
+      "holds": 219,
+      "prefix": 613,
+      "queries": 96,
+      "direct_cpu": 0.0011366169999990905,
+      "induction_cpu": 0.009398850999998154,
+      "compile_cpu": 0.0075974529999990326,
+      "neural_cpu": 1.3046187110000043,
+      "weight_bytes": 3685234,
+      "traces": 864
+    },
+    "active": {
+      "correct": 117,
+      "wrong": 0,
+      "holds": 171,
+      "prefix": 1107,
+      "queries": 96,
+      "direct_cpu": 0.0008041359999995668,
+      "induction_cpu": 0.015155361999998118,
+      "compile_cpu": 0.007099680999999747,
+      "neural_cpu": 1.2920975040000038,
+      "weight_bytes": 3685234,
+      "traces": 864
+    },
+    "complete": {
+      "correct": 288,
+      "wrong": 0,
+      "holds": 0,
+      "prefix": 3816,
+      "queries": 234,
+      "direct_cpu": 0.0011729979999971496,
+      "induction_cpu": 0.03420332299999962,
+      "compile_cpu": 0.007482393000000587,
+      "neural_cpu": 1.294650674999976,
+      "weight_bytes": 3685234,
+      "traces": 864
+    }
+  },
+  "wall_s": 5.804118985999992,
+  "cpu_s": 5.802904899,
+  "peak_rss_kib": 42072
+}

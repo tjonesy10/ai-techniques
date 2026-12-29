@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X458 evidence-constrained induction](../runs/X458-dev-001/README.md): all six gates, 117/288 active vs 69/288 passive at 96 queries each, no wrong conservative releases under assumed singleton accuracy, 288/288 complete, 3,456 exact neural traces across precision. Direct lookup cheaper. Next infer hidden state from observable outputs and counterexample queries; do not assume typed observations prove truth.
+
 - [00:30 alphaXiv scan](research-scans/2026-12-29-0030.md): six primary reviews, new MIT compiler baseline already covers much broader known-rule compilation. Focus on evidence-to-program identification, safe partial execution, learning and retention, not rebuilding the upstream compiler. No external code executed.
 
 - [X457 actual Dory weight repair proposals](../runs/X457-dev-001/README.md): 24 model generations; one-loop 1/8 repairs and 2/4 holds, two-loop 0/8 repairs and all holds (always empty), literal 4/8 and all holds. Four of seven gates, no adoption. Structural acceptance alone admits two wrong proposals; independent contract blocks them. Next constraint induction from observed transitions, not prompt tuning on these cases.

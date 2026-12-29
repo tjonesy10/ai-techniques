@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 131 |
 | `architectures` | 66 |
 | `relationships` | 71 |
-| `experiments` | 457 |
+| `experiments` | 458 |
 | `discoveries` | 58 |
-| `runs` | 452 |
-| `preregistrations` | 457 |
+| `runs` | 453 |
+| `preregistrations` | 458 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 457 (8 planned, 61 development completed, 47 held-out completed). Runs: 452 (441 completed, 10 aborted).
+Experiments: 458 (8 planned, 61 development completed, 47 held-out completed). Runs: 453 (442 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -517,3 +517,4 @@ A negative result is retained; it is not a missing experiment.
 | X455 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Independent classical table interpreter | Declarative-to-weight compiler for recurrent finite-state sequence programs | completed | not recorded | RUN-X455-dev-001 |
 | X456 | C | — | Q02 Architecture; Q06 Continual learning; Q07 Persistent work; Q12 Self-improve… | Full recompilation and direct source table mutation | Version-bound reversible sparse edits to recurrent neural programs | completed | not recorded | RUN-X456-dev-001 |
 | X457 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q12 Self-impro… | One-loop Dory, conservative literal parser, oracle typed source update | Dory loop-depth comparison for checked weight-program repairs from text | completed | not recorded | RUN-X457-dev-001 |
+| X458 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q12 Self-impro… | Latest/default, majority/default, no-query partial, passive four queries, complete source and direct exact execution | Evidence-constrained recurrent weight program induction | completed | not recorded | RUN-X458-dev-001 |
