@@ -45,3 +45,7 @@ Prioritize primary research on analytical transformer construction (including RA
 ## Related learned recurrent graph reasoning
 
 [Weave-8B](weave-relational-model.md) recycles its learned pair representation through upper transformer layers in deep mode. It is not weight-space programming, but suggests a useful bridge: use a typed recurrent program to constrain or check a learned relation graph, and compare one-pass, two-pass, and exact graph-solver outcomes. Do not replace the hidden-state identification workstream or assume a dense neural graph is cheaper than an ordinary solver.
+
+## Learning between sessions
+
+[Learner-1](learner-1-dreaming.md) motivates a specialist for external memory maintenance rather than generic in-session notes. For stages C/E, test whether separately validated procedural deltas can become recurrent programs or ordinary skills, with rule-family adequacy checks and invalidation on new evidence. No evidence that Learner-1 itself implements weight programming. Keep the present family-adequacy experiments first.

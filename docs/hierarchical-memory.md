@@ -69,3 +69,7 @@ New leads from alphaXiv discovery, pending full review: [ActiveMem](https://arxi
 ### Defeasible executable memory boundary (X381)
 
 A [two-seed synthetic control](../runs/X381-dev-001/README.md) tested whether negative experiential labels should persist after task, scope, revision or evidence changes. The current-verified-latest veto and ranker accepted 456/560 with 606 exact checks, against the same scoped ranking without veto (454/560, 718 checks) and an any-negative exact-scope veto (221/560, 397 checks, 480 false vetoed candidates). The all-check reference accepted 480; one seed missed the preregistered 5-point gap, predominantly cold cases. Zero invalid releases followed from external exact checks; zero false veto depended on fixture-supplied accurate current receipts. Do not treat this as a replication of MemAP or assume authenticated-but-wrong labels are safe. Revalidate under hidden state/scope changes and cold starts.
+
+## Dedicated background learning
+
+[Review of Learner-1](learner-1-dreaming.md): separate extraction and consolidation from task execution; keep proposals inert until independently checked. Test downstream task gains under full lifetime resource accounting, distinguishing retrieval expiry from authorized deletion and procedural deductions from proven rules.
