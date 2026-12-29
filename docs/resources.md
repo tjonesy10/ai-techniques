@@ -329,3 +329,5 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - [Auto-evolved computational kits](auto-evolved-computational-kits.md): primary methodology review; proposed verified finite-state skill library with offline reflective optimization and ordinary-code baseline.
 - [Callosum Arbor four-part series](callosum-arbor-review.md): operational state, inference specialisation, adaptive serving and idealized orchestration model. Compare quality-gated adaptive dispatch against simple exact baselines; no local reproduction.
 - [Rulings decision ledger](rulings-decision-ledger.md): pinned MIT implementation, original answer and supersession records, retrieval and integrity limitations; candidate source interface for the existing verified memory gate, not an authority system.
+
+- [Tortoise](https://github.com/daniel-ospina/tortoise/tree/955f50aaf8f7c17a6b5b9d08e7a222f4e9635d19): [epistemic graph review](tortoise-epistemic-graph.md), source-linked beliefs, copy-aware evidence, lifecycle/revision, multi-agent memory and explicit partial-graph refusal. BSL server, Apache client; no deployment or reproduction.

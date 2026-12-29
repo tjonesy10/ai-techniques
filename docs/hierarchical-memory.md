@@ -73,3 +73,5 @@ A [two-seed synthetic control](../runs/X381-dev-001/README.md) tested whether ne
 ## Dedicated background learning
 
 [Review of Learner-1](learner-1-dreaming.md): separate extraction and consolidation from task execution; keep proposals inert until independently checked. Test downstream task gains under full lifetime resource accounting, distinguishing retrieval expiry from authorized deletion and procedural deductions from proven rules.
+
+[Tortoise](tortoise-epistemic-graph.md) combines source-linked semantic, epistemic, episodic and procedural graph memory. Its bounded belief propagation and copy-aware evidence grouping complement exact provenance/revision memory, but do not establish truth or permission. Compare a replaceable ranking adapter against cheap revision-aware retrieval; keep the storage and authorization boundaries independent. Source-available server under BSL-1.1.
