@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X474 reference integrity](../runs/X474-reference-001/README.md): 755 frozen receipts re-bound; new expert corrections cover 43/400 X469, with 20 originally incorrect, 20 ambiguous, 16 of 20 incorrect retaining identical anonymous shape. No restored correct supported parses; X472 uncovered and X468 version mismatches preclude corrected scores. Prior results are agreement with original formal targets only. Next source-grounded interpretation/clarification and proof probes, not more shape-only scaling.
+
 - [X473 strict stable snap](../runs/X473-heldout-001/README.md): 648/648 old (all 200 failures repaired), 756/756 fresh including n768/1536, 12,096 query/2,268 bank panels, 216 matched tile/full pairs, exact repeat. n128 bank -94.53%, n1536 score buffer 48x smaller. Five gates; CPU clocks unresolved for exact baseline, best wall candidate 13.48x slower; fresh/repeat slightly exceeded CPU cap. No economic adoption. Next semantic binding/clarification, not more pointer traversal.
 
 - [X472 Dory MALLS loop depth](../runs/X472-heldout-001/README.md): 48 actual generations, both depths 0/8 supported and 8 wrong executable; unsupported held 2/4 vs 0/4. Flat/factor each 2/8 supported, 4/4 holds, one wrong. 22 candidate traces independently exact, repeat and two corruptions checked; three gates, no adoption. Two-loop primary CPU 1423s vs 1070s. Next independently grounded binding/clarification and X471 stable clamp.

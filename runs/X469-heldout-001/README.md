@@ -1,5 +1,7 @@
 # X469: Compositional readout on independently sourced MALLS
 
+**Reference update (2026-12-29):** [X474](../X474-reference-001/README.md) audited coverage by expert-corrected FOLIO/MALLS sources. Original scores below measure agreement with pinned anonymous shape labels, not semantic fidelity; coverage and corrected subset results are reported separately.
+
 [Protocol](../../docs/wsp-malls-compositional-protocol.md) · [implementation](../../tools/x469_malls_compositional.py) · [independent source/trace audit](../../tools/audit_x469_malls_compositional.py)
 
 **Three of six frozen gates passed; no adoption.** Used public MALLS v0.1 ([pinned dataset](https://huggingface.co/datasets/yuan-yang/MALLS-v0/tree/d3cb90d034130c1269f4f49515d235e03271127e), CC BY-NC 4.0), author-reported GPT-4-generated auto-verified training and human-verified testing. 8,000 training rows after exact-text deduplication, two conflicting groups removed, and four common multivariable shapes withheld; 135 supported shape labels in sampled train. 400 held-out rows, one exact text overlap held, 144 supported and 256 unsupported within the narrow fragment. Of the 144, 136 had seen shapes, 8 were withheld shapes; 16 multivariable cases. No source text, full annotations, or trained coefficients redistributed.

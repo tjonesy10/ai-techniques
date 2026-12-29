@@ -1,0 +1,113 @@
+{
+  "curated_full": {
+    "folio": {
+      "ambiguous": 49,
+      "changed": 156,
+      "incorrect": 117,
+      "total": 275
+    },
+    "malls": {
+      "ambiguous": 51,
+      "changed": 45,
+      "incorrect": 42,
+      "total": 100
+    }
+  },
+  "folio": {
+    "curated_stories": 73,
+    "matched_ambiguous_stories": 1,
+    "matched_original_incorrect_stories": 0,
+    "matched_receipts": 6,
+    "matched_receipts_ambiguous_story": 2,
+    "matched_receipts_incorrect_story": 0,
+    "matched_stories": 3,
+    "total_receipts": 343,
+    "total_stories": 73
+  },
+  "malls": {
+    "X469": {
+      "by_arm": {
+        "beam": {
+          "new": {
+            "exact": 16,
+            "supported": 5,
+            "supported_exact": 0,
+            "total": 23,
+            "unsupported_held": 16,
+            "wrong": 3
+          },
+          "old": {
+            "exact": 15,
+            "supported": 6,
+            "supported_exact": 0,
+            "total": 23,
+            "unsupported_held": 15,
+            "wrong": 3
+          }
+        },
+        "flat": {
+          "new": {
+            "exact": 16,
+            "supported": 5,
+            "supported_exact": 0,
+            "total": 23,
+            "unsupported_held": 16,
+            "wrong": 3
+          },
+          "old": {
+            "exact": 15,
+            "supported": 6,
+            "supported_exact": 0,
+            "total": 23,
+            "unsupported_held": 15,
+            "wrong": 3
+          }
+        },
+        "greedy": {
+          "new": {
+            "exact": 16,
+            "supported": 5,
+            "supported_exact": 0,
+            "total": 23,
+            "unsupported_held": 16,
+            "wrong": 4
+          },
+          "old": {
+            "exact": 15,
+            "supported": 6,
+            "supported_exact": 0,
+            "total": 23,
+            "unsupported_held": 15,
+            "wrong": 4
+          }
+        }
+      },
+      "counts": {
+        "ambiguous": 20,
+        "hold_to_supported": 0,
+        "incorrect_same_shape": 16,
+        "matched": 43,
+        "original_incorrect": 20,
+        "scored": 23,
+        "shape_changed": 4,
+        "supported_to_hold": 2,
+        "total": 400,
+        "uncovered": 357
+      }
+    },
+    "X472": {
+      "by_arm": {},
+      "counts": {
+        "total": 12,
+        "uncovered": 12
+      }
+    }
+  },
+  "malls_source_matches": 98,
+  "source_hashes": {
+    "folio-curated": "9265b6d30f78e73d24b3676ce78de5e89939e89219de95956e863c8cd0262c30",
+    "folio-original": "6922c988ef10987bd6545568ee8e63e897af80994591fa20539767da58f8e3d1",
+    "malls-curated": "52888fbedbb005b393f880a17e73f2f664cbe0b6b20ef12c09f9e7a7ba54df95",
+    "malls-original": "709de7d04f3af8d9404e4622d901a9b9d6ae66755fa2e3bf46c438751b9c6c8c"
+  }
+}

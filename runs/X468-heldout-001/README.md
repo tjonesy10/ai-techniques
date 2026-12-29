@@ -1,5 +1,7 @@
 # X468: External FOLIO language-to-recurrent-rule shape transfer
 
+**Reference update (2026-12-29):** [X474](../X474-reference-001/README.md) audited coverage by expert-corrected FOLIO/MALLS sources. Original scores below measure agreement with pinned anonymous shape labels, not semantic fidelity; coverage and corrected subset results are reported separately.
+
 [Protocol](../../docs/wsp-folio-shapes-protocol.md) · [implementation](../../tools/x468_folio_shapes.py) · [independent audit](../../tools/audit_x468_folio_shapes.py) · [source adapter repair](adapter-repair.md)
 
 **Three of six gates passed; no adoption.** Evaluated author-annotated FOLIO v0.0 premise sentences, not conclusion labels, with all model inputs from raw natural language alone. Original public legacy dataset at [pinned revision](https://github.com/Yale-LILY/FOLIO/tree/5d7bb84c7edab3fb358e057d2807f19cf5cf5e2d), CC BY-SA 4.0; newer gated HF revision was unavailable. Four validation story groups and one train story had mismatched premise/formula counts and were excluded under the frozen rule. No source text, full annotations, or trained weights published. Initial key-schema abort fixed before measurements.

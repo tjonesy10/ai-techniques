@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 474 |
 | `discoveries` | 62 |
-| `runs` | 468 |
+| `runs` | 469 |
 | `preregistrations` | 474 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 474 (9 planned, 61 development completed, 47 held-out completed). Runs: 468 (457 completed, 10 aborted).
+Experiments: 474 (8 planned, 61 development completed, 47 held-out completed). Runs: 469 (458 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -533,4 +533,4 @@ A negative result is retained; it is not a missing experiment.
 | X471 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | One-hot tiled and compact full-score attention, ordinary iteration, ordinary pointer doubling | Compact signed addresses and tiled recurrent attention | completed | not recorded | RUN-X471-heldout-001 |
 | X472 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Same X469 flat and factored greedy classifiers, actual Dory at loop 1 versus 2, separate canonical validator and indexed recurrence oracle | Actual Dory loop depth on unseen MALLS language-to-shape proposals | completed | not recorded | RUN-X472-heldout-001 |
 | X473 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Unchanged X471 numerical failure receipts, FP32 one-hot and full score, exact sequential and binary-lifting matched full panels | Stable signed snap arithmetic in compact recurrent attention | completed | not recorded | RUN-X473-heldout-001 |
-| X474 | — | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Frozen X468/X469/X472 original-reference structural receipts | Retrospective independent annotation integrity audit | planned | — | planned; no run |
+| X474 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Frozen X468/X469/X472 original-reference structural receipts | Retrospective independent annotation integrity audit | completed | not recorded | RUN-X474-reference-001 |

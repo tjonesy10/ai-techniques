@@ -1,5 +1,7 @@
 # X472 — actual Dory loop depth on fresh MALLS text
 
+**Reference update (2026-12-29):** [X474](../X474-reference-001/README.md) audited coverage by expert-corrected FOLIO/MALLS sources. Original scores below measure agreement with pinned anonymous shape labels, not semantic fidelity; coverage and corrected subset results are reported separately.
+
 **Three of six gates; no adoption.** Additional loops did not fix the text-to-weight-program proposal bottleneck on this small stratified slice. This is not a broad benchmark of Dory.
 
 [Frozen protocol](../../docs/wsp-pretrained-malls-protocol.md); [reviewed Dory runtime](../../docs/dory-runtime-review.md). Freeze commit in `freeze`. 12 distinct held-out MALLS v0.1 rows (four single/zero-variable, four multi, four unsupported), no normalized overlap with full training or X469's 400 test rows. No source sentences, full FOL, trained coefficients or source-containing prompts redistributed. Source and prompt hashes, anonymous shapes and trace digests are published. Model pretraining overlap remains unknown.
