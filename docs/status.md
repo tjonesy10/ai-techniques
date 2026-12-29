@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X471 compact attention addresses](../runs/X471-heldout-001/README.md): primary strict FP32 state failure at n512. Unchanged diagnostic 448/648 exact, 200 failures; 90.625% n64 bank reduction; 3 digest corruptions rejected, repeat exact, two gates. Cancellation in saturated ReLU subtraction yields 0.9999998807907104. Next stable clamp regression then fresh disjoint test. No adoption.
+
 - [X470 written attention cache communication](../runs/X470-heldout-001/README.md): 60 graphs, 1,080 exact traces, 17,280 query and 3,240 bank panels; 31 frozen vs 5 refreshed vs 9 hybrid calls, 3 corruptions rejected. Five gates, no economic adoption; exact code wins. Next compact address encoding. [Dory runtime partial review](dory-runtime-review.md) remains open; no new pretrained inference.
 
 - [06:30 alphaXiv scan](research-scans/2026-12-29-0630.md): six new primary reviews; parallel slots, residual write control, loop feature repair, frozen-KV communication bounds, HelixLoop and sparse iterative repairs. Pretrained Dory runtime setup blocked by execution review; continue local authored attention experiments while runtime is reviewed. No new pretrained results.

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 136 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 470 |
+| `experiments` | 471 |
 | `discoveries` | 61 |
-| `runs` | 465 |
-| `preregistrations` | 470 |
+| `runs` | 466 |
+| `preregistrations` | 471 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 470 (8 planned, 61 development completed, 47 held-out completed). Runs: 465 (454 completed, 10 aborted).
+Experiments: 471 (8 planned, 61 development completed, 47 held-out completed). Runs: 466 (455 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -530,3 +530,4 @@ A negative result is retained; it is not a missing experiment.
 | X468 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Train majority, same-feature nearest TF-IDF, word+character n-gram logistic, independent syntax parser and relational joins | FOLIO language-to-recurrent-rule shape transfer | completed | not recorded | RUN-X468-heldout-001 |
 | X469 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Same-data flat SGD shape classifier and independent factor argmax; independent syntax and indexed relational joins | Compositional binding readout on external MALLS | completed | not recorded | RUN-X469-heldout-001 |
 | X470 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Frozen KV, refreshed KV, two-refresh hybrid, ordinary iterated lookup and pointer doubling, independent binary exponentiation | Written recurrent attention: frozen vs refreshed context | completed | not recorded | RUN-X470-heldout-001 |
+| X471 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | One-hot tiled and compact full-score attention, ordinary iteration, ordinary pointer doubling | Compact signed addresses and tiled recurrent attention | completed | not recorded | RUN-X471-heldout-001 |
