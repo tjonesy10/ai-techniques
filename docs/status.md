@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [Ten independent decision-model research seeks](research-scans/2026-12-29-ten-seek-decision-models.md): all evidence packets complete, including the user-supplied Double Dissociation paper and contrary weight-space evidence. Sol 6.2 xhigh synthesis underway; no experiment before synthesis.
+
 - [X500 open catalog review](../runs/X500-heldout-001/README.md): 4/6 gates. 1,215 independent source groups, 2,430 paired views, 14,580 receipts, 43,740 mutations rejected. Full review discovers 1,139 novel annotated outcomes; equal-budget singleton-first retains 325, hash 600, multi-first 834. Original NQ coverage 1,652→1,828 full; no adoption. Next [SWE-Decision](resources.md#swe-decision-calibrated-decision-models-and-independently-recorded-outcomes) gold-versus-ensemble decision routing and [Arbor](callosum-arbor-review.md#december-29-thread-follow-up) session-aware cache scheduling.
 
 - [X499 recorded human clarification](../runs/X499-heldout-001/README.md): 4/6 gates. 415 heldout replies across 152 groups; group calibrated sets cover 409/415 and 147/152 all-outcome groups, 43.1% fewer options than full, but 6 wrong singleton suggestions. Fixed top2 covers 414/415 and 151/152; no adoption. 3,320 source-bound receipts, 2,075 mutations, exact repeat. Known catalog only; next open-set candidate discovery with omitted distinctions, no probabilistic authority.
