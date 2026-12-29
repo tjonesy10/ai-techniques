@@ -37,3 +37,7 @@ Freeze the experiment before running: multiple generated transition tables separ
 ## Literature agenda
 
 Prioritize primary research on analytical transformer construction (including RASP/Tracr-style compilation), learned program induction, finite-state and algorithmic extrapolation, sparse tensor edit languages, loop-specific distillation, shared-state and multi-stream recurrent architectures, depth allocation and state/cache reuse. Read negative results and compare to usual compiled algorithms. Use alphaXiv discovery, primary papers and pinned open code. Distinguish proof of representability, independent reproduction, training/teacher cost, useful workload benefit and broad language capability. No hardware power measurement or paid compute.
+
+## Competitive update (Dec 29)
+
+[Six primary reviews](research-scans/2026-12-29-0030.md) identify a new MIT implementation of deterministic weight compilation with broader Python support and a separate verification API. Use it as a competitive/cross-check baseline after review, rather than reproduce its whole feature surface. ALTA and the private-game study distinguish representability from identifiability and challenge the runtime economics of known-rule neural modules. Our next work is acquiring useful programs from incomplete observations, typed revision and independent verification, and hybrid learning with protected exact transitions.

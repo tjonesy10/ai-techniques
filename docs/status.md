@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [00:30 alphaXiv scan](research-scans/2026-12-29-0030.md): six primary reviews, new MIT compiler baseline already covers much broader known-rule compilation. Focus on evidence-to-program identification, safe partial execution, learning and retention, not rebuilding the upstream compiler. No external code executed.
+
 - [X457 actual Dory weight repair proposals](../runs/X457-dev-001/README.md): 24 model generations; one-loop 1/8 repairs and 2/4 holds, two-loop 0/8 repairs and all holds (always empty), literal 4/8 and all holds. Four of seven gates, no adoption. Structural acceptance alone admits two wrong proposals; independent contract blocks them. Next constraint induction from observed transitions, not prompt tuning on these cases.
 
 - [X456 restricted weight edits](../runs/X456-dev-001/README.md): six gates, 48 updates/reversals, 4,140 exact numerical traces, 624 controls, four scalar entries per edit pair. Full checked transaction ~7x bare compile; sparse patch payload is not a speedup. Next model-proposed typed edits under independently specified behavioral requirements.
