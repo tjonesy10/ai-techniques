@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X483 typed conditional queries](../runs/X483-heldout-001/README.md): 6/6 gates, 63 tasks/1,512 rows. Distinct2 consensus 279/0 on 864 observable conditional rows vs flat 171/69; distinct4 795/0. Across all rows distinct4 guarded 904/0/608, full consensus 1287/0/225; all 162 gold-category twin rows held. Exact repeat and 252 mutants rejected. Synthetic only; next in-domain OOD predicates and revision-bound conditional contract before weight compilation.
+
 - [X482 shape and hidden-rule queries](../runs/X482-heldout-001/README.md): 4/6 gates; hybrid guarded 311 correct/35 wrong vs active 160/12, visible branch all held but hidden 138/35. Full 175/0/365. Every shape-first policy exhausted two labels on shape novelty, missing same-shape rule. All 108 mutants rejected, exact repeat; no adoption. Next category-aware alternative conditional families and independent semantic checks.
 
 - [12:30 alphaXiv scan](research-scans/2026-12-29-1230.md): six primary reviews. Separate sampled exactness, representability and learned program fidelity; semantic vote stability is conditional; recursive split can overfit. LoopMax reported 9.90x greedy H200 speedup after target-trained draft components, not a local CPU measurement.
