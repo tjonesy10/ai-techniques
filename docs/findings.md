@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 476 |
+| `experiments` | 477 |
 | `discoveries` | 62 |
 | `runs` | 471 |
-| `preregistrations` | 476 |
+| `preregistrations` | 477 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 476 (8 planned, 61 development completed, 47 held-out completed). Runs: 471 (460 completed, 10 aborted).
+Experiments: 477 (9 planned, 61 development completed, 47 held-out completed). Runs: 471 (460 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -536,3 +536,4 @@ A negative result is retained; it is not a missing experiment.
 | X474 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Frozen X468/X469/X472 original-reference structural receipts | Retrospective independent annotation integrity audit | completed | not recorded | RUN-X474-reference-001 |
 | X475 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | Pooled delexicalized and verb-specific singleton template lookup | COGS typed semantic template binding and compositional coverage | completed | not recorded | RUN-X475-heldout-001 |
 | X476 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q13 Computatio… | X475 whole-sentence cascade and pooled local frame | Local role-frame induction and recursive source binding | completed | not recorded | RUN-X476-heldout-001 |
+| X477 | — | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Independent exact integer stack and same trace hashing | Shared recurrent weight program for nested typed binding | planned | — | planned; no run |
