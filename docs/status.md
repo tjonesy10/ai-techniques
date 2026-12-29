@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X479 demonstration-to-text-program transfer](../runs/X479-heldout-001/README.md): 6/6 gates; 19 synthetic PROSE tasks, 524 held-out rows, composed 519 correct/1 wrong/4 held vs single atom 516/0/8 and agreement 517/1/6. Whole tasks 16/14/15 respectively; independent interpreter and 76 corruptions checked, repeat exact. Single atom safer; agreement is not verification. Next compile reusable recurrent text transform contract against exact baseline without oracle boundaries or output.
+
 - [X478 external controlled-subject grounding](../runs/X478-heldout-001/README.md): 5/6 gates; 747 external events audited, object-first 292/303 EWT and 320/320 GUM unique targets; selective 100/104 releases (33.0% coverage) EWT, 75/81 (23.4%) GUM, fails cross-domain precision/coverage. Four controls per dataset rejected, repeat exact. Enhanced annotations often automated; no semantic or economic adoption. Next independently annotated dependency-bearing tool calls or controlled language with independent adjudication; no more automatically generated annotation agreement as semantic truth.
 
 - [10:30 alphaXiv scan](research-scans/2026-12-29-1030.md): seven primary reviews; WSP gains often repair format rather than reasoning, constrained decoding matches all seven nonempty small-Qwen edits. U-Loop budget-matched schedules and tool-call recurrence merit precise testing. Next human-annotated binding transfer; preserve content-level controls and editor cost.
