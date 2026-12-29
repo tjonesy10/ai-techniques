@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X473 strict stable snap](../runs/X473-heldout-001/README.md): 648/648 old (all 200 failures repaired), 756/756 fresh including n768/1536, 12,096 query/2,268 bank panels, 216 matched tile/full pairs, exact repeat. n128 bank -94.53%, n1536 score buffer 48x smaller. Five gates; CPU clocks unresolved for exact baseline, best wall candidate 13.48x slower; fresh/repeat slightly exceeded CPU cap. No economic adoption. Next semantic binding/clarification, not more pointer traversal.
+
 - [X472 Dory MALLS loop depth](../runs/X472-heldout-001/README.md): 48 actual generations, both depths 0/8 supported and 8 wrong executable; unsupported held 2/4 vs 0/4. Flat/factor each 2/8 supported, 4/4 holds, one wrong. 22 candidate traces independently exact, repeat and two corruptions checked; three gates, no adoption. Two-loop primary CPU 1423s vs 1070s. Next independently grounded binding/clarification and X471 stable clamp.
 
 - [Dory scoped runtime review](dory-runtime-review.md): reviewed fork diff and reachable build paths, verified official toolchain and GGUF hashes, built CPU-only library and local probe, passed one/two-loop constrained capital-city smoke. No paid compute or package-manager installs. Temporary local build; X472 fresh MALLS depth test frozen.
