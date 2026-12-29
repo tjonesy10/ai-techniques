@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 485 |
+| `experiments` | 486 |
 | `discoveries` | 65 |
-| `runs` | 480 |
-| `preregistrations` | 485 |
+| `runs` | 481 |
+| `preregistrations` | 486 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 485 (8 planned, 61 development completed, 47 held-out completed). Runs: 480 (469 completed, 10 aborted).
+Experiments: 486 (8 planned, 61 development completed, 47 held-out completed). Runs: 481 (470 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -545,3 +545,4 @@ A negative result is retained; it is not a missing experiment.
 | X483 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Flat constant-operation active; raw-count conditional, hash, full information | Typed conditional version-space queries | completed | not recorded | RUN-X483-heldout-001 |
 | X484 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Single predicate exact acquisition; paired hash and full-budget controls | Joint coverage under conditional family shift | completed | not recorded | RUN-X484-heldout-001 |
 | X485 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Ordinary exact typed interpreter and current source registry | Source-bound recurrent conditional bank | completed | not recorded | RUN-X485-heldout-001 |
+| X486 | C | — | Q02 Architecture; Q03 Memory; Q06 Continual learning; Q13 Computational and ope… | Narrow regex holds outside explicit grammar; typed truth set ceiling | Dory source-grounded contract acquisition | completed | not recorded | RUN-X486-heldout-001 |

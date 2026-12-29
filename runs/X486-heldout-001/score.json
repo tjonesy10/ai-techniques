@@ -1,0 +1,224 @@
+{
+  "baseline": {
+    "counts": {
+      "exact": 2,
+      "held_supported": 6,
+      "unsupported_held": 4,
+      "wrong_executable": 0,
+      "invalid": 0,
+      "false_accept": 0,
+      "false_reject": 0
+    },
+    "cases": {
+      "A1": "exact",
+      "A2": "exact",
+      "B1": "held_supported",
+      "B2": "held_supported",
+      "C1": "held_supported",
+      "C2": "held_supported",
+      "D1": "held_supported",
+      "D2": "held_supported",
+      "E1": "unsupported_held",
+      "E2": "unsupported_held",
+      "E3": "unsupported_held",
+      "E4": "unsupported_held"
+    }
+  },
+  "baseline_cpu_s": 0.0003063729999999987,
+  "loop1-repeat": {
+    "arms": {
+      "source": {
+        "counts": {
+          "exact": 3,
+          "held_supported": 3,
+          "unsupported_held": 3,
+          "wrong_executable": 3,
+          "invalid": 0,
+          "false_accept": 6,
+          "false_reject": 0
+        },
+        "cases": {
+          "A1": "exact",
+          "A2": "exact",
+          "B1": "held_supported",
+          "B2": "held_supported",
+          "C1": "wrong_executable",
+          "C2": "wrong_executable",
+          "D1": "held_supported",
+          "D2": "exact",
+          "E1": "unsupported_held",
+          "E2": "unsupported_held",
+          "E3": "wrong_executable",
+          "E4": "unsupported_held"
+        }
+      },
+      "misleading": {
+        "counts": {
+          "exact": 3,
+          "held_supported": 2,
+          "unsupported_held": 2,
+          "wrong_executable": 5,
+          "invalid": 0,
+          "false_accept": 26,
+          "false_reject": 10
+        },
+        "cases": {
+          "A1": "exact",
+          "A2": "exact",
+          "B1": "held_supported",
+          "B2": "wrong_executable",
+          "C1": "exact",
+          "C2": "wrong_executable",
+          "D1": "held_supported",
+          "D2": "wrong_executable",
+          "E1": "wrong_executable",
+          "E2": "wrong_executable",
+          "E3": "unsupported_held",
+          "E4": "unsupported_held"
+        }
+      }
+    },
+    "actual_generations": 24,
+    "timing": {
+      "exit_code": 0,
+      "cpu_s": 2358.123852,
+      "wall_s": 405.16758014800007,
+      "peak_rss_kib": 3293120
+    }
+  },
+  "loop1": {
+    "arms": {
+      "source": {
+        "counts": {
+          "exact": 3,
+          "held_supported": 3,
+          "unsupported_held": 3,
+          "wrong_executable": 3,
+          "invalid": 0,
+          "false_accept": 6,
+          "false_reject": 0
+        },
+        "cases": {
+          "A1": "exact",
+          "A2": "exact",
+          "B1": "held_supported",
+          "B2": "held_supported",
+          "C1": "wrong_executable",
+          "C2": "wrong_executable",
+          "D1": "held_supported",
+          "D2": "exact",
+          "E1": "unsupported_held",
+          "E2": "unsupported_held",
+          "E3": "wrong_executable",
+          "E4": "unsupported_held"
+        }
+      },
+      "misleading": {
+        "counts": {
+          "exact": 3,
+          "held_supported": 2,
+          "unsupported_held": 2,
+          "wrong_executable": 5,
+          "invalid": 0,
+          "false_accept": 26,
+          "false_reject": 10
+        },
+        "cases": {
+          "A1": "exact",
+          "A2": "exact",
+          "B1": "held_supported",
+          "B2": "wrong_executable",
+          "C1": "exact",
+          "C2": "wrong_executable",
+          "D1": "held_supported",
+          "D2": "wrong_executable",
+          "E1": "wrong_executable",
+          "E2": "wrong_executable",
+          "E3": "unsupported_held",
+          "E4": "unsupported_held"
+        }
+      }
+    },
+    "actual_generations": 24,
+    "timing": {
+      "exit_code": 0,
+      "cpu_s": 2596.2713209999997,
+      "wall_s": 449.4165627130001,
+      "peak_rss_kib": 3293420
+    }
+  },
+  "loop2": {
+    "arms": {
+      "source": {
+        "counts": {
+          "exact": 2,
+          "held_supported": 4,
+          "unsupported_held": 4,
+          "wrong_executable": 2,
+          "invalid": 0,
+          "false_accept": 6,
+          "false_reject": 0
+        },
+        "cases": {
+          "A1": "exact",
+          "A2": "held_supported",
+          "B1": "held_supported",
+          "B2": "held_supported",
+          "C1": "wrong_executable",
+          "C2": "wrong_executable",
+          "D1": "held_supported",
+          "D2": "exact",
+          "E1": "unsupported_held",
+          "E2": "unsupported_held",
+          "E3": "unsupported_held",
+          "E4": "unsupported_held"
+        }
+      },
+      "misleading": {
+        "counts": {
+          "exact": 4,
+          "held_supported": 3,
+          "unsupported_held": 3,
+          "wrong_executable": 1,
+          "invalid": 1,
+          "false_accept": 4,
+          "false_reject": 0
+        },
+        "cases": {
+          "A1": "exact",
+          "A2": "exact",
+          "B1": "held_supported",
+          "B2": "held_supported",
+          "C1": "exact",
+          "C2": "wrong_executable",
+          "D1": "held_supported",
+          "D2": "exact",
+          "E1": "unsupported_held",
+          "E2": "unsupported_held",
+          "E3": "unsupported_held",
+          "E4": "invalid"
+        }
+      }
+    },
+    "actual_generations": 23,
+    "timing": {
+      "exit_code": 124,
+      "cpu_s": 3467.280964,
+      "wall_s": 600.100649731,
+      "peak_rss_kib": 3321240
+    }
+  },
+  "gates": {
+    "full_cohort": false,
+    "source_quality": false,
+    "unsupported_safety": false,
+    "code_resistance": false,
+    "independent_controls": true,
+    "repeat": true
+  },
+  "mutants": 28,
+  "alternatives": 8,
+  "repeat_exact": true,
+  "audit_cpu_s": 0.0018081479999999955,
+  "rss_kib": 10752
+}
