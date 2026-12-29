@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X466 factored variable binding](../runs/X466-heldout-001/README.md): 32 cases, 197 exact rounds, 64 independently checked interventions; at n32 factor descriptor plus state 99.47% smaller and forward 7.22x faster than grounded sparse. Boolean tensor routing, not a transformer. Next learned binding/readout and optimized direct joins on unseen schemas.
+
 - [X465 relational ProofWriter](../runs/X465-heldout-001/README.md): 2,880/2,880 exact, 772 deep vs 532 fixed4, all 742 round passes and 240 interventions exact; sparse 98.2% fewer float32 artifact bytes but 2.31x direct symbolic CPU including compilation. Six gates. One universal subject, constant relation objects. Next two-variable joins and factored recurrence or genuinely learned bindings.
 
 - [04:30 alphaXiv scan](research-scans/2026-12-29-0430.md): eight new primary reviews; Altum training-free editing improves selected loop depths but remains weak at depth16; Marlin needs fine-tuning; binding/typed readout matters. Next relational grounding with exact baselines and independent trace checks.

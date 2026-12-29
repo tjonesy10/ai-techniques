@@ -1,0 +1,93 @@
+{
+  "audit": {
+    "by_domain_cpu": {
+      "16": 0.17755460999999997,
+      "32": 0.8674509430000001,
+      "4": 0.02898243100000003,
+      "8": 0.06092035699999995
+    },
+    "cases": 32,
+    "corruptions_rejected": 2,
+    "cpu_s": 1.1418785249999999,
+    "interventions": 64,
+    "sha256": "94321a3fa81fadf1d0ebe646aa12f0b8d6bc6ec4e7ca4bd5c4073ef48d3c8850"
+  },
+  "by_domain": {
+    "16": {
+      "cases": 8,
+      "changed": 2735,
+      "factor_bytes": 1968,
+      "factor_compile_cpu": 0.0005041869999998783,
+      "factor_run_cpu": 0.008483849000000043,
+      "ground_cpu": 0.34622212399999996,
+      "grounded_rules": 72064,
+      "interventions": 16,
+      "rounds": 56,
+      "sparse_bytes": 1266176,
+      "sparse_compile_cpu": 0.12366474199999988,
+      "sparse_run_cpu": 0.020179487999999968,
+      "state_bytes": 12928
+    },
+    "32": {
+      "cases": 8,
+      "changed": 11776,
+      "factor_bytes": 1983,
+      "factor_compile_cpu": 0.00107744699999901,
+      "factor_run_cpu": 0.016927207000000277,
+      "ground_cpu": 2.6325281840000003,
+      "grounded_rules": 549632,
+      "interventions": 16,
+      "rounds": 52,
+      "sparse_bytes": 9774080,
+      "sparse_compile_cpu": 1.0368163630000016,
+      "sparse_run_cpu": 0.12215742600000135,
+      "state_bytes": 50432
+    },
+    "4": {
+      "cases": 8,
+      "changed": 99,
+      "factor_bytes": 1964,
+      "factor_compile_cpu": 0.0007829599999999715,
+      "factor_run_cpu": 0.006978336000000002,
+      "ground_cpu": 0.009080646000000026,
+      "grounded_rules": 1504,
+      "indexed_cpu": 0.007789178999999979,
+      "interventions": 16,
+      "rounds": 39,
+      "sparse_bytes": 24704,
+      "sparse_compile_cpu": 0.0027527009999999685,
+      "sparse_run_cpu": 0.004708963999999927,
+      "state_bytes": 928
+    },
+    "8": {
+      "cases": 8,
+      "changed": 571,
+      "factor_bytes": 1958,
+      "factor_compile_cpu": 0.00038443999999995815,
+      "factor_run_cpu": 0.006302444000000018,
+      "ground_cpu": 0.03821043400000007,
+      "grounded_rules": 9920,
+      "indexed_cpu": 0.07227104699999992,
+      "interventions": 16,
+      "rounds": 50,
+      "sparse_bytes": 170240,
+      "sparse_compile_cpu": 0.012886858000000029,
+      "sparse_run_cpu": 0.004088530999999951,
+      "state_bytes": 3392
+    }
+  },
+  "cpu_s": 4.590625495,
+  "gates": {
+    "cohort": true,
+    "corruptions": true,
+    "exact_prefixes": true,
+    "independent_sql": true,
+    "repeat_and_checks": true,
+    "storage": true
+  },
+  "peak_rss_kib": 106372,
+  "ratio_n32_including_state": 0.0053351250423430705,
+  "receipt_sha256": "94321a3fa81fadf1d0ebe646aa12f0b8d6bc6ec4e7ca4bd5c4073ef48d3c8850",
+  "repeat_byte_identical": true,
+  "wall_s": 4.591660982999997
+}
