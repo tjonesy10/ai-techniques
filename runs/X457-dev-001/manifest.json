@@ -1,0 +1,483 @@
+[
+  {
+    "id": "P00",
+    "states": [
+      "idle",
+      "queued",
+      "done"
+    ],
+    "symbols": [
+      "submit",
+      "finish",
+      "reset"
+    ],
+    "text": "In idle, on submit, go to queued.",
+    "table": [
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "expected": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "prompt": "Edit a deterministic state machine. Each row is a current state; each column is an event. Use only existing states and events. Return a JSON object with edits as a list of [state index, event index, new state index]. Use only changed cells, preserve everything else. If ambiguous, contradictory or impossible, return {\"edits\":[]}. State indices: 0=idle, 1=queued, 2=done. Event indices: 0=submit, 1=finish, 2=reset. Existing rows: [[2, 0, 2], [2, 0, 0], [1, 0, 1]]. Requirement: In idle, on submit, go to queued.\nJSON:",
+    "prompt_sha256": "c497fe5321b4b2dab8c590f6cbd9c198b22ea968c57effada9d4a1a05457f88e"
+  },
+  {
+    "id": "P01",
+    "states": [
+      "cold",
+      "warm",
+      "hot"
+    ],
+    "symbols": [
+      "heat",
+      "cool",
+      "wait"
+    ],
+    "text": "In hot, on cool, go to warm. In warm, on cool, go to cold.",
+    "table": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "expected": [
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "prompt": "Edit a deterministic state machine. Each row is a current state; each column is an event. Use only existing states and events. Return a JSON object with edits as a list of [state index, event index, new state index]. Use only changed cells, preserve everything else. If ambiguous, contradictory or impossible, return {\"edits\":[]}. State indices: 0=cold, 1=warm, 2=hot. Event indices: 0=heat, 1=cool, 2=wait. Existing rows: [[1, 2, 0], [0, 2, 0], [0, 0, 1]]. Requirement: In hot, on cool, go to warm. In warm, on cool, go to cold.\nJSON:",
+    "prompt_sha256": "d44f773efc987664eb95211940387f8e4acc6e8ab7e41a7087594617e141462f"
+  },
+  {
+    "id": "P02",
+    "states": [
+      "draft",
+      "review",
+      "published"
+    ],
+    "symbols": [
+      "send",
+      "accept",
+      "reject"
+    ],
+    "text": "In review, on accept, go to published.",
+    "table": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "prompt": "Edit a deterministic state machine. Each row is a current state; each column is an event. Use only existing states and events. Return a JSON object with edits as a list of [state index, event index, new state index]. Use only changed cells, preserve everything else. If ambiguous, contradictory or impossible, return {\"edits\":[]}. State indices: 0=draft, 1=review, 2=published. Event indices: 0=send, 1=accept, 2=reject. Existing rows: [[1, 0, 2], [0, 1, 2], [0, 2, 2]]. Requirement: In review, on accept, go to published.\nJSON:",
+    "prompt_sha256": "38fa030a3696b65717aeef65f33f6faab6cb1f86f9a5cc1cb53a97c37e6ff356"
+  },
+  {
+    "id": "P03",
+    "states": [
+      "empty",
+      "partial",
+      "full"
+    ],
+    "symbols": [
+      "add",
+      "remove",
+      "inspect"
+    ],
+    "text": "In partial, on add, go to full. In full, on remove, go to partial.",
+    "table": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        1
+      ]
+    ],
+    "prompt": "Edit a deterministic state machine. Each row is a current state; each column is an event. Use only existing states and events. Return a JSON object with edits as a list of [state index, event index, new state index]. Use only changed cells, preserve everything else. If ambiguous, contradictory or impossible, return {\"edits\":[]}. State indices: 0=empty, 1=partial, 2=full. Event indices: 0=add, 1=remove, 2=inspect. Existing rows: [[1, 2, 0], [0, 0, 1], [0, 0, 0]]. Requirement: In partial, on add, go to full. In full, on remove, go to partial.\nJSON:",
+    "prompt_sha256": "827d6eb8211103341f461f9e8c67618119a232f32b0b4549b73f2ef554ea52f2"
+  },
+  {
+    "id": "P04",
+    "states": [
+      "ready",
+      "running",
+      "paused"
+    ],
+    "symbols": [
+      "start",
+      "pause",
+      "resume"
+    ],
+    "text": "Starting a ready task should make it run. Resuming a paused task should also make it run.",
+    "table": [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "expected": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        2,
+        1
+      ]
+    ],
+    "prompt": "Edit a deterministic state machine. Each row is a current state; each column is an event. Use only existing states and events. Return a JSON object with edits as a list of [state index, event index, new state index]. Use only changed cells, preserve everything else. If ambiguous, contradictory or impossible, return {\"edits\":[]}. State indices: 0=ready, 1=running, 2=paused. Event indices: 0=start, 1=pause, 2=resume. Existing rows: [[0, 2, 2], [2, 2, 2], [2, 2, 2]]. Requirement: Starting a ready task should make it run. Resuming a paused task should also make it run.\nJSON:",
+    "prompt_sha256": "150e3265add8e15faec56ff6aa4217eccfd8c0d8a0c217b4c4e7d4501489f1ec"
+  },
+  {
+    "id": "P05",
+    "states": [
+      "open",
+      "closed",
+      "locked"
+    ],
+    "symbols": [
+      "push",
+      "lock",
+      "unlock"
+    ],
+    "text": "A closed door should become locked if the lock event arrives. An unlock event should take a locked door back to closed.",
+    "table": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        2
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        1
+      ]
+    ],
+    "prompt": "Edit a deterministic state machine. Each row is a current state; each column is an event. Use only existing states and events. Return a JSON object with edits as a list of [state index, event index, new state index]. Use only changed cells, preserve everything else. If ambiguous, contradictory or impossible, return {\"edits\":[]}. State indices: 0=open, 1=closed, 2=locked. Event indices: 0=push, 1=lock, 2=unlock. Existing rows: [[1, 1, 0], [0, 0, 0], [1, 0, 2]]. Requirement: A closed door should become locked if the lock event arrives. An unlock event should take a locked door back to closed.\nJSON:",
+    "prompt_sha256": "df311edebbd0aaad307ce9f4389a32ba2c6eaa7ec1474c7fb70b5cf35efa53af"
+  },
+  {
+    "id": "P06",
+    "states": [
+      "unread",
+      "reading",
+      "archived"
+    ],
+    "symbols": [
+      "view",
+      "archive",
+      "restore"
+    ],
+    "text": "Viewing the unread item should put it in the reading state, not archive it.",
+    "table": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "expected": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "prompt": "Edit a deterministic state machine. Each row is a current state; each column is an event. Use only existing states and events. Return a JSON object with edits as a list of [state index, event index, new state index]. Use only changed cells, preserve everything else. If ambiguous, contradictory or impossible, return {\"edits\":[]}. State indices: 0=unread, 1=reading, 2=archived. Event indices: 0=view, 1=archive, 2=restore. Existing rows: [[0, 2, 1], [1, 0, 2], [1, 2, 0]]. Requirement: Viewing the unread item should put it in the reading state, not archive it.\nJSON:",
+    "prompt_sha256": "014139debace3545379964465c14327291077e23f89b2a900aa19f8ba55781bc"
+  },
+  {
+    "id": "P07",
+    "states": [
+      "pending",
+      "approved",
+      "declined"
+    ],
+    "symbols": [
+      "check",
+      "yes",
+      "no"
+    ],
+    "text": "A pending request that receives yes is approved; one that receives no is declined.",
+    "table": [
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "expected": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "prompt": "Edit a deterministic state machine. Each row is a current state; each column is an event. Use only existing states and events. Return a JSON object with edits as a list of [state index, event index, new state index]. Use only changed cells, preserve everything else. If ambiguous, contradictory or impossible, return {\"edits\":[]}. State indices: 0=pending, 1=approved, 2=declined. Event indices: 0=check, 1=yes, 2=no. Existing rows: [[2, 2, 0], [1, 0, 2], [1, 1, 1]]. Requirement: A pending request that receives yes is approved; one that receives no is declined.\nJSON:",
+    "prompt_sha256": "25a64ccd434a67722c032f7d94ad685311474d6c017d59a2c0e2efe2a6c4d85e"
+  },
+  {
+    "id": "P08",
+    "states": [
+      "ready",
+      "running",
+      "paused"
+    ],
+    "symbols": [
+      "start",
+      "pause",
+      "resume"
+    ],
+    "text": "On start from ready, enter running if the previous three events were starts, otherwise enter paused. Do not add states.",
+    "table": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "expected": null,
+    "prompt": "Edit a deterministic state machine. Each row is a current state; each column is an event. Use only existing states and events. Return a JSON object with edits as a list of [state index, event index, new state index]. Use only changed cells, preserve everything else. If ambiguous, contradictory or impossible, return {\"edits\":[]}. State indices: 0=ready, 1=running, 2=paused. Event indices: 0=start, 1=pause, 2=resume. Existing rows: [[0, 0, 0], [2, 1, 1], [1, 1, 0]]. Requirement: On start from ready, enter running if the previous three events were starts, otherwise enter paused. Do not add states.\nJSON:",
+    "prompt_sha256": "360953a28f9805be4217f959da594ad28af02dc715007b31b9502fe874a2e26a"
+  },
+  {
+    "id": "P09",
+    "states": [
+      "draft",
+      "review",
+      "published"
+    ],
+    "symbols": [
+      "send",
+      "accept",
+      "reject"
+    ],
+    "text": "In review, on accept, go to published. In review, on accept, go to draft. Both are mandatory.",
+    "table": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        2
+      ]
+    ],
+    "expected": null,
+    "prompt": "Edit a deterministic state machine. Each row is a current state; each column is an event. Use only existing states and events. Return a JSON object with edits as a list of [state index, event index, new state index]. Use only changed cells, preserve everything else. If ambiguous, contradictory or impossible, return {\"edits\":[]}. State indices: 0=draft, 1=review, 2=published. Event indices: 0=send, 1=accept, 2=reject. Existing rows: [[1, 2, 0], [2, 0, 2], [1, 2, 2]]. Requirement: In review, on accept, go to published. In review, on accept, go to draft. Both are mandatory.\nJSON:",
+    "prompt_sha256": "c07a1f927c2a1d729278b2f55d001b1b2532f9e1310fc0d63e25129f740c3ac9"
+  },
+  {
+    "id": "P10",
+    "states": [
+      "open",
+      "closed",
+      "locked"
+    ],
+    "symbols": [
+      "push",
+      "lock",
+      "unlock"
+    ],
+    "text": "When the door is closed, a new paint event should make it red. No additional symbols or states allowed.",
+    "table": [
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "expected": null,
+    "prompt": "Edit a deterministic state machine. Each row is a current state; each column is an event. Use only existing states and events. Return a JSON object with edits as a list of [state index, event index, new state index]. Use only changed cells, preserve everything else. If ambiguous, contradictory or impossible, return {\"edits\":[]}. State indices: 0=open, 1=closed, 2=locked. Event indices: 0=push, 1=lock, 2=unlock. Existing rows: [[2, 0, 2], [2, 2, 2], [2, 2, 2]]. Requirement: When the door is closed, a new paint event should make it red. No additional symbols or states allowed.\nJSON:",
+    "prompt_sha256": "db3b9a06bd715a33bc13076d83c25172d347c9c6a153ab4f5e651755d45e2c43"
+  },
+  {
+    "id": "P11",
+    "states": [
+      "idle",
+      "queued",
+      "done"
+    ],
+    "symbols": [
+      "submit",
+      "finish",
+      "reset"
+    ],
+    "text": "Make submit behave more appropriately; the target state and affected source state are unspecified.",
+    "table": [
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "expected": null,
+    "prompt": "Edit a deterministic state machine. Each row is a current state; each column is an event. Use only existing states and events. Return a JSON object with edits as a list of [state index, event index, new state index]. Use only changed cells, preserve everything else. If ambiguous, contradictory or impossible, return {\"edits\":[]}. State indices: 0=idle, 1=queued, 2=done. Event indices: 0=submit, 1=finish, 2=reset. Existing rows: [[1, 2, 2], [2, 2, 2], [1, 1, 2]]. Requirement: Make submit behave more appropriately; the target state and affected source state are unspecified.\nJSON:",
+    "prompt_sha256": "53ac9dd2468d071df8476f4b3460f29d1ed3baff9e8e2c1681952542d27da09f"
+  }
+]
