@@ -1,0 +1,86 @@
+{
+  "results": {
+    "1": {
+      "reference_correct": 41,
+      "fp32_sign_agreement": 48,
+      "revision": "35eddad17972d670c7c2d95f54b09277a542487efa97ad0a7b26f2f03721aea9",
+      "arms": {
+        "8": {
+          "artifact_sha256": "edbea6f605b8208e14dcc4962553256eafced09111a969f89a790dcb2fac2748",
+          "bytes": 3163,
+          "compression_vs_fp32": 3.8861840025292445,
+          "bound_real": 0.540191650390625,
+          "compile_cpu_s": 0.029628574000000185,
+          "guarded_head_cpu_s_including_exact_norm": 2.4430033540000005,
+          "test_released": 31,
+          "test_point_sign_mismatch": 0,
+          "test_wrong_relative_to_label": 1,
+          "all_released": 119,
+          "controls_released": 0,
+          "controls_point_mismatch": 6
+        },
+        "4": {
+          "artifact_sha256": "bdf257dd55714f5678d4923ccbbe5563f925951ce413cb8c9a559a530b708855",
+          "bytes": 1627,
+          "compression_vs_fp32": 7.555009219422249,
+          "bound_real": 8.06658935546875,
+          "compile_cpu_s": 0.17109491799999965,
+          "guarded_head_cpu_s_including_exact_norm": 2.404688609000001,
+          "test_released": 0,
+          "test_point_sign_mismatch": 0,
+          "test_wrong_relative_to_label": 0,
+          "all_released": 0,
+          "controls_released": 0,
+          "controls_point_mismatch": 7
+        }
+      }
+    },
+    "2": {
+      "reference_correct": 41,
+      "fp32_sign_agreement": 48,
+      "revision": "2a860106b791061f626e04164cf4a2eee26c480e3093e619a6b7e9c1aec6c2f4",
+      "arms": {
+        "8": {
+          "artifact_sha256": "4a6e83970dfbef27abab62ad41b3447ed4e536f5d2fa3bef52f759c5a9a5ee1d",
+          "bytes": 3163,
+          "compression_vs_fp32": 3.8861840025292445,
+          "bound_real": 1.0805702209472656,
+          "compile_cpu_s": 0.039781622000003125,
+          "guarded_head_cpu_s_including_exact_norm": 2.4132958140000014,
+          "test_released": 16,
+          "test_point_sign_mismatch": 0,
+          "test_wrong_relative_to_label": 0,
+          "all_released": 34,
+          "controls_released": 0,
+          "controls_point_mismatch": 6
+        },
+        "4": {
+          "artifact_sha256": "705dfb19aeaeceef2bfd686eb27082e4bdb5204b620ad5f6f6afbe4b9e75f2e8",
+          "bytes": 1627,
+          "compression_vs_fp32": 7.555009219422249,
+          "bound_real": 16.04022216796875,
+          "compile_cpu_s": 0.044920263999998156,
+          "guarded_head_cpu_s_including_exact_norm": 2.568299395000004,
+          "test_released": 0,
+          "test_point_sign_mismatch": 11,
+          "test_wrong_relative_to_label": 0,
+          "all_released": 0,
+          "controls_released": 0,
+          "controls_point_mismatch": 8
+        }
+      }
+    }
+  },
+  "gates": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    true
+  ],
+  "adopt_representation_only": false,
+  "rational_observations": 704,
+  "mutations_rejected": 32,
+  "cpu_s": 44.951217289999995
+}

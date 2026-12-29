@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X494 compact weight-space heads](../runs/X494-replay-001/README.md): 4/6 gates. 704 exact rational score/guard observations; zero reference-wrong releases; 32 mutated artifacts rejected. Depth 1: int8 31/48 guarded, int4 0/48; Depth 2: int8 16/48 guarded, int4 0/48; no head-level adoption. Exact reference fidelity not label correctness; no backbone change. Next fresh independent task and efficient skill registry.
+
 - [X493 actual Dory hidden readouts](../runs/X493-heldout-001/README.md): 3/6 gates. Actual Dory 320/320 finite 3072-D embeddings; 24 mixed-inventory held-out groups (48 rows), 1/2 loops both 41/48 correct and 17/24 both-correct, strict rank 22/24 vs 23/24. Matched ordered 39/48, prior 40/48, both rank 23/24. Both reversed 15/16 predictions, 8/8 ranks, all repeat vectors exact. Independent primal SVD and source/Gram/320 receipts verified; eight corruptions rejected. Two-loop CPU/correct 1.337x one-loop and ~108k x full-train ordered feature baseline. No adoption. Next: independently held-for-review specialist route on fresh groups; stop depth sweeps on this task.
 
 - [X492 order representation](../runs/X492-heldout-001/README.md): 6/6 gates. Exact unordered inventory ceiling 5,447/8,000 (68.09%); orderless 4,464, local gated patch 4,528, full order 6,361. All 8,000 audited, no outside-gate score change; gated CPU/correct 1.12x, full order 2.35x base. Bounded supervised recurrence, not pretrained Transformer edit.
