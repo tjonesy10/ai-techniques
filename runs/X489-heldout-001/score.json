@@ -1,0 +1,104 @@
+{
+  "audit": {
+    "actual_observations": 704,
+    "actual_summary": {
+      "base/normal/error/AssertionError": 145,
+      "base/normal/value/valid": 31,
+      "base/optimized/value/invalid": 145,
+      "base/optimized/value/valid": 31,
+      "head/normal/error/ValueError": 145,
+      "head/normal/value/valid": 31,
+      "head/optimized/error/ValueError": 145,
+      "head/optimized/value/valid": 31
+    },
+    "by_path": {
+      "first": {
+        "cancellation": 5,
+        "direct": 5,
+        "duplicate": 5,
+        "no_revision": 5,
+        "override": 0,
+        "reordered": 5,
+        "split": 5
+      },
+      "latest": {
+        "cancellation": 0,
+        "direct": 5,
+        "duplicate": 0,
+        "no_revision": 0,
+        "override": 5,
+        "reordered": 5,
+        "split": 0
+      },
+      "ledger": {
+        "cancellation": 5,
+        "direct": 5,
+        "duplicate": 5,
+        "no_revision": 5,
+        "override": 5,
+        "reordered": 5,
+        "split": 5
+      }
+    },
+    "digest": "34c73301907fe299c633c1007ab8da5ebd1a955d5dcd66f518955df6ad1348fd",
+    "mutations_rejected": 210,
+    "per_family_any_path_violation": {
+      "first": 5,
+      "latest": 5,
+      "ledger": 0
+    },
+    "source_controls": 3,
+    "stats": {
+      "first": {
+        "correct_slots": 102,
+        "exact": 30,
+        "missing_slots": 0,
+        "wrong_slots": 17
+      },
+      "latest": {
+        "correct_slots": 71,
+        "exact": 15,
+        "missing_slots": 48,
+        "wrong_slots": 0
+      },
+      "ledger": {
+        "correct_slots": 119,
+        "exact": 35,
+        "missing_slots": 0,
+        "wrong_slots": 0
+      }
+    }
+  },
+  "gates": {
+    "actual_source_oracle": true,
+    "distinct_fixture_and_no_source_execution": true,
+    "event_mutations": true,
+    "independent_repeat": true,
+    "sources_and_cohort": true,
+    "typed_replay": true
+  },
+  "source_acquisition_timed": false,
+  "timing": {
+    "audit": {
+      "cpu_s": 0.256,
+      "rss_kib": null,
+      "system_s": 0.115,
+      "user_s": 0.141,
+      "wall_s": 0.256
+    },
+    "primary": {
+      "cpu_s": 0.176,
+      "rss_kib": 12392,
+      "system_s": 0.085,
+      "user_s": 0.091,
+      "wall_s": 0.176
+    },
+    "repeat": {
+      "cpu_s": 0.174,
+      "rss_kib": 12392,
+      "system_s": 0.073,
+      "user_s": 0.101,
+      "wall_s": 0.182
+    }
+  }
+}
