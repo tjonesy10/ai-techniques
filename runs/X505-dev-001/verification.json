@@ -1,0 +1,65 @@
+{
+  "recount": 256,
+  "mutations_rejected": 1024,
+  "counts": {
+    "raw/fact/False": [
+      32,
+      29,
+      29,
+      32
+    ],
+    "chat/fact/False": [
+      32,
+      29,
+      29,
+      32
+    ],
+    "raw/fact/True": [
+      32,
+      29,
+      29,
+      32
+    ],
+    "chat/fact/True": [
+      32,
+      30,
+      30,
+      32
+    ],
+    "raw/math/False": [
+      32,
+      11,
+      11,
+      32
+    ],
+    "chat/math/False": [
+      32,
+      7,
+      7,
+      32
+    ],
+    "raw/math/True": [
+      32,
+      10,
+      10,
+      32
+    ],
+    "chat/math/True": [
+      32,
+      9,
+      9,
+      32
+    ]
+  },
+  "joint": {
+    "raw/fact": 28,
+    "chat/fact": 29,
+    "raw/math": 3,
+    "chat/math": 0
+  },
+  "admission": {
+    "raw": false,
+    "chat": false
+  },
+  "chosen": null
+}

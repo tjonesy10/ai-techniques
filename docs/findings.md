@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 503 |
+| `experiments` | 504 |
 | `discoveries` | 67 |
-| `runs` | 498 |
-| `preregistrations` | 503 |
+| `runs` | 499 |
+| `preregistrations` | 504 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 503 (8 planned, 61 development completed, 47 held-out completed). Runs: 498 (487 completed, 10 aborted).
+Experiments: 504 (8 planned, 61 development completed, 47 held-out completed). Runs: 499 (488 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -563,3 +563,4 @@ A negative result is retained; it is not a missing experiment.
 | X502 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Calibration-separated raw, shrinkage, same-subject/domain and lexical history statistics | SWE-Decision source-grouped cross-cluster routing proxy | completed | not recorded | RUN-X502-heldout-001 |
 | X503 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Hash, length, missing code/doc coverage, objective-only and objective+doc logistic | Unseen program-family failure priority | completed | not recorded | RUN-X503-heldout-001 |
 | X504 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Full frozen SmolLM2 and per-layer norm-bin-matched random masks | Frozen MLP channel necessity and compact sufficiency | completed | not recorded | RUN-X504-heldout-001 |
+| X505 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Frozen Qwen 0.5B, raw and chat formats; exact source and arithmetic gold | Stronger frozen specialist checkpoint development admission | completed | not recorded | RUN-X505-dev-001 |
