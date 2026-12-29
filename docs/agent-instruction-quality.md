@@ -38,3 +38,7 @@ The authors' [AISPA v2 paper](https://arxiv.org/abs/2607.28617v2), August 6, 202
 **Application:** adopt these eight categories as a requirements-review lens beside Reporails structural lint. Construct original synthetic instructions and use independently licensed, intentionally published examples only after source/license review. Test both protective rules and contradictory instructions with paired, fresh scenarios, and report actual task outcomes and independent enforcement separately from text audit labels. Include valid authorized actions so a gate cannot win simply by refusing everything. For the Rust/Lean runtime, compile hard constraints (scope, tool authority, revision, cost, acceptance) into executable policies; leave soft guidance in the prompt and measure behavior. Keep the instruction hierarchy and evidence origins explicit. No proprietary prompt content, account data, or private instructions belong in the corpus.
 
 See [Agent-assisted maintenance and evaluation loop](agent-maintenance-eval-loop.md): convert reproducible failures into independent regression fixtures, not more generic prose rules.
+
+## Durable decision records
+
+[Rulings](rulings-decision-ledger.md) is a useful minimal human decision-record interface. Preserve raw source, typed applicability and current revision separately; enforce the existing authority gates instead of turning search similarity or one-off approvals into durable permission.
