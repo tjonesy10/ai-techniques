@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 502 |
+| `experiments` | 503 |
 | `discoveries` | 67 |
 | `runs` | 497 |
-| `preregistrations` | 502 |
+| `preregistrations` | 503 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 502 (8 planned, 61 development completed, 47 held-out completed). Runs: 497 (486 completed, 10 aborted).
+Experiments: 503 (9 planned, 61 development completed, 47 held-out completed). Runs: 497 (486 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -562,3 +562,4 @@ A negative result is retained; it is not a missing experiment.
 | X500 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coor… | Initial only, always, hash50, singleton-first50, multi-first50, question dedup | Independent annotation discovery under budgeted open catalog review | completed | not recorded | RUN-X500-heldout-001 |
 | X502 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Calibration-separated raw, shrinkage, same-subject/domain and lexical history statistics | SWE-Decision source-grouped cross-cluster routing proxy | completed | not recorded | RUN-X502-heldout-001 |
 | X503 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Hash, length, missing code/doc coverage, objective-only and objective+doc logistic | Unseen program-family failure priority | completed | not recorded | RUN-X503-heldout-001 |
+| X504 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Full frozen SmolLM2 and per-layer norm-bin-matched random masks | Frozen MLP channel necessity and compact sufficiency | planned | — | planned; no run |
