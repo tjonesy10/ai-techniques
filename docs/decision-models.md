@@ -78,3 +78,7 @@ Lab implication: Sparse sequence prediction; evaluate past hypotheses as synthet
 **Limits:** Certificate-only counterfactual is not actual state transition or permission. Surrogate imperfect; errors grounding degrade outcome. Main baselines unequal certificate privilege; controlled table and extra-rollout baselines partly address. Eight H20 GPUs and ~110 platform hours; theoretical FLOPs not observed time. Task success below half; no claim generic readiness or provenance correctness. Human time excludes shared framework. Needs authenticated external authority independent of policy.
 
 **Next test:** Build on X377 route readiness: candidate static criticality versus verified route-completion counterfactual prioritization under observation costs, alternate routes, false SAT and missing prerequisite tests. Compare exact eligibility gate and cheap heuristic without training first; keep proposed completion distinct from executed effect.
+
+## December 29 ten-seek synthesis
+
+[Independent evidence packets](research-scans/2026-12-29-ten-seek-decision-models.md) and [Sol 6.2 xhigh synthesis](research-scans/2026-12-29-sol-decision-synthesis.md): begin with grouped SWE-Decision proxy routing. Prioritize simple history estimates and shared candidate scoring; add recurrence or sparse weight-space heads only when matched-budget evidence warrants it. Gold winner labels and teacher-soft targets are distinct from execution success. Keep revision-aware state, authority, budget and independent acceptance outside the learned ranker.
