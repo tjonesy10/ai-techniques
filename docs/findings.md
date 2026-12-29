@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 500 |
+| `experiments` | 501 |
 | `discoveries` | 67 |
 | `runs` | 495 |
-| `preregistrations` | 500 |
+| `preregistrations` | 501 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 500 (8 planned, 61 development completed, 47 held-out completed). Runs: 495 (484 completed, 10 aborted).
+Experiments: 501 (9 planned, 61 development completed, 47 held-out completed). Runs: 495 (484 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -560,3 +560,4 @@ A negative result is retained; it is not a missing experiment.
 | X498 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Exact canonical-only, frozen X497 char ngram, conservative lexical guard, Dory one loop vs two | Actual Dory looped routing with independent outcome and consent gates | completed | not recorded | RUN-X498-heldout-001 |
 | X499 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coor… | Vague-only and response lexical, learned top1/top2, full, row and group conformal intent plus group outcome | Group-calibrated interpretation and outcome sets on recorded human clarification | completed | not recorded | RUN-X499-heldout-001 |
 | X500 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coor… | Initial only, always, hash50, singleton-first50, multi-first50, question dedup | Independent annotation discovery under budgeted open catalog review | completed | not recorded | RUN-X500-heldout-001 |
+| X502 | — | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q13 Computational… | Calibration-separated raw, shrinkage, same-subject/domain and lexical history statistics | SWE-Decision source-grouped cross-cluster routing proxy | planned | — | planned; no run |

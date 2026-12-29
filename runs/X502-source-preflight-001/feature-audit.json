@@ -1,0 +1,36 @@
+{
+  "features": [
+    "raw_mean",
+    "shrink_mean",
+    "observed_sd",
+    "log_count",
+    "accuracy",
+    "subject_shrink",
+    "domain_shrink",
+    "lexical_mean",
+    "max_similarity",
+    "subject_fraction",
+    "domain_fraction",
+    "minimum"
+  ],
+  "counts": {
+    "shifted": 197,
+    "calibration": 83,
+    "tuning": 83,
+    "train": 611
+  },
+  "drops": {
+    "train:near_duplicate": 3,
+    "shifted:insufficient_history": 12,
+    "calibration:insufficient_history": 6,
+    "tuning:insufficient_history": 5,
+    "train:insufficient_history": 41
+  },
+  "history_refs_stripped": {
+    "shifted": 133,
+    "calibration": 80,
+    "tuning": 62,
+    "train": 428
+  },
+  "admitted": true
+}
