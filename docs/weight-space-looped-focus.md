@@ -49,3 +49,7 @@ Prioritize primary research on analytical transformer construction (including RA
 ## Learning between sessions
 
 [Learner-1](learner-1-dreaming.md) motivates a specialist for external memory maintenance rather than generic in-session notes. For stages C/E, test whether separately validated procedural deltas can become recurrent programs or ordinary skills, with rule-family adequacy checks and invalidation on new evidence. No evidence that Learner-1 itself implements weight programming. Keep the present family-adequacy experiments first.
+
+## Offline capability discovery
+
+[Auto-evolved computational kits](auto-evolved-computational-kits.md) motivate evolving small reusable program portfolios against fixed independent objectives, then qualifying and routing them for new tasks. Start with the family-adequacy problem exposed by X459; compare portfolio-only and classical search alongside model-assisted selection and optional weight compilation. This is an experiment proposal, not a new measured result.

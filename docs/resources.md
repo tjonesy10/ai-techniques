@@ -326,3 +326,4 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 - [Weave-8B relational decision model and source](weave-relational-model.md): pinned noncommercial text-only model and inference implementation; proposed matched graph-refinement and solver ablations.
 
 - [Learner-1 specialized memory consolidation](learner-1-dreaming.md): vendor-reported private cost/accuracy curve, typed delta training and proposed independently gated dreamer-to-program pipeline; no direct model run.
+- [Auto-evolved computational kits](auto-evolved-computational-kits.md): primary methodology review; proposed verified finite-state skill library with offline reflective optimization and ordinary-code baseline.
