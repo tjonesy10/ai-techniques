@@ -41,3 +41,7 @@ Prioritize primary research on analytical transformer construction (including RA
 ## Competitive update (Dec 29)
 
 [Six primary reviews](research-scans/2026-12-29-0030.md) identify a new MIT implementation of deterministic weight compilation with broader Python support and a separate verification API. Use it as a competitive/cross-check baseline after review, rather than reproduce its whole feature surface. ALTA and the private-game study distinguish representability from identifiability and challenge the runtime economics of known-rule neural modules. Our next work is acquiring useful programs from incomplete observations, typed revision and independent verification, and hybrid learning with protected exact transitions.
+
+## Related learned recurrent graph reasoning
+
+[Weave-8B](weave-relational-model.md) recycles its learned pair representation through upper transformer layers in deep mode. It is not weight-space programming, but suggests a useful bridge: use a typed recurrent program to constrain or check a learned relation graph, and compare one-pass, two-pass, and exact graph-solver outcomes. Do not replace the hidden-state identification workstream or assume a dense neural graph is cheaper than an ordinary solver.

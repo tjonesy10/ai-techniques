@@ -67,3 +67,7 @@ For every model, compare reliable predictions per unit cost, full cold+warm oper
 NDCG@10 best compared baseline to GenGR: Games .01373→.01537; MicroLens .01307→.01580; Instrument .01160→.01323. Unseen ordered transitions, both items seen in train: .00867→.01010, .00868→.01095, .00913→.01029. Geometry reordering improves locality; decoding gain smaller than supervision. Author-reported only (§§4–5, Tables 2–4). Low absolute hit rates, no unseen-item cold-start test; only unseen pairs of known items. No evidence of general causal decision reasoning. Global split is valuable, but temporal availability of catalog, filtering and collaborative embeddings needs independent audit. Neighbor proximity is approximate and can discard valid distant alternatives; author results, no local reproduction.
 
 Lab implication: compact learned relational code indices may improve candidate ranking, not authorization. Compare with simple embedding neighborhoods and exact entity keys on chronologically held-out edges, separate unseen item tests, and charge training + decoding cost.
+
+## Whole-set relational decision models
+
+[Weave-8B source review](weave-relational-model.md): learned set-to-graph scoring with a shared-parameter second pass and conventional constrained decoding; compare against independently scored pair candidates using identical solvers. Distinguish sparse room coverage, calibrated predictions, and proven relationships. Noncommercial research preview; full model run deferred for hardware.
