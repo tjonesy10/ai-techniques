@@ -31,3 +31,5 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python tools/x502_score.py runs/X502-so
 python -m unittest discover -s tests -p test_x502_decision.py -v
 ```
 The [archived predictions](predictions.json.xz) are losslessly xz-compressed original JSON bytes; SHA256 of decompressed bytes equals [frozen digest](prediction.sha256), written at [prediction freeze](prediction-freeze) before held-out evaluation. The running score utility uses gzip; re-compress the decompressed archive with gzip if replaying the scorer rather than the fit. No source text or label distribution is redistributed in result artifacts.
+
+Full repository regression: initial default Python lacked pinned ONNX/tokenizer dependencies (five import errors; not X502 failures). Installed existing `requirements.txt` binary wheels into an isolated temporary dependency directory without modifying system Python; reran with one BLAS thread. **520 tests passed** in 12.293s. Corpus, preregistration, resource, Markdown and derived-artifact validators also passed. See [RouterEval source-format audit](../../docs/research-scans/2026-12-29-routereval-source-audit.md) for the next source-data constraint.
