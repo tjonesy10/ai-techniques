@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [06:30 alphaXiv scan](research-scans/2026-12-29-0630.md): six new primary reviews; parallel slots, residual write control, loop feature repair, frozen-KV communication bounds, HelixLoop and sparse iterative repairs. Pretrained Dory runtime setup blocked by execution review; continue local authored attention experiments while runtime is reviewed. No new pretrained results.
+
 - [X469 MALLS compositional binding](../runs/X469-heldout-001/README.md): 400 held-out rows, supported exact greedy 37/144 vs flat 31 and beam 30; beam top5 110 vs flat 118; all eight withheld shapes and all 16 multivariable top1 fail. Factor coefficients 47.1% smaller and fit 7.13x faster but ten more wrong proposals. Three gates, no adoption. Next real pretrained looped proposals on fresh text, not more weak candidate search.
 
 - [X468 FOLIO human-authored shape transfer](../runs/X468-heldout-001/README.md): 343 aligned validation premises, 224 supported; recurrent 79/224 vs logistic 131 and nearest 106, logistic top5 183. All 11 multivariable fail; recurrent .90 gate 43 correct/14 wrong. 224 gold and 609 candidate traces independently exact. Three gates, no adoption. Next compositional typed binding outputs or pretrained proposals on disjoint text.
