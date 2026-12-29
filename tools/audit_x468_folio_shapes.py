@@ -61,7 +61,8 @@ def source(root,split):
     raw=(root/f'folio-{split}.jsonl').read_bytes();assert hashlib.sha256(raw).hexdigest()==HASHES[split]
     groups=collections.defaultdict(set)
     for row in map(json.loads,raw.splitlines()):
-        groups[row['story_id']].add(json.dumps([row['premises'],row['premises-FOL']],ensure_ascii=False))
+        key=row.get('story_id','premises-'+hashlib.sha256(json.dumps(row['premises'],ensure_ascii=False).encode()).hexdigest())
+        groups[key].add(json.dumps([row['premises'],row['premises-FOL']],ensure_ascii=False))
     out=[];bad=[]
     for k,v in sorted(groups.items()):
         assert len(v)==1

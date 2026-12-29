@@ -82,7 +82,7 @@ def load(root,split):
     path=root/f'folio-{split}.jsonl';raw=path.read_bytes();assert hashlib.sha256(raw).hexdigest()==HASHES[split]
     stories={}
     for row in map(json.loads,raw.splitlines()):
-        key=row['story_id']; v=(row['premises'],row['premises-FOL'])
+        key=row.get('story_id','premises-'+hashlib.sha256(json.dumps(row['premises'],ensure_ascii=False).encode()).hexdigest()); v=(row['premises'],row['premises-FOL'])
         if key in stories:assert stories[key]==v
         stories[key]=v
     return [(k,i,t,f,parse_formula(f) or HOLD) for k,(texts,fs) in sorted(stories.items()) if len(texts)==len(fs) for i,(t,f) in enumerate(zip(texts,fs))]
@@ -137,7 +137,12 @@ def main(src,out):
     start=time.process_time();out.mkdir(parents=True,exist_ok=True)
     tr=load(src,'train');te=load(src,'validation')
     # Exclude text overlap from heldout *by holding it*, not by removing cases.
-    tx={re.sub(r'\s+',' ',r[2].strip().lower()) for r in tr};assert not ({r[0] for r in tr}&{r[0] for r in te})
+    tx={re.sub(r'\s+',' ',r[2].strip().lower()) for r in tr}
+    def story_texts(rs):
+        g=collections.defaultdict(list)
+        for k,_,t,_,_ in rs:g[k].append(re.sub(r'\s+',' ',t.strip().lower()))
+        return {tuple(v) for v in g.values()}
+    assert not (story_texts(tr)&story_texts(te))
     classes=sorted({r[4] for r in tr});labels={l:i for i,l in enumerate(classes)}
     train_text=[r[2] for r in tr];test_text=[r[2] for r in te];y=np.array([labels[r[4]] for r in tr])
     t=time.process_time()
