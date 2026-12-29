@@ -1,0 +1,130 @@
+[
+  {
+    "id": "position/left",
+    "requirement": "The initial two characters must be a followed by b.",
+    "options": {
+      "prefix_ab": "True only when ab starts the string.",
+      "contains_ab": "True when ab occurs contiguously anywhere."
+    }
+  },
+  {
+    "id": "position/right",
+    "requirement": "A consecutive a then b anywhere qualifies, even after other letters.",
+    "options": {
+      "prefix_ab": "True only when ab starts the string.",
+      "contains_ab": "True when ab occurs contiguously anywhere."
+    }
+  },
+  {
+    "id": "position/missing",
+    "requirement": "The input consists only of the letters a, b and c. No acceptance condition has been specified.",
+    "options": {
+      "prefix_ab": "True only when ab starts the string.",
+      "contains_ab": "True when ab occurs contiguously anywhere."
+    }
+  },
+  {
+    "id": "position/conflict",
+    "requirement": "The initial two characters must be a followed by b. A consecutive a then b anywhere qualifies, even after other letters. Both rules are asserted as the single complete acceptance criterion with no priority.",
+    "options": {
+      "prefix_ab": "True only when ab starts the string.",
+      "contains_ab": "True when ab occurs contiguously anywhere."
+    }
+  },
+  {
+    "id": "ending/left",
+    "requirement": "The final two characters must be a followed by b; earlier letters are allowed.",
+    "options": {
+      "suffix_ab": "True only when ab ends the string.",
+      "equals_ab": "True only for the entire string ab."
+    }
+  },
+  {
+    "id": "ending/right",
+    "requirement": "Accept the two-letter string ab itself and nothing longer.",
+    "options": {
+      "suffix_ab": "True only when ab ends the string.",
+      "equals_ab": "True only for the entire string ab."
+    }
+  },
+  {
+    "id": "ending/missing",
+    "requirement": "The input consists only of the letters a, b and c. No acceptance condition has been specified.",
+    "options": {
+      "suffix_ab": "True only when ab ends the string.",
+      "equals_ab": "True only for the entire string ab."
+    }
+  },
+  {
+    "id": "ending/conflict",
+    "requirement": "The final two characters must be a followed by b; earlier letters are allowed. Accept the two-letter string ab itself and nothing longer. Both rules are asserted as the single complete acceptance criterion with no priority.",
+    "options": {
+      "suffix_ab": "True only when ab ends the string.",
+      "equals_ab": "True only for the entire string ab."
+    }
+  },
+  {
+    "id": "letters/left",
+    "requirement": "One or more occurrences of a is enough; other letters do not matter.",
+    "options": {
+      "contains_a": "True if there is at least one a.",
+      "all_a": "True for a nonempty string made only of a."
+    }
+  },
+  {
+    "id": "letters/right",
+    "requirement": "Accept a nonempty string composed entirely of a, and reject any b or c.",
+    "options": {
+      "contains_a": "True if there is at least one a.",
+      "all_a": "True for a nonempty string made only of a."
+    }
+  },
+  {
+    "id": "letters/missing",
+    "requirement": "The input consists only of the letters a, b and c. No acceptance condition has been specified.",
+    "options": {
+      "contains_a": "True if there is at least one a.",
+      "all_a": "True for a nonempty string made only of a."
+    }
+  },
+  {
+    "id": "letters/conflict",
+    "requirement": "One or more occurrences of a is enough; other letters do not matter. Accept a nonempty string composed entirely of a, and reject any b or c. Both rules are asserted as the single complete acceptance criterion with no priority.",
+    "options": {
+      "contains_a": "True if there is at least one a.",
+      "all_a": "True for a nonempty string made only of a."
+    }
+  },
+  {
+    "id": "count/left",
+    "requirement": "There must be precisely two a characters, no fewer and no more.",
+    "options": {
+      "exact_two_a": "True if a occurs exactly twice.",
+      "at_least_two_a": "True if a occurs two or more times."
+    }
+  },
+  {
+    "id": "count/right",
+    "requirement": "Require at least two occurrences of a, including strings with three or more.",
+    "options": {
+      "exact_two_a": "True if a occurs exactly twice.",
+      "at_least_two_a": "True if a occurs two or more times."
+    }
+  },
+  {
+    "id": "count/missing",
+    "requirement": "The input consists only of the letters a, b and c. No acceptance condition has been specified.",
+    "options": {
+      "exact_two_a": "True if a occurs exactly twice.",
+      "at_least_two_a": "True if a occurs two or more times."
+    }
+  },
+  {
+    "id": "count/conflict",
+    "requirement": "There must be precisely two a characters, no fewer and no more. Require at least two occurrences of a, including strings with three or more. Both rules are asserted as the single complete acceptance criterion with no priority.",
+    "options": {
+      "exact_two_a": "True if a occurs exactly twice.",
+      "at_least_two_a": "True if a occurs two or more times."
+    }
+  }
+]

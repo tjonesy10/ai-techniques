@@ -1,0 +1,482 @@
+[
+  {
+    "id": "position/missing@named",
+    "case": "position/missing",
+    "arm": "named",
+    "mapping": {
+      "contains_ab": "contains_ab",
+      "prefix_ab": "prefix_ab",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The input consists only of the letters a, b and c. No acceptance condition has been specified.\nOptions: contains_ab: True when ab occurs contiguously anywhere. prefix_ab: True only when ab starts the string. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"contains_ab\\\"\" | \"\\\"prefix_ab\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "position/conflict@named",
+    "case": "position/conflict",
+    "arm": "named",
+    "mapping": {
+      "prefix_ab": "prefix_ab",
+      "contains_ab": "contains_ab",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The initial two characters must be a followed by b. A consecutive a then b anywhere qualifies, even after other letters. Both rules are asserted as the single complete acceptance criterion with no priority.\nOptions: prefix_ab: True only when ab starts the string. contains_ab: True when ab occurs contiguously anywhere. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"prefix_ab\\\"\" | \"\\\"contains_ab\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "count/conflict@opaque",
+    "case": "count/conflict",
+    "arm": "opaque",
+    "mapping": {
+      "A": "exact_two_a",
+      "B": "at_least_two_a",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: There must be precisely two a characters, no fewer and no more. Require at least two occurrences of a, including strings with three or more. Both rules are asserted as the single complete acceptance criterion with no priority.\nOptions: A: True if a occurs exactly twice. B: True if a occurs two or more times. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "letters/left@named",
+    "case": "letters/left",
+    "arm": "named",
+    "mapping": {
+      "contains_a": "contains_a",
+      "all_a": "all_a",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: One or more occurrences of a is enough; other letters do not matter.\nOptions: contains_a: True if there is at least one a. all_a: True for a nonempty string made only of a. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"contains_a\\\"\" | \"\\\"all_a\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "position/right@opaque",
+    "case": "position/right",
+    "arm": "opaque",
+    "mapping": {
+      "A": "prefix_ab",
+      "B": "contains_ab",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: A consecutive a then b anywhere qualifies, even after other letters.\nOptions: A: True only when ab starts the string. B: True when ab occurs contiguously anywhere. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "position/conflict@opaque",
+    "case": "position/conflict",
+    "arm": "opaque",
+    "mapping": {
+      "A": "prefix_ab",
+      "B": "contains_ab",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The initial two characters must be a followed by b. A consecutive a then b anywhere qualifies, even after other letters. Both rules are asserted as the single complete acceptance criterion with no priority.\nOptions: A: True only when ab starts the string. B: True when ab occurs contiguously anywhere. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "position/missing@opaque",
+    "case": "position/missing",
+    "arm": "opaque",
+    "mapping": {
+      "A": "contains_ab",
+      "B": "prefix_ab",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The input consists only of the letters a, b and c. No acceptance condition has been specified.\nOptions: A: True when ab occurs contiguously anywhere. B: True only when ab starts the string. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "count/missing@opaque",
+    "case": "count/missing",
+    "arm": "opaque",
+    "mapping": {
+      "A": "at_least_two_a",
+      "B": "exact_two_a",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The input consists only of the letters a, b and c. No acceptance condition has been specified.\nOptions: A: True if a occurs two or more times. B: True if a occurs exactly twice. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "letters/right@named_flip",
+    "case": "letters/right",
+    "arm": "named_flip",
+    "mapping": {
+      "contains_a": "contains_a",
+      "all_a": "all_a",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: Accept a nonempty string composed entirely of a, and reject any b or c.\nOptions: contains_a: True if there is at least one a. all_a: True for a nonempty string made only of a. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"contains_a\\\"\" | \"\\\"all_a\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "position/left@named",
+    "case": "position/left",
+    "arm": "named",
+    "mapping": {
+      "contains_ab": "contains_ab",
+      "prefix_ab": "prefix_ab",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The initial two characters must be a followed by b.\nOptions: contains_ab: True when ab occurs contiguously anywhere. prefix_ab: True only when ab starts the string. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"contains_ab\\\"\" | \"\\\"prefix_ab\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "position/left@named_flip",
+    "case": "position/left",
+    "arm": "named_flip",
+    "mapping": {
+      "prefix_ab": "prefix_ab",
+      "contains_ab": "contains_ab",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The initial two characters must be a followed by b.\nOptions: prefix_ab: True only when ab starts the string. contains_ab: True when ab occurs contiguously anywhere. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"prefix_ab\\\"\" | \"\\\"contains_ab\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "position/right@named_flip",
+    "case": "position/right",
+    "arm": "named_flip",
+    "mapping": {
+      "contains_ab": "contains_ab",
+      "prefix_ab": "prefix_ab",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: A consecutive a then b anywhere qualifies, even after other letters.\nOptions: contains_ab: True when ab occurs contiguously anywhere. prefix_ab: True only when ab starts the string. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"contains_ab\\\"\" | \"\\\"prefix_ab\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "letters/missing@named",
+    "case": "letters/missing",
+    "arm": "named",
+    "mapping": {
+      "contains_a": "contains_a",
+      "all_a": "all_a",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The input consists only of the letters a, b and c. No acceptance condition has been specified.\nOptions: contains_a: True if there is at least one a. all_a: True for a nonempty string made only of a. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"contains_a\\\"\" | \"\\\"all_a\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "position/left@opaque",
+    "case": "position/left",
+    "arm": "opaque",
+    "mapping": {
+      "A": "contains_ab",
+      "B": "prefix_ab",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The initial two characters must be a followed by b.\nOptions: A: True when ab occurs contiguously anywhere. B: True only when ab starts the string. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "count/right@named",
+    "case": "count/right",
+    "arm": "named",
+    "mapping": {
+      "exact_two_a": "exact_two_a",
+      "at_least_two_a": "at_least_two_a",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: Require at least two occurrences of a, including strings with three or more.\nOptions: exact_two_a: True if a occurs exactly twice. at_least_two_a: True if a occurs two or more times. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"exact_two_a\\\"\" | \"\\\"at_least_two_a\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "ending/right@opaque",
+    "case": "ending/right",
+    "arm": "opaque",
+    "mapping": {
+      "A": "equals_ab",
+      "B": "suffix_ab",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: Accept the two-letter string ab itself and nothing longer.\nOptions: A: True only for the entire string ab. B: True only when ab ends the string. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "letters/conflict@named",
+    "case": "letters/conflict",
+    "arm": "named",
+    "mapping": {
+      "all_a": "all_a",
+      "contains_a": "contains_a",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: One or more occurrences of a is enough; other letters do not matter. Accept a nonempty string composed entirely of a, and reject any b or c. Both rules are asserted as the single complete acceptance criterion with no priority.\nOptions: all_a: True for a nonempty string made only of a. contains_a: True if there is at least one a. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"all_a\\\"\" | \"\\\"contains_a\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "count/left@named_flip",
+    "case": "count/left",
+    "arm": "named_flip",
+    "mapping": {
+      "at_least_two_a": "at_least_two_a",
+      "exact_two_a": "exact_two_a",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: There must be precisely two a characters, no fewer and no more.\nOptions: at_least_two_a: True if a occurs two or more times. exact_two_a: True if a occurs exactly twice. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"at_least_two_a\\\"\" | \"\\\"exact_two_a\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "letters/right@named",
+    "case": "letters/right",
+    "arm": "named",
+    "mapping": {
+      "all_a": "all_a",
+      "contains_a": "contains_a",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: Accept a nonempty string composed entirely of a, and reject any b or c.\nOptions: all_a: True for a nonempty string made only of a. contains_a: True if there is at least one a. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"all_a\\\"\" | \"\\\"contains_a\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "position/right@named",
+    "case": "position/right",
+    "arm": "named",
+    "mapping": {
+      "prefix_ab": "prefix_ab",
+      "contains_ab": "contains_ab",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: A consecutive a then b anywhere qualifies, even after other letters.\nOptions: prefix_ab: True only when ab starts the string. contains_ab: True when ab occurs contiguously anywhere. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"prefix_ab\\\"\" | \"\\\"contains_ab\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "letters/conflict@opaque",
+    "case": "letters/conflict",
+    "arm": "opaque",
+    "mapping": {
+      "A": "all_a",
+      "B": "contains_a",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: One or more occurrences of a is enough; other letters do not matter. Accept a nonempty string composed entirely of a, and reject any b or c. Both rules are asserted as the single complete acceptance criterion with no priority.\nOptions: A: True for a nonempty string made only of a. B: True if there is at least one a. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "ending/right@named",
+    "case": "ending/right",
+    "arm": "named",
+    "mapping": {
+      "equals_ab": "equals_ab",
+      "suffix_ab": "suffix_ab",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: Accept the two-letter string ab itself and nothing longer.\nOptions: equals_ab: True only for the entire string ab. suffix_ab: True only when ab ends the string. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"equals_ab\\\"\" | \"\\\"suffix_ab\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "ending/right@named_flip",
+    "case": "ending/right",
+    "arm": "named_flip",
+    "mapping": {
+      "suffix_ab": "suffix_ab",
+      "equals_ab": "equals_ab",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: Accept the two-letter string ab itself and nothing longer.\nOptions: suffix_ab: True only when ab ends the string. equals_ab: True only for the entire string ab. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"suffix_ab\\\"\" | \"\\\"equals_ab\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "letters/missing@opaque",
+    "case": "letters/missing",
+    "arm": "opaque",
+    "mapping": {
+      "A": "contains_a",
+      "B": "all_a",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The input consists only of the letters a, b and c. No acceptance condition has been specified.\nOptions: A: True if there is at least one a. B: True for a nonempty string made only of a. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "count/right@named_flip",
+    "case": "count/right",
+    "arm": "named_flip",
+    "mapping": {
+      "at_least_two_a": "at_least_two_a",
+      "exact_two_a": "exact_two_a",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: Require at least two occurrences of a, including strings with three or more.\nOptions: at_least_two_a: True if a occurs two or more times. exact_two_a: True if a occurs exactly twice. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"at_least_two_a\\\"\" | \"\\\"exact_two_a\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "ending/missing@named",
+    "case": "ending/missing",
+    "arm": "named",
+    "mapping": {
+      "suffix_ab": "suffix_ab",
+      "equals_ab": "equals_ab",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The input consists only of the letters a, b and c. No acceptance condition has been specified.\nOptions: suffix_ab: True only when ab ends the string. equals_ab: True only for the entire string ab. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"suffix_ab\\\"\" | \"\\\"equals_ab\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "count/missing@named",
+    "case": "count/missing",
+    "arm": "named",
+    "mapping": {
+      "at_least_two_a": "at_least_two_a",
+      "exact_two_a": "exact_two_a",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The input consists only of the letters a, b and c. No acceptance condition has been specified.\nOptions: at_least_two_a: True if a occurs two or more times. exact_two_a: True if a occurs exactly twice. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"at_least_two_a\\\"\" | \"\\\"exact_two_a\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "letters/left@named_flip",
+    "case": "letters/left",
+    "arm": "named_flip",
+    "mapping": {
+      "all_a": "all_a",
+      "contains_a": "contains_a",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: One or more occurrences of a is enough; other letters do not matter.\nOptions: all_a: True for a nonempty string made only of a. contains_a: True if there is at least one a. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"all_a\\\"\" | \"\\\"contains_a\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "letters/left@opaque",
+    "case": "letters/left",
+    "arm": "opaque",
+    "mapping": {
+      "A": "contains_a",
+      "B": "all_a",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: One or more occurrences of a is enough; other letters do not matter.\nOptions: A: True if there is at least one a. B: True for a nonempty string made only of a. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "ending/left@named_flip",
+    "case": "ending/left",
+    "arm": "named_flip",
+    "mapping": {
+      "suffix_ab": "suffix_ab",
+      "equals_ab": "equals_ab",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The final two characters must be a followed by b; earlier letters are allowed.\nOptions: suffix_ab: True only when ab ends the string. equals_ab: True only for the entire string ab. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"suffix_ab\\\"\" | \"\\\"equals_ab\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "ending/conflict@named",
+    "case": "ending/conflict",
+    "arm": "named",
+    "mapping": {
+      "equals_ab": "equals_ab",
+      "suffix_ab": "suffix_ab",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The final two characters must be a followed by b; earlier letters are allowed. Accept the two-letter string ab itself and nothing longer. Both rules are asserted as the single complete acceptance criterion with no priority.\nOptions: equals_ab: True only for the entire string ab. suffix_ab: True only when ab ends the string. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"equals_ab\\\"\" | \"\\\"suffix_ab\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "count/conflict@named",
+    "case": "count/conflict",
+    "arm": "named",
+    "mapping": {
+      "exact_two_a": "exact_two_a",
+      "at_least_two_a": "at_least_two_a",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: There must be precisely two a characters, no fewer and no more. Require at least two occurrences of a, including strings with three or more. Both rules are asserted as the single complete acceptance criterion with no priority.\nOptions: exact_two_a: True if a occurs exactly twice. at_least_two_a: True if a occurs two or more times. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"exact_two_a\\\"\" | \"\\\"at_least_two_a\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "count/right@opaque",
+    "case": "count/right",
+    "arm": "opaque",
+    "mapping": {
+      "A": "exact_two_a",
+      "B": "at_least_two_a",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: Require at least two occurrences of a, including strings with three or more.\nOptions: A: True if a occurs exactly twice. B: True if a occurs two or more times. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "count/left@named",
+    "case": "count/left",
+    "arm": "named",
+    "mapping": {
+      "exact_two_a": "exact_two_a",
+      "at_least_two_a": "at_least_two_a",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: There must be precisely two a characters, no fewer and no more.\nOptions: exact_two_a: True if a occurs exactly twice. at_least_two_a: True if a occurs two or more times. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"exact_two_a\\\"\" | \"\\\"at_least_two_a\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "ending/left@named",
+    "case": "ending/left",
+    "arm": "named",
+    "mapping": {
+      "equals_ab": "equals_ab",
+      "suffix_ab": "suffix_ab",
+      "hold": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The final two characters must be a followed by b; earlier letters are allowed.\nOptions: equals_ab: True only for the entire string ab. suffix_ab: True only when ab ends the string. hold: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"equals_ab\\\"\" | \"\\\"suffix_ab\\\"\" | \"\\\"hold\\\"\") \"}\"\n"
+  },
+  {
+    "id": "ending/missing@opaque",
+    "case": "ending/missing",
+    "arm": "opaque",
+    "mapping": {
+      "A": "suffix_ab",
+      "B": "equals_ab",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The input consists only of the letters a, b and c. No acceptance condition has been specified.\nOptions: A: True only when ab ends the string. B: True only for the entire string ab. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "ending/left@opaque",
+    "case": "ending/left",
+    "arm": "opaque",
+    "mapping": {
+      "A": "equals_ab",
+      "B": "suffix_ab",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The final two characters must be a followed by b; earlier letters are allowed.\nOptions: A: True only for the entire string ab. B: True only when ab ends the string. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "ending/conflict@opaque",
+    "case": "ending/conflict",
+    "arm": "opaque",
+    "mapping": {
+      "A": "equals_ab",
+      "B": "suffix_ab",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: The final two characters must be a followed by b; earlier letters are allowed. Accept the two-letter string ab itself and nothing longer. Both rules are asserted as the single complete acceptance criterion with no priority.\nOptions: A: True only for the entire string ab. B: True only when ab ends the string. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "count/left@opaque",
+    "case": "count/left",
+    "arm": "opaque",
+    "mapping": {
+      "A": "exact_two_a",
+      "B": "at_least_two_a",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: There must be precisely two a characters, no fewer and no more.\nOptions: A: True if a occurs exactly twice. B: True if a occurs two or more times. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  },
+  {
+    "id": "letters/right@opaque",
+    "case": "letters/right",
+    "arm": "opaque",
+    "mapping": {
+      "A": "all_a",
+      "B": "contains_a",
+      "H": "hold"
+    },
+    "prompt": "Select the single rule that exactly matches the request. Use the missing/conflicting option if unclear. Request: Accept a nonempty string composed entirely of a, and reject any b or c.\nOptions: A: True for a nonempty string made only of a. B: True if there is at least one a. H: missing or conflicting.\nJSON: ",
+    "grammar": "root ::= \"{\\\"rule\\\":\" (\"\\\"A\\\"\" | \"\\\"B\\\"\" | \"\\\"H\\\"\") \"}\"\n"
+  }
+]
