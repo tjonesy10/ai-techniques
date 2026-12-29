@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X467 learned recurrent binding](../runs/X467-heldout-001/README.md): 2,019 parameters, known 64/64 vs bag 28, recombined 42/64 vs 6, novel 4/64 vs 2, invalid held 14/64. 132 wrong executable proposals; authored directional cues 192/192 valid, 64/64 invalid holds. Three of six gates, no adoption. Next externally authored compositional text or stronger learned proposal/independent abstention, not retuning.
+
 - [X466 factored variable binding](../runs/X466-heldout-001/README.md): 32 cases, 197 exact rounds, 64 independently checked interventions; at n32 factor descriptor plus state 99.47% smaller and forward 7.22x faster than grounded sparse. Boolean tensor routing, not a transformer. Next learned binding/readout and optimized direct joins on unseen schemas.
 
 - [X465 relational ProofWriter](../runs/X465-heldout-001/README.md): 2,880/2,880 exact, 772 deep vs 532 fixed4, all 742 round passes and 240 interventions exact; sparse 98.2% fewer float32 artifact bytes but 2.31x direct symbolic CPU including compilation. Six gates. One universal subject, constant relation objects. Next two-variable joins and factored recurrence or genuinely learned bindings.

@@ -1,0 +1,258 @@
+{
+  "audit": {
+    "corruptions_rejected": 2,
+    "counts": {
+      "cases": 256,
+      "proposals": 1024,
+      "wrong_executable": 260,
+      "wrong_same_trace": 18
+    },
+    "cpu_s": 0.107509701,
+    "sha256": "fcdda0e6b78eafc757aa2e88e9091d54440cfd8e2169cc876c2277e76376af62"
+  },
+  "bag_bytes": 672,
+  "bag_params": 84,
+  "counts": {
+    "invalid": {
+      "bag": {
+        "accepted": 0,
+        "cases": 64,
+        "clause_correct": 69,
+        "clauses": 192,
+        "exact": 47,
+        "held": 47,
+        "trace_match": 0,
+        "wrong_executable": 17,
+        "wrong_proposals": 17
+      },
+      "cue": {
+        "accepted": 0,
+        "cases": 64,
+        "clause_correct": 192,
+        "clauses": 192,
+        "exact": 64,
+        "held": 64,
+        "trace_match": 0,
+        "wrong_executable": 0,
+        "wrong_proposals": 0
+      },
+      "rnn": {
+        "accepted": 0,
+        "cases": 64,
+        "clause_correct": 72,
+        "clauses": 192,
+        "exact": 14,
+        "held": 14,
+        "trace_match": 0,
+        "wrong_executable": 50,
+        "wrong_proposals": 50
+      },
+      "strict": {
+        "accepted": 0,
+        "cases": 64,
+        "clause_correct": 64,
+        "clauses": 192,
+        "exact": 64,
+        "held": 64,
+        "trace_match": 0,
+        "wrong_executable": 0,
+        "wrong_proposals": 0
+      }
+    },
+    "known": {
+      "bag": {
+        "accepted": 28,
+        "cases": 64,
+        "clause_correct": 132,
+        "clauses": 192,
+        "exact": 28,
+        "held": 0,
+        "trace_match": 32,
+        "wrong_executable": 36,
+        "wrong_proposals": 36
+      },
+      "cue": {
+        "accepted": 64,
+        "cases": 64,
+        "clause_correct": 192,
+        "clauses": 192,
+        "exact": 64,
+        "held": 0,
+        "trace_match": 64,
+        "wrong_executable": 0,
+        "wrong_proposals": 0
+      },
+      "rnn": {
+        "accepted": 64,
+        "cases": 64,
+        "clause_correct": 192,
+        "clauses": 192,
+        "exact": 64,
+        "held": 0,
+        "trace_match": 64,
+        "wrong_executable": 0,
+        "wrong_proposals": 0
+      },
+      "strict": {
+        "accepted": 33,
+        "cases": 64,
+        "clause_correct": 155,
+        "clauses": 192,
+        "exact": 33,
+        "held": 31,
+        "trace_match": 33,
+        "wrong_executable": 0,
+        "wrong_proposals": 0
+      }
+    },
+    "novel": {
+      "bag": {
+        "accepted": 2,
+        "cases": 64,
+        "clause_correct": 70,
+        "clauses": 192,
+        "exact": 2,
+        "held": 45,
+        "trace_match": 3,
+        "wrong_executable": 17,
+        "wrong_proposals": 17
+      },
+      "cue": {
+        "accepted": 64,
+        "cases": 64,
+        "clause_correct": 192,
+        "clauses": 192,
+        "exact": 64,
+        "held": 0,
+        "trace_match": 64,
+        "wrong_executable": 0,
+        "wrong_proposals": 0
+      },
+      "rnn": {
+        "accepted": 4,
+        "cases": 64,
+        "clause_correct": 94,
+        "clauses": 192,
+        "exact": 4,
+        "held": 0,
+        "trace_match": 11,
+        "wrong_executable": 60,
+        "wrong_proposals": 60
+      },
+      "strict": {
+        "accepted": 0,
+        "cases": 64,
+        "clause_correct": 0,
+        "clauses": 192,
+        "exact": 0,
+        "held": 64,
+        "trace_match": 0,
+        "wrong_executable": 0,
+        "wrong_proposals": 0
+      }
+    },
+    "recomb": {
+      "bag": {
+        "accepted": 6,
+        "cases": 64,
+        "clause_correct": 94,
+        "clauses": 192,
+        "exact": 6,
+        "held": 0,
+        "trace_match": 9,
+        "wrong_executable": 58,
+        "wrong_proposals": 58
+      },
+      "cue": {
+        "accepted": 64,
+        "cases": 64,
+        "clause_correct": 192,
+        "clauses": 192,
+        "exact": 64,
+        "held": 0,
+        "trace_match": 64,
+        "wrong_executable": 0,
+        "wrong_proposals": 0
+      },
+      "rnn": {
+        "accepted": 42,
+        "cases": 64,
+        "clause_correct": 168,
+        "clauses": 192,
+        "exact": 42,
+        "held": 0,
+        "trace_match": 45,
+        "wrong_executable": 22,
+        "wrong_proposals": 22
+      },
+      "strict": {
+        "accepted": 0,
+        "cases": 64,
+        "clause_correct": 0,
+        "clauses": 192,
+        "exact": 0,
+        "held": 64,
+        "trace_match": 0,
+        "wrong_executable": 0,
+        "wrong_proposals": 0
+      }
+    }
+  },
+  "gates": {
+    "cohort": true,
+    "independent_audit_repeat_checks": true,
+    "known": true,
+    "no_wrong_executable": false,
+    "novel": false,
+    "recombined": false
+  },
+  "model_bytes": 8076,
+  "model_params": 2019,
+  "peak_rss_kib": 151188,
+  "predict_cpu_s": {
+    "bag": 0.037861101999994595,
+    "bag_compile_and_run": 0.019989193999996324,
+    "cue": 0.003656398000006167,
+    "cue_compile_and_run": 0.02154003500000501,
+    "encode": 0.014435492000000494,
+    "normalize": 0.001754740000000421,
+    "rnn": 0.03356406199999551,
+    "rnn_compile_and_run": 0.0367081330000012,
+    "strict": 0.0031006830000026575,
+    "strict_compile_and_run": 0.004368156999999595
+  },
+  "primary_cpu_s": 2.576204449,
+  "receipt_sha256": "fcdda0e6b78eafc757aa2e88e9091d54440cfd8e2169cc876c2277e76376af62",
+  "repeat_byte_identical": true,
+  "train_accuracy": 1.0,
+  "train_cpu_s": 2.310296217,
+  "training_cases": 1800,
+  "vocab": {
+    "P": 1,
+    "V": 2,
+    "always": 3,
+    "and": 4,
+    "currently": 5,
+    "destination": 6,
+    "flows": 7,
+    "for": 8,
+    "from": 9,
+    "holds": 10,
+    "indeed": 11,
+    "is": 12,
+    "might": 13,
+    "moves": 14,
+    "never": 15,
+    "of": 16,
+    "origin": 17,
+    "receives": 18,
+    "send": 19,
+    "sends": 20,
+    "share": 21,
+    "source": 22,
+    "target": 23,
+    "to": 24,
+    "toward": 25,
+    "travels": 26
+  }
+}

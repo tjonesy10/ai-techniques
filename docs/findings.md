@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 136 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 466 |
+| `experiments` | 467 |
 | `discoveries` | 60 |
-| `runs` | 461 |
-| `preregistrations` | 466 |
+| `runs` | 462 |
+| `preregistrations` | 467 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 466 (8 planned, 61 development completed, 47 held-out completed). Runs: 461 (450 completed, 10 aborted).
+Experiments: 467 (8 planned, 61 development completed, 47 held-out completed). Runs: 462 (451 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -526,3 +526,4 @@ A negative result is retained; it is not a missing experiment.
 | X464 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Fact only, fixed-depth 1/2/4, direct set closure. | External ProofWriter rulebooks into recurrent weights | completed | not recorded | RUN-X464-heldout-001 |
 | X465 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Explicit facts, fixed1/2/4, direct set closure, dense compiled recurrence | External relational English and sparse recurrent rule weights | completed | not recorded | RUN-X465-heldout-001 |
 | X466 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Grounded sparse recurrent weights, direct relational Python and independent SQLite joins | Factored recurrent multi-variable relational binding | completed | not recorded | RUN-X466-heldout-001 |
+| X467 | C | — | Q02 Architecture; Q04 Critical thinking; Q06 Continual learning; Q08 World mode… | Same-data bag logistic classifier, strict known grammar, order-aware cue parser, independent relational joins | Learned recurrent language-to-variable binding | completed | not recorded | RUN-X467-heldout-001 |
