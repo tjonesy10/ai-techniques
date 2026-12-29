@@ -8,7 +8,7 @@ color ::= "\"red\"" | "\"blue\"" | "\"tan\""
 digit ::= [0-9]
 join ::= "\"and\"" | "\"or\""
 '''
-INTRO = """Translate ONLY the authoritative requirement into a rule. Input color is red, blue or tan; quantity integer 0..9. Invalid inputs are rejected externally. Output {"rule":["red",2,5,"and"]} means color equals red AND 2<=quantity<=5. "or" means inclusive OR. You may choose any color, bounds 0..9, and either conjunction. Output {"rule":"hold"} if ambiguous, contradictory, missing information or not exactly expressible. Do not copy an example or infer missing information from implementation. Existing code can be incorrect or stale. Answer JSON only.
+INTRO = """Translate ONLY the authoritative requirement into a rule. Input color is red, blue or tan; quantity integer 0..9. Invalid inputs are rejected externally. Output {"rule":["tan",0,1,"and"]} means color equals tan AND 0<=quantity<=1. "or" means inclusive OR. You may choose any color, bounds 0..9, and either conjunction. Output {"rule":"hold"} if ambiguous, contradictory, missing information or not exactly expressible. Do not copy an example or infer missing information from implementation. Existing code can be incorrect or stale. Answer JSON only.
 """
 def parse_baseline(source):
     p=re.fullmatch(r"(?:(?:Revision: )?[Aa]pprove) if and only if color is (red|blue|tan) and quantity is from ([0-9]) to ([0-9]) inclusive\.",source)
