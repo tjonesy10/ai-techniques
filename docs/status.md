@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [14:30 alphaXiv scan](research-scans/2026-12-29-1430.md): eight primary reviews. Weak or implementation-misled contracts can prove wrong programs; input coverage and valid-alternative acceptance must be tested separately. Parallel speculative drafts beat loop-specific baselines in one SGLang benchmark; LoopSeer reports H200 gains with native MTP. Next constrained Dory contract acquisition with independent source-only judgments and flawed implementation controls; no CPU speedup inferred.
+
 - [X485 revision-bound conditional bank](../runs/X485-heldout-001/README.md): 6/6 functional gates. Both FP32/16 exact 960/960 (864 valid,96 holds); 245,760 independently checked panels, 312 registry checks, 240 artifact mutations denied, 192 receipt corruptions, exact repeat. Ordinary exact code >100x faster on primary forward-only; no economic adoption. Explicit synthetic source contract, not learned semantics or atomic external dispatch. Next actual pretrained constrained contract acquisition from source/revision evidence.
 
 - [X484 joint coverage](../runs/X484-heldout-001/README.md): 5/6 gates; pair4 460/648 observable interactions vs hash4 322, pair8 648/648. All 108 missing-cell twins held but all 144 same-signature hidden suffix reversals released wrong even with full labels, exact signature precision 92.86% fails. Independent replay 13,608 decisions, 252 mutants, repeat exact. No adoption. Next source-authorized revision-bound conditional contract and recurrent compiler with explicit semantic boundary.
