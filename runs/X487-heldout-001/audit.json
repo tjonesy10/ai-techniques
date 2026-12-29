@@ -1,0 +1,23 @@
+{
+  "splits": {
+    "ordinary": 96,
+    "exception": 48,
+    "xor": 48,
+    "unknown": 24,
+    "conflict": 24
+  },
+  "query_checks": 13936,
+  "receipts": 2160,
+  "mutants": 832,
+  "digest": "f3cc27b98c28931d2b1dd69d46db9f101bbeaf9a8e7209c0cbc892ca0bf046d4",
+  "gates": {
+    "split": true,
+    "active": true,
+    "clauses_checked": true,
+    "cegis": false,
+    "receipt": true,
+    "audit": true
+  },
+  "cpu_s": 2.761073236,
+  "rss_kib": 17360
+}
