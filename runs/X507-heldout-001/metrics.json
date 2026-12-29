@@ -1,0 +1,117 @@
+{
+  "lexical": {
+    "correct": 86,
+    "numeric_correct": 86,
+    "wrong_executable": 91,
+    "cpu_per_correct": 1.716589534883628e-05
+  },
+  "base": {
+    "correct": 106,
+    "numeric_correct": 106,
+    "wrong_executable": 81,
+    "cpu_per_correct": 6.16501320754733e-05
+  },
+  "full": {
+    "correct": 116,
+    "numeric_correct": 116,
+    "wrong_executable": 71,
+    "cpu_per_correct": 0.00046241699137931
+  },
+  "n": 187,
+  "counts": {
+    "cal": 83,
+    "fit": 304,
+    "tune": 39,
+    "test": 187
+  },
+  "tune": [
+    {
+      "C": 0.1,
+      "correct": 25
+    },
+    {
+      "C": 1.0,
+      "correct": 28
+    },
+    {
+      "C": 10.0,
+      "correct": 27
+    }
+  ],
+  "selected_C": 1.0,
+  "cal_threshold": 0.8233962249205595,
+  "delta": 0.053475935828877004,
+  "ci": [
+    -0.03208556149732621,
+    0.13382352941176398
+  ],
+  "singleton_correct": 77,
+  "singleton_wrong": 26,
+  "choice_correct": 66,
+  "top3_correct": 171,
+  "set_coverage": 143,
+  "missing_controls": 22,
+  "missing_holds": 22,
+  "set_sizes": {
+    "1": 103,
+    "2": 74,
+    "3": 10
+  },
+  "times": {
+    "base_fit": 0.023051171000000092,
+    "full_fit_tune": 0.12711879199999987,
+    "cal": 0.018227243000000115,
+    "base_inference": 0.006534914000000169,
+    "full_inference": 0.053640370999999964,
+    "lexical_inference": 0.00147626699999992,
+    "common_receipts": 0.0066776170000000246
+  },
+  "source_cpu": 0.09037351399999993,
+  "peak_rss_kib": 196464,
+  "fitted_bytes": 32776,
+  "total_cpu": 0.3433565920000001,
+  "publisher_strata": {
+    "http://www.commoncoresheets.com": {
+      "n": 118,
+      "lexical": 57,
+      "base": 69,
+      "full": 77,
+      "singleton_wrong": 14,
+      "choice_correct": 46
+    },
+    "http://www.mathplayground.com": {
+      "n": 69,
+      "lexical": 29,
+      "base": 37,
+      "full": 39,
+      "singleton_wrong": 12,
+      "choice_correct": 20
+    }
+  },
+  "n_strata": {
+    "2": {
+      "n": 165,
+      "lexical": 83,
+      "base": 104,
+      "full": 111,
+      "singleton_wrong": 19,
+      "choice_correct": 60
+    },
+    "3": {
+      "n": 17,
+      "lexical": 3,
+      "base": 2,
+      "full": 5,
+      "singleton_wrong": 2,
+      "choice_correct": 6
+    },
+    "4": {
+      "n": 5,
+      "lexical": 0,
+      "base": 0,
+      "full": 0,
+      "singleton_wrong": 5,
+      "choice_correct": 0
+    }
+  }
+}

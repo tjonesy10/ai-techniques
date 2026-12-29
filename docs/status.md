@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X507 publisher-disjoint calculation decision head](../runs/X507-heldout-001/README.md): 2/6 gates. Full 116/187 vs operation-only 106/187 and lexical 86/187 (+5.35pp CI −3.21,+13.38); 26 wrong singleton predictions; 0/5 four-number cases. Top-three oracle 171/187, not autonomous success. 561 paired mappings, 748 corruption rejections, repeat exact; 7.50x classifier CPU/correct. No adoption. Next explicit source-bound semantic binding and fresh distractor-rich external tasks; do not tune confidence on this scored set.
+
 - [X506 typed calculation programs](../runs/X506-dev-001/README.md): 2/6 gates. Actual Dory one/two passes 10/32 and 9/32 exact vs lexical 12/32, both-order 2/16 vs 6/16; direct 0/16. Correct arithmetic cannot verify semantic program. 124 independent recounts and 496 mutations rejected. No adoption; stop generic depth sweeps, next group-disjoint typed candidate ranker and targeted clarification.
 
 - [X505 stronger frozen checkpoint qualification](../runs/X505-dev-001/README.md): Qwen2.5-0.5B-Instruct, verified full weights. 64 new development groups with four views each; factual both-order correct 28/32 raw and 29/32 chat, arithmetic 3/32 raw and 0/32 chat. All 256 unrestricted top choices agree; 1,024 corrupt receipts rejected. Admission fails, no edits. Stop prompt/model fishing; use exact specialists and independently test real semantic dispatch/looped model routing.

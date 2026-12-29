@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 505 |
+| `experiments` | 506 |
 | `discoveries` | 67 |
-| `runs` | 500 |
-| `preregistrations` | 505 |
+| `runs` | 501 |
+| `preregistrations` | 506 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 505 (8 planned, 61 development completed, 47 held-out completed). Runs: 500 (489 completed, 10 aborted).
+Experiments: 506 (8 planned, 61 development completed, 47 held-out completed). Runs: 501 (490 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -565,3 +565,4 @@ A negative result is retained; it is not a missing experiment.
 | X504 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Full frozen SmolLM2 and per-layer norm-bin-matched random masks | Frozen MLP channel necessity and compact sufficiency | completed | not recorded | RUN-X504-heldout-001 |
 | X505 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Frozen Qwen 0.5B, raw and chat formats; exact source and arithmetic gold | Stronger frozen specialist checkpoint development admission | completed | not recorded | RUN-X505-dev-001 |
 | X506 | C | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q19… | Fixed lexical operation/operand rules and direct one-loop Dory numeric answers; exact source formula ceiling | Source-bound arithmetic program proposals using looped Dory | completed | not recorded | RUN-X506-dev-001 |
+| X507 | C | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q19… | X506 lexical rules and operation-only hashed logistic classifier with first feasible textual pair. | Compact source-bound operation and operand ranker | completed | not recorded | RUN-X507-heldout-001 |
