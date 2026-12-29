@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 484 |
+| `experiments` | 485 |
 | `discoveries` | 64 |
 | `runs` | 479 |
-| `preregistrations` | 484 |
+| `preregistrations` | 485 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 484 (8 planned, 61 development completed, 47 held-out completed). Runs: 479 (468 completed, 10 aborted).
+Experiments: 485 (9 planned, 61 development completed, 47 held-out completed). Runs: 479 (468 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -544,3 +544,4 @@ A negative result is retained; it is not a missing experiment.
 | X482 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | X479 fitter; initial, hash, short, active, full information | Shape-diversity queries and unknown family holds | completed | not recorded | RUN-X482-heldout-001 |
 | X483 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Flat constant-operation active; raw-count conditional, hash, full information | Typed conditional version-space queries | completed | not recorded | RUN-X483-heldout-001 |
 | X484 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Single predicate exact acquisition; paired hash and full-budget controls | Joint coverage under conditional family shift | completed | not recorded | RUN-X484-heldout-001 |
+| X485 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Ordinary exact typed interpreter and current source registry | Source-bound recurrent conditional bank | planned | — | planned; no run |
