@@ -1,0 +1,96 @@
+{
+  "admission_exact": 256,
+  "audit": {
+    "mutant_checks": 8,
+    "rows": 256,
+    "trace_checks": 384,
+    "wrong": 0
+  },
+  "depths": {
+    "1": {
+      "active_commands": 112,
+      "inherit_commands": 0,
+      "malformed": 32,
+      "panels": 288,
+      "valid": 32
+    },
+    "12": {
+      "active_commands": 2418,
+      "inherit_commands": 546,
+      "malformed": 32,
+      "panels": 2648,
+      "valid": 32
+    },
+    "24": {
+      "active_commands": 4889,
+      "inherit_commands": 1106,
+      "malformed": 32,
+      "panels": 5184,
+      "valid": 32
+    },
+    "4": {
+      "active_commands": 723,
+      "inherit_commands": 143,
+      "malformed": 32,
+      "panels": 920,
+      "valid": 32
+    }
+  },
+  "economic_adoption": false,
+  "gates": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+  },
+  "receipt_sha256": "43bf4fe1174aa964d56227ae5e2158f42aa98877d87862d670a087bbfbe6f6e0",
+  "repeat_sha256": "43bf4fe1174aa964d56227ae5e2158f42aa98877d87862d670a087bbfbe6f6e0",
+  "repeat_timing": {
+    "cpu_s": 9.536158936,
+    "rss_kib": 29808,
+    "storage": {
+      "float16": {
+        "state_bytes_per_case": 12850,
+        "weights_bytes": 3834
+      },
+      "float32": {
+        "state_bytes_per_case": 25700,
+        "weights_bytes": 7668
+      }
+    },
+    "times": {
+      "admission": 0.007965119999999992,
+      "compile": 0.003930804000000121,
+      "decode": 2.343546140999991,
+      "encode": 0.004588798999999533,
+      "exact": 0.08598961518750003,
+      "forward": 5.500695365000009,
+      "mutants": 0.1560842039999999
+    }
+  },
+  "timing": {
+    "cpu_s": 8.958399228000001,
+    "rss_kib": 29808,
+    "storage": {
+      "float16": {
+        "state_bytes_per_case": 12850,
+        "weights_bytes": 3834
+      },
+      "float32": {
+        "state_bytes_per_case": 25700,
+        "weights_bytes": 7668
+      }
+    },
+    "times": {
+      "admission": 0.012006448000000003,
+      "compile": 0.0,
+      "decode": 2.167745212999996,
+      "encode": 0.009422861999999865,
+      "exact": 0.08249446775000002,
+      "forward": 5.087899775000004,
+      "mutants": 0.21167082300000017
+    }
+  }
+}

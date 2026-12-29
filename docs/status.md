@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X477 typed binding stack](../runs/X477-heldout-001/README.md): 6/6 functional gates: all 128 valid traces exact at FP32 and FP16, all 128 malformed held, 9040 panels per precision, 8 weight faults detected, 384 independent trace checks and exact repeat. Candidate two-arm execution ~88x exact stack CPU; no economic adoption. Next external language grounding.
+
 - [X476 local binding](../runs/X476-heldout-001/README.md): 6/6 gates for bounded COGS candidate frontend; 2999/3000 disjoint test vs 2880 whole sentence cascade, 17993/18000 lexical and 2985/3000 structural on already-seen gen diagnostic; 2999/3000 at each of three nested depths; zero wrong typed outputs. 33000 independently recounted rows, exact repeats. No neural claim; next compile typed recurrence contract.
 
 - [X475 typed COGS binding](../runs/X475-heldout-001/README.md): 5/6 gates, no adoption. Cascade 9657/21000 vs pooled 8958 and specific 3133, 11286 held and 57 wrong; 9657/18000 lexical, 0/3000 structural. Independent audit all 21000, 9657 predicate/role and 8481 binding perturbations detected; exact repeat. Next typed primitive and local grammar composition.
