@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [04:30 alphaXiv scan](research-scans/2026-12-29-0430.md): eight new primary reviews; Altum training-free editing improves selected loop depths but remains weak at depth16; Marlin needs fine-tuning; binding/typed readout matters. Next relational grounding with exact baselines and independent trace checks.
+
 - [X464 external ProofWriter](../runs/X464-heldout-001/README.md): 120 test theories, 2,292/2,292 exact vs 2,052 fixed4; all 851 deep answers vs 611 fixed4. Both numerical precisions exact all rounds, 240 interventions/373 changed conclusions, six gates. Template unary English, direct symbolic faster. Next relational and hand-written transfer or learned text proposals.
 
 - [X463 revision-aware repair](../runs/X463-dev-001/README.md): all 48 current in-family programs exact (36 changed), 267 vs 794 reads and 384 exact compiled longer traces. 56 stale certificates blocked; all eight OOD wrong singletons held only by explicit bound revocation. Six gates. Next transfer from genuine natural-language evidence and independently test adequacy.
