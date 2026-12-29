@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X484 joint coverage](../runs/X484-heldout-001/README.md): 5/6 gates; pair4 460/648 observable interactions vs hash4 322, pair8 648/648. All 108 missing-cell twins held but all 144 same-signature hidden suffix reversals released wrong even with full labels, exact signature precision 92.86% fails. Independent replay 13,608 decisions, 252 mutants, repeat exact. No adoption. Next source-authorized revision-bound conditional contract and recurrent compiler with explicit semantic boundary.
+
 - [X483 typed conditional queries](../runs/X483-heldout-001/README.md): 6/6 gates, 63 tasks/1,512 rows. Distinct2 consensus 279/0 on 864 observable conditional rows vs flat 171/69; distinct4 795/0. Across all rows distinct4 guarded 904/0/608, full consensus 1287/0/225; all 162 gold-category twin rows held. Exact repeat and 252 mutants rejected. Synthetic only; next in-domain OOD predicates and revision-bound conditional contract before weight compilation.
 
 - [X482 shape and hidden-rule queries](../runs/X482-heldout-001/README.md): 4/6 gates; hybrid guarded 311 correct/35 wrong vs active 160/12, visible branch all held but hidden 138/35. Full 175/0/365. Every shape-first policy exhausted two labels on shape novelty, missing same-shape rule. All 108 mutants rejected, exact repeat; no adoption. Next category-aware alternative conditional families and independent semantic checks.
