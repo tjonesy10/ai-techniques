@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 481 |
+| `experiments` | 482 |
 | `discoveries` | 64 |
 | `runs` | 476 |
-| `preregistrations` | 481 |
+| `preregistrations` | 482 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 481 (8 planned, 61 development completed, 47 held-out completed). Runs: 476 (465 completed, 10 aborted).
+Experiments: 482 (9 planned, 61 development completed, 47 held-out completed). Runs: 476 (465 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -541,3 +541,4 @@ A negative result is retained; it is not a missing experiment.
 | X479 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | First demonstration constant and lowest-cost single fitting atom | Demonstration-to-typed text program transfer | completed | not recorded | RUN-X479-heldout-001 |
 | X480 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Exact regex interpreter and independent character-run scanner, identical ASCII admission | Shared recurrent text program execution | completed | not recorded | RUN-X480-heldout-001 |
 | X481 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | Initial 3 demonstrations, hash and shortest-input two-query policies, full query pool refit | Active counterexamples and revision-bound text skills | completed | not recorded | RUN-X481-heldout-001 |
+| X482 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q06 Continual learning; Q0… | X479 fitter; initial, hash, short, active, full information | Shape-diversity queries and unknown family holds | planned | — | planned; no run |
