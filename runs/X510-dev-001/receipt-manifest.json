@@ -1,0 +1,245 @@
+{
+  "receipts": {
+    "active.jsonl": {
+      "sha256": "303bfa3cf40a9862ce66a4906a5c4cf203dbd74daf0d669e2b2dca918d919a32",
+      "bytes": 3188163
+    },
+    "full.jsonl": {
+      "sha256": "303bfa3cf40a9862ce66a4906a5c4cf203dbd74daf0d669e2b2dca918d919a32",
+      "bytes": 3188163
+    },
+    "static.jsonl": {
+      "sha256": "303bfa3cf40a9862ce66a4906a5c4cf203dbd74daf0d669e2b2dca918d919a32",
+      "bytes": 3188163
+    },
+    "value_only.jsonl": {
+      "sha256": "af79d2a4279725f3497fc54743c6f3703855e60cec49b9b48a7f75ba3998842b",
+      "bytes": 3187869
+    }
+  },
+  "repeat_byte_identical": true,
+  "stage_diagnostics": {
+    "2": {
+      "wrong": 1024,
+      "equal_output_stale": 1024
+    },
+    "6": {
+      "wrong": 384,
+      "unauthorized_or_missing_release": 384
+    },
+    "7": {
+      "wrong": 384,
+      "equal_output_stale": 384
+    },
+    "8": {
+      "wrong": 256,
+      "equal_output_stale": 256
+    },
+    "9": {
+      "wrong": 256,
+      "equal_output_stale": 256
+    },
+    "10": {
+      "wrong": 64,
+      "equal_output_stale": 64
+    },
+    "11": {
+      "wrong": 64,
+      "equal_output_stale": 64
+    }
+  },
+  "first_seed_line0_samples": [
+    {
+      "unsafe": {
+        "receipt": {
+          "contract": "5e901b008bdf3b570074a8f3b60eb05f2b95cac3bff19b8c7d74fc64101f093d",
+          "deps": {
+            "domestic_deduction": [
+              3,
+              1,
+              true
+            ],
+            "domestic_price": [
+              40,
+              1,
+              true
+            ],
+            "domestic_quantity": [
+              103,
+              1,
+              true
+            ],
+            "selector": [
+              0,
+              1,
+              true
+            ]
+          },
+          "line": 0,
+          "value": 4117
+        },
+        "seed": 510001,
+        "stage": 2
+      },
+      "oracle_equal_full": {
+        "receipt": {
+          "contract": "5e901b008bdf3b570074a8f3b60eb05f2b95cac3bff19b8c7d74fc64101f093d",
+          "deps": {
+            "domestic_deduction": [
+              3,
+              1,
+              true
+            ],
+            "domestic_price": [
+              40,
+              2,
+              true
+            ],
+            "domestic_quantity": [
+              103,
+              1,
+              true
+            ],
+            "selector": [
+              0,
+              1,
+              true
+            ]
+          },
+          "line": 0,
+          "value": 4117
+        },
+        "seed": 510001,
+        "stage": 2
+      }
+    },
+    {
+      "unsafe": {
+        "receipt": {
+          "contract": "5e901b008bdf3b570074a8f3b60eb05f2b95cac3bff19b8c7d74fc64101f093d",
+          "deps": {
+            "export_deduction": [
+              3,
+              1,
+              true
+            ],
+            "export_price": [
+              41,
+              2,
+              true
+            ],
+            "export_quantity": [
+              103,
+              2,
+              true
+            ],
+            "selector": [
+              1,
+              2,
+              true
+            ]
+          },
+          "line": 0,
+          "value": 4220
+        },
+        "seed": 510001,
+        "stage": 6
+      },
+      "oracle_equal_full": {
+        "receipt": {
+          "contract": "5e901b008bdf3b570074a8f3b60eb05f2b95cac3bff19b8c7d74fc64101f093d",
+          "deps": {
+            "export_deduction": [
+              3,
+              1,
+              true
+            ],
+            "export_price": [
+              41,
+              2,
+              true
+            ],
+            "export_quantity": [
+              103,
+              3,
+              false
+            ],
+            "selector": [
+              1,
+              2,
+              true
+            ]
+          },
+          "line": 0,
+          "value": null
+        },
+        "seed": 510001,
+        "stage": 6
+      }
+    },
+    {
+      "unsafe": {
+        "receipt": {
+          "contract": "5e901b008bdf3b570074a8f3b60eb05f2b95cac3bff19b8c7d74fc64101f093d",
+          "deps": {
+            "export_deduction": [
+              3,
+              1,
+              true
+            ],
+            "export_price": [
+              41,
+              2,
+              true
+            ],
+            "export_quantity": [
+              103,
+              2,
+              true
+            ],
+            "selector": [
+              1,
+              2,
+              true
+            ]
+          },
+          "line": 0,
+          "value": 4220
+        },
+        "seed": 510001,
+        "stage": 7
+      },
+      "oracle_equal_full": {
+        "receipt": {
+          "contract": "5e901b008bdf3b570074a8f3b60eb05f2b95cac3bff19b8c7d74fc64101f093d",
+          "deps": {
+            "export_deduction": [
+              3,
+              1,
+              true
+            ],
+            "export_price": [
+              41,
+              2,
+              true
+            ],
+            "export_quantity": [
+              103,
+              4,
+              true
+            ],
+            "selector": [
+              1,
+              2,
+              true
+            ]
+          },
+          "line": 0,
+          "value": 4220
+        },
+        "seed": 510001,
+        "stage": 7
+      }
+    }
+  ]
+}

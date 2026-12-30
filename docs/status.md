@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X510 active branch dependency cache](../runs/X510-dev-001/README.md): 5/6 gates. 12,288 exact receipts each full/static/active, active 30.30% fewer recalculations and 46.35% fewer reads than static but 1.16x direct CPU. Value-only 2,432 incorrect releases: 2,048 equal-number stale, 384 revoked access. 46,592 mutants rejected; exact repeat. No adoption; next test expensive shared conditional subgraphs with independently complete change journal and full acquisition costs.
+
 - [X509 typed multi-operation evidence](../runs/X509-heldout-001/README.md): 4/6 gates. Linear 125 correct/23 answer mismatches/61 unscorable; dual agreement 124/22/61, 188 multistep. 256 source receipts independently replayed, 1,536 mutations rejected, exact repeat. No adoption; correlated encodings are not independent semantic evidence. Next source-independent operational contract and revision/dependency revalidation, not more annotation agreement.
 
 - [X508 MathQA source preflight](../runs/X508-source-preflight-001/README.md): 256 question-only test groups after masked-template exclusions; development only 2/373 unique agreeing explicit binary bindings, 2 disagree. Narrow rationale parser stopped before test labels. Next multi-operation typed source DAG, independently checked projection/answer and explicit evidence assistance, not autonomous intent.

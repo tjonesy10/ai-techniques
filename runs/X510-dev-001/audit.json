@@ -1,0 +1,39 @@
+{
+  "n": 12288,
+  "arms": {
+    "full": {
+      "exact": 12288,
+      "wrong_releases": 0,
+      "wrong_holds": 0,
+      "stale_equal": 0
+    },
+    "static": {
+      "exact": 12288,
+      "wrong_releases": 0,
+      "wrong_holds": 0,
+      "stale_equal": 0
+    },
+    "active": {
+      "exact": 12288,
+      "wrong_releases": 0,
+      "wrong_holds": 0,
+      "stale_equal": 0
+    },
+    "value_only": {
+      "exact": 9856,
+      "wrong_releases": 2432,
+      "wrong_holds": 0,
+      "stale_equal": 2048
+    }
+  },
+  "mutants_rejected": 46592,
+  "expected_mutants": 46592,
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+  ]
+}
