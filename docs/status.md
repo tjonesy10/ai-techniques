@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X521 real external table arithmetic](../runs/X521-dev-001/README.md): 5/6 gates. FinQA public test source reuse: 42/1,147 supported; lexical 17/42 top-1 vs 1 baseline, 30/42 top-5 misses 75% gate. 84 exact approved current receipts per replay, 25 wrong proposals held, 126 deliberate controls +36 swaps +84 stale holds, exact repeat. No autonomous interpretation or model inference. Next typed DAG representation for decimal/unit-aware arithmetic, then disjoint proposal and clarification tests.
+
 - [X520 durable verified compound report worker](../runs/X520-dev-001/README.md): 6/6 gates, 96 current exact composite reports and 96 verified replays, 48 actual process exits, 144 bad candidates held vs 120 final-only wrong accepts. Authenticated typed parent and child contracts independently checked in one SQLite transaction. Next external typed multi-stage proposal workload with lexical and actual model adapter; do not grant intent on inferred plan.
 
 - [X519 learned recurrent specialist handoffs](../runs/X519-dev-001/README.md): 2/5 gates. Independently fitted linear charts align 1,536/1,536 vs raw 14; nonlinear chart 712/1,536 vs typed 1,441 despite 756/768 standalone. 184,320 stage checks, 105,024 mutants, exact replay. Exact code wins CPU by 5.76–12.02x per correct trace. No relay adoption; integrate typed independent stage verification with durable workers and real task qualification.

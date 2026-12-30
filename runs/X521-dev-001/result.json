@@ -1,0 +1,69 @@
+{
+  "gates": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+  ],
+  "input_sha256": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
+  "replays": [
+    {
+      "counts": {
+        "admitted": 42,
+        "ambiguous_or_missing_cells": 75,
+        "baseline_top1": 1,
+        "baseline_top5": 3,
+        "baseline_wrong_number_agreement": 0,
+        "candidate_publish": 17,
+        "control_holds": 126,
+        "evidence_outside_contract": 7,
+        "exact_reference": 42,
+        "fresh_exact": 42,
+        "lexical_top1": 17,
+        "lexical_top5": 30,
+        "lexical_wrong_number_agreement": 0,
+        "stale_holds": 84,
+        "swap_holds": 36,
+        "unsupported_operands": 1,
+        "unsupported_program": 1022,
+        "wrong_proposal_held": 25
+      },
+      "cpu": 0.587563612,
+      "rank_cpu": 0.02550816199999989,
+      "trace_digest": "73fc93d0ece1ddf6010ee48edc77f4d7211b777b5098fe5e2a09943bc99847bf",
+      "wall": 0.588431560999993
+    },
+    {
+      "counts": {
+        "admitted": 42,
+        "ambiguous_or_missing_cells": 75,
+        "baseline_top1": 1,
+        "baseline_top5": 3,
+        "baseline_wrong_number_agreement": 0,
+        "candidate_publish": 17,
+        "control_holds": 126,
+        "evidence_outside_contract": 7,
+        "exact_reference": 42,
+        "fresh_exact": 42,
+        "lexical_top1": 17,
+        "lexical_top5": 30,
+        "lexical_wrong_number_agreement": 0,
+        "stale_holds": 84,
+        "swap_holds": 36,
+        "unsupported_operands": 1,
+        "unsupported_program": 1022,
+        "wrong_proposal_held": 25
+      },
+      "cpu": 0.552027648,
+      "rank_cpu": 0.012726566999999633,
+      "trace_digest": "73fc93d0ece1ddf6010ee48edc77f4d7211b777b5098fe5e2a09943bc99847bf",
+      "wall": 0.5527660190000461
+    }
+  ],
+  "setup": {
+    "cpu": 0.29085900200000003,
+    "wall": 0.29093633800005136
+  }
+}
