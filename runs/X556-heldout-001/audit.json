@@ -1,0 +1,148 @@
+{
+  "scores": {
+    "native": {
+      "correct": 241,
+      "top2": 255,
+      "per_class": {
+        "AddToPlaylist": [
+          32,
+          40
+        ],
+        "BookRestaurant": [
+          31,
+          40
+        ],
+        "GetWeather": [
+          40,
+          40
+        ],
+        "PlayMusic": [
+          38,
+          40
+        ],
+        "RateBook": [
+          33,
+          40
+        ],
+        "SearchCreativeWork": [
+          36,
+          40
+        ],
+        "SearchScreeningEvent": [
+          31,
+          40
+        ]
+      },
+      "pairwise_auc": 0.9523809523809523
+    },
+    "calibrated": {
+      "correct": 235,
+      "top2": 258,
+      "per_class": {
+        "AddToPlaylist": [
+          33,
+          40
+        ],
+        "BookRestaurant": [
+          32,
+          40
+        ],
+        "GetWeather": [
+          39,
+          40
+        ],
+        "PlayMusic": [
+          38,
+          40
+        ],
+        "RateBook": [
+          33,
+          40
+        ],
+        "SearchCreativeWork": [
+          38,
+          40
+        ],
+        "SearchScreeningEvent": [
+          22,
+          40
+        ]
+      },
+      "pairwise_auc": 0.9446428571428571
+    },
+    "lexical": {
+      "correct": 271,
+      "top2": 278,
+      "per_class": {
+        "AddToPlaylist": [
+          40,
+          40
+        ],
+        "BookRestaurant": [
+          39,
+          40
+        ],
+        "GetWeather": [
+          40,
+          40
+        ],
+        "PlayMusic": [
+          38,
+          40
+        ],
+        "RateBook": [
+          39,
+          40
+        ],
+        "SearchCreativeWork": [
+          39,
+          40
+        ],
+        "SearchScreeningEvent": [
+          36,
+          40
+        ]
+      },
+      "pairwise_auc": 0.993452380952381
+    }
+  },
+  "mutants": 10080,
+  "max_logit_delta": 0.0,
+  "bias": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+  ],
+  "timing": [
+    {
+      "source_cpu": 0.40162685,
+      "load_cpu": 2.911282548999999,
+      "load_wall": 2.726083330999984,
+      "nli_cpu": 135.984274301,
+      "nli_wall": 33.87283788299999,
+      "cal_cpu": 0.11081449300002078,
+      "lex_fit_cpu": 0.13727396499999145,
+      "lex_cpu": 0.019745018999998365,
+      "total_cpu": 139.567444092,
+      "total_wall": 37.15352983299999,
+      "peak_rss_kib": 690704
+    },
+    {
+      "source_cpu": 0.16062412800000003,
+      "load_cpu": 1.8827189429999998,
+      "load_wall": 1.7209659760000022,
+      "nli_cpu": 144.240974869,
+      "nli_wall": 35.95655610699998,
+      "cal_cpu": 0.14007273199999304,
+      "lex_fit_cpu": 0.1466245340000114,
+      "lex_cpu": 0.02084774099998299,
+      "total_cpu": 146.594146017,
+      "total_wall": 38.02407275799999,
+      "peak_rss_kib": 625712
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X556 compact specialist qualification](../runs/X556-heldout-001/README.md): 5,880 actual NLI pair forwards on 420 distinct SNIPS texts, six integrity gates, native competence 241/280 (86.07%); seven calibrated offsets 235/280, lexical 271/280 (96.79%) with 288–515x lower CPU/correct than calibrated. All three adoption gates fail; no weight edit. Exact repeat, 10,080 corrupted score receipts rejected. Next lexical-first held-out residual recovery with frozen uncertainty and separate open-catalog controls, not same-score tuning.
+
 - [22:00 alphaXiv scan](research-scans/2026-12-30-2200.md): ForesightEdit classification gains do not clearly exceed frozen threshold calibration; LeapStep beats matched TAPS but fails native noninferiority on preregistered Huginn test. X556 preregistered fresh compact intent qualification against lexical and output-calibration controls.
 
 - [X555 atomic two-source comparison](../runs/X555-dev-001/README.md): six gates, same 12 pinned lockfiles reused for integration, 180 exact aggregate rows, 696 independently checked control events, 24 actual exits, no partial/wrong role or revoked/stale refresh release. Snapshot marks historical source independently. Exact set arithmetic much cheaper, no matched economic adoption; local fixture authority only. Next new text request semantics/competent specialists, not another graph optimization.
