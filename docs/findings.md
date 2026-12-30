@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 533 |
+| `experiments` | 534 |
 | `discoveries` | 74 |
 | `runs` | 528 |
-| `preregistrations` | 533 |
+| `preregistrations` | 534 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 533 (8 planned, 61 development completed, 47 held-out completed). Runs: 528 (517 completed, 10 aborted).
+Experiments: 534 (9 planned, 61 development completed, 47 held-out completed). Runs: 528 (517 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -593,3 +593,4 @@ A negative result is retained; it is not a missing experiment.
 | X533 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Ranked five and ranked ten canonical candidates from the same source-only pool | Source-only behavior-diverse candidate banks | completed | not recorded | RUN-X533-dev-001 |
 | X534 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Cold clarification restart on identical expanded pool; unscoped reuse controls | Revision-bound clarification memory during candidate expansion | completed | not recorded | RUN-X534-dev-001 |
 | X535 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Direct indexed DFA and naive survivor-only cache; independent Python fullmatch | Evidence-bound recurrent specialist receipts | completed | not recorded | RUN-X535-dev-001 |
+| X536 | — | — | Q07 Persistent work; Q13 Computational and operational efficiency; Q14 Cost-eff… | Direct exact recalculation and X523 durable full verification; independent Decimal and publisher annotations | Durable conversational calculation handoffs | planned | — | planned; no run |
