@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 554 |
+| `experiments` | 555 |
 | `discoveries` | 75 |
 | `runs` | 548 |
-| `preregistrations` | 554 |
+| `preregistrations` | 555 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 554 (8 planned, 61 development completed, 47 held-out completed). Runs: 548 (537 completed, 10 aborted).
+Experiments: 555 (9 planned, 61 development completed, 47 held-out completed). Runs: 548 (537 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -614,3 +614,4 @@ A negative result is retained; it is not a missing experiment.
 | X554 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Complete per-root DFS and complete integer-bitset fixed-point closure | Durable real package dependency reports with affected-set reuse | completed | not recorded | RUN-X554-heldout-001 |
 | X555 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Direct raw package set comparison; existing single-source X552 approval | Atomic two-source revision-bound package comparison | completed | not recorded | RUN-X555-dev-001 |
 | X556 | C | — | Q02 Architecture; Q04 Critical thinking; Q10 Trust and control; Q13 Computation… | Native NLI scores; same-label char TF-IDF logistic regression | Compact frozen NLI intent qualification and output calibration | completed | not recorded | RUN-X556-heldout-001 |
+| X557 | — | — | Q02 Architecture; Q04 Critical thinking; Q10 Trust and control; Q13 Computation… | Always lexical, selective lexical, all native NLI | Selective frozen neural intent recovery with out-of-catalog controls | planned | — | planned; no run |
