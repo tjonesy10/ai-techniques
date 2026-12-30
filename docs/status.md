@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X522 rational calculation DAG](../runs/X522-dev-001/README.md): 6/6 gates, 305/1,147 admitted vs X521 historical 42; 133 multi-step, 231 division, 99 decimal cells. 305 exact v1/v2 and 1,220 mutants +305 stale held per replay. Post-audit JSON type alias fixed and exact replay retained. Pure source-assisted gate, no NLP, real authority or durable publication. Next disjoint source-bound intent clarification and authenticated DAG worker integration.
+
 - [X521 real external table arithmetic](../runs/X521-dev-001/README.md): 5/6 gates. FinQA public test source reuse: 42/1,147 supported; lexical 17/42 top-1 vs 1 baseline, 30/42 top-5 misses 75% gate. 84 exact approved current receipts per replay, 25 wrong proposals held, 126 deliberate controls +36 swaps +84 stale holds, exact repeat. No autonomous interpretation or model inference. Next typed DAG representation for decimal/unit-aware arithmetic, then disjoint proposal and clarification tests.
 
 - [X520 durable verified compound report worker](../runs/X520-dev-001/README.md): 6/6 gates, 96 current exact composite reports and 96 verified replays, 48 actual process exits, 144 bad candidates held vs 120 final-only wrong accepts. Authenticated typed parent and child contracts independently checked in one SQLite transaction. Next external typed multi-stage proposal workload with lexical and actual model adapter; do not grant intent on inferred plan.

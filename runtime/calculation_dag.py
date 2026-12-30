@@ -4,7 +4,7 @@ Units describe explicit cell surfaces, not inferred accounting dimensions.
 An authorized contract must be supplied by an independent caller.
 """
 from fractions import Fraction
-from runtime.persistent_worker import hash_of
+from runtime.persistent_worker import hash_of, canon
 import re
 
 OPS = ("add", "subtract", "multiply", "divide")
@@ -102,6 +102,6 @@ def accept(approved, cells, revision, candidate):
     Not a signature, database transaction, semantic-intent or source-truth check.
     """
     try:
-        return candidate == receipt(approved,cells,revision)
+        return canon(candidate) == canon(receipt(approved,cells,revision))
     except (Hold, TypeError, ValueError, KeyError):
         return False

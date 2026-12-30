@@ -9,6 +9,8 @@ class DagTest(unittest.TestCase):
         r=d.receipt(p,c,1)
         self.assertTrue(d.accept(p,c,1,r))
         self.assertFalse(d.accept(p,c,2,r))
+        self.assertFalse(d.accept(p,c,1,dict(r,revision=True)))
+        self.assertFalse(d.accept(p,c,1,dict(r,revision=1.0)))
     def test_boundary(self):
         for p,c in [
             ([["divide",["cell","a"],["cell","b"]]],{"a":[1,1,"untyped"],"b":[0,1,"untyped"]}),

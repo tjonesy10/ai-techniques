@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 519 |
+| `experiments` | 520 |
 | `discoveries` | 69 |
-| `runs` | 514 |
-| `preregistrations` | 519 |
+| `runs` | 515 |
+| `preregistrations` | 520 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 519 (8 planned, 61 development completed, 47 held-out completed). Runs: 514 (503 completed, 10 aborted).
+Experiments: 520 (8 planned, 61 development completed, 47 held-out completed). Runs: 515 (504 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -579,3 +579,4 @@ A negative result is retained; it is not a missing experiment.
 | X519 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coor… | Raw latent, exact typed handoff, mismatched relay, no-message and exact integer execution | Learned recurrent specialist interface under independent swaps | completed | not recorded | RUN-X519-dev-001 |
 | X520 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Final-number-only acceptance ablation; existing independently authorized schema reports | Durable verified multi-stage typed report handoffs | completed | not recorded | RUN-X520-dev-001 |
 | X521 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | First-cell catalog baseline and annotation-assisted exact reference | External table arithmetic proposal and verified compound execution | completed | not recorded | RUN-X521-dev-001 |
+| X522 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Historical X521 narrow admission and independently recomputed Decimal reference | Bounded rational calculation DAG qualification on publisher tables | completed | not recorded | RUN-X522-dev-001 |
