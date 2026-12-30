@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 523 |
+| `experiments` | 524 |
 | `discoveries` | 70 |
-| `runs` | 518 |
-| `preregistrations` | 523 |
+| `runs` | 519 |
+| `preregistrations` | 524 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 523 (8 planned, 61 development completed, 47 held-out completed). Runs: 518 (507 completed, 10 aborted).
+Experiments: 524 (8 planned, 61 development completed, 47 held-out completed). Runs: 519 (508 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -583,3 +583,4 @@ A negative result is retained; it is not a missing experiment.
 | X523 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Final-number-only comparison and independent Decimal/unit fixture reference | Durable dimensioned calculation graph publication | completed | not recorded | RUN-X523-dev-001 |
 | X524 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Positive-only, safety-only, four conventional tests and scalar exhaustive comparison | Bidirectional finite contract equivalence and counterexample certificates | completed | not recorded | RUN-X524-dev-001 |
 | X525 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Published conformance inputs and positive-only tests; independent Draft202012Validator | External schema condition witnesses | completed | not recorded | RUN-X525-dev-001 |
+| X526 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Passive canonical queries and first splitting query | Ambiguity-aware clarification over external schema candidates | completed | not recorded | RUN-X526-dev-001 |
