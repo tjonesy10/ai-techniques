@@ -1,0 +1,60 @@
+{
+  "started_at": "2026-12-30T12:04:09.511426+00:00",
+  "completed_at": "2026-12-30T12:04:10.266313+00:00",
+  "forward": {
+    "shared_prepare_cpu_s": 0.10569121200000026,
+    "indexed_cpu_s": 0.0038764340000000397,
+    "recurrent_cpu_s": 0.028220444999999872,
+    "indexed_bytes": 284868,
+    "recurrent_bytes": 93060,
+    "independent_cpu_s": 0.0011212879999998315,
+    "membership_checks": 1044,
+    "errors": 0,
+    "fabricated_holds": 576,
+    "persistence_cpu_s": 0.05303389799999986,
+    "receipts": 96,
+    "stale_holds": 72,
+    "stale_reads_held": 72,
+    "naive_survivor_alias": 24,
+    "stale_bank_cas": 24,
+    "exits": 24,
+    "recovered": 24
+  },
+  "reverse": {
+    "shared_prepare_cpu_s": 0.13498623600000026,
+    "indexed_cpu_s": 0.010685245000000454,
+    "recurrent_cpu_s": 0.027609290999999758,
+    "indexed_bytes": 284868,
+    "recurrent_bytes": 93060,
+    "independent_cpu_s": 0.002020685999999716,
+    "membership_checks": 1044,
+    "errors": 0,
+    "fabricated_holds": 576,
+    "persistence_cpu_s": 0.058771388000000424,
+    "receipts": 96,
+    "stale_holds": 72,
+    "stale_reads_held": 72,
+    "naive_survivor_alias": 24,
+    "stale_bank_cas": 24,
+    "exits": 24,
+    "recovered": 24
+  },
+  "digest": "153962b1f37d8614dd47d479c93da1eeebd0b29e679348b136d6241aa318d4a7",
+  "reverse_digest": "153962b1f37d8614dd47d479c93da1eeebd0b29e679348b136d6241aa318d4a7",
+  "db_bytes": [
+    94208,
+    94208
+  ],
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "economic": false,
+  "parent_cpu_s": 0.610536869,
+  "child_cpu_s": 0.145528,
+  "wall_s": 0.7548465749999878
+}

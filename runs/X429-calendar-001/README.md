@@ -6,7 +6,8 @@
 |---|---|---|
 | 2026-12-28 | [Day 0](2026-12-28.json), 07:32:39 UTC | 428 experiments, 413 completed runs, 162 explicitly independent-outcome-check runs, no dangling/undeclared run links or missing preregistration IDs. Full and incremental exact; three corruption controls rejected. |
 | 2026-12-29 | [Day 1](2026-12-29.json), 07:35:23 UTC | 471 experiments, 456 completed runs, 205 explicitly independent-outcome-check runs, 43 additions, no changed/removed rows or link/preregistration gaps. Exact full/incremental/repeat; three corruptions rejected. |
-| Dec 30–Jan 3 | Pending | One daily receipt each, never backfill. |
+| 2026-12-30 | Missed | No accepted receipt existed when checked at 12:04 UTC, outside the frozen 07:30–11:30 UTC window. Do not backfill. The 8/8 primary gate can no longer pass. |
+| Dec 31–Jan 3 | Pending | One daily receipt each, never backfill. |
 | Jan 4 | Pending | Closing capture >=168 hours after first. |
 
 Both arms computed 428 rows on day 0; fresh-process CPU 0.243/0.202 seconds (full/incremental), approximately 29 MiB peak RSS. These cold singleton measurements are not evidence of a sustained efficiency gain. Same-day duplicate invocation rejected, unchanged receipt. No measured power or paid resources. Changes after preregistration remain excluded only for X429 itself; every other experiment is monitored. The typed report does not assert that claims are true or that legacy verification prose is false.

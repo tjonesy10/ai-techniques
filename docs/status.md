@@ -1,5 +1,11 @@
 # Current state and next work
 
+- [X535 evidence-bound recurrent receipts](../runs/X535-dev-001/README.md): six integrity gates; 192 stage receipts, 2,088 independent membership checks, 144 stale reads/receipts held, 1,152 fabricated receipts held, 48 actual exits recovered. New evidence invalidates receipt even with unchanged survivors (48 cases). Recurrence remains slower than indexed execution; no economic adoption. Transition from finite regex demos to a real multi-stage durable task with explicit authority boundaries.
+
+- [12:00 alphaXiv scan](research-scans/2026-12-30-1200.md): frozen loop program search has modest text gain and high offline cost; versioned memory and scoped collaboration show promising but imperfect author results. Keep complete snapshot identity and independent verification.
+
+- [X429 calendar trial](../runs/X429-calendar-001/README.md): Dec 30 live UTC observation missed; primary 8/8 gate cannot pass, but continue remaining live dates. Frozen window is **07:30–11:30 UTC**, not local time; never backfill.
+
 - [X534 revision-bound clarification](../runs/X534-dev-001/README.md): 6/6 gates; same-scope warm 107 correct/15 wrong vs cold 106/24, 758 vs847 new questions, 0 repeats vs638. Human adoption passes; generated misses label threshold. All 96 actual exits recovered, 288 stale/tampered/conflicting receipts held, 48 stale CAS held. Retrospective X533 offline oracle; no autonomous release or CPU economy. Next genuinely new candidate acquisition or integrate scoped evidence into durable typed worker; 58 classes untouched.
 
 - [X533 diverse candidate banks](../runs/X533-dev-001/README.md): 6/6 integrity gates, neither adoption gate. Equal bank sizes; rank10 human 46 correct/12 wrong, generated 57/8; diverse10 38/17 and 56/11. Full source-only pool omits 37/144; exact audit of 2,596 reference and 13,657 pair products per replay. No diversity adoption. Stop shallow rank tinkering; next durable unresolved-state revision or genuinely new candidate-family acquisition. 58 untouched classes.

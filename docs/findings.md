@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 533 |
 | `discoveries` | 74 |
-| `runs` | 527 |
+| `runs` | 528 |
 | `preregistrations` | 533 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 533 (9 planned, 61 development completed, 47 held-out completed). Runs: 527 (516 completed, 10 aborted).
+Experiments: 533 (8 planned, 61 development completed, 47 held-out completed). Runs: 528 (517 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -592,4 +592,4 @@ A negative result is retained; it is not a missing experiment.
 | X532 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Balanced pair-only and equal-budget deterministic uniform challenges | Candidate-only falsification after clarification | completed | not recorded | RUN-X532-dev-001 |
 | X533 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Ranked five and ranked ten canonical candidates from the same source-only pool | Source-only behavior-diverse candidate banks | completed | not recorded | RUN-X533-dev-001 |
 | X534 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Cold clarification restart on identical expanded pool; unscoped reuse controls | Revision-bound clarification memory during candidate expansion | completed | not recorded | RUN-X534-dev-001 |
-| X535 | — | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Direct indexed DFA and naive survivor-only cache; independent Python fullmatch | Evidence-bound recurrent specialist receipts | planned | — | planned; no run |
+| X535 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Direct indexed DFA and naive survivor-only cache; independent Python fullmatch | Evidence-bound recurrent specialist receipts | completed | not recorded | RUN-X535-dev-001 |
