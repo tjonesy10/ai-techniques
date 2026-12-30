@@ -1,0 +1,334 @@
+{
+  "revisions": [
+    "00d439a94a51355233db0d2f131b2a61405fb53a",
+    "34196aaede6175482cefac4e978a0d19c2cdc42f",
+    "8a81a79bf8a84f4fe652552e0387fc253bdc6db1"
+  ],
+  "contract": "absolute-import-v1:cpython-3.12",
+  "passes": [
+    {
+      "direct": {
+        "arm": "direct",
+        "stages": [
+          {
+            "revision": "00d439a94a51355233db0d2f131b2a61405fb53a",
+            "files": 1092,
+            "bytes": 5531369,
+            "edges": 921,
+            "parse_calls": 1092,
+            "hits": 0,
+            "cpu": 2.4635014450000003,
+            "wall": 2.461678714999948
+          },
+          {
+            "revision": "34196aaede6175482cefac4e978a0d19c2cdc42f",
+            "files": 1095,
+            "bytes": 5544437,
+            "edges": 927,
+            "parse_calls": 1095,
+            "hits": 0,
+            "cpu": 2.477648424,
+            "wall": 2.479994415999954
+          },
+          {
+            "revision": "8a81a79bf8a84f4fe652552e0387fc253bdc6db1",
+            "files": 1097,
+            "bytes": 5557547,
+            "edges": 929,
+            "parse_calls": 1097,
+            "hits": 0,
+            "cpu": 2.3708922470000005,
+            "wall": 2.376293141000019
+          }
+        ],
+        "counts": {
+          "exact": 3284,
+          "mutants": 16420,
+          "gap_historical": 3279,
+          "gap_holds": 2,
+          "historical": 3279,
+          "stale": 3279
+        },
+        "cache_entries": 1097,
+        "db_bytes": 1597440,
+        "cpu": 7.3150124690000045,
+        "wall_including_audit": 7.366348190000053,
+        "audit_cpu": 0.05802922099999641,
+        "digest": "251119ccaace04b36c61ee0b0eb345927db05db4caca4431857d05f5b3deaf09"
+      },
+      "volatile": {
+        "arm": "volatile",
+        "stages": [
+          {
+            "revision": "00d439a94a51355233db0d2f131b2a61405fb53a",
+            "files": 1092,
+            "bytes": 5531369,
+            "edges": 921,
+            "parse_calls": 1092,
+            "hits": 0,
+            "cpu": 2.1267026040000037,
+            "wall": 2.125409780000041
+          },
+          {
+            "revision": "34196aaede6175482cefac4e978a0d19c2cdc42f",
+            "files": 1095,
+            "bytes": 5544437,
+            "edges": 927,
+            "parse_calls": 3,
+            "hits": 1092,
+            "cpu": 0.11206706499999441,
+            "wall": 0.11349012499999844
+          },
+          {
+            "revision": "8a81a79bf8a84f4fe652552e0387fc253bdc6db1",
+            "files": 1097,
+            "bytes": 5557547,
+            "edges": 929,
+            "parse_calls": 2,
+            "hits": 1095,
+            "cpu": 0.11223369800000071,
+            "wall": 0.11554194500001813
+          }
+        ],
+        "counts": {
+          "exact": 3284,
+          "mutants": 16420,
+          "gap_historical": 3279,
+          "gap_holds": 2,
+          "historical": 3279,
+          "stale": 3279
+        },
+        "cache_entries": 1097,
+        "db_bytes": 1597440,
+        "cpu": 2.3516818550000007,
+        "wall_including_audit": 2.4060756129999845,
+        "audit_cpu": 0.06202229499999845,
+        "digest": "251119ccaace04b36c61ee0b0eb345927db05db4caca4431857d05f5b3deaf09"
+      },
+      "durable": {
+        "arm": "durable",
+        "stages": [
+          {
+            "revision": "00d439a94a51355233db0d2f131b2a61405fb53a",
+            "files": 1092,
+            "bytes": 5531369,
+            "edges": 921,
+            "parse_calls": 1092,
+            "hits": 0,
+            "cpu": 2.2980904520000003,
+            "wall": 2.296815142000014
+          },
+          {
+            "revision": "34196aaede6175482cefac4e978a0d19c2cdc42f",
+            "files": 1095,
+            "bytes": 5544437,
+            "edges": 927,
+            "parse_calls": 3,
+            "hits": 1092,
+            "cpu": 0.15041247899999988,
+            "wall": 0.15266286799999307
+          },
+          {
+            "revision": "8a81a79bf8a84f4fe652552e0387fc253bdc6db1",
+            "files": 1097,
+            "bytes": 5557547,
+            "edges": 929,
+            "parse_calls": 2,
+            "hits": 1095,
+            "cpu": 0.13099057399999836,
+            "wall": 0.13983409000002212
+          }
+        ],
+        "counts": {
+          "exact": 3284,
+          "mutants": 16420,
+          "gap_historical": 3279,
+          "gap_holds": 2,
+          "historical": 3279,
+          "stale": 3279
+        },
+        "cache_entries": 1097,
+        "db_bytes": 2097152,
+        "cpu": 2.58043228,
+        "wall_including_audit": 2.6656957879999936,
+        "audit_cpu": 0.09253415300000256,
+        "digest": "251119ccaace04b36c61ee0b0eb345927db05db4caca4431857d05f5b3deaf09"
+      }
+    },
+    {
+      "durable": {
+        "arm": "durable",
+        "stages": [
+          {
+            "revision": "00d439a94a51355233db0d2f131b2a61405fb53a",
+            "files": 1092,
+            "bytes": 5531369,
+            "edges": 921,
+            "parse_calls": 1092,
+            "hits": 0,
+            "cpu": 3.3169033050000003,
+            "wall": 3.3169820969999364
+          },
+          {
+            "revision": "34196aaede6175482cefac4e978a0d19c2cdc42f",
+            "files": 1095,
+            "bytes": 5544437,
+            "edges": 927,
+            "parse_calls": 3,
+            "hits": 1092,
+            "cpu": 0.14334415900000153,
+            "wall": 0.146645129000035
+          },
+          {
+            "revision": "8a81a79bf8a84f4fe652552e0387fc253bdc6db1",
+            "files": 1097,
+            "bytes": 5557547,
+            "edges": 929,
+            "parse_calls": 2,
+            "hits": 1095,
+            "cpu": 0.2019570779999995,
+            "wall": 0.20285161599997537
+          }
+        ],
+        "counts": {
+          "exact": 3284,
+          "mutants": 16420,
+          "gap_historical": 3279,
+          "gap_holds": 2,
+          "historical": 3279,
+          "stale": 3279
+        },
+        "cache_entries": 1097,
+        "db_bytes": 2097152,
+        "cpu": 3.663129399000006,
+        "wall_including_audit": 3.7268271799999866,
+        "audit_cpu": 0.0757684039999944,
+        "digest": "251119ccaace04b36c61ee0b0eb345927db05db4caca4431857d05f5b3deaf09"
+      },
+      "volatile": {
+        "arm": "volatile",
+        "stages": [
+          {
+            "revision": "00d439a94a51355233db0d2f131b2a61405fb53a",
+            "files": 1092,
+            "bytes": 5531369,
+            "edges": 921,
+            "parse_calls": 1092,
+            "hits": 0,
+            "cpu": 2.8219890220000003,
+            "wall": 2.8200521750000007
+          },
+          {
+            "revision": "34196aaede6175482cefac4e978a0d19c2cdc42f",
+            "files": 1095,
+            "bytes": 5544437,
+            "edges": 927,
+            "parse_calls": 3,
+            "hits": 1092,
+            "cpu": 0.13698949400000515,
+            "wall": 0.14037719500004187
+          },
+          {
+            "revision": "8a81a79bf8a84f4fe652552e0387fc253bdc6db1",
+            "files": 1097,
+            "bytes": 5557547,
+            "edges": 929,
+            "parse_calls": 2,
+            "hits": 1095,
+            "cpu": 0.1363779249999979,
+            "wall": 0.1460117279999622
+          }
+        ],
+        "counts": {
+          "exact": 3284,
+          "mutants": 16420,
+          "gap_historical": 3279,
+          "gap_holds": 2,
+          "historical": 3279,
+          "stale": 3279
+        },
+        "cache_entries": 1097,
+        "db_bytes": 1597440,
+        "cpu": 3.0963205050000013,
+        "wall_including_audit": 3.1759806879999815,
+        "audit_cpu": 0.08649330000000077,
+        "digest": "251119ccaace04b36c61ee0b0eb345927db05db4caca4431857d05f5b3deaf09"
+      },
+      "direct": {
+        "arm": "direct",
+        "stages": [
+          {
+            "revision": "00d439a94a51355233db0d2f131b2a61405fb53a",
+            "files": 1092,
+            "bytes": 5531369,
+            "edges": 921,
+            "parse_calls": 1092,
+            "hits": 0,
+            "cpu": 3.1662850270000007,
+            "wall": 3.164133766999953
+          },
+          {
+            "revision": "34196aaede6175482cefac4e978a0d19c2cdc42f",
+            "files": 1095,
+            "bytes": 5544437,
+            "edges": 927,
+            "parse_calls": 1095,
+            "hits": 0,
+            "cpu": 2.866500366999997,
+            "wall": 2.8706306289999475
+          },
+          {
+            "revision": "8a81a79bf8a84f4fe652552e0387fc253bdc6db1",
+            "files": 1097,
+            "bytes": 5557547,
+            "edges": 929,
+            "parse_calls": 1097,
+            "hits": 0,
+            "cpu": 2.7003344650000045,
+            "wall": 2.7101280249999036
+          }
+        ],
+        "counts": {
+          "exact": 3284,
+          "mutants": 16420,
+          "gap_historical": 3279,
+          "gap_holds": 2,
+          "historical": 3279,
+          "stale": 3279
+        },
+        "cache_entries": 1097,
+        "db_bytes": 1597440,
+        "cpu": 8.734081616999998,
+        "wall_including_audit": 8.814395283999943,
+        "audit_cpu": 0.08585684799999882,
+        "digest": "251119ccaace04b36c61ee0b0eb345927db05db4caca4431857d05f5b3deaf09"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "shared": 1092,
+      "changed": 1,
+      "unchanged": 1091,
+      "added": 3,
+      "removed": 0
+    },
+    {
+      "shared": 1095,
+      "changed": 1,
+      "unchanged": 1094,
+      "added": 2,
+      "removed": 0
+    }
+  ],
+  "reference_cpu": 7.637560189,
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "rss_kib": 44080
+}

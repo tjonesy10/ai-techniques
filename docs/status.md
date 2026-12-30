@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X514 revision-bound static import index](../runs/X514-dev-001/README.md): 6/6 gates, all 19,704 actual revision-bound receipts exact, 3,279 stale rejected and 16,420 mutants per stream. 66.60% fewer AST parses, 64.72%/58.06% lower full CPU than direct; 9.73%/18.31% slower than volatile, +499,712 DB bytes. Adopt narrow content-declaration caching; always rebuild resolved graph and receipts. Only five additions, no deletions; next wider real revision churn plus actual process exit recovery.
+
 - [X513 public revision-bound calculation reuse](../runs/X513-dev-001/README.md): 5/6 gates, 7,488 exact decisions total, 312 stale current rejections/156 historical replays/1,716 mutated receipt checks per stream. 51.1% fewer arithmetic calls, only 14 safe new-current cross-revision reuses, 0 cross-base index reuses. CPU -12.9% first/-2.6% repeat; no economic adoption. New raw pins archived; prior X445 hashes changed. Keep direct for cheap arithmetic; test expensive real repeated computations, not synthetic padding.
 
 - [02:00 alphaXiv scan](research-scans/2026-12-30-0200.md): four paper reviews; loop depth may increase statistical noise sensitivity despite convergence; cache replay needs training-policy match; distinguish current revision, stable invariants and historical evidence.
