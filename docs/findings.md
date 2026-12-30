@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 556 |
+| `experiments` | 557 |
 | `discoveries` | 75 |
-| `runs` | 550 |
-| `preregistrations` | 556 |
+| `runs` | 551 |
+| `preregistrations` | 557 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 556 (8 planned, 61 development completed, 47 held-out completed). Runs: 550 (539 completed, 10 aborted).
+Experiments: 557 (8 planned, 61 development completed, 47 held-out completed). Runs: 551 (540 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -616,3 +616,4 @@ A negative result is retained; it is not a missing experiment.
 | X556 | C | — | Q02 Architecture; Q04 Critical thinking; Q10 Trust and control; Q13 Computation… | Native NLI scores; same-label char TF-IDF logistic regression | Compact frozen NLI intent qualification and output calibration | completed | not recorded | RUN-X556-heldout-001 |
 | X557 | C | — | Q02 Architecture; Q04 Critical thinking; Q10 Trust and control; Q13 Computation… | Always lexical, selective lexical, all native NLI | Selective frozen neural intent recovery with out-of-catalog controls | completed | not recorded | RUN-X557-heldout-001 |
 | X558 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Full catalog fixture approval; word overlap vs character-trigram advisory menus | Durable verified schema validation with advisory lexical catalog routing | completed | not recorded | RUN-X558-heldout-001 |
+| X559 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Full menu vs two-stage explicit keyword vs prebound keyword (conditional) | Structured schema category clarification and verified publication | completed | not recorded | RUN-X559-heldout-001 |

@@ -22,7 +22,7 @@ def limited_valid(schema,instance):
         n=len(instance)
     return n>=b if k.startswith('min') else n<=b
 
-def publish(path,task,revision,slot,schema,instance,key,crash=None):
+def publish(path,task,revision,slot,schema,instance,key,crash=None,*,validator=limited_valid):
     from jsonschema import Draft202012Validator
     with dep.transaction(path) as c:
         pair=dep.eligible(c,task,key)
@@ -32,7 +32,7 @@ def publish(path,task,revision,slot,schema,instance,key,crash=None):
                 or r['value']!=hash_of(schema) or r['target']!='schema-report:'+hash_of(instance)):
             return 'held',None
         try:
-            value=limited_valid(schema,instance)
+            value=validator(schema,instance)
             if Draft202012Validator(schema).is_valid(instance)!=value:return 'held',None
         except (ValueError,TypeError,OverflowError):
             return 'held',None
