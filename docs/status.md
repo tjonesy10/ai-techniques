@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X524 finite contract equivalence](../runs/X524-dev-001/README.md): 6/6 gates, 256 pair classifications and 65,536 assignments exact per stream, 224 valid witnesses, 768 rehashed mutants held. One-way baselines miss 96/64 wrong contracts, four tests miss 77; masks 10.05x/12.23x faster on eight Booleans. Reference completeness still assumed. AgentMonBench release terms pending and preview lacks code bundles. Next licensed independent typed condition acquisition, then learned proposal/clarification with exact witnesses.
+
 - [06:00 alphaXiv scan](research-scans/2026-12-30-0600.md): four new primary reviews and Marlin v2. Self-edits mostly shift label priors; hard recurrent memory competes with soft; predicted proof states still require verification. Source-linked oversight and bidirectional contract checks inform the next disjoint intent experiment.
 
 - [X523 durable dimensioned DAG worker](../runs/X523-dev-001/README.md): 6/6 gates. Per stream 48 exact reports/48 idempotent replays, 48 real process exits, 288 rehashed controls held vs 264 same-terminal-number wrong accepts, 24 stale source and 24 revocation/restoration holds, 96 initial invalid controls. Explicit dimensions, fixture-signed source-bound graph, local transaction. No autonomous intent or real authority. Next independent external intent clarification, then scoped dependency binding and recurrent specialist interface.
