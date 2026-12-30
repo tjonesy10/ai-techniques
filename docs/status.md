@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [06:00 alphaXiv scan](research-scans/2026-12-30-0600.md): four new primary reviews and Marlin v2. Self-edits mostly shift label priors; hard recurrent memory competes with soft; predicted proof states still require verification. Source-linked oversight and bidirectional contract checks inform the next disjoint intent experiment.
+
 - [X523 durable dimensioned DAG worker](../runs/X523-dev-001/README.md): 6/6 gates. Per stream 48 exact reports/48 idempotent replays, 48 real process exits, 288 rehashed controls held vs 264 same-terminal-number wrong accepts, 24 stale source and 24 revocation/restoration holds, 96 initial invalid controls. Explicit dimensions, fixture-signed source-bound graph, local transaction. No autonomous intent or real authority. Next independent external intent clarification, then scoped dependency binding and recurrent specialist interface.
 
 - [X522 rational calculation DAG](../runs/X522-dev-001/README.md): 6/6 gates, 305/1,147 admitted vs X521 historical 42; 133 multi-step, 231 division, 99 decimal cells. 305 exact v1/v2 and 1,220 mutants +305 stale held per replay. Post-audit JSON type alias fixed and exact replay retained. Pure source-assisted gate, no NLP, real authority or durable publication. Next disjoint source-bound intent clarification and authenticated DAG worker integration.
