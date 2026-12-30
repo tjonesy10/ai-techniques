@@ -1,6 +1,8 @@
 # Current state and next work
 
-- [10:00 alphaXiv scan](research-scans/2026-12-30-1000.md): three new primary reviews; filtered reread is a strong cost baseline, successful metric reproduction does not guarantee faithful execution, and stored versus recovered memory value depends on reader and demand. X531 freezes candidate-bank recurrent weight execution.
+- [X531 recurrent candidate-bank execution](../runs/X531-dev-001/README.md): 6/6 gates; 90 distinct candidates in 24 banks, 812 candidate-word pairs, 104,748 padded prefix checks per arm and replay; all exact FP32/FP16, 72 mutants detected. Shared character quotient reduces weight bytes 92.8% vs full dense but still slower than strong indexed table; no adoption. Development-only X530 reconstruction, all 202 untouched heldout classes remain. Next independently selected falsification probes for missing candidate families, or compile learned interfaces only when justified by real transfer/cost.
+
+- [10:00 alphaXiv scan](research-scans/2026-12-30-1000.md): five new primary reviews; sparse stateful KV refresh can repair offline but online cost remains problematic, typed creative reasoning is promising but judge-dependent; filtered reread is a strong cost baseline, successful metric reproduction does not guarantee faithful execution, and stored versus recovered memory value depends on reader and demand. X531 freezes candidate-bank recurrent weight execution.
 
 - [X530 reference-oracle clarification](../runs/X530-dev-001/README.md): 6/6 gates; direct to balanced human 21→40/72, generated 60→63/72; all 41 missing-family queries incorrectly isolated by both adaptive selectors. Balanced saves 44 questions vs first split. 998 pair and 597 reference products, 184 wrong-singleton witnesses, exact reverse replay. No autonomous adoption. 202 untouched classes remain; next independent falsification and recurrent bank execution versus exact table.
 

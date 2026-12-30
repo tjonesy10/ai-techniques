@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 544 |
-| `techniques` | 530 |
-| `results` | 515 |
-| `limitations` | 449 |
+| `papers` | 546 |
+| `techniques` | 532 |
+| `results` | 517 |
+| `limitations` | 451 |
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
 | `experiments` | 529 |
-| `discoveries` | 72 |
-| `runs` | 523 |
+| `discoveries` | 73 |
+| `runs` | 524 |
 | `preregistrations` | 529 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 529 (9 planned, 61 development completed, 47 held-out completed). Runs: 523 (512 completed, 10 aborted).
+Experiments: 529 (8 planned, 61 development completed, 47 held-out completed). Runs: 524 (513 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -588,4 +588,4 @@ A negative result is retained; it is not a missing experiment.
 | X528 | C | — | Q04 Critical thinking; Q06 Continual learning; Q13 Computational and operationa… | X527 exact target grouping | Regular-language semantic isolation and witness compiler | completed | not recorded | RUN-X528-dev-001 |
 | X529 | C | — | Q04 Critical thinking; Q06 Continual learning; Q13 Computational and operationa… | Raw lexical development retrieval; literal/count template transfer | Compositional source-only regular-language proposals | completed | not recorded | RUN-X529-dev-001 |
 | X530 | C | — | Q04 Critical thinking; Q06 Continual learning; Q13 Computational and operationa… | Direct top1 and fixed witness ordering | Counterexample clarification of compositional language proposals | completed | not recorded | RUN-X530-dev-001 |
-| X531 | — | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Scalar DFA and vectorized table, full dense tensor | Compiled recurrent regular-language candidate banks | planned | — | planned; no run |
+| X531 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Scalar DFA and vectorized table, full dense tensor | Compiled recurrent regular-language candidate banks | completed | not recorded | RUN-X531-dev-001 |
