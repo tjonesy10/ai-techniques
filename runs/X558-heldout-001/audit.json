@@ -1,0 +1,170 @@
+{
+  "groups": 11,
+  "rows": 53,
+  "integrity_gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "replays": [
+    {
+      "arms": {
+        "full": {
+          "counts": {
+            "initial_choices": 583,
+            "choices": 583,
+            "rounds": 53,
+            "top1": 4,
+            "top2": 9,
+            "coincident_wrong_top1": 36,
+            "held_controls": 371,
+            "exits": 2,
+            "correct": 53
+          },
+          "cpu": 1.106651992,
+          "wall": 1.1131641570000284,
+          "db_bytes": 684032,
+          "cpu_per_correct": 0.020880226264150942,
+          "rounds_per_case": 1.0
+        },
+        "word": {
+          "counts": {
+            "initial_choices": 106,
+            "choices": 557,
+            "rounds": 94,
+            "top1": 4,
+            "top2": 12,
+            "coincident_wrong_top1": 35,
+            "held_controls": 371,
+            "exits": 2,
+            "correct": 53
+          },
+          "cpu": 0.9470479490000001,
+          "wall": 0.9543267770000057,
+          "db_bytes": 708608,
+          "cpu_per_correct": 0.017868829226415098,
+          "rounds_per_case": 1.7735849056603774,
+          "choice_savings": 0.044596912521440824,
+          "adoption_gates": [
+            true,
+            false,
+            false,
+            true
+          ]
+        },
+        "gram": {
+          "counts": {
+            "initial_choices": 106,
+            "choices": 513,
+            "rounds": 90,
+            "top1": 8,
+            "top2": 16,
+            "coincident_wrong_top1": 34,
+            "held_controls": 371,
+            "exits": 2,
+            "correct": 53
+          },
+          "cpu": 0.8853943600000005,
+          "wall": 0.8920107650000091,
+          "db_bytes": 704512,
+          "cpu_per_correct": 0.01670555396226416,
+          "rounds_per_case": 1.6981132075471699,
+          "choice_savings": 0.12006861063464835,
+          "adoption_gates": [
+            true,
+            false,
+            false,
+            true
+          ]
+        }
+      },
+      "combined_peak_rss_kib": 21388,
+      "total_wall": 2.960316674000012,
+      "source_cpu": 0.0005893270000000006
+    },
+    {
+      "arms": {
+        "full": {
+          "counts": {
+            "initial_choices": 583,
+            "choices": 583,
+            "rounds": 53,
+            "top1": 4,
+            "top2": 9,
+            "coincident_wrong_top1": 36,
+            "held_controls": 371,
+            "exits": 2,
+            "correct": 53
+          },
+          "cpu": 0.9976963080000001,
+          "wall": 1.0047832200000357,
+          "db_bytes": 708608,
+          "cpu_per_correct": 0.018824458641509435,
+          "rounds_per_case": 1.0
+        },
+        "word": {
+          "counts": {
+            "initial_choices": 106,
+            "choices": 557,
+            "rounds": 94,
+            "top1": 4,
+            "top2": 12,
+            "coincident_wrong_top1": 35,
+            "held_controls": 371,
+            "exits": 2,
+            "correct": 53
+          },
+          "cpu": 0.8290160599999999,
+          "wall": 0.8337029219999863,
+          "db_bytes": 733184,
+          "cpu_per_correct": 0.015641812452830188,
+          "rounds_per_case": 1.7735849056603774,
+          "choice_savings": 0.044596912521440824,
+          "adoption_gates": [
+            true,
+            false,
+            false,
+            true
+          ]
+        },
+        "gram": {
+          "counts": {
+            "initial_choices": 106,
+            "choices": 513,
+            "rounds": 90,
+            "top1": 8,
+            "top2": 16,
+            "coincident_wrong_top1": 34,
+            "held_controls": 371,
+            "exits": 2,
+            "correct": 53
+          },
+          "cpu": 1.0092037319999998,
+          "wall": 1.016064417999985,
+          "db_bytes": 729088,
+          "cpu_per_correct": 0.0190415798490566,
+          "rounds_per_case": 1.6981132075471699,
+          "choice_savings": 0.12006861063464835,
+          "adoption_gates": [
+            true,
+            false,
+            false,
+            true
+          ]
+        }
+      },
+      "combined_peak_rss_kib": 21140,
+      "total_wall": 2.856115950000003,
+      "source_cpu": 0.0007292060000000031
+    }
+  ],
+  "posthoc_ambiguity": {
+    "distinct": 29,
+    "ambiguous_descriptions": 14,
+    "ambiguous_rows": 38,
+    "cohort_prompt_only_upper_bound": 29
+  }
+}
