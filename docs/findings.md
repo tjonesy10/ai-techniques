@@ -18,13 +18,13 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `architectures` | 66 |
 | `relationships` | 91 |
 | `experiments` | 511 |
-| `discoveries` | 68 |
-| `runs` | 505 |
+| `discoveries` | 69 |
+| `runs` | 506 |
 | `preregistrations` | 511 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 511 (9 planned, 61 development completed, 47 held-out completed). Runs: 505 (494 completed, 10 aborted).
+Experiments: 511 (8 planned, 61 development completed, 47 held-out completed). Runs: 506 (495 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -570,4 +570,4 @@ A negative result is retained; it is not a missing experiment.
 | X510 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q12 Self-improvement; Q13… | Full typed AST evaluation and all-potential-fields static cache; unsafe value-only control. | Dynamic branch dependency cache for revision-aware typed reports | completed | not recorded | RUN-X510-dev-001 |
 | X511 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Exact shared indexed full source scan; unsafe missed-revocation event control. | Transactional revision journal for shared report aggregates | completed | not recorded | RUN-X511-dev-001 |
 | X512 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Durable direct scan and durable revision journal | Durable dirty groups and atomic aggregate refresh | completed | not recorded | RUN-X512-dev-001 |
-| X513 | — | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Stage-local direct exact shared calculation | Revision-bound public data receipts with exact calculation reuse | planned | — | planned; no run |
+| X513 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Stage-local direct exact shared calculation | Revision-bound public data receipts with exact calculation reuse | completed | not recorded | RUN-X513-dev-001 |

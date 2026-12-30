@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X513 public revision-bound calculation reuse](../runs/X513-dev-001/README.md): 5/6 gates, 7,488 exact decisions total, 312 stale current rejections/156 historical replays/1,716 mutated receipt checks per stream. 51.1% fewer arithmetic calls, only 14 safe new-current cross-revision reuses, 0 cross-base index reuses. CPU -12.9% first/-2.6% repeat; no economic adoption. New raw pins archived; prior X445 hashes changed. Keep direct for cheap arithmetic; test expensive real repeated computations, not synthetic padding.
+
+- [02:00 alphaXiv scan](research-scans/2026-12-30-0200.md): four paper reviews; loop depth may increase statistical noise sensitivity despite convergence; cache replay needs training-policy match; distinguish current revision, stable invariants and historical evidence.
+
 - [X512 durable dirty-group refresh](../runs/X512-dev-001/README.md): 6/6 frozen gates. All eight 9,216-receipt streams exact, 72 abrupt exits, 48 rollback checks, 24 idempotent postcommit recoveries, 24 source rollbacks. Dirty set 67.38% less CPU vs direct first run, 43.41% repeat; 0.94x journal first, 1.15x repeat. No retained dirty rows; no repeatable speed edge over journal. Trusted same-DB only; next integrate actual public source revisions and distinguish historical retrieval from current release.
 
 - [X511 shared exact aggregate journal](../runs/X511-dev-001/README.md): 6/6 gates. 18,432 exact receipts each, 79.17% fewer source reads, 70.56% less end-to-end CPU, 3.40x faster including trigger/journal issuance. 288 batches independently audited; 1,776 transport controls rejected, 48 counterfactual stale revocation releases, exact repeat. Local synthetic adoption; next dirty-group set baseline and durable cursor/cache atomicity, not neural or production guarantees.
