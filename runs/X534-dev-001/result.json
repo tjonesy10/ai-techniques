@@ -1,0 +1,118 @@
+{
+  "started_at": "2026-12-30T11:34:37.931814+00:00",
+  "completed_at": "2026-12-30T11:36:25.388554+00:00",
+  "partition_digest": "9c7712fb35db11b579d6389146529be4954e03890e8205bbb20b18de7641dfb0",
+  "pool_digest": "297a37899bafd88d5a2b5cdc5e089b342000309df3e055ce8b1c62d24bbbc271",
+  "selected_classes": 72,
+  "metrics": {
+    "0:cold": {
+      "episodes": 72,
+      "correct": 50,
+      "new_labels": 423,
+      "repeated_labels": 307,
+      "pool_present": 50,
+      "wrong": 14,
+      "empty": 8
+    },
+    "0:initial": {
+      "correct": 46,
+      "episodes": 72,
+      "labels": 410,
+      "wrong": 12,
+      "empty": 14
+    },
+    "0:warm": {
+      "episodes": 72,
+      "correct": 50,
+      "new_labels": 370,
+      "repeated_labels": 0,
+      "pool_present": 50,
+      "wrong": 8,
+      "empty": 14
+    },
+    "1:cold": {
+      "episodes": 72,
+      "correct": 56,
+      "new_labels": 424,
+      "repeated_labels": 331,
+      "pool_present": 57,
+      "wrong": 10,
+      "empty": 5,
+      "multiple": 1
+    },
+    "1:initial": {
+      "correct": 57,
+      "episodes": 72,
+      "labels": 422,
+      "wrong": 8,
+      "empty": 7
+    },
+    "1:warm": {
+      "episodes": 72,
+      "correct": 57,
+      "new_labels": 388,
+      "repeated_labels": 0,
+      "pool_present": 57,
+      "wrong": 7,
+      "empty": 8
+    }
+  },
+  "audit": {
+    "pair_products": 29591,
+    "short_pairs": 28972,
+    "errors": 0,
+    "reference_products": 2596,
+    "short_reference": 2378,
+    "oracle_labels": 2437,
+    "short_oracle": 2191,
+    "history_errors": 0,
+    "replay_errors": 0,
+    "budget_errors": 0,
+    "wrong_witnesses": 59
+  },
+  "crash": {
+    "exits": 48,
+    "recovered": 48,
+    "held": 144,
+    "stale_cas": 24,
+    "stale_unscoped_wrong": 24
+  },
+  "receipt_digest": "ce1fea5c46b73efee9fb5bb87b51ddf0633afe2d0a0c7f064ae89796ed792aa6",
+  "reverse_digest": "ce1fea5c46b73efee9fb5bb87b51ddf0633afe2d0a0c7f064ae89796ed792aa6",
+  "initial_match": true,
+  "adoption_by_view": [
+    true,
+    false
+  ],
+  "db_bytes": 200704,
+  "reverse_db_bytes": 212992,
+  "crash_db_bytes": 20480,
+  "partition_cpu_s": 40.295141905,
+  "proposal_cpu_s": 42.668256727999996,
+  "first_eval_cpu_s": 9.872583849000009,
+  "reverse_eval_cpu_s": 9.19950286800001,
+  "first_policy_cpu": {
+    "initial_and_audit": 9.06167949599984,
+    "durable_initial": 0.19585926199988535,
+    "cold": 0.2761935130000097,
+    "warm": 0.3330844349998898
+  },
+  "reverse_policy_cpu": {
+    "initial_and_audit": 8.449117135999998,
+    "durable_initial": 0.17970632300009015,
+    "cold": 0.2657337710000718,
+    "warm": 0.3021897800000346
+  },
+  "child_cpu_s": 5.1929110000000005,
+  "parent_cpu_s": 102.219206182,
+  "total_cpu_s": 107.412119435,
+  "total_wall_s": 107.45670981300003,
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

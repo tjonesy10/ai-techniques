@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X534 revision-bound clarification](../runs/X534-dev-001/README.md): 6/6 gates; same-scope warm 107 correct/15 wrong vs cold 106/24, 758 vs847 new questions, 0 repeats vs638. Human adoption passes; generated misses label threshold. All 96 actual exits recovered, 288 stale/tampered/conflicting receipts held, 48 stale CAS held. Retrospective X533 offline oracle; no autonomous release or CPU economy. Next genuinely new candidate acquisition or integrate scoped evidence into durable typed worker; 58 classes untouched.
+
 - [X533 diverse candidate banks](../runs/X533-dev-001/README.md): 6/6 integrity gates, neither adoption gate. Equal bank sizes; rank10 human 46 correct/12 wrong, generated 57/8; diverse10 38/17 and 56/11. Full source-only pool omits 37/144; exact audit of 2,596 reference and 13,657 pair products per replay. No diversity adoption. Stop shallow rank tinkering; next durable unresolved-state revision or genuinely new candidate-family acquisition. 58 untouched classes.
 
 - [X532 boundary falsification](../runs/X532-dev-001/README.md): 6/6 and both separate adoption gates. On 72 fresh semantic classes × two views, boundary caught 22/42 false singletons vs uniform 10/42, preserved 102 correct; 807 versus 843 labels, pair-only 302. 20 wrong survive; no autonomous approval. 900 pair/567 reference products, 94 false singleton witnesses, exact replay. Optional bounded falsification only. Next source-only diverse family expansion or explicit durable unresolved-state repair; 130 untouched classes.
