@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X509 typed multi-operation evidence](../runs/X509-heldout-001/README.md): 4/6 gates. Linear 125 correct/23 answer mismatches/61 unscorable; dual agreement 124/22/61, 188 multistep. 256 source receipts independently replayed, 1,536 mutations rejected, exact repeat. No adoption; correlated encodings are not independent semantic evidence. Next source-independent operational contract and revision/dependency revalidation, not more annotation agreement.
+
 - [X508 MathQA source preflight](../runs/X508-source-preflight-001/README.md): 256 question-only test groups after masked-template exclusions; development only 2/373 unique agreeing explicit binary bindings, 2 disagree. Narrow rationale parser stopped before test labels. Next multi-operation typed source DAG, independently checked projection/answer and explicit evidence assistance, not autonomous intent.
 
 - [00:00 alphaXiv scan](research-scans/2026-12-30-0000.md): three new primary reviews and Tracepiler reread. Program-derived audit closures prevent omission but can be larger than full records; present recurrent observables do not guarantee future closure; Best-of-Depth helps multiple valid solutions, not single-intent authority. Next source-assisted semantic binding with independent typed/output checks.
