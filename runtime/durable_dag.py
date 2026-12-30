@@ -178,7 +178,7 @@ def make_receipt(contract, values):
     return dict(body,digest=hash_of(body))
 
 
-def current(c, task, candidate):
+def current(c, task, candidate, *, snapshot_fn=snapshot):
     if not base.string(task,128) or type(candidate) is not dict:
         return None
     row = c.execute("SELECT rev,body,tag FROM dag_contracts WHERE task=? ORDER BY rev DESC LIMIT 1",(task,)).fetchone()
@@ -188,7 +188,7 @@ def current(c, task, candidate):
         b=json.loads(row[1])
         if b["task"]!=task or b["rev"]!=row[0]:
             return None
-        v=checked(c,b,row[2],snapshot(c))
+        v=checked(c,b,row[2],snapshot_fn(c))
         if v is not None:
             expected=make_receipt(b,v)
             if canon(candidate)==canon(expected):

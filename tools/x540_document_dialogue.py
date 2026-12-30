@@ -117,17 +117,17 @@ def prepare(turns):
     return bank,dict(counts)
 
 
-def run(bank,reverse=False):
+def run(bank,reverse=False,backend=s,exit_publish=child_publish,finalize=None):
     counts=collections.Counter();traces=[];t=time.perf_counter()
     with tempfile.TemporaryDirectory() as root:
         for key,doc,new,edited,addresses,stages,holds in (reversed(bank) if reverse else bank):
             path=Path(root)/(hash_of(key)+".db");old={}
             epochs={i:base.set_grant(path,hash_of([key,i]),True) for i,_,_,_ in stages}
             for version,source in ((1,doc),(2,new)):
-                digest,bindings,cells=s.install(path,version,source,addresses)
+                digest,bindings,cells=backend.install(path,version,source,addresses)
                 for i,why in holds:
                     # An unresolved turn has no signed contract.
-                    assert s.publish(path,hash_of([key,i]),{})=="held"
+                    assert backend.publish(path,hash_of([key,i]),{})=="held"
                     counts["unqualified_turn_held"]+=1
                 for j,(i,row,kind,p) in enumerate(reversed(stages) if reverse else stages):
                     task=hash_of([key,i]);program=typed(p,bindings)
@@ -141,39 +141,40 @@ def run(bank,reverse=False):
                     contract=dict(task=task,rev=version,epoch=epochs[i],version=version,source=digest,program=program,unit=d.ZERO)
                     if version==2:
                         prior=old[i]
-                        assert not s.read(path,task,prior) and s.publish(path,task,prior)=="held"
+                        assert not backend.read(path,task,prior) and backend.publish(path,task,prior)=="held"
                         counts["stale_held"]+=1
                         affected=any(tuple(x[1])==edited for step in p for x in step[1:] if x[0]=="address")
                         counts["affected" if affected else "unaffected"]+=1
                         counts["result_changed" if values[-1]!=prior["values"][-1] else "result_unchanged"]+=1
                         if not affected:assert values==prior["values"]
-                    assert s.authorize(path,contract,d.sign(contract))=="accepted"
+                    assert backend.authorize(path,contract,d.sign(contract))=="accepted"
                     r=d.make_receipt(contract,values)
                     for invalid in (rehash(r,source="0"*64),rehash(r,task="wrong"),rehash(r,program=[])):
-                        assert s.publish(path,task,invalid)=="held"
+                        assert backend.publish(path,task,invalid)=="held"
                         counts["mutants"]+=1
                     # Force exactly one exit per source revision and document.
                     if j==0:
-                        code=child_publish(path,task,r,"before" if version==1 else "after")
+                        code=exit_publish(path,task,r,"before" if version==1 else "after")
                         assert code==(77 if version==1 else 93)
                         if version==1:
-                            assert not s.read(path,task,r)
+                            assert not backend.read(path,task,r)
                         counts["exits"]+=1
-                    assert s.publish(path,task,r)==("reuse" if j==0 and version==2 else "publish")
-                    assert s.read(path,task,r) and s.publish(path,task,r)=="reuse"
+                    assert backend.publish(path,task,r)==("reuse" if j==0 and version==2 else "publish")
+                    assert backend.read(path,task,r) and backend.publish(path,task,r)=="reuse"
                     old[i]=r;counts[kind]+=1
                     traces.append((key,i,version,r))
                 for i,why in holds:
                     task=hash_of([key,i])
-                    assert s.publish(path,task,rehash(r,task=task))=="held"
+                    assert backend.publish(path,task,rehash(r,task=task))=="held"
                     counts["sibling_forgery_held"]+=1
             # One scoped revocation must not invalidate other current turn receipts.
             victim=stages[0][0];task=hash_of([key,victim]);base.set_grant(path,task,False)
-            assert not s.read(path,task,old[victim])
+            assert not backend.read(path,task,old[victim])
             for i,_,_,_ in stages[1:]:
-                assert s.read(path,hash_of([key,i]),old[i])
+                assert backend.read(path,hash_of([key,i]),old[i])
                 counts["sibling_current"]+=1
             counts["revocations"]+=1
+            if finalize is not None:finalize(path)
     return dict(counts=dict(counts),digest=hash_of(sorted(traces)),wall_s=time.perf_counter()-t)
 
 

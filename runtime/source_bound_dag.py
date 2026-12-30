@@ -108,10 +108,10 @@ def snapshot(c):
     return None
 
 
-def authorize(path,contract,tag):
+def _authorize(path,contract,tag, *, snapshot_fn=snapshot):
     with base.transaction(path) as c:
         setup(c)
-        if d.checked(c,contract,tag,snapshot(c)) is None:
+        if d.checked(c,contract,tag,snapshot_fn(c)) is None:
             return "held"
         key=contract["task"],contract["rev"]
         prev=c.execute("SELECT rev,body,tag FROM dag_contracts WHERE task=? ORDER BY rev DESC LIMIT 1",(key[0],)).fetchone()
@@ -121,10 +121,17 @@ def authorize(path,contract,tag):
         return "accepted"
 
 
-def publish(path,task,candidate,crash=None):
+def _current(c,task,candidate,snapshot_fn,reuse):
+    src=snapshot_fn(c)
+    if src is None:
+        return None
+    return d.current(c,task,candidate,snapshot_fn=(lambda _: src) if reuse else d.snapshot)
+
+
+def _publish(path,task,candidate,crash=None, *, snapshot_fn=snapshot,reuse=False):
     with base.transaction(path) as c:
         setup(c)
-        r=d.current(c,task,candidate) if snapshot(c) is not None else None
+        r=_current(c,task,candidate,snapshot_fn,reuse)
         if r is None:
             return "held"
         key=task,r["rev"],r["version"]
@@ -139,9 +146,60 @@ def publish(path,task,candidate,crash=None):
     return "publish"
 
 
-def read(path,task,candidate):
+def _read(path,task,candidate, *, snapshot_fn=snapshot,reuse=False):
     with base.transaction(path) as c:
         setup(c)
-        r=d.current(c,task,candidate) if snapshot(c) is not None else None
+        r=_current(c,task,candidate,snapshot_fn,reuse)
         return r is not None and c.execute("SELECT body FROM dag_reports WHERE task=? AND rev=? AND version=?",
             (task,r["rev"],r["version"])).fetchone()==(canon(r),)
+
+
+class ValidatedSnapshot:
+    """One-entry process-local memo of fully verified immutable row bytes.
+
+    Re-read both current rows inside every existing SQL transaction. No trust
+    in a version alone, a stored hash alone, or a cross-transaction grant.
+    Only the private verifier owns the cached decoded cells.
+    """
+    def __init__(self):
+        self._rows = self._src = None
+        self.hits = self.misses = 0
+
+    def __call__(self,c):
+        rows = (
+            c.execute("SELECT version,body,digest FROM dag_sources ORDER BY version DESC LIMIT 1").fetchone(),
+            c.execute("SELECT version,body,bindings FROM dag_documents ORDER BY version DESC LIMIT 1").fetchone(),
+        )
+        if self._rows is not None and rows == self._rows:
+            self.hits += 1
+            return self._src
+        self.misses += 1
+        self._rows = self._src = None
+        src, document = rows
+        if src is None or document is None or src[0] != document[0]:
+            return None
+        try:
+            cells = json.loads(src[1])
+            if not d.cells_ok(cells) or hash_of([src[0],cells]) != src[2]:
+                return None
+            doc,bindings = json.loads(document[1]),json.loads(document[2])
+            if type(bindings) is not dict:
+                return None
+            actual,values = materialize(src[0],doc,[b["address"] for b in bindings.values()])
+            if canon(actual) != canon(bindings) or canon(values) != canon(cells):
+                return None
+        except (ValueError,TypeError,KeyError,OverflowError,AttributeError):
+            return None
+        self._rows, self._src = rows, (src[0],cells,src[2])
+        return self._src
+
+def authorize(path,contract,tag):
+    return _authorize(path,contract,tag)
+
+
+def publish(path,task,candidate,crash=None):
+    return _publish(path,task,candidate,crash)
+
+
+def read(path,task,candidate):
+    return _read(path,task,candidate)
