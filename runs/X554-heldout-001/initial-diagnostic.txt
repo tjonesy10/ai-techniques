@@ -1,0 +1,7 @@
+Initial complete replay passed the frozen four mutation controls, but review
+of accept() exposed Python numeric equality admitting True or 1.0 as a
+count/revision equal to an integer. Require exact integer types and retain
+focused regression tests. Same cohort, source pins, control set and gates;
+rerun all arms and recovery with final implementation. Earlier primary
+and five timing-sensitivity repeats retained as initial diagnostics (no
+economic adoption in those measurements either). No outcome selection.

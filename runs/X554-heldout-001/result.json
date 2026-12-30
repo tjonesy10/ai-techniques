@@ -1,0 +1,2504 @@
+{
+  "forward-affected": {
+    "final_render": {
+      "cpu_s": 0.004092147999999796,
+      "wall_s": 0.00409575600002654
+    },
+    "repositories": {
+      "BurntSushi/ripgrep": {
+        "child_cpu_s": 0.0,
+        "cpu_s": 0.10638423900000005,
+        "revisions": [
+          {
+            "affected": 57,
+            "cardinality": [
+              1,
+              57
+            ],
+            "changed": 57,
+            "computed": 57,
+            "cpu_s": 0.013627784999999726,
+            "edges": 132,
+            "exits": [],
+            "manifest": "7a062411ecda60b761d78e5a02a7b3ed65b8504392781fb059a3b7449a808208",
+            "mutants_held": 228,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 57,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "14.1.0"
+          },
+          {
+            "affected": 57,
+            "cardinality": [
+              2,
+              118
+            ],
+            "changed": 105,
+            "computed": 57,
+            "cpu_s": 0.011375259999999887,
+            "edges": 131,
+            "exits": [],
+            "manifest": "1a99f2f04d96411238379485e36623a19b0158d9446796e6d85d58746023f441",
+            "mutants_held": 244,
+            "removed": 48,
+            "reused": 4,
+            "rev": 2,
+            "roots": 61,
+            "stale_held": 57,
+            "status": "installed",
+            "tag": "14.1.1"
+          },
+          {
+            "affected": 60,
+            "cardinality": [
+              3,
+              179
+            ],
+            "changed": 114,
+            "computed": 60,
+            "cpu_s": 0.011429388999999901,
+            "edges": 137,
+            "exits": [],
+            "manifest": "257bfa1eeacfa4d8222e2c50f9d2f8d15ef07e96adee46eaa87839f3b6cfa3b4",
+            "mutants_held": 244,
+            "removed": 54,
+            "reused": 1,
+            "rev": 3,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.0.0"
+          },
+          {
+            "affected": 22,
+            "cardinality": [
+              4,
+              240
+            ],
+            "changed": 25,
+            "computed": 22,
+            "cpu_s": 0.022808235000000288,
+            "edges": 137,
+            "exits": [],
+            "manifest": "658928bef2455826a883322110547971bb4cf20302cbc79d554149dae27e18a8",
+            "mutants_held": 244,
+            "removed": 10,
+            "reused": 39,
+            "rev": 4,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.1.0"
+          },
+          {
+            "affected": 48,
+            "cardinality": [
+              5,
+              299
+            ],
+            "changed": 84,
+            "computed": 48,
+            "cpu_s": 0.025100407999999685,
+            "edges": 135,
+            "exits": [],
+            "manifest": "7a7d39cda8a03930e578f1dbb724e055771901842eca239e03b01e19da946a64",
+            "mutants_held": 236,
+            "removed": 39,
+            "reused": 11,
+            "rev": 5,
+            "roots": 59,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.2.0"
+          },
+          {
+            "affected": 54,
+            "cardinality": [
+              6,
+              363
+            ],
+            "changed": 97,
+            "computed": 54,
+            "cpu_s": 0.01897497000000037,
+            "edges": 140,
+            "exits": [],
+            "manifest": "4216c9689e2f80812a51abde30731dbbf5f36d404fda3945bb50f10973336361",
+            "mutants_held": 256,
+            "removed": 43,
+            "reused": 10,
+            "rev": 6,
+            "roots": 64,
+            "stale_held": 59,
+            "status": "installed",
+            "tag": "16.0.0"
+          }
+        ],
+        "wall_s": 0.10640015100000255
+      },
+      "astral-sh/ruff": {
+        "child_cpu_s": 0.0,
+        "cpu_s": 0.6807015789999995,
+        "revisions": [
+          {
+            "affected": 472,
+            "cardinality": [
+              1,
+              472
+            ],
+            "changed": 472,
+            "computed": 472,
+            "cpu_s": 0.14915834200000022,
+            "edges": 1463,
+            "exits": [],
+            "manifest": "c0f74e5ade63130b7c2b2d2132af50a6178b0ff64cdf9016797103feb9eaf21a",
+            "mutants_held": 1888,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 472,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "0.11.0"
+          },
+          {
+            "affected": 304,
+            "cardinality": [
+              2,
+              947
+            ],
+            "changed": 281,
+            "computed": 304,
+            "cpu_s": 0.18956534499999966,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "a69c659cb7af63f9d2aff6c6b6907fd9ea1a1dad993e0cac6878cf9f365891c9",
+            "mutants_held": 1900,
+            "removed": 70,
+            "reused": 171,
+            "rev": 2,
+            "roots": 475,
+            "stale_held": 472,
+            "status": "installed",
+            "tag": "0.11.1"
+          },
+          {
+            "affected": 8,
+            "cardinality": [
+              3,
+              1422
+            ],
+            "changed": 11,
+            "computed": 8,
+            "cpu_s": 0.1368841660000002,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "231d637c1c42e1c50eb54419fae9f56d664459bcfacebd4b03ee93efa83fc6b4",
+            "mutants_held": 1900,
+            "removed": 3,
+            "reused": 467,
+            "rev": 3,
+            "roots": 475,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.2"
+          },
+          {
+            "affected": 111,
+            "cardinality": [
+              4,
+              1899
+            ],
+            "changed": 72,
+            "computed": 111,
+            "cpu_s": 0.06722135300000032,
+            "edges": 1512,
+            "exits": [],
+            "manifest": "2e0c7a62228173e3fdb15f359a4f91764c8e667a804139ce870f7a462975998a",
+            "mutants_held": 1908,
+            "removed": 12,
+            "reused": 366,
+            "rev": 4,
+            "roots": 477,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.3"
+          },
+          {
+            "affected": 34,
+            "cardinality": [
+              5,
+              2377
+            ],
+            "changed": 29,
+            "computed": 34,
+            "cpu_s": 0.056689973000000116,
+            "edges": 1514,
+            "exits": [],
+            "manifest": "01d7a8584fe30fa3e52d2c75d37d3866490441e7064040c49cac3bed9a6ea44b",
+            "mutants_held": 1912,
+            "removed": 7,
+            "reused": 444,
+            "rev": 5,
+            "roots": 478,
+            "stale_held": 477,
+            "status": "installed",
+            "tag": "0.11.4"
+          },
+          {
+            "affected": 82,
+            "cardinality": [
+              6,
+              2855
+            ],
+            "changed": 68,
+            "computed": 82,
+            "cpu_s": 0.0646785900000002,
+            "edges": 1517,
+            "exits": [],
+            "manifest": "dc8f28da12663a56918e326d0adc8148701a887f340a327a51682a447de4f933",
+            "mutants_held": 1912,
+            "removed": 15,
+            "reused": 396,
+            "rev": 6,
+            "roots": 478,
+            "stale_held": 478,
+            "status": "installed",
+            "tag": "0.11.5"
+          }
+        ],
+        "wall_s": 0.6811126289999834
+      }
+    },
+    "sha256": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+    "sqlite_bytes": 2478080
+  },
+  "forward-bitset": {
+    "final_render": {
+      "cpu_s": 0.0073860590000003334,
+      "wall_s": 0.007388598999966689
+    },
+    "repositories": {
+      "BurntSushi/ripgrep": {
+        "child_cpu_s": 0.0,
+        "cpu_s": 0.14233911100000007,
+        "revisions": [
+          {
+            "affected": 57,
+            "cardinality": [
+              1,
+              57
+            ],
+            "changed": 57,
+            "computed": 57,
+            "cpu_s": 0.023800848999999902,
+            "edges": 132,
+            "exits": [],
+            "manifest": "7a062411ecda60b761d78e5a02a7b3ed65b8504392781fb059a3b7449a808208",
+            "mutants_held": 228,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 57,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "14.1.0"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              2,
+              118
+            ],
+            "changed": 105,
+            "computed": 61,
+            "cpu_s": 0.012369010999999874,
+            "edges": 131,
+            "exits": [],
+            "manifest": "1a99f2f04d96411238379485e36623a19b0158d9446796e6d85d58746023f441",
+            "mutants_held": 244,
+            "removed": 48,
+            "reused": 0,
+            "rev": 2,
+            "roots": 61,
+            "stale_held": 57,
+            "status": "installed",
+            "tag": "14.1.1"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              3,
+              179
+            ],
+            "changed": 114,
+            "computed": 61,
+            "cpu_s": 0.01674879500000004,
+            "edges": 137,
+            "exits": [],
+            "manifest": "257bfa1eeacfa4d8222e2c50f9d2f8d15ef07e96adee46eaa87839f3b6cfa3b4",
+            "mutants_held": 244,
+            "removed": 54,
+            "reused": 0,
+            "rev": 3,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.0.0"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              4,
+              240
+            ],
+            "changed": 25,
+            "computed": 61,
+            "cpu_s": 0.017492945999999954,
+            "edges": 137,
+            "exits": [],
+            "manifest": "658928bef2455826a883322110547971bb4cf20302cbc79d554149dae27e18a8",
+            "mutants_held": 244,
+            "removed": 10,
+            "reused": 0,
+            "rev": 4,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.1.0"
+          },
+          {
+            "affected": 59,
+            "cardinality": [
+              5,
+              299
+            ],
+            "changed": 84,
+            "computed": 59,
+            "cpu_s": 0.023945282999999984,
+            "edges": 135,
+            "exits": [],
+            "manifest": "7a7d39cda8a03930e578f1dbb724e055771901842eca239e03b01e19da946a64",
+            "mutants_held": 236,
+            "removed": 39,
+            "reused": 0,
+            "rev": 5,
+            "roots": 59,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.2.0"
+          },
+          {
+            "affected": 64,
+            "cardinality": [
+              6,
+              363
+            ],
+            "changed": 97,
+            "computed": 64,
+            "cpu_s": 0.04573281699999998,
+            "edges": 140,
+            "exits": [],
+            "manifest": "4216c9689e2f80812a51abde30731dbbf5f36d404fda3945bb50f10973336361",
+            "mutants_held": 256,
+            "removed": 43,
+            "reused": 0,
+            "rev": 6,
+            "roots": 64,
+            "stale_held": 59,
+            "status": "installed",
+            "tag": "16.0.0"
+          }
+        ],
+        "wall_s": 0.1423484690000123
+      },
+      "astral-sh/ruff": {
+        "child_cpu_s": 0.0,
+        "cpu_s": 0.9200050090000003,
+        "revisions": [
+          {
+            "affected": 472,
+            "cardinality": [
+              1,
+              472
+            ],
+            "changed": 472,
+            "computed": 472,
+            "cpu_s": 0.2512116980000001,
+            "edges": 1463,
+            "exits": [],
+            "manifest": "c0f74e5ade63130b7c2b2d2132af50a6178b0ff64cdf9016797103feb9eaf21a",
+            "mutants_held": 1888,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 472,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "0.11.0"
+          },
+          {
+            "affected": 475,
+            "cardinality": [
+              2,
+              947
+            ],
+            "changed": 281,
+            "computed": 475,
+            "cpu_s": 0.19334018900000016,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "a69c659cb7af63f9d2aff6c6b6907fd9ea1a1dad993e0cac6878cf9f365891c9",
+            "mutants_held": 1900,
+            "removed": 70,
+            "reused": 0,
+            "rev": 2,
+            "roots": 475,
+            "stale_held": 472,
+            "status": "installed",
+            "tag": "0.11.1"
+          },
+          {
+            "affected": 475,
+            "cardinality": [
+              3,
+              1422
+            ],
+            "changed": 11,
+            "computed": 475,
+            "cpu_s": 0.10703248799999998,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "231d637c1c42e1c50eb54419fae9f56d664459bcfacebd4b03ee93efa83fc6b4",
+            "mutants_held": 1900,
+            "removed": 3,
+            "reused": 0,
+            "rev": 3,
+            "roots": 475,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.2"
+          },
+          {
+            "affected": 477,
+            "cardinality": [
+              4,
+              1899
+            ],
+            "changed": 72,
+            "computed": 477,
+            "cpu_s": 0.10805982399999992,
+            "edges": 1512,
+            "exits": [],
+            "manifest": "2e0c7a62228173e3fdb15f359a4f91764c8e667a804139ce870f7a462975998a",
+            "mutants_held": 1908,
+            "removed": 12,
+            "reused": 0,
+            "rev": 4,
+            "roots": 477,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.3"
+          },
+          {
+            "affected": 478,
+            "cardinality": [
+              5,
+              2377
+            ],
+            "changed": 29,
+            "computed": 478,
+            "cpu_s": 0.1200222289999997,
+            "edges": 1514,
+            "exits": [],
+            "manifest": "01d7a8584fe30fa3e52d2c75d37d3866490441e7064040c49cac3bed9a6ea44b",
+            "mutants_held": 1912,
+            "removed": 7,
+            "reused": 0,
+            "rev": 5,
+            "roots": 478,
+            "stale_held": 477,
+            "status": "installed",
+            "tag": "0.11.4"
+          },
+          {
+            "affected": 478,
+            "cardinality": [
+              6,
+              2855
+            ],
+            "changed": 68,
+            "computed": 478,
+            "cpu_s": 0.1197486200000002,
+            "edges": 1517,
+            "exits": [],
+            "manifest": "dc8f28da12663a56918e326d0adc8148701a887f340a327a51682a447de4f933",
+            "mutants_held": 1912,
+            "removed": 15,
+            "reused": 0,
+            "rev": 6,
+            "roots": 478,
+            "stale_held": 478,
+            "status": "installed",
+            "tag": "0.11.5"
+          }
+        ],
+        "wall_s": 0.925407263000011
+      }
+    },
+    "sha256": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+    "sqlite_bytes": 2478080
+  },
+  "forward-dfs": {
+    "final_render": {
+      "cpu_s": 0.00812267500000008,
+      "wall_s": 0.008125212000038573
+    },
+    "repositories": {
+      "BurntSushi/ripgrep": {
+        "child_cpu_s": 0.0,
+        "cpu_s": 0.07171706400000002,
+        "revisions": [
+          {
+            "affected": 57,
+            "cardinality": [
+              1,
+              57
+            ],
+            "changed": 57,
+            "computed": 57,
+            "cpu_s": 0.015493861999999997,
+            "edges": 132,
+            "exits": [],
+            "manifest": "7a062411ecda60b761d78e5a02a7b3ed65b8504392781fb059a3b7449a808208",
+            "mutants_held": 228,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 57,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "14.1.0"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              2,
+              118
+            ],
+            "changed": 105,
+            "computed": 61,
+            "cpu_s": 0.011338866000000003,
+            "edges": 131,
+            "exits": [],
+            "manifest": "1a99f2f04d96411238379485e36623a19b0158d9446796e6d85d58746023f441",
+            "mutants_held": 244,
+            "removed": 48,
+            "reused": 0,
+            "rev": 2,
+            "roots": 61,
+            "stale_held": 57,
+            "status": "installed",
+            "tag": "14.1.1"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              3,
+              179
+            ],
+            "changed": 114,
+            "computed": 61,
+            "cpu_s": 0.010633070999999994,
+            "edges": 137,
+            "exits": [],
+            "manifest": "257bfa1eeacfa4d8222e2c50f9d2f8d15ef07e96adee46eaa87839f3b6cfa3b4",
+            "mutants_held": 244,
+            "removed": 54,
+            "reused": 0,
+            "rev": 3,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.0.0"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              4,
+              240
+            ],
+            "changed": 25,
+            "computed": 61,
+            "cpu_s": 0.010184668000000008,
+            "edges": 137,
+            "exits": [],
+            "manifest": "658928bef2455826a883322110547971bb4cf20302cbc79d554149dae27e18a8",
+            "mutants_held": 244,
+            "removed": 10,
+            "reused": 0,
+            "rev": 4,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.1.0"
+          },
+          {
+            "affected": 59,
+            "cardinality": [
+              5,
+              299
+            ],
+            "changed": 84,
+            "computed": 59,
+            "cpu_s": 0.008853827000000009,
+            "edges": 135,
+            "exits": [],
+            "manifest": "7a7d39cda8a03930e578f1dbb724e055771901842eca239e03b01e19da946a64",
+            "mutants_held": 236,
+            "removed": 39,
+            "reused": 0,
+            "rev": 5,
+            "roots": 59,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.2.0"
+          },
+          {
+            "affected": 64,
+            "cardinality": [
+              6,
+              363
+            ],
+            "changed": 97,
+            "computed": 64,
+            "cpu_s": 0.012027594999999974,
+            "edges": 140,
+            "exits": [],
+            "manifest": "4216c9689e2f80812a51abde30731dbbf5f36d404fda3945bb50f10973336361",
+            "mutants_held": 256,
+            "removed": 43,
+            "reused": 0,
+            "rev": 6,
+            "roots": 64,
+            "stale_held": 59,
+            "status": "installed",
+            "tag": "16.0.0"
+          }
+        ],
+        "wall_s": 0.07198645400001169
+      },
+      "astral-sh/ruff": {
+        "child_cpu_s": 0.0,
+        "cpu_s": 0.9778149980000002,
+        "revisions": [
+          {
+            "affected": 472,
+            "cardinality": [
+              1,
+              472
+            ],
+            "changed": 472,
+            "computed": 472,
+            "cpu_s": 0.093651125,
+            "edges": 1463,
+            "exits": [],
+            "manifest": "c0f74e5ade63130b7c2b2d2132af50a6178b0ff64cdf9016797103feb9eaf21a",
+            "mutants_held": 1888,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 472,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "0.11.0"
+          },
+          {
+            "affected": 475,
+            "cardinality": [
+              2,
+              947
+            ],
+            "changed": 281,
+            "computed": 475,
+            "cpu_s": 0.11376577700000001,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "a69c659cb7af63f9d2aff6c6b6907fd9ea1a1dad993e0cac6878cf9f365891c9",
+            "mutants_held": 1900,
+            "removed": 70,
+            "reused": 0,
+            "rev": 2,
+            "roots": 475,
+            "stale_held": 472,
+            "status": "installed",
+            "tag": "0.11.1"
+          },
+          {
+            "affected": 475,
+            "cardinality": [
+              3,
+              1422
+            ],
+            "changed": 11,
+            "computed": 475,
+            "cpu_s": 0.16726011899999998,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "231d637c1c42e1c50eb54419fae9f56d664459bcfacebd4b03ee93efa83fc6b4",
+            "mutants_held": 1900,
+            "removed": 3,
+            "reused": 0,
+            "rev": 3,
+            "roots": 475,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.2"
+          },
+          {
+            "affected": 477,
+            "cardinality": [
+              4,
+              1899
+            ],
+            "changed": 72,
+            "computed": 477,
+            "cpu_s": 0.14117040199999997,
+            "edges": 1512,
+            "exits": [],
+            "manifest": "2e0c7a62228173e3fdb15f359a4f91764c8e667a804139ce870f7a462975998a",
+            "mutants_held": 1908,
+            "removed": 12,
+            "reused": 0,
+            "rev": 4,
+            "roots": 477,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.3"
+          },
+          {
+            "affected": 478,
+            "cardinality": [
+              5,
+              2377
+            ],
+            "changed": 29,
+            "computed": 478,
+            "cpu_s": 0.1685055980000001,
+            "edges": 1514,
+            "exits": [],
+            "manifest": "01d7a8584fe30fa3e52d2c75d37d3866490441e7064040c49cac3bed9a6ea44b",
+            "mutants_held": 1912,
+            "removed": 7,
+            "reused": 0,
+            "rev": 5,
+            "roots": 478,
+            "stale_held": 477,
+            "status": "installed",
+            "tag": "0.11.4"
+          },
+          {
+            "affected": 478,
+            "cardinality": [
+              6,
+              2855
+            ],
+            "changed": 68,
+            "computed": 478,
+            "cpu_s": 0.24817705700000003,
+            "edges": 1517,
+            "exits": [],
+            "manifest": "dc8f28da12663a56918e326d0adc8148701a887f340a327a51682a447de4f933",
+            "mutants_held": 1912,
+            "removed": 15,
+            "reused": 0,
+            "rev": 6,
+            "roots": 478,
+            "stale_held": 478,
+            "status": "installed",
+            "tag": "0.11.5"
+          }
+        ],
+        "wall_s": 0.9887048599999844
+      }
+    },
+    "sha256": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+    "sqlite_bytes": 2478080
+  },
+  "recovery-affected": {
+    "final_render": {
+      "cpu_s": 0.024123431999999667,
+      "wall_s": 0.0241267549999975
+    },
+    "repositories": {
+      "BurntSushi/ripgrep": {
+        "child_cpu_s": 0.024079999999999976,
+        "cpu_s": 0.09335674100000034,
+        "revisions": [
+          {
+            "affected": 57,
+            "cardinality": [
+              1,
+              57
+            ],
+            "changed": 57,
+            "computed": 57,
+            "cpu_s": 0.01020676999999992,
+            "edges": 132,
+            "exits": [],
+            "manifest": "7a062411ecda60b761d78e5a02a7b3ed65b8504392781fb059a3b7449a808208",
+            "mutants_held": 228,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 57,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "14.1.0"
+          },
+          {
+            "affected": 57,
+            "cardinality": [
+              2,
+              118
+            ],
+            "changed": 105,
+            "computed": 57,
+            "cpu_s": 0.009297448999999958,
+            "edges": 131,
+            "exits": [],
+            "manifest": "1a99f2f04d96411238379485e36623a19b0158d9446796e6d85d58746023f441",
+            "mutants_held": 244,
+            "removed": 48,
+            "reused": 4,
+            "rev": 2,
+            "roots": 61,
+            "stale_held": 57,
+            "status": "installed",
+            "tag": "14.1.1"
+          },
+          {
+            "affected": 0,
+            "cardinality": [
+              3,
+              179
+            ],
+            "changed": 0,
+            "computed": 0,
+            "cpu_s": 0.01603195299999971,
+            "edges": 137,
+            "exits": [
+              77,
+              93
+            ],
+            "manifest": "257bfa1eeacfa4d8222e2c50f9d2f8d15ef07e96adee46eaa87839f3b6cfa3b4",
+            "mutants_held": 244,
+            "removed": 0,
+            "reused": 61,
+            "rev": 3,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "reuse",
+            "tag": "15.0.0"
+          },
+          {
+            "affected": 22,
+            "cardinality": [
+              4,
+              240
+            ],
+            "changed": 25,
+            "computed": 22,
+            "cpu_s": 0.009530408999999906,
+            "edges": 137,
+            "exits": [],
+            "manifest": "658928bef2455826a883322110547971bb4cf20302cbc79d554149dae27e18a8",
+            "mutants_held": 244,
+            "removed": 10,
+            "reused": 39,
+            "rev": 4,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.1.0"
+          },
+          {
+            "affected": 48,
+            "cardinality": [
+              5,
+              299
+            ],
+            "changed": 84,
+            "computed": 48,
+            "cpu_s": 0.011137391999999302,
+            "edges": 135,
+            "exits": [],
+            "manifest": "7a7d39cda8a03930e578f1dbb724e055771901842eca239e03b01e19da946a64",
+            "mutants_held": 236,
+            "removed": 39,
+            "reused": 11,
+            "rev": 5,
+            "roots": 59,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.2.0"
+          },
+          {
+            "affected": 54,
+            "cardinality": [
+              6,
+              363
+            ],
+            "changed": 97,
+            "computed": 54,
+            "cpu_s": 0.011287555000000005,
+            "edges": 140,
+            "exits": [],
+            "manifest": "4216c9689e2f80812a51abde30731dbbf5f36d404fda3945bb50f10973336361",
+            "mutants_held": 256,
+            "removed": 43,
+            "reused": 10,
+            "rev": 6,
+            "roots": 64,
+            "stale_held": 59,
+            "status": "installed",
+            "tag": "16.0.0"
+          }
+        ],
+        "wall_s": 0.09334502300004033
+      },
+      "astral-sh/ruff": {
+        "child_cpu_s": 0.066771,
+        "cpu_s": 0.767374246,
+        "revisions": [
+          {
+            "affected": 472,
+            "cardinality": [
+              1,
+              472
+            ],
+            "changed": 472,
+            "computed": 472,
+            "cpu_s": 0.10990800100000087,
+            "edges": 1463,
+            "exits": [],
+            "manifest": "c0f74e5ade63130b7c2b2d2132af50a6178b0ff64cdf9016797103feb9eaf21a",
+            "mutants_held": 1888,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 472,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "0.11.0"
+          },
+          {
+            "affected": 304,
+            "cardinality": [
+              2,
+              947
+            ],
+            "changed": 281,
+            "computed": 304,
+            "cpu_s": 0.09946444500000062,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "a69c659cb7af63f9d2aff6c6b6907fd9ea1a1dad993e0cac6878cf9f365891c9",
+            "mutants_held": 1900,
+            "removed": 70,
+            "reused": 171,
+            "rev": 2,
+            "roots": 475,
+            "stale_held": 472,
+            "status": "installed",
+            "tag": "0.11.1"
+          },
+          {
+            "affected": 0,
+            "cardinality": [
+              3,
+              1422
+            ],
+            "changed": 0,
+            "computed": 0,
+            "cpu_s": 0.08168841400000026,
+            "edges": 1496,
+            "exits": [
+              77,
+              93
+            ],
+            "manifest": "231d637c1c42e1c50eb54419fae9f56d664459bcfacebd4b03ee93efa83fc6b4",
+            "mutants_held": 1900,
+            "removed": 0,
+            "reused": 475,
+            "rev": 3,
+            "roots": 475,
+            "stale_held": 475,
+            "status": "reuse",
+            "tag": "0.11.2"
+          },
+          {
+            "affected": 111,
+            "cardinality": [
+              4,
+              1899
+            ],
+            "changed": 72,
+            "computed": 111,
+            "cpu_s": 0.08152680600000028,
+            "edges": 1512,
+            "exits": [],
+            "manifest": "2e0c7a62228173e3fdb15f359a4f91764c8e667a804139ce870f7a462975998a",
+            "mutants_held": 1908,
+            "removed": 12,
+            "reused": 366,
+            "rev": 4,
+            "roots": 477,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.3"
+          },
+          {
+            "affected": 34,
+            "cardinality": [
+              5,
+              2377
+            ],
+            "changed": 29,
+            "computed": 34,
+            "cpu_s": 0.1327952889999997,
+            "edges": 1514,
+            "exits": [],
+            "manifest": "01d7a8584fe30fa3e52d2c75d37d3866490441e7064040c49cac3bed9a6ea44b",
+            "mutants_held": 1912,
+            "removed": 7,
+            "reused": 444,
+            "rev": 5,
+            "roots": 478,
+            "stale_held": 477,
+            "status": "installed",
+            "tag": "0.11.4"
+          },
+          {
+            "affected": 82,
+            "cardinality": [
+              6,
+              2855
+            ],
+            "changed": 68,
+            "computed": 82,
+            "cpu_s": 0.1613494590000002,
+            "edges": 1517,
+            "exits": [],
+            "manifest": "dc8f28da12663a56918e326d0adc8148701a887f340a327a51682a447de4f933",
+            "mutants_held": 1912,
+            "removed": 15,
+            "reused": 396,
+            "rev": 6,
+            "roots": 478,
+            "stale_held": 478,
+            "status": "installed",
+            "tag": "0.11.5"
+          }
+        ],
+        "wall_s": 0.7684644160000289
+      }
+    },
+    "sha256": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+    "sqlite_bytes": 2478080
+  },
+  "recovery-bitset": {
+    "final_render": {
+      "cpu_s": 0.008516633000000162,
+      "wall_s": 0.008519542999977148
+    },
+    "repositories": {
+      "BurntSushi/ripgrep": {
+        "child_cpu_s": 0.047286,
+        "cpu_s": 0.16708976200000009,
+        "revisions": [
+          {
+            "affected": 57,
+            "cardinality": [
+              1,
+              57
+            ],
+            "changed": 57,
+            "computed": 57,
+            "cpu_s": 0.014251368000000042,
+            "edges": 132,
+            "exits": [],
+            "manifest": "7a062411ecda60b761d78e5a02a7b3ed65b8504392781fb059a3b7449a808208",
+            "mutants_held": 228,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 57,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "14.1.0"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              2,
+              118
+            ],
+            "changed": 105,
+            "computed": 61,
+            "cpu_s": 0.012935729999999701,
+            "edges": 131,
+            "exits": [],
+            "manifest": "1a99f2f04d96411238379485e36623a19b0158d9446796e6d85d58746023f441",
+            "mutants_held": 244,
+            "removed": 48,
+            "reused": 0,
+            "rev": 2,
+            "roots": 61,
+            "stale_held": 57,
+            "status": "installed",
+            "tag": "14.1.1"
+          },
+          {
+            "affected": 0,
+            "cardinality": [
+              3,
+              179
+            ],
+            "changed": 0,
+            "computed": 0,
+            "cpu_s": 0.025856893999999464,
+            "edges": 137,
+            "exits": [
+              77,
+              93
+            ],
+            "manifest": "257bfa1eeacfa4d8222e2c50f9d2f8d15ef07e96adee46eaa87839f3b6cfa3b4",
+            "mutants_held": 244,
+            "removed": 0,
+            "reused": 61,
+            "rev": 3,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "reuse",
+            "tag": "15.0.0"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              4,
+              240
+            ],
+            "changed": 25,
+            "computed": 61,
+            "cpu_s": 0.017066985999999673,
+            "edges": 137,
+            "exits": [],
+            "manifest": "658928bef2455826a883322110547971bb4cf20302cbc79d554149dae27e18a8",
+            "mutants_held": 244,
+            "removed": 10,
+            "reused": 0,
+            "rev": 4,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.1.0"
+          },
+          {
+            "affected": 59,
+            "cardinality": [
+              5,
+              299
+            ],
+            "changed": 84,
+            "computed": 59,
+            "cpu_s": 0.02210965699999967,
+            "edges": 135,
+            "exits": [],
+            "manifest": "7a7d39cda8a03930e578f1dbb724e055771901842eca239e03b01e19da946a64",
+            "mutants_held": 236,
+            "removed": 39,
+            "reused": 0,
+            "rev": 5,
+            "roots": 59,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.2.0"
+          },
+          {
+            "affected": 64,
+            "cardinality": [
+              6,
+              363
+            ],
+            "changed": 97,
+            "computed": 64,
+            "cpu_s": 0.024787789999999532,
+            "edges": 140,
+            "exits": [],
+            "manifest": "4216c9689e2f80812a51abde30731dbbf5f36d404fda3945bb50f10973336361",
+            "mutants_held": 256,
+            "removed": 43,
+            "reused": 0,
+            "rev": 6,
+            "roots": 64,
+            "stale_held": 59,
+            "status": "installed",
+            "tag": "16.0.0"
+          }
+        ],
+        "wall_s": 0.16657058699996696
+      },
+      "astral-sh/ruff": {
+        "child_cpu_s": 0.158268,
+        "cpu_s": 0.8298036190000001,
+        "revisions": [
+          {
+            "affected": 472,
+            "cardinality": [
+              1,
+              472
+            ],
+            "changed": 472,
+            "computed": 472,
+            "cpu_s": 0.11562519000000027,
+            "edges": 1463,
+            "exits": [],
+            "manifest": "c0f74e5ade63130b7c2b2d2132af50a6178b0ff64cdf9016797103feb9eaf21a",
+            "mutants_held": 1888,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 472,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "0.11.0"
+          },
+          {
+            "affected": 475,
+            "cardinality": [
+              2,
+              947
+            ],
+            "changed": 281,
+            "computed": 475,
+            "cpu_s": 0.15291234900000017,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "a69c659cb7af63f9d2aff6c6b6907fd9ea1a1dad993e0cac6878cf9f365891c9",
+            "mutants_held": 1900,
+            "removed": 70,
+            "reused": 0,
+            "rev": 2,
+            "roots": 475,
+            "stale_held": 472,
+            "status": "installed",
+            "tag": "0.11.1"
+          },
+          {
+            "affected": 0,
+            "cardinality": [
+              3,
+              1422
+            ],
+            "changed": 0,
+            "computed": 0,
+            "cpu_s": 0.10175870499999995,
+            "edges": 1496,
+            "exits": [
+              77,
+              93
+            ],
+            "manifest": "231d637c1c42e1c50eb54419fae9f56d664459bcfacebd4b03ee93efa83fc6b4",
+            "mutants_held": 1900,
+            "removed": 0,
+            "reused": 475,
+            "rev": 3,
+            "roots": 475,
+            "stale_held": 475,
+            "status": "reuse",
+            "tag": "0.11.2"
+          },
+          {
+            "affected": 477,
+            "cardinality": [
+              4,
+              1899
+            ],
+            "changed": 72,
+            "computed": 477,
+            "cpu_s": 0.0936565370000002,
+            "edges": 1512,
+            "exits": [],
+            "manifest": "2e0c7a62228173e3fdb15f359a4f91764c8e667a804139ce870f7a462975998a",
+            "mutants_held": 1908,
+            "removed": 12,
+            "reused": 0,
+            "rev": 4,
+            "roots": 477,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.3"
+          },
+          {
+            "affected": 478,
+            "cardinality": [
+              5,
+              2377
+            ],
+            "changed": 29,
+            "computed": 478,
+            "cpu_s": 0.10300235799999946,
+            "edges": 1514,
+            "exits": [],
+            "manifest": "01d7a8584fe30fa3e52d2c75d37d3866490441e7064040c49cac3bed9a6ea44b",
+            "mutants_held": 1912,
+            "removed": 7,
+            "reused": 0,
+            "rev": 5,
+            "roots": 478,
+            "stale_held": 477,
+            "status": "installed",
+            "tag": "0.11.4"
+          },
+          {
+            "affected": 478,
+            "cardinality": [
+              6,
+              2855
+            ],
+            "changed": 68,
+            "computed": 478,
+            "cpu_s": 0.08941362600000069,
+            "edges": 1517,
+            "exits": [],
+            "manifest": "dc8f28da12663a56918e326d0adc8148701a887f340a327a51682a447de4f933",
+            "mutants_held": 1912,
+            "removed": 15,
+            "reused": 0,
+            "rev": 6,
+            "roots": 478,
+            "stale_held": 478,
+            "status": "installed",
+            "tag": "0.11.5"
+          }
+        ],
+        "wall_s": 0.8296584290000055
+      }
+    },
+    "sha256": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+    "sqlite_bytes": 2478080
+  },
+  "recovery-dfs": {
+    "final_render": {
+      "cpu_s": 0.013712640000000498,
+      "wall_s": 0.013716094000017165
+    },
+    "repositories": {
+      "BurntSushi/ripgrep": {
+        "child_cpu_s": 0.017595,
+        "cpu_s": 0.11509382399999965,
+        "revisions": [
+          {
+            "affected": 57,
+            "cardinality": [
+              1,
+              57
+            ],
+            "changed": 57,
+            "computed": 57,
+            "cpu_s": 0.031953794000000535,
+            "edges": 132,
+            "exits": [],
+            "manifest": "7a062411ecda60b761d78e5a02a7b3ed65b8504392781fb059a3b7449a808208",
+            "mutants_held": 228,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 57,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "14.1.0"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              2,
+              118
+            ],
+            "changed": 105,
+            "computed": 61,
+            "cpu_s": 0.018315454000000564,
+            "edges": 131,
+            "exits": [],
+            "manifest": "1a99f2f04d96411238379485e36623a19b0158d9446796e6d85d58746023f441",
+            "mutants_held": 244,
+            "removed": 48,
+            "reused": 0,
+            "rev": 2,
+            "roots": 61,
+            "stale_held": 57,
+            "status": "installed",
+            "tag": "14.1.1"
+          },
+          {
+            "affected": 0,
+            "cardinality": [
+              3,
+              179
+            ],
+            "changed": 0,
+            "computed": 0,
+            "cpu_s": 0.01445696100000049,
+            "edges": 137,
+            "exits": [
+              77,
+              93
+            ],
+            "manifest": "257bfa1eeacfa4d8222e2c50f9d2f8d15ef07e96adee46eaa87839f3b6cfa3b4",
+            "mutants_held": 244,
+            "removed": 0,
+            "reused": 61,
+            "rev": 3,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "reuse",
+            "tag": "15.0.0"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              4,
+              240
+            ],
+            "changed": 25,
+            "computed": 61,
+            "cpu_s": 0.013106222999999417,
+            "edges": 137,
+            "exits": [],
+            "manifest": "658928bef2455826a883322110547971bb4cf20302cbc79d554149dae27e18a8",
+            "mutants_held": 244,
+            "removed": 10,
+            "reused": 0,
+            "rev": 4,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.1.0"
+          },
+          {
+            "affected": 59,
+            "cardinality": [
+              5,
+              299
+            ],
+            "changed": 84,
+            "computed": 59,
+            "cpu_s": 0.0083231210000001,
+            "edges": 135,
+            "exits": [],
+            "manifest": "7a7d39cda8a03930e578f1dbb724e055771901842eca239e03b01e19da946a64",
+            "mutants_held": 236,
+            "removed": 39,
+            "reused": 0,
+            "rev": 5,
+            "roots": 59,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.2.0"
+          },
+          {
+            "affected": 64,
+            "cardinality": [
+              6,
+              363
+            ],
+            "changed": 97,
+            "computed": 64,
+            "cpu_s": 0.009113450000000078,
+            "edges": 140,
+            "exits": [],
+            "manifest": "4216c9689e2f80812a51abde30731dbbf5f36d404fda3945bb50f10973336361",
+            "mutants_held": 256,
+            "removed": 43,
+            "reused": 0,
+            "rev": 6,
+            "roots": 64,
+            "stale_held": 59,
+            "status": "installed",
+            "tag": "16.0.0"
+          }
+        ],
+        "wall_s": 0.11612718700001778
+      },
+      "astral-sh/ruff": {
+        "child_cpu_s": 0.146982,
+        "cpu_s": 0.7915031469999998,
+        "revisions": [
+          {
+            "affected": 472,
+            "cardinality": [
+              1,
+              472
+            ],
+            "changed": 472,
+            "computed": 472,
+            "cpu_s": 0.07325649399999978,
+            "edges": 1463,
+            "exits": [],
+            "manifest": "c0f74e5ade63130b7c2b2d2132af50a6178b0ff64cdf9016797103feb9eaf21a",
+            "mutants_held": 1888,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 472,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "0.11.0"
+          },
+          {
+            "affected": 475,
+            "cardinality": [
+              2,
+              947
+            ],
+            "changed": 281,
+            "computed": 475,
+            "cpu_s": 0.10350789599999999,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "a69c659cb7af63f9d2aff6c6b6907fd9ea1a1dad993e0cac6878cf9f365891c9",
+            "mutants_held": 1900,
+            "removed": 70,
+            "reused": 0,
+            "rev": 2,
+            "roots": 475,
+            "stale_held": 472,
+            "status": "installed",
+            "tag": "0.11.1"
+          },
+          {
+            "affected": 0,
+            "cardinality": [
+              3,
+              1422
+            ],
+            "changed": 0,
+            "computed": 0,
+            "cpu_s": 0.07879858600000045,
+            "edges": 1496,
+            "exits": [
+              77,
+              93
+            ],
+            "manifest": "231d637c1c42e1c50eb54419fae9f56d664459bcfacebd4b03ee93efa83fc6b4",
+            "mutants_held": 1900,
+            "removed": 0,
+            "reused": 475,
+            "rev": 3,
+            "roots": 475,
+            "stale_held": 475,
+            "status": "reuse",
+            "tag": "0.11.2"
+          },
+          {
+            "affected": 477,
+            "cardinality": [
+              4,
+              1899
+            ],
+            "changed": 72,
+            "computed": 477,
+            "cpu_s": 0.15244605300000025,
+            "edges": 1512,
+            "exits": [],
+            "manifest": "2e0c7a62228173e3fdb15f359a4f91764c8e667a804139ce870f7a462975998a",
+            "mutants_held": 1908,
+            "removed": 12,
+            "reused": 0,
+            "rev": 4,
+            "roots": 477,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.3"
+          },
+          {
+            "affected": 478,
+            "cardinality": [
+              5,
+              2377
+            ],
+            "changed": 29,
+            "computed": 478,
+            "cpu_s": 0.10485944199999953,
+            "edges": 1514,
+            "exits": [],
+            "manifest": "01d7a8584fe30fa3e52d2c75d37d3866490441e7064040c49cac3bed9a6ea44b",
+            "mutants_held": 1912,
+            "removed": 7,
+            "reused": 0,
+            "rev": 5,
+            "roots": 478,
+            "stale_held": 477,
+            "status": "installed",
+            "tag": "0.11.4"
+          },
+          {
+            "affected": 478,
+            "cardinality": [
+              6,
+              2855
+            ],
+            "changed": 68,
+            "computed": 478,
+            "cpu_s": 0.10590605699999944,
+            "edges": 1517,
+            "exits": [],
+            "manifest": "dc8f28da12663a56918e326d0adc8148701a887f340a327a51682a447de4f933",
+            "mutants_held": 1912,
+            "removed": 15,
+            "reused": 0,
+            "rev": 6,
+            "roots": 478,
+            "stale_held": 478,
+            "status": "installed",
+            "tag": "0.11.5"
+          }
+        ],
+        "wall_s": 0.7915812740000092
+      }
+    },
+    "sha256": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+    "sqlite_bytes": 2478080
+  },
+  "reverse-affected": {
+    "final_render": {
+      "cpu_s": 0.00685953500000025,
+      "wall_s": 0.006860721000009562
+    },
+    "repositories": {
+      "BurntSushi/ripgrep": {
+        "child_cpu_s": 0.0,
+        "cpu_s": 0.0843787779999996,
+        "revisions": [
+          {
+            "affected": 57,
+            "cardinality": [
+              1,
+              57
+            ],
+            "changed": 57,
+            "computed": 57,
+            "cpu_s": 0.010412554000000185,
+            "edges": 132,
+            "exits": [],
+            "manifest": "7a062411ecda60b761d78e5a02a7b3ed65b8504392781fb059a3b7449a808208",
+            "mutants_held": 228,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 57,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "14.1.0"
+          },
+          {
+            "affected": 57,
+            "cardinality": [
+              2,
+              118
+            ],
+            "changed": 105,
+            "computed": 57,
+            "cpu_s": 0.01507295399999986,
+            "edges": 131,
+            "exits": [],
+            "manifest": "1a99f2f04d96411238379485e36623a19b0158d9446796e6d85d58746023f441",
+            "mutants_held": 244,
+            "removed": 48,
+            "reused": 4,
+            "rev": 2,
+            "roots": 61,
+            "stale_held": 57,
+            "status": "installed",
+            "tag": "14.1.1"
+          },
+          {
+            "affected": 60,
+            "cardinality": [
+              3,
+              179
+            ],
+            "changed": 114,
+            "computed": 60,
+            "cpu_s": 0.021005104999999524,
+            "edges": 137,
+            "exits": [],
+            "manifest": "257bfa1eeacfa4d8222e2c50f9d2f8d15ef07e96adee46eaa87839f3b6cfa3b4",
+            "mutants_held": 244,
+            "removed": 54,
+            "reused": 1,
+            "rev": 3,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.0.0"
+          },
+          {
+            "affected": 22,
+            "cardinality": [
+              4,
+              240
+            ],
+            "changed": 25,
+            "computed": 22,
+            "cpu_s": 0.008232928000000861,
+            "edges": 137,
+            "exits": [],
+            "manifest": "658928bef2455826a883322110547971bb4cf20302cbc79d554149dae27e18a8",
+            "mutants_held": 244,
+            "removed": 10,
+            "reused": 39,
+            "rev": 4,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.1.0"
+          },
+          {
+            "affected": 48,
+            "cardinality": [
+              5,
+              299
+            ],
+            "changed": 84,
+            "computed": 48,
+            "cpu_s": 0.010094689000000656,
+            "edges": 135,
+            "exits": [],
+            "manifest": "7a7d39cda8a03930e578f1dbb724e055771901842eca239e03b01e19da946a64",
+            "mutants_held": 236,
+            "removed": 39,
+            "reused": 11,
+            "rev": 5,
+            "roots": 59,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.2.0"
+          },
+          {
+            "affected": 54,
+            "cardinality": [
+              6,
+              363
+            ],
+            "changed": 97,
+            "computed": 54,
+            "cpu_s": 0.016702785999999747,
+            "edges": 140,
+            "exits": [],
+            "manifest": "4216c9689e2f80812a51abde30731dbbf5f36d404fda3945bb50f10973336361",
+            "mutants_held": 256,
+            "removed": 43,
+            "reused": 10,
+            "rev": 6,
+            "roots": 64,
+            "stale_held": 59,
+            "status": "installed",
+            "tag": "16.0.0"
+          }
+        ],
+        "wall_s": 0.08578408000005311
+      },
+      "astral-sh/ruff": {
+        "child_cpu_s": 0.0,
+        "cpu_s": 0.5165092710000003,
+        "revisions": [
+          {
+            "affected": 472,
+            "cardinality": [
+              1,
+              472
+            ],
+            "changed": 472,
+            "computed": 472,
+            "cpu_s": 0.0856028250000005,
+            "edges": 1463,
+            "exits": [],
+            "manifest": "c0f74e5ade63130b7c2b2d2132af50a6178b0ff64cdf9016797103feb9eaf21a",
+            "mutants_held": 1888,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 472,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "0.11.0"
+          },
+          {
+            "affected": 304,
+            "cardinality": [
+              2,
+              947
+            ],
+            "changed": 281,
+            "computed": 304,
+            "cpu_s": 0.08129165199999999,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "a69c659cb7af63f9d2aff6c6b6907fd9ea1a1dad993e0cac6878cf9f365891c9",
+            "mutants_held": 1900,
+            "removed": 70,
+            "reused": 171,
+            "rev": 2,
+            "roots": 475,
+            "stale_held": 472,
+            "status": "installed",
+            "tag": "0.11.1"
+          },
+          {
+            "affected": 8,
+            "cardinality": [
+              3,
+              1422
+            ],
+            "changed": 11,
+            "computed": 8,
+            "cpu_s": 0.07764368199999971,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "231d637c1c42e1c50eb54419fae9f56d664459bcfacebd4b03ee93efa83fc6b4",
+            "mutants_held": 1900,
+            "removed": 3,
+            "reused": 467,
+            "rev": 3,
+            "roots": 475,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.2"
+          },
+          {
+            "affected": 111,
+            "cardinality": [
+              4,
+              1899
+            ],
+            "changed": 72,
+            "computed": 111,
+            "cpu_s": 0.0840130720000003,
+            "edges": 1512,
+            "exits": [],
+            "manifest": "2e0c7a62228173e3fdb15f359a4f91764c8e667a804139ce870f7a462975998a",
+            "mutants_held": 1908,
+            "removed": 12,
+            "reused": 366,
+            "rev": 4,
+            "roots": 477,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.3"
+          },
+          {
+            "affected": 34,
+            "cardinality": [
+              5,
+              2377
+            ],
+            "changed": 29,
+            "computed": 34,
+            "cpu_s": 0.08381470800000024,
+            "edges": 1514,
+            "exits": [],
+            "manifest": "01d7a8584fe30fa3e52d2c75d37d3866490441e7064040c49cac3bed9a6ea44b",
+            "mutants_held": 1912,
+            "removed": 7,
+            "reused": 444,
+            "rev": 5,
+            "roots": 478,
+            "stale_held": 477,
+            "status": "installed",
+            "tag": "0.11.4"
+          },
+          {
+            "affected": 82,
+            "cardinality": [
+              6,
+              2855
+            ],
+            "changed": 68,
+            "computed": 82,
+            "cpu_s": 0.08498675299999991,
+            "edges": 1517,
+            "exits": [],
+            "manifest": "dc8f28da12663a56918e326d0adc8148701a887f340a327a51682a447de4f933",
+            "mutants_held": 1912,
+            "removed": 15,
+            "reused": 396,
+            "rev": 6,
+            "roots": 478,
+            "stale_held": 478,
+            "status": "installed",
+            "tag": "0.11.5"
+          }
+        ],
+        "wall_s": 0.5166447290000065
+      }
+    },
+    "sha256": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+    "sqlite_bytes": 2478080
+  },
+  "reverse-bitset": {
+    "final_render": {
+      "cpu_s": 0.007886323999999334,
+      "wall_s": 0.007889089000002514
+    },
+    "repositories": {
+      "BurntSushi/ripgrep": {
+        "child_cpu_s": 0.0,
+        "cpu_s": 0.08275010300000041,
+        "revisions": [
+          {
+            "affected": 57,
+            "cardinality": [
+              1,
+              57
+            ],
+            "changed": 57,
+            "computed": 57,
+            "cpu_s": 0.011538231000000287,
+            "edges": 132,
+            "exits": [],
+            "manifest": "7a062411ecda60b761d78e5a02a7b3ed65b8504392781fb059a3b7449a808208",
+            "mutants_held": 228,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 57,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "14.1.0"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              2,
+              118
+            ],
+            "changed": 105,
+            "computed": 61,
+            "cpu_s": 0.01639424999999939,
+            "edges": 131,
+            "exits": [],
+            "manifest": "1a99f2f04d96411238379485e36623a19b0158d9446796e6d85d58746023f441",
+            "mutants_held": 244,
+            "removed": 48,
+            "reused": 0,
+            "rev": 2,
+            "roots": 61,
+            "stale_held": 57,
+            "status": "installed",
+            "tag": "14.1.1"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              3,
+              179
+            ],
+            "changed": 114,
+            "computed": 61,
+            "cpu_s": 0.01903087300000017,
+            "edges": 137,
+            "exits": [],
+            "manifest": "257bfa1eeacfa4d8222e2c50f9d2f8d15ef07e96adee46eaa87839f3b6cfa3b4",
+            "mutants_held": 244,
+            "removed": 54,
+            "reused": 0,
+            "rev": 3,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.0.0"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              4,
+              240
+            ],
+            "changed": 25,
+            "computed": 61,
+            "cpu_s": 0.0128689409999998,
+            "edges": 137,
+            "exits": [],
+            "manifest": "658928bef2455826a883322110547971bb4cf20302cbc79d554149dae27e18a8",
+            "mutants_held": 244,
+            "removed": 10,
+            "reused": 0,
+            "rev": 4,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.1.0"
+          },
+          {
+            "affected": 59,
+            "cardinality": [
+              5,
+              299
+            ],
+            "changed": 84,
+            "computed": 59,
+            "cpu_s": 0.010651889000000025,
+            "edges": 135,
+            "exits": [],
+            "manifest": "7a7d39cda8a03930e578f1dbb724e055771901842eca239e03b01e19da946a64",
+            "mutants_held": 236,
+            "removed": 39,
+            "reused": 0,
+            "rev": 5,
+            "roots": 59,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.2.0"
+          },
+          {
+            "affected": 64,
+            "cardinality": [
+              6,
+              363
+            ],
+            "changed": 97,
+            "computed": 64,
+            "cpu_s": 0.008912484000000553,
+            "edges": 140,
+            "exits": [],
+            "manifest": "4216c9689e2f80812a51abde30731dbbf5f36d404fda3945bb50f10973336361",
+            "mutants_held": 256,
+            "removed": 43,
+            "reused": 0,
+            "rev": 6,
+            "roots": 64,
+            "stale_held": 59,
+            "status": "installed",
+            "tag": "16.0.0"
+          }
+        ],
+        "wall_s": 0.08275384199998825
+      },
+      "astral-sh/ruff": {
+        "child_cpu_s": 0.0,
+        "cpu_s": 0.6193836350000002,
+        "revisions": [
+          {
+            "affected": 472,
+            "cardinality": [
+              1,
+              472
+            ],
+            "changed": 472,
+            "computed": 472,
+            "cpu_s": 0.08191358299999996,
+            "edges": 1463,
+            "exits": [],
+            "manifest": "c0f74e5ade63130b7c2b2d2132af50a6178b0ff64cdf9016797103feb9eaf21a",
+            "mutants_held": 1888,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 472,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "0.11.0"
+          },
+          {
+            "affected": 475,
+            "cardinality": [
+              2,
+              947
+            ],
+            "changed": 281,
+            "computed": 475,
+            "cpu_s": 0.11618094300000026,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "a69c659cb7af63f9d2aff6c6b6907fd9ea1a1dad993e0cac6878cf9f365891c9",
+            "mutants_held": 1900,
+            "removed": 70,
+            "reused": 0,
+            "rev": 2,
+            "roots": 475,
+            "stale_held": 472,
+            "status": "installed",
+            "tag": "0.11.1"
+          },
+          {
+            "affected": 475,
+            "cardinality": [
+              3,
+              1422
+            ],
+            "changed": 11,
+            "computed": 475,
+            "cpu_s": 0.10293750299999971,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "231d637c1c42e1c50eb54419fae9f56d664459bcfacebd4b03ee93efa83fc6b4",
+            "mutants_held": 1900,
+            "removed": 3,
+            "reused": 0,
+            "rev": 3,
+            "roots": 475,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.2"
+          },
+          {
+            "affected": 477,
+            "cardinality": [
+              4,
+              1899
+            ],
+            "changed": 72,
+            "computed": 477,
+            "cpu_s": 0.09101128699999972,
+            "edges": 1512,
+            "exits": [],
+            "manifest": "2e0c7a62228173e3fdb15f359a4f91764c8e667a804139ce870f7a462975998a",
+            "mutants_held": 1908,
+            "removed": 12,
+            "reused": 0,
+            "rev": 4,
+            "roots": 477,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.3"
+          },
+          {
+            "affected": 478,
+            "cardinality": [
+              5,
+              2377
+            ],
+            "changed": 29,
+            "computed": 478,
+            "cpu_s": 0.08426131399999992,
+            "edges": 1514,
+            "exits": [],
+            "manifest": "01d7a8584fe30fa3e52d2c75d37d3866490441e7064040c49cac3bed9a6ea44b",
+            "mutants_held": 1912,
+            "removed": 7,
+            "reused": 0,
+            "rev": 5,
+            "roots": 478,
+            "stale_held": 477,
+            "status": "installed",
+            "tag": "0.11.4"
+          },
+          {
+            "affected": 478,
+            "cardinality": [
+              6,
+              2855
+            ],
+            "changed": 68,
+            "computed": 478,
+            "cpu_s": 0.11791977099999951,
+            "edges": 1517,
+            "exits": [],
+            "manifest": "dc8f28da12663a56918e326d0adc8148701a887f340a327a51682a447de4f933",
+            "mutants_held": 1912,
+            "removed": 15,
+            "reused": 0,
+            "rev": 6,
+            "roots": 478,
+            "stale_held": 478,
+            "status": "installed",
+            "tag": "0.11.5"
+          }
+        ],
+        "wall_s": 0.6194241260000695
+      }
+    },
+    "sha256": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+    "sqlite_bytes": 2478080
+  },
+  "reverse-dfs": {
+    "final_render": {
+      "cpu_s": 0.01650288100000008,
+      "wall_s": 0.01650522400001364
+    },
+    "repositories": {
+      "BurntSushi/ripgrep": {
+        "child_cpu_s": 0.0,
+        "cpu_s": 0.09358892700000032,
+        "revisions": [
+          {
+            "affected": 57,
+            "cardinality": [
+              1,
+              57
+            ],
+            "changed": 57,
+            "computed": 57,
+            "cpu_s": 0.011832867999999941,
+            "edges": 132,
+            "exits": [],
+            "manifest": "7a062411ecda60b761d78e5a02a7b3ed65b8504392781fb059a3b7449a808208",
+            "mutants_held": 228,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 57,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "14.1.0"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              2,
+              118
+            ],
+            "changed": 105,
+            "computed": 61,
+            "cpu_s": 0.01736386500000009,
+            "edges": 131,
+            "exits": [],
+            "manifest": "1a99f2f04d96411238379485e36623a19b0158d9446796e6d85d58746023f441",
+            "mutants_held": 244,
+            "removed": 48,
+            "reused": 0,
+            "rev": 2,
+            "roots": 61,
+            "stale_held": 57,
+            "status": "installed",
+            "tag": "14.1.1"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              3,
+              179
+            ],
+            "changed": 114,
+            "computed": 61,
+            "cpu_s": 0.015526486000000173,
+            "edges": 137,
+            "exits": [],
+            "manifest": "257bfa1eeacfa4d8222e2c50f9d2f8d15ef07e96adee46eaa87839f3b6cfa3b4",
+            "mutants_held": 244,
+            "removed": 54,
+            "reused": 0,
+            "rev": 3,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.0.0"
+          },
+          {
+            "affected": 61,
+            "cardinality": [
+              4,
+              240
+            ],
+            "changed": 25,
+            "computed": 61,
+            "cpu_s": 0.014621199999999668,
+            "edges": 137,
+            "exits": [],
+            "manifest": "658928bef2455826a883322110547971bb4cf20302cbc79d554149dae27e18a8",
+            "mutants_held": 244,
+            "removed": 10,
+            "reused": 0,
+            "rev": 4,
+            "roots": 61,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.1.0"
+          },
+          {
+            "affected": 59,
+            "cardinality": [
+              5,
+              299
+            ],
+            "changed": 84,
+            "computed": 59,
+            "cpu_s": 0.014111671000000214,
+            "edges": 135,
+            "exits": [],
+            "manifest": "7a7d39cda8a03930e578f1dbb724e055771901842eca239e03b01e19da946a64",
+            "mutants_held": 236,
+            "removed": 39,
+            "reused": 0,
+            "rev": 5,
+            "roots": 59,
+            "stale_held": 61,
+            "status": "installed",
+            "tag": "15.2.0"
+          },
+          {
+            "affected": 64,
+            "cardinality": [
+              6,
+              363
+            ],
+            "changed": 97,
+            "computed": 64,
+            "cpu_s": 0.01636547799999999,
+            "edges": 140,
+            "exits": [],
+            "manifest": "4216c9689e2f80812a51abde30731dbbf5f36d404fda3945bb50f10973336361",
+            "mutants_held": 256,
+            "removed": 43,
+            "reused": 0,
+            "rev": 6,
+            "roots": 64,
+            "stale_held": 59,
+            "status": "installed",
+            "tag": "16.0.0"
+          }
+        ],
+        "wall_s": 0.09360364999997728
+      },
+      "astral-sh/ruff": {
+        "child_cpu_s": 0.0,
+        "cpu_s": 0.6787977519999999,
+        "revisions": [
+          {
+            "affected": 472,
+            "cardinality": [
+              1,
+              472
+            ],
+            "changed": 472,
+            "computed": 472,
+            "cpu_s": 0.11852171700000014,
+            "edges": 1463,
+            "exits": [],
+            "manifest": "c0f74e5ade63130b7c2b2d2132af50a6178b0ff64cdf9016797103feb9eaf21a",
+            "mutants_held": 1888,
+            "removed": 0,
+            "reused": 0,
+            "rev": 1,
+            "roots": 472,
+            "stale_held": 0,
+            "status": "installed",
+            "tag": "0.11.0"
+          },
+          {
+            "affected": 475,
+            "cardinality": [
+              2,
+              947
+            ],
+            "changed": 281,
+            "computed": 475,
+            "cpu_s": 0.12444536200000034,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "a69c659cb7af63f9d2aff6c6b6907fd9ea1a1dad993e0cac6878cf9f365891c9",
+            "mutants_held": 1900,
+            "removed": 70,
+            "reused": 0,
+            "rev": 2,
+            "roots": 475,
+            "stale_held": 472,
+            "status": "installed",
+            "tag": "0.11.1"
+          },
+          {
+            "affected": 475,
+            "cardinality": [
+              3,
+              1422
+            ],
+            "changed": 11,
+            "computed": 475,
+            "cpu_s": 0.09933999199999999,
+            "edges": 1496,
+            "exits": [],
+            "manifest": "231d637c1c42e1c50eb54419fae9f56d664459bcfacebd4b03ee93efa83fc6b4",
+            "mutants_held": 1900,
+            "removed": 3,
+            "reused": 0,
+            "rev": 3,
+            "roots": 475,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.2"
+          },
+          {
+            "affected": 477,
+            "cardinality": [
+              4,
+              1899
+            ],
+            "changed": 72,
+            "computed": 477,
+            "cpu_s": 0.10038683500000012,
+            "edges": 1512,
+            "exits": [],
+            "manifest": "2e0c7a62228173e3fdb15f359a4f91764c8e667a804139ce870f7a462975998a",
+            "mutants_held": 1908,
+            "removed": 12,
+            "reused": 0,
+            "rev": 4,
+            "roots": 477,
+            "stale_held": 475,
+            "status": "installed",
+            "tag": "0.11.3"
+          },
+          {
+            "affected": 478,
+            "cardinality": [
+              5,
+              2377
+            ],
+            "changed": 29,
+            "computed": 478,
+            "cpu_s": 0.10256261199999983,
+            "edges": 1514,
+            "exits": [],
+            "manifest": "01d7a8584fe30fa3e52d2c75d37d3866490441e7064040c49cac3bed9a6ea44b",
+            "mutants_held": 1912,
+            "removed": 7,
+            "reused": 0,
+            "rev": 5,
+            "roots": 478,
+            "stale_held": 477,
+            "status": "installed",
+            "tag": "0.11.4"
+          },
+          {
+            "affected": 478,
+            "cardinality": [
+              6,
+              2855
+            ],
+            "changed": 68,
+            "computed": 478,
+            "cpu_s": 0.11484642800000033,
+            "edges": 1517,
+            "exits": [],
+            "manifest": "dc8f28da12663a56918e326d0adc8148701a887f340a327a51682a447de4f933",
+            "mutants_held": 1912,
+            "removed": 15,
+            "reused": 0,
+            "rev": 6,
+            "roots": 478,
+            "stale_held": 478,
+            "status": "installed",
+            "tag": "0.11.5"
+          }
+        ],
+        "wall_s": 0.6817295399999921
+      }
+    },
+    "sha256": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+    "sqlite_bytes": 2478080
+  }
+}

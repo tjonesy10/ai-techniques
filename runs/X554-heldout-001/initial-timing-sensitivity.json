@@ -1,0 +1,398 @@
+{
+  "median": {
+    "forward": {
+      "BurntSushi/ripgrep": {
+        "cpu_s": {
+          "affected": 0.09456981900000017,
+          "bitset": 0.09678953099999998,
+          "dfs": 0.08879604099999999
+        },
+        "reduction": -0.06502292146110622
+      },
+      "astral-sh/ruff": {
+        "cpu_s": {
+          "affected": 0.6805075030000001,
+          "bitset": 0.834799093,
+          "dfs": 0.649200047
+        },
+        "reduction": -0.04822466687221305
+      }
+    },
+    "reverse": {
+      "BurntSushi/ripgrep": {
+        "cpu_s": {
+          "affected": 0.08482554500000017,
+          "bitset": 0.07916375199999948,
+          "dfs": 0.07693059700000049
+        },
+        "reduction": -0.10262429134664885
+      },
+      "astral-sh/ruff": {
+        "cpu_s": {
+          "affected": 0.5172512750000005,
+          "bitset": 0.567727546,
+          "dfs": 0.6058393740000003
+        },
+        "reduction": 0.08890932165549625
+      }
+    }
+  },
+  "note": "Post hoc timing sensitivity only; five full repeats of unchanged protocol, not a new holdout or replacement of primary gate.",
+  "repeats": [
+    {
+      "cpu_s": {
+        "forward-affected": {
+          "BurntSushi/ripgrep": 0.09456981900000017,
+          "astral-sh/ruff": 0.6805075030000001
+        },
+        "forward-bitset": {
+          "BurntSushi/ripgrep": 0.06365782300000011,
+          "astral-sh/ruff": 0.5633281419999997
+        },
+        "forward-dfs": {
+          "BurntSushi/ripgrep": 0.07608282600000002,
+          "astral-sh/ruff": 0.604640871
+        },
+        "recovery-affected": {
+          "BurntSushi/ripgrep": 0.15020401200000016,
+          "astral-sh/ruff": 0.5771247200000004
+        },
+        "recovery-bitset": {
+          "BurntSushi/ripgrep": 0.1006493470000005,
+          "astral-sh/ruff": 0.710488374000001
+        },
+        "recovery-dfs": {
+          "BurntSushi/ripgrep": 0.097894387,
+          "astral-sh/ruff": 0.6294020739999999
+        },
+        "reverse-affected": {
+          "BurntSushi/ripgrep": 0.08482554500000017,
+          "astral-sh/ruff": 0.47415142600000015
+        },
+        "reverse-bitset": {
+          "BurntSushi/ripgrep": 0.0637238090000003,
+          "astral-sh/ruff": 0.567727546
+        },
+        "reverse-dfs": {
+          "BurntSushi/ripgrep": 0.05076082499999979,
+          "astral-sh/ruff": 0.6058393740000003
+        }
+      },
+      "economic_gate": false,
+      "economic_reduction": {
+        "forward": {
+          "BurntSushi/ripgrep": -0.48559618509102953,
+          "astral-sh/ruff": -0.2080126169162706
+        },
+        "reverse": {
+          "BurntSushi/ripgrep": -0.6710828675459968,
+          "astral-sh/ruff": 0.1648257525274277
+        }
+      },
+      "gates": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "number": 1,
+      "trace_hashes": {
+        "forward-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "forward-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "forward-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f"
+      }
+    },
+    {
+      "cpu_s": {
+        "forward-affected": {
+          "BurntSushi/ripgrep": 0.050793924999999795,
+          "astral-sh/ruff": 0.6355734319999997
+        },
+        "forward-bitset": {
+          "BurntSushi/ripgrep": 0.11744452900000013,
+          "astral-sh/ruff": 0.834799093
+        },
+        "forward-dfs": {
+          "BurntSushi/ripgrep": 0.128506288,
+          "astral-sh/ruff": 1.342367749
+        },
+        "recovery-affected": {
+          "BurntSushi/ripgrep": 0.18406769599999928,
+          "astral-sh/ruff": 0.5456667839999993
+        },
+        "recovery-bitset": {
+          "BurntSushi/ripgrep": 0.09562566299999946,
+          "astral-sh/ruff": 0.6581941989999992
+        },
+        "recovery-dfs": {
+          "BurntSushi/ripgrep": 0.1188566479999998,
+          "astral-sh/ruff": 0.5585753790000001
+        },
+        "reverse-affected": {
+          "BurntSushi/ripgrep": 0.05352630900000044,
+          "astral-sh/ruff": 0.46842726499999987
+        },
+        "reverse-bitset": {
+          "BurntSushi/ripgrep": 0.07916375199999948,
+          "astral-sh/ruff": 0.5343182759999996
+        },
+        "reverse-dfs": {
+          "BurntSushi/ripgrep": 0.16745956000000017,
+          "astral-sh/ruff": 0.52951075
+        }
+      },
+      "economic_gate": false,
+      "economic_reduction": {
+        "forward": {
+          "BurntSushi/ripgrep": 0.567507099457994,
+          "astral-sh/ruff": 0.23865102714001185
+        },
+        "reverse": {
+          "BurntSushi/ripgrep": 0.32385330851927296,
+          "astral-sh/ruff": 0.11535834730456396
+        }
+      },
+      "gates": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "number": 2,
+      "trace_hashes": {
+        "forward-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "forward-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "forward-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f"
+      }
+    },
+    {
+      "cpu_s": {
+        "forward-affected": {
+          "BurntSushi/ripgrep": 0.14144316000000012,
+          "astral-sh/ruff": 1.23080875
+        },
+        "forward-bitset": {
+          "BurntSushi/ripgrep": 0.09678953099999998,
+          "astral-sh/ruff": 0.8722467160000001
+        },
+        "forward-dfs": {
+          "BurntSushi/ripgrep": 0.082412622,
+          "astral-sh/ruff": 0.649200047
+        },
+        "recovery-affected": {
+          "BurntSushi/ripgrep": 0.1541392380000003,
+          "astral-sh/ruff": 0.79426207
+        },
+        "recovery-bitset": {
+          "BurntSushi/ripgrep": 0.09646671499999883,
+          "astral-sh/ruff": 1.0082984020000003
+        },
+        "recovery-dfs": {
+          "BurntSushi/ripgrep": 0.24713696999999973,
+          "astral-sh/ruff": 1.0950397540000003
+        },
+        "reverse-affected": {
+          "BurntSushi/ripgrep": 0.10819364800000031,
+          "astral-sh/ruff": 0.7466520700000006
+        },
+        "reverse-bitset": {
+          "BurntSushi/ripgrep": 0.08427472899999966,
+          "astral-sh/ruff": 0.49529078299999973
+        },
+        "reverse-dfs": {
+          "BurntSushi/ripgrep": 0.06244413099999946,
+          "astral-sh/ruff": 0.7637898069999998
+        }
+      },
+      "economic_gate": false,
+      "economic_reduction": {
+        "forward": {
+          "BurntSushi/ripgrep": -0.7162803047329342,
+          "astral-sh/ruff": -0.8958851831383186
+        },
+        "reverse": {
+          "BurntSushi/ripgrep": -0.7326471882521872,
+          "astral-sh/ruff": -0.5075024523523204
+        }
+      },
+      "gates": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "number": 3,
+      "trace_hashes": {
+        "forward-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "forward-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "forward-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f"
+      }
+    },
+    {
+      "cpu_s": {
+        "forward-affected": {
+          "BurntSushi/ripgrep": 0.13580730700000032,
+          "astral-sh/ruff": 1.105024812
+        },
+        "forward-bitset": {
+          "BurntSushi/ripgrep": 0.220736885,
+          "astral-sh/ruff": 0.860078187
+        },
+        "forward-dfs": {
+          "BurntSushi/ripgrep": 0.15851646500000005,
+          "astral-sh/ruff": 1.4553415459999999
+        },
+        "recovery-affected": {
+          "BurntSushi/ripgrep": 0.15903075000000108,
+          "astral-sh/ruff": 0.657607363
+        },
+        "recovery-bitset": {
+          "BurntSushi/ripgrep": 0.13422066300000024,
+          "astral-sh/ruff": 0.8247577810000007
+        },
+        "recovery-dfs": {
+          "BurntSushi/ripgrep": 0.12367004900000018,
+          "astral-sh/ruff": 0.7742726609999998
+        },
+        "reverse-affected": {
+          "BurntSushi/ripgrep": 0.12553743400000084,
+          "astral-sh/ruff": 0.807288045
+        },
+        "reverse-bitset": {
+          "BurntSushi/ripgrep": 0.10479077199999942,
+          "astral-sh/ruff": 0.885347885999999
+        },
+        "reverse-dfs": {
+          "BurntSushi/ripgrep": 0.07693059700000049,
+          "astral-sh/ruff": 0.8038610340000005
+        }
+      },
+      "economic_gate": false,
+      "economic_reduction": {
+        "forward": {
+          "BurntSushi/ripgrep": 0.14326056286960298,
+          "astral-sh/ruff": -0.2847957647366772
+        },
+        "reverse": {
+          "BurntSushi/ripgrep": -0.6318271129496114,
+          "astral-sh/ruff": -0.004263188356010472
+        }
+      },
+      "gates": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "number": 4,
+      "trace_hashes": {
+        "forward-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "forward-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "forward-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f"
+      }
+    },
+    {
+      "cpu_s": {
+        "forward-affected": {
+          "BurntSushi/ripgrep": 0.055945820999999896,
+          "astral-sh/ruff": 0.654391079
+        },
+        "forward-bitset": {
+          "BurntSushi/ripgrep": 0.08859768900000009,
+          "astral-sh/ruff": 0.7985949530000002
+        },
+        "forward-dfs": {
+          "BurntSushi/ripgrep": 0.08879604099999999,
+          "astral-sh/ruff": 0.6407928589999999
+        },
+        "recovery-affected": {
+          "BurntSushi/ripgrep": 0.07246520300000048,
+          "astral-sh/ruff": 0.8781397420000001
+        },
+        "recovery-bitset": {
+          "BurntSushi/ripgrep": 0.09755036600000078,
+          "astral-sh/ruff": 0.7871518409999998
+        },
+        "recovery-dfs": {
+          "BurntSushi/ripgrep": 0.07979880899999948,
+          "astral-sh/ruff": 0.7186131169999994
+        },
+        "reverse-affected": {
+          "BurntSushi/ripgrep": 0.06858854300000061,
+          "astral-sh/ruff": 0.5172512750000005
+        },
+        "reverse-bitset": {
+          "BurntSushi/ripgrep": 0.06135559500000021,
+          "astral-sh/ruff": 0.6513088960000002
+        },
+        "reverse-dfs": {
+          "BurntSushi/ripgrep": 0.08908224599999981,
+          "astral-sh/ruff": 0.4972830880000001
+        }
+      },
+      "economic_gate": false,
+      "economic_reduction": {
+        "forward": {
+          "BurntSushi/ripgrep": 0.368540854378269,
+          "astral-sh/ruff": -0.02122092936744191
+        },
+        "reverse": {
+          "BurntSushi/ripgrep": -0.11788571197134323,
+          "astral-sh/ruff": -0.04015456684905461
+        }
+      },
+      "gates": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "number": 5,
+      "trace_hashes": {
+        "forward-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "forward-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "forward-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "recovery-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-affected": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-bitset": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f",
+        "reverse-dfs": "d07157841886682c9077f707c2dd910d6a0bc92d1990a6d32082aa0bb140c04f"
+      }
+    }
+  ]
+}

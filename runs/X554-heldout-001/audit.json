@@ -1,0 +1,343 @@
+{
+  "actual_exits": 12,
+  "changes": {
+    "BurntSushi/ripgrep": [
+      {
+        "affected": 57,
+        "body_changed": 57,
+        "cardinality": [
+          1,
+          57
+        ],
+        "changed": 57,
+        "edges": 132,
+        "max_root_fanout": 16,
+        "mutants": 228,
+        "removed": 0,
+        "roots": 57,
+        "stale": 0,
+        "tag": "14.1.0",
+        "unchanged": 0
+      },
+      {
+        "affected": 57,
+        "body_changed": 57,
+        "cardinality": [
+          2,
+          118
+        ],
+        "changed": 105,
+        "edges": 131,
+        "max_root_fanout": 16,
+        "mutants": 244,
+        "removed": 48,
+        "roots": 61,
+        "stale": 57,
+        "tag": "14.1.1",
+        "unchanged": 4
+      },
+      {
+        "affected": 60,
+        "body_changed": 60,
+        "cardinality": [
+          3,
+          179
+        ],
+        "changed": 114,
+        "edges": 137,
+        "max_root_fanout": 19,
+        "mutants": 244,
+        "removed": 54,
+        "roots": 61,
+        "stale": 61,
+        "tag": "15.0.0",
+        "unchanged": 1
+      },
+      {
+        "affected": 22,
+        "body_changed": 22,
+        "cardinality": [
+          4,
+          240
+        ],
+        "changed": 25,
+        "edges": 137,
+        "max_root_fanout": 19,
+        "mutants": 244,
+        "removed": 10,
+        "roots": 61,
+        "stale": 61,
+        "tag": "15.1.0",
+        "unchanged": 39
+      },
+      {
+        "affected": 48,
+        "body_changed": 48,
+        "cardinality": [
+          5,
+          299
+        ],
+        "changed": 84,
+        "edges": 135,
+        "max_root_fanout": 19,
+        "mutants": 236,
+        "removed": 39,
+        "roots": 59,
+        "stale": 61,
+        "tag": "15.2.0",
+        "unchanged": 11
+      },
+      {
+        "affected": 54,
+        "body_changed": 54,
+        "cardinality": [
+          6,
+          363
+        ],
+        "changed": 97,
+        "edges": 140,
+        "max_root_fanout": 19,
+        "mutants": 256,
+        "removed": 43,
+        "roots": 64,
+        "stale": 59,
+        "tag": "16.0.0",
+        "unchanged": 10
+      }
+    ],
+    "astral-sh/ruff": [
+      {
+        "affected": 472,
+        "body_changed": 472,
+        "cardinality": [
+          1,
+          472
+        ],
+        "changed": 472,
+        "edges": 1463,
+        "max_root_fanout": 198,
+        "mutants": 1888,
+        "removed": 0,
+        "roots": 472,
+        "stale": 0,
+        "tag": "0.11.0",
+        "unchanged": 0
+      },
+      {
+        "affected": 304,
+        "body_changed": 304,
+        "cardinality": [
+          2,
+          947
+        ],
+        "changed": 281,
+        "edges": 1496,
+        "max_root_fanout": 200,
+        "mutants": 1900,
+        "removed": 70,
+        "roots": 475,
+        "stale": 472,
+        "tag": "0.11.1",
+        "unchanged": 171
+      },
+      {
+        "affected": 8,
+        "body_changed": 8,
+        "cardinality": [
+          3,
+          1422
+        ],
+        "changed": 11,
+        "edges": 1496,
+        "max_root_fanout": 200,
+        "mutants": 1900,
+        "removed": 3,
+        "roots": 475,
+        "stale": 475,
+        "tag": "0.11.2",
+        "unchanged": 467
+      },
+      {
+        "affected": 111,
+        "body_changed": 111,
+        "cardinality": [
+          4,
+          1899
+        ],
+        "changed": 72,
+        "edges": 1512,
+        "max_root_fanout": 201,
+        "mutants": 1908,
+        "removed": 12,
+        "roots": 477,
+        "stale": 475,
+        "tag": "0.11.3",
+        "unchanged": 366
+      },
+      {
+        "affected": 34,
+        "body_changed": 34,
+        "cardinality": [
+          5,
+          2377
+        ],
+        "changed": 29,
+        "edges": 1514,
+        "max_root_fanout": 201,
+        "mutants": 1912,
+        "removed": 7,
+        "roots": 478,
+        "stale": 477,
+        "tag": "0.11.4",
+        "unchanged": 444
+      },
+      {
+        "affected": 82,
+        "body_changed": 82,
+        "cardinality": [
+          6,
+          2855
+        ],
+        "changed": 68,
+        "edges": 1517,
+        "max_root_fanout": 201,
+        "mutants": 1912,
+        "removed": 15,
+        "roots": 478,
+        "stale": 478,
+        "tag": "0.11.5",
+        "unchanged": 396
+      }
+    ]
+  },
+  "economic_gate": false,
+  "economic_reduction": {
+    "forward": {
+      "BurntSushi/ripgrep": -0.4833880957536132,
+      "astral-sh/ruff": 0.26011100772169893
+    },
+    "reverse": {
+      "BurntSushi/ripgrep": -0.01968184861351996,
+      "astral-sh/ruff": 0.1660915112812107
+    }
+  },
+  "exact": {
+    "forward-affected": 3218,
+    "forward-bitset": 3218,
+    "forward-dfs": 3218,
+    "recovery-affected": 3218,
+    "recovery-bitset": 3218,
+    "recovery-dfs": 3218,
+    "reverse-affected": 3218,
+    "reverse-bitset": 3218,
+    "reverse-dfs": 3218
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "mutants_held": 115848,
+  "pins": [
+    {
+      "blob": "cb1065d461720d237fe2fecf912967f58063fb5b",
+      "bytes": 12259,
+      "commit": "e50df40a1967708b9781486b1c017e48040bceb0",
+      "repo": "BurntSushi/ripgrep",
+      "sha256": "7a062411ecda60b761d78e5a02a7b3ed65b8504392781fb059a3b7449a808208",
+      "tag": "14.1.0"
+    },
+    {
+      "blob": "5ca69a0a595e8f8855cd5f29fc9f5dc580d03c08",
+      "bytes": 13119,
+      "commit": "4649aa9700619f94cf9c66876e9549d83420e16c",
+      "repo": "BurntSushi/ripgrep",
+      "sha256": "1a99f2f04d96411238379485e36623a19b0158d9446796e6d85d58746023f441",
+      "tag": "14.1.1"
+    },
+    {
+      "blob": "37912e10ce4638029b7d2fd1663e327b667f897c",
+      "bytes": 13178,
+      "commit": "3a612f88b805e14aef45bfa43e25a54abc6297fc",
+      "repo": "BurntSushi/ripgrep",
+      "sha256": "257bfa1eeacfa4d8222e2c50f9d2f8d15ef07e96adee46eaa87839f3b6cfa3b4",
+      "tag": "15.0.0"
+    },
+    {
+      "blob": "7f7ef84de5abb1eb3c9a7fb2e1729812bd17b790",
+      "bytes": 13178,
+      "commit": "af60c2de9d85e7f3d81c78601669468cf02dabab",
+      "repo": "BurntSushi/ripgrep",
+      "sha256": "658928bef2455826a883322110547971bb4cf20302cbc79d554149dae27e18a8",
+      "tag": "15.1.0"
+    },
+    {
+      "blob": "55893348fd8d6ce440e2451df9ca8edd1ec0d7ce",
+      "bytes": 12745,
+      "commit": "e89fff89ac9af12e8d4ce9d5fd07beb408ca730f",
+      "repo": "BurntSushi/ripgrep",
+      "sha256": "7a7d39cda8a03930e578f1dbb724e055771901842eca239e03b01e19da946a64",
+      "tag": "15.2.0"
+    },
+    {
+      "blob": "1d0b148bed55de993402f4bb6631a78a69d74e65",
+      "bytes": 13808,
+      "commit": "669cb4c755db20b26c3af3d923c042ae224c7496",
+      "repo": "BurntSushi/ripgrep",
+      "sha256": "4216c9689e2f80812a51abde30731dbbf5f36d404fda3945bb50f10973336361",
+      "tag": "16.0.0"
+    },
+    {
+      "blob": "772b55efafcf26ba86bc62b8d0078b95e6efa9f1",
+      "bytes": 116507,
+      "commit": "2cd25ef6410fb5fca96af1578728a3d828d2d53a",
+      "repo": "astral-sh/ruff",
+      "sha256": "c0f74e5ade63130b7c2b2d2132af50a6178b0ff64cdf9016797103feb9eaf21a",
+      "tag": "0.11.0"
+    },
+    {
+      "blob": "d87ceb959080b3c98e3938f707171e7c6e64a750",
+      "bytes": 117741,
+      "commit": "c1971fdde24b37e64baa70386d933715aeec13c6",
+      "repo": "astral-sh/ruff",
+      "sha256": "a69c659cb7af63f9d2aff6c6b6907fd9ea1a1dad993e0cac6878cf9f365891c9",
+      "tag": "0.11.1"
+    },
+    {
+      "blob": "8fafc8eba2242009f0d9300df080d89f11530989",
+      "bytes": 117741,
+      "commit": "4773878ee70ea9b700d3d57c3ca4a917c7d8ea38",
+      "repo": "astral-sh/ruff",
+      "sha256": "231d637c1c42e1c50eb54419fae9f56d664459bcfacebd4b03ee93efa83fc6b4",
+      "tag": "0.11.2"
+    },
+    {
+      "blob": "a9360eb8f5423946bd8555468a1bfcfe42c68993",
+      "bytes": 118276,
+      "commit": "755ece0c36ea0f1064b496f2daf4c5fd97565667",
+      "repo": "astral-sh/ruff",
+      "sha256": "2e0c7a62228173e3fdb15f359a4f91764c8e667a804139ce870f7a462975998a",
+      "tag": "0.11.3"
+    },
+    {
+      "blob": "de92196a4513be050c2736ee0a5509ece3cfadc3",
+      "bytes": 118503,
+      "commit": "95d6ed40cc096f09f62b5f01d392f83646ad84c3",
+      "repo": "astral-sh/ruff",
+      "sha256": "01d7a8584fe30fa3e52d2c75d37d3866490441e7064040c49cac3bed9a6ea44b",
+      "tag": "0.11.4"
+    },
+    {
+      "blob": "d492d50ec4d87d54ef69d52bae2f00cde5f9cdf5",
+      "bytes": 118557,
+      "commit": "7186d5e9add868037df5bb9a42c43d5340c7ea44",
+      "repo": "astral-sh/ruff",
+      "sha256": "dc8f28da12663a56918e326d0adc8148701a887f340a327a51682a447de4f933",
+      "tag": "0.11.5"
+    }
+  ],
+  "stale_held": 24084
+}

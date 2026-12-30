@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 552 |
 | `discoveries` | 75 |
-| `runs` | 545 |
+| `runs` | 546 |
 | `preregistrations` | 552 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 552 (9 planned, 61 development completed, 47 held-out completed). Runs: 545 (534 completed, 10 aborted).
+Experiments: 552 (8 planned, 61 development completed, 47 held-out completed). Runs: 546 (535 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -611,4 +611,4 @@ A negative result is retained; it is not a missing experiment.
 | X551 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q09 I… | Recency top-one/top-two and full compatible prior-state catalog; oracle clarification diagnostic | Conditional cross-service reference acquisition from actual dialogue states | completed | not recorded | RUN-X551-heldout-001 |
 | X552 | C | — | Q03 Memory; Q07 Persistent work; Q08 World models; Q10 Trust and control; Q11 R… | Unsafe value-only copying; snapshot vs refresh-required explicit confirmed contracts | Durable cross-service dependency confirmation | completed | not recorded | RUN-X552-dev-001 |
 | X553 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Full per-dialogue exact eligibility scan after every user turn | Shared-source selective dependency revalidation | completed | not recorded | RUN-X553-heldout-001 |
-| X554 | — | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Complete per-root DFS and complete integer-bitset fixed-point closure | Durable real package dependency reports with affected-set reuse | planned | — | planned; no run |
+| X554 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Complete per-root DFS and complete integer-bitset fixed-point closure | Durable real package dependency reports with affected-set reuse | completed | not recorded | RUN-X554-heldout-001 |
