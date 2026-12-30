@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X519 learned recurrent specialist handoffs](../runs/X519-dev-001/README.md): 2/5 gates. Independently fitted linear charts align 1,536/1,536 vs raw 14; nonlinear chart 712/1,536 vs typed 1,441 despite 756/768 standalone. 184,320 stage checks, 105,024 mutants, exact replay. Exact code wins CPU by 5.76–12.02x per correct trace. No relay adoption; integrate typed independent stage verification with durable workers and real task qualification.
+
 - [04:00 alphaXiv scan](research-scans/2026-12-30-0400.md): four new primary reviews plus WSP compilation version cross-check. Learned circuit reuse requires early activation and readable state, variable-pass gains are seed-sensitive, latent specialist handoff alone fails parametric composition, and shortcut/training comparisons need full compute accounting. Next tiny learned recurrent interface qualification with independent weight swaps and exact baseline.
 
 - [X518 scoped swarm routing](../runs/X518-dev-001/README.md): 4/5 gates, 15,840 exact accepted receipts, 1,440 revoked held, 63,360 controls. Workflow eliminates stale retries and saves 73–81% board bytes, but incurs +43/+8% bytes and >22% CPU versus full checkpoint polling. No economic adoption. Next delta-only polling and actual early-unblocking decision workload.
