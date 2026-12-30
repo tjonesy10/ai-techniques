@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X536 actual conversational calculation handoffs](../runs/X536-dev-001/README.md): six correctness gates, economic gate failed. 48 real ConvFinQA report dialogues, 105 arithmetic receipts/52 literal turns per arm, 50 prefix reuses, 315 mutants and 48 unchanged-source stale receipts held per arm; 24 real exits recovered. Candidate ops -33.1%, total CPU +5.5%. Retrospective source-assisted, not inferred intent; direct recalculation remains cheaper. Next qualify source-cell proposals/corrections on real conversations when model compute is available.
+
 - [X535 evidence-bound recurrent receipts](../runs/X535-dev-001/README.md): six integrity gates; 192 stage receipts, 2,088 independent membership checks, 144 stale reads/receipts held, 1,152 fabricated receipts held, 48 actual exits recovered. New evidence invalidates receipt even with unchanged survivors (48 cases). Recurrence remains slower than indexed execution; no economic adoption. Transition from finite regex demos to a real multi-stage durable task with explicit authority boundaries.
 
 - [12:00 alphaXiv scan](research-scans/2026-12-30-1200.md): frozen loop program search has modest text gain and high offline cost; versioned memory and scoped collaboration show promising but imperfect author results. Keep complete snapshot identity and independent verification.
