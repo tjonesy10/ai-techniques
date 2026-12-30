@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 538 |
+| `experiments` | 539 |
 | `discoveries` | 75 |
-| `runs` | 533 |
-| `preregistrations` | 538 |
+| `runs` | 534 |
+| `preregistrations` | 539 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 538 (8 planned, 61 development completed, 47 held-out completed). Runs: 533 (522 completed, 10 aborted).
+Experiments: 539 (8 planned, 61 development completed, 47 held-out completed). Runs: 534 (523 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -598,3 +598,4 @@ A negative result is retained; it is not a missing experiment.
 | X538 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Full-source table/prose numeric enumeration | Turn-specific evidence annotation qualification | completed | not recorded | RUN-X538-dev-001 |
 | X539 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Value-only/terminal-number receipt comparison | Immutable table and prose source-bound calculation worker | completed | not recorded | RUN-X539-dev-001 |
 | X540 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Value-only and per-turn independent source stores | Unified source-bound observation and arithmetic dialogues | completed | not recorded | RUN-X540-dev-001 |
+| X541 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | X540 double verification and single validated snapshot without memo | Exact-row memo for source-bound document verification | completed | not recorded | RUN-X541-dev-001 |
