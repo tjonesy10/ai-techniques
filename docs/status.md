@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [14:00 alphaXiv scan](research-scans/2026-12-30-1400.md): pointer lineage and source-closed memory, executable revision contracts, and approximate loop-depth shortcuts; preserve exact evidence and compare total cost. X539 frozen for source-bound DAG receipt testing.
+
 - [X538 actual turn-level supporting facts](../runs/X538-dev-001/README.md): six audit gates; 1,490 turns match dialogue source/program multiset. 258/379 ambiguous full-source numeral occurrences become unique under annotated parent restriction; 14 nonempty sets become empty, 110 still ambiguous. 1,277/1,438 supported numerical turns entirely unique under annotation assistance. No semantic address gold or authorization. Next integrate immutable typed table/prose paths with revision-bound verification.
 
 - [X537 real conversational source-binding audit](../runs/X537-dev-001/README.md): all six audit gates; 161/196 ambiguous dialogues contain missing table operands, 39 duplicate and six both. 639/741 missing-table literal occurrences have at least one exact prose-number mention. 2,623 independent candidate sets per replay; narrow reverse index lookup gate passes, not whole-system economy. Prioritize typed prose-span source evidence with independently annotated addresses, not guessed semantic bindings.
