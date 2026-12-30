@@ -1,0 +1,44 @@
+{
+  "forward": {
+    "cpu_s": 11.563645466,
+    "wall_s": 11.808944747999988,
+    "sqlite_bytes": 2322432,
+    "report_count": 796,
+    "trace_sha256": "8da6832e0f998813dbce27c8be6229bd316c5d6a88e9ab38363b6a3bcd7b4e6d"
+  },
+  "reverse": {
+    "cpu_s": 11.749156335999999,
+    "wall_s": 12.070144898999956,
+    "sqlite_bytes": 2318336,
+    "report_count": 796,
+    "trace_sha256": "8da6832e0f998813dbce27c8be6229bd316c5d6a88e9ab38363b6a3bcd7b4e6d"
+  },
+  "audit": {
+    "forward": {
+      "exact": 1074,
+      "copies": 398,
+      "literal_holds": 676,
+      "natural_held": 20,
+      "unsafe_value_only_wrong_accepts": 816,
+      "actual_exits": 24,
+      "reports": 796
+    },
+    "reverse": {
+      "exact": 1074,
+      "copies": 398,
+      "literal_holds": 676,
+      "natural_held": 20,
+      "unsafe_value_only_wrong_accepts": 816,
+      "actual_exits": 24,
+      "reports": 796
+    }
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

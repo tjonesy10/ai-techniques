@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X552 durable cross-obligation binding](../runs/X552-dev-001/README.md): all six integrity gates, 1,074 exact retrospective traces, 796 immutable reports, 676 literal holds, 20 natural same-value wrong-source substitutions held, 24 abrupt exits per replay. Snapshot is explicitly historical; refresh requires reapproval on even same-value revision. Both scope epochs checked independently. 816 wrong-identity or stale value-only accepts avoided. No true user authority or adoption. Next shared-source multi-obligation timeline with selective revalidation and recovery.
+
+- [20:00 alphaXiv scan](research-scans/2026-12-30-2000.md): AstraForge joint task repair and trajectory-conditioned native MLPs suggest amortizing context inference; per-task regression, source revisions and direct recomputation remain required controls.
+
 - [X551 actual cross-service copy handoff](../runs/X551-heldout-001/README.md): 997 MultiWOZ 2.2 heldout dialogues, 199 copy/338 literal annotations, 1,074 independent exact receipts. Full prior-state catalog covers 199/199, both top-two 198/199; directional top-one 162 vs recency 127 but 37 wrong, 141 literal nonempty menus, 10 wrong-source equal-value collisions. Five of six gates (2 dev utterance overlaps and 1 within-test duplicate excluded); no adoption. Use full small typed menus plus other, bind explicit source confirmation to downstream obligation revisions; no further rank tuning.
 
 - [X550 actual Dory reference qualification](../runs/X550-dev-001/README.md): six integrity gates; 96 complete grammar outputs on 24 independent GAP validation pages/two swaps/two depths, all literal A. Both-order correct 0/24 at each depth vs 17/24 geometry. CPU 1039→1387 s, no competency/adoption, independent audit all 96. Stop GAP tuning and depth sweeps. Next explicit reference/clarification boundary on a different real source and qualify alternative competent backends before weight edits.
