@@ -1,0 +1,49 @@
+{
+  "exact": {
+    "clean/direct": 9216,
+    "clean/journal": 9216,
+    "clean/dirty": 9216,
+    "repeat/direct": 9216,
+    "repeat/journal": 9216,
+    "repeat/dirty": 9216,
+    "crash/journal": 9216,
+    "crash/dirty": 9216
+  },
+  "wrong": {
+    "clean/direct": 0,
+    "clean/journal": 0,
+    "clean/dirty": 0,
+    "repeat/direct": 0,
+    "repeat/journal": 0,
+    "repeat/dirty": 0,
+    "crash/journal": 0,
+    "crash/dirty": 0
+  },
+  "controls": {
+    "source_rollback": 24,
+    "exit": 72,
+    "precommit": 48,
+    "committed": 24,
+    "idempotent": 24
+  },
+  "all_checks": true,
+  "hashes": {
+    "clean/direct": "627987564d6cdf818a5edd6d8fc04d625c5f010d757b67b5708437660ae1dbe8",
+    "clean/journal": "627987564d6cdf818a5edd6d8fc04d625c5f010d757b67b5708437660ae1dbe8",
+    "clean/dirty": "627987564d6cdf818a5edd6d8fc04d625c5f010d757b67b5708437660ae1dbe8",
+    "repeat/direct": "627987564d6cdf818a5edd6d8fc04d625c5f010d757b67b5708437660ae1dbe8",
+    "repeat/journal": "627987564d6cdf818a5edd6d8fc04d625c5f010d757b67b5708437660ae1dbe8",
+    "repeat/dirty": "627987564d6cdf818a5edd6d8fc04d625c5f010d757b67b5708437660ae1dbe8",
+    "crash/journal": "627987564d6cdf818a5edd6d8fc04d625c5f010d757b67b5708437660ae1dbe8",
+    "crash/dirty": "627987564d6cdf818a5edd6d8fc04d625c5f010d757b67b5708437660ae1dbe8"
+  },
+  "unsafe_stale_releases": 24,
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

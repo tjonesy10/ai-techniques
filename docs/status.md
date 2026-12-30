@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X512 durable dirty-group refresh](../runs/X512-dev-001/README.md): 6/6 frozen gates. All eight 9,216-receipt streams exact, 72 abrupt exits, 48 rollback checks, 24 idempotent postcommit recoveries, 24 source rollbacks. Dirty set 67.38% less CPU vs direct first run, 43.41% repeat; 0.94x journal first, 1.15x repeat. No retained dirty rows; no repeatable speed edge over journal. Trusted same-DB only; next integrate actual public source revisions and distinguish historical retrieval from current release.
+
 - [X511 shared exact aggregate journal](../runs/X511-dev-001/README.md): 6/6 gates. 18,432 exact receipts each, 79.17% fewer source reads, 70.56% less end-to-end CPU, 3.40x faster including trigger/journal issuance. 288 batches independently audited; 1,776 transport controls rejected, 48 counterfactual stale revocation releases, exact repeat. Local synthetic adoption; next dirty-group set baseline and durable cursor/cache atomicity, not neural or production guarantees.
 
 - [X510 active branch dependency cache](../runs/X510-dev-001/README.md): 5/6 gates. 12,288 exact receipts each full/static/active, active 30.30% fewer recalculations and 46.35% fewer reads than static but 1.16x direct CPU. Value-only 2,432 incorrect releases: 2,048 equal-number stale, 384 revoked access. 46,592 mutants rejected; exact repeat. No adoption; next test expensive shared conditional subgraphs with independently complete change journal and full acquisition costs.
