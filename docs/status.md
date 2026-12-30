@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [16:00 alphaXiv scan](research-scans/2026-12-30-1600.md): Q-PAIR distinguishes evidence acquisition from prediction, residual MPC fails to beat fixed gain schedules, and witness-bundle memory depends on coordinator placement; compile-by-training supports fuzzy specialization with costly hosted build and judge caveats. X543 tests exact publisher-annotated coordinates.
+
 - [X542 interleaved bounded source validation](../runs/X542-dev-001/README.md): 16 exact replays, six integrity gates; only one-entry cache passes CPU gate in all four workload/direction cases (19.83–31.49% lower), max 10,561 serialized bytes. Larger caches fail repeatable economics; every arm holds 432 corruption attempts and restores 72. No parent restart or peak RSS claim. Stop capacity tuning on this retrospective bank; next independent semantic source-address qualification/new external task.
 
 - [X541 exact-row source-validation reuse](../runs/X541-dev-001/README.md): six integrity gates and separate cost gate; 25–29% less total CPU than single reconstruction, same 196 receipts per replay; 432 corrupt-row holds/72 restores per arm, all stale and scoped revocations retained, 48 real exits per replay. One-entry process-local cache of exact current raw rows; no production adoption yet. Next test independent interleaved document locality, restart and bounded-cache trade-offs, then independent semantic address qualification.
