@@ -12,6 +12,22 @@ Limits: retrospective technology advantage is acknowledged; all strategies degra
 
 **Lab experiment direction:** on an independently pinned, chronological text or structured workflow dataset, compare state prediction plus frozen tiny policy, direct action learning, target-outcome prediction plus policy and exact rule baselines. Match total training compute (including feature prep, pretraining and frozen predictions); test held domains and later regimes, calibrated uncertainty, outcome utility, action safety and inference cost. Include an action-conditioned variant only where interventions change transitions. For multiple objectives, freeze the predictor then test unseen decision heads without retraining the predictor. Prediction quality alone is not our success metric.
 
+### December 30 rereview: decision utility is not one metric
+
+Appendix C, Tables 2–5, provides an important qualification to the original comparison. The following author-reported results are from the same ten held-out calendar years (2015–2024); training FLOPs exclude initial training of the shared encoder (~1e17 FLOPs).
+
+| Route | Training FLOPs (Table 3) | Mean annualized 15-minute net Sharpe, liquid sample | Full stock sample | Pooled daily Sharpe, liquid portfolio (Table 4) |
+|---|---:|---:|---:|---:|
+| Latent forecast + policy head | 3.8e17 | 8.55 | 11.86 | 5.93 |
+| Frozen return forecast + policy head | 1.2e18 | 6.81 | 8.71 | 6.84 |
+| Direct Sharpe supervision | 1.4e18 | 7.43 | 9.43 | 2.54 |
+
+The latent route used ~27.1% of direct training FLOPs excluding the initial encoder, or ~32% when adding that approximate shared cost to both. It led on the primary 15-minute metric, but frozen return prediction led on pooled daily Sharpe in the liquid portfolio. Neither metric proves future profitability. Table 4's portfolio combines multiple seeds/heads and normalizes capital retrospectively by the largest gross exposure of each year; that is not a prospective capital-allocation protocol. The predictor assumes exogenous dynamics, with spread-based round-trip costs and no modeled market impact; this is not an intervention-learning demonstration.
+
+Two mechanism checks are particularly relevant to compound AI: the best encoder-history summary without a dynamics model scored 3.22 on the liquid primary metric at 4.2e17 FLOPs (Table 3), while concatenating the latent and return-prediction representations scored 9.61 vs 8.55 and 6.81 separately (Table 2). Concatenation requires training/running both predictors; do not claim an efficiency improvement without accounting for both. Authors report representation loss when jointly training encoder and dynamics, and deterioration across time even with annual retraining.
+
+**Refinement to the lab test:** hold the representation, decision-head capacity, chronological splits, full CPU budget and acceptance gate fixed; compare current state, pooled history, predicted next state, direct decision training, outcome prediction, and a two-predictor fusion arm if affordable. Use action-independent observations first (e.g. historical source revisions that the reporting agent cannot change); only then add a separate intervention-conditioned fixture with known transition truth. Score decisions by verified useful work per resource at fixed safety/coverage, by worst later regime, and by calibrated abstention rather than a single aggregate. Test whether a new downstream objective can reuse the frozen predictor; evaluate prediction errors on rare but decision-critical changes. The existing [world-model track](world-models.md) and [payoff-fidelity protocol](world-model-payoff-fidelity-protocol.md) should be reused, not duplicated. This is a proposed comparison, not a replication or investment recommendation.
+
 ## Code first, trained skill next, language model on unresolved events
 
 [Xu et al., The Harness (v1)](https://arxiv.org/abs/2612.39739v1), §§3–4, [author code](https://github.com/EvolvingLMMs-Lab/the-harness). Configured foundation and skill models, bounded programs, event handlers, reactive guards and fixed command shield. Each execution has a skill, parameters, timeout, scope and termination predicate; trace and terminal event return to the caller. The foundation model writes programs, delegates limited learned policies and handles unresolved events rather than each low-level action. The shield is outside the model-authored code.
