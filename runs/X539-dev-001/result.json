@@ -1,0 +1,59 @@
+{
+  "completed_at": "2026-12-30T14:03:56.871416+00:00",
+  "forward": {
+    "counts": {
+      "accepted": 96,
+      "equal_value_wrong_address": 10,
+      "independent_address_checks": 200,
+      "mutants": 480,
+      "postcommit_exit": 48,
+      "precommit_exit": 48,
+      "revoked_restored": 48,
+      "stale_unchanged_value": 48
+    },
+    "cpu_s": 3.1209030049999997,
+    "digest": "b82564d183a6ef41b865b531c4b5fba3d5f51fc03dac552989a0480adbe9b596",
+    "wall_s": 4.185426467000013
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "reverse": {
+    "counts": {
+      "accepted": 96,
+      "equal_value_wrong_address": 10,
+      "independent_address_checks": 200,
+      "mutants": 480,
+      "postcommit_exit": 48,
+      "precommit_exit": 48,
+      "revoked_restored": 48,
+      "stale_unchanged_value": 48
+    },
+    "cpu_s": 2.3005646230000005,
+    "digest": "b82564d183a6ef41b865b531c4b5fba3d5f51fc03dac552989a0480adbe9b596",
+    "wall_s": 3.0299422830000253
+  },
+  "screen": {
+    "duplicate_document": 184,
+    "hold:ambiguous": 59,
+    "hold:binding": 9,
+    "hold:cells": 4,
+    "hold:literal": 475,
+    "hold:operand": 28,
+    "hold:syntax": 14,
+    "hold:unbound": 24,
+    "hold:unresolved": 65,
+    "mixed": 16,
+    "over_cap": 580,
+    "prose": 16,
+    "table": 16
+  },
+  "selected": 48,
+  "source_sha256": "d764271fae60d81b62e6d58dfc481807ebc8cfbcd633811241723c4a2101072a",
+  "started_at": "2026-12-30T14:03:48.561484+00:00"
+}

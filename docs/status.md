@@ -1,6 +1,8 @@
 # Current state and next work
 
-- [14:00 alphaXiv scan](research-scans/2026-12-30-1400.md): pointer lineage and source-closed memory, executable revision contracts, and approximate loop-depth shortcuts; preserve exact evidence and compare total cost. X539 frozen for source-bound DAG receipt testing.
+- [X539 immutable source-bound DAG](../runs/X539-dev-001/README.md): six gates; 48 distinct ConvFinQA documents (16 each table/prose/mixed), 96 accepted receipts/200 exact address checks per replay, 480 altered and 10 equal-value wrong-address receipts held, 48 stale same-value revisions and 48 revocation/restoration cases held; 96 real abrupt exits recovered. Retrospective annotation-assisted exact binding, not semantics or economy. Next literal observations and independent semantic address qualification; compare revision-aware raw verification cost.
+
+- [14:00 alphaXiv scan](research-scans/2026-12-30-1400.md): pointer lineage and source-closed memory, executable revision contracts, and approximate loop-depth shortcuts; preserve exact evidence and compare total cost. X539 completes source-bound DAG receipt testing.
 
 - [X538 actual turn-level supporting facts](../runs/X538-dev-001/README.md): six audit gates; 1,490 turns match dialogue source/program multiset. 258/379 ambiguous full-source numeral occurrences become unique under annotated parent restriction; 14 nonempty sets become empty, 110 still ambiguous. 1,277/1,438 supported numerical turns entirely unique under annotation assistance. No semantic address gold or authorization. Next integrate immutable typed table/prose paths with revision-bound verification.
 

@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 537 |
 | `discoveries` | 75 |
-| `runs` | 531 |
+| `runs` | 532 |
 | `preregistrations` | 537 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 537 (9 planned, 61 development completed, 47 held-out completed). Runs: 531 (520 completed, 10 aborted).
+Experiments: 537 (8 planned, 61 development completed, 47 held-out completed). Runs: 532 (521 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -596,4 +596,4 @@ A negative result is retained; it is not a missing experiment.
 | X536 | C | — | Q07 Persistent work; Q13 Computational and operational efficiency; Q14 Cost-eff… | Direct exact recalculation and X523 durable full verification; independent Decimal and publisher annotations | Durable conversational calculation handoffs | completed | not recorded | RUN-X536-dev-001 |
 | X537 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Repeated exact table scan and independent Decimal parsing | Conversational source binding ambiguity audit | completed | not recorded | RUN-X537-dev-001 |
 | X538 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Full-source table/prose numeric enumeration | Turn-specific evidence annotation qualification | completed | not recorded | RUN-X538-dev-001 |
-| X539 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Value-only/terminal-number receipt comparison | Immutable table and prose source-bound calculation worker | planned | — | planned; no run |
+| X539 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Value-only/terminal-number receipt comparison | Immutable table and prose source-bound calculation worker | completed | not recorded | RUN-X539-dev-001 |
