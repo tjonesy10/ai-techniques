@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 530 |
 | `discoveries` | 73 |
-| `runs` | 524 |
+| `runs` | 525 |
 | `preregistrations` | 530 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 530 (9 planned, 61 development completed, 47 held-out completed). Runs: 524 (513 completed, 10 aborted).
+Experiments: 530 (8 planned, 61 development completed, 47 held-out completed). Runs: 525 (514 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -589,4 +589,4 @@ A negative result is retained; it is not a missing experiment.
 | X529 | C | — | Q04 Critical thinking; Q06 Continual learning; Q13 Computational and operationa… | Raw lexical development retrieval; literal/count template transfer | Compositional source-only regular-language proposals | completed | not recorded | RUN-X529-dev-001 |
 | X530 | C | — | Q04 Critical thinking; Q06 Continual learning; Q13 Computational and operationa… | Direct top1 and fixed witness ordering | Counterexample clarification of compositional language proposals | completed | not recorded | RUN-X530-dev-001 |
 | X531 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Scalar DFA and vectorized table, full dense tensor | Compiled recurrent regular-language candidate banks | completed | not recorded | RUN-X531-dev-001 |
-| X532 | — | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Balanced pair-only and equal-budget deterministic uniform challenges | Candidate-only falsification after clarification | planned | — | planned; no run |
+| X532 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Balanced pair-only and equal-budget deterministic uniform challenges | Candidate-only falsification after clarification | completed | not recorded | RUN-X532-dev-001 |

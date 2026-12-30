@@ -1,0 +1,137 @@
+{
+  "started_at": "2026-12-30T10:33:52.498256+00:00",
+  "completed_at": "2026-12-30T10:35:01.506314+00:00",
+  "partition_digest": "9c7712fb35db11b579d6389146529be4954e03890e8205bbb20b18de7641dfb0",
+  "selected_classes": 72,
+  "selected_digest": "6a0cfeb088de665a20cfe27e7f1130cc24013844fceb7756b44fe4e6257c14b3",
+  "proposal_digest": "f686ef74160ced07f614864f065edddaf83125957e5158d7dfa1c438c7f08bef",
+  "receipt_digest": "27deb12a60115bde15ab0fdf36df903cd34487919927b976e24c6b0d70aaa79e",
+  "reverse_digest": "27deb12a60115bde15ab0fdf36df903cd34487919927b976e24c6b0d70aaa79e",
+  "metrics": {
+    "0:boundary": {
+      "queries": 72,
+      "gold_present": 43,
+      "questions": 389,
+      "challenge_questions": 233,
+      "correct": 43,
+      "present_correct": 43,
+      "wrong": 12,
+      "absent_wrong": 12,
+      "empty": 17,
+      "absent_empty": 17
+    },
+    "0:pair": {
+      "queries": 72,
+      "gold_present": 43,
+      "questions": 156,
+      "challenge_questions": 0,
+      "correct": 43,
+      "present_correct": 43,
+      "wrong": 29,
+      "absent_wrong": 29
+    },
+    "0:uniform": {
+      "queries": 72,
+      "gold_present": 43,
+      "questions": 415,
+      "challenge_questions": 259,
+      "correct": 43,
+      "present_correct": 43,
+      "wrong": 21,
+      "absent_wrong": 21,
+      "empty": 8,
+      "absent_empty": 8
+    },
+    "1:boundary": {
+      "queries": 72,
+      "gold_present": 59,
+      "questions": 418,
+      "challenge_questions": 272,
+      "correct": 59,
+      "present_correct": 59,
+      "wrong": 8,
+      "absent_wrong": 8,
+      "empty": 5,
+      "absent_empty": 5
+    },
+    "1:pair": {
+      "queries": 72,
+      "gold_present": 59,
+      "questions": 146,
+      "challenge_questions": 0,
+      "correct": 59,
+      "present_correct": 59,
+      "wrong": 13,
+      "absent_wrong": 13
+    },
+    "1:uniform": {
+      "queries": 72,
+      "gold_present": 59,
+      "questions": 428,
+      "challenge_questions": 282,
+      "correct": 59,
+      "present_correct": 59,
+      "wrong": 11,
+      "absent_wrong": 11,
+      "empty": 2,
+      "absent_empty": 2
+    }
+  },
+  "audit": {
+    "invalid": 0,
+    "pair_products": 900,
+    "short_pair_checks": 877,
+    "errors": 0,
+    "reference_products": 567,
+    "short_reference_checks": 447,
+    "oracle_labels": 1348,
+    "short_oracle_checks": 1308,
+    "replay_errors": 0,
+    "budget_errors": 0,
+    "history_errors": 0,
+    "wrong_singleton_witnesses": 94
+  },
+  "controls": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "partition_cpu_s": 45.413473812999996,
+  "proposal_cpu_s": 10.823629222000001,
+  "ranking_cpu_s": {
+    "raw": 7.9302037110000185,
+    "literal_count": 1.4204550550000334,
+    "typed": 0.4393786889999731
+  },
+  "first_eval_cpu_s": 10.694606769999993,
+  "reverse_eval_cpu_s": 2.0273838290000015,
+  "first_policy_cpu": {
+    "family_and_reference_cpu_s": 10.415160609999973,
+    "shared_balanced_cpu_s": 0.011587721999958944,
+    "pair_additional_cpu_s": 0.0003678770000021814,
+    "uniform_additional_cpu_s": 0.15041840799997175,
+    "boundary_additional_cpu_s": 0.06794645700000501
+  },
+  "reverse_policy_cpu": {
+    "family_and_reference_cpu_s": 1.7928192899998834,
+    "shared_balanced_cpu_s": 0.00911456500008967,
+    "pair_additional_cpu_s": 0.00029648399996062835,
+    "uniform_additional_cpu_s": 0.12592668599994283,
+    "boundary_additional_cpu_s": 0.06102645999993683
+  },
+  "adoption_by_view": [
+    true,
+    true
+  ],
+  "total_cpu_s": 68.964639108,
+  "total_wall_s": 69.00802202700004,
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
