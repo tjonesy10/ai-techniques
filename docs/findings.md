@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 531 |
 | `discoveries` | 73 |
-| `runs` | 525 |
+| `runs` | 526 |
 | `preregistrations` | 531 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 531 (9 planned, 61 development completed, 47 held-out completed). Runs: 525 (514 completed, 10 aborted).
+Experiments: 531 (8 planned, 61 development completed, 47 held-out completed). Runs: 526 (515 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -590,4 +590,4 @@ A negative result is retained; it is not a missing experiment.
 | X530 | C | — | Q04 Critical thinking; Q06 Continual learning; Q13 Computational and operationa… | Direct top1 and fixed witness ordering | Counterexample clarification of compositional language proposals | completed | not recorded | RUN-X530-dev-001 |
 | X531 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Scalar DFA and vectorized table, full dense tensor | Compiled recurrent regular-language candidate banks | completed | not recorded | RUN-X531-dev-001 |
 | X532 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Balanced pair-only and equal-budget deterministic uniform challenges | Candidate-only falsification after clarification | completed | not recorded | RUN-X532-dev-001 |
-| X533 | — | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Ranked five and ranked ten canonical candidates from the same source-only pool | Source-only behavior-diverse candidate banks | planned | — | planned; no run |
+| X533 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Ranked five and ranked ten canonical candidates from the same source-only pool | Source-only behavior-diverse candidate banks | completed | not recorded | RUN-X533-dev-001 |

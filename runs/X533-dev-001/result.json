@@ -1,0 +1,128 @@
+{
+  "started_at": "2026-12-30T11:03:22.792806+00:00",
+  "completed_at": "2026-12-30T11:05:06.206276+00:00",
+  "partition_digest": "9c7712fb35db11b579d6389146529be4954e03890e8205bbb20b18de7641dfb0",
+  "selected_classes": 72,
+  "selected_digest": "7df48f252fad51d920a890ce2bb5621b8567f3c4ab292b1679338ead65f37467",
+  "pool_digest": "297a37899bafd88d5a2b5cdc5e089b342000309df3e055ce8b1c62d24bbbc271",
+  "receipt_digest": "08dd4bf096bb58995273afe893e8c143d3f37eaf116f14dfa32a3b2add200b57",
+  "reverse_digest": "08dd4bf096bb58995273afe893e8c143d3f37eaf116f14dfa32a3b2add200b57",
+  "counts": {
+    "rendered": 3821,
+    "aliases": 1207,
+    "invalid": 18
+  },
+  "metrics": {
+    "0:diverse10": {
+      "queries": 72,
+      "pool_present": 50,
+      "bank_present": 38,
+      "questions": 408,
+      "members": 689,
+      "correct": 38,
+      "wrong": 17,
+      "empty": 17
+    },
+    "0:rank10": {
+      "queries": 72,
+      "pool_present": 50,
+      "bank_present": 46,
+      "questions": 410,
+      "members": 689,
+      "correct": 46,
+      "wrong": 12,
+      "empty": 14
+    },
+    "0:rank5": {
+      "queries": 72,
+      "pool_present": 50,
+      "bank_present": 41,
+      "questions": 396,
+      "members": 349,
+      "correct": 41,
+      "wrong": 16,
+      "empty": 15
+    },
+    "1:diverse10": {
+      "queries": 72,
+      "pool_present": 57,
+      "bank_present": 56,
+      "questions": 425,
+      "members": 692,
+      "correct": 56,
+      "wrong": 11,
+      "empty": 5
+    },
+    "1:rank10": {
+      "queries": 72,
+      "pool_present": 57,
+      "bank_present": 57,
+      "questions": 422,
+      "members": 692,
+      "correct": 57,
+      "wrong": 8,
+      "empty": 7
+    },
+    "1:rank5": {
+      "queries": 72,
+      "pool_present": 57,
+      "bank_present": 57,
+      "questions": 421,
+      "members": 353,
+      "correct": 57,
+      "wrong": 9,
+      "empty": 6
+    }
+  },
+  "audit": {
+    "bank_errors": 0,
+    "pool_products": 2596,
+    "errors": 0,
+    "short_pool_checks": 2378,
+    "pair_products": 13657,
+    "short_pair_checks": 13297,
+    "oracle_labels": 2482,
+    "short_oracle_checks": 2247,
+    "replay_errors": 0,
+    "budget_errors": 0,
+    "wrong_witnesses": 73
+  },
+  "controls": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "adoption_by_view": [
+    false,
+    false
+  ],
+  "partition_cpu_s": 41.636226855,
+  "proposal_cpu_s": 46.26886059300001,
+  "reverse_proposal_cpu_s": 0.6778294639999984,
+  "eval_cpu_s": 7.125186647000007,
+  "reverse_eval_cpu_s": 7.60428371399999,
+  "first_policy_cpu": {
+    "allocation": 0.5578357460000944,
+    "rank5": 0.5300710029999749,
+    "rank10": 1.8816076729999907,
+    "diverse10": 1.4577932120000554
+  },
+  "reverse_policy_cpu": {
+    "allocation": 0.5429395660001006,
+    "rank5": 0.5620152640000668,
+    "rank10": 2.0611260519999064,
+    "diverse10": 1.5744932030000172
+  },
+  "total_cpu_s": 103.321950548,
+  "total_wall_s": 103.41343797299999,
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
