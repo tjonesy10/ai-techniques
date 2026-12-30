@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 517 |
+| `experiments` | 518 |
 | `discoveries` | 69 |
 | `runs` | 512 |
-| `preregistrations` | 517 |
+| `preregistrations` | 518 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 517 (8 planned, 61 development completed, 47 held-out completed). Runs: 512 (501 completed, 10 aborted).
+Experiments: 518 (9 planned, 61 development completed, 47 held-out completed). Runs: 512 (501 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -577,3 +577,4 @@ A negative result is retained; it is not a missing experiment.
 | X517 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Direct full-source parse; SHA256 declaration cache requiring full source acquisition | Raw Git object identity declaration cache | completed | not recorded | RUN-X517-dev-001 |
 | X518 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Open peer board, coordinator relay, immediate scoped route, simple checkpoint polling | Scoped swarm event routing with incomplete dependency declarations | completed | not recorded | RUN-X518-dev-001 |
 | X519 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coor… | Raw latent, exact typed handoff, mismatched relay, no-message and exact integer execution | Learned recurrent specialist interface under independent swaps | completed | not recorded | RUN-X519-dev-001 |
+| X520 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Final-number-only acceptance ablation; existing independently authorized schema reports | Durable verified multi-stage typed report handoffs | planned | — | planned; no run |
