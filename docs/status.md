@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X525 public schema witnesses](../runs/X525-dev-001/README.md): 6/6 gates, 82/82 external labels and 38,156 independent exact verdicts per stream; 62 unequal proposals, three public-conformance escapes and 42 positive-only misses. 80 verified witnesses, 297 rehashed controls held; custom scalar slower than mature reference. Finite domain only. Next actual source-to-proposal interpretation with independent labels and counterexample-guided clarification.
+
 - [X524 finite contract equivalence](../runs/X524-dev-001/README.md): 6/6 gates, 256 pair classifications and 65,536 assignments exact per stream, 224 valid witnesses, 768 rehashed mutants held. One-way baselines miss 96/64 wrong contracts, four tests miss 77; masks 10.05x/12.23x faster on eight Booleans. Reference completeness still assumed. AgentMonBench release terms pending and preview lacks code bundles. Next licensed independent typed condition acquisition, then learned proposal/clarification with exact witnesses.
 
 - [06:00 alphaXiv scan](research-scans/2026-12-30-0600.md): four new primary reviews and Marlin v2. Self-edits mostly shift label priors; hard recurrent memory competes with soft; predicted proof states still require verification. Source-linked oversight and bidirectional contract checks inform the next disjoint intent experiment.
