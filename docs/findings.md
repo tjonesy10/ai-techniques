@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 535 |
 | `discoveries` | 74 |
-| `runs` | 529 |
+| `runs` | 530 |
 | `preregistrations` | 535 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 535 (9 planned, 61 development completed, 47 held-out completed). Runs: 529 (518 completed, 10 aborted).
+Experiments: 535 (8 planned, 61 development completed, 47 held-out completed). Runs: 530 (519 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -594,4 +594,4 @@ A negative result is retained; it is not a missing experiment.
 | X534 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Cold clarification restart on identical expanded pool; unscoped reuse controls | Revision-bound clarification memory during candidate expansion | completed | not recorded | RUN-X534-dev-001 |
 | X535 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Direct indexed DFA and naive survivor-only cache; independent Python fullmatch | Evidence-bound recurrent specialist receipts | completed | not recorded | RUN-X535-dev-001 |
 | X536 | C | — | Q07 Persistent work; Q13 Computational and operational efficiency; Q14 Cost-eff… | Direct exact recalculation and X523 durable full verification; independent Decimal and publisher annotations | Durable conversational calculation handoffs | completed | not recorded | RUN-X536-dev-001 |
-| X537 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Repeated exact table scan and independent Decimal parsing | Conversational source binding ambiguity audit | planned | — | planned; no run |
+| X537 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Repeated exact table scan and independent Decimal parsing | Conversational source binding ambiguity audit | completed | not recorded | RUN-X537-dev-001 |
