@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X520 durable verified compound report worker](../runs/X520-dev-001/README.md): 6/6 gates, 96 current exact composite reports and 96 verified replays, 48 actual process exits, 144 bad candidates held vs 120 final-only wrong accepts. Authenticated typed parent and child contracts independently checked in one SQLite transaction. Next external typed multi-stage proposal workload with lexical and actual model adapter; do not grant intent on inferred plan.
+
 - [X519 learned recurrent specialist handoffs](../runs/X519-dev-001/README.md): 2/5 gates. Independently fitted linear charts align 1,536/1,536 vs raw 14; nonlinear chart 712/1,536 vs typed 1,441 despite 756/768 standalone. 184,320 stage checks, 105,024 mutants, exact replay. Exact code wins CPU by 5.76–12.02x per correct trace. No relay adoption; integrate typed independent stage verification with durable workers and real task qualification.
 
 - [04:00 alphaXiv scan](research-scans/2026-12-30-0400.md): four new primary reviews plus WSP compilation version cross-check. Learned circuit reuse requires early activation and readable state, variable-pass gains are seed-sensitive, latent specialist handoff alone fails parametric composition, and shortcut/training comparisons need full compute accounting. Next tiny learned recurrent interface qualification with independent weight swaps and exact baseline.

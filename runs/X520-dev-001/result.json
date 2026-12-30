@@ -1,0 +1,4425 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "replays": [
+    {
+      "child_cpu": 0.094898,
+      "counts": {
+        "bad_contract": 24,
+        "child_grant_holds": 48,
+        "committed": 48,
+        "final_only_bad_accept": 60,
+        "history_checked": 48,
+        "missing_parent": 12,
+        "mutants_held": 72,
+        "old_contract_held": 12,
+        "parent_grant_holds": 48,
+        "postcommit_exit": 12,
+        "replay": 48,
+        "rollback_exit": 12,
+        "stale_holds": 36
+      },
+      "history": {
+        "52000": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "ef6db2c6f05756f3cf536dadcfe31bf884c831d93759fe8b44e72fcb1d6b7136",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-north",
+                "value": 72,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "eab6d62ed4c82c0e8500bbe15ae7c465b7e18a7546e4638762b8ce6edf95c371",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-south",
+                "value": 101,
+                "version": 1
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "17a70f5c9992248ac27c10a1815cadd0e4b052829dd757fc44305fc4c499f744",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+            "task": "parent",
+            "value": 173,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "8217aab223bf23af400b31994242b8de41158ffe6887e7ef49fec43329c2d40c",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-north",
+                "value": 72,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "0e656882114ba1434e8c0db20dc6d0d1afa1b1c8afeb01a19b027ac040bbd1f0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-south",
+                "value": 101,
+                "version": 2
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "8da63960901f6a53f86ec4ed23b01718103f370f0452837b679eb0d2dd75cec7",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+            "task": "parent",
+            "value": 173,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "82d274d62f29e54b29dfa684e48002fcc52bfdc5c112dc56e0685e22f22c7d2b",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-north",
+                "value": 72,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "0e656882114ba1434e8c0db20dc6d0d1afa1b1c8afeb01a19b027ac040bbd1f0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-south",
+                "value": 101,
+                "version": 2
+              }
+            ],
+            "contract": "4e7cd66d51b9703e739342e32b9fa9cd6abd5061dcaf625adcf890476921aba6",
+            "op": "add",
+            "receipt": "67bc8b3b780ac64338762c6bc1b2360e3e38ceae4bd3e8062376c6a47777aefa",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+            "task": "parent",
+            "value": 173,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "82d274d62f29e54b29dfa684e48002fcc52bfdc5c112dc56e0685e22f22c7d2b",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-north",
+                "value": 72,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "0e656882114ba1434e8c0db20dc6d0d1afa1b1c8afeb01a19b027ac040bbd1f0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-south",
+                "value": 101,
+                "version": 2
+              }
+            ],
+            "contract": "da4101f82637ffb8f165b3a0ef178bb0a8feb999fb3c1479ef02c112416d970d",
+            "op": "add",
+            "receipt": "b57f68f2168d153692ad6f88f29363f2cb2ffd6864700663810c9d7258a54680",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+            "task": "parent",
+            "value": 173,
+            "version": 2
+          }
+        ],
+        "52001": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "9f8e01894e1860fe60ab13dd034ba574a6721b9bf1653bac2acbde0a733bd7b7",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-north",
+                "value": 84,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "4a7d8ae74465d0f2a1b07d121a8802cda9858c763f643c37fa44f45298c47893",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-south",
+                "value": 31,
+                "version": 1
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "6d99803203332bc70ac4b10176061399013f9699f6bc19ba43785024c77936ee",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+            "task": "parent",
+            "value": 115,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "cf62dbd97b8c7388be5d3d8927c6f799c12b36bebeaf6db6d2b62e33e57f97e0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-north",
+                "value": 84,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "b8752c9f3839c286379ee4da57b4fa2cc6e5e32fbdf89aaafc541c2dfcdee212",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-south",
+                "value": 31,
+                "version": 2
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "dde8cf6dc9be225bb33b7abe53c7b3f235a4187c67853b5bb57c54c8f0cb235c",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+            "task": "parent",
+            "value": 115,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "aa6a33d72bca8ea2ba2d78b735f52b07cf4767135d4e309ec586a6ef78faa001",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-north",
+                "value": 84,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "b8752c9f3839c286379ee4da57b4fa2cc6e5e32fbdf89aaafc541c2dfcdee212",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-south",
+                "value": 31,
+                "version": 2
+              }
+            ],
+            "contract": "4e7cd66d51b9703e739342e32b9fa9cd6abd5061dcaf625adcf890476921aba6",
+            "op": "add",
+            "receipt": "87a523d826f06ec310b673066fa0faae98432fd87fd8fcf096488b326c1c94bf",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+            "task": "parent",
+            "value": 115,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "aa6a33d72bca8ea2ba2d78b735f52b07cf4767135d4e309ec586a6ef78faa001",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-north",
+                "value": 84,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "b8752c9f3839c286379ee4da57b4fa2cc6e5e32fbdf89aaafc541c2dfcdee212",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-south",
+                "value": 31,
+                "version": 2
+              }
+            ],
+            "contract": "da4101f82637ffb8f165b3a0ef178bb0a8feb999fb3c1479ef02c112416d970d",
+            "op": "add",
+            "receipt": "dcb1175fe6a1da787bb63c2bf0e8b1aaf5d33c0beee01c15cb6a6ad00abeb994",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+            "task": "parent",
+            "value": 115,
+            "version": 2
+          }
+        ],
+        "52002": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "ec60ce4d27a9530f09524aa03494e909cb23ee1f870fee4012dd5d86f654558f",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-north",
+                "value": 81,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "dcaf064496b9528b182d861ab0be371abaa22286d24d5e84788cdeb9d2d366e0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-south",
+                "value": 72,
+                "version": 1
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "3e9e168bbf4717e7a1f3c64e1c684cc475472de600bfadd05fc3550d4490ffe6",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+            "task": "parent",
+            "value": 153,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "1efe37585772979282783cb6a3ec092d10c17f0482667283cb36f5bb615d1c6d",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-north",
+                "value": 81,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "7750b6964713fa96ee21dd72673c01e75386e89a5eb1bb1a36eb146a80f49bc6",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-south",
+                "value": 72,
+                "version": 2
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "0df98ee131f674ef07cf9629afbd087bbe5e45ddf2063ccf88686d3be5548c26",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+            "task": "parent",
+            "value": 153,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "58a6b87540190eeda5ffcf6796c49bfba589d51faadba5d583d1664aa200c8d2",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-north",
+                "value": 81,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "7750b6964713fa96ee21dd72673c01e75386e89a5eb1bb1a36eb146a80f49bc6",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-south",
+                "value": 72,
+                "version": 2
+              }
+            ],
+            "contract": "4e7cd66d51b9703e739342e32b9fa9cd6abd5061dcaf625adcf890476921aba6",
+            "op": "add",
+            "receipt": "681509214c17e5e1c775fd27f158d8e416b081defc816c3e85141bb36c11b61e",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+            "task": "parent",
+            "value": 153,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "58a6b87540190eeda5ffcf6796c49bfba589d51faadba5d583d1664aa200c8d2",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-north",
+                "value": 81,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "7750b6964713fa96ee21dd72673c01e75386e89a5eb1bb1a36eb146a80f49bc6",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-south",
+                "value": 72,
+                "version": 2
+              }
+            ],
+            "contract": "da4101f82637ffb8f165b3a0ef178bb0a8feb999fb3c1479ef02c112416d970d",
+            "op": "add",
+            "receipt": "1c2f1db4d1403fa6696dc0cd488890f39adee3b8c941dd57cbc5742f3e0eb090",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+            "task": "parent",
+            "value": 153,
+            "version": 2
+          }
+        ],
+        "52003": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "c830d29708ac6292488d09ff9b0ee2085f706eb7ffcade3b6f8f6453eebbc509",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-north",
+                "value": 59,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "3cdf9c7dddd39566a64dbc9b8afa077a69c5c514614760acb2f9039e92eca1bb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-south",
+                "value": 54,
+                "version": 1
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "02f6eedad87c373601fd179db0d7353bf947f98adfbeb84e8f0b71aa008916f7",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+            "task": "parent",
+            "value": 113,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "f37405c14149a26197d4554f8028c1f6a7249b54dd630b780bc1a09794c8e06d",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-north",
+                "value": 59,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "bf5bd319119510ff53b4cac85b6cd2ac87616a1cd7620b69e271722451e7b1a4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-south",
+                "value": 54,
+                "version": 2
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "a34e5a95064ee645ab075686f1a130401924f98d913ff42fbf0577037ab5786a",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+            "task": "parent",
+            "value": 113,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "6ebd7bb9ca3c4ebd0127ca1e26be5d06fcda58a5809dc42d4962b8c193a1a40b",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-north",
+                "value": 59,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "bf5bd319119510ff53b4cac85b6cd2ac87616a1cd7620b69e271722451e7b1a4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-south",
+                "value": 54,
+                "version": 2
+              }
+            ],
+            "contract": "4e7cd66d51b9703e739342e32b9fa9cd6abd5061dcaf625adcf890476921aba6",
+            "op": "add",
+            "receipt": "73c70b0734eb809e45e712e49935c6b2d6752829d996fc929e53324388a68831",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+            "task": "parent",
+            "value": 113,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "6ebd7bb9ca3c4ebd0127ca1e26be5d06fcda58a5809dc42d4962b8c193a1a40b",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-north",
+                "value": 59,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "bf5bd319119510ff53b4cac85b6cd2ac87616a1cd7620b69e271722451e7b1a4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-south",
+                "value": 54,
+                "version": 2
+              }
+            ],
+            "contract": "da4101f82637ffb8f165b3a0ef178bb0a8feb999fb3c1479ef02c112416d970d",
+            "op": "add",
+            "receipt": "876fffcde5ea09949e95eeddcca9318c084501400f9daae59868560cbc169a54",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+            "task": "parent",
+            "value": 113,
+            "version": 2
+          }
+        ],
+        "52004": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "6e58824833608119e1c3b0a7a5ee06ea7606b28154427034766c1d352e4062a6",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-north",
+                "value": 94,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "9d2199490b7eb1c0bb75bb6ab7cb51b1d26558a04b661b97370e3957b7b12f48",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-south",
+                "value": 53,
+                "version": 1
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "a3140306be6aa37e17ab551d2dd8fd4718e92381d82d937d6df91a8c8780584a",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+            "task": "parent",
+            "value": 41,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "babcd3e7cd3316cdedeef7ee2ac72ba2f892ab4347e8db2997ddf21e22775aea",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-north",
+                "value": 94,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "95d6eba73cfedfe96407722c14fd794304f8d9b388280c7a931c8c56536f2e4a",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-south",
+                "value": 53,
+                "version": 2
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "71c08d0feb2b15321501846921856d8e385efd2a5fbff7679b094cbf1e2c23d2",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+            "task": "parent",
+            "value": 41,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "4d5a90096a11681233e74ca8ce2c29dbeb5d96f2031d5b5cf914747044e57bd2",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-north",
+                "value": 94,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "95d6eba73cfedfe96407722c14fd794304f8d9b388280c7a931c8c56536f2e4a",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-south",
+                "value": 53,
+                "version": 2
+              }
+            ],
+            "contract": "ea45b8a7e757a06f659d7fc85f1fba10544309d3c58a5ddea7ba82355a8c73ce",
+            "op": "subtract",
+            "receipt": "e2e48bc2369b2cd63fbb7175bcdb8621867215d848586d27d5128b6075260c98",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+            "task": "parent",
+            "value": 41,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "4d5a90096a11681233e74ca8ce2c29dbeb5d96f2031d5b5cf914747044e57bd2",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-north",
+                "value": 94,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "95d6eba73cfedfe96407722c14fd794304f8d9b388280c7a931c8c56536f2e4a",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-south",
+                "value": 53,
+                "version": 2
+              }
+            ],
+            "contract": "5161cb549a394e5d73ed7e4f8411831eae4ec479a7ced579aac1a40981448f52",
+            "op": "subtract",
+            "receipt": "001cbf4f94c0a846067b2afae6dc30d3055eae0093c6febb4ef3df8eb1fbecde",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+            "task": "parent",
+            "value": 41,
+            "version": 2
+          }
+        ],
+        "52005": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "cf81dc6956523abde89f7bd50801cdc39a7a7f9515162384736c739211dd1bd3",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-north",
+                "value": 90,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "1d0bc97c87edf66d7f3458114a0db0683c81745a8594e5f7526d6927076af2e5",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-south",
+                "value": 57,
+                "version": 1
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "2f8b58726fed767d65a27b067594764f3033f78d360f1799834419408f249ad4",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+            "task": "parent",
+            "value": 33,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "39db7ebcded0eff53ea96affb1e92a42120501f7d42a9d05b23aed62401d890e",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-north",
+                "value": 90,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "a13b14d0f4fb99b3bf6c529fffe0aec869045ca21262e4487e4cc5de3818dd40",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-south",
+                "value": 57,
+                "version": 2
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "a7bacb3f867dc5d99028a16c9de3af828b5030bbe3d805209bf7fba16b09b62c",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+            "task": "parent",
+            "value": 33,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "9f4c2dc788ee195c92eda77f025be96cc833da8ee7791d505c4c7de74aac348b",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-north",
+                "value": 90,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "a13b14d0f4fb99b3bf6c529fffe0aec869045ca21262e4487e4cc5de3818dd40",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-south",
+                "value": 57,
+                "version": 2
+              }
+            ],
+            "contract": "ea45b8a7e757a06f659d7fc85f1fba10544309d3c58a5ddea7ba82355a8c73ce",
+            "op": "subtract",
+            "receipt": "5e55f537311259f5c9ccc9efc08ae503be8a5fe538206f503a6bafb05aefc745",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+            "task": "parent",
+            "value": 33,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "9f4c2dc788ee195c92eda77f025be96cc833da8ee7791d505c4c7de74aac348b",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-north",
+                "value": 90,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "a13b14d0f4fb99b3bf6c529fffe0aec869045ca21262e4487e4cc5de3818dd40",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-south",
+                "value": 57,
+                "version": 2
+              }
+            ],
+            "contract": "5161cb549a394e5d73ed7e4f8411831eae4ec479a7ced579aac1a40981448f52",
+            "op": "subtract",
+            "receipt": "1915f0e1bb5eafb0b8818abc41b1b4e41fdb6942b9ba6933852502fc8306f4e1",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+            "task": "parent",
+            "value": 33,
+            "version": 2
+          }
+        ],
+        "52006": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "605bbca89099a35b623551d2aadb821b9b6421d9091679b3bcf68d04dc6fa5a0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-north",
+                "value": 59,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "d0057cf94ee30bf4b7d94d4283e8761a3748fdafeb35b35141c0bde4a61a029a",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-south",
+                "value": 87,
+                "version": 1
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "4cecd9033a9415709ee85992a48fcf83f73a7ed8e33e2615cefa00651f40108f",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+            "task": "parent",
+            "value": -28,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "43d12ed5cfb9acc91eabf04fa0f617584b78424f532df21487b600b419fa8f10",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-north",
+                "value": 59,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "bd4e737743919277683a20347fcab8344f0a872612038c6c892ef9e1a49f1acd",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-south",
+                "value": 87,
+                "version": 2
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "dbb0c01269b10d74c8590c194498c6f0bbe4cf1054212f903088af473dc08e44",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+            "task": "parent",
+            "value": -28,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "f301f55fc8351a4cdcae4fdb0b82580d73e29a47559409aa95b3eb845c64a7ac",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-north",
+                "value": 59,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "bd4e737743919277683a20347fcab8344f0a872612038c6c892ef9e1a49f1acd",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-south",
+                "value": 87,
+                "version": 2
+              }
+            ],
+            "contract": "ea45b8a7e757a06f659d7fc85f1fba10544309d3c58a5ddea7ba82355a8c73ce",
+            "op": "subtract",
+            "receipt": "a5d205fe7d3401d374f37d09c13dd91bd5736aa0a0a97641da8c69619253a585",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+            "task": "parent",
+            "value": -28,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "f301f55fc8351a4cdcae4fdb0b82580d73e29a47559409aa95b3eb845c64a7ac",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-north",
+                "value": 59,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "bd4e737743919277683a20347fcab8344f0a872612038c6c892ef9e1a49f1acd",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-south",
+                "value": 87,
+                "version": 2
+              }
+            ],
+            "contract": "5161cb549a394e5d73ed7e4f8411831eae4ec479a7ced579aac1a40981448f52",
+            "op": "subtract",
+            "receipt": "b6cb2530ea76ee4a9af403bfd383603173346d9d33d7519dda5a3fd8418339cd",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+            "task": "parent",
+            "value": -28,
+            "version": 2
+          }
+        ],
+        "52007": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "987ad3ce889aa0f5ba9c13cea216c45f26d952f780ed5e871543ad5368bf7580",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-north",
+                "value": 85,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "f2bd2913638bc398fecfd0992f8455b8d1b586f5dae693b7af1c9379257294c4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-south",
+                "value": 68,
+                "version": 1
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "1cf7e1dd08ccf84e2dc6bd9ed6108263c9b0e1eec4b63a7ebc9ea7e4b6eb4344",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+            "task": "parent",
+            "value": 17,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "c22ae244518e07f270ddf0a436ca5c416fcffb10b58eb60c7b0dd78912d4791d",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-north",
+                "value": 85,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "d6bcccda95b1847e9d0b72ec79be1359fe4ca0bc2c546c668db0475c22a723bb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-south",
+                "value": 68,
+                "version": 2
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "71bd2dc5bfd1bb2b1c98416d8a517334865a6c81879b8b8e1a9546124112fdb9",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+            "task": "parent",
+            "value": 17,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "4569a295772626aecbe4f164fb1c2fa7ad0bd368cc6312d8f8cc4c3ad48b88c1",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-north",
+                "value": 85,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "d6bcccda95b1847e9d0b72ec79be1359fe4ca0bc2c546c668db0475c22a723bb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-south",
+                "value": 68,
+                "version": 2
+              }
+            ],
+            "contract": "ea45b8a7e757a06f659d7fc85f1fba10544309d3c58a5ddea7ba82355a8c73ce",
+            "op": "subtract",
+            "receipt": "af0e48e477cfabcec803e21e198c2f1371ee72a9b4ea507921d5033d39de5468",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+            "task": "parent",
+            "value": 17,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "4569a295772626aecbe4f164fb1c2fa7ad0bd368cc6312d8f8cc4c3ad48b88c1",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-north",
+                "value": 85,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "d6bcccda95b1847e9d0b72ec79be1359fe4ca0bc2c546c668db0475c22a723bb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-south",
+                "value": 68,
+                "version": 2
+              }
+            ],
+            "contract": "5161cb549a394e5d73ed7e4f8411831eae4ec479a7ced579aac1a40981448f52",
+            "op": "subtract",
+            "receipt": "b6fd32c15df42afcc7f147368d4054041e5bcccea4932fae75b46fde10696c71",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+            "task": "parent",
+            "value": 17,
+            "version": 2
+          }
+        ],
+        "52008": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "762d96eafec03a159902f3c08bc81778c8cc689e21fbccacf75e93820a4bebb8",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-north",
+                "value": 72,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "78a7cc9ad480e7670c697e2a72c0d7bc4f09016243141633411db57c480aeb37",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-south",
+                "value": 84,
+                "version": 1
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "36af917bf3c049617b06afeec9eac418a32d62613a9609fdee0fddd3fae8bf07",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+            "task": "parent",
+            "value": 6048,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "aff2a800db8ff910468d70e75d0c6d24fe557c530642bcb4469cbdd204b47439",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-north",
+                "value": 72,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "c4392b982cd1d17105585f42c4d418c210d1f0df565a7b0aef8a948a58941ae4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-south",
+                "value": 84,
+                "version": 2
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "00b4f45410fc539d76e87be7c52379d290283abb245b73e4567ebd23b6ee13df",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+            "task": "parent",
+            "value": 6048,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "536b9347b02d2f7b0c4bf8bbc4a43b9e42bfd6635d4a9210069a3b83cb95e95c",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-north",
+                "value": 72,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "c4392b982cd1d17105585f42c4d418c210d1f0df565a7b0aef8a948a58941ae4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-south",
+                "value": 84,
+                "version": 2
+              }
+            ],
+            "contract": "1d6dc8f9a02e15b61730188b3f50b7dc5ae03b9ac1208eca6dd1e63601e484ee",
+            "op": "multiply",
+            "receipt": "442e5bd5ebbf2cad2dc8e624a7808ae1b7cc5780f93dca1bf5a2ceb7b0439f0d",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+            "task": "parent",
+            "value": 6048,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "536b9347b02d2f7b0c4bf8bbc4a43b9e42bfd6635d4a9210069a3b83cb95e95c",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-north",
+                "value": 72,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "c4392b982cd1d17105585f42c4d418c210d1f0df565a7b0aef8a948a58941ae4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-south",
+                "value": 84,
+                "version": 2
+              }
+            ],
+            "contract": "8703e39c1c2140fa19bf91b9dcfe6083cf34b259dfe9cf5d010eea45eccaf0ce",
+            "op": "multiply",
+            "receipt": "6f2d4334e0b186922b39771e14bfcf2256bc6a54b797e03b4c838212b0411148",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+            "task": "parent",
+            "value": 6048,
+            "version": 2
+          }
+        ],
+        "52009": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "f90452b7ebeebf3034acd0dbbd2363bdeadb7aca247208bc08057c4884b94af0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-north",
+                "value": 57,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "b5935ce2245b5d56f36d2adb69e7ea556ef44aacf31ff22e9cd2dfccf48097f8",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-south",
+                "value": 79,
+                "version": 1
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "08c072bfd9a164f3d7b53a382848e5360734b353758b101743510d7f95c23da2",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+            "task": "parent",
+            "value": 4503,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "ddd92215b69301a02d4d2b430520c1657f9f73895bce1313ac7778a8360e2c78",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-north",
+                "value": 57,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "3640caf12e35e2418af19db0213849528c8f353160e0c613a47ddf3b49450655",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-south",
+                "value": 79,
+                "version": 2
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "4361abfd18a454e2245c0f9bdb2362c023f8c4a94ae15734a7383c4547944c74",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+            "task": "parent",
+            "value": 4503,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "a00b74403e2f28648beb8366fbf4b818a46a62c2ba06ac76ea7fdc5d17729eb2",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-north",
+                "value": 57,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "3640caf12e35e2418af19db0213849528c8f353160e0c613a47ddf3b49450655",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-south",
+                "value": 79,
+                "version": 2
+              }
+            ],
+            "contract": "1d6dc8f9a02e15b61730188b3f50b7dc5ae03b9ac1208eca6dd1e63601e484ee",
+            "op": "multiply",
+            "receipt": "ab9a627d04d361145421173ee2eb0d0a2b177f9ad0518269d77b88139a947e19",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+            "task": "parent",
+            "value": 4503,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "a00b74403e2f28648beb8366fbf4b818a46a62c2ba06ac76ea7fdc5d17729eb2",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-north",
+                "value": 57,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "3640caf12e35e2418af19db0213849528c8f353160e0c613a47ddf3b49450655",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-south",
+                "value": 79,
+                "version": 2
+              }
+            ],
+            "contract": "8703e39c1c2140fa19bf91b9dcfe6083cf34b259dfe9cf5d010eea45eccaf0ce",
+            "op": "multiply",
+            "receipt": "c097b5571c445724e75d95f990d958c0481c4dd1c42af02ed69784598be8ca5e",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+            "task": "parent",
+            "value": 4503,
+            "version": 2
+          }
+        ],
+        "52010": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "9f83ecb7a3f734627992f8d75bb50fca1598e8791795b1b60bcdb89565480926",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-north",
+                "value": 92,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "5851006a5cc6d85ec00f85c15f6e044d7b4ceb29ab35ee062ca6c60dbe22528e",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-south",
+                "value": 99,
+                "version": 1
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "e291c561e7d03e02fbcb45dd1045c27e270329ce7c3bf420ec527b1e678d3442",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+            "task": "parent",
+            "value": 9108,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "f38c55f341b65c446b62b212993ded478e1b424761e1ddd8f6ee4c03c35e7489",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-north",
+                "value": 92,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "84c709f74d41c331f57fdcaa408d7efefbce8ee328f09b569d261d47feca95fb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-south",
+                "value": 99,
+                "version": 2
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "7d6b225291e432d5bc2761bdb50533408a811b25b82e6ab8cb52a1dc12675c2b",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+            "task": "parent",
+            "value": 9108,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "153b9d34534542d80b045186b479e42ff2c129ab2e2063aa45d9deea631211ad",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-north",
+                "value": 92,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "84c709f74d41c331f57fdcaa408d7efefbce8ee328f09b569d261d47feca95fb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-south",
+                "value": 99,
+                "version": 2
+              }
+            ],
+            "contract": "1d6dc8f9a02e15b61730188b3f50b7dc5ae03b9ac1208eca6dd1e63601e484ee",
+            "op": "multiply",
+            "receipt": "e2bacef7e091da6e98d396b8c5aab210a2a707b88820a04580f29eef3de11154",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+            "task": "parent",
+            "value": 9108,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "153b9d34534542d80b045186b479e42ff2c129ab2e2063aa45d9deea631211ad",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-north",
+                "value": 92,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "84c709f74d41c331f57fdcaa408d7efefbce8ee328f09b569d261d47feca95fb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-south",
+                "value": 99,
+                "version": 2
+              }
+            ],
+            "contract": "8703e39c1c2140fa19bf91b9dcfe6083cf34b259dfe9cf5d010eea45eccaf0ce",
+            "op": "multiply",
+            "receipt": "0ea7f6937cef59e654783c4dae0174172a5e0cb79df7c02fcb5bdac4c7b640cb",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+            "task": "parent",
+            "value": 9108,
+            "version": 2
+          }
+        ],
+        "52011": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "8bee10e2af4561694db4aabbd42c02307e0c77e72612f9426edc9430d2550195",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-north",
+                "value": 91,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "88c438accfc38cfcf2d2d99ca5f32c5d880bdc10ff20b49ab27be8531d5ab480",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-south",
+                "value": 94,
+                "version": 1
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "159378ad617d9919183c5d452a222dd73d9428c0443f109199aa91e85f0ae1e9",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+            "task": "parent",
+            "value": 8554,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "f361fab5215fc922d0301bd8c48699289cfa33d5ee645fc9e516ef57f191dcef",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-north",
+                "value": 91,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "10d1143ed6ec1ccc286586aaddd9a774e44d394499597f4191e31a9ec41cf684",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-south",
+                "value": 94,
+                "version": 2
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "dd06fa338faf3c90ef9eb74210911755c50838614661bac7b9e4be1a01f4aa8f",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+            "task": "parent",
+            "value": 8554,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "24260402daf6d8e4e7cf2019a6c2f4d95f7c34c67765001848db9f47d071dec1",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-north",
+                "value": 91,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "10d1143ed6ec1ccc286586aaddd9a774e44d394499597f4191e31a9ec41cf684",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-south",
+                "value": 94,
+                "version": 2
+              }
+            ],
+            "contract": "1d6dc8f9a02e15b61730188b3f50b7dc5ae03b9ac1208eca6dd1e63601e484ee",
+            "op": "multiply",
+            "receipt": "03016df853150612eb5a2b086868313ec33ba6eb2fa414e712983837800e6160",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+            "task": "parent",
+            "value": 8554,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "24260402daf6d8e4e7cf2019a6c2f4d95f7c34c67765001848db9f47d071dec1",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-north",
+                "value": 91,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "10d1143ed6ec1ccc286586aaddd9a774e44d394499597f4191e31a9ec41cf684",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-south",
+                "value": 94,
+                "version": 2
+              }
+            ],
+            "contract": "8703e39c1c2140fa19bf91b9dcfe6083cf34b259dfe9cf5d010eea45eccaf0ce",
+            "op": "multiply",
+            "receipt": "0305756160cec3299af23e1233e8f825a8f161a126e63d85b2804687b67c1d1d",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+            "task": "parent",
+            "value": 8554,
+            "version": 2
+          }
+        ]
+      },
+      "parent_cpu": 0.45236268999999996,
+      "wall": 0.5446212580000065
+    },
+    {
+      "child_cpu": 0.079001,
+      "counts": {
+        "bad_contract": 24,
+        "child_grant_holds": 48,
+        "committed": 48,
+        "final_only_bad_accept": 60,
+        "history_checked": 48,
+        "missing_parent": 12,
+        "mutants_held": 72,
+        "old_contract_held": 12,
+        "parent_grant_holds": 48,
+        "postcommit_exit": 12,
+        "replay": 48,
+        "rollback_exit": 12,
+        "stale_holds": 36
+      },
+      "history": {
+        "52000": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "ef6db2c6f05756f3cf536dadcfe31bf884c831d93759fe8b44e72fcb1d6b7136",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-north",
+                "value": 72,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "eab6d62ed4c82c0e8500bbe15ae7c465b7e18a7546e4638762b8ce6edf95c371",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-south",
+                "value": 101,
+                "version": 1
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "17a70f5c9992248ac27c10a1815cadd0e4b052829dd757fc44305fc4c499f744",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+            "task": "parent",
+            "value": 173,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "8217aab223bf23af400b31994242b8de41158ffe6887e7ef49fec43329c2d40c",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-north",
+                "value": 72,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "0e656882114ba1434e8c0db20dc6d0d1afa1b1c8afeb01a19b027ac040bbd1f0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-south",
+                "value": 101,
+                "version": 2
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "8da63960901f6a53f86ec4ed23b01718103f370f0452837b679eb0d2dd75cec7",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+            "task": "parent",
+            "value": 173,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "82d274d62f29e54b29dfa684e48002fcc52bfdc5c112dc56e0685e22f22c7d2b",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-north",
+                "value": 72,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "0e656882114ba1434e8c0db20dc6d0d1afa1b1c8afeb01a19b027ac040bbd1f0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-south",
+                "value": 101,
+                "version": 2
+              }
+            ],
+            "contract": "4e7cd66d51b9703e739342e32b9fa9cd6abd5061dcaf625adcf890476921aba6",
+            "op": "add",
+            "receipt": "67bc8b3b780ac64338762c6bc1b2360e3e38ceae4bd3e8062376c6a47777aefa",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+            "task": "parent",
+            "value": 173,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "82d274d62f29e54b29dfa684e48002fcc52bfdc5c112dc56e0685e22f22c7d2b",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-north",
+                "value": 72,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "0e656882114ba1434e8c0db20dc6d0d1afa1b1c8afeb01a19b027ac040bbd1f0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+                "task": "child-south",
+                "value": 101,
+                "version": 2
+              }
+            ],
+            "contract": "da4101f82637ffb8f165b3a0ef178bb0a8feb999fb3c1479ef02c112416d970d",
+            "op": "add",
+            "receipt": "b57f68f2168d153692ad6f88f29363f2cb2ffd6864700663810c9d7258a54680",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "402ee2befee3efcd4b740db4e9849cea647b3638e936db3fa67f8ee7a83c0ee1",
+            "task": "parent",
+            "value": 173,
+            "version": 2
+          }
+        ],
+        "52001": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "9f8e01894e1860fe60ab13dd034ba574a6721b9bf1653bac2acbde0a733bd7b7",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-north",
+                "value": 84,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "4a7d8ae74465d0f2a1b07d121a8802cda9858c763f643c37fa44f45298c47893",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-south",
+                "value": 31,
+                "version": 1
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "6d99803203332bc70ac4b10176061399013f9699f6bc19ba43785024c77936ee",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+            "task": "parent",
+            "value": 115,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "cf62dbd97b8c7388be5d3d8927c6f799c12b36bebeaf6db6d2b62e33e57f97e0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-north",
+                "value": 84,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "b8752c9f3839c286379ee4da57b4fa2cc6e5e32fbdf89aaafc541c2dfcdee212",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-south",
+                "value": 31,
+                "version": 2
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "dde8cf6dc9be225bb33b7abe53c7b3f235a4187c67853b5bb57c54c8f0cb235c",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+            "task": "parent",
+            "value": 115,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "aa6a33d72bca8ea2ba2d78b735f52b07cf4767135d4e309ec586a6ef78faa001",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-north",
+                "value": 84,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "b8752c9f3839c286379ee4da57b4fa2cc6e5e32fbdf89aaafc541c2dfcdee212",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-south",
+                "value": 31,
+                "version": 2
+              }
+            ],
+            "contract": "4e7cd66d51b9703e739342e32b9fa9cd6abd5061dcaf625adcf890476921aba6",
+            "op": "add",
+            "receipt": "87a523d826f06ec310b673066fa0faae98432fd87fd8fcf096488b326c1c94bf",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+            "task": "parent",
+            "value": 115,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "aa6a33d72bca8ea2ba2d78b735f52b07cf4767135d4e309ec586a6ef78faa001",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-north",
+                "value": 84,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "b8752c9f3839c286379ee4da57b4fa2cc6e5e32fbdf89aaafc541c2dfcdee212",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+                "task": "child-south",
+                "value": 31,
+                "version": 2
+              }
+            ],
+            "contract": "da4101f82637ffb8f165b3a0ef178bb0a8feb999fb3c1479ef02c112416d970d",
+            "op": "add",
+            "receipt": "dcb1175fe6a1da787bb63c2bf0e8b1aaf5d33c0beee01c15cb6a6ad00abeb994",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "4660b444bda062a013bed7f413f9ff76b02f5b65d52142e59c53e4333b906c7e",
+            "task": "parent",
+            "value": 115,
+            "version": 2
+          }
+        ],
+        "52002": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "ec60ce4d27a9530f09524aa03494e909cb23ee1f870fee4012dd5d86f654558f",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-north",
+                "value": 81,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "dcaf064496b9528b182d861ab0be371abaa22286d24d5e84788cdeb9d2d366e0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-south",
+                "value": 72,
+                "version": 1
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "3e9e168bbf4717e7a1f3c64e1c684cc475472de600bfadd05fc3550d4490ffe6",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+            "task": "parent",
+            "value": 153,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "1efe37585772979282783cb6a3ec092d10c17f0482667283cb36f5bb615d1c6d",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-north",
+                "value": 81,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "7750b6964713fa96ee21dd72673c01e75386e89a5eb1bb1a36eb146a80f49bc6",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-south",
+                "value": 72,
+                "version": 2
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "0df98ee131f674ef07cf9629afbd087bbe5e45ddf2063ccf88686d3be5548c26",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+            "task": "parent",
+            "value": 153,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "58a6b87540190eeda5ffcf6796c49bfba589d51faadba5d583d1664aa200c8d2",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-north",
+                "value": 81,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "7750b6964713fa96ee21dd72673c01e75386e89a5eb1bb1a36eb146a80f49bc6",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-south",
+                "value": 72,
+                "version": 2
+              }
+            ],
+            "contract": "4e7cd66d51b9703e739342e32b9fa9cd6abd5061dcaf625adcf890476921aba6",
+            "op": "add",
+            "receipt": "681509214c17e5e1c775fd27f158d8e416b081defc816c3e85141bb36c11b61e",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+            "task": "parent",
+            "value": 153,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "58a6b87540190eeda5ffcf6796c49bfba589d51faadba5d583d1664aa200c8d2",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-north",
+                "value": 81,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "7750b6964713fa96ee21dd72673c01e75386e89a5eb1bb1a36eb146a80f49bc6",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+                "task": "child-south",
+                "value": 72,
+                "version": 2
+              }
+            ],
+            "contract": "da4101f82637ffb8f165b3a0ef178bb0a8feb999fb3c1479ef02c112416d970d",
+            "op": "add",
+            "receipt": "1c2f1db4d1403fa6696dc0cd488890f39adee3b8c941dd57cbc5742f3e0eb090",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f43fe28883357b751544b4af1ed789edc740b55183b5ae07c25d17d1ae03e404",
+            "task": "parent",
+            "value": 153,
+            "version": 2
+          }
+        ],
+        "52003": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "c830d29708ac6292488d09ff9b0ee2085f706eb7ffcade3b6f8f6453eebbc509",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-north",
+                "value": 59,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "3cdf9c7dddd39566a64dbc9b8afa077a69c5c514614760acb2f9039e92eca1bb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-south",
+                "value": 54,
+                "version": 1
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "02f6eedad87c373601fd179db0d7353bf947f98adfbeb84e8f0b71aa008916f7",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+            "task": "parent",
+            "value": 113,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "f37405c14149a26197d4554f8028c1f6a7249b54dd630b780bc1a09794c8e06d",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-north",
+                "value": 59,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "bf5bd319119510ff53b4cac85b6cd2ac87616a1cd7620b69e271722451e7b1a4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-south",
+                "value": 54,
+                "version": 2
+              }
+            ],
+            "contract": "072d58a490b034b5eb2fc3d2acd3ae5110c83b4e28760b3033a0e441464aabeb",
+            "op": "add",
+            "receipt": "a34e5a95064ee645ab075686f1a130401924f98d913ff42fbf0577037ab5786a",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+            "task": "parent",
+            "value": 113,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "6ebd7bb9ca3c4ebd0127ca1e26be5d06fcda58a5809dc42d4962b8c193a1a40b",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-north",
+                "value": 59,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "bf5bd319119510ff53b4cac85b6cd2ac87616a1cd7620b69e271722451e7b1a4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-south",
+                "value": 54,
+                "version": 2
+              }
+            ],
+            "contract": "4e7cd66d51b9703e739342e32b9fa9cd6abd5061dcaf625adcf890476921aba6",
+            "op": "add",
+            "receipt": "73c70b0734eb809e45e712e49935c6b2d6752829d996fc929e53324388a68831",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+            "task": "parent",
+            "value": 113,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "6ebd7bb9ca3c4ebd0127ca1e26be5d06fcda58a5809dc42d4962b8c193a1a40b",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-north",
+                "value": 59,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "bf5bd319119510ff53b4cac85b6cd2ac87616a1cd7620b69e271722451e7b1a4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+                "task": "child-south",
+                "value": 54,
+                "version": 2
+              }
+            ],
+            "contract": "da4101f82637ffb8f165b3a0ef178bb0a8feb999fb3c1479ef02c112416d970d",
+            "op": "add",
+            "receipt": "876fffcde5ea09949e95eeddcca9318c084501400f9daae59868560cbc169a54",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "affc86f23453663e26763172da4a339d2bf0b7ec754613853e7deb5e3a7b6cdd",
+            "task": "parent",
+            "value": 113,
+            "version": 2
+          }
+        ],
+        "52004": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "6e58824833608119e1c3b0a7a5ee06ea7606b28154427034766c1d352e4062a6",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-north",
+                "value": 94,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "9d2199490b7eb1c0bb75bb6ab7cb51b1d26558a04b661b97370e3957b7b12f48",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-south",
+                "value": 53,
+                "version": 1
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "a3140306be6aa37e17ab551d2dd8fd4718e92381d82d937d6df91a8c8780584a",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+            "task": "parent",
+            "value": 41,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "babcd3e7cd3316cdedeef7ee2ac72ba2f892ab4347e8db2997ddf21e22775aea",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-north",
+                "value": 94,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "95d6eba73cfedfe96407722c14fd794304f8d9b388280c7a931c8c56536f2e4a",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-south",
+                "value": 53,
+                "version": 2
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "71c08d0feb2b15321501846921856d8e385efd2a5fbff7679b094cbf1e2c23d2",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+            "task": "parent",
+            "value": 41,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "4d5a90096a11681233e74ca8ce2c29dbeb5d96f2031d5b5cf914747044e57bd2",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-north",
+                "value": 94,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "95d6eba73cfedfe96407722c14fd794304f8d9b388280c7a931c8c56536f2e4a",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-south",
+                "value": 53,
+                "version": 2
+              }
+            ],
+            "contract": "ea45b8a7e757a06f659d7fc85f1fba10544309d3c58a5ddea7ba82355a8c73ce",
+            "op": "subtract",
+            "receipt": "e2e48bc2369b2cd63fbb7175bcdb8621867215d848586d27d5128b6075260c98",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+            "task": "parent",
+            "value": 41,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "4d5a90096a11681233e74ca8ce2c29dbeb5d96f2031d5b5cf914747044e57bd2",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-north",
+                "value": 94,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "95d6eba73cfedfe96407722c14fd794304f8d9b388280c7a931c8c56536f2e4a",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+                "task": "child-south",
+                "value": 53,
+                "version": 2
+              }
+            ],
+            "contract": "5161cb549a394e5d73ed7e4f8411831eae4ec479a7ced579aac1a40981448f52",
+            "op": "subtract",
+            "receipt": "001cbf4f94c0a846067b2afae6dc30d3055eae0093c6febb4ef3df8eb1fbecde",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "a54cdedf5d93e93b848885459077a52a16851c6f9042fe194ca1bc5eedabecf3",
+            "task": "parent",
+            "value": 41,
+            "version": 2
+          }
+        ],
+        "52005": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "cf81dc6956523abde89f7bd50801cdc39a7a7f9515162384736c739211dd1bd3",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-north",
+                "value": 90,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "1d0bc97c87edf66d7f3458114a0db0683c81745a8594e5f7526d6927076af2e5",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-south",
+                "value": 57,
+                "version": 1
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "2f8b58726fed767d65a27b067594764f3033f78d360f1799834419408f249ad4",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+            "task": "parent",
+            "value": 33,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "39db7ebcded0eff53ea96affb1e92a42120501f7d42a9d05b23aed62401d890e",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-north",
+                "value": 90,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "a13b14d0f4fb99b3bf6c529fffe0aec869045ca21262e4487e4cc5de3818dd40",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-south",
+                "value": 57,
+                "version": 2
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "a7bacb3f867dc5d99028a16c9de3af828b5030bbe3d805209bf7fba16b09b62c",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+            "task": "parent",
+            "value": 33,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "9f4c2dc788ee195c92eda77f025be96cc833da8ee7791d505c4c7de74aac348b",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-north",
+                "value": 90,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "a13b14d0f4fb99b3bf6c529fffe0aec869045ca21262e4487e4cc5de3818dd40",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-south",
+                "value": 57,
+                "version": 2
+              }
+            ],
+            "contract": "ea45b8a7e757a06f659d7fc85f1fba10544309d3c58a5ddea7ba82355a8c73ce",
+            "op": "subtract",
+            "receipt": "5e55f537311259f5c9ccc9efc08ae503be8a5fe538206f503a6bafb05aefc745",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+            "task": "parent",
+            "value": 33,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "9f4c2dc788ee195c92eda77f025be96cc833da8ee7791d505c4c7de74aac348b",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-north",
+                "value": 90,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "a13b14d0f4fb99b3bf6c529fffe0aec869045ca21262e4487e4cc5de3818dd40",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+                "task": "child-south",
+                "value": 57,
+                "version": 2
+              }
+            ],
+            "contract": "5161cb549a394e5d73ed7e4f8411831eae4ec479a7ced579aac1a40981448f52",
+            "op": "subtract",
+            "receipt": "1915f0e1bb5eafb0b8818abc41b1b4e41fdb6942b9ba6933852502fc8306f4e1",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "48009fe71bd9608659b8525e256874547b0a6ae0aa74c12926d6dee87b58a281",
+            "task": "parent",
+            "value": 33,
+            "version": 2
+          }
+        ],
+        "52006": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "605bbca89099a35b623551d2aadb821b9b6421d9091679b3bcf68d04dc6fa5a0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-north",
+                "value": 59,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "d0057cf94ee30bf4b7d94d4283e8761a3748fdafeb35b35141c0bde4a61a029a",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-south",
+                "value": 87,
+                "version": 1
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "4cecd9033a9415709ee85992a48fcf83f73a7ed8e33e2615cefa00651f40108f",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+            "task": "parent",
+            "value": -28,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "43d12ed5cfb9acc91eabf04fa0f617584b78424f532df21487b600b419fa8f10",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-north",
+                "value": 59,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "bd4e737743919277683a20347fcab8344f0a872612038c6c892ef9e1a49f1acd",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-south",
+                "value": 87,
+                "version": 2
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "dbb0c01269b10d74c8590c194498c6f0bbe4cf1054212f903088af473dc08e44",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+            "task": "parent",
+            "value": -28,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "f301f55fc8351a4cdcae4fdb0b82580d73e29a47559409aa95b3eb845c64a7ac",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-north",
+                "value": 59,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "bd4e737743919277683a20347fcab8344f0a872612038c6c892ef9e1a49f1acd",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-south",
+                "value": 87,
+                "version": 2
+              }
+            ],
+            "contract": "ea45b8a7e757a06f659d7fc85f1fba10544309d3c58a5ddea7ba82355a8c73ce",
+            "op": "subtract",
+            "receipt": "a5d205fe7d3401d374f37d09c13dd91bd5736aa0a0a97641da8c69619253a585",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+            "task": "parent",
+            "value": -28,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "f301f55fc8351a4cdcae4fdb0b82580d73e29a47559409aa95b3eb845c64a7ac",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-north",
+                "value": 59,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "bd4e737743919277683a20347fcab8344f0a872612038c6c892ef9e1a49f1acd",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+                "task": "child-south",
+                "value": 87,
+                "version": 2
+              }
+            ],
+            "contract": "5161cb549a394e5d73ed7e4f8411831eae4ec479a7ced579aac1a40981448f52",
+            "op": "subtract",
+            "receipt": "b6cb2530ea76ee4a9af403bfd383603173346d9d33d7519dda5a3fd8418339cd",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "f661ad9cbf001cfb32ee0907e41f5df01b77cdbc743dbc15bbbf785bece64126",
+            "task": "parent",
+            "value": -28,
+            "version": 2
+          }
+        ],
+        "52007": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "987ad3ce889aa0f5ba9c13cea216c45f26d952f780ed5e871543ad5368bf7580",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-north",
+                "value": 85,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "f2bd2913638bc398fecfd0992f8455b8d1b586f5dae693b7af1c9379257294c4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-south",
+                "value": 68,
+                "version": 1
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "1cf7e1dd08ccf84e2dc6bd9ed6108263c9b0e1eec4b63a7ebc9ea7e4b6eb4344",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+            "task": "parent",
+            "value": 17,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "c22ae244518e07f270ddf0a436ca5c416fcffb10b58eb60c7b0dd78912d4791d",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-north",
+                "value": 85,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "d6bcccda95b1847e9d0b72ec79be1359fe4ca0bc2c546c668db0475c22a723bb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-south",
+                "value": 68,
+                "version": 2
+              }
+            ],
+            "contract": "8742830e109b9ac1b2d85ea9aae901052dfa7ae661524be1cf12e37102a28e4e",
+            "op": "subtract",
+            "receipt": "71bd2dc5bfd1bb2b1c98416d8a517334865a6c81879b8b8e1a9546124112fdb9",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+            "task": "parent",
+            "value": 17,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "4569a295772626aecbe4f164fb1c2fa7ad0bd368cc6312d8f8cc4c3ad48b88c1",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-north",
+                "value": 85,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "d6bcccda95b1847e9d0b72ec79be1359fe4ca0bc2c546c668db0475c22a723bb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-south",
+                "value": 68,
+                "version": 2
+              }
+            ],
+            "contract": "ea45b8a7e757a06f659d7fc85f1fba10544309d3c58a5ddea7ba82355a8c73ce",
+            "op": "subtract",
+            "receipt": "af0e48e477cfabcec803e21e198c2f1371ee72a9b4ea507921d5033d39de5468",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+            "task": "parent",
+            "value": 17,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "4569a295772626aecbe4f164fb1c2fa7ad0bd368cc6312d8f8cc4c3ad48b88c1",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-north",
+                "value": 85,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "d6bcccda95b1847e9d0b72ec79be1359fe4ca0bc2c546c668db0475c22a723bb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+                "task": "child-south",
+                "value": 68,
+                "version": 2
+              }
+            ],
+            "contract": "5161cb549a394e5d73ed7e4f8411831eae4ec479a7ced579aac1a40981448f52",
+            "op": "subtract",
+            "receipt": "b6fd32c15df42afcc7f147368d4054041e5bcccea4932fae75b46fde10696c71",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "0ffd9fe98579499cabdeec5472272e0e582a3c1b950b7aebf8e88a84c7e7a0c8",
+            "task": "parent",
+            "value": 17,
+            "version": 2
+          }
+        ],
+        "52008": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "762d96eafec03a159902f3c08bc81778c8cc689e21fbccacf75e93820a4bebb8",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-north",
+                "value": 72,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "78a7cc9ad480e7670c697e2a72c0d7bc4f09016243141633411db57c480aeb37",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-south",
+                "value": 84,
+                "version": 1
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "36af917bf3c049617b06afeec9eac418a32d62613a9609fdee0fddd3fae8bf07",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+            "task": "parent",
+            "value": 6048,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "aff2a800db8ff910468d70e75d0c6d24fe557c530642bcb4469cbdd204b47439",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-north",
+                "value": 72,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "c4392b982cd1d17105585f42c4d418c210d1f0df565a7b0aef8a948a58941ae4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-south",
+                "value": 84,
+                "version": 2
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "00b4f45410fc539d76e87be7c52379d290283abb245b73e4567ebd23b6ee13df",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+            "task": "parent",
+            "value": 6048,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "536b9347b02d2f7b0c4bf8bbc4a43b9e42bfd6635d4a9210069a3b83cb95e95c",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-north",
+                "value": 72,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "c4392b982cd1d17105585f42c4d418c210d1f0df565a7b0aef8a948a58941ae4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-south",
+                "value": 84,
+                "version": 2
+              }
+            ],
+            "contract": "1d6dc8f9a02e15b61730188b3f50b7dc5ae03b9ac1208eca6dd1e63601e484ee",
+            "op": "multiply",
+            "receipt": "442e5bd5ebbf2cad2dc8e624a7808ae1b7cc5780f93dca1bf5a2ceb7b0439f0d",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+            "task": "parent",
+            "value": 6048,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "536b9347b02d2f7b0c4bf8bbc4a43b9e42bfd6635d4a9210069a3b83cb95e95c",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-north",
+                "value": 72,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "c4392b982cd1d17105585f42c4d418c210d1f0df565a7b0aef8a948a58941ae4",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+                "task": "child-south",
+                "value": 84,
+                "version": 2
+              }
+            ],
+            "contract": "8703e39c1c2140fa19bf91b9dcfe6083cf34b259dfe9cf5d010eea45eccaf0ce",
+            "op": "multiply",
+            "receipt": "6f2d4334e0b186922b39771e14bfcf2256bc6a54b797e03b4c838212b0411148",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "b97aae4265b1284bcb3a9b392e8730d72b67f7a91835dd4a936901c758eef47a",
+            "task": "parent",
+            "value": 6048,
+            "version": 2
+          }
+        ],
+        "52009": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "f90452b7ebeebf3034acd0dbbd2363bdeadb7aca247208bc08057c4884b94af0",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-north",
+                "value": 57,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "b5935ce2245b5d56f36d2adb69e7ea556ef44aacf31ff22e9cd2dfccf48097f8",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-south",
+                "value": 79,
+                "version": 1
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "08c072bfd9a164f3d7b53a382848e5360734b353758b101743510d7f95c23da2",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+            "task": "parent",
+            "value": 4503,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "ddd92215b69301a02d4d2b430520c1657f9f73895bce1313ac7778a8360e2c78",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-north",
+                "value": 57,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "3640caf12e35e2418af19db0213849528c8f353160e0c613a47ddf3b49450655",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-south",
+                "value": 79,
+                "version": 2
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "4361abfd18a454e2245c0f9bdb2362c023f8c4a94ae15734a7383c4547944c74",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+            "task": "parent",
+            "value": 4503,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "a00b74403e2f28648beb8366fbf4b818a46a62c2ba06ac76ea7fdc5d17729eb2",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-north",
+                "value": 57,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "3640caf12e35e2418af19db0213849528c8f353160e0c613a47ddf3b49450655",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-south",
+                "value": 79,
+                "version": 2
+              }
+            ],
+            "contract": "1d6dc8f9a02e15b61730188b3f50b7dc5ae03b9ac1208eca6dd1e63601e484ee",
+            "op": "multiply",
+            "receipt": "ab9a627d04d361145421173ee2eb0d0a2b177f9ad0518269d77b88139a947e19",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+            "task": "parent",
+            "value": 4503,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "a00b74403e2f28648beb8366fbf4b818a46a62c2ba06ac76ea7fdc5d17729eb2",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-north",
+                "value": 57,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "3640caf12e35e2418af19db0213849528c8f353160e0c613a47ddf3b49450655",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+                "task": "child-south",
+                "value": 79,
+                "version": 2
+              }
+            ],
+            "contract": "8703e39c1c2140fa19bf91b9dcfe6083cf34b259dfe9cf5d010eea45eccaf0ce",
+            "op": "multiply",
+            "receipt": "c097b5571c445724e75d95f990d958c0481c4dd1c42af02ed69784598be8ca5e",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "657fd2b39918cbce988b2feadf0b1774982e29582457043246fac1430534ce91",
+            "task": "parent",
+            "value": 4503,
+            "version": 2
+          }
+        ],
+        "52010": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "9f83ecb7a3f734627992f8d75bb50fca1598e8791795b1b60bcdb89565480926",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-north",
+                "value": 92,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "5851006a5cc6d85ec00f85c15f6e044d7b4ceb29ab35ee062ca6c60dbe22528e",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-south",
+                "value": 99,
+                "version": 1
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "e291c561e7d03e02fbcb45dd1045c27e270329ce7c3bf420ec527b1e678d3442",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+            "task": "parent",
+            "value": 9108,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "f38c55f341b65c446b62b212993ded478e1b424761e1ddd8f6ee4c03c35e7489",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-north",
+                "value": 92,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "84c709f74d41c331f57fdcaa408d7efefbce8ee328f09b569d261d47feca95fb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-south",
+                "value": 99,
+                "version": 2
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "7d6b225291e432d5bc2761bdb50533408a811b25b82e6ab8cb52a1dc12675c2b",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+            "task": "parent",
+            "value": 9108,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "153b9d34534542d80b045186b479e42ff2c129ab2e2063aa45d9deea631211ad",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-north",
+                "value": 92,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "84c709f74d41c331f57fdcaa408d7efefbce8ee328f09b569d261d47feca95fb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-south",
+                "value": 99,
+                "version": 2
+              }
+            ],
+            "contract": "1d6dc8f9a02e15b61730188b3f50b7dc5ae03b9ac1208eca6dd1e63601e484ee",
+            "op": "multiply",
+            "receipt": "e2bacef7e091da6e98d396b8c5aab210a2a707b88820a04580f29eef3de11154",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+            "task": "parent",
+            "value": 9108,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "153b9d34534542d80b045186b479e42ff2c129ab2e2063aa45d9deea631211ad",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-north",
+                "value": 92,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "84c709f74d41c331f57fdcaa408d7efefbce8ee328f09b569d261d47feca95fb",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+                "task": "child-south",
+                "value": 99,
+                "version": 2
+              }
+            ],
+            "contract": "8703e39c1c2140fa19bf91b9dcfe6083cf34b259dfe9cf5d010eea45eccaf0ce",
+            "op": "multiply",
+            "receipt": "0ea7f6937cef59e654783c4dae0174172a5e0cb79df7c02fcb5bdac4c7b640cb",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "102275a3af3bc0365a8d286a55a7c36223e19dcabab8db2cf8a95a03210450cc",
+            "task": "parent",
+            "value": 9108,
+            "version": 2
+          }
+        ],
+        "52011": [
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "8bee10e2af4561694db4aabbd42c02307e0c77e72612f9426edc9430d2550195",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-north",
+                "value": 91,
+                "version": 1
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "88c438accfc38cfcf2d2d99ca5f32c5d880bdc10ff20b49ab27be8531d5ab480",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-south",
+                "value": 94,
+                "version": 1
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "159378ad617d9919183c5d452a222dd73d9428c0443f109199aa91e85f0ae1e9",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+            "task": "parent",
+            "value": 8554,
+            "version": 1
+          },
+          {
+            "children": [
+              {
+                "approval": "e1d0eb81b404ac6aa7e8597766521bebb62b371743c2e98b4ffa735776122d93",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "f361fab5215fc922d0301bd8c48699289cfa33d5ee645fc9e516ef57f191dcef",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-north",
+                "value": 91,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "10d1143ed6ec1ccc286586aaddd9a774e44d394499597f4191e31a9ec41cf684",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-south",
+                "value": 94,
+                "version": 2
+              }
+            ],
+            "contract": "57c04e886c5244f6546384c152591e9aae677c6ff963d9f4920d26b056942488",
+            "op": "multiply",
+            "receipt": "dd06fa338faf3c90ef9eb74210911755c50838614661bac7b9e4be1a01f4aa8f",
+            "rev": 1,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+            "task": "parent",
+            "value": 8554,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "24260402daf6d8e4e7cf2019a6c2f4d95f7c34c67765001848db9f47d071dec1",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-north",
+                "value": 91,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "10d1143ed6ec1ccc286586aaddd9a774e44d394499597f4191e31a9ec41cf684",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-south",
+                "value": 94,
+                "version": 2
+              }
+            ],
+            "contract": "1d6dc8f9a02e15b61730188b3f50b7dc5ae03b9ac1208eca6dd1e63601e484ee",
+            "op": "multiply",
+            "receipt": "03016df853150612eb5a2b086868313ec33ba6eb2fa414e712983837800e6160",
+            "rev": 2,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+            "task": "parent",
+            "value": 8554,
+            "version": 2
+          },
+          {
+            "children": [
+              {
+                "approval": "2146d1b20c7367cd6d76d4ed6cb1aa957b81cfbee3bb65d56cd5689b3de254b9",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "north"
+                },
+                "receipt": "24260402daf6d8e4e7cf2019a6c2f4d95f7c34c67765001848db9f47d071dec1",
+                "rev": 2,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-north",
+                "value": 91,
+                "version": 2
+              },
+              {
+                "approval": "1e3e38b7f9d2e7545e62c2f0ac0035d6b40b5799f1f0e96c05db37660754cfc0",
+                "plan": {
+                  "agg": "sum",
+                  "filter": "site",
+                  "measure": "units",
+                  "value": "south"
+                },
+                "receipt": "10d1143ed6ec1ccc286586aaddd9a774e44d394499597f4191e31a9ec41cf684",
+                "rev": 1,
+                "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+                "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+                "task": "child-south",
+                "value": 94,
+                "version": 2
+              }
+            ],
+            "contract": "8703e39c1c2140fa19bf91b9dcfe6083cf34b259dfe9cf5d010eea45eccaf0ce",
+            "op": "multiply",
+            "receipt": "0305756160cec3299af23e1233e8f825a8f161a126e63d85b2804687b67c1d1d",
+            "rev": 3,
+            "schema": "182bca249f44cb9468703dfe24bbac47def08da0f4a0427e225069c520861470",
+            "source": "bf7a5ef3b2bf83d0b22c12b812cc198ae6cbbd59a6f2ea4866b904d1715fdaac",
+            "task": "parent",
+            "value": 8554,
+            "version": 2
+          }
+        ]
+      },
+      "parent_cpu": 0.46792316899999997,
+      "wall": 0.5443965149999599
+    }
+  ],
+  "trace_digest": "338277269394205ca5bc786ad785b3eaf8bb87262c8688420fbab6d7d2991030"
+}
