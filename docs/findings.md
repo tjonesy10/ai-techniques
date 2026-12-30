@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 514 |
+| `experiments` | 515 |
 | `discoveries` | 69 |
 | `runs` | 509 |
-| `preregistrations` | 514 |
+| `preregistrations` | 515 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 514 (8 planned, 61 development completed, 47 held-out completed). Runs: 509 (498 completed, 10 aborted).
+Experiments: 515 (9 planned, 61 development completed, 47 held-out completed). Runs: 509 (498 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -574,3 +574,4 @@ A negative result is retained; it is not a missing experiment.
 | X514 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Stage-local AST extraction and volatile cross-vintage memoization | Revision-bound static import indexing on actual repository revisions | completed | not recorded | RUN-X514-dev-001 |
 | X515 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Full reparse of each external release | External import index churn and abrupt recovery | completed | not recorded | RUN-X515-dev-001 |
 | X516 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Changed-file path, module and symbol search, full suite | Actual full-suite failure prioritization with change-impact evidence | completed | not recorded | RUN-X516-dev-001 |
+| X517 | — | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Direct full-source parse; SHA256 declaration cache requiring full source acquisition | Raw Git object identity declaration cache | planned | — | planned; no run |
