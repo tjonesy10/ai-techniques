@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X545 annotated receipt integration](../runs/X545-dev-001/README.md): six gates; 284 exact observations, 142 stale same-value holds, 56 wrong-address substitutions and 852 receipt mutants held, 48 real exits recovered per replay. Conservative qualification admits 1,000/1,663 mappings; retrospective X543 gold, no new cohort or autonomy claim. Next test different coordinate-labeled text corpus (numeric extractive QA).
+
 
 - [X544 independent-cohort attempt](../runs/X544-dev-001/README.md) blocked: dev/train lack coordinate mappings; no scored replay. X545 preregistered retrospective test_gold integration rather than silently changing the source.
 - [X543 annotated numeric coordinates](../runs/X543-dev-001/README.md): 5/6 integrity gates (one independent scan disagreement), local top-five 756/1,002 complete vs 496/1,002 flat; 193 questions have equal-value alternatives, 270 substitution controls. All 8,579 runtime candidates materialize exactly. Proposal-only gate passes, no adoption or authorization. Next adjudicate numeric span semantics and bind independently annotated addresses to durable receipts on a new cohort.
