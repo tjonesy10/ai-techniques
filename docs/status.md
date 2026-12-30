@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X548 compact actual reader](../runs/X548-dev-001/README.md): six integrity gates; full/one/three correct native exact-coordinate proposals 2/1/2, incorrect 40/56/66 across 96 later turns; full covers 86/86 positive spans, bounded 35/55. 960 actual int8 ONNX forwards, exact logits/coordinate repeat; adoption fails. Stop rank and compact-reader tuning on this task. Next independently labeled reference binding and competent-model qualification, or clarification with explicit evidence.
+
+- [18:00 alphaXiv scan](research-scans/2026-12-30-1800.md): tied versus untied depth controls find all seven untied wins at matched per-token FLOPs, including Inkling; weight sharing saves parameters, not independently established reasoning advantage. Hierarchical-memory theory distinguishes compression and query traversal; static assumptions limit guarantees.
+
 - [X547 bounded conversational retrieval](../runs/X547-dev-001/README.md): six integrity gates; 120 new page titles/938 turns, 3,216 exact coverage checks per replay. Current BM25 363/689 later positives vs recurrent anchor 362, pooled 356, RRF 359; equal 1,152-character cap. Anchor costs 1.50x CPU per covered span, adoption fails. Stop rank tuning; test actual compact reader on distinct source groups and track exact coordinates, unresolved states and full model resources.
 
 - [X546 durable text observation](../runs/X546-dev-001/README.md): six gates on distinct QuAC train file; 170 exact receipts, 85 unchanged-content stale and 85 shifted decoy holds, two natural duplicates, 66 no-answer sibling forgeries and 510 mutants held, 48 actual exits per replay. New text type, not QA or authority. Next actual source-only acquisition on unseen document groups, not another oracle replay.
