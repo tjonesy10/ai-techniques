@@ -179,6 +179,8 @@ See [Neutrino-2 review](neutrino2-review.md) for pinned artifacts, independent a
 
 - [QuAC](https://huggingface.co/datasets/allenai/quac/tree/2c1b73f07a629a338127b6a9761c64bf3e969179) (card MIT, original Wikipedia terms distinct): pinned author validation JSON; [X347 compact neural evidence extraction](compact-neural-span-transfer.md) uses first-turn unanimous answerability and valid spans, no raw text publication. [X546](../runs/X546-dev-001/README.md) adds the author train v0.2 JSON (11,567 contexts/83,568 questions, SHA256 ff5cca5a2e4b4d1cb5b5ced68b9fce88394ef6d93117426d6d4baafbcc05c56a) for selected later-turn exact source-span receipt integration.
 
+- [GAP coreference](https://github.com/google-research-datasets/gap-coreference/tree/83135f26025cdd705c04f77e940d0c9201116b80), Apache-2.0 repository (Wikipedia text has separate provenance): human candidate coreference annotations with exact mention offsets. [X549 protocol](candidate-reference-binding.md) pins official development/test TSVs, checks source span and source page disjointness, and evaluates conditional candidate selection rather than automatic mention detection. No raw text redistribution.
+
 - [ChatRAG-Bench, DoQA-derived files](https://huggingface.co/datasets/nvidia/ChatRAG-Bench/tree/22ece8bb870ddcf3f7aacfd5b6b0446d112a1e92/data/doqa) (original DoQA CC BY-SA 4.0; author server HTTP 503). [X349 protocol](domain-local-span-calibration.md) uses source-disjoint paired follow-up history and separate calibration/certification/held groups.
 
 ## Code semantics and execution reasoning
