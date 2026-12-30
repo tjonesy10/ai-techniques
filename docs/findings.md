@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 518 |
+| `experiments` | 519 |
 | `discoveries` | 69 |
 | `runs` | 513 |
-| `preregistrations` | 518 |
+| `preregistrations` | 519 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 518 (8 planned, 61 development completed, 47 held-out completed). Runs: 513 (502 completed, 10 aborted).
+Experiments: 519 (9 planned, 61 development completed, 47 held-out completed). Runs: 513 (502 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -578,3 +578,4 @@ A negative result is retained; it is not a missing experiment.
 | X518 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Open peer board, coordinator relay, immediate scoped route, simple checkpoint polling | Scoped swarm event routing with incomplete dependency declarations | completed | not recorded | RUN-X518-dev-001 |
 | X519 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coor… | Raw latent, exact typed handoff, mismatched relay, no-message and exact integer execution | Learned recurrent specialist interface under independent swaps | completed | not recorded | RUN-X519-dev-001 |
 | X520 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Final-number-only acceptance ablation; existing independently authorized schema reports | Durable verified multi-stage typed report handoffs | completed | not recorded | RUN-X520-dev-001 |
+| X521 | — | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | First-cell catalog baseline and annotation-assisted exact reference | External table arithmetic proposal and verified compound execution | planned | — | planned; no run |
