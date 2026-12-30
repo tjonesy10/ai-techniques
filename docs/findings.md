@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 516 |
+| `experiments` | 517 |
 | `discoveries` | 69 |
 | `runs` | 511 |
-| `preregistrations` | 516 |
+| `preregistrations` | 517 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 516 (8 planned, 61 development completed, 47 held-out completed). Runs: 511 (500 completed, 10 aborted).
+Experiments: 517 (9 planned, 61 development completed, 47 held-out completed). Runs: 511 (500 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -576,3 +576,4 @@ A negative result is retained; it is not a missing experiment.
 | X516 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Changed-file path, module and symbol search, full suite | Actual full-suite failure prioritization with change-impact evidence | completed | not recorded | RUN-X516-dev-001 |
 | X517 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Direct full-source parse; SHA256 declaration cache requiring full source acquisition | Raw Git object identity declaration cache | completed | not recorded | RUN-X517-dev-001 |
 | X518 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Open peer board, coordinator relay, immediate scoped route, simple checkpoint polling | Scoped swarm event routing with incomplete dependency declarations | completed | not recorded | RUN-X518-dev-001 |
+| X519 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q09 Initiative and coor… | Raw latent, exact typed handoff, mismatched relay, no-message and exact integer execution | Learned recurrent specialist interface under independent swaps | planned | — | planned; no run |
