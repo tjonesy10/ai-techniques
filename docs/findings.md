@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 520 |
+| `experiments` | 521 |
 | `discoveries` | 69 |
-| `runs` | 515 |
-| `preregistrations` | 520 |
+| `runs` | 516 |
+| `preregistrations` | 521 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 520 (8 planned, 61 development completed, 47 held-out completed). Runs: 515 (504 completed, 10 aborted).
+Experiments: 521 (8 planned, 61 development completed, 47 held-out completed). Runs: 516 (505 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -580,3 +580,4 @@ A negative result is retained; it is not a missing experiment.
 | X520 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Final-number-only acceptance ablation; existing independently authorized schema reports | Durable verified multi-stage typed report handoffs | completed | not recorded | RUN-X520-dev-001 |
 | X521 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | First-cell catalog baseline and annotation-assisted exact reference | External table arithmetic proposal and verified compound execution | completed | not recorded | RUN-X521-dev-001 |
 | X522 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Historical X521 narrow admission and independently recomputed Decimal reference | Bounded rational calculation DAG qualification on publisher tables | completed | not recorded | RUN-X522-dev-001 |
+| X523 | C | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q13 Computat… | Final-number-only comparison and independent Decimal/unit fixture reference | Durable dimensioned calculation graph publication | completed | not recorded | RUN-X523-dev-001 |

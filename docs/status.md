@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X523 durable dimensioned DAG worker](../runs/X523-dev-001/README.md): 6/6 gates. Per stream 48 exact reports/48 idempotent replays, 48 real process exits, 288 rehashed controls held vs 264 same-terminal-number wrong accepts, 24 stale source and 24 revocation/restoration holds, 96 initial invalid controls. Explicit dimensions, fixture-signed source-bound graph, local transaction. No autonomous intent or real authority. Next independent external intent clarification, then scoped dependency binding and recurrent specialist interface.
+
 - [X522 rational calculation DAG](../runs/X522-dev-001/README.md): 6/6 gates, 305/1,147 admitted vs X521 historical 42; 133 multi-step, 231 division, 99 decimal cells. 305 exact v1/v2 and 1,220 mutants +305 stale held per replay. Post-audit JSON type alias fixed and exact replay retained. Pure source-assisted gate, no NLP, real authority or durable publication. Next disjoint source-bound intent clarification and authenticated DAG worker integration.
 
 - [X521 real external table arithmetic](../runs/X521-dev-001/README.md): 5/6 gates. FinQA public test source reuse: 42/1,147 supported; lexical 17/42 top-1 vs 1 baseline, 30/42 top-5 misses 75% gate. 84 exact approved current receipts per replay, 25 wrong proposals held, 126 deliberate controls +36 swaps +84 stale holds, exact repeat. No autonomous interpretation or model inference. Next typed DAG representation for decimal/unit-aware arithmetic, then disjoint proposal and clarification tests.
