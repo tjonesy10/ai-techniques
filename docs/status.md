@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X540 shared-document observation and calculation](../runs/X540-dev-001/README.md): six gates; 24 real source documents, 94 direct observations/102 calculations per replay, 62 dependent results changed and 36 unaffected preserved, all 98 old receipts held. 588 mutants, 10 unqualified sibling forgeries held; 48 real exits recovered and 74 current siblings preserved under scoped revocation. Next compare full document reconstruction vs authenticated narrow manifests using same shared source workload, then genuinely independent semantic labels. No model or economic result.
+
 - [X539 immutable source-bound DAG](../runs/X539-dev-001/README.md): six gates; 48 distinct ConvFinQA documents (16 each table/prose/mixed), 96 accepted receipts/200 exact address checks per replay, 480 altered and 10 equal-value wrong-address receipts held, 48 stale same-value revisions and 48 revocation/restoration cases held; 96 real abrupt exits recovered. Retrospective annotation-assisted exact binding, not semantics or economy. Next literal observations and independent semantic address qualification; compare revision-aware raw verification cost.
 
 - [14:00 alphaXiv scan](research-scans/2026-12-30-1400.md): pointer lineage and source-closed memory, executable revision contracts, and approximate loop-depth shortcuts; preserve exact evidence and compare total cost. X539 completes source-bound DAG receipt testing.
