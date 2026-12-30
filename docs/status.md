@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X516 actual full-suite failure prioritization](../runs/X516-dev-001/README.md): 4/5 gates; all six frozen faults detected, 6,648 edited test starts, identical failures/skips. Impact graph improves shared-memory first failure rank 129→10 but wins 1/6 end-to-end, +37.1% first-failure wall including prep; warm-only −0.93%. No default adoption/cold agent trial. Keep direct search; optional graph for indirect changes. Next raw Git blob cache cost ablation or targeted real handoff tasks.
+
 - [X515 external source churn and crash recovery](../runs/X515-dev-001/README.md): 5/6 gates, all 588 normal receipts and 675 recovered receipts exact, 9 actual exits (6 precommit rollback, 3 postcommit idempotent), 12 deleted-target stale rejections per stream. Four real smolagents versions; 7.48% fewer parses, 2.85%/21.45% more CPU. Correctness adoption only. Next adaptive retention/cost on fine-grained fresh revision cohorts, compare full direct and always-cache.
 
 - [X514 revision-bound static import index](../runs/X514-dev-001/README.md): 6/6 gates, all 19,704 actual revision-bound receipts exact, 3,279 stale rejected and 16,420 mutants per stream. 66.60% fewer AST parses, 64.72%/58.06% lower full CPU than direct; 9.73%/18.31% slower than volatile, +499,712 DB bytes. Adopt narrow content-declaration caching; always rebuild resolved graph and receipts. Only five additions, no deletions; next wider real revision churn plus actual process exit recovery.
