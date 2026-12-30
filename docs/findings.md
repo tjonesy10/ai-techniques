@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 550 |
+| `experiments` | 551 |
 | `discoveries` | 75 |
 | `runs` | 544 |
-| `preregistrations` | 550 |
+| `preregistrations` | 551 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 550 (8 planned, 61 development completed, 47 held-out completed). Runs: 544 (533 completed, 10 aborted).
+Experiments: 551 (9 planned, 61 development completed, 47 held-out completed). Runs: 544 (533 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -610,3 +610,4 @@ A negative result is retained; it is not a missing experiment.
 | X550 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Dory one loop; X549 closest, preceding, geometry and lexical | Actual Dory recurrent reference qualification | completed | not recorded | RUN-X550-dev-001 |
 | X551 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q09 I… | Recency top-one/top-two and full compatible prior-state catalog; oracle clarification diagnostic | Conditional cross-service reference acquisition from actual dialogue states | completed | not recorded | RUN-X551-heldout-001 |
 | X552 | C | — | Q03 Memory; Q07 Persistent work; Q08 World models; Q10 Trust and control; Q11 R… | Unsafe value-only copying; snapshot vs refresh-required explicit confirmed contracts | Durable cross-service dependency confirmation | completed | not recorded | RUN-X552-dev-001 |
+| X553 | — | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Full per-dialogue exact eligibility scan after every user turn | Shared-source selective dependency revalidation | planned | — | planned; no run |
