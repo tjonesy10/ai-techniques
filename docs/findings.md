@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 541 |
+| `experiments` | 543 |
 | `discoveries` | 75 |
 | `runs` | 536 |
-| `preregistrations` | 541 |
+| `preregistrations` | 543 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 541 (8 planned, 61 development completed, 47 held-out completed). Runs: 536 (525 completed, 10 aborted).
+Experiments: 543 (9 planned, 61 development completed, 47 held-out completed). Runs: 536 (525 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -601,3 +601,5 @@ A negative result is retained; it is not a missing experiment.
 | X541 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | X540 double verification and single validated snapshot without memo | Exact-row memo for source-bound document verification | completed | not recorded | RUN-X541-dev-001 |
 | X542 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | X541 single full reconstruction without memo | Bounded exact-row cache under interleaved document workloads | completed | not recorded | RUN-X542-dev-001 |
 | X543 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Flat BM25 on same document numeric address bank | Publisher-annotated exact numeric source address coverage | completed | not recorded | RUN-X543-dev-001 |
+| X544 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Value-only equality (constructed same-value substitutions) | Publisher-annotated exact observations in durable revision runtime | blocked | — | planned; no run |
+| X545 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Value-only equality (constructed same-value substitutions) | Retrospective annotated source receipt integration | planned | — | planned; no run |

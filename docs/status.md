@@ -1,5 +1,7 @@
 # Current state and next work
 
+
+- [X544 independent-cohort attempt](../runs/X544-dev-001/README.md) blocked: dev/train lack coordinate mappings; no scored replay. X545 preregistered retrospective test_gold integration rather than silently changing the source.
 - [X543 annotated numeric coordinates](../runs/X543-dev-001/README.md): 5/6 integrity gates (one independent scan disagreement), local top-five 756/1,002 complete vs 496/1,002 flat; 193 questions have equal-value alternatives, 270 substitution controls. All 8,579 runtime candidates materialize exactly. Proposal-only gate passes, no adoption or authorization. Next adjudicate numeric span semantics and bind independently annotated addresses to durable receipts on a new cohort.
 
 - [16:00 alphaXiv scan](research-scans/2026-12-30-1600.md): Q-PAIR distinguishes evidence acquisition from prediction, residual MPC fails to beat fixed gain schedules, and witness-bundle memory depends on coordinator placement; compile-by-training supports fuzzy specialization with costly hosted build and judge caveats. X543 tests exact publisher-annotated coordinates.
