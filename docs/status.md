@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X543 annotated numeric coordinates](../runs/X543-dev-001/README.md): 5/6 integrity gates (one independent scan disagreement), local top-five 756/1,002 complete vs 496/1,002 flat; 193 questions have equal-value alternatives, 270 substitution controls. All 8,579 runtime candidates materialize exactly. Proposal-only gate passes, no adoption or authorization. Next adjudicate numeric span semantics and bind independently annotated addresses to durable receipts on a new cohort.
+
 - [16:00 alphaXiv scan](research-scans/2026-12-30-1600.md): Q-PAIR distinguishes evidence acquisition from prediction, residual MPC fails to beat fixed gain schedules, and witness-bundle memory depends on coordinator placement; compile-by-training supports fuzzy specialization with costly hosted build and judge caveats. X543 tests exact publisher-annotated coordinates.
 
 - [X542 interleaved bounded source validation](../runs/X542-dev-001/README.md): 16 exact replays, six integrity gates; only one-entry cache passes CPU gate in all four workload/direction cases (19.83–31.49% lower), max 10,561 serialized bytes. Larger caches fail repeatable economics; every arm holds 432 corruption attempts and restores 72. No parent restart or peak RSS claim. Stop capacity tuning on this retrospective bank; next independent semantic source-address qualification/new external task.
