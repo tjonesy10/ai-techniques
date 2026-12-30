@@ -1,0 +1,280 @@
+{
+  "revisions": [
+    "fcb36d947bab4c7904f3315152d7ed204c147e07",
+    "ebfaba9c03ee4a832a287de6f091e2309da761bc",
+    "808e0958701b3a5b39efe7e48355bb13c19cc9dd",
+    "d9d4e45ecc5cbf666399ddbf4236d8c4a283142f"
+  ],
+  "contract": "raw-import-v2:cpython-3.12",
+  "passes": [
+    {
+      "direct": {
+        "cpu": 0.6513660989999998,
+        "wall_including_audit": 0.6471698860000288,
+        "audit_cpu": 0.00520976200000034,
+        "counts": {
+          "gap": 4,
+          "exact": 147,
+          "mutants": 735,
+          "stale": 187,
+          "deleted": 12
+        },
+        "stats": [
+          {
+            "status": "answer",
+            "parses": 24,
+            "hits": 0
+          },
+          {
+            "status": "answer",
+            "parses": 37,
+            "hits": 0
+          },
+          {
+            "status": "answer",
+            "parses": 41,
+            "hits": 0
+          },
+          {
+            "status": "answer",
+            "parses": 45,
+            "hits": 0
+          }
+        ],
+        "digest": "a48286fb947c58d73318b59e104954a982ba774ec72a690e4406573ac6e8eb33",
+        "db_bytes": 131072
+      },
+      "durable": {
+        "cpu": 0.6699291299999997,
+        "wall_including_audit": 0.6697393169999941,
+        "audit_cpu": 0.0070414940000000925,
+        "counts": {
+          "gap": 4,
+          "exact": 147,
+          "mutants": 735,
+          "stale": 187,
+          "deleted": 12
+        },
+        "stats": [
+          {
+            "status": "answer",
+            "parses": 24,
+            "hits": 0
+          },
+          {
+            "status": "answer",
+            "parses": 36,
+            "hits": 1
+          },
+          {
+            "status": "answer",
+            "parses": 40,
+            "hits": 1
+          },
+          {
+            "status": "answer",
+            "parses": 36,
+            "hits": 9
+          }
+        ],
+        "digest": "a48286fb947c58d73318b59e104954a982ba774ec72a690e4406573ac6e8eb33",
+        "db_bytes": 229376
+      }
+    },
+    {
+      "durable": {
+        "cpu": 0.6369584789999996,
+        "wall_including_audit": 0.6348912749999727,
+        "audit_cpu": 0.005823054000000383,
+        "counts": {
+          "gap": 4,
+          "exact": 147,
+          "mutants": 735,
+          "stale": 187,
+          "deleted": 12
+        },
+        "stats": [
+          {
+            "status": "answer",
+            "parses": 24,
+            "hits": 0
+          },
+          {
+            "status": "answer",
+            "parses": 36,
+            "hits": 1
+          },
+          {
+            "status": "answer",
+            "parses": 40,
+            "hits": 1
+          },
+          {
+            "status": "answer",
+            "parses": 36,
+            "hits": 9
+          }
+        ],
+        "digest": "a48286fb947c58d73318b59e104954a982ba774ec72a690e4406573ac6e8eb33",
+        "db_bytes": 229376
+      },
+      "direct": {
+        "cpu": 0.524461267,
+        "wall_including_audit": 0.522359397999935,
+        "audit_cpu": 0.00585055400000023,
+        "counts": {
+          "gap": 4,
+          "exact": 147,
+          "mutants": 735,
+          "stale": 187,
+          "deleted": 12
+        },
+        "stats": [
+          {
+            "status": "answer",
+            "parses": 24,
+            "hits": 0
+          },
+          {
+            "status": "answer",
+            "parses": 37,
+            "hits": 0
+          },
+          {
+            "status": "answer",
+            "parses": 41,
+            "hits": 0
+          },
+          {
+            "status": "answer",
+            "parses": 45,
+            "hits": 0
+          }
+        ],
+        "digest": "a48286fb947c58d73318b59e104954a982ba774ec72a690e4406573ac6e8eb33",
+        "db_bytes": 131072
+      }
+    }
+  ],
+  "changes": [
+    {
+      "added": 17,
+      "removed": 4,
+      "changed": 19,
+      "changed_closures": 11
+    },
+    {
+      "added": 4,
+      "removed": 0,
+      "changed": 36,
+      "changed_closures": 12
+    },
+    {
+      "added": 4,
+      "removed": 0,
+      "changed": 32,
+      "changed_closures": 18
+    }
+  ],
+  "crashes": [
+    {
+      "prev": "fcb36d947bab4c7904f3315152d7ed204c147e07",
+      "rev": "ebfaba9c03ee4a832a287de6f091e2309da761bc",
+      "point": "cache",
+      "exit": 81,
+      "retry": "answer",
+      "exact": 61,
+      "wrong_revision_held": true,
+      "idempotent": true
+    },
+    {
+      "prev": "fcb36d947bab4c7904f3315152d7ed204c147e07",
+      "rev": "ebfaba9c03ee4a832a287de6f091e2309da761bc",
+      "point": "receipts",
+      "exit": 82,
+      "retry": "answer",
+      "exact": 61,
+      "wrong_revision_held": true,
+      "idempotent": true
+    },
+    {
+      "prev": "fcb36d947bab4c7904f3315152d7ed204c147e07",
+      "rev": "ebfaba9c03ee4a832a287de6f091e2309da761bc",
+      "point": "commit",
+      "exit": 83,
+      "retry": "already",
+      "exact": 61,
+      "wrong_revision_held": true,
+      "idempotent": true
+    },
+    {
+      "prev": "ebfaba9c03ee4a832a287de6f091e2309da761bc",
+      "rev": "808e0958701b3a5b39efe7e48355bb13c19cc9dd",
+      "point": "cache",
+      "exit": 81,
+      "retry": "answer",
+      "exact": 78,
+      "wrong_revision_held": true,
+      "idempotent": true
+    },
+    {
+      "prev": "ebfaba9c03ee4a832a287de6f091e2309da761bc",
+      "rev": "808e0958701b3a5b39efe7e48355bb13c19cc9dd",
+      "point": "receipts",
+      "exit": 82,
+      "retry": "answer",
+      "exact": 78,
+      "wrong_revision_held": true,
+      "idempotent": true
+    },
+    {
+      "prev": "ebfaba9c03ee4a832a287de6f091e2309da761bc",
+      "rev": "808e0958701b3a5b39efe7e48355bb13c19cc9dd",
+      "point": "commit",
+      "exit": 83,
+      "retry": "already",
+      "exact": 78,
+      "wrong_revision_held": true,
+      "idempotent": true
+    },
+    {
+      "prev": "808e0958701b3a5b39efe7e48355bb13c19cc9dd",
+      "rev": "d9d4e45ecc5cbf666399ddbf4236d8c4a283142f",
+      "point": "cache",
+      "exit": 81,
+      "retry": "answer",
+      "exact": 86,
+      "wrong_revision_held": true,
+      "idempotent": true
+    },
+    {
+      "prev": "808e0958701b3a5b39efe7e48355bb13c19cc9dd",
+      "rev": "d9d4e45ecc5cbf666399ddbf4236d8c4a283142f",
+      "point": "receipts",
+      "exit": 82,
+      "retry": "answer",
+      "exact": 86,
+      "wrong_revision_held": true,
+      "idempotent": true
+    },
+    {
+      "prev": "808e0958701b3a5b39efe7e48355bb13c19cc9dd",
+      "rev": "d9d4e45ecc5cbf666399ddbf4236d8c4a283142f",
+      "point": "commit",
+      "exit": 83,
+      "retry": "already",
+      "exact": 86,
+      "wrong_revision_held": true,
+      "idempotent": true
+    }
+  ],
+  "reference_cpu": 0.655640889,
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+  ]
+}
