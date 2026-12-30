@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 527 |
+| `experiments` | 528 |
 | `discoveries` | 71 |
 | `runs` | 522 |
-| `preregistrations` | 527 |
+| `preregistrations` | 528 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 527 (8 planned, 61 development completed, 47 held-out completed). Runs: 522 (511 completed, 10 aborted).
+Experiments: 528 (9 planned, 61 development completed, 47 held-out completed). Runs: 522 (511 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -587,3 +587,4 @@ A negative result is retained; it is not a missing experiment.
 | X527 | C | — | Q04 Critical thinking; Q06 Continual learning; Q13 Computational and operationa… | Independent variant-row and paired-row hash partitions | Paired language-to-regex source split integrity | completed | not recorded | RUN-X527-dev-001 |
 | X528 | C | — | Q04 Critical thinking; Q06 Continual learning; Q13 Computational and operationa… | X527 exact target grouping | Regular-language semantic isolation and witness compiler | completed | not recorded | RUN-X528-dev-001 |
 | X529 | C | — | Q04 Critical thinking; Q06 Continual learning; Q13 Computational and operationa… | Raw lexical development retrieval; literal/count template transfer | Compositional source-only regular-language proposals | completed | not recorded | RUN-X529-dev-001 |
+| X530 | — | — | Q04 Critical thinking; Q06 Continual learning; Q13 Computational and operationa… | Direct top1 and fixed witness ordering | Counterexample clarification of compositional language proposals | planned | — | planned; no run |
