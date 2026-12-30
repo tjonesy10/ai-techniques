@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X528 semantic language isolation](../runs/X528-dev-001/README.md): 6/6 gates, 4,840/4,855 admitted pairs, 4,670 distinct patterns collapse to 2,149 languages. Exact-string split leaked 608/957 heldout pairs (63.5%) by equivalent language. Semantic split zero overlap, 855 heldout pairs/394 languages; 494,686 bounded Python checks, 2,521 equivalent and 2,148 distinguishing product checks per replay, zero mismatches. Next disjoint source-only candidate synthesis and actual model proposals with exact reference-program verification, not intent authority.
+
 - [X527 paired language source split](../runs/X527-dev-001/README.md): 6/6 gates, 10,000 external NL-RX pairs, 9,212 components, exact two-way audit. Independent variant split leaks paired descriptions for 3,153 heldout records and exact targets for 3,207; connected identity split zero, retains 959 grammar-eligible heldout pairs. 350 normalized prompt keys have multiple target strings, not necessarily semantic contradictions. Next independent automata equivalence and semantic duplicate isolation, then actual language-to-candidate scoring.
 
 - [08:00 alphaXiv scan](research-scans/2026-12-30-0800.md): four new primary reviews, three dataset construction reviews. Modular formalization and explicit readings improve concrete tests but do not prove intent; coherent decision routing separates beliefs and missing requirements. NL-RX admitted for bounded reference-program interpretation, nl2spec and CLEVER are complementary leads.
