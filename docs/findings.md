@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 543 |
+| `experiments` | 544 |
 | `discoveries` | 75 |
-| `runs` | 537 |
-| `preregistrations` | 543 |
+| `runs` | 538 |
+| `preregistrations` | 544 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 543 (8 planned, 61 development completed, 47 held-out completed). Runs: 537 (526 completed, 10 aborted).
+Experiments: 544 (8 planned, 61 development completed, 47 held-out completed). Runs: 538 (527 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -603,3 +603,4 @@ A negative result is retained; it is not a missing experiment.
 | X543 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Flat BM25 on same document numeric address bank | Publisher-annotated exact numeric source address coverage | completed | not recorded | RUN-X543-dev-001 |
 | X544 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Value-only equality (constructed same-value substitutions) | Publisher-annotated exact observations in durable revision runtime | blocked | — | planned; no run |
 | X545 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Value-only equality (constructed same-value substitutions) | Retrospective annotated source receipt integration | completed | not recorded | RUN-X545-dev-001 |
+| X546 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Exact-text equality (constructed duplicate span substitutions) | Revision-bound exact conversational text evidence | completed | not recorded | RUN-X546-dev-001 |
