@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 516 |
 | `discoveries` | 69 |
-| `runs` | 510 |
+| `runs` | 511 |
 | `preregistrations` | 516 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 516 (9 planned, 61 development completed, 47 held-out completed). Runs: 510 (499 completed, 10 aborted).
+Experiments: 516 (8 planned, 61 development completed, 47 held-out completed). Runs: 511 (500 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -575,4 +575,4 @@ A negative result is retained; it is not a missing experiment.
 | X515 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Full reparse of each external release | External import index churn and abrupt recovery | completed | not recorded | RUN-X515-dev-001 |
 | X516 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Changed-file path, module and symbol search, full suite | Actual full-suite failure prioritization with change-impact evidence | completed | not recorded | RUN-X516-dev-001 |
 | X517 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Direct full-source parse; SHA256 declaration cache requiring full source acquisition | Raw Git object identity declaration cache | completed | not recorded | RUN-X517-dev-001 |
-| X518 | — | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Open peer board, coordinator relay, immediate scoped route, simple checkpoint polling | Scoped swarm event routing with incomplete dependency declarations | planned | — | planned; no run |
+| X518 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | Open peer board, coordinator relay, immediate scoped route, simple checkpoint polling | Scoped swarm event routing with incomplete dependency declarations | completed | not recorded | RUN-X518-dev-001 |

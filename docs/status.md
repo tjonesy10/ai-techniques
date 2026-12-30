@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X518 scoped swarm routing](../runs/X518-dev-001/README.md): 4/5 gates, 15,840 exact accepted receipts, 1,440 revoked held, 63,360 controls. Workflow eliminates stale retries and saves 73–81% board bytes, but incurs +43/+8% bytes and >22% CPU versus full checkpoint polling. No economic adoption. Next delta-only polling and actual early-unblocking decision workload.
+
 - [X517 Git object identity cache](../runs/X517-dev-001/README.md): 4/5 gates; 32,700 exact, 24,510 stale-revision nonmatches, 163,500 mutation controls, two corrupt records held. OID reads 74.97% fewer bytes in lab but CPU +8.80/+10.46% versus content cache; external reads -24.50%, CPU -8.01/-10.82%. No default adoption. Keep SHA cache for local high-reuse work; return to concrete worker handoffs / predictive decision specialists.
 
 - [X516 actual full-suite failure prioritization](../runs/X516-dev-001/README.md): 4/5 gates; all six frozen faults detected, 6,648 edited test starts, identical failures/skips. Impact graph improves shared-memory first failure rank 129→10 but wins 1/6 end-to-end, +37.1% first-failure wall including prep; warm-only −0.93%. No default adoption/cold agent trial. Keep direct search; optional graph for indirect changes. Next raw Git blob cache cost ablation or targeted real handoff tasks.
