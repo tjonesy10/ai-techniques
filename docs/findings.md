@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 535 |
+| `experiments` | 536 |
 | `discoveries` | 74 |
-| `runs` | 530 |
-| `preregistrations` | 535 |
+| `runs` | 531 |
+| `preregistrations` | 536 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 535 (8 planned, 61 development completed, 47 held-out completed). Runs: 530 (519 completed, 10 aborted).
+Experiments: 536 (8 planned, 61 development completed, 47 held-out completed). Runs: 531 (520 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -595,3 +595,4 @@ A negative result is retained; it is not a missing experiment.
 | X535 | C | — | Q04 Critical thinking; Q13 Computational and operational efficiency; Q14 Cost-e… | Direct indexed DFA and naive survivor-only cache; independent Python fullmatch | Evidence-bound recurrent specialist receipts | completed | not recorded | RUN-X535-dev-001 |
 | X536 | C | — | Q07 Persistent work; Q13 Computational and operational efficiency; Q14 Cost-eff… | Direct exact recalculation and X523 durable full verification; independent Decimal and publisher annotations | Durable conversational calculation handoffs | completed | not recorded | RUN-X536-dev-001 |
 | X537 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Repeated exact table scan and independent Decimal parsing | Conversational source binding ambiguity audit | completed | not recorded | RUN-X537-dev-001 |
+| X538 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Full-source table/prose numeric enumeration | Turn-specific evidence annotation qualification | completed | not recorded | RUN-X538-dev-001 |
