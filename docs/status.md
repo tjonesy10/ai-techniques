@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X553 shared-source revalidation](../runs/X553-heldout-001/README.md): 488 disjoint MultiWOZ dialogues, 77 fixture copy confirmations/154 obligations, 1,212 independent exact dispositions per arm, 50 volatile recoveries. All six integrity gates. Index halves checks (1,212→600) but +2.78%/+1.42% total CPU, economic gate fails. Only one natural shared source and one dependent revision. Prefer exact small-scope scan; next high-fanout external task graph or actual report composition. No live authorization or energy claim.
+
 - [X552 durable cross-obligation binding](../runs/X552-dev-001/README.md): all six integrity gates, 1,074 exact retrospective traces, 796 immutable reports, 676 literal holds, 20 natural same-value wrong-source substitutions held, 24 abrupt exits per replay. Snapshot is explicitly historical; refresh requires reapproval on even same-value revision. Both scope epochs checked independently. 816 wrong-identity or stale value-only accepts avoided. No true user authority or adoption. Next shared-source multi-obligation timeline with selective revalidation and recovery.
 
 - [20:00 alphaXiv scan](research-scans/2026-12-30-2000.md): AstraForge joint task repair and trajectory-conditioned native MLPs suggest amortizing context inference; per-task regression, source revisions and direct recomputation remain required controls.

@@ -1,0 +1,178 @@
+{
+  "full-forward": {
+    "counts": {
+      "checks": 1212,
+      "confirmed": 77,
+      "dependent_changes": 1,
+      "literal": 212,
+      "natural_max_copy_fanout": 2,
+      "natural_shared_sources": 1,
+      "recoveries": 50,
+      "source_revisions": 4059,
+      "unsupported": 9
+    },
+    "cpu_s": 5.934403447,
+    "source": {
+      "admitted": 488,
+      "excluded": [],
+      "pins": {
+        "dev/dialogues_001.json": {
+          "bytes": 11771811,
+          "git_blob": "994fec69745c3dfd469835e90bf5cba2d1c4af47",
+          "sha256": "e7ddb563e4da5766ea820cc826dead77e7ca219c19b761e218d62d9c999a252e"
+        },
+        "dev/dialogues_002.json": {
+          "bytes": 10708830,
+          "git_blob": "90e368c50db6bb8d6fbec2fa396e71396ca5a3f7",
+          "sha256": "ede6a2c17fd6c5846214b8cabc1ef8f7cc8be01cfbacaa162bcafec9e87724e9"
+        },
+        "test/dialogues_001.json": {
+          "bytes": 11781808,
+          "git_blob": "fd420005cc9dc259892f541b001d9d48608bd38d",
+          "sha256": "d6f43876cf130fdb2dfa8f96bc056b0995354137f02122e004925d01264ed386"
+        },
+        "test/dialogues_002.json": {
+          "bytes": 10771758,
+          "git_blob": "8ce97bc17acc3d1105d92d8d936520b8c93892ba",
+          "sha256": "89af95d8f596a448e733d59b31be78f1dd1632eddd99d5cb298a3fcb1ac9d185"
+        }
+      },
+      "total": 488
+    },
+    "sqlite_bytes": 1146880,
+    "trace_sha256": "ea5ddfbfc58093f00fddb5a0e1f9309948f8e3d565bcad19df37d44f7a259ba2",
+    "wall_s": 6.051062481000031
+  },
+  "full-reverse": {
+    "counts": {
+      "checks": 1212,
+      "confirmed": 77,
+      "dependent_changes": 1,
+      "literal": 212,
+      "natural_max_copy_fanout": 2,
+      "natural_shared_sources": 1,
+      "recoveries": 50,
+      "source_revisions": 4059,
+      "unsupported": 9
+    },
+    "cpu_s": 5.555765170999999,
+    "source": {
+      "admitted": 488,
+      "excluded": [],
+      "pins": {
+        "dev/dialogues_001.json": {
+          "bytes": 11771811,
+          "git_blob": "994fec69745c3dfd469835e90bf5cba2d1c4af47",
+          "sha256": "e7ddb563e4da5766ea820cc826dead77e7ca219c19b761e218d62d9c999a252e"
+        },
+        "dev/dialogues_002.json": {
+          "bytes": 10708830,
+          "git_blob": "90e368c50db6bb8d6fbec2fa396e71396ca5a3f7",
+          "sha256": "ede6a2c17fd6c5846214b8cabc1ef8f7cc8be01cfbacaa162bcafec9e87724e9"
+        },
+        "test/dialogues_001.json": {
+          "bytes": 11781808,
+          "git_blob": "fd420005cc9dc259892f541b001d9d48608bd38d",
+          "sha256": "d6f43876cf130fdb2dfa8f96bc056b0995354137f02122e004925d01264ed386"
+        },
+        "test/dialogues_002.json": {
+          "bytes": 10771758,
+          "git_blob": "8ce97bc17acc3d1105d92d8d936520b8c93892ba",
+          "sha256": "89af95d8f596a448e733d59b31be78f1dd1632eddd99d5cb298a3fcb1ac9d185"
+        }
+      },
+      "total": 488
+    },
+    "sqlite_bytes": 1142784,
+    "trace_sha256": "ea5ddfbfc58093f00fddb5a0e1f9309948f8e3d565bcad19df37d44f7a259ba2",
+    "wall_s": 5.626371427000038
+  },
+  "index-forward": {
+    "counts": {
+      "checks": 600,
+      "confirmed": 77,
+      "dependent_changes": 1,
+      "literal": 212,
+      "natural_max_copy_fanout": 2,
+      "natural_shared_sources": 1,
+      "recoveries": 50,
+      "source_revisions": 4059,
+      "unsupported": 9
+    },
+    "cpu_s": 6.318697578,
+    "source": {
+      "admitted": 488,
+      "excluded": [],
+      "pins": {
+        "dev/dialogues_001.json": {
+          "bytes": 11771811,
+          "git_blob": "994fec69745c3dfd469835e90bf5cba2d1c4af47",
+          "sha256": "e7ddb563e4da5766ea820cc826dead77e7ca219c19b761e218d62d9c999a252e"
+        },
+        "dev/dialogues_002.json": {
+          "bytes": 10708830,
+          "git_blob": "90e368c50db6bb8d6fbec2fa396e71396ca5a3f7",
+          "sha256": "ede6a2c17fd6c5846214b8cabc1ef8f7cc8be01cfbacaa162bcafec9e87724e9"
+        },
+        "test/dialogues_001.json": {
+          "bytes": 11781808,
+          "git_blob": "fd420005cc9dc259892f541b001d9d48608bd38d",
+          "sha256": "d6f43876cf130fdb2dfa8f96bc056b0995354137f02122e004925d01264ed386"
+        },
+        "test/dialogues_002.json": {
+          "bytes": 10771758,
+          "git_blob": "8ce97bc17acc3d1105d92d8d936520b8c93892ba",
+          "sha256": "89af95d8f596a448e733d59b31be78f1dd1632eddd99d5cb298a3fcb1ac9d185"
+        }
+      },
+      "total": 488
+    },
+    "sqlite_bytes": 1146880,
+    "trace_sha256": "ea5ddfbfc58093f00fddb5a0e1f9309948f8e3d565bcad19df37d44f7a259ba2",
+    "wall_s": 6.422281134000002
+  },
+  "index-reverse": {
+    "counts": {
+      "checks": 600,
+      "confirmed": 77,
+      "dependent_changes": 1,
+      "literal": 212,
+      "natural_max_copy_fanout": 2,
+      "natural_shared_sources": 1,
+      "recoveries": 50,
+      "source_revisions": 4059,
+      "unsupported": 9
+    },
+    "cpu_s": 6.388563935999997,
+    "source": {
+      "admitted": 488,
+      "excluded": [],
+      "pins": {
+        "dev/dialogues_001.json": {
+          "bytes": 11771811,
+          "git_blob": "994fec69745c3dfd469835e90bf5cba2d1c4af47",
+          "sha256": "e7ddb563e4da5766ea820cc826dead77e7ca219c19b761e218d62d9c999a252e"
+        },
+        "dev/dialogues_002.json": {
+          "bytes": 10708830,
+          "git_blob": "90e368c50db6bb8d6fbec2fa396e71396ca5a3f7",
+          "sha256": "ede6a2c17fd6c5846214b8cabc1ef8f7cc8be01cfbacaa162bcafec9e87724e9"
+        },
+        "test/dialogues_001.json": {
+          "bytes": 11781808,
+          "git_blob": "fd420005cc9dc259892f541b001d9d48608bd38d",
+          "sha256": "d6f43876cf130fdb2dfa8f96bc056b0995354137f02122e004925d01264ed386"
+        },
+        "test/dialogues_002.json": {
+          "bytes": 10771758,
+          "git_blob": "8ce97bc17acc3d1105d92d8d936520b8c93892ba",
+          "sha256": "89af95d8f596a448e733d59b31be78f1dd1632eddd99d5cb298a3fcb1ac9d185"
+        }
+      },
+      "total": 488
+    },
+    "sqlite_bytes": 1142784,
+    "trace_sha256": "ea5ddfbfc58093f00fddb5a0e1f9309948f8e3d565bcad19df37d44f7a259ba2",
+    "wall_s": 6.487742783000044
+  }
+}

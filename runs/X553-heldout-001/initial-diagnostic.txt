@@ -1,0 +1,23 @@
+2026-12-30T20:34:49.240052214Z
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/tmp/x553-exp/tools/x553_shared_source.py", line 179, in <module>
+    run(Path(sys.argv[1]),Path(sys.argv[2]))
+  File "/tmp/x553-exp/tools/x553_shared_source.py", line 166, in run
+    receipts=[dialogue(path,row,indexed,counts) for row in (reversed(rows) if reverse else rows)]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/x553-exp/tools/x553_shared_source.py", line 148, in dialogue
+    revoke("source:"+source,by_source[source] if indexed else set(tasks),"source")
+  File "/tmp/x553-exp/tools/x553_shared_source.py", line 145, in revoke
+    d.grant(path,scope,grant)
+  File "/tmp/x553-exp/runtime/cross_service_dependency.py", line 77, in grant
+    raise ValueError("scope")
+ValueError: scope
+
+real	0m1.836s
+user	0m1.692s
+sys	0m0.142s
+2026-12-30T20:34:51.077773184Z
+
+Independent oracle initially used non-ASCII JSON while the runtime uses ASCII-escaped canonical JSON. PMUL2492.json attraction-name digest disagreed; changed oracle serialization only, not source or thresholds. Preliminary timings also overlapped dependency installation; repeat after it completed.
