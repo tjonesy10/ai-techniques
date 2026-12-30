@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 508 |
+| `experiments` | 509 |
 | `discoveries` | 68 |
-| `runs` | 503 |
-| `preregistrations` | 508 |
+| `runs` | 504 |
+| `preregistrations` | 509 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 508 (8 planned, 61 development completed, 47 held-out completed). Runs: 503 (492 completed, 10 aborted).
+Experiments: 509 (8 planned, 61 development completed, 47 held-out completed). Runs: 504 (493 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -568,3 +568,4 @@ A negative result is retained; it is not a missing experiment.
 | X507 | C | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q19… | X506 lexical rules and operation-only hashed logistic classifier with first feasible textual pair. | Compact source-bound operation and operand ranker | completed | not recorded | RUN-X507-heldout-001 |
 | X509 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q12 Self-improvement; Q13… | Exact execution of provided publisher linear formula, without nested literal annotation. | Multi-operation typed evidence agreement | completed | not recorded | RUN-X509-heldout-001 |
 | X510 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q12 Self-improvement; Q13… | Full typed AST evaluation and all-potential-fields static cache; unsafe value-only control. | Dynamic branch dependency cache for revision-aware typed reports | completed | not recorded | RUN-X510-dev-001 |
+| X511 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Exact shared indexed full source scan; unsafe missed-revocation event control. | Transactional revision journal for shared report aggregates | completed | not recorded | RUN-X511-dev-001 |

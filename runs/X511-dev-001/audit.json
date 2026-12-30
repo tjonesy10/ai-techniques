@@ -1,0 +1,33 @@
+{
+  "n": 18432,
+  "exact": {
+    "direct": 18432,
+    "journal": 18432
+  },
+  "wrong_release": {
+    "direct": 0,
+    "journal": 0
+  },
+  "wrong_hold": {
+    "direct": 0,
+    "journal": 0
+  },
+  "batch_coverage": 288,
+  "controls_rejected": 1776,
+  "expected_controls": 1776,
+  "unsafe_ignored_revocation_releases": 48,
+  "repeats": {
+    "direct.jsonl": true,
+    "journal.jsonl": true,
+    "journal-batches.jsonl": true
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "audit_cpu": 1.756394382
+}

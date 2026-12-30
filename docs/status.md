@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X511 shared exact aggregate journal](../runs/X511-dev-001/README.md): 6/6 gates. 18,432 exact receipts each, 79.17% fewer source reads, 70.56% less end-to-end CPU, 3.40x faster including trigger/journal issuance. 288 batches independently audited; 1,776 transport controls rejected, 48 counterfactual stale revocation releases, exact repeat. Local synthetic adoption; next dirty-group set baseline and durable cursor/cache atomicity, not neural or production guarantees.
+
 - [X510 active branch dependency cache](../runs/X510-dev-001/README.md): 5/6 gates. 12,288 exact receipts each full/static/active, active 30.30% fewer recalculations and 46.35% fewer reads than static but 1.16x direct CPU. Value-only 2,432 incorrect releases: 2,048 equal-number stale, 384 revoked access. 46,592 mutants rejected; exact repeat. No adoption; next test expensive shared conditional subgraphs with independently complete change journal and full acquisition costs.
 
 - [X509 typed multi-operation evidence](../runs/X509-heldout-001/README.md): 4/6 gates. Linear 125 correct/23 answer mismatches/61 unscorable; dual agreement 124/22/61, 188 multistep. 256 source receipts independently replayed, 1,536 mutations rejected, exact repeat. No adoption; correlated encodings are not independent semantic evidence. Next source-independent operational contract and revision/dependency revalidation, not more annotation agreement.
