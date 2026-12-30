@@ -52,6 +52,17 @@ def cells_ok(cells):
 def evaluate(program, cells):
     if type(program) is not list or not 1 <= len(program) <= grammar.MAX_STEPS:
         raise grammar.Hold("steps")
+    # A direct observation is a distinct unary, source-backed contract.
+    # Do not introduce an artificial multiplying-by-one operation or permit
+    # observations inside a calculation graph; existing binary DAGs are unchanged.
+    if len(program) == 1 and type(program[0]) is list and program[0][:1] == ["observe"]:
+        step = program[0]
+        if (len(step) != 2 or type(step[1]) is not list or len(step[1]) != 2
+                or step[1][0] != "cell" or type(step[1][1]) is not str
+                or step[1][1] not in cells):
+            raise grammar.Hold("observation")
+        value, unit = decoded(cells[step[1][1]])
+        return [quantity(value, unit)]
     values, dependencies, used = [], [], []
     for i, step in enumerate(program):
         if type(step) is not list or len(step) != 3 or step[0] not in grammar.OPS:

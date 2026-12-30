@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 537 |
+| `experiments` | 538 |
 | `discoveries` | 75 |
 | `runs` | 532 |
-| `preregistrations` | 537 |
+| `preregistrations` | 538 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 537 (8 planned, 61 development completed, 47 held-out completed). Runs: 532 (521 completed, 10 aborted).
+Experiments: 538 (9 planned, 61 development completed, 47 held-out completed). Runs: 532 (521 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -597,3 +597,4 @@ A negative result is retained; it is not a missing experiment.
 | X537 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Repeated exact table scan and independent Decimal parsing | Conversational source binding ambiguity audit | completed | not recorded | RUN-X537-dev-001 |
 | X538 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Full-source table/prose numeric enumeration | Turn-specific evidence annotation qualification | completed | not recorded | RUN-X538-dev-001 |
 | X539 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Value-only/terminal-number receipt comparison | Immutable table and prose source-bound calculation worker | completed | not recorded | RUN-X539-dev-001 |
+| X540 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Value-only and per-turn independent source stores | Unified source-bound observation and arithmetic dialogues | planned | — | planned; no run |
