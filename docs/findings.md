@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 540 |
 | `discoveries` | 75 |
-| `runs` | 534 |
+| `runs` | 535 |
 | `preregistrations` | 540 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 540 (9 planned, 61 development completed, 47 held-out completed). Runs: 534 (523 completed, 10 aborted).
+Experiments: 540 (8 planned, 61 development completed, 47 held-out completed). Runs: 535 (524 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -599,4 +599,4 @@ A negative result is retained; it is not a missing experiment.
 | X539 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Value-only/terminal-number receipt comparison | Immutable table and prose source-bound calculation worker | completed | not recorded | RUN-X539-dev-001 |
 | X540 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Value-only and per-turn independent source stores | Unified source-bound observation and arithmetic dialogues | completed | not recorded | RUN-X540-dev-001 |
 | X541 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | X540 double verification and single validated snapshot without memo | Exact-row memo for source-bound document verification | completed | not recorded | RUN-X541-dev-001 |
-| X542 | — | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | X541 single full reconstruction without memo | Bounded exact-row cache under interleaved document workloads | planned | — | planned; no run |
+| X542 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 Computational and o… | X541 single full reconstruction without memo | Bounded exact-row cache under interleaved document workloads | completed | not recorded | RUN-X542-dev-001 |

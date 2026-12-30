@@ -1,0 +1,457 @@
+{
+  "completed_at": "2026-12-30T15:37:48.691788+00:00",
+  "controls": {
+    "0": {
+      "held": 432,
+      "restored": 72
+    },
+    "1": {
+      "held": 432,
+      "restored": 72
+    },
+    "24": {
+      "held": 432,
+      "restored": 72
+    },
+    "4": {
+      "held": 432,
+      "restored": 72
+    }
+  },
+  "cost_gates": {
+    "1": true,
+    "24": false,
+    "4": false
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "results": {
+    "1": {
+      "forward": {
+        "0": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 2.4676828120000005,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "resets": 4,
+          "wall_s": 2.4707178269998167
+        },
+        "1": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 1.747912969999999,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "evictions": 218,
+          "hits": 1487,
+          "misses": 223,
+          "peak_payload_bytes": 10561,
+          "resets": 4,
+          "wall_s": 1.7491501409999728
+        },
+        "24": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 1.5644643140000012,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "evictions": 33,
+          "hits": 1572,
+          "misses": 138,
+          "peak_payload_bytes": 137344,
+          "resets": 4,
+          "wall_s": 1.566570585999898
+        },
+        "4": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 1.906875286,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "evictions": 202,
+          "hits": 1488,
+          "misses": 222,
+          "peak_payload_bytes": 32168,
+          "resets": 4,
+          "wall_s": 1.9018535839998094
+        }
+      },
+      "reverse": {
+        "0": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 2.123504356999998,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "resets": 4,
+          "wall_s": 2.1240371619999223
+        },
+        "1": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 1.4548989870000018,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "evictions": 218,
+          "hits": 1487,
+          "misses": 223,
+          "peak_payload_bytes": 10561,
+          "resets": 4,
+          "wall_s": 1.4549301819999982
+        },
+        "24": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 1.5402891630000006,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "evictions": 37,
+          "hits": 1570,
+          "misses": 140,
+          "peak_payload_bytes": 140508,
+          "resets": 4,
+          "wall_s": 1.542927933999863
+        },
+        "4": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 1.6276388100000005,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "evictions": 203,
+          "hits": 1487,
+          "misses": 223,
+          "peak_payload_bytes": 32648,
+          "resets": 4,
+          "wall_s": 1.6294050760000118
+        }
+      }
+    },
+    "4": {
+      "forward": {
+        "0": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 1.9102796130000002,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "resets": 4,
+          "wall_s": 1.9110935339999742
+        },
+        "1": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 1.4788153800000003,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "evictions": 78,
+          "hits": 1627,
+          "misses": 83,
+          "peak_payload_bytes": 10561,
+          "resets": 4,
+          "wall_s": 1.4796621849998246
+        },
+        "24": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 2.069214842000001,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "evictions": 0,
+          "hits": 1629,
+          "misses": 81,
+          "peak_payload_bytes": 139528,
+          "resets": 4,
+          "wall_s": 2.076951205000114
+        },
+        "4": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 1.9167894239999974,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "evictions": 63,
+          "hits": 1627,
+          "misses": 83,
+          "peak_payload_bytes": 35182,
+          "resets": 4,
+          "wall_s": 1.920786894999992
+        }
+      },
+      "reverse": {
+        "0": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 1.8768518650000026,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "resets": 4,
+          "wall_s": 1.8703813449999416
+        },
+        "1": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 1.504618383999997,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "evictions": 80,
+          "hits": 1625,
+          "misses": 85,
+          "peak_payload_bytes": 10561,
+          "resets": 4,
+          "wall_s": 1.5028767740000148
+        },
+        "24": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 1.7151713000000015,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "evictions": 0,
+          "hits": 1626,
+          "misses": 84,
+          "peak_payload_bytes": 140402,
+          "resets": 4,
+          "wall_s": 1.719155136999916
+        },
+        "4": {
+          "counts": {
+            "affected": 62,
+            "calculate": 102,
+            "exits": 48,
+            "mutants": 588,
+            "observe": 94,
+            "result_changed": 62,
+            "result_unchanged": 36,
+            "revocations": 24,
+            "sibling_current": 74,
+            "sibling_forgery_held": 10,
+            "stale_held": 98,
+            "unaffected": 36,
+            "unqualified_turn_held": 10
+          },
+          "cpu_s": 1.4578889970000048,
+          "database_bytes": 2121728,
+          "digest": "c16f104e96d4969f8140074de18a1da58bd28d49022f074d811f30283da88f2d",
+          "evictions": 65,
+          "hits": 1625,
+          "misses": 85,
+          "peak_payload_bytes": 35182,
+          "resets": 4,
+          "wall_s": 1.4607345209999494
+        }
+      }
+    }
+  },
+  "screen": {
+    "duplicate_document": 27,
+    "groups": 421,
+    "not_mixed": 20,
+    "over_cap": 350,
+    "selected": 24
+  },
+  "source_sha256": "d764271fae60d81b62e6d58dfc481807ebc8cfbcd633811241723c4a2101072a",
+  "started_at": "2026-12-30T15:37:17.617657+00:00"
+}
