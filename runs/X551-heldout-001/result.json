@@ -1,0 +1,124 @@
+{
+  "adoption": false,
+  "adoption_gates": [
+    true,
+    true,
+    false,
+    true,
+    true
+  ],
+  "arms": {
+    "cue": {
+      "authorized": 0,
+      "copy": 199,
+      "copy_with_collision": 10,
+      "full": 199,
+      "label_invalid": 0,
+      "literal": 338,
+      "literal_nonempty": 141,
+      "mean_full": 0.9776536312849162,
+      "mean_short": 0.9422718808193669,
+      "missing_source": 0,
+      "top1": 162,
+      "top2": 198,
+      "value_conflict": 0,
+      "wrong_source_equal_value": 10
+    },
+    "recency": {
+      "authorized": 0,
+      "copy": 199,
+      "copy_with_collision": 10,
+      "full": 199,
+      "label_invalid": 0,
+      "literal": 338,
+      "literal_nonempty": 141,
+      "mean_full": 0.9776536312849162,
+      "mean_short": 0.9422718808193669,
+      "missing_source": 0,
+      "top1": 127,
+      "top2": 198,
+      "value_conflict": 0,
+      "wrong_source_equal_value": 10
+    }
+  },
+  "counts": {
+    "cue": {
+      "annotated": 537,
+      "copy": 199,
+      "dialogues": 997,
+      "literal": 338,
+      "overlap_or_duplicate": 3
+    },
+    "recency": {
+      "annotated": 537,
+      "copy": 199,
+      "dialogues": 997,
+      "literal": 338,
+      "overlap_or_duplicate": 3
+    }
+  },
+  "excluded_diagnostics": {
+    "dev_utterance_overlap": [
+      "PMUL1978.json",
+      "PMUL3596.json"
+    ],
+    "intra_test_duplicate_sequence": [
+      "PMUL1982.json"
+    ]
+  },
+  "gates": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "integrity_pre_audit": [
+    false,
+    true,
+    true,
+    true,
+    true
+  ],
+  "pins": [
+    {
+      "bytes": 11781808,
+      "git_blob": "fd420005cc9dc259892f541b001d9d48608bd38d",
+      "sha256": "d6f43876cf130fdb2dfa8f96bc056b0995354137f02122e004925d01264ed386"
+    },
+    {
+      "bytes": 10771758,
+      "git_blob": "8ce97bc17acc3d1105d92d8d936520b8c93892ba",
+      "sha256": "89af95d8f596a448e733d59b31be78f1dd1632eddd99d5cb298a3fcb1ac9d185"
+    }
+  ],
+  "replay": {
+    "cue": {
+      "equal": true,
+      "forward": {
+        "cpu_s": 0.06528953100000012,
+        "receipt_sha256": "aeb742c41d5bce213b57033233b0524e685d4ed41de312a9977aacf4d9af7a9d",
+        "wall_s": 0.06529184700002588
+      },
+      "reversed": {
+        "cpu_s": 0.06256681800000008,
+        "receipt_sha256": "aeb742c41d5bce213b57033233b0524e685d4ed41de312a9977aacf4d9af7a9d",
+        "wall_s": 0.06256883300000027
+      }
+    },
+    "recency": {
+      "equal": true,
+      "forward": {
+        "cpu_s": 0.398808607,
+        "receipt_sha256": "e9841f1982242088ffe9a666ea6cbaf0201526daa865e4c0754769847e0792c6",
+        "wall_s": 0.39951322199999595
+      },
+      "reversed": {
+        "cpu_s": 0.05693400399999993,
+        "receipt_sha256": "e9841f1982242088ffe9a666ea6cbaf0201526daa865e4c0754769847e0792c6",
+        "wall_s": 0.05694998299998133
+      }
+    }
+  }
+}
