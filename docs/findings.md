@@ -10,21 +10,21 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | Ledger | Count |
 |---|---:|
 | `questions` | 20 |
-| `papers` | 537 |
-| `techniques` | 523 |
-| `results` | 508 |
-| `limitations` | 442 |
+| `papers` | 541 |
+| `techniques` | 527 |
+| `results` | 512 |
+| `limitations` | 446 |
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 524 |
-| `discoveries` | 70 |
-| `runs` | 519 |
-| `preregistrations` | 524 |
+| `experiments` | 525 |
+| `discoveries` | 71 |
+| `runs` | 520 |
+| `preregistrations` | 525 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 524 (8 planned, 61 development completed, 47 held-out completed). Runs: 519 (508 completed, 10 aborted).
+Experiments: 525 (8 planned, 61 development completed, 47 held-out completed). Runs: 520 (509 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -584,3 +584,4 @@ A negative result is retained; it is not a missing experiment.
 | X524 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Positive-only, safety-only, four conventional tests and scalar exhaustive comparison | Bidirectional finite contract equivalence and counterexample certificates | completed | not recorded | RUN-X524-dev-001 |
 | X525 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Published conformance inputs and positive-only tests; independent Draft202012Validator | External schema condition witnesses | completed | not recorded | RUN-X525-dev-001 |
 | X526 | C | — | Q04 Critical thinking; Q07 Persistent work; Q13 Computational and operational e… | Passive canonical queries and first splitting query | Ambiguity-aware clarification over external schema candidates | completed | not recorded | RUN-X526-dev-001 |
+| X527 | C | — | Q04 Critical thinking; Q06 Continual learning; Q13 Computational and operationa… | Independent variant-row and paired-row hash partitions | Paired language-to-regex source split integrity | completed | not recorded | RUN-X527-dev-001 |

@@ -1,0 +1,296 @@
+{
+  "started_at": "2026-12-30T08:03:13.313709+00:00",
+  "completed_at": "2026-12-30T08:03:15.109888+00:00",
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "replays": [
+    {
+      "n_pairs": 10000,
+      "n_unique_targets": 9648,
+      "eligible_pairs": 4855,
+      "components": 9212,
+      "component_size_histogram": {
+        "1": 8594,
+        "2": 519,
+        "3": 68,
+        "4": 16,
+        "5": 9,
+        "6": 4,
+        "13": 1,
+        "18": 1
+      },
+      "largest_components": [
+        18,
+        13,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5
+      ],
+      "exact_memberships": 10000,
+      "collisions": {
+        "turk": {
+          "prompt_keys": 9767,
+          "multi_target_keys": 172,
+          "max_targets": 14
+        },
+        "synth": {
+          "prompt_keys": 9863,
+          "multi_target_keys": 0,
+          "max_targets": 1
+        },
+        "both": {
+          "prompt_keys": 19420,
+          "multi_target_keys": 350,
+          "max_targets": 14
+        }
+      },
+      "metrics": {
+        "variant_row": {
+          "all": {
+            "dev_records": 16053,
+            "held_records": 3947,
+            "dev_pairs": 9603,
+            "held_pairs": 3550,
+            "pair_overlap": 3153,
+            "normalized_prompt_overlap_keys": 159,
+            "exact_target_overlap_keys": 3143,
+            "held_records_with_dev_pair": 3153,
+            "held_records_with_dev_prompt": 168,
+            "held_records_with_dev_target": 3207
+          },
+          "eligible": {
+            "dev_records": 7811,
+            "held_records": 1899,
+            "dev_pairs": 4666,
+            "held_pairs": 1710,
+            "pair_overlap": 1521,
+            "normalized_prompt_overlap_keys": 71,
+            "exact_target_overlap_keys": 1516,
+            "held_records_with_dev_pair": 1521,
+            "held_records_with_dev_prompt": 75,
+            "held_records_with_dev_target": 1549
+          }
+        },
+        "paired_row": {
+          "all": {
+            "dev_records": 16076,
+            "held_records": 3924,
+            "dev_pairs": 8038,
+            "held_pairs": 1962,
+            "pair_overlap": 0,
+            "normalized_prompt_overlap_keys": 163,
+            "exact_target_overlap_keys": 101,
+            "held_records_with_dev_pair": 0,
+            "held_records_with_dev_prompt": 174,
+            "held_records_with_dev_target": 204
+          },
+          "eligible": {
+            "dev_records": 7796,
+            "held_records": 1914,
+            "dev_pairs": 3898,
+            "held_pairs": 957,
+            "pair_overlap": 0,
+            "normalized_prompt_overlap_keys": 85,
+            "exact_target_overlap_keys": 54,
+            "held_records_with_dev_pair": 0,
+            "held_records_with_dev_prompt": 88,
+            "held_records_with_dev_target": 108
+          }
+        },
+        "connected": {
+          "all": {
+            "dev_records": 16064,
+            "held_records": 3936,
+            "dev_pairs": 8032,
+            "held_pairs": 1968,
+            "pair_overlap": 0,
+            "normalized_prompt_overlap_keys": 0,
+            "exact_target_overlap_keys": 0,
+            "held_records_with_dev_pair": 0,
+            "held_records_with_dev_prompt": 0,
+            "held_records_with_dev_target": 0
+          },
+          "eligible": {
+            "dev_records": 7792,
+            "held_records": 1918,
+            "dev_pairs": 3896,
+            "held_pairs": 959,
+            "pair_overlap": 0,
+            "normalized_prompt_overlap_keys": 0,
+            "exact_target_overlap_keys": 0,
+            "held_records_with_dev_pair": 0,
+            "held_records_with_dev_prompt": 0,
+            "held_records_with_dev_target": 0
+          }
+        }
+      },
+      "integrity_controls": [
+        true,
+        true,
+        true
+      ],
+      "digest": "363419d5560c40ddaf77de945e6615380a976fe4dc52f42dce616fabf7bac9f1",
+      "gates": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "cpu_s": 0.834991888,
+      "wall_s": 0.8359967349999806
+    },
+    {
+      "n_pairs": 10000,
+      "n_unique_targets": 9648,
+      "eligible_pairs": 4855,
+      "components": 9212,
+      "component_size_histogram": {
+        "1": 8594,
+        "2": 519,
+        "3": 68,
+        "4": 16,
+        "5": 9,
+        "6": 4,
+        "13": 1,
+        "18": 1
+      },
+      "largest_components": [
+        18,
+        13,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5
+      ],
+      "exact_memberships": 10000,
+      "collisions": {
+        "turk": {
+          "prompt_keys": 9767,
+          "multi_target_keys": 172,
+          "max_targets": 14
+        },
+        "synth": {
+          "prompt_keys": 9863,
+          "multi_target_keys": 0,
+          "max_targets": 1
+        },
+        "both": {
+          "prompt_keys": 19420,
+          "multi_target_keys": 350,
+          "max_targets": 14
+        }
+      },
+      "metrics": {
+        "variant_row": {
+          "all": {
+            "dev_records": 16053,
+            "held_records": 3947,
+            "dev_pairs": 9603,
+            "held_pairs": 3550,
+            "pair_overlap": 3153,
+            "normalized_prompt_overlap_keys": 159,
+            "exact_target_overlap_keys": 3143,
+            "held_records_with_dev_pair": 3153,
+            "held_records_with_dev_prompt": 168,
+            "held_records_with_dev_target": 3207
+          },
+          "eligible": {
+            "dev_records": 7811,
+            "held_records": 1899,
+            "dev_pairs": 4666,
+            "held_pairs": 1710,
+            "pair_overlap": 1521,
+            "normalized_prompt_overlap_keys": 71,
+            "exact_target_overlap_keys": 1516,
+            "held_records_with_dev_pair": 1521,
+            "held_records_with_dev_prompt": 75,
+            "held_records_with_dev_target": 1549
+          }
+        },
+        "paired_row": {
+          "all": {
+            "dev_records": 16076,
+            "held_records": 3924,
+            "dev_pairs": 8038,
+            "held_pairs": 1962,
+            "pair_overlap": 0,
+            "normalized_prompt_overlap_keys": 163,
+            "exact_target_overlap_keys": 101,
+            "held_records_with_dev_pair": 0,
+            "held_records_with_dev_prompt": 174,
+            "held_records_with_dev_target": 204
+          },
+          "eligible": {
+            "dev_records": 7796,
+            "held_records": 1914,
+            "dev_pairs": 3898,
+            "held_pairs": 957,
+            "pair_overlap": 0,
+            "normalized_prompt_overlap_keys": 85,
+            "exact_target_overlap_keys": 54,
+            "held_records_with_dev_pair": 0,
+            "held_records_with_dev_prompt": 88,
+            "held_records_with_dev_target": 108
+          }
+        },
+        "connected": {
+          "all": {
+            "dev_records": 16064,
+            "held_records": 3936,
+            "dev_pairs": 8032,
+            "held_pairs": 1968,
+            "pair_overlap": 0,
+            "normalized_prompt_overlap_keys": 0,
+            "exact_target_overlap_keys": 0,
+            "held_records_with_dev_pair": 0,
+            "held_records_with_dev_prompt": 0,
+            "held_records_with_dev_target": 0
+          },
+          "eligible": {
+            "dev_records": 7792,
+            "held_records": 1918,
+            "dev_pairs": 3896,
+            "held_pairs": 959,
+            "pair_overlap": 0,
+            "normalized_prompt_overlap_keys": 0,
+            "exact_target_overlap_keys": 0,
+            "held_records_with_dev_pair": 0,
+            "held_records_with_dev_prompt": 0,
+            "held_records_with_dev_target": 0
+          }
+        }
+      },
+      "integrity_controls": [
+        true,
+        true,
+        true
+      ],
+      "digest": "363419d5560c40ddaf77de945e6615380a976fe4dc52f42dce616fabf7bac9f1",
+      "gates": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "cpu_s": 0.9148724359999999,
+      "wall_s": 0.9149105690000852
+    }
+  ]
+}

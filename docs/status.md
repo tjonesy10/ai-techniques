@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X527 paired language source split](../runs/X527-dev-001/README.md): 6/6 gates, 10,000 external NL-RX pairs, 9,212 components, exact two-way audit. Independent variant split leaks paired descriptions for 3,153 heldout records and exact targets for 3,207; connected identity split zero, retains 959 grammar-eligible heldout pairs. 350 normalized prompt keys have multiple target strings, not necessarily semantic contradictions. Next independent automata equivalence and semantic duplicate isolation, then actual language-to-candidate scoring.
+
+- [08:00 alphaXiv scan](research-scans/2026-12-30-0800.md): four new primary reviews, three dataset construction reviews. Modular formalization and explicit readings improve concrete tests but do not prove intent; coherent decision routing separates beliefs and missing requirements. NL-RX admitted for bounded reference-program interpretation, nl2spec and CLEVER are complementary leads.
+
 - [X526 schema clarification](../runs/X526-dev-001/README.md): 6/6 gates; complete family 24/24 active vs 8/24 passive with no examples, omitted gold 19/24 wrong unique per active arm. 95 wrong singletons verified, 2,160 exact snapshots per stream. Balanced 9 fewer complete-family queries than first split but higher CPU. Retrospective source-shaped candidates, no human/model inference. Next disjoint language-to-candidate coverage and verified interpretation.
 
 - [X525 public schema witnesses](../runs/X525-dev-001/README.md): 6/6 gates, 82/82 external labels and 38,156 independent exact verdicts per stream; 62 unequal proposals, three public-conformance escapes and 42 positive-only misses. 80 verified witnesses, 297 rehashed controls held; custom scalar slower than mature reference. Finite domain only. Next actual source-to-proposal interpretation with independent labels and counterexample-guided clarification.
