@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [22:00 alphaXiv scan](research-scans/2026-12-30-2200.md): ForesightEdit classification gains do not clearly exceed frozen threshold calibration; LeapStep beats matched TAPS but fails native noninferiority on preregistered Huginn test. X556 preregistered fresh compact intent qualification against lexical and output-calibration controls.
+
 - [X555 atomic two-source comparison](../runs/X555-dev-001/README.md): six gates, same 12 pinned lockfiles reused for integration, 180 exact aggregate rows, 696 independently checked control events, 24 actual exits, no partial/wrong role or revoked/stale refresh release. Snapshot marks historical source independently. Exact set arithmetic much cheaper, no matched economic adoption; local fixture authority only. Next new text request semantics/competent specialists, not another graph optimization.
 
 - [X554 real revisioned package reports](../runs/X554-heldout-001/README.md): 12 pinned Cargo.lock releases, 3,218 exact receipts each of nine arms/orders, 12 actual exits, 115,848 mutants and 24,084 stale receipts held. Real fanout up to 201 roots, reuse 65/363 ripgrep and 1,844/2,855 Ruff. Six integrity gates, inconsistent total CPU savings and failed economic gate. Preserve simple complete scans; next combine typed source revisions into actual report composition. No build, model or power claim.
