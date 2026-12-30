@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [10:00 alphaXiv scan](research-scans/2026-12-30-1000.md): three new primary reviews; filtered reread is a strong cost baseline, successful metric reproduction does not guarantee faithful execution, and stored versus recovered memory value depends on reader and demand. X531 freezes candidate-bank recurrent weight execution.
+
 - [X530 reference-oracle clarification](../runs/X530-dev-001/README.md): 6/6 gates; direct to balanced human 21→40/72, generated 60→63/72; all 41 missing-family queries incorrectly isolated by both adaptive selectors. Balanced saves 44 questions vs first split. 998 pair and 597 reference products, 184 wrong-singleton witnesses, exact reverse replay. No autonomous adoption. 202 untouched classes remain; next independent falsification and recurrent bank execution versus exact table.
 
 - [X529 source-only compositional proposals](../runs/X529-dev-001/README.md): 6/6 gates; semantic-disjoint 120 language classes, paired human/generated. Typed template top1/top5 human 41/68 vs literal-count 11/21, raw 0 by construction; synthetic 86/102 vs40/48. 3,325 proposals, eight invalid, 3,317 exact product and 2,888 bounded Python witness checks, no disagreement, reverse receipt exact. Novel reference-language composition but no intent guarantee or model test. Keep 274 other classes untouched; next offline missing-premise clarification and compiled recurrent specialist transfer on a new class cohort.
