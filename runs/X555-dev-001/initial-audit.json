@@ -1,0 +1,51 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "verified": {
+    "forward": {
+      "aggregate_rows": 60,
+      "controls": {
+        "bad_role": 12,
+        "exits": 0,
+        "history": 20,
+        "mutants": 72,
+        "partial": 12,
+        "retries": 12,
+        "scope": 96
+      },
+      "source_rows": 12
+    },
+    "recovery": {
+      "aggregate_rows": 60,
+      "controls": {
+        "bad_role": 12,
+        "exits": 24,
+        "history": 20,
+        "mutants": 72,
+        "partial": 12,
+        "retries": 12,
+        "scope": 96
+      },
+      "source_rows": 12
+    },
+    "reverse": {
+      "aggregate_rows": 60,
+      "controls": {
+        "bad_role": 12,
+        "exits": 0,
+        "history": 20,
+        "mutants": 72,
+        "partial": 12,
+        "retries": 12,
+        "scope": 96
+      },
+      "source_rows": 12
+    }
+  }
+}
