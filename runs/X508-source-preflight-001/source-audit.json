@@ -1,0 +1,1589 @@
+{
+  "archive_sha256": "7344f30456a7aef3176d4866cc953b35b41bec44eda6b00cdbcfde2876b2f07a",
+  "heldout_labels_scored": 0,
+  "splits": {
+    "dev.json": {
+      "development_formula_and_rationale": {
+        "no_explicit_source_equation": 11,
+        "not_binary_literal": 357,
+        "not_distinct_source_values": 1,
+        "unique_agrees": 2,
+        "unique_disagrees": 2
+      },
+      "disjoint_groups": 373,
+      "inventory_counts": {
+        "3": 219,
+        "4": 109,
+        "5": 33,
+        "6": 12
+      },
+      "rows": 4475,
+      "sha256": "aeca12424fc8f32d0e35c09b7738986a446c12f110c8071f3cc8913712f04bf3"
+    },
+    "test.json": {
+      "development_formula_and_rationale": {},
+      "disjoint_groups": 256,
+      "inventory_counts": {
+        "3": 137,
+        "4": 71,
+        "5": 33,
+        "6": 15
+      },
+      "rows": 2985,
+      "sha256": "dfe7bc4691caf26842ccd4cf14e8f978327bab4f2989e0b076a4e6b38a9371d1"
+    },
+    "train.json": {
+      "development_formula_and_rationale": {},
+      "disjoint_groups": 4791,
+      "inventory_counts": {
+        "3": 2722,
+        "4": 1336,
+        "5": 544,
+        "6": 189
+      },
+      "rows": 29837,
+      "sha256": "00e8919347d65dbba9289bf04ed998a6c48dbf451ca909eeb66a35f2419c2bf6"
+    }
+  },
+  "test_accessed_fields": [
+    "Problem"
+  ],
+  "test_manifest": [
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "02e0e8f2439b44a6c5aee27103da28503707092b01d57e466c951e92d05651f0",
+      "question_sha256": "7c19dd065466abf351b4c6f145a6e8ebd93efa6a7cc23a37ff6b3ba0ce19972d",
+      "row": 1047
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "0317cfe7a01c230633eb67533cb3dda249da351043edce78c25cb0b9f25fcc01",
+      "question_sha256": "4aa16f156df4163a5a2a06e287460434039631cfc6ebd3e6ffc6b602ffd4d9af",
+      "row": 918
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "047dead15ca50f0e7d6bb4d7b6b4fbb7b50ece520551f6b2935c3b1d0222795b",
+      "question_sha256": "ffb642b0e3bddb33f67e98df3ff19190e4333f09e07e9e479f0497f34e748bea",
+      "row": 2757
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "063ce4158ccdaeba7a030b945adbc60bc7192bde60f517b61cd335f43cf2615d",
+      "question_sha256": "60db20318b97067b593eb4fd11fded46d96e44043ab16055463a7fb7baa2c0c2",
+      "row": 1262
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "06d5b0b4cf2b424e9678ae773a5047d183a5317413c15791f809ac73d581179a",
+      "question_sha256": "bf9daa37d3e201055fab818e728ca6093cddc56053159ac4b12620c837a678c8",
+      "row": 636
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "07474b2499bdbec5c49d09999c959eae84c26924c56c44d40f57e97d14390f93",
+      "question_sha256": "c73705d233024f7a7f0fb561af464df4591fa048ce79404c6d381bef0babb34f",
+      "row": 1951
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "075e1bab76a333a9314627096052afd855ba0536ee54cd8a1bfcc7fe4098345d",
+      "question_sha256": "902d3ac4835cda8bf609da6392da7bf7469de4bb019ca400943ea675094c2342",
+      "row": 1332
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "07f21fbbbe4f4d8dcb1f07df5b698819c0478c407c5e634ba729413fdcb90b39",
+      "question_sha256": "8b763e4fa944c063352d9133e9c1b7ebd4b126bb79316dcab3f21770a6904810",
+      "row": 2045
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "0b98381306dbe7ea00bcd15e788a2b7ab706034c25a2c6c559bc1c4a52a50eec",
+      "question_sha256": "089da32baeaf42714c133cc914f308db424bfddd5d21d39937b964bb95ce1169",
+      "row": 489
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "0e4b09d95cd3365d70a7de5b4f7b92a9d7da7e214f82b21d4796c48624a716c4",
+      "question_sha256": "d7dd73d4bce4964ec82b60d054cce2164c937418c4b31fa629f0e3aa93295f57",
+      "row": 2442
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "0e89bb49458c49134b04dda3230df79cab910e8c61a0d662f7b312ba9a54db1f",
+      "question_sha256": "65e1861782f300412357fa8218d114f0fcc0350b4f13d6a69dfd5fd3849586e3",
+      "row": 1188
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "1161a5467787f1fb539fa565112442ece7167dbe05d9bd57a0583723749eb1ee",
+      "question_sha256": "3f3ec2286e2c3e2994b5b5a94c6784893b0c6c358953244ce23688a841c43f9b",
+      "row": 2284
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "1197ebfff48025ad0f4e2df02e7a9f989e6a0edb29bc162c630487a2a0d7be69",
+      "question_sha256": "565ac4ded823e31b730c7fb427dbb7eb6947563ec9a1e51ec76219c7f0ace82b",
+      "row": 2356
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "11bb8ec2cf8fd3714bced43c8b1cf1deb522131218539f86b9ddff30c9e01f71",
+      "question_sha256": "7b53e48baa7ce854a1f526b26ae280742f9a6630171e76bff7e109c743ffb81e",
+      "row": 128
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "11ec0e22dc6d682aad1106cb896bc4b89ec1f687b25615c228cc6b297ebba83a",
+      "question_sha256": "4a0540fc52339a3d3e78829d4d2706fb78a125f02d2d17d9101e2167ec004319",
+      "row": 966
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "1332274f13d80ce7421949410b87cc610ac4624dbf459f2e6af7bc7cc1afb269",
+      "question_sha256": "f554cc7a3049dad647e5aee103ed18991ad311a272a6fdf9ecba5db651b61be5",
+      "row": 1039
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "1341168c18481df890a66539b92fb010ef598e5db123b194862a3f14c2ca0d8b",
+      "question_sha256": "4af7396993b2a8284c60fc382f5b641c5664811450901c0b95d254a3809efdef",
+      "row": 153
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "148b5b30bf8c7baf57306a74cf0ad92e6c7ef7b78dfd6030226fba715ad4be30",
+      "question_sha256": "da3677e73a9f3019892294ac49b0b54547f61db5ba98b71f7970481ec568f893",
+      "row": 2632
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "14ab6509eedacce9b90cdf828dc1f9907df5a7e91e7bc303f8d9d685f8e0e451",
+      "question_sha256": "8cf79aff17728b9653442b9f18cbb741c296b2f5e254c092b3a9b6b13dcd5c41",
+      "row": 826
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "160f9bd4601fb8ceb6f8a00014add15af9ae3405cdad8f1b5cb6cf968d803eb7",
+      "question_sha256": "c4e5ca9ceeb69d7de44dd0abcf0c60a7d21cc54a35f7d16f5fc6f03d8b04e23e",
+      "row": 1315
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "174708ec8b5f729e60ca563a914e8c586ea40b24bf429a76999339b417c8fade",
+      "question_sha256": "3544a50f9ec302b20663116e796ba98c21ba06ddbba858528281ec060eaade8a",
+      "row": 1807
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "17b6445343b1cc8e64673365671594961444d98ceaf1d75f6852bdb770f4978b",
+      "question_sha256": "4ac9266aaf55eb80a971fb95074bd565219a8d99bb01e6d78614d56c450c0f71",
+      "row": 263
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "18ce1d6b74c08cd34f0949d315ebe4f4e6599696da682ef3b7d929238d1656c6",
+      "question_sha256": "e6ef7e2d9b9942e7273df1c7dd56f6230d6b1f234f8156aacc34fa740ba0da18",
+      "row": 736
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "197e55018e5dc64d4f9e2880f3a158fed533e52747bb674760d4d01212e944d7",
+      "question_sha256": "5ee04b8fb446d187c3f3165856fb01a12225275238846eb4e15351f3f5794a49",
+      "row": 847
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "19ee988464a2e3ff4fd273d77ce86c056e5b64a983b9e89e868691a6675a9ff4",
+      "question_sha256": "66920a1faa2d783a84cfdb8f4aa0024d672c9498e92e0eb316ef15a55a92ece7",
+      "row": 58
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "1a18a71b27b7186d1d482ceea02bf64072d847b24b054499fdda7d9a101eaf49",
+      "question_sha256": "fe9872997119bf8e4f68ef73968a05cff406e3da2659befe23c66aaeaaae89e2",
+      "row": 999
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "1b94c68ecc270fe3d7985e499e908fd1f0e7c702a669699b821147d56350b1dd",
+      "question_sha256": "a320b1e64761fd4644b86e5de18cd2c01dc6be5a3a2bcaf8b886c684372915f2",
+      "row": 121
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "1ce3c26ebc7c41807280030041f13da90377b57db213ae1402f3f72097c16922",
+      "question_sha256": "686d74bb29c5629a0927e5563425ce4ff58c211351beb1e9e877f681babc0be1",
+      "row": 566
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "1d25a536c57a1d18ec4863a42910a1645e5a419b052b50d4c38ccb7b48554da9",
+      "question_sha256": "c51a4eb59c47cebf60288d4b37610fb977f75bf11cfed336e56159556c10ca4c",
+      "row": 1289
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "1dbe848354d8bb7c7c9c7847e2c1a414978c5e0c73d424e4775712b876d64655",
+      "question_sha256": "0f813d8d368832a49f2e12dbedbc2a36d83040d649e202df2336fc852e503a3c",
+      "row": 2868
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "1dc4d35c71d2057f28b08ab60e3d30a30e684d3ee356a0835c21407af1185014",
+      "question_sha256": "732528f1b8d60d0b8c7ec91cddecc78ca492e8b674d9c77dfcf9da87ece48cfd",
+      "row": 2382
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "1e9d3cfe9bc75f9581b593f0e1e3259b886e153bbce545791bd5a9692c213941",
+      "question_sha256": "83960fd2c8ae0ca72dc8b30b8a3b0adabe3f74e40356b46cd76342855aae34c9",
+      "row": 2037
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "1ea0586249727af00ec3de7a0ce01b1d781a9f426e3c9a7d9db795c590335547",
+      "question_sha256": "c44ac3bbf3ec641fc563429634d39177cb9497cbbfb10541fd2d3669b21fddfd",
+      "row": 813
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "1f5ac1c116ac3472daec5a5feceea6a1635b5d4f3ecd8540dee8f7cabe92b24f",
+      "question_sha256": "aa5394dd056871bda220c602f742f627da2c42d43c3e551eb42cc3df9302e75c",
+      "row": 2814
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "1f83d1100b71eb79fee2fd636d1e1b47df52e7158a338a97283c5efe9bbab630",
+      "question_sha256": "bedccc98f97717ccef9d2fcee77f86fb8cb4dcfe6e6627085ec6d4df4d0a9b94",
+      "row": 1630
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "21b94995f3414ce8e8cf7278cd0c7e88dbc5587435afb58766c8de7c7b46e271",
+      "question_sha256": "b130abbdf37c611cf58c4b1f2e60aaf8f12651a1e0d4fad65dce08c750e072a7",
+      "row": 332
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "2383c503af92db41b3da58bda20e5993fa7714fda9d51e4a26128cd6cd611040",
+      "question_sha256": "58f57c084bfa16ddc0820c01abbce17b1c1a40a7fdd8433ae486041e392b1492",
+      "row": 2103
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "23b91f2609523533fb17d9271a4706910cf3b65232e7319440fa0a7fd1b9a264",
+      "question_sha256": "ff74bb899a300e04bbbe724a04092c07550b0c96a96f4f0594a17a9e0898face",
+      "row": 1344
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "2638b3f027aefdcb2de89dd091e2e3f5c48c295b66c37bfa15933b4a6de179e6",
+      "question_sha256": "e803af30963140831932dfa91e71b6dc2c4a3f882bd63165f6632ad51d5586f2",
+      "row": 2581
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "2739409c5646ae1d56f4aa0e6d1ac5fe73eebee64a8c6e3f5ce82180a4f6950a",
+      "question_sha256": "9339b69092516cd20650a60d618573a527073b0050063d75b4356a07b7da8026",
+      "row": 2343
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "2764fc8a1b3a95fa8d680aa8daef6d4dcf88acc1e729c9c10d1bf6776cf6d991",
+      "question_sha256": "3ab3d22bf4e689925d78fe458c2e1e1bda7cea7486d85c3699df0bc8a33083dd",
+      "row": 2543
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "28b64ed96dfaa8e34590de1dde7e8191bb09f2c39bb836c5454705ac6fbf2a2c",
+      "question_sha256": "99f7ce9ab8ea16839c466cccee78d0ff9578e385d950b586dcdd77cfdfad8a79",
+      "row": 2735
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "28d9850f26161a261a1b204a9ace5e0fe774c6ccfdcf8f177904de133b114242",
+      "question_sha256": "f1ddc21d2941f0377c156e88ae73ccd5e0fd2e3c1160e4c785d4df0d38efaa07",
+      "row": 2046
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "2aabdc17dc3df4f1c84e403f06c10a38428ca88a54680ee916488e8a0997588f",
+      "question_sha256": "4f3c4b3ec9a57ceab23db87d0a35d9e0cd9355db68ac3e91c4077bd0e5dca7f2",
+      "row": 145
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "2cf7077ef7f7431736c0f6752402219a4f284ac43d36d49702f8074ddf23a983",
+      "question_sha256": "68bd93baa5c2ff3e546b7d198529c44efbabb22f11aa51007a38661f71be8ac6",
+      "row": 1249
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "2d2ed14ac3458d62b0c897820d2a9b01a9a06879c46a698091f3e2b3c038d9a3",
+      "question_sha256": "a24f9980d990f4c12beba9ebca5c87e430ca1d7da3c3e6c62e765c8eb406464b",
+      "row": 1339
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "2d32e4bda425ef380bcf9ecfbda2c4eee8cab4da75028c3a0e47f062b1b46ee4",
+      "question_sha256": "958a661a9a00fae985afc1fe3e3855b2c9f63316a8401dc35fc5247e6c90ee5a",
+      "row": 2317
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "2e0c40a85c0cdb5d7e21f0f7d9fb5e6fd1d012d368794826e5cb4e190c7cce6d",
+      "question_sha256": "c9857f5b2e08c728a2795e56541d60c9363d2d09739f210e9ca34f114fc7b4ec",
+      "row": 408
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "2fec3c303b96d2e1e2e75664bde9abdeea139054c5ebc4c3b8a4c6154bbdf5be",
+      "question_sha256": "dea048ebde906ef7502f6b762e9584e0da03759e7ff2a35349f283a6855ec76d",
+      "row": 1177
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "302e846301a60fea623d5e04731e4668898f43413fa2700a0dab59bbd8ee0180",
+      "question_sha256": "08aef0ffd5f1e5cbfd8851d7217a678bea5f4e8e10996ce401b208ca16ced5ae",
+      "row": 1657
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "303cda4cbda29cbb04c5687f8602d80e88d8f54f49e228bb68aa1ae0ee5aae09",
+      "question_sha256": "db832a5f475482a78a1110e4af845221e52a036d8642d20a4398a8c74af709b4",
+      "row": 1737
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "30ed100d53ed82be724bf8261f969878509fe45fdd40a29e9c8a5fed8bdf57d3",
+      "question_sha256": "50d582a740e0c11da6bd97159065d3c2303c816fb13a610f9eae3c5659b1ce3a",
+      "row": 2661
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "31ae5ae9f95825aa0c82247c87bf640d558c6cc4de5baa9a2b1252ba6c8e08ab",
+      "question_sha256": "e514409af69e9fef2a22b872fbdeed817d1bcc2b6db9a2000366f21dd89653fd",
+      "row": 1325
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "34032466442948abf9328e522dd3761f473b7f0353f858733c88792f40bac5f0",
+      "question_sha256": "95c4e1821028f0803f0027efce36be70cb8745172d6be96345f1566d27eee7d8",
+      "row": 2193
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "34422fcd02568f447ca170f3bfaf2bec503858e88f353c24f588574f897e4ef6",
+      "question_sha256": "2d3166877fce947631642b0c62851f199d053c0cf4ec305e242941db31b54628",
+      "row": 1559
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "3532d348ca0d84251261f5092e02bc4d3a197ef74ff66c399fc379bf9d9c8e31",
+      "question_sha256": "ae492f61010b124f54abfce152ab2b8468ceaa81889fc985cf6004e6bfe8bda3",
+      "row": 674
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "387b39fedc2a4b0c004e7b771588bf5fb55af77ff168ab6a0c36fe6b7a8fdcb2",
+      "question_sha256": "2dcf69b828f20b67f69796d8bae76a7a4d350df78033b0eb9dfd15de427441ff",
+      "row": 72
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "3a542e859b9476158df2710257d7526f92df0bcd6cdd53a069e03078a4e277f5",
+      "question_sha256": "e1591713c28063c2fcd169fb311fe10e684e1a223ae398345f424e8d20cf8b5b",
+      "row": 617
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "3acdc1cfb03c0a68a1afa58da0a82aeb239aa50607f10649560ca68e93c6f670",
+      "question_sha256": "557b4ba032be293db8ecebe28ef0661a12bef643ca73b57e6e3f61d891bbed3e",
+      "row": 2246
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "3c9e867e8b1da6fe7ed3a8bb3f3078372fe1451590c0fa25eec2e758019f2cf7",
+      "question_sha256": "f71ad9af51cd808b5707c462473d22c40af23f567a1f3e3ceea44294e64eb137",
+      "row": 465
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "3db42c3a477c7f64304219e906dd2adfa39926c3796d7dd8f7177ca22cf27702",
+      "question_sha256": "58f3e33240e88aa0c958a8e7091371490f47aed14e2efc8423440de3f323b37f",
+      "row": 2727
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "3df49fd15eaf279fa00796c553f5161800b96f4f3e5a0ffdae983012caf4dba8",
+      "question_sha256": "33200863a324ddc223f68b9b76446c4e58ddba38661e0e5a42efd77179452ae8",
+      "row": 2391
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "3e5d24f8081c2aafa2249e951739fd3340d2a26ced13f69da2a0e0148c41c5d7",
+      "question_sha256": "295ea42a1c9242546855443186f48a487051ddc810b0ae4b3d3e86c17b80711b",
+      "row": 2707
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "402d1c25002b276d2de1e5cf3d16f95fcc4578b1017f94810c2936a434380e29",
+      "question_sha256": "3f827eaa86a6a34a58eae1d252c0607ffd90287296fae485e520d46a5820bb6a",
+      "row": 2000
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "40e980f88c7b8f1f3ae159c33b0b5852508a17f6cfddf194501bea7d3f2e2c67",
+      "question_sha256": "8d96b581e5838beeb2c2b3db8f0c47d9e7f53e49e5317d7e67df0235f4bc9691",
+      "row": 1811
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "40f77a20fff42f30e19ae2612ac72aa08e2711f8fca92e2fb5d45e58bc663ced",
+      "question_sha256": "2f31e46d0f0e6c34dfc730ef0500e9f8bb2c9dec7f6ad448f4238a83d73aaf60",
+      "row": 434
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "4295e35c8424b9addbf2b42ba55640fd6daf761aea462a363a4711864288e2bc",
+      "question_sha256": "382963d6fe1a22d4bd07b0d154d9ed8648acc414d6450815b0c6944e9f2c1037",
+      "row": 2936
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "4299137e220af79686bef06876c2eefaa69c5666dd220dbbf4d37514315417b4",
+      "question_sha256": "d413201b4898aeaafbef77b8d19e1cfbc1ee9edffcf451be45902e5cf8f6dd63",
+      "row": 1812
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "43aac6865ff609a2f5ac70ec71da7f875e11da631869b1ce1e9f504ad4ad89f2",
+      "question_sha256": "13d0e6c55986fdef406021a95b7048b25af72f14125ea897d86e14fa120efa22",
+      "row": 1809
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "44e0000f332299ee97a6de99c89308b052f4d147065c22fea092f007c469f481",
+      "question_sha256": "e2ebd64dde61830e3601553257a9a15b19bdf0998259fb6f3a90e66f01cdc890",
+      "row": 1221
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "4583e0416d79b3fc1c3272410b0b7b740e409bc1d3242394159676c93b0bd896",
+      "question_sha256": "e5224a383ddfe1aa4e588b53a79409bc25309d1f61eff5ccfda0b5f845bcb218",
+      "row": 505
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "48c4c1d46cb39d1529784eb3e6500eb5d636cdc3dd922e60a19219983771c429",
+      "question_sha256": "413f9ce4a824de879d33f6c6daa7ca439f146740ea9c8ec2596a25a058288d2a",
+      "row": 2196
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "4b5693449993b52453621492036c5bae6c7cd66f7bec6653cf4f736d3c4bb3e2",
+      "question_sha256": "23a1980b757316418e78d908e62b0b24d554fe1a51c426b942e2ab2a91446a35",
+      "row": 146
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "4cba38219894c627e0b9479d7b5ce15abd978b574ce2e8ed7ac59a49f1a2dc94",
+      "question_sha256": "deaef3edba5e5790929aed42ba43cbd999797b5dc13f7549adfd1eee461ba7ba",
+      "row": 947
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "4d8956240c2e4bb679d0c22cc0b2a8b17aac57920dd548ee1515bf1c02678019",
+      "question_sha256": "49bf75e496148c018910a11055064f0d3173fdbc039184c913e462057bebc921",
+      "row": 2824
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "4e8d8b78f6e19fdd40717c7d25be1ce6e13ea7ddc146cf9c4468aa0605410316",
+      "question_sha256": "1d616efc97b1015760e8e8be0f6de40703fc933702644f6321589f1dbcba0b65",
+      "row": 1435
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "502987c57743677a2acce2a90718c4fe0e9189ac3958e19d20e0dc879ead7b3b",
+      "question_sha256": "141520ca4b0e0c0e964eb71dd45eebdf119b2a4fef0c8784de20f25ed48a1242",
+      "row": 1079
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "5047f81fe050ad0d41d5edb541a8bcf921bd43cf7fdd027a8e2c529bacf41986",
+      "question_sha256": "14791b6b2508e5d7cb1d11355e8edcc848803661ac45a9e06e337f9e57ca2dd8",
+      "row": 1016
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "5133a73621eb13bd9e6370085828c92e028df03528ad7c5fd196b1121b86b325",
+      "question_sha256": "32a137a2b0137fc7054985135196e2b8343e97c90dddc1a35210e647c2ad7497",
+      "row": 2803
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "5248f2823f8b03dfae2d21933a9b589455356a82e1752824489de237899cae7e",
+      "question_sha256": "0a36f2070df661c941d337ee80a79c35c50be3a0a4a4d912c077fac528637cc2",
+      "row": 1622
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "5363c965e461bc527c39dcda660bb75740d1a0a640ad695c95daa1436cd758e8",
+      "question_sha256": "95fce53d67c8180d6e0842d2821ccf5c193782a699940d87bf0248f61d71fcbf",
+      "row": 1101
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "5375203ff2896cb0472a4391da6e85c5a48c7ece45278268f56c9a8f6fe6b06b",
+      "question_sha256": "885f161991e9896ad2bad68fc4121aa8ddfbdcc45bcdb15d995ea9aa381ec4a9",
+      "row": 316
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "543c0093f61d71d47c603b0137599566c7cd9369582efc940439d3b4b3728893",
+      "question_sha256": "d986d4acc79e99231010fbb4b8114ed17f8d10dbe0e9305ac434db6450d7af00",
+      "row": 939
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "56b2837d4636879600b9bc5282e149fb7bc2771ec18171c89e9919b93a3ac337",
+      "question_sha256": "6987d40aa4f16a041800157003b8b7b9be349017db36770a0432b248c28285e7",
+      "row": 2770
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "57e3542a30f7b04bef7edfd22e53792aa48ad60677d989fb4838d051cda81ccd",
+      "question_sha256": "173b3ef32ea06a24d766bb8795b4c19c24f92354e5ebac203611bb96570c7b53",
+      "row": 2238
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "58468a98a973e235464ddbc5497c3422085525de069c3d7ddb2fdc1107569b68",
+      "question_sha256": "bfdb9b9da4ae65f5d0c04fae5e3324d6ef7bc2cdacdaa853df411e0f90996b9b",
+      "row": 2787
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "5d07c54f9270839a0a20bb84cdea296046dcdb7859ca458b7751b565e968ee0f",
+      "question_sha256": "be67ee59e9faf098dded4106b1f19d600d2aff18949ab8bbb09bcf98f2069ade",
+      "row": 1870
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "5d75167333be937003889c29af5017885f1a194c06de2537fdc8c65399923a0b",
+      "question_sha256": "2bf123fd21a09b88334c97415b39b4c5ea2a86f9a0af9227c0bd22b598c7f09c",
+      "row": 1825
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "5e0e1eb820b3f665f7da31513d5bceecd62f4293eaeb4b2778c723e4993fe763",
+      "question_sha256": "8682b605c29f44f10d9599f7fb5cc89709447b739dc72d0233464befb885a4dd",
+      "row": 2862
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "5f0cb93020a372a260eafe75ef6555617b7027ce0c3222102eb72729b61de252",
+      "question_sha256": "9b8afa49e4993e846c2a53366f6e63eff9c441a290038fdbfe3758c862aa9b58",
+      "row": 1996
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "5f5b56933fe5ce3b187ad6ffe2587ee09731dfffbe00a9fbce710932ed79cb4a",
+      "question_sha256": "b06b9b66bf40cb191ce5549a7ceb5431b8698bce1de6cbe72e90d4cb0ee1e5c0",
+      "row": 1844
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "60032a660a8a115cd1cec6e13009297ea0defa0186afd62667c2b4999200c8e9",
+      "question_sha256": "8b3eb50b1b22462b21df76467a0505044f68fcd1282b4dec3dd3d6c8d21fae11",
+      "row": 885
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "6056d7d488ab06d4036c180b2bc63f98798e57d4e39866a29d6549d98db491a4",
+      "question_sha256": "7dd19ff08e8bce21ed94d347af2c839765266a50acda30b4aefb14d407501bda",
+      "row": 1947
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "609995d81a611e5d5717faa3f9d17b95b495c5609c807661f6b14b6a62d3b0e1",
+      "question_sha256": "d74bd6ddcfbc91f3110285c7c5bcb4074e46ca230ad69dca5bf863cdb7956492",
+      "row": 1961
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "6296f14ccdbe0ecd02f93bea0efc1d59babca7027e8df39e11235ffc9895d786",
+      "question_sha256": "23af27be6d3faef829e96aac06ad6fd957531cb2930ce65b83b40375d47d0217",
+      "row": 2065
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "643e1a4f98e25e78ea016a04f5e02f497c44b04cbfba853a0b828f477087e500",
+      "question_sha256": "c9f2da9365d397c93637439381026fe2d02e43cb627d145246aa1dfbf96158ec",
+      "row": 360
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "65dbe42fa71bcd2fe6e8208ee4f18e43c998171204b525677282ef79966a465a",
+      "question_sha256": "dbc467a676e741de3d407f696e998dc4fa7b2fa751ccd9eb0b7c81fade1fabfc",
+      "row": 517
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "67758918e13ef0f4aa51bf6d116fa89fd6d2bbc8dbb117c76b8ef11372a9226e",
+      "question_sha256": "9653ad89a437a4a31d4eeb496f0589b67aecffeb6e9cf0308f1926a75ebeead3",
+      "row": 2746
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "67e7ebb27d97c1bb7bf2275d7adc92499ffef47a751f708917ab16f15bf0bb80",
+      "question_sha256": "a24caa9827859ba05c84373feb11c497f3b7feefccca29dbde0c86456630d9a0",
+      "row": 542
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "688031f3fc3697a3d675aec3d05b50c4808046296a3e49edcc26a07f217aa89f",
+      "question_sha256": "c25389e947908a72655faf9b4dc341b50f77e98a95caa5747c6c1a7ee65c2e0e",
+      "row": 1092
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "68ab833b8e75767ef03a57f25b9f6bbfbf810b5e65a53ca0490e8e97e3ef30c6",
+      "question_sha256": "a6b5028312c1d5f57146eedd3c1ba7f521ff3045c5f338a0a63108249acb618b",
+      "row": 2729
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "68ac0f9a30455a16b311c7eb7040effe4b522b4bd88b363c438efd117798c679",
+      "question_sha256": "f280c61c88a6b45e6399e7bb4c74a5e948ff9cd19f605ddfb00cf20f1aaf61b9",
+      "row": 513
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "6929a2e62192a79052462b642f3eaa08c3d1ade996cfa47056b9e8d486714c6e",
+      "question_sha256": "de5d0683416bdf95d984bb03fe9ab88f47150838b7a103e3805d88b6d07e5be8",
+      "row": 2462
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "6936db9572478336a8d243e0351cd213135f994147d094ff22256bd9aa194a25",
+      "question_sha256": "90d2a4f74715d1c4adc65c7f25dc3cabe7cee4aec0da723ac84259e18e0ca4b3",
+      "row": 773
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "69fa9384abd2d4f792f307825457057bf5bbf33bac52cc8aae6685fd7962d238",
+      "question_sha256": "85e37b0a3f83c18fcbcedaf005513f4aa311ecc6367fa173c860b7baccd64b9c",
+      "row": 504
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "6a306d95db8a67724aeb828c3f869f38c3c3cba7ee95e8b85c391be96578089c",
+      "question_sha256": "4ba6dd55596e1f9b50e57391e7bb6cd360d2e736cd7dc5b15420bdca1050cacb",
+      "row": 602
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "6aa5706820610c71e198e32553fc9c6d8389fdfea0449e7a534ec78050b29464",
+      "question_sha256": "331a3e3197b3cd37f8a942f8e999e0f0a1dff05360d64e86eaa305c750b399f3",
+      "row": 2446
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "6fac299059a2898b7811a3155adffe862a9695d4e93d29e3fb0e227dc483e750",
+      "question_sha256": "678632dc291228add5105d6dfe5f472067077fcecc0d2f22e21ddd8bed7e118c",
+      "row": 2716
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "6fc0826adcffce718c43c2c5a4ae86658b8416539e4db5b2d4db2cec661ab104",
+      "question_sha256": "a0cb3dded84478df42c31e57ddf064e748fef188070b488f6ed66fd1300300fd",
+      "row": 2227
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "70f74f971891febc4f0da9bb5ca15f0d205fac0d62cb6894125390ad7475d282",
+      "question_sha256": "d6c26aa2a06480784e7c5ae5e8c4df1663d367e3a8ee1cada4e03b393f1d0937",
+      "row": 2358
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "71ad95bfbc34da334bafccecad9d374709fd8633b4d89d2fc0a5427342f97b28",
+      "question_sha256": "4763af680d570092257660cd428bc17ba6898bbc48b0612988f29825eff48eee",
+      "row": 2522
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "71efae3a776ee0e0ac82917aa981dac8796a17b07ff12c0942e137a3266c3840",
+      "question_sha256": "a808da56ce0de235a31508a6733c6d5177bb5cdda5ac05e9060a1ae3e0018f37",
+      "row": 2375
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "7383d43723a2b2d602e48cb19d9d370cabca4a6417ae8ba61d1f99effd51c217",
+      "question_sha256": "766038151c616248c5a70ee990a50ac3ab1e5dbca95fdfb057529d25284c7e30",
+      "row": 484
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "7422ea7f824ac8e01c1603b189d792c9574651bdfc6476264c52fbabfadd44df",
+      "question_sha256": "919c7e848e8c8372baf79acda4d0f7d9925b2fae49fac41cd2c2a45dc9dc6006",
+      "row": 2896
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "7491f8f636d18f6f635c9be7c2948a190db4cb4f6634c2c3bd64a34769269ebe",
+      "question_sha256": "473b3f7308bce69bace4bff7df84e5b30d0933cb90cf49025222fc96cb4be907",
+      "row": 207
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "754f3e374f53efc4ba606dd7ca1296964d3b6887cb93418a0c6c4611efdf684a",
+      "question_sha256": "461f27a11939a15402ae101637c931ddae56b305086440486da78577af783503",
+      "row": 622
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "75af72ad0785bada265ab184137cf4912fdb8198b03b082fb69fbc100a3cf08b",
+      "question_sha256": "963e0101a379596d5094c2b08351ab949807fffef2aa67e1bfa07a27c205661f",
+      "row": 1059
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "7a6bcf01dde0bd84f48f02cad010c9744238ee3a9812f9bc42bb3acdfc652e22",
+      "question_sha256": "9b6c5ad6a6c2e9f2999eeaebfe0685fb01817d0b9f53336bed70113d78a19beb",
+      "row": 1180
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "7b5f7dbbfa7859a84195d825e11c10d197cf164b2d5c6fa3b4e84fd0af94cb87",
+      "question_sha256": "c826f0519d4a26af4f3618f4d31f1d3b0a993ce6a13319ab0a4e8c5aea636415",
+      "row": 862
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "7c25e427bebb122358aa7822c9abe2f0af64615c3e92154e7a15b55a02d0d22e",
+      "question_sha256": "4e31455977d9082735a3d34a5ff2df83bfac65f7c694f47077d055514a5ba669",
+      "row": 532
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "7ca71c743cb6420be78532c49e7cc1527ebdb634be0b43a5b860e96d7b065e39",
+      "question_sha256": "c02102f72ecb3ebb29618a77f219ec94b7f782bbc3696d09bf2e14518e2f0d12",
+      "row": 1946
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "7d7edd850cbd31c752726afe5c15b35d1e66d8c6b1f0dc106112ddde184d3b2a",
+      "question_sha256": "666f9867e4fe48d59ed38641c52dc0f4b81fe36946590547cd56d2b11f18d158",
+      "row": 1403
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "7f27d4b9b2d696855a0fbc0f83063d7981a2a38fd0e0739d22699f5f3840e466",
+      "question_sha256": "f4c044a7aaee3732866227bda2cfbae5525352bc3bc9b5125586f80be415c6ba",
+      "row": 2423
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "801b46fab9c32ed1674d2e07118a92d4d1aeb8634db4919c85281a1da7b766cd",
+      "question_sha256": "cbc4c98baa576aa7f797408d5eab24e530b3de587f05635f7dd1d48ed04db036",
+      "row": 787
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "80a2047f69ed9875325a6b65e380f6756f609709ead45baf0aea222f349fdf89",
+      "question_sha256": "6b4b3894055dead8bd34f07182966aa32443477cd018984e072e69c6a711989c",
+      "row": 530
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "8180279e5b0b87090ebbb44be4e059191c9b2bf283cb19cdac4f708667c7bda7",
+      "question_sha256": "89cd20a2538d3a006222fb0799814d284f062f279e32c9631d790f4bed7ac095",
+      "row": 2884
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "8639749e5ac0b5ad7272c79f930c17d893829d7921b3dae0e3ab4a15f1714b8f",
+      "question_sha256": "49a0dfdf9190fc77e138336d68e71a8afb63ed94443537ce5b6df28f5b69693f",
+      "row": 2178
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "86818b0ccdbabdc5609d9b6a32bc5d0d000500a9338ce89e9d3ce75b158e5cfe",
+      "question_sha256": "b54fcbb6a230545451e5de31ecc2b603337cbba0482f29fa458974c0183872fc",
+      "row": 963
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "86be26c89f5f036796ec2aa772e61169baf7e6126b6ac847f4640bb7b4ec7b43",
+      "question_sha256": "dcfe8014f1ea464d943dc728d7a2eb6eeb315363bea60cb6000722304a9670e0",
+      "row": 2231
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "870c6becd68d1756c44bafe4f296c670fd67dea0aef52dc39d825bb54f9945a0",
+      "question_sha256": "af95b8d39869073afdd4a2f273d9b6a75d4adee8b065a556683165cf9b9034b5",
+      "row": 990
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "8a414cb2d20a5a455efd38297b3dd5e02af5af4aa1143fb0dc68151a0ec14c2d",
+      "question_sha256": "265fe2c021dd7d7429203310a1dcfdb2672de7a7b1bea71fc687c58217c71295",
+      "row": 2399
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "8a451efdb42ed8b417a3d5e7eaece60da8e702aa676659e55167bdb7a2bd9bc3",
+      "question_sha256": "5f62c8e3b8e1767c5ef45e3559d399b66e5a9c1e78a7cb5183928bed314beeb6",
+      "row": 632
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "8ac64e16ebe8163aaca22a45a405efa9c0691867e4bbb92a331983aa7e247e5d",
+      "question_sha256": "2cda2c65803bf2dafe90bd7541d77dd6a52477810057aba04a41aeec5d5055af",
+      "row": 1268
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "8c339e66f89a7f3fce52f5305bd20a7239236dc605af75c4d07c6b6f73cbe5b2",
+      "question_sha256": "a1e6a6addc56dc75adbc81b86ca89bc43e901f941bc367769a697e2a56120e1e",
+      "row": 134
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "8ccdfc13688cc6e6184c4b2ba97aa30d0959beb969f337504e65569a028760bf",
+      "question_sha256": "0d7e87ee7ab72ecf13e30557ceb573618fc19f69b76da1a76c6a65bbc1a16aa0",
+      "row": 2163
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "8d294132afc72e60b7e6e9582742f4f6c0d6283dd6624f1f24c3f3de664a59f9",
+      "question_sha256": "594a89241c20b6e057c52986625aefec021c2a21bf87f2fbee057c16db1f3c24",
+      "row": 1524
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "8e21549844f3177b5b15668b59f20fc4ced0c457053a81b5298736d01d427922",
+      "question_sha256": "332fe52f8edfbb9e7f65d697bfb95afb9149aee2dd2a8a3bfc1fdcfbc74b81a2",
+      "row": 1209
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "8f8c14bacc1086384b23ed460f562ac22e380079386389c57c0ca9eb485f41ea",
+      "question_sha256": "82fdad7004082805dd170801e1e0bb6affa452422e1c78a67c7fce311b114673",
+      "row": 2314
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "90a9348cf2a2a9cbe531d12c41a795777f22b094a5bb3c18ad6d234356b444be",
+      "question_sha256": "32cb0f8980948347e91d0a9996262b545d83063a25513505b760a78972b6cf45",
+      "row": 1125
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "90aeb869e06becacf0933e22d892a2b0335e6cddddad2a08eeaea159b965bb6d",
+      "question_sha256": "ca3dbf06aba125dccb9d845e55b6ec7f45e4e6a3a0e24f9fbf0f1091f5dbc900",
+      "row": 1764
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "9177b970b7004d14f4a567e172a220234de1d03bbd8ae360d02de0eaaac43efd",
+      "question_sha256": "7fb9b70e002db6dd5c6a9359d45fe885d9e93da008ffce249fbc0af8d7355133",
+      "row": 1479
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "92318d3235481941f3b4985a090c96972668d36f476523c49ec2dbe508070e4f",
+      "question_sha256": "b7d4fe423266c749dee15da5ef58ecdfdbb0914266893202e01016a7c608f13e",
+      "row": 227
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "93f9e22b75fc786ccbfa8b22c9e1caf921e3270b0b06ede02fba94064fd119a6",
+      "question_sha256": "d9b1fc1ad9c8d8290c572a7996719988ce8c9311cad39ebdcfd665d91c1212ba",
+      "row": 2122
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "94178e4aa199f56feea1cfbafda889fc58f6dc1fcadd43401270b83397a9153e",
+      "question_sha256": "aba3741f7ef4efe1ff8b28e5276a8e4ffd531726386bd062f59872fea5f9c94f",
+      "row": 1522
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "9485a667a2cc0415322388ff9c91fe09503a246e684b5996fd6670e279eed9ea",
+      "question_sha256": "075a2238004006d1afbf737795bc3034737c32fad11f6f7e9ab906d26973e6e2",
+      "row": 806
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "94a6af225e87c23159b63ba21042f3548ad6eecf9658bd2fd4d9f9530df09f7f",
+      "question_sha256": "d961f2fb5e413c922bf1c8d7a8206bf3c9b5532bf2ccc25d02a8ff9ef0cbcd0e",
+      "row": 2806
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "94e79deb2e29c4a2da6486ab9ad1093b479db52b19137fead2595e6c7c123055",
+      "question_sha256": "c7325babdfc16d9fd6ab8c9d61404b803ffb8f9acef6cde6d4aab8bf7c2999c0",
+      "row": 771
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "94f9f38a561f669d65489c2a5a4c60f39cce2fe894e6c1693bbefe09af686f65",
+      "question_sha256": "fc61a2473fd7837574f650d814dfe4c8419b1d9981be5f2d7504e4f4bbcc3521",
+      "row": 869
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "97a62a9439ec0fa531972b8ffc12a722c139d91f8883f352c894419b65aea937",
+      "question_sha256": "ce830e03eddb0037fe31143aae65178589c9de4d45c5db04f836b0660a5a94aa",
+      "row": 30
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "9903257ff7b35e1da14e6081b9a60a6e51582f93d017358d52bb626825f7532e",
+      "question_sha256": "ac9b69ba540141b94ba786128e58cfb06af3ef54690d4b55eef17b1f7dbd61f0",
+      "row": 400
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "9aa193deca2d824a07a7bdcfdead94956cb0173212180081c4cfbaa0c1154355",
+      "question_sha256": "5a0cd0f1bc8d4c47bd2abeff7992370a4f6b54d880b3456586d053c4ed2fc10a",
+      "row": 2006
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "9c6562d55aa145c2c943e662396ef38d19fc11eab4a77589e8cb679a8ce6f214",
+      "question_sha256": "410e39120865b507bcdce1efb625ed5225c4fcc6f4563e9e06299c6ad28579a4",
+      "row": 2069
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "9efbd693023d6be012b2846c0388324807682e2a783d8ee59d487ffdfb44daf1",
+      "question_sha256": "2422d7e88c18aa661880c2ded1cb6eba133af2d457d098f975f46a4c46418485",
+      "row": 217
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "a035d449cfd4c4ee15d33cae38351c29cc14ef98c3d4adccd771d62bb0f635ff",
+      "question_sha256": "872e6575cfeceabb1bdd3fbfef81f4a80cdf15e43e39c5683e8af80929e87e83",
+      "row": 90
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "a1a734fd955cfc651cae3ad24c044f1bab6d10625a909815082f7c1d057b6847",
+      "question_sha256": "5e33a30f94d55fdbdbf07bea404012f849b63ab030615b87f0937bb251c360c6",
+      "row": 991
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "a1c7e6b86b2a21fb44f48491e255cc40b46535d83abb34abc6a9f2b5bca85923",
+      "question_sha256": "e03a3d545ffb01e9435c0a4e740fb36e803360b8885a048ecc6d24ac566dec22",
+      "row": 2870
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "a4596f1cc3c13dcf4691b81a5e48484a374b57888d3fe79e1135bf202dac6a04",
+      "question_sha256": "79aff47dbd50d883e4dfc663c41daecc9f65fe9be76d9ea4b5169195ff1c7cdf",
+      "row": 1703
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "a45c0c82e1624b6ce7e97c864b87a1b342fcba556563bfac97f23bc7ffcfc7e8",
+      "question_sha256": "f60a33b14d888315474b331d80917dec60eb9fb849a64ef4609cf642e0a90793",
+      "row": 2494
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "a53b30f0b5fb1e19453168a774900036ea990f6d74787e3b2c1c46315f21b2d8",
+      "question_sha256": "ca5a3aad367c03789551f938f975880f7959faa597cfeab3e70fb0871d623fe2",
+      "row": 714
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "a57e5952d1c02d54cde62d4da3ea5acae1aeba0834cf3d05d0db0fa50c486200",
+      "question_sha256": "5104fd081cc93d848d8220df7fda63305739d7524dc37321fc6b84ba943dd47f",
+      "row": 1490
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "a80f9772dd0c06d74fec3cc9ba8a08ea73c33fedb30df7b2541bd64149c5144a",
+      "question_sha256": "ddc5c127e7b2974884e93d5ef3fea1e19fda443380811b115aaef548edfb4502",
+      "row": 1474
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "a8a3a332b39a666db0aaac178aab30ad848807a7edd8679636f26ef6b5b0a974",
+      "question_sha256": "a64148d2200b20f5ebd4d40079d9a2862647b8778c08a0fcf3f30152cb250f68",
+      "row": 828
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "a996f4b3231a382852a80ed98158c7f5af64b1d5dbf165c8d3b10d6a10437f23",
+      "question_sha256": "7432df3bc15a03037bacc1b19a7d89959aaabafc06f4490308cef05f35fff40f",
+      "row": 2832
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "aa3eab700da6136b02d004b76a88338d836724f3ec73a7cce8382517628f54f1",
+      "question_sha256": "3dc4840803ef29c57284735c1a5fb2e6c0c6fee32035ffe3efa5c2cf3db042a6",
+      "row": 2713
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "aa99c480f6ff076eb3620ad15125f0e883ca8c79db5281ec632ffa6e0a6c3d80",
+      "question_sha256": "60707c9836464bb5a7f378a1721e800527cb0e39a8fa50c2f8a464e03a60405d",
+      "row": 1829
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "ab662f9855825b03ee51af2762ff2d216aab31ae4a809ff0a60d19fc7c836334",
+      "question_sha256": "1942dd5ee10d954302c6d67656293b4f56945e70a8c9ed93115447afb72f7623",
+      "row": 248
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "acf49c8e26463845047a00cda844aa6985d64e92b45b1eef2d8d92aa0067fb9c",
+      "question_sha256": "916a6666af5688a05a435ef09737f50dd3192cc60492ac1edfefab65f1c0e7ca",
+      "row": 1419
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "aee1038231b8df49435f5d4e3acfdddb908b9d0214c8e5e305c93f63958c8799",
+      "question_sha256": "701344d7f516b05395510b7fbd668dac852fce97bdadaefcd07db4e5788e510d",
+      "row": 2580
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "b04d3140e82c65c55b83516aaacd02d16aed5547f17c41a2c08349d76c39016f",
+      "question_sha256": "3feba4d6c1951a14a7dde34987181a39a1f9257896b3bb900a2313808fc32c03",
+      "row": 1678
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "b04dd68eea07f02ebfa5b64676c6a8a0f1129eb105360b882fe3fcea967b1a61",
+      "question_sha256": "85f134e07f47f34fa4e5985c12455f149aff0735d2f7dadbf0916d91672fad11",
+      "row": 189
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "b27eb8e15f7686c9b6357d7c4285b4db87d8f2455d7860f03f3f6df3de35fe42",
+      "question_sha256": "5da4fbcff98461db55f0166079f34bb52a03636c0bf9ad1683764f4f0180296e",
+      "row": 1229
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "b32374341ecc4b2d2ef1a94d8ca5a715e44ce9335b106041e38c8dbf61c0ac5c",
+      "question_sha256": "eb2cc2f5fcbaa3ad39ea26b45586ec417c363f75f75856790e4c3ceb6b557722",
+      "row": 518
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "b47d22262c462214e769f53c76191d5d807d6ae438ebe784cb8f47d751785ab1",
+      "question_sha256": "c5386cef6c9035c6fe5ce44c6556de56f718695e4b32e09bf607459d01ec0433",
+      "row": 2755
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "b5365f257b52a5be1f9c6f5dad23761b0a171a6df470673b6d0be28ef6aedd68",
+      "question_sha256": "c777f3c0163afc894190ba8659d097edb3422ed7872f8928b62e1a2902e150ea",
+      "row": 561
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "b6bd19dc762b9b8bf3f805a1a828aaa081d26970088122d932ed087cb36f17ec",
+      "question_sha256": "45a22a788399d330e9da8f2451f9fb59be747b73a14dea1226926ae1bd21298c",
+      "row": 1964
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "b719ae08e6d273e77eaed1aba7723c59e049efaa5c3548458754ac1669e4c2d5",
+      "question_sha256": "6e8a8c822e7a497f7a1fd643eaeee5351951343feb589cbd7efd10ceeb647193",
+      "row": 1601
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "b797aa7560c6db5a324ffe36a15a24907de320760af8c97fac5508e02363aa0a",
+      "question_sha256": "7c1924c39b9cb5913516134ac27fb4db4e3bb7236cf81575455c26ed52aac0f5",
+      "row": 481
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "b7afafe12fbebe4306c7b27a44c6350e254eda5aa6a8ccc217de507fc3473a05",
+      "question_sha256": "690f11d8793d6b3e72ff479877e75fdbb1a896e210c646de107e583c628d39c2",
+      "row": 1110
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "b7bdb09863474f13b1091b4bedee768a235dad25f217142e4160496e4b292528",
+      "question_sha256": "73b90c1ba11191fedb1d01d4f0856c48822ace472ed478d5da7a1f1430ad4be8",
+      "row": 166
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "b92c6064fb21e60d9465d96b2f683610749165d2f34843a0e049c5b2f1479983",
+      "question_sha256": "ce7e0ce77674aff8e6fa4ab755b0d30d9eb390c01a4ea65a205fc2f760f2a875",
+      "row": 501
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "bc3e4adb03d3a3dc63bc47641370d45d37d0988dea8359f92556cde01b37fe8c",
+      "question_sha256": "d4e85393c60c149cc2535ec834052b7200ae82d576cc52038dc61fbbba86b88a",
+      "row": 2924
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "bc55e85c73b7680df734f0cb10443e3c147e998f1ab2a15d98b9a8560e42f583",
+      "question_sha256": "59ca30e203b3e1a31bd0e9318d59fb071f26c2b57509f38cbe0ea9e49f6b1f58",
+      "row": 2099
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "bcbe53f2bceebf051a1a7245ec19ab73fdecdd84c216687a1bbbb6754a67743c",
+      "question_sha256": "ccec7c384e8a4819e67258ce61b64b8f816bf3173c7e32209136236e2734b18a",
+      "row": 2808
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "bdc2e635ebe275cdf507b10ca21e11f9f8f558476df47838d8f49409cccbcbfc",
+      "question_sha256": "03397037ef81c9494919e10bf1aa47b58f0391e89faebb7417cf74129bd1080f",
+      "row": 38
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "be41b21c909ed3d872f333cdacdb2c83aa48f48f211b0ec4f41ee64c6c43f323",
+      "question_sha256": "9869e5686b0a8b97ea88d35e847b1aa188c518690dfad93708eb167d3ab92f51",
+      "row": 2195
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "bf96ca5c2b2514e2bf2648f749b0bada2f83a9277d8cc7dab6489ab8a0bea002",
+      "question_sha256": "057b7404477069fcf66c8609a4b09c34f8f40add37b8f3014cb7f7e24fbc1e6a",
+      "row": 2635
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "c0d06973c43ab48168a9035a2dc0f503c0a02992af8b2bc88398d950e3f1ea1c",
+      "question_sha256": "2f75fbfb9768f46b4bb88ef5a0d8ccbcea7a4651174c3843e7771fdf88e450f8",
+      "row": 1893
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "c19c9d980eeefeefef5550365fac7de47279e2c4b9aab6e01ed167271a20f9e4",
+      "question_sha256": "ac607ca6f17d9ac1a46b3e251df7c20c65eacc58c666e7d09da66827fdaf37e0",
+      "row": 2120
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "c35b7dc94739a3c34664c701acefe20d3d59badd56ec12cefa6cb9ea3f54d993",
+      "question_sha256": "8f6127e0639eb64e5e6465394771716f3807b912c6713b58d0ef100f3c6a3ea2",
+      "row": 194
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "c3ac05e78b935396522dac7391566873725ca0961c5edbc6aaf756d3b667a900",
+      "question_sha256": "e8567222071e282ea83622151482c45cde812dcfb68607ec749c1bce50e6fc03",
+      "row": 249
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "c3ddb8ba3b26c1eb5bd9df651669394d5797d44a03cad30aea265b5f15bf8568",
+      "question_sha256": "8fe3f1b99e822c3b26c4cfb394ae3a8e6909dfb8b4f22fdd055df9daa3abf7ac",
+      "row": 2432
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "c3eb125b2953151763521910967b090806a34d7170de9f2a6170959ca553d46d",
+      "question_sha256": "78a90591b5cbff3bb9dc8da82da7e19c425b6a5649059a3878cd48d5d1a12152",
+      "row": 2074
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "c5ce0b06c0e06bac39ac949a9682f006a99a339e4d4729b631af3b0e2f0473ff",
+      "question_sha256": "a0ae2d233bdb5300ef6e430e7b5fbcd54aa8fd3f6280cc4a8464fe8836fa9927",
+      "row": 531
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "c5f269cd0ae9183035049292545de102480fb3a6ffc439864c9b83921fbc5908",
+      "question_sha256": "0c0af3cc5bb2e595b32356c383327df4595911aa25b84ba76894bdd62cae59f2",
+      "row": 958
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "c6a5fddd4b631cbb8620df992cb241e0a1d7088d512622b8126b8c1d37f15807",
+      "question_sha256": "767512b08429e33fdf84642811aca696a5495841757e994fdac3296edf89dc5f",
+      "row": 1741
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "c7158a5d55b5d54a5db1c7ead45ba6d22542cca80f4ed5cfa4d12f1d5dafbf18",
+      "question_sha256": "6c088907782919afe54d4967a94693f8d2bba2169969c7c50fcf5adb360cca7b",
+      "row": 2514
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "c82d6a8f7f227f9f339cec77a6107987a6794e531476530f9bce93e0e22a83fc",
+      "question_sha256": "e301ac260d0ff59c2d73a5335a103b943f846a33eb14226bbd74c5fea9c3c9e6",
+      "row": 760
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "c88a2251128824f9cc9ed91785f65458c6b0cb0ac31338d3d095571b3bb8ea69",
+      "question_sha256": "2fa6b9d8c90ab9d40b875882800017f93968e3b51e201656057267c3c087c778",
+      "row": 1663
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "c8c8d2c2e06585e9dff17006576720af85aa863d8b7ce25fb763c5f6682d1107",
+      "question_sha256": "a751fded58b42653a967c55abb3ab8c1101367514b4f69dc54d4bf99a35a98c4",
+      "row": 2553
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "c954933dd5636ec6cbf8a1728bd0664ff76272fcffaa2d1269e1536108e1de0d",
+      "question_sha256": "5cc4197e33bf69865ea6448a7ddc080a4a2f6ae4fedbfa5325a91ae23eeb1a4a",
+      "row": 1457
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "ca46da50fe079d1c0f4a1102c7cbbf6b219fbc8cf8317fdec6784ea4c80b01b9",
+      "question_sha256": "1da705a6bdb9c41add9a094dc34801e11bebe72828ccdb4993dc22aa1732a1d2",
+      "row": 1836
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "cb43f890d8c8e8d84386b5d285eb4c5f8e4dfbd8b570d85dfd33ce40cc863f82",
+      "question_sha256": "ec91d5c3080bcfaf7c16975c9685f7e574bbdf3aa2316a7706467d23c99dae14",
+      "row": 2016
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "cb6762f850cebd805821d476b4d89b3c91269d7b2df21b0924c821b9bb2c04fd",
+      "question_sha256": "e33ac1730f6d4f9d03bc50ce0e0b3e73abae225432cd351188a7e377b66cceaf",
+      "row": 863
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "cc397e7928793f75d256688877de79300dccf019e9a524fb6a0e0656d593994c",
+      "question_sha256": "a9af5be8d0fcc3a502c45723dba27e3d4dbd913de101b89e4a939104dd013f5f",
+      "row": 392
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "ce39dae73d5a1a6a7601626206101eb95e1ad9db9783285ba032e90352cbe773",
+      "question_sha256": "4677b55a79bbdfb8c392d9bf52d850ff20d90bfcc8a5f8c4a14f92ef6c085ed3",
+      "row": 384
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "d0d51b68371b5ea94defb7d969de31f828ec8ae1f75a18401b5ce493e4cd7f87",
+      "question_sha256": "62fa488d39dc422a8820702f33152aee404bd3205b97fa08a89822069d1e764c",
+      "row": 651
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "d1bf9842f6b6c1580158e164c347495226d49936fed0a2d05a7ac6225d99feca",
+      "question_sha256": "61d2b56de94e3e36107c757a5df50756dddfdf7aa4c709b3550bcaae4b99ad31",
+      "row": 1027
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "d35a7645c104036ff8251533dd3d37b9c0a2168b0c0ced11ec3017f249186e3b",
+      "question_sha256": "1a6adb75224f95642bedd1185e791084952859c4ac78e48707e5e4dfe8a119e1",
+      "row": 1925
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "d3ce03da17bf34e3c66f560da7599d8906f6d9c91d4e0dac788ade7630d12d6c",
+      "question_sha256": "1b3647931adf2b9c6306a3f14aeda4341610d98b3277a221fb054ce864a8e9ee",
+      "row": 1242
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "d645bf31df65480386a380f1a3ab2431e7c285ccdbc216af885873ad058efc85",
+      "question_sha256": "e5916d40b53f543b46188823056ada64bde108b667ac116b9040fe75b0243700",
+      "row": 1684
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "d884c146c941480fa42ef1c06a15dff1dfaa990acd62229366971a9b18d1c867",
+      "question_sha256": "c670d340ed146f6590091d6b82d09bb834207001c389693293a31698b995d54b",
+      "row": 321
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "d95d5b7327d675d8db82d69c7b548877850d15726047f6bcff664283d9a70ae7",
+      "question_sha256": "5d12adf0cca4a92047bd2c2c97f36b5891863d9ff935e69a54efe1cf422826b0",
+      "row": 1960
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "d9a083bf3f1d25f6b57db1ff39cc0d5ca5b3664665058258810122453f467ab1",
+      "question_sha256": "7eceddd5da5c97d8765c05b3d419824dd74029d1446bbe0ac7a839c3094fd97b",
+      "row": 455
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "dac399a0f85bf52c366cccb9288c2c514e295c589120ecff7973fbdd60f9a62d",
+      "question_sha256": "05c25a208d48b68d9fb228cd6903dfecc90eed8a805f3792b39ae915183df635",
+      "row": 2027
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "dbd76e19bea1c5cf6815fa388cea8b4622fd9f1763a7454c53ce122b981766d2",
+      "question_sha256": "9043826721eacde03255c8367e1b2adbdc44e84614bcb59e30e76525c341193b",
+      "row": 994
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "dc112568dc39d6b8d960ea38ad244a3a5ee6a0ad8aff3bd3bafbc72bddfa2478",
+      "question_sha256": "ee7104a75109194f64554978a4723a3a1370c30e04ed67fd95984327dd00fd8b",
+      "row": 2562
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "dce9e68dc9946a64f73b62c46251b20c0335688c062842a971d1beb067551e8a",
+      "question_sha256": "9c76c09a46864f56acf19df94d27bdd79c946684a1d85d485496ff153e2c4991",
+      "row": 753
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "dcfffc4ffe93a9bbfe249c3f637699fa3578ec2cc3c801535dae47f152c77c83",
+      "question_sha256": "e5496e58d3e364022494e6c20d4c5b1d19a8b203b14a5c5b792807c75d734b97",
+      "row": 262
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "e0c4a154261450b606fc5b1d25983ad3fae4bd5283d858df975f1f15a749d4e1",
+      "question_sha256": "b545c0245f774af92d45fdedcd9697c3d18b1f398ca2127f2b6098119d56ee56",
+      "row": 2249
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "e116a796ba0ca913c7cdd31f900c368cd9ba77fc1b853995b24490fa6f8eeaa7",
+      "question_sha256": "d35048c6921d9adb4677929de343ba6345366e822eeb5785b9546c6ef0b129b9",
+      "row": 604
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "e3b3e23ab79f7281e62aa6d871e1ebe5c229e05f7d5689d87b93c300f95de0c8",
+      "question_sha256": "ef8bbd984a6ae99c36d9e68ef6cf0898453ba12f7a130957029f14606c59e7be",
+      "row": 2448
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "e4760ee20319e91f51753cd9ac1eb9990358f4f9a40251aeefae0fb34f2f0f4e",
+      "question_sha256": "e9606111c4ed59ecf926aa6a92fc9d89dd4f8be240ce713b673714271439ab57",
+      "row": 2946
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "e5bece5cc05c06e8c155bfe9d1d5a325943c570c95f7d09939901a9607c058e5",
+      "question_sha256": "ba9dfdeca96a94b0d405199d0d518c8e2b49fcab8e0dbffcb6178269522be542",
+      "row": 2636
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "e77ef2218ce15b8c1cda457b26cc4544fc1b92cedf09d5ef3c7ab225b66ffed5",
+      "question_sha256": "69240d578ca1bb6f77af33a6cd0959d31cd10d47cc2190cea48ad83b8709cdac",
+      "row": 2640
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "e7ea903af5243683be5290f51a01e175e176d4d965a901f67e5b0e0200c1dffb",
+      "question_sha256": "bfae9dc51ad47aba7600bbef58659da57fc7dfd1c7b199ec22822c6756adab48",
+      "row": 440
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "e837977084ad7d3d0ad8a019d00996b5c0d95e5be06957852a127cca64e78148",
+      "question_sha256": "b084cf9e6f30a4832dad55673deff6d4bfb9ce035c02ebad3bcacabc6dfb8440",
+      "row": 1446
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "e8b26d3ff408b1ed61f8b328257300d04538124f72d423298caea6db8fd4c09f",
+      "question_sha256": "a6dc81827a9bbfd1bd693393b52cc47937663fa8225acc3d879f4fdd003c24c7",
+      "row": 2702
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "e93f109466d3079563f7d33334aa574767eaf26d4e3260bf0ceee375b99d0ebd",
+      "question_sha256": "cb7e4f477feb66aa7b9a0302426f0776d80edac7cf9612411a9a262acf40d84a",
+      "row": 435
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "e99c489da3dcfd3ba3b413136a00824ce49c68143233c5b19eb106f3023e5ef1",
+      "question_sha256": "8ca4a6c615c6a8ab9a6b6cf1024003ff1612ec6da188c86afd603f618f5d93d1",
+      "row": 399
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "ea7c9de2498cc1ab1f514940feadcb1e40800f49205476481c2cf80223ec26fe",
+      "question_sha256": "29ced9e7b51fabb11d71a49a75c1b8ead5323c193f2dba2886532797662089ca",
+      "row": 1752
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "ead55b89bfcf425ffb08b9383ffa1a68a0cbbc6f424c40a5c6acc6fa69f18fb7",
+      "question_sha256": "eccdd8892c7ee298710e0c980ebf84ad59ac76b9af21b981187d0810bd330ac5",
+      "row": 2748
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "ecb6e8983870d80e8afa4c5441ce4a09065b60c01affd50a0c109bbd0eca7f35",
+      "question_sha256": "821fb934e8b82f07bd05352449d2c2ffef99d983738f54d7327d697d15a34562",
+      "row": 2984
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "edc8e51e7cd612ab1c401884a9200112e108144799df1846c7547cfb9467154a",
+      "question_sha256": "75deb487e4d43b08bdfa00c6284714eb296b352843834174fa8afe9802d9cff4",
+      "row": 1815
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "edfb2be45395175e2366ee08f2c427dd3cf6544816069f32327bee499f23091f",
+      "question_sha256": "60889a2103a9c49c10ad562210f0a37eaf0001e64efa601ccc20eec21f852a0f",
+      "row": 684
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "ee3e7fc491acd32dbb71169f2c5f92e6d5ab7b3ce93df694a9f91aae319bebec",
+      "question_sha256": "1701a7c012dd3bb54cdafe982ab0fd69b1001d18cc2ef96ad071dbab386cbd7b",
+      "row": 1661
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "eee05ccbc5ebdcd30e18f78fd56cff4c813dcd1a1fddde80d6d0308ac2165973",
+      "question_sha256": "767cf5b1aaa7b9b5f1fc3c7f882e65f496b5e5d6ae56949f239575959a7f16ee",
+      "row": 1862
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "ef5d491f78440ab916a78d69b85c800d56593718f264699f7c7aca40140bc42d",
+      "question_sha256": "8350d3bfd2587d407f58d311b93e7cfb9c0c8517aa9f0b4791214ee59c0c54d3",
+      "row": 664
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "ef8e0961e50747513a7a160e840bfddf8bab40318cb21e395b340e7ff9842e8e",
+      "question_sha256": "728a77e398c6ca8fd902881869cfba2b4d25b7c82dcc85e1d128e795e6814859",
+      "row": 949
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "eff501a2be6b22ae4e6383e965f0985138fb4c708c82d00326f383e879f5eb3d",
+      "question_sha256": "218bcd347be682c73d3cefef77a1fb04ad4f4de928c811ac840409047138b1b3",
+      "row": 1228
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "f1bf4105a6d8c49fe059cc2b20a145a235b4215bd80261e67595525c81219dcd",
+      "question_sha256": "140a4735f189d9656d4d15c92fc9a8b43f8c43f646bc150550e22b691c36c507",
+      "row": 2474
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "f1fc121cd697f9d5175351f6ee7712ed73ad36c3dd03d95150c5dcff813bacb8",
+      "question_sha256": "ddb2d4e7df7b305c7dff80ed4eb3e27bde03351593437ec785808aee1bd3061b",
+      "row": 1883
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "f5c242041c562dbd886533b6fef002bcbd34c6ce874d55b7ffc9887541c8f5cc",
+      "question_sha256": "7e26701d5a4bb3c1eca6fbfba66c9f55bff3f3fd135fbbcaad779045562716b9",
+      "row": 952
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "f61c67ecd53550c75f819af8a123d0823227d636a2dc1a047e232875d1f66892",
+      "question_sha256": "5bfa86a339a052625655bb6b6adf6fc753c2f14fa07ea7aea05519de18c69a10",
+      "row": 2947
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "f7cab98f75b59bde215c79a997ecce25225dc72c85c4d8fb0425d1f194202bf4",
+      "question_sha256": "14eb7af3c7039551bd68b672911b83b447854be5665022ac7c515a1efdf9213b",
+      "row": 96
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "f80c07b439ce66d656bc28f0ab31b5d4e5433859c81540e06d3d9310a8416f61",
+      "question_sha256": "f29cd8c1ad2e4846a602bca31c0e62f01b7f760bb622c229e50b9ccfb444b728",
+      "row": 1438
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "f855513f76a2f0c0b7f155d1a8a6a89a8bd23ac460af996bfd3dd33627f0ad68",
+      "question_sha256": "29dcbfaf7d8fbe5219108d69a1563179f0fd44f92c71520faa9804b1ddc72b29",
+      "row": 1455
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "f87de71b3a83629bafbfc78a612fc01f0f62f325d2f1768a027a2a5613dda8d1",
+      "question_sha256": "cf63bdf77887196144883e1a31819d79398dd9ce0e49ab6f9b38e3d9a832f378",
+      "row": 2326
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "fa61998b92e7d8e027105e467e42e3e50d9b4e333f6229280453db8a7591f4fa",
+      "question_sha256": "ace9ff7bb0b5a872b3d633b2041627cc66aca72ba97921cbbcae52263b7fda5a",
+      "row": 295
+    },
+    {
+      "inventory_size": 3,
+      "masked_template_sha256": "fa8f6851976081589bb018276645b6338f8b8708723524521bb1435c74c28bdd",
+      "question_sha256": "97ae2e8e0dd55a3a2b863cd2691b69d81c45e57584e07173cfd10507e823d7c1",
+      "row": 2524
+    },
+    {
+      "inventory_size": 6,
+      "masked_template_sha256": "fb00a65d64dee1688bfb598cd7141055840efed51d77315ec974eded19c237f3",
+      "question_sha256": "7a56a12562b0523ad06234a861f319bb0e41cf5143c934f04fbb9513ab4f5f5d",
+      "row": 1891
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "fe384d4098e7b970a464de6d013b17019f7388f6df8904a8670d02a30c5d5c2d",
+      "question_sha256": "2908de96f79c22341027689054dbee42acdcb2bbf34037e14cba84907fa5b77a",
+      "row": 2003
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "fedd085b8c46d4762f7e98d1c10f8314806515912b761284f5d55d734861a9cb",
+      "question_sha256": "4e9fc3fc29375a231075612ea176ab4513afd3cb2a4afe2dcd197443e6f5c41f",
+      "row": 1997
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "ff1d4a3a3ee3ea119ac4e90cd3840c4827719d2cca42aac1531b92219e7d9f0c",
+      "question_sha256": "4a8f6e15c49fbaeedf734d26556f7124fbc363b5cef227d99d527051c9a73520",
+      "row": 580
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "ff45df4c6068d93544e35a5d0a1247d0af92a501d392308883989b6b1f5d2f70",
+      "question_sha256": "12c08a6c8e5620dd1d7a49e4d7ba93ab437478be257f1a4bc88687c297d646d2",
+      "row": 2775
+    },
+    {
+      "inventory_size": 4,
+      "masked_template_sha256": "ff5bae1eb5d6a2d390e65ce5415de8104395e18b1563777b618dd12272640f14",
+      "question_sha256": "64340ed63c1ce12e32c74d1c7e62e0983b1fdea5f1acd8f14f9e943fd6f10dd1",
+      "row": 550
+    },
+    {
+      "inventory_size": 5,
+      "masked_template_sha256": "ffe1c72c2bd4d6340aef8453f54038c1a25e39937698c8e0fd59e47caf07ef19",
+      "question_sha256": "773de6a78df4bf864dc8229ab07faa28aeb8d586200041cf2132c2d1d7d1eaab",
+      "row": 2405
+    }
+  ]
+}
