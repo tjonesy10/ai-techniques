@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X547 bounded conversational retrieval](../runs/X547-dev-001/README.md): six integrity gates; 120 new page titles/938 turns, 3,216 exact coverage checks per replay. Current BM25 363/689 later positives vs recurrent anchor 362, pooled 356, RRF 359; equal 1,152-character cap. Anchor costs 1.50x CPU per covered span, adoption fails. Stop rank tuning; test actual compact reader on distinct source groups and track exact coordinates, unresolved states and full model resources.
+
 - [X546 durable text observation](../runs/X546-dev-001/README.md): six gates on distinct QuAC train file; 170 exact receipts, 85 unchanged-content stale and 85 shifted decoy holds, two natural duplicates, 66 no-answer sibling forgeries and 510 mutants held, 48 actual exits per replay. New text type, not QA or authority. Next actual source-only acquisition on unseen document groups, not another oracle replay.
 
 - [X545 annotated receipt integration](../runs/X545-dev-001/README.md): six gates; 284 exact observations, 142 stale same-value holds, 56 wrong-address substitutions and 852 receipt mutants held, 48 real exits recovered per replay. Conservative qualification admits 1,000/1,663 mappings; retrospective X543 gold, no new cohort or autonomy claim. Next test different coordinate-labeled text corpus (numeric extractive QA).

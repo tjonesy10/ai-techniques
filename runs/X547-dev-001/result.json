@@ -1,0 +1,132 @@
+{
+  "adoption": false,
+  "completed_at": "2026-12-30T17:35:17.431661+00:00",
+  "cost_comparator": "current",
+  "cost_ratio": 1.4992555754335481,
+  "docs": 120,
+  "excluded_titles": 24,
+  "forward": {
+    "checked": 3216,
+    "counts": {
+      "anchor": {
+        "bytes": 1080576,
+        "first": 75,
+        "later": 362,
+        "novel": 358,
+        "repeat": 4,
+        "turns": 938
+      },
+      "current": {
+        "bytes": 1080576,
+        "first": 75,
+        "later": 363,
+        "novel": 359,
+        "repeat": 4,
+        "turns": 938
+      },
+      "pooled": {
+        "bytes": 1080576,
+        "first": 75,
+        "later": 356,
+        "novel": 352,
+        "repeat": 4,
+        "turns": 938
+      },
+      "rrf": {
+        "bytes": 1080576,
+        "first": 75,
+        "later": 359,
+        "novel": 354,
+        "repeat": 5,
+        "turns": 938
+      }
+    },
+    "cpu": {
+      "anchor": 0.09603837799999959,
+      "current": 0.064234330000001,
+      "pooled": 0.08399607500000128,
+      "rrf": 0.08303718800000004
+    },
+    "digest": "66867985746ef385e02fbe2592565978054df995603248693ed13226729479d0",
+    "labels": {
+      "first": 115,
+      "later": 689,
+      "no_answer": 134,
+      "novel": 682,
+      "positive": 804,
+      "repeat": 7
+    },
+    "total_cpu": 0.47274156700000014,
+    "wall": 0.47274871400009033
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "paired_ci": [
+    -0.030042918454935622,
+    0.026200873362445413
+  ],
+  "reverse": {
+    "checked": 3216,
+    "counts": {
+      "anchor": {
+        "bytes": 1080576,
+        "first": 75,
+        "later": 362,
+        "novel": 358,
+        "repeat": 4,
+        "turns": 938
+      },
+      "current": {
+        "bytes": 1080576,
+        "first": 75,
+        "later": 363,
+        "novel": 359,
+        "repeat": 4,
+        "turns": 938
+      },
+      "pooled": {
+        "bytes": 1080576,
+        "first": 75,
+        "later": 356,
+        "novel": 352,
+        "repeat": 4,
+        "turns": 938
+      },
+      "rrf": {
+        "bytes": 1080576,
+        "first": 75,
+        "later": 359,
+        "novel": 354,
+        "repeat": 5,
+        "turns": 938
+      }
+    },
+    "cpu": {
+      "anchor": 0.09673412699999973,
+      "current": 0.07841584199999985,
+      "pooled": 0.10290638299999677,
+      "rrf": 0.0905155129999986
+    },
+    "digest": "66867985746ef385e02fbe2592565978054df995603248693ed13226729479d0",
+    "labels": {
+      "first": 115,
+      "later": 689,
+      "no_answer": 134,
+      "novel": 682,
+      "positive": 804,
+      "repeat": 7
+    },
+    "total_cpu": 0.527141289,
+    "wall": 0.5272916819999409
+  },
+  "setup_cpu": 1.233671058,
+  "source_sha256": "ff5cca5a2e4b4d1cb5b5ced68b9fce88394ef6d93117426d6d4baafbcc05c56a",
+  "started_at": "2026-12-30T17:35:15.049817+00:00",
+  "strongest": "current"
+}
