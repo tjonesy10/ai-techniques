@@ -1,0 +1,96 @@
+{
+  "started_at": "2026-12-30T09:03:57.864285+00:00",
+  "completed_at": "2026-12-30T09:06:32.709122+00:00",
+  "partition_digest": "9c7712fb35db11b579d6389146529be4954e03890e8205bbb20b18de7641dfb0",
+  "selected_classes": 120,
+  "selected_digest": "5421c17e2b1b6b29f9ea5ce6798995787c7d73fa43183c7f4c985669fcd0e3af",
+  "query_count": 240,
+  "training_pairs": 3985,
+  "receipt_digest": "b9d2bcd6b333e6f13bb17eee0ea44e87ee27dc2d5809cde4c75ac68aa525d2e2",
+  "candidate_count": 3325,
+  "prep_counts": {
+    "raw": 7970,
+    "literal_count": 5441,
+    "typed": 7680
+  },
+  "metrics": {
+    "literal_count:0": {
+      "queries": 120,
+      "empty": 23,
+      "proposals": 479,
+      "top1": 11,
+      "top5": 21
+    },
+    "literal_count:1": {
+      "queries": 120,
+      "empty": 22,
+      "proposals": 488,
+      "top1": 40,
+      "top5": 48
+    },
+    "raw:0": {
+      "queries": 120,
+      "empty": 0,
+      "proposals": 600,
+      "top1": 0,
+      "top5": 0
+    },
+    "raw:1": {
+      "queries": 120,
+      "empty": 0,
+      "proposals": 600,
+      "top1": 0,
+      "top5": 0
+    },
+    "typed:0": {
+      "queries": 120,
+      "empty": 3,
+      "proposals": 572,
+      "top1": 41,
+      "top5": 68,
+      "invalid": 2
+    },
+    "typed:1": {
+      "queries": 120,
+      "empty": 1,
+      "proposals": 586,
+      "top1": 86,
+      "top5": 102,
+      "invalid": 6
+    }
+  },
+  "independent_products": 3317,
+  "product_disagreements": 0,
+  "bounded_witness_checks": 2888,
+  "witness_reference_failures": 0,
+  "controls": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "partition_cpu_s": 67.090495411,
+  "proposal_cpu_first_s": {
+    "raw": 19.549044811000073,
+    "literal_count": 3.781702119999892,
+    "typed": 1.0485562659999204
+  },
+  "proposal_cpu_reverse_s": {
+    "raw": 15.931581165999987,
+    "literal_count": 2.9418917189999405,
+    "typed": 0.8991343010001032
+  },
+  "evaluation_cpu_s": 41.041529800000006,
+  "total_cpu_s": 154.65300093899998,
+  "total_wall_s": 154.84478596300005,
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
