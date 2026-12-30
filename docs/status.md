@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X557 selective residual recovery](../runs/X557-heldout-001/README.md): 350 disjoint SNIPS and 50 CLINC banking controls, 6,944 actual paired forwards over two replays, 28,000 corruptions detected. Lexical always 337/350, selective 302/350 (1 wrong, 47 held), cascade 330/350 (5 wrong, 15 held); both selective/cascade miss one unrelated control. Cascade 34–36x lexical CPU/correct, fails 3/5 adoption gates; no threshold retuning or weight edits. Next integrate cheap advisory routing with typed authority and independent work checks on a different workflow.
+
 - [X556 compact specialist qualification](../runs/X556-heldout-001/README.md): 5,880 actual NLI pair forwards on 420 distinct SNIPS texts, six integrity gates, native competence 241/280 (86.07%); seven calibrated offsets 235/280, lexical 271/280 (96.79%) with 288–515x lower CPU/correct than calibrated. All three adoption gates fail; no weight edit. Exact repeat, 10,080 corrupted score receipts rejected. Next lexical-first held-out residual recovery with frozen uncertainty and separate open-catalog controls, not same-score tuning.
 
 - [22:00 alphaXiv scan](research-scans/2026-12-30-2200.md): ForesightEdit classification gains do not clearly exceed frozen threshold calibration; LeapStep beats matched TAPS but fails native noninferiority on preregistered Huginn test. X556 preregistered fresh compact intent qualification against lexical and output-calibration controls.

@@ -1,0 +1,156 @@
+{
+  "integrity_gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "mutants": 28000,
+  "max_score_delta": 0,
+  "replays": [
+    {
+      "metrics": {
+        "lexical": {
+          "correct": 337,
+          "wrong": 13,
+          "held": 0,
+          "oos_wrong": 50,
+          "oos_held": 0
+        },
+        "selective": {
+          "correct": 302,
+          "wrong": 1,
+          "held": 47,
+          "oos_wrong": 1,
+          "oos_held": 49
+        },
+        "cascade": {
+          "correct": 330,
+          "wrong": 5,
+          "held": 15,
+          "oos_wrong": 1,
+          "oos_held": 49
+        },
+        "full": {
+          "correct": 246,
+          "wrong": 11,
+          "held": 93,
+          "oos_wrong": 0,
+          "oos_held": 50
+        },
+        "ungated": {
+          "correct": 296,
+          "wrong": 54,
+          "held": 0,
+          "oos_wrong": 50,
+          "oos_held": 0
+        }
+      },
+      "routed": 96,
+      "recoveries": 28,
+      "regressions": 12,
+      "corrections": 5,
+      "cpu_per_correct": {
+        "lexical": 0.002834668821958457,
+        "selective": 0.0031631900430463575,
+        "cascade": 0.0968539569939394,
+        "full": 0.5182221803821139
+      },
+      "timing": {
+        "source_cpu": 0.10265914899999995,
+        "lexical_cpu": 0.852624244,
+        "lexical_wall": 0.853397702000052,
+        "model_cpu": 1.5803325209999999,
+        "model_wall": 1.4208911100000137,
+        "route_cpu": 29.426189894,
+        "route_wall": 7.3424076840000225,
+        "full_cpu": 125.79966470400001,
+        "full_wall": 31.381441754000036,
+        "total_cpu": 157.761513547,
+        "total_wall": 41.10082352999996,
+        "peak_rss_kib": 618080
+      },
+      "threshold": 0.6954125690420495,
+      "adoption_gates": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "metrics": {
+        "lexical": {
+          "correct": 337,
+          "wrong": 13,
+          "held": 0,
+          "oos_wrong": 50,
+          "oos_held": 0
+        },
+        "selective": {
+          "correct": 302,
+          "wrong": 1,
+          "held": 47,
+          "oos_wrong": 1,
+          "oos_held": 49
+        },
+        "cascade": {
+          "correct": 330,
+          "wrong": 5,
+          "held": 15,
+          "oos_wrong": 1,
+          "oos_held": 49
+        },
+        "full": {
+          "correct": 246,
+          "wrong": 11,
+          "held": 93,
+          "oos_wrong": 0,
+          "oos_held": 50
+        },
+        "ungated": {
+          "correct": 296,
+          "wrong": 54,
+          "held": 0,
+          "oos_wrong": 50,
+          "oos_held": 0
+        }
+      },
+      "routed": 96,
+      "recoveries": 28,
+      "regressions": 12,
+      "corrections": 5,
+      "cpu_per_correct": {
+        "lexical": 0.0028014719198813064,
+        "selective": 0.0031261458178807955,
+        "cascade": 0.1007998247939394,
+        "full": 0.5150681511666667
+      },
+      "timing": {
+        "source_cpu": 0.05943695900000012,
+        "lexical_cpu": 0.8846590780000001,
+        "lexical_wall": 0.8924383089999992,
+        "model_cpu": 1.85515579,
+        "model_wall": 1.7478060149999806,
+        "route_cpu": 30.464690355000002,
+        "route_wall": 7.6017240639999955,
+        "full_cpu": 124.79217243800001,
+        "full_wall": 31.13644661899997,
+        "total_cpu": 158.05617481000002,
+        "total_wall": 41.437896310999975,
+        "peak_rss_kib": 682640
+      },
+      "threshold": 0.6954125690420495,
+      "adoption_gates": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ]
+    }
+  ]
+}
