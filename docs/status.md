@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X550 actual Dory reference qualification](../runs/X550-dev-001/README.md): six integrity gates; 96 complete grammar outputs on 24 independent GAP validation pages/two swaps/two depths, all literal A. Both-order correct 0/24 at each depth vs 17/24 geometry. CPU 1039→1387 s, no competency/adoption, independent audit all 96. Stop GAP tuning and depth sweeps. Next explicit reference/clarification boundary on a different real source and qualify alternative competent backends before weight edits.
+
 - [X549 conditional reference binding](../runs/X549-dev-001/README.md): six integrity gates on 2,000 independent GAP test rows with source candidate offsets; nearest/preceding/geometry/lexical correct 888/843/1157/1301. Candidate reversal exact, 8,000 scalar score checks per replay; lexical +7.2pp but 19 wrong of 181 guarded proposals and 4.15–4.42x CPU per correct. Adoption fails, no authority. Stop lexical tuning; next qualified real small LM or explicit clarification with distinct labeled references.
 
 - [X548 compact actual reader](../runs/X548-dev-001/README.md): six integrity gates; full/one/three correct native exact-coordinate proposals 2/1/2, incorrect 40/56/66 across 96 later turns; full covers 86/86 positive spans, bounded 35/55. 960 actual int8 ONNX forwards, exact logits/coordinate repeat; adoption fails. Stop rank and compact-reader tuning on this task. Next independently labeled reference binding and competent-model qualification, or clarification with explicit evidence.

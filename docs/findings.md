@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 547 |
+| `experiments` | 548 |
 | `discoveries` | 75 |
-| `runs` | 541 |
-| `preregistrations` | 547 |
+| `runs` | 542 |
+| `preregistrations` | 548 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 547 (8 planned, 61 development completed, 47 held-out completed). Runs: 541 (530 completed, 10 aborted).
+Experiments: 548 (8 planned, 61 development completed, 47 held-out completed). Runs: 542 (531 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -607,3 +607,4 @@ A negative result is retained; it is not a missing experiment.
 | X547 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Local BM25 current, pooled prior two questions, reciprocal rank fusion | Bounded source-only conversational evidence retrieval | completed | not recorded | RUN-X547-dev-001 |
 | X548 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Full-context tinyRoBERTa; top-three windows diagnostic | Compact dialogue reader bounded evidence | completed | not recorded | RUN-X548-dev-001 |
 | X549 | C | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 Computational and o… | Nearest, preceding, shared geometry logistic | Conditional candidate coreference specialist | completed | not recorded | RUN-X549-dev-001 |
+| X550 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q13 C… | Dory one loop; X549 closest, preceding, geometry and lexical | Actual Dory recurrent reference qualification | completed | not recorded | RUN-X550-dev-001 |
