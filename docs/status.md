@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X578 actual Eos CPU qualification](../runs/X578-dev-001/README.md): pinned 0.8B model loads on CPU; 11/16 both-order, 25/32 views, four unstable and one false action on HOLD. Exact 16/16, lexical 3/16; 505.59 CPU seconds total, peak child RSS 4.62 GiB. Six integrity checks and six mutants; competence fails. Runtime tokenizer warning and NOTICE confidence discrepancy preserved. No adoption; next separately check tokenizer parity and use fresh independently labeled typed choices, not tuning this cohort.
+
 - [10:00 alphaXiv scan](research-scans/2026-12-31-1000.md): retry without thinking nearly matches a celebrated weight edit on MATH-500; separate repair retention remains promising. Decision 1.0 native typed policies add a concrete CPU qualification candidate (Eos-0.8B pinned metadata), not autonomous authority; inspect runtime before execution.
 
 - [X577 actual Dory binary discourse qualification](../runs/X577-dev-001/README.md): all six integrity gates, 64 restricted A/B predictions, both depths 9/16 vs first-sense 14/16 and lexical 9/16; four order-unstable each, CPU 635→691 s. Neither competence gate; no tuning/weight edit or 42D assessment. Next separate rare-sense development or typed clarification, not a repeat.
