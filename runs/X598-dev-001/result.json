@@ -1,0 +1,350 @@
+{
+  "all_receipts_equal": 32768,
+  "cases": 32768,
+  "different_minimal_semantics": 6,
+  "empty_valid": 19648,
+  "examples": {
+    "collider_descendant": {
+      "expected": [
+        [],
+        [
+          "A"
+        ],
+        [
+          "B"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "A",
+          "D"
+        ],
+        [
+          "B",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ],
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "A",
+          "B",
+          "D"
+        ],
+        [
+          "A",
+          "C",
+          "D"
+        ],
+        [
+          "B",
+          "C",
+          "D"
+        ],
+        [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      ],
+      "match": true,
+      "sets": [
+        [],
+        [
+          "A"
+        ],
+        [
+          "B"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "A",
+          "D"
+        ],
+        [
+          "B",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ],
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "A",
+          "B",
+          "D"
+        ],
+        [
+          "A",
+          "C",
+          "D"
+        ],
+        [
+          "B",
+          "C",
+          "D"
+        ],
+        [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      ],
+      "status": "VALID_BACKDOOR",
+      "verified": true
+    },
+    "disconnected": {
+      "expected": [
+        [],
+        [
+          "Z"
+        ]
+      ],
+      "match": true,
+      "sets": [
+        [],
+        [
+          "Z"
+        ]
+      ],
+      "status": "VALID_BACKDOOR",
+      "verified": true
+    },
+    "frontdoor": {
+      "expected": [],
+      "match": true,
+      "sets": [],
+      "status": "NO_VALID_BACKDOOR",
+      "verified": true
+    },
+    "instrument": {
+      "expected": [],
+      "match": true,
+      "sets": [],
+      "status": "NO_VALID_BACKDOOR",
+      "verified": true
+    },
+    "irrelevant": {
+      "expected": [
+        [
+          "C"
+        ],
+        [
+          "C",
+          "Z"
+        ]
+      ],
+      "match": true,
+      "sets": [
+        [
+          "C"
+        ],
+        [
+          "C",
+          "Z"
+        ]
+      ],
+      "status": "VALID_BACKDOOR",
+      "verified": true
+    },
+    "latent_confounder": {
+      "expected": [],
+      "match": true,
+      "sets": [],
+      "status": "NO_VALID_BACKDOOR",
+      "verified": true
+    },
+    "mediator": {
+      "expected": [
+        []
+      ],
+      "match": true,
+      "sets": [
+        []
+      ],
+      "status": "VALID_BACKDOOR",
+      "verified": true
+    },
+    "observed_confounder": {
+      "expected": [
+        [
+          "C"
+        ]
+      ],
+      "match": true,
+      "sets": [
+        [
+          "C"
+        ]
+      ],
+      "status": "VALID_BACKDOOR",
+      "verified": true
+    },
+    "proxy": {
+      "expected": [],
+      "match": true,
+      "sets": [],
+      "status": "NO_VALID_BACKDOOR",
+      "verified": true
+    }
+  },
+  "inputs_sha256": "bbf9a9c1e22f4b2acccc20acda551f850fec0558d5eb7e5c1a2f677a4374a90e",
+  "mutations": {
+    "authority": true,
+    "changed_count": true,
+    "changed_edge": true,
+    "changed_minimum": true,
+    "changed_observation": true,
+    "changed_query": true,
+    "cycle": true,
+    "different_digest": true,
+    "duplicate_edge": true,
+    "duplicate_node": true,
+    "nonid": true,
+    "substituted_answer": true,
+    "unknown_node": true,
+    "unobserved_treatment": true
+  },
+  "prior": [
+    {
+      "graph_sha256": "5addea382f98adb33124d3724d1cf107a59f421f7948530abf2f0cf9f87a68dc",
+      "has_query": true,
+      "operational": "HOLD",
+      "prior_operational": "HOLD",
+      "publisher_identifiable": false,
+      "scene_id": "scene_000867",
+      "sets": [],
+      "sets_match": true,
+      "skeleton_match": true,
+      "status": "NO_VALID_BACKDOOR",
+      "verified": true
+    },
+    {
+      "graph_sha256": "961ecb70bcee9ec18269972747f93328fde141099e592e50d72ac772d92f0314",
+      "has_query": true,
+      "operational": "HOLD",
+      "prior_operational": "HOLD",
+      "publisher_identifiable": false,
+      "scene_id": "scene_000114",
+      "sets": [],
+      "sets_match": true,
+      "skeleton_match": true,
+      "status": "NO_VALID_BACKDOOR",
+      "verified": true
+    },
+    {
+      "graph_sha256": "b5d7e79194ec7a598b910fc32b3ed6acceb9ccc31d09bdcd01814425a7767ac1",
+      "has_query": true,
+      "operational": "HOLD",
+      "prior_operational": "HOLD",
+      "publisher_identifiable": true,
+      "scene_id": "scene_000998",
+      "sets": [
+        [
+          "Adult Onchocerca Worm Burden"
+        ],
+        [
+          "Adult Onchocerca Worm Burden",
+          "Dermal Microfilarial Density"
+        ],
+        [
+          "Adult Onchocerca Worm Burden",
+          "Pruritus Intensity"
+        ],
+        [
+          "Adult Onchocerca Worm Burden",
+          "Dermal Microfilarial Density",
+          "Pruritus Intensity"
+        ]
+      ],
+      "sets_match": true,
+      "skeleton_match": true,
+      "status": "VALID_BACKDOOR",
+      "verified": true
+    },
+    {
+      "graph_sha256": "e927cf0850288d791c1ef0ff95a33e1fe31941ccece57ff9e68a44a92f2eadb6",
+      "has_query": true,
+      "operational": "HOLD",
+      "prior_operational": "CONCEPTUAL_ONLY",
+      "publisher_identifiable": true,
+      "scene_id": "scene_000977",
+      "sets": [
+        [],
+        [
+          "Pre-war Agricultural Labor Force"
+        ],
+        [
+          "Unanticipated Lend-Lease Food Export Quota"
+        ],
+        [
+          "Unanticipated Weather-Induced Crop Shortfall"
+        ],
+        [
+          "Pre-war Agricultural Labor Force",
+          "Unanticipated Lend-Lease Food Export Quota"
+        ],
+        [
+          "Pre-war Agricultural Labor Force",
+          "Unanticipated Weather-Induced Crop Shortfall"
+        ],
+        [
+          "Unanticipated Lend-Lease Food Export Quota",
+          "Unanticipated Weather-Induced Crop Shortfall"
+        ],
+        [
+          "Pre-war Agricultural Labor Force",
+          "Unanticipated Lend-Lease Food Export Quota",
+          "Unanticipated Weather-Induced Crop Shortfall"
+        ]
+      ],
+      "sets_match": true,
+      "skeleton_match": true,
+      "status": "VALID_BACKDOOR",
+      "verified": true
+    },
+    {
+      "graph_sha256": "b51952c7dd035aad3e08710bd6aab4355bd1297b48335e0d5752faf0217ab15e",
+      "has_query": false,
+      "operational": "HOLD",
+      "prior_operational": "CONCEPTUAL_ONLY",
+      "publisher_identifiable": null,
+      "scene_id": "scene_000750",
+      "sets": null,
+      "sets_match": null,
+      "skeleton_match": true,
+      "status": "SKELETON_ONLY",
+      "verified": true
+    }
+  ],
+  "receipt_sha256": "490eb12268eaeaec7ecd36f9fae0a75a08f316767555b910307991347e4a465e",
+  "total_valid_sets": 50316,
+  "valid_backdoor": 24192,
+  "verified_receipts": 32768
+}

@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X598 exact backdoor specialist](../runs/X598-dev-001/README.md): 32,768/32,768 receipts independently agree, 50,316 valid sets, 8,576 no-valid-backdoor HOLD; 14 corruptions rejected, nine fixtures, four prior set collections/five skeletons exact, six gates. Ordinary CPU graph producer ~1.905 s; verification ~2.036 s. No general ID or language-to-graph claim. Next independently qualify new source-only graph and observed-variable binding, using X591 disjoint reserve policy.
+
+- [Cookout](research-scans/2026-12-31-cookout.md): self-hosted human/agent board and mention wakeups; current documented join is Claude Code. Separate board acknowledgement from work settlement and authority; compare bounded adapter with simple queue before deployment.
+
 - [X597 causal grading](../runs/X597-dev-001/README.md): X596 pinned Dory 0/5 each at one/two loops, typed source interpretations 5/5 conceptual and 24/24 graph edges; three operational holds. Six verified source receipts, 20 grades, nine corruptions rejected, exact replay. Next executable typed graph-to-answer path (exact backdoor d-separation and explicit non-ID/unsupported distinction), then fresh source language-to-graph qualification. No retry/tuning on these scored tasks.
 
 - [X596 actual Dory proposal freeze](../runs/X596-dev-001/README.md): pinned runtime restored; 5/5 one-loop and 4/5 two-loop receipts, 2/1 nonempty strict JSON, second depth timed out after 420s. 4,447.2 CPU s total. Five typed source proposals frozen before inference; eight mutation controls, exact receipt replay and two tests. No labels or competence claims. Next independent evaluator-only grading of these five, without tuning or retrying.

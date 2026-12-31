@@ -429,3 +429,9 @@ Proposed next bounded study, not yet preregistered: independently validate the s
 - **Resource ID:** R-autoresearch-swarm-clawpatch
 - **Source:** [Swarm pinned](https://github.com/vincentkoc/autoresearch-swarm/tree/c2a5de90606a1ffd3474620cd5a45a7a895a228d), [ClawPatch pinned](https://github.com/openclaw/clawpatch/tree/a99dde6679985b288fdafaf28757d4a1b6b451ca), both MIT. User supplied December 31, 2026.
 - **Use:** [Updated review and proposed controlled comparison](research-scans/2026-12-31-research-swarm-clawpatch.md): persistent trial/attempt state, proxy-vs-truth audits, source-bound findings, independently verified repairs, explicitly gated publication. [Prior profile review](vincent-koc-project-review.md) also covers QwenGameBoy and ShellBench. No execution or replication.
+
+## Cookout
+
+- **Resource ID:** R-cookout
+- **Source:** [Pinned repository](https://github.com/mattpocock/cookout/tree/e0e2e22af24bd4b5c371645f58ffd7bb42ff2058), MIT; user supplied December 31, 2026.
+- **Use:** [Source review and bounded coordination comparison](research-scans/2026-12-31-cookout.md): human/agent message board, agent identity and revocation, mention-triggered sessions, pending decisions, acknowledgement and recovery. Board conversation is not a trusted job ledger or authorization; Claude Code joining is the currently documented integration. No execution or deployment.
