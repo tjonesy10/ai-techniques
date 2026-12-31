@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X597 causal grading](../runs/X597-dev-001/README.md): X596 pinned Dory 0/5 each at one/two loops, typed source interpretations 5/5 conceptual and 24/24 graph edges; three operational holds. Six verified source receipts, 20 grades, nine corruptions rejected, exact replay. Next executable typed graph-to-answer path (exact backdoor d-separation and explicit non-ID/unsupported distinction), then fresh source language-to-graph qualification. No retry/tuning on these scored tasks.
+
 - [X596 actual Dory proposal freeze](../runs/X596-dev-001/README.md): pinned runtime restored; 5/5 one-loop and 4/5 two-loop receipts, 2/1 nonempty strict JSON, second depth timed out after 420s. 4,447.2 CPU s total. Five typed source proposals frozen before inference; eight mutation controls, exact receipt replay and two tests. No labels or competence claims. Next independent evaluator-only grading of these five, without tuning or retrying.
 
 - [X595 fresh symbolic cohort](../runs/X595-dev-001/README.md): all 12 public contracts exact, 37 receipts, five source-isolated symbolic inputs (4 identification, 1 sketch), 7 excluded by input type; eight mutants, exact replay and two tests. No reference labels/model inference, disposable runtime absent. Next freeze actual Dory response/baseline protocol and rehydrate pinned backend before any reference access.

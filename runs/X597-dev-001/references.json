@@ -1,0 +1,263 @@
+{
+  "evaluator_source": {
+    "blob_sha1": "0cc0297a1ec7dab73d6ee63b3a2d1160f8e4176c",
+    "bytes": 183717,
+    "path": "causalds/grader.py",
+    "sha256": "b36f36413dd4185530dce45dbe9327dc385aeb3ab79fa9d3aa34b1f9a145e75c"
+  },
+  "frozen_sha256": {
+    "inputs.json": "1591d690de4f1fb7cbb352518ffb72499b657d90b4a705918a116b576d1ebd71",
+    "proposals.json": "0154517d111be8b79d2196efc2047a6f3dac0761837ff12866a6c04eaaff3ffd",
+    "typed.json": "366dc31192ef76c147e5812e18efbded80dca5a460acd8756cb27f3256886e82"
+  },
+  "references": [
+    {
+      "edges": [
+        [
+          "Monthly Co-payment for Spironolactone",
+          "Spironolactone Treatment"
+        ],
+        [
+          "Spironolactone Treatment",
+          "Menstrual Irregularity Occurrence"
+        ],
+        [
+          "Baseline Hyperandrogenism Severity Score",
+          "Spironolactone Treatment"
+        ],
+        [
+          "Baseline Hyperandrogenism Severity Score",
+          "Menstrual Irregularity Occurrence"
+        ]
+      ],
+      "identifiable": false,
+      "nodes": [
+        "Monthly Co-payment for Spironolactone",
+        "Spironolactone Treatment",
+        "Menstrual Irregularity Occurrence",
+        "Baseline Hyperandrogenism Severity Score"
+      ],
+      "scene_id": "scene_000867",
+      "source": {
+        "blob_sha1": "bddab65f018a5c75b260eb820ebfa7730e2a3f41",
+        "bytes": 740317,
+        "path": "data/benchmark/main/scenes_private/scene_000867/ground_truth.json",
+        "sha256": "d851e6679c8b9689307ab33d532e98f71fbaccf8a180470409af67d96b9a90f0"
+      },
+      "task_id": "identification__all_minimal_adjustment_sets",
+      "valid_sets": [],
+      "variant": "proxy"
+    },
+    {
+      "edges": [
+        [
+          "Neighborhood Violent Crime Rate",
+          "Officer-Involved Shooting Incidents"
+        ],
+        [
+          "Officer-Involved Shooting Incidents",
+          "Calls for an Independent Civilian Police Review Board"
+        ],
+        [
+          "Underlying Community Distrust in Police",
+          "Officer-Involved Shooting Incidents"
+        ],
+        [
+          "Underlying Community Distrust in Police",
+          "Calls for an Independent Civilian Police Review Board"
+        ]
+      ],
+      "identifiable": false,
+      "nodes": [
+        "Neighborhood Violent Crime Rate",
+        "Officer-Involved Shooting Incidents",
+        "Calls for an Independent Civilian Police Review Board",
+        "Underlying Community Distrust in Police"
+      ],
+      "scene_id": "scene_000114",
+      "source": {
+        "blob_sha1": "2ca7a5965e4521a9789e9cc2d8c21d4b3d017e99",
+        "bytes": 786356,
+        "path": "data/benchmark/main/scenes_private/scene_000114/ground_truth.json",
+        "sha256": "ad8fc82f298752af4a7e5018212f98060a8a76c8f3f8f07a4ca2f9c78d005a47"
+      },
+      "task_id": "identification__n_valid_adjustment_sets",
+      "valid_sets": [],
+      "variant": "clean"
+    },
+    {
+      "edges": [
+        [
+          "Adult Onchocerca Worm Burden",
+          "Multiple Palpable Nodules Present"
+        ],
+        [
+          "Adult Onchocerca Worm Burden",
+          "Clinically Significant Nodule Discomfort"
+        ],
+        [
+          "Adult Onchocerca Worm Burden",
+          "Dermal Microfilarial Density"
+        ],
+        [
+          "Multiple Palpable Nodules Present",
+          "Clinically Significant Nodule Discomfort"
+        ],
+        [
+          "Dermal Microfilarial Density",
+          "Pruritus Intensity"
+        ]
+      ],
+      "identifiable": true,
+      "nodes": [
+        "Adult Onchocerca Worm Burden",
+        "Multiple Palpable Nodules Present",
+        "Clinically Significant Nodule Discomfort",
+        "Dermal Microfilarial Density",
+        "Pruritus Intensity"
+      ],
+      "scene_id": "scene_000998",
+      "source": {
+        "blob_sha1": "47204f576e751fe032e4a11ecb009f9495c45adb",
+        "bytes": 1232290,
+        "path": "data/benchmark/main/scenes_private/scene_000998/ground_truth.json",
+        "sha256": "d242deda1a24f09ab1406c59ff696ac94a63b0d01ee0e4a9aa7cddb85a83a6f8"
+      },
+      "task_id": "identification__all_minimal_adjustment_sets",
+      "valid_sets": [
+        [
+          "Adult Onchocerca Worm Burden"
+        ],
+        [
+          "Dermal Microfilarial Density",
+          "Adult Onchocerca Worm Burden"
+        ],
+        [
+          "Pruritus Intensity",
+          "Adult Onchocerca Worm Burden"
+        ],
+        [
+          "Dermal Microfilarial Density",
+          "Pruritus Intensity",
+          "Adult Onchocerca Worm Burden"
+        ]
+      ],
+      "variant": "proxy"
+    },
+    {
+      "edges": [
+        [
+          "Years since 1941",
+          "Wartime Agricultural Production Demand"
+        ],
+        [
+          "Years since 1941",
+          "Severe Agricultural Labor Shortage"
+        ],
+        [
+          "Wartime Agricultural Production Demand",
+          "Severe Agricultural Labor Shortage"
+        ],
+        [
+          "Pre-war Agricultural Labor Force",
+          "Wartime Agricultural Production Demand"
+        ],
+        [
+          "Pre-war Agricultural Labor Force",
+          "Severe Agricultural Labor Shortage"
+        ],
+        [
+          "Unanticipated Weather-Induced Crop Shortfall",
+          "Wartime Agricultural Production Demand"
+        ],
+        [
+          "Unanticipated Lend-Lease Food Export Quota",
+          "Wartime Agricultural Production Demand"
+        ]
+      ],
+      "identifiable": true,
+      "nodes": [
+        "Years since 1941",
+        "Wartime Agricultural Production Demand",
+        "Pre-war Agricultural Labor Force",
+        "Severe Agricultural Labor Shortage",
+        "Unanticipated Weather-Induced Crop Shortfall",
+        "Unanticipated Lend-Lease Food Export Quota"
+      ],
+      "scene_id": "scene_000977",
+      "source": {
+        "blob_sha1": "e4c7702ba7d264c5a517c48b2d0c0211c3583003",
+        "bytes": 881337,
+        "path": "data/benchmark/main/scenes_private/scene_000977/ground_truth.json",
+        "sha256": "49691a350bdfd65d51ead2efc43fcaf5c194a43b58a2b914f5dbda5ca9dc79e9"
+      },
+      "task_id": "identification__all_minimal_adjustment_sets",
+      "valid_sets": [
+        [],
+        [
+          "Pre-war Agricultural Labor Force"
+        ],
+        [
+          "Unanticipated Weather-Induced Crop Shortfall"
+        ],
+        [
+          "Unanticipated Lend-Lease Food Export Quota"
+        ],
+        [
+          "Unanticipated Weather-Induced Crop Shortfall",
+          "Pre-war Agricultural Labor Force"
+        ],
+        [
+          "Unanticipated Lend-Lease Food Export Quota",
+          "Pre-war Agricultural Labor Force"
+        ],
+        [
+          "Unanticipated Weather-Induced Crop Shortfall",
+          "Unanticipated Lend-Lease Food Export Quota"
+        ],
+        [
+          "Unanticipated Weather-Induced Crop Shortfall",
+          "Unanticipated Lend-Lease Food Export Quota",
+          "Pre-war Agricultural Labor Force"
+        ]
+      ],
+      "variant": "clean"
+    },
+    {
+      "edges": [
+        [
+          "Lightning Strike Frequency Anomaly",
+          "Wildfire Severity"
+        ],
+        [
+          "Wildfire Severity",
+          "Insurance Claim Amount"
+        ],
+        [
+          "Residual Property Value orthogonal to regional climate",
+          "Wildfire Severity"
+        ],
+        [
+          "Residual Property Value orthogonal to regional climate",
+          "Insurance Claim Amount"
+        ]
+      ],
+      "nodes": [
+        "Lightning Strike Frequency Anomaly",
+        "Wildfire Severity",
+        "Insurance Claim Amount",
+        "Residual Property Value orthogonal to regional climate"
+      ],
+      "scene_id": "scene_000750",
+      "source": {
+        "blob_sha1": "b33ddcf87ae1d9a957dc7b47e29898bc8b40fa23",
+        "bytes": 888403,
+        "path": "data/benchmark/main/scenes_private/scene_000750/ground_truth.json",
+        "sha256": "04b64a3046226fe464e9ddd0f104c2593fc136d4c4b2316935334efd19989d7b"
+      },
+      "task_id": "causal_sketch__skeleton_edges",
+      "variant": "clean"
+    }
+  ],
+  "revision": "b1d8abbc1bc1c54d3e7aaa33a504070e883b7da2"
+}

@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 595 |
 | `discoveries` | 90 |
-| `runs` | 588 |
+| `runs` | 589 |
 | `preregistrations` | 595 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 595 (9 planned, 61 development completed, 47 held-out completed). Runs: 588 (575 completed, 12 aborted).
+Experiments: 595 (8 planned, 61 development completed, 47 held-out completed). Runs: 589 (576 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -654,4 +654,4 @@ A negative result is retained; it is not a missing experiment.
 | X594 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X593 frozen public graph proposals | CausalDS frozen graph reference comparison | completed | not recorded | RUN-X594-dev-001 |
 | X595 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X591 unassigned component metadata; X592 task contract | Fresh CausalDS symbolic model input freeze | completed | not recorded | RUN-X595-dev-001 |
 | X596 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | All HOLD and independently agent-authored source-bound typed graphs; same prompts at one/two loops | Pinned Dory structured causal proposal freeze | completed | not recorded | RUN-X596-dev-001 |
-| X597 | — | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X596 frozen Dory one/two loop; source-authored typed graph; all HOLD | Independent frozen Dory symbolic causal grading | planned | — | planned; no run |
+| X597 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X596 frozen Dory one/two loop; source-authored typed graph; all HOLD | Independent frozen Dory symbolic causal grading | completed | not recorded | RUN-X597-dev-001 |
