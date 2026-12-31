@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [12:00 alphaXiv scan](research-scans/2026-12-31-1200.md): zero-decode advantage only 1.05–1.12x over same-checkpoint one-token readout; causal gate misses rise on cross-sectional scope; CausalMix controls expose stale-graph failures despite high F1. Pinned code/data leads; no reproduction. X581 qualification-only CLadder label reconstruction remains next.
+
 - [X580 CLadder source admission](../runs/X580-dev-001/README.md): 10,112 independently reconstructed balanced prompts, 1,561 duplicate-group rows; 24 model/story/prompt-disjoint rows frozen (12 qualification +12 reserved; four per rung each), all six gates and five mutants. Cross-variant overlap substantial, graph families shared, pretraining unknown. No labels or inference. Next independently reconstruct qualification causal labels from the source before actual typed decisions or looped model tests.
 
 - [X579 Eos tokenizer audit](../runs/X579-dev-001/README.md): all 220 raw/default segments and 32 prior input lengths exactly match, with five corrupted receipts rejected. Optional regex repair changes two Arabic edge segments (111 to 109 tokens); no changes in X578. Keep the released path, no accuracy or causal claim. Next fresh independently labeled typed decision qualification, no tuning X578.
