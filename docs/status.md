@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X570 compositional source-address workflow](../runs/X570-dev-001/README.md): six gates, 42 real eligible patch cases, 29 successes/13 expected errors, 54 steps, 281 invalid controls including 20 stale. Two duplicate rows quarantined after [X569 strict admission abort](../runs/X569-dev-001/README.md). Exact finite transducer in FP32/64; numerical CPU gate passes on millisecond timings but direct-first cold-cache confound prevents adoption. Next durable multi-stage source-address workflow and fresh economic control.
+
 - [X568 source-admitted recurrent SPDX specialist](../runs/X568-dev-001/README.md): all six integrity gates on three later real releases, 8,685 exact queries, 61 stale holds (32 unchanged), 69 incorrect frozen-dictionary results, 39 mutants and six actual exits per replay; independent CSR/receipt audit exact. Recurrent build+query ~390/678x CPU vs direct, no adoption. Retain revision-bound direct lookup; next new compositional text competence gate, not identifier recurrence tuning.
 
 - [04:00 alphaXiv scan](research-scans/2026-12-31-0400.md): systematic WSP language/transfer study favors gradient learning over general weight-writing; EchoQuant distinguishes weight-read savings from kernel speedup; official Dory2.0 report quantifies depth distillation, modeled generation costs, last-loop quality tradeoffs and separate speculation. Prioritize verified narrow specialist integration and fresh competence-qualified depth tests, not general weight extraction or synthetic low-bit sweeps.

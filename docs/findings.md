@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 568 |
 | `discoveries` | 77 |
-| `runs` | 561 |
+| `runs` | 562 |
 | `preregistrations` | 568 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 568 (9 planned, 61 development completed, 47 held-out completed). Runs: 561 (548 completed, 12 aborted).
+Experiments: 568 (8 planned, 61 development completed, 47 held-out completed). Runs: 562 (549 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -627,4 +627,4 @@ A negative result is retained; it is not a missing experiment.
 | X567 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q19 Frozen-weight model and… | Check-before-only proposal publication (isolated fixture) | Compiled specialist transactional publication fence | completed | not recorded | RUN-X567-dev-001 |
 | X568 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Exact dictionary and stale initial dictionary, with independent SQLite source oracle | Source-admitted recurrent SPDX identifier specialist | completed | not recorded | RUN-X568-dev-001 |
 | X569 | D | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Direct strict pointer decoder and independent patch interpreter plus publisher conformance labels | Recurrent source-address compiler for compositional JSON Patch | completed | not recorded | RUN-X569-dev-001 |
-| X570 | — | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Direct strict pointer decoder and independent patch interpreter plus publisher conformance labels | Quarantined external patch rows and recurrent source-address compiler | planned | — | planned; no run |
+| X570 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Direct strict pointer decoder and independent patch interpreter plus publisher conformance labels | Quarantined external patch rows and recurrent source-address compiler | completed | not recorded | RUN-X570-dev-001 |

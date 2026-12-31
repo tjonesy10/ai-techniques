@@ -106,3 +106,10 @@ integrates genuine SPDX release blobs with a derived recurrent bank and
 transactional current/historical receipts. Source/revision checking is
 useful independent of computation choice; direct dictionary wins CPU.
 No natural-language or economic adoption.
+
+[X570](../runs/X570-dev-001/README.md) combines a fixed recurrent pointer
+transducer with independently checked local source-addressed patch steps.
+Both sources required explicit row-level duplicate quarantine after X569
+strict admission aborted. Forty-two public eligible cases, exact source
+labels and 281 corruption holds. Next durable source-address revision
+workflow; microbenchmark order confounds mean no performance adoption.
