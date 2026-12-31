@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X595 fresh symbolic cohort](../runs/X595-dev-001/README.md): all 12 public contracts exact, 37 receipts, five source-isolated symbolic inputs (4 identification, 1 sketch), 7 excluded by input type; eight mutants, exact replay and two tests. No reference labels/model inference, disposable runtime absent. Next freeze actual Dory response/baseline protocol and rehydrate pinned backend before any reference access.
+
 - [X594 frozen evaluator comparison](../runs/X594-dev-001/README.md): 6/6 exact conceptual DAGs and skeletons, 25 edges; four exact sketch responses and two conditional conceptual Boolean matches, but both operational HOLD. Nine mutations rejected, exact comparison/audit replay. Public development, no model score. Next preregister fresh source-isolated symbolic tasks and actual model/backend vs typed baseline before opening references.
 
 - [20:00 alphaXiv scan](research-scans/2026-12-31-2000.md): COAL reduces loop and cache work on diffusion models; depth-specific weight edits require all-exit checks; Mindfall warm injection roughly matches exact warm-prefix hits, not cold-prefill speedup. No replication. X594 evaluator-only comparison next.

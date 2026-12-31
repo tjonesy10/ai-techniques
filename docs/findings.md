@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 593 |
 | `discoveries` | 90 |
-| `runs` | 586 |
+| `runs` | 587 |
 | `preregistrations` | 593 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 593 (9 planned, 61 development completed, 47 held-out completed). Runs: 586 (573 completed, 12 aborted).
+Experiments: 593 (8 planned, 61 development completed, 47 held-out completed). Runs: 587 (574 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -652,4 +652,4 @@ A negative result is retained; it is not a missing experiment.
 | X592 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X591 verified public story/schema identity only | CausalDS public exam contract isolation | completed | not recorded | RUN-X592-dev-001 |
 | X593 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X592 metadata-only symbolic candidate isolation | CausalDS public graph and intent reconstruction | completed | not recorded | RUN-X593-dev-001 |
 | X594 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X593 frozen public graph proposals | CausalDS frozen graph reference comparison | completed | not recorded | RUN-X594-dev-001 |
-| X595 | — | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X591 unassigned component metadata; X592 task contract | Fresh CausalDS symbolic model input freeze | planned | — | planned; no run |
+| X595 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X591 unassigned component metadata; X592 task contract | Fresh CausalDS symbolic model input freeze | completed | not recorded | RUN-X595-dev-001 |
