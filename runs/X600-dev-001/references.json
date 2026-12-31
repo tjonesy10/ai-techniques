@@ -1,0 +1,185 @@
+{
+  "evaluator_source": {
+    "blob_sha1": "0cc0297a1ec7dab73d6ee63b3a2d1160f8e4176c",
+    "bytes": 183717,
+    "path": "causalds/grader.py",
+    "sha256": "b36f36413dd4185530dce45dbe9327dc385aeb3ab79fa9d3aa34b1f9a145e75c"
+  },
+  "frozen_sha256": {
+    "bindings.json": "e4f73f432e1aa1e8ce07b91916def29a69e898a28e997e3102900b784d4bf2a8",
+    "manifest.json": "90f6b5989e56609999c57d41537ec9f327ddd7d3f9559d9f11c5e854a678f6d1"
+  },
+  "references": [
+    {
+      "edges": [
+        [
+          "Residential Radon Exposure Level",
+          "Primary Lung Carcinoma"
+        ],
+        [
+          "Primary Lung Carcinoma",
+          "Malignancy-Induced Respiratory Failure"
+        ],
+        [
+          "DNA Repair Pathway Genetic Risk Score",
+          "Primary Lung Carcinoma"
+        ],
+        [
+          "DNA Repair Pathway Genetic Risk Score",
+          "Malignancy-Induced Respiratory Failure"
+        ]
+      ],
+      "identifiable": false,
+      "latent": [
+        "DNA Repair Pathway Genetic Risk Score"
+      ],
+      "nodes": [
+        "Residential Radon Exposure Level",
+        "Primary Lung Carcinoma",
+        "Malignancy-Induced Respiratory Failure",
+        "DNA Repair Pathway Genetic Risk Score"
+      ],
+      "observed": [
+        "Residential Radon Exposure Level",
+        "Primary Lung Carcinoma",
+        "Malignancy-Induced Respiratory Failure"
+      ],
+      "query": null,
+      "scene_id": "scene_000353",
+      "source": {
+        "blob_sha1": "75c792333125b64408d94e8a29bed1b46a62e524",
+        "bytes": 804454,
+        "path": "data/benchmark/main/scenes_private/scene_000353/ground_truth.json",
+        "sha256": "204d7b7dde57017b4a8dd343dcfb5982ed45c9f37321239bcc21fa3c0ad0ddb0"
+      },
+      "task_id": "identification__n_valid_adjustment_sets",
+      "valid_sets": [],
+      "variant": "clean"
+    },
+    {
+      "edges": [
+        [
+          "Rotor Diameter",
+          "Low Frequency Noise Emission"
+        ],
+        [
+          "Rotor Diameter",
+          "Noise Complaint Filed"
+        ],
+        [
+          "Low Frequency Noise Emission",
+          "Noise Complaint Filed"
+        ]
+      ],
+      "identifiable": true,
+      "latent": [],
+      "nodes": [
+        "Rotor Diameter",
+        "Low Frequency Noise Emission",
+        "Noise Complaint Filed"
+      ],
+      "observed": [
+        "Rotor Diameter",
+        "Low Frequency Noise Emission",
+        "Noise Complaint Filed"
+      ],
+      "query": null,
+      "scene_id": "scene_000098",
+      "source": {
+        "blob_sha1": "d883caaf64791c0b0ada17cd77aceb1910eafb96",
+        "bytes": 737291,
+        "path": "data/benchmark/main/scenes_private/scene_000098/ground_truth.json",
+        "sha256": "5bbbabc90145a6c2e890202ffe16b7e5a249cbad85992c772c21652394d1ee10"
+      },
+      "task_id": "counterfactual_identification__identifiable_boolean__ett",
+      "valid_sets": null,
+      "variant": "clean"
+    },
+    {
+      "edges": [
+        [
+          "Randomized Security Alert Threshold Calibration Parameter",
+          "Airport Security Alert Index"
+        ],
+        [
+          "Airport Security Alert Index",
+          "Average Flight Delay Duration"
+        ],
+        [
+          "Latent Terrorism Threat Level",
+          "Airport Security Alert Index"
+        ],
+        [
+          "Latent Terrorism Threat Level",
+          "Average Flight Delay Duration"
+        ]
+      ],
+      "identifiable": null,
+      "latent": [
+        "Latent Terrorism Threat Level"
+      ],
+      "nodes": [
+        "Randomized Security Alert Threshold Calibration Parameter",
+        "Airport Security Alert Index",
+        "Average Flight Delay Duration",
+        "Latent Terrorism Threat Level"
+      ],
+      "observed": [
+        "Randomized Security Alert Threshold Calibration Parameter",
+        "Airport Security Alert Index",
+        "Average Flight Delay Duration"
+      ],
+      "query": null,
+      "scene_id": "scene_000744",
+      "source": {
+        "blob_sha1": "055eb215ad2584a6a3d7ef746e84b476c5bd2aab",
+        "bytes": 875465,
+        "path": "data/benchmark/main/scenes_private/scene_000744/ground_truth.json",
+        "sha256": "74bfc07d4852fba51281efbd330875d2fb79b7176b26c2f5902fc2075bc31c0f"
+      },
+      "task_id": "causal_sketch__edges_only",
+      "valid_sets": null,
+      "variant": "proxy"
+    },
+    {
+      "edges": [
+        [
+          "Storm Severity",
+          "Power Outage Occurred"
+        ],
+        [
+          "Storm Severity",
+          "Number of Road Closures"
+        ]
+      ],
+      "identifiable": true,
+      "latent": [],
+      "nodes": [
+        "Storm Severity",
+        "Power Outage Occurred",
+        "Number of Road Closures"
+      ],
+      "observed": [
+        "Storm Severity",
+        "Power Outage Occurred",
+        "Number of Road Closures"
+      ],
+      "query": null,
+      "scene_id": "scene_000021",
+      "source": {
+        "blob_sha1": "7383575c7d90f5a3f5e0da84c45b380e0fb148b3",
+        "bytes": 745281,
+        "path": "data/benchmark/main/scenes_private/scene_000021/ground_truth.json",
+        "sha256": "9dc5d4bcba466822ec79572af17a4e5d9d75fe4f60a7bc148bab9d0a104a4419"
+      },
+      "task_id": "identification__method_label",
+      "valid_sets": [
+        [
+          "Storm Severity"
+        ]
+      ],
+      "variant": "proxy"
+    }
+  ],
+  "revision": "b1d8abbc1bc1c54d3e7aaa33a504070e883b7da2"
+}

@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 598 |
 | `discoveries` | 90 |
-| `runs` | 591 |
+| `runs` | 592 |
 | `preregistrations` | 598 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 598 (9 planned, 61 development completed, 47 held-out completed). Runs: 591 (578 completed, 12 aborted).
+Experiments: 598 (8 planned, 61 development completed, 47 held-out completed). Runs: 592 (579 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -657,4 +657,4 @@ A negative result is retained; it is not a missing experiment.
 | X597 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X596 frozen Dory one/two loop; source-authored typed graph; all HOLD | Independent frozen Dory symbolic causal grading | completed | not recorded | RUN-X597-dev-001 |
 | X598 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | Independent active-simple-path oracle; X597 typed development proposals only | Exact typed backdoor graph specialist | completed | not recorded | RUN-X598-dev-001 |
 | X599 | D | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X598 exact typed solver and independent oracle; prior public X595 source-only contract admission | Fresh source-only graph and observation binding | completed | not recorded | RUN-X599-dev-001 |
-| X600 | — | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | All HOLD, X599 frozen source-only proposals and X598 exact specialist | Independent reference comparison of frozen CausalDS bindings | planned | — | planned; no run |
+| X600 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | All HOLD, X599 frozen source-only proposals and X598 exact specialist | Independent reference comparison of frozen CausalDS bindings | completed | not recorded | RUN-X600-dev-001 |
