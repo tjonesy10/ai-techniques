@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X565 affine head revisions](../runs/X565-dev-001/README.md): six gates on actual X494 fitted weight artifacts and synthetic declared reversible feature changes. 2,176 exact-reference decisions, 80 invalid controls held per replay, 455 unadapted disagreements; head-path CPU down 29.84%/28.12%, no semantic or whole-model gain. Diagnostics did not reach abstention boundary; next real independently defined feature migration and full worker accounting, not more synthetic transforms.
+
 - [X564 matched native LastKV training](../runs/X564-dev-001/README.md): six integrity gates, 4,608 heldout receipts and 2,304 updates, exact repeat. Shared 49/768, full 51/768, local 47/768 (chance 48 expected), exact dictionary lookup 768/768. Full baseline fails competence; shared CPU/correct worse, no adoption. Do not extend training on this cohort. Next competent checkpoint or separate preregistered baseline-qualified task; exact source-bound memory for known keys.
 
 - [X563 actual native LastKV CPU qualification](../runs/X563-dev-001/README.md): six integrity gates on a 164,432-parameter text architecture, 144 incremental traces, independent position-selecting oracle max 4.173e-7 logit deviation, no tested prefix/packed interference, exact storage bytes. At 65 tokens 22,784 bytes vs computed full 66,560; seven-token cache overhead. Shared and full-KV output differ materially. No language competency or economic claim. Next matched training quality, local-window control and heldout algorithmic text, avoid full Qwen download.

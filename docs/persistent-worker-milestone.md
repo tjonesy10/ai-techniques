@@ -77,3 +77,11 @@ The [MCP service-contract review](agent-facing-service-contracts.md) defines a m
 [X520](../runs/X520-dev-001/README.md) integrates two real typed report workers with independently approved ordered inputs and a replaceable parent arithmetic proposal. Exact child approval/source and result checks precede publication, including real pre-/post-commit interruptions. All six gates passed. The final-only ablation admitted 60/72 bad candidates per replay. Next qualify external text-to-typed multistage proposals, independent intent remains required.
 
 [X536 actual conversational calculation handoffs](../runs/X536-dev-001/README.md) integrates source-assisted numeric programs from 48 real ConvFinQA report dialogues into durable X523 publication. Both arms produce 105 exact scoped receipts, 52 literal observations, 24 total process exits recovered. Prefix reuse saves candidate operations but increases total CPU; retain direct calculation with independent verification. No language interpretation or real authority claim.
+
+[X565 revision-bound fitted-head transformation](../runs/X565-dev-001/README.md)
+provides W1 a narrow compatibility primitive for known affine feature
+revisions. It preserves learned-head scores, but not necessarily task
+truth. Compile only source-authorized coordinate maps and keep old
+artifacts immutable; make current encoder revision part of applicability.
+A future real migration must demonstrate score-bound fidelity, unchanged
+semantic acceptance, and end-to-end worker economics. No W1 adoption yet.

@@ -67,3 +67,19 @@ Prioritize primary research on analytical transformer construction (including RA
 [04:00 primary reviews](research-scans/2026-12-30-0400.md) identify a new bridge between stages C and E: early reusable circuits, state readability, and learned specialist composition. In the circuit-reuse study, variable-pass training helps but extrapolation differs across seeds; in Watermelon, native latent returns fail when the sender must retrieve parametric rather than contextual knowledge. Test fixed/variable passes and explicit or learned handoffs with four independent specialist swaps, free-generation exact outputs, no-message controls, and full CPU costs. Compare exact ordinary code, not only other learned models. ReDAPT and LeapStep suggest separate circuit adaptation from distillation or inference acceleration. No native model transfer established by these source reviews.
 
 [X519](../runs/X519-dev-001/README.md) narrow learned interface qualification: linear aligned relay exactly composes, nonlinear chart relay fails even when standalone accuracy is 98.44%; typed reset to decoded state improves nonlinear exact trajectories from 712 to 1,441/1,536. Exact integer operations win all quality/cost gates against learned execution. Prefer explicit typed intermediate state in integrated worker, not unchecked latent handoff.
+
+## Affine interface migration (X565)
+
+[Two actual fitted Dory heads](../runs/X565-dev-001/README.md) preserve
+all 2,176 reference choices under four synthetic reversible coordinate
+revisions when the known affine map is composed into their weights.
+The fused head path removes a repeated gather/scale/shift, saving 28–30%
+CPU in this narrow workload including compilation. An unadapted head
+disagrees 455 times. This is a simple exact algebraic rewrite, not learned
+adaptation or evidence for editing deeper blocks. Retain the pinned
+original head, manifest and authorization; require independently supplied
+mapping and scope, not an inferred semantic correspondence. If any
+dimension changes meaning or a nonlinearity intervenes, route through
+an explicit adapter or hold. W1 specialist registration can reuse this
+contract only after a real feature-version migration and full worker
+cost comparison.
