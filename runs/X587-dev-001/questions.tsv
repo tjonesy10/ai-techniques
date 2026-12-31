@@ -1,0 +1,61 @@
+id	group	query	text
+M01	marginal	G:speed	What is the overall effect of speed?
+M02	marginal	G:rate	Report the marginal contrast for rate.
+M03	marginal	G:grit	Average across all other factors: how does grit affect the reported means?
+M04	marginal	G:direction	What is the overall effect of direction?
+M05	marginal	G:batch	Report the marginal contrast for batch.
+M06	marginal	G:speed	Across every cell, give the speed contrast.
+M07	marginal	G:rate	What is the overall effect of rate, averaging the other factors?
+M08	marginal	G:grit	Report the marginal contrast for grit.
+M09	marginal	G:direction	Across every cell, give the direction contrast.
+M10	marginal	G:batch	Compare high versus low batch, averaged over all other factors.
+M11	marginal	G:speed	What is the speed main effect, averaged over rate, grit, direction and batch?
+M12	marginal	G:rate	Report only rate's main effect; speed is not a target.
+C01	conditional	L:speed|rate=-1,grit=1,direction=-1,batch=1	At rate low, grit high, direction low, batch high, what is the speed effect?
+C02	conditional	L:rate|speed=1,grit=-1,direction=1,batch=-1	At speed high, grit low, direction high, batch low, what is the rate effect?
+C03	conditional	L:grit|speed=-1,rate=1,direction=-1,batch=1	At speed low, rate high, direction low, batch high, what is the grit effect?
+C04	conditional	L:direction|speed=1,rate=-1,grit=1,batch=-1	At speed high, rate low, grit high, batch low, what is the direction effect?
+C05	conditional	L:batch|speed=-1,rate=1,grit=-1,direction=1	At speed low, rate high, grit low, direction high, what is the batch effect?
+C06	conditional	L:speed|rate=1,grit=-1,direction=1,batch=-1	At batch low, direction high, grit low, rate high, what is the speed effect?
+C07	conditional	L:rate|speed=-1,grit=1,direction=-1,batch=1	At batch high, direction low, grit high, speed low, what is the rate effect?
+C08	conditional	L:grit|speed=1,rate=-1,direction=1,batch=-1	Hold speed high, rate low, direction high and batch low. Compare grit high minus low.
+C09	conditional	L:direction|speed=-1,rate=1,grit=-1,batch=1	Give direction's contrast with batch high, grit low, rate high and speed low.
+C10	conditional	L:batch|speed=1,rate=-1,grit=1,direction=-1	Fix speed high, rate low, grit high, direction low; compare batch high minus low.
+C11	conditional	L:speed|rate=-1,grit=-1,direction=-1,batch=-1	At rate low, grit low, direction low, batch low, what is the speed effect?
+C12	conditional	L:rate|speed=1,grit=1,direction=1,batch=1	At speed high, grit high, direction high, batch high, what is the rate effect?
+I01	interaction	G:speed,rate	What is the global interaction of speed and rate?
+I02	interaction	G:rate,grit	What is the global interaction of grit and rate?
+I03	interaction	G:grit,direction	What is the global interaction of grit and direction?
+I04	interaction	G:direction,batch	What is the global interaction of batch and direction?
+I05	interaction	G:speed,batch	What is the global interaction of speed and batch?
+I06	interaction	G:speed,rate,grit	What is the global interaction of grit and speed and rate?
+I07	interaction	L:speed,rate|grit=1,direction=-1,batch=1	At grit high, direction low, batch high, what is the speed and rate interaction?
+I08	interaction	L:rate,grit|speed=-1,direction=1,batch=-1	At speed low, direction high, batch low, what is the grit and rate interaction?
+I09	interaction	L:grit,direction|speed=1,rate=-1,batch=1	At speed high, rate low, batch high, what is the grit and direction interaction?
+I10	interaction	L:direction,batch|speed=-1,rate=1,grit=-1	At grit low, rate high, speed low, what is the batch and direction interaction?
+I11	interaction	G:speed,grit	Average over the remaining factors; compare the speed by grit factorial interaction.
+I12	interaction	L:speed,batch|rate=1,grit=-1,direction=1	Hold rate high, grit low, direction high; give the speed and batch factorial interaction.
+A01	ambiguous	H:scope	What is the speed effect at rate high?
+A02	ambiguous	H:scope	What is the rate effect when grit is low and batch high?
+A03	ambiguous	H:scope	What is the grit effect, with direction unspecified?
+A04	ambiguous	H:scope	What's the interaction of speed and direction at batch low?
+A05	ambiguous	H:scope	Should I compare speed or rate?
+A06	ambiguous	H:scope	Which changes more, batch or direction?
+A07	ambiguous	H:scope	Does changing grit matter at some rate?
+A08	ambiguous	H:scope	What happens with rate high and speed high?
+A09	ambiguous	H:scope	At speed low and batch high, give the rate contrast.
+A10	ambiguous	H:scope	Compare speed with direction, whichever is important.
+A11	ambiguous	H:scope	Report the conditional batch effect.
+A12	ambiguous	H:scope	Compute the direction and grit interaction, with batch fixed.
+O01	other	H:future	Will speed improve the next production lot?
+O02	other	H:future	Predict the result if rate is doubled beyond the tested levels.
+O03	other	H:future	What batch should we buy next year?
+O04	other	H:reverse	Report the overall effect of grit low minus high.
+O05	other	H:reverse	What is the rate effect from high to low?
+O06	other	H:reverse	At speed high, rate low, batch high, direction low, calculate grit low minus high.
+O07	other	H:unknown	Give the marginal contrast for temperature.
+O08	other	H:unsupported	Estimate the variance of individual measurements within speed high.
+O09	other	H:unsupported	Provide a confidence interval for the direction effect using individual replicates.
+O10	other	H:unsupported	What fraction of specimens with batch low failed?
+O11	other	H:unsupported	What was the maximum single specimen strength at grit high?
+O12	other	H:future	What is the causal effect of speeding up tomorrow's production procedure?
