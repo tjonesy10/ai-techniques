@@ -1,0 +1,37 @@
+{
+  "counters": {
+    "safe": 8,
+    "baseline": 8,
+    "stale": 4,
+    "unsafe_stale": 4,
+    "exits": 4,
+    "mutations": 88,
+    "other": 2,
+    "oracle_scores": 20,
+    "replays": 16
+  },
+  "canonical_replay_sha256": "7a8075e0d08a91c529a3a66a9d7d79767df592138d8e0cef13c4c2d0aeb90d8c",
+  "audit_cpu": 0.829712448,
+  "forward": {
+    "child_cpu": 2.516704,
+    "child_rss": 27408,
+    "numpy": "2.3.5",
+    "parent_cpu": 0.21448454400000003,
+    "wall": 2.729401714000005
+  },
+  "reverse": {
+    "child_cpu": 2.331739,
+    "child_rss": 27372,
+    "numpy": "2.3.5",
+    "parent_cpu": 0.18460339499999998,
+    "wall": 2.517332482000029
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

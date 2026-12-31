@@ -93,3 +93,10 @@ tier. Do not tune on a question-row split then claim independent
 transfer. A same-haystack comparison may measure practical cost/quality
 after text-only evidence adjudication and oracle reader competence.
 No trajectory or reader test yet; active weight-space track remains primary.
+
+[X567 transactional publication fence](../runs/X567-dev-001/README.md)
+brings the compiled-head path closer to W3: numerical verification occurs
+before the lock and scope/epoch/depth/transform are reread at local commit.
+Four stale writes prevented and four actual exits recovered per replay.
+Synthetic authority only; Rust/Lean correspondence and real text semantics
+are still separate obligations. Preserve immutable historical receipts.

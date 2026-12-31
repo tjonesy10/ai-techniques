@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X567 compiled specialist publication fence](../runs/X567-dev-001/README.md): six local conformance gates, 20 rational score witnesses and four actual process exits per replay. Four stale proposals held versus four stale comparator publications, including unchanged-coordinate epochs; 88 mutations held. Eight current settlements and exact replay, unrelated scopes preserved. Trusted synthetic adapter/authority, no real intent/semantic or economic claim. Next source-authorized specialist worker and scoped formal correspondence, not further affine sweeps.
+
 - [X566 LongMemEval-V2 source admission](../runs/X566-dev-001/README.md): six metadata gates, 451 questions and both pinned haystack maps. All 227 hash-split test questions share training trajectories; 55 enterprise dynamic text-question candidates form one component in each tier. No disjoint enterprise split or verified text answerability. Use descriptive fixed-cohort testing only after independent evidence and reader qualification; no model scoring.
 
 - [X565 affine head revisions](../runs/X565-dev-001/README.md): six gates on actual X494 fitted weight artifacts and synthetic declared reversible feature changes. 2,176 exact-reference decisions, 80 invalid controls held per replay, 455 unadapted disagreements; head-path CPU down 29.84%/28.12%, no semantic or whole-model gain. Diagnostics did not reach abstention boundary; next real independently defined feature migration and full worker accounting, not more synthetic transforms.
