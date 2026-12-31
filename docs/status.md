@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X601 dual-axis dispatch](../runs/X601-dev-001/README.md): three fresh source hypotheses, 14 named nodes (six calibration-only), one sketch candidate/two unsupported holds. 20 invalid controls, five integrity gates; no ATE tasks so empirical dispatch gate incomplete. Next reference-only evaluation then ATE-enriched fresh cohort selected by public task metadata.
+
 - [X600 frozen causal reference comparison](../runs/X600-dev-001/README.md): 4/4 exact nodes/graphs, 13/13 directed edges, 2/2 adjustment families; conceptual observed 3/4 (calibration-only ambiguity), 1/4 full task coverage and all operational HOLD. 14 invalid controls and three regression tests, exact replay. Next separate conceptual and measured availability and complete bounded task dispatch on fresh scenes; no tuning on scored labels.
 
 - [X598 exact backdoor specialist](../runs/X598-dev-001/README.md): 32,768/32,768 receipts independently agree, 50,316 valid sets, 8,576 no-valid-backdoor HOLD; 14 corruptions rejected, nine fixtures, four prior set collections/five skeletons exact, six gates. Ordinary CPU graph producer ~1.905 s; verification ~2.036 s. No general ID or language-to-graph claim. Next independently qualify new source-only graph and observed-variable binding, using X591 disjoint reserve policy.

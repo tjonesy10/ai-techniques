@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 599 |
 | `discoveries` | 90 |
-| `runs` | 592 |
+| `runs` | 593 |
 | `preregistrations` | 599 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 599 (9 planned, 61 development completed, 47 held-out completed). Runs: 592 (579 completed, 12 aborted).
+Experiments: 599 (8 planned, 61 development completed, 47 held-out completed). Runs: 593 (580 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -658,4 +658,4 @@ A negative result is retained; it is not a missing experiment.
 | X598 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | Independent active-simple-path oracle; X597 typed development proposals only | Exact typed backdoor graph specialist | completed | not recorded | RUN-X598-dev-001 |
 | X599 | D | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X598 exact typed solver and independent oracle; prior public X595 source-only contract admission | Fresh source-only graph and observation binding | completed | not recorded | RUN-X599-dev-001 |
 | X600 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | All HOLD, X599 frozen source-only proposals and X598 exact specialist | Independent reference comparison of frozen CausalDS bindings | completed | not recorded | RUN-X600-dev-001 |
-| X601 | — | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X599 one-axis source binding; X598 exact backdoor specialist; X600 reference check | Dual-axis source binding and bounded causal task dispatch | planned | — | planned; no run |
+| X601 | D | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X599 one-axis source binding; X598 exact backdoor specialist; X600 reference check | Dual-axis source binding and bounded causal task dispatch | completed | not recorded | RUN-X601-dev-001 |

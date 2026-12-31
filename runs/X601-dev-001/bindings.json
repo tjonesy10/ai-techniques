@@ -1,0 +1,356 @@
+{
+  "mutations_rejected": 20,
+  "reference_access": false,
+  "rows": [
+    {
+      "answer": null,
+      "axes": [
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "main",
+          "name": "Baseline Respiratory Disease Severity"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "calibration_only",
+          "name": "Randomized Treatment Assignment"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "calibration_only",
+          "name": "Acute Respiratory Failure"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "main",
+          "name": "Patient Mortality"
+        }
+      ],
+      "contract_sha256": "a69bfc03a187057d03c9c31777831ec8b9d13e8f7761b1e6acb1c28b0b31ea8b",
+      "extra_main": [
+        "Acute Respiratory Failure1",
+        "Acute Respiratory Failure2",
+        "Acute Respiratory Failure3",
+        "Acute Respiratory Failure4",
+        "Acute Respiratory Failure5",
+        "Randomized Treatment Assignment1",
+        "Randomized Treatment Assignment2",
+        "Randomized Treatment Assignment3",
+        "Randomized Treatment Assignment4",
+        "Randomized Treatment Assignment5",
+        "Randomized Treatment Assignment6",
+        "Randomized Treatment Assignment7",
+        "Randomized Treatment Assignment8"
+      ],
+      "graph_receipt": null,
+      "operational": "HOLD",
+      "proposal": {
+        "edges": [
+          {
+            "line": 3,
+            "source": "Baseline Respiratory Disease Severity",
+            "target": "Acute Respiratory Failure"
+          },
+          {
+            "line": 3,
+            "source": "Randomized Treatment Assignment",
+            "target": "Acute Respiratory Failure"
+          },
+          {
+            "line": 3,
+            "source": "Baseline Respiratory Disease Severity",
+            "target": "Patient Mortality"
+          },
+          {
+            "line": 3,
+            "source": "Randomized Treatment Assignment",
+            "target": "Patient Mortality"
+          },
+          {
+            "line": 3,
+            "source": "Acute Respiratory Failure",
+            "target": "Patient Mortality"
+          }
+        ],
+        "nodes": [
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Baseline Respiratory Disease Severity"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Randomized Treatment Assignment"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Acute Respiratory Failure"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Patient Mortality"
+          }
+        ],
+        "operational": "HOLD",
+        "query": [
+          "Randomized Treatment Assignment",
+          "Patient Mortality"
+        ]
+      },
+      "proposal_sha256": "e095d4a0f99972f00750d7629b9c880e499dd3f67bab12c1b54193f8799f320e",
+      "reason": "UNSUPPORTED",
+      "scene_id": "scene_000019",
+      "source_sha256": "3235fc07a63aac5ed4bbd13c96c4fb59ddbfd765ffa4834e2eab7e85c58725e4"
+    },
+    {
+      "answer": null,
+      "axes": [
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "main",
+          "name": "Toxin Gene mRNA Expression Level"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "main",
+          "name": "LdrD Toxic Protein Concentration"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "main",
+          "name": "Toxin-Induced Membrane Permeabilization"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "calibration_only",
+          "name": "Toxin-Induced Membrane Depolarization"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "calibration_only",
+          "name": "Intracellular ATP Concentration"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "main",
+          "name": "Extracellular Glucose Concentration"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "calibration_only",
+          "name": "Dissolved Oxygen Tension"
+        }
+      ],
+      "contract_sha256": "f7501941d52f368472fbc8ab3dab69c7ce6058f294b3dd7250e96ba1df3804a1",
+      "extra_main": [
+        "Dissolved Oxygen Tension1",
+        "Dissolved Oxygen Tension2",
+        "Dissolved Oxygen Tension3",
+        "Dissolved Oxygen Tension4",
+        "Dissolved Oxygen Tension5",
+        "Dissolved Oxygen Tension6",
+        "Dissolved Oxygen Tension7",
+        "Intracellular ATP Concentration1",
+        "Intracellular ATP Concentration10",
+        "Intracellular ATP Concentration2",
+        "Intracellular ATP Concentration3",
+        "Intracellular ATP Concentration4",
+        "Intracellular ATP Concentration5",
+        "Intracellular ATP Concentration6",
+        "Intracellular ATP Concentration7",
+        "Intracellular ATP Concentration8",
+        "Intracellular ATP Concentration9",
+        "Toxin-Induced Membrane Depolarization1",
+        "Toxin-Induced Membrane Depolarization2"
+      ],
+      "graph_receipt": null,
+      "operational": "HOLD",
+      "proposal": {
+        "edges": [
+          {
+            "line": 3,
+            "source": "Toxin Gene mRNA Expression Level",
+            "target": "LdrD Toxic Protein Concentration"
+          },
+          {
+            "line": 3,
+            "source": "LdrD Toxic Protein Concentration",
+            "target": "Toxin-Induced Membrane Permeabilization"
+          },
+          {
+            "line": 3,
+            "source": "LdrD Toxic Protein Concentration",
+            "target": "Toxin-Induced Membrane Depolarization"
+          },
+          {
+            "line": 5,
+            "source": "LdrD Toxic Protein Concentration",
+            "target": "Intracellular ATP Concentration"
+          },
+          {
+            "line": 5,
+            "source": "Toxin-Induced Membrane Depolarization",
+            "target": "Intracellular ATP Concentration"
+          },
+          {
+            "line": 5,
+            "source": "Extracellular Glucose Concentration",
+            "target": "Intracellular ATP Concentration"
+          },
+          {
+            "line": 5,
+            "source": "Dissolved Oxygen Tension",
+            "target": "Intracellular ATP Concentration"
+          }
+        ],
+        "nodes": [
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Toxin Gene mRNA Expression Level"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "LdrD Toxic Protein Concentration"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Toxin-Induced Membrane Permeabilization"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Toxin-Induced Membrane Depolarization"
+          },
+          {
+            "conceptual": "observed",
+            "line": 5,
+            "name": "Intracellular ATP Concentration"
+          },
+          {
+            "conceptual": "observed",
+            "line": 5,
+            "name": "Extracellular Glucose Concentration"
+          },
+          {
+            "conceptual": "observed",
+            "line": 5,
+            "name": "Dissolved Oxygen Tension"
+          }
+        ],
+        "operational": "HOLD",
+        "query": [
+          "Toxin Gene mRNA Expression Level",
+          "Toxin-Induced Membrane Permeabilization"
+        ]
+      },
+      "proposal_sha256": "46df0589f33f74af94cfc88cea4046441f7f9ac9374c116c6c8399f0f171f95c",
+      "reason": "UNSUPPORTED",
+      "scene_id": "scene_000283",
+      "source_sha256": "dcac9a6c38b06d005c919f305938975aa78998cc11fff121df675bc694761e94"
+    },
+    {
+      "answer": {
+        "edges": [
+          {
+            "from": "Duration of Occupational Chemical Exposure",
+            "to": "Detection of Neurotoxic Metabolites Above Threshold"
+          },
+          {
+            "from": "Duration of Occupational Chemical Exposure",
+            "to": "Neurological Seizure Occurrence"
+          },
+          {
+            "from": "Detection of Neurotoxic Metabolites Above Threshold",
+            "to": "Neurological Seizure Occurrence"
+          }
+        ]
+      },
+      "axes": [
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "calibration_only",
+          "name": "Duration of Occupational Chemical Exposure"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "main",
+          "name": "Detection of Neurotoxic Metabolites Above Threshold"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "main",
+          "name": "Neurological Seizure Occurrence"
+        }
+      ],
+      "contract_sha256": "fa8c6c547b8c675ea60ccee5fa258c72c991c172ce7a794a266d99754874510f",
+      "extra_main": [
+        "Duration of Occupational Chemical Exposure1",
+        "Duration of Occupational Chemical Exposure2"
+      ],
+      "graph_receipt": null,
+      "operational": "HOLD",
+      "proposal": {
+        "edges": [
+          {
+            "line": 3,
+            "source": "Duration of Occupational Chemical Exposure",
+            "target": "Detection of Neurotoxic Metabolites Above Threshold"
+          },
+          {
+            "line": 5,
+            "source": "Duration of Occupational Chemical Exposure",
+            "target": "Neurological Seizure Occurrence"
+          },
+          {
+            "line": 5,
+            "source": "Detection of Neurotoxic Metabolites Above Threshold",
+            "target": "Neurological Seizure Occurrence"
+          }
+        ],
+        "nodes": [
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Duration of Occupational Chemical Exposure"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Detection of Neurotoxic Metabolites Above Threshold"
+          },
+          {
+            "conceptual": "observed",
+            "line": 5,
+            "name": "Neurological Seizure Occurrence"
+          }
+        ],
+        "operational": "HOLD",
+        "query": []
+      },
+      "proposal_sha256": "16c5499704ef5aa8d9edd1e2e057620570d9ab9130c9374613ea90f3d4a310c2",
+      "reason": "CONCEPTUAL_CANDIDATE",
+      "scene_id": "scene_000391",
+      "source_sha256": "e8d5392067b551cb9ae50f9b570286f90368a55ef55a73736edb0c96fd80f5d9"
+    }
+  ]
+}
