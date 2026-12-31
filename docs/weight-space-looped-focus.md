@@ -83,3 +83,7 @@ dimension changes meaning or a nonlinearity intervenes, route through
 an explicit adapter or hold. W1 specialist registration can reuse this
 contract only after a real feature-version migration and full worker
 cost comparison.
+
+## New primary evidence (Dec 31)
+
+[Systematic WSP, EchoQuant and Dory2.0 reviews](research-scans/2026-12-31-0400.md) strengthen the distinction between exact compiled computation and learned predictive behavior. General weight-only transfer remains weak; depth distillation is real training, not direct weight synthesis. Do not combine distinct cache and kernel gains as if jointly measured. Prefer real source-bound specialist deployment and independently qualified model interfaces before additional numerical microbenchmarks.
