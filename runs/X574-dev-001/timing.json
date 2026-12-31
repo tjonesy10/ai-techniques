@@ -1,0 +1,40 @@
+[
+  {
+    "command": [
+      "tools.x574_inventory",
+      "/tmp/x574/fine.jsonl",
+      "/tmp/x574/wn.tar.gz",
+      "/tmp/x574/forward.json"
+    ],
+    "cpu_s": 0.663316,
+    "wall_s": 0.6643259969999917,
+    "peak_child_rss_kib": 59676,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "tools.x574_inventory",
+      "/tmp/x574/fine.jsonl",
+      "/tmp/x574/wn.tar.gz",
+      "/tmp/x574/reverse.json",
+      "--reverse"
+    ],
+    "cpu_s": 0.55603,
+    "wall_s": 0.5585714179999854,
+    "peak_child_rss_kib": 59676,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "tools.audit_x574",
+      "/tmp/x574/fine.jsonl",
+      "/tmp/x574/wn.tar.gz",
+      "/tmp/x574/forward.json",
+      "/tmp/x574/reverse.json"
+    ],
+    "cpu_s": 1.158047,
+    "wall_s": 1.1587166589999924,
+    "peak_child_rss_kib": 70452,
+    "returncode": 0
+  }
+]

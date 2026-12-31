@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X574 candidate inventory leakage](../runs/X574-dev-001/README.md): 32 qualification pairs, 256 candidate records, all 64 sentences match exactly one WordNet 3.1 candidate example, 0/64 exposed after stripping quotes. All six integrity gates, separate full scan/index.sense and four mutants, exact replay. Full gloss is answer-bearing same-origin evidence; no model/gold/assessment score. Next independently annotated non-WordNet-example text source rather than inventory-conditioned GrainWiC claims.
+
 - [X573 actual Dory lexical-sense competence](../runs/X573-dev-001/README.md): six integrity gates, 128 finite actual restricted readouts, independent recount and four mutants rejected. Both-view one/two loop 8/32 and 9/32 vs always-same 17 and lexical 16; CPU 515/673 s. Neither competence gate; no adaptation or assessment. Next independent sense-inventory or typed clarification, not more same-prompt depth sweeps.
 
 - [X572 GrainWiC source admission](../runs/X572-dev-001/README.md): six gates, 3,981 unique pairs/937 normalized cross-config exposure components, one bad offset/one duplicate; both 32+32 frozen fine cohorts disjoint. All 1,402 coarse parity test rows and 141/581 fine share training components in their own config. No labels consumed for selection or model result. Next freeze actual Dory lexical-sense competence on qualification only; no weight change without competence or gold definitions as hints.
