@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X579 Eos tokenizer audit](../runs/X579-dev-001/README.md): all 220 raw/default segments and 32 prior input lengths exactly match, with five corrupted receipts rejected. Optional regex repair changes two Arabic edge segments (111 to 109 tokens); no changes in X578. Keep the released path, no accuracy or causal claim. Next fresh independently labeled typed decision qualification, no tuning X578.
+
 - [X578 actual Eos CPU qualification](../runs/X578-dev-001/README.md): pinned 0.8B model loads on CPU; 11/16 both-order, 25/32 views, four unstable and one false action on HOLD. Exact 16/16, lexical 3/16; 505.59 CPU seconds total, peak child RSS 4.62 GiB. Six integrity checks and six mutants; competence fails. Runtime tokenizer warning and NOTICE confidence discrepancy preserved. No adoption; next separately check tokenizer parity and use fresh independently labeled typed choices, not tuning this cohort.
 
 - [10:00 alphaXiv scan](research-scans/2026-12-31-1000.md): retry without thinking nearly matches a celebrated weight edit on MATH-500; separate repair retention remains promising. Decision 1.0 native typed policies add a concrete CPU qualification candidate (Eos-0.8B pinned metadata), not autonomous authority; inspect runtime before execution.
