@@ -1,0 +1,241 @@
+{
+  "evaluator_sources": [
+    {
+      "blob_sha1": "0cc0297a1ec7dab73d6ee63b3a2d1160f8e4176c",
+      "bytes": 183717,
+      "path": "causalds/grader.py",
+      "sha256": "b36f36413dd4185530dce45dbe9327dc385aeb3ab79fa9d3aa34b1f9a145e75c"
+    },
+    {
+      "blob_sha1": "08cfb063e3bb8ec029bc384ccbfb1d284797a51b",
+      "bytes": 12073,
+      "path": "causalds/counterfactual_identification.py",
+      "sha256": "117a5e2377391548e1a07f41c87a9f45c2658a7fb16bd7f9c7505997869d0ce3"
+    }
+  ],
+  "proposal_sha256": "999ffc00d633209c34d882dd8c42dc6954f58aa2f44088d078dad120efc7e1d4",
+  "references": [
+    {
+      "edges": [
+        [
+          "Contact with Rabid Animal",
+          "Rabies Virus Infection"
+        ],
+        [
+          "Rabies Virus Infection",
+          "Hydrophobia Symptom"
+        ]
+      ],
+      "identification": {
+        "estimand_kind": "nde",
+        "identifiable": true,
+        "observational_estimand": "P(M | X) * P(Y | M, X) + P(M | X) * P(Y | M, X)",
+        "query": "P(Y_{X=+, M_{X=-}})"
+      },
+      "nodes": [
+        "Contact with Rabid Animal",
+        "Rabies Virus Infection",
+        "Hydrophobia Symptom"
+      ],
+      "scene_id": "scene_000089",
+      "source": {
+        "blob_sha1": "ee8c20d37c4cfce0f7b220ddf1f684199d9efe36",
+        "bytes": 746231,
+        "path": "data/benchmark/main/scenes_private/scene_000089/ground_truth.json",
+        "sha256": "aca51340aec194eade99af3538293d0777b7eefa8d2f07dd6821ae0148e07316"
+      },
+      "task_id": "counterfactual_identification__identifiable_boolean__nde"
+    },
+    {
+      "edges": [
+        [
+          "Annual Precipitation Deficit",
+          "Hydrological Drought Occurrence"
+        ],
+        [
+          "Hydrological Drought Occurrence",
+          "Severe Municipal Water Shortage"
+        ],
+        [
+          "Watershed Groundwater Storage Capacity",
+          "Hydrological Drought Occurrence"
+        ],
+        [
+          "Watershed Groundwater Storage Capacity",
+          "Severe Municipal Water Shortage"
+        ]
+      ],
+      "nodes": [
+        "Annual Precipitation Deficit",
+        "Hydrological Drought Occurrence",
+        "Severe Municipal Water Shortage",
+        "Watershed Groundwater Storage Capacity"
+      ],
+      "scene_id": "scene_000650",
+      "source": {
+        "blob_sha1": "ddc5a20c1b0ff89fb9d62d9620d4fccebbdbaed8",
+        "bytes": 861206,
+        "path": "data/benchmark/main/scenes_private/scene_000650/ground_truth.json",
+        "sha256": "381d438863806938ec3c36df2ef110c5abb0dee9180ffa6821608dc48baf8e0c"
+      },
+      "task_id": "causal_sketch__edges_only"
+    },
+    {
+      "edges": [
+        [
+          "Pathogen Inoculum Size",
+          "Intestinal Pathophysiology Burden"
+        ],
+        [
+          "Intestinal Pathophysiology Burden",
+          "Acute Diarrhea Occurrence"
+        ],
+        [
+          "Host Mucosal Immunity",
+          "Intestinal Pathophysiology Burden"
+        ],
+        [
+          "Host Mucosal Immunity",
+          "Acute Diarrhea Occurrence"
+        ]
+      ],
+      "nodes": [
+        "Pathogen Inoculum Size",
+        "Intestinal Pathophysiology Burden",
+        "Acute Diarrhea Occurrence",
+        "Host Mucosal Immunity"
+      ],
+      "scene_id": "scene_000681",
+      "source": {
+        "blob_sha1": "4dffeb08ccb782762972425a990ee9e56e7f893f",
+        "bytes": 1032017,
+        "path": "data/benchmark/main/scenes_private/scene_000681/ground_truth.json",
+        "sha256": "ed7c87d84e2e32bcdecbef02f7e1756223b880534f449eeb3d1faa13f0b6bd3f"
+      },
+      "task_id": "causal_sketch__skeleton_edges"
+    },
+    {
+      "edges": [
+        [
+          "Cumulative Alcohol Consumption",
+          "Thiamine Deficiency Status"
+        ],
+        [
+          "Cumulative Alcohol Consumption",
+          "Cognitive Impairment Severity Score"
+        ],
+        [
+          "Thiamine Deficiency Status",
+          "Cognitive Impairment Severity Score"
+        ],
+        [
+          "Childhood Socioeconomic Status Index",
+          "Adult Height"
+        ],
+        [
+          "Childhood Socioeconomic Status Index",
+          "Cumulative Alcohol Consumption"
+        ],
+        [
+          "Paternal Genetic Height Score",
+          "Paternal DNA Methylation Level at Growth-Associated Loci"
+        ],
+        [
+          "Paternal Genetic Height Score",
+          "Adult Height"
+        ],
+        [
+          "Paternal DNA Methylation Level at Growth-Associated Loci",
+          "Adult Height"
+        ]
+      ],
+      "identification": {
+        "estimand_kind": "ett",
+        "identifiable": true,
+        "observational_estimand": "((Sum[AUX1_Z, Z](P(AUX1_Z) * P(X | AUX1_Z, Z) * P(Y | AUX1_Z, X, Z) * P(Z | AUX1_Z)) / Sum[AUX1_Z, Y, Z](Sum[AUX1_Z, Z](P(AUX1_Z) * P(X | AUX1_Z, Z) * P(Y | AUX1_Z, X, Z) * P(Z | AUX1_Z)))))",
+        "query": "P(Y_{X=-} | X=+)"
+      },
+      "nodes": [
+        "Cumulative Alcohol Consumption",
+        "Thiamine Deficiency Status",
+        "Cognitive Impairment Severity Score",
+        "Childhood Socioeconomic Status Index",
+        "Adult Height",
+        "Paternal Genetic Height Score",
+        "Paternal DNA Methylation Level at Growth-Associated Loci"
+      ],
+      "scene_id": "scene_000802",
+      "source": {
+        "blob_sha1": "d9e9783b6372169a0b4fad6777116c146c7b3905",
+        "bytes": 901944,
+        "path": "data/benchmark/main/scenes_private/scene_000802/ground_truth.json",
+        "sha256": "36b88da6972002c9c95f385cadbdfe9c92485d084a470544287487dd93b9065d"
+      },
+      "task_id": "counterfactual_identification__identifiable_boolean__ett"
+    },
+    {
+      "edges": [
+        [
+          "Hydraulic Fracturing Operations",
+          "Well Integrity Failure"
+        ],
+        [
+          "Hydraulic Fracturing Operations",
+          "Groundwater Contamination"
+        ],
+        [
+          "Well Integrity Failure",
+          "Groundwater Contamination"
+        ]
+      ],
+      "nodes": [
+        "Hydraulic Fracturing Operations",
+        "Well Integrity Failure",
+        "Groundwater Contamination"
+      ],
+      "scene_id": "scene_000836",
+      "source": {
+        "blob_sha1": "5e460470cca991e5e98eb8810c8f4013c76a7171",
+        "bytes": 940994,
+        "path": "data/benchmark/main/scenes_private/scene_000836/ground_truth.json",
+        "sha256": "8ca0a7d3f9069304b05b097e0ead592af9a83e6958244b87f730fcafbe81a2ac"
+      },
+      "task_id": "causal_sketch__edges_only"
+    },
+    {
+      "edges": [
+        [
+          "Severe Drought Event",
+          "Famine Occurrence"
+        ],
+        [
+          "Famine Occurrence",
+          "Induced Abortion Practice"
+        ],
+        [
+          "Chronic Regional Poverty Level",
+          "Famine Occurrence"
+        ],
+        [
+          "Chronic Regional Poverty Level",
+          "Induced Abortion Practice"
+        ]
+      ],
+      "nodes": [
+        "Severe Drought Event",
+        "Famine Occurrence",
+        "Induced Abortion Practice",
+        "Chronic Regional Poverty Level"
+      ],
+      "scene_id": "scene_000974",
+      "source": {
+        "blob_sha1": "fdc633d4856b5978f84cefebafb600968db3173c",
+        "bytes": 781254,
+        "path": "data/benchmark/main/scenes_private/scene_000974/ground_truth.json",
+        "sha256": "7b595bf96e5b8fd7ddd042840af0f6ec089595c0fca594c73897915cdc8722bb"
+      },
+      "task_id": "causal_sketch__edges_only"
+    }
+  ],
+  "revision": "b1d8abbc1bc1c54d3e7aaa33a504070e883b7da2"
+}

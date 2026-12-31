@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X594 frozen evaluator comparison](../runs/X594-dev-001/README.md): 6/6 exact conceptual DAGs and skeletons, 25 edges; four exact sketch responses and two conditional conceptual Boolean matches, but both operational HOLD. Nine mutations rejected, exact comparison/audit replay. Public development, no model score. Next preregister fresh source-isolated symbolic tasks and actual model/backend vs typed baseline before opening references.
+
 - [20:00 alphaXiv scan](research-scans/2026-12-31-2000.md): COAL reduces loop and cache work on diffusion models; depth-specific weight edits require all-exit checks; Mindfall warm injection roughly matches exact warm-prefix hits, not cold-prefill speedup. No replication. X594 evaluator-only comparison next.
 
 - [X593 public graph reconstruction](../runs/X593-dev-001/README.md): six source-bound proposals, 25 nodes/25 edges, four sketches and two operational holds; 18 receipts, nine mutants, exact replay. Two conditional conceptual identification judgments retained separately from proxy-observation adequacy. No grading/inference. Next freeze evaluator-only comparison against fixed proposals; no semantic accuracy claimed.
