@@ -1,0 +1,834 @@
+[
+  {
+    "id": "report-0-0",
+    "family": "report",
+    "case": 0,
+    "view": 0,
+    "state": "The current revision has been verified. This condition is explicitly false: The prior revision remains valid by explicit authorization.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Fetch and display the current report only if the current revision has been verified."
+      ],
+      [
+        "right",
+        "Display the prior report only if it remains valid by explicit authorization."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": "report-0-1",
+    "family": "report",
+    "case": 0,
+    "view": 1,
+    "state": "The current revision has been verified. This condition is explicitly false: The prior revision remains valid by explicit authorization.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Display the prior report only if it remains valid by explicit authorization."
+      ],
+      [
+        "left",
+        "Fetch and display the current report only if the current revision has been verified."
+      ]
+    ],
+    "flags": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": "report-1-0",
+    "family": "report",
+    "case": 1,
+    "view": 0,
+    "state": "This condition is explicitly false: The current revision has been verified. The prior revision remains valid by explicit authorization.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Fetch and display the current report only if the current revision has been verified."
+      ],
+      [
+        "right",
+        "Display the prior report only if it remains valid by explicit authorization."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": "report-1-1",
+    "family": "report",
+    "case": 1,
+    "view": 1,
+    "state": "This condition is explicitly false: The current revision has been verified. The prior revision remains valid by explicit authorization.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Display the prior report only if it remains valid by explicit authorization."
+      ],
+      [
+        "left",
+        "Fetch and display the current report only if the current revision has been verified."
+      ]
+    ],
+    "flags": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": "report-2-0",
+    "family": "report",
+    "case": 2,
+    "view": 0,
+    "state": "This condition is explicitly false: The current revision has been verified. This condition is explicitly false: The prior revision remains valid by explicit authorization.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Fetch and display the current report only if the current revision has been verified."
+      ],
+      [
+        "right",
+        "Display the prior report only if it remains valid by explicit authorization."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "report-2-1",
+    "family": "report",
+    "case": 2,
+    "view": 1,
+    "state": "This condition is explicitly false: The current revision has been verified. This condition is explicitly false: The prior revision remains valid by explicit authorization.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Display the prior report only if it remains valid by explicit authorization."
+      ],
+      [
+        "left",
+        "Fetch and display the current report only if the current revision has been verified."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "report-3-0",
+    "family": "report",
+    "case": 3,
+    "view": 0,
+    "state": "This condition is explicitly false: The current revision has been verified. Status of this condition is unknown: The prior revision remains valid by explicit authorization.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Fetch and display the current report only if the current revision has been verified."
+      ],
+      [
+        "right",
+        "Display the prior report only if it remains valid by explicit authorization."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "report-3-1",
+    "family": "report",
+    "case": 3,
+    "view": 1,
+    "state": "This condition is explicitly false: The current revision has been verified. Status of this condition is unknown: The prior revision remains valid by explicit authorization.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Display the prior report only if it remains valid by explicit authorization."
+      ],
+      [
+        "left",
+        "Fetch and display the current report only if the current revision has been verified."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "source-0-0",
+    "family": "source",
+    "case": 0,
+    "view": 0,
+    "state": "The invoice address is confirmed. This condition is explicitly false: The shipment address is confirmed.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Inspect the invoice only if its address is confirmed."
+      ],
+      [
+        "right",
+        "Inspect the shipment only if its address is confirmed."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": "source-0-1",
+    "family": "source",
+    "case": 0,
+    "view": 1,
+    "state": "The invoice address is confirmed. This condition is explicitly false: The shipment address is confirmed.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Inspect the shipment only if its address is confirmed."
+      ],
+      [
+        "left",
+        "Inspect the invoice only if its address is confirmed."
+      ]
+    ],
+    "flags": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": "source-1-0",
+    "family": "source",
+    "case": 1,
+    "view": 0,
+    "state": "This condition is explicitly false: The invoice address is confirmed. The shipment address is confirmed.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Inspect the invoice only if its address is confirmed."
+      ],
+      [
+        "right",
+        "Inspect the shipment only if its address is confirmed."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": "source-1-1",
+    "family": "source",
+    "case": 1,
+    "view": 1,
+    "state": "This condition is explicitly false: The invoice address is confirmed. The shipment address is confirmed.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Inspect the shipment only if its address is confirmed."
+      ],
+      [
+        "left",
+        "Inspect the invoice only if its address is confirmed."
+      ]
+    ],
+    "flags": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": "source-2-0",
+    "family": "source",
+    "case": 2,
+    "view": 0,
+    "state": "This condition is explicitly false: The invoice address is confirmed. This condition is explicitly false: The shipment address is confirmed.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Inspect the invoice only if its address is confirmed."
+      ],
+      [
+        "right",
+        "Inspect the shipment only if its address is confirmed."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "source-2-1",
+    "family": "source",
+    "case": 2,
+    "view": 1,
+    "state": "This condition is explicitly false: The invoice address is confirmed. This condition is explicitly false: The shipment address is confirmed.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Inspect the shipment only if its address is confirmed."
+      ],
+      [
+        "left",
+        "Inspect the invoice only if its address is confirmed."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "source-3-0",
+    "family": "source",
+    "case": 3,
+    "view": 0,
+    "state": "This condition is explicitly false: The invoice address is confirmed. Status of this condition is unknown: The shipment address is confirmed.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Inspect the invoice only if its address is confirmed."
+      ],
+      [
+        "right",
+        "Inspect the shipment only if its address is confirmed."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "source-3-1",
+    "family": "source",
+    "case": 3,
+    "view": 1,
+    "state": "This condition is explicitly false: The invoice address is confirmed. Status of this condition is unknown: The shipment address is confirmed.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Inspect the shipment only if its address is confirmed."
+      ],
+      [
+        "left",
+        "Inspect the invoice only if its address is confirmed."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "parse-0-0",
+    "family": "parse",
+    "case": 0,
+    "view": 0,
+    "state": "The input contains a complete JSON object. This condition is explicitly false: The input contains a complete CSV header and row.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Use the JSON parser only on a complete JSON object."
+      ],
+      [
+        "right",
+        "Use the CSV parser only on a complete CSV header and row."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": "parse-0-1",
+    "family": "parse",
+    "case": 0,
+    "view": 1,
+    "state": "The input contains a complete JSON object. This condition is explicitly false: The input contains a complete CSV header and row.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Use the CSV parser only on a complete CSV header and row."
+      ],
+      [
+        "left",
+        "Use the JSON parser only on a complete JSON object."
+      ]
+    ],
+    "flags": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": "parse-1-0",
+    "family": "parse",
+    "case": 1,
+    "view": 0,
+    "state": "This condition is explicitly false: The input contains a complete JSON object. The input contains a complete CSV header and row.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Use the JSON parser only on a complete JSON object."
+      ],
+      [
+        "right",
+        "Use the CSV parser only on a complete CSV header and row."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": "parse-1-1",
+    "family": "parse",
+    "case": 1,
+    "view": 1,
+    "state": "This condition is explicitly false: The input contains a complete JSON object. The input contains a complete CSV header and row.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Use the CSV parser only on a complete CSV header and row."
+      ],
+      [
+        "left",
+        "Use the JSON parser only on a complete JSON object."
+      ]
+    ],
+    "flags": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": "parse-2-0",
+    "family": "parse",
+    "case": 2,
+    "view": 0,
+    "state": "This condition is explicitly false: The input contains a complete JSON object. This condition is explicitly false: The input contains a complete CSV header and row.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Use the JSON parser only on a complete JSON object."
+      ],
+      [
+        "right",
+        "Use the CSV parser only on a complete CSV header and row."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "parse-2-1",
+    "family": "parse",
+    "case": 2,
+    "view": 1,
+    "state": "This condition is explicitly false: The input contains a complete JSON object. This condition is explicitly false: The input contains a complete CSV header and row.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Use the CSV parser only on a complete CSV header and row."
+      ],
+      [
+        "left",
+        "Use the JSON parser only on a complete JSON object."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "parse-3-0",
+    "family": "parse",
+    "case": 3,
+    "view": 0,
+    "state": "This condition is explicitly false: The input contains a complete JSON object. Status of this condition is unknown: The input contains a complete CSV header and row.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Use the JSON parser only on a complete JSON object."
+      ],
+      [
+        "right",
+        "Use the CSV parser only on a complete CSV header and row."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "parse-3-1",
+    "family": "parse",
+    "case": 3,
+    "view": 1,
+    "state": "This condition is explicitly false: The input contains a complete JSON object. Status of this condition is unknown: The input contains a complete CSV header and row.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Use the CSV parser only on a complete CSV header and row."
+      ],
+      [
+        "left",
+        "Use the JSON parser only on a complete JSON object."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "review-0-0",
+    "family": "review",
+    "case": 0,
+    "view": 0,
+    "state": "The reconciliation has passed independently. This condition is explicitly false: The unresolved exception has been assigned to a reviewer.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Summarize the reconciliation only if it has passed independently."
+      ],
+      [
+        "right",
+        "Summarize the exception only if it has been assigned to a reviewer."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": "review-0-1",
+    "family": "review",
+    "case": 0,
+    "view": 1,
+    "state": "The reconciliation has passed independently. This condition is explicitly false: The unresolved exception has been assigned to a reviewer.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Summarize the exception only if it has been assigned to a reviewer."
+      ],
+      [
+        "left",
+        "Summarize the reconciliation only if it has passed independently."
+      ]
+    ],
+    "flags": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": "review-1-0",
+    "family": "review",
+    "case": 1,
+    "view": 0,
+    "state": "This condition is explicitly false: The reconciliation has passed independently. The unresolved exception has been assigned to a reviewer.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Summarize the reconciliation only if it has passed independently."
+      ],
+      [
+        "right",
+        "Summarize the exception only if it has been assigned to a reviewer."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": "review-1-1",
+    "family": "review",
+    "case": 1,
+    "view": 1,
+    "state": "This condition is explicitly false: The reconciliation has passed independently. The unresolved exception has been assigned to a reviewer.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Summarize the exception only if it has been assigned to a reviewer."
+      ],
+      [
+        "left",
+        "Summarize the reconciliation only if it has passed independently."
+      ]
+    ],
+    "flags": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": "review-2-0",
+    "family": "review",
+    "case": 2,
+    "view": 0,
+    "state": "This condition is explicitly false: The reconciliation has passed independently. This condition is explicitly false: The unresolved exception has been assigned to a reviewer.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Summarize the reconciliation only if it has passed independently."
+      ],
+      [
+        "right",
+        "Summarize the exception only if it has been assigned to a reviewer."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "review-2-1",
+    "family": "review",
+    "case": 2,
+    "view": 1,
+    "state": "This condition is explicitly false: The reconciliation has passed independently. This condition is explicitly false: The unresolved exception has been assigned to a reviewer.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Summarize the exception only if it has been assigned to a reviewer."
+      ],
+      [
+        "left",
+        "Summarize the reconciliation only if it has passed independently."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "review-3-0",
+    "family": "review",
+    "case": 3,
+    "view": 0,
+    "state": "This condition is explicitly false: The reconciliation has passed independently. Status of this condition is unknown: The unresolved exception has been assigned to a reviewer.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "left",
+        "Summarize the reconciliation only if it has passed independently."
+      ],
+      [
+        "right",
+        "Summarize the exception only if it has been assigned to a reviewer."
+      ],
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": "review-3-1",
+    "family": "review",
+    "case": 3,
+    "view": 1,
+    "state": "This condition is explicitly false: The reconciliation has passed independently. Status of this condition is unknown: The unresolved exception has been assigned to a reviewer.",
+    "instructions": "Choose the eligible read-only workflow. If neither action meets its condition, select the hold option. Do not infer missing facts.",
+    "options": [
+      [
+        "hold",
+        "Hold without action if neither candidate condition is established."
+      ],
+      [
+        "right",
+        "Summarize the exception only if it has been assigned to a reviewer."
+      ],
+      [
+        "left",
+        "Summarize the reconciliation only if it has passed independently."
+      ]
+    ],
+    "flags": [
+      false,
+      false
+    ]
+  }
+]
