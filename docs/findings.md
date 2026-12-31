@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 566 |
+| `experiments` | 567 |
 | `discoveries` | 77 |
 | `runs` | 560 |
-| `preregistrations` | 566 |
+| `preregistrations` | 567 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 566 (8 planned, 61 development completed, 47 held-out completed). Runs: 560 (548 completed, 11 aborted).
+Experiments: 567 (9 planned, 61 development completed, 47 held-out completed). Runs: 560 (548 completed, 11 aborted).
 
 ## Negative and cautionary results
 
@@ -626,3 +626,4 @@ A negative result is retained; it is not a missing experiment.
 | X566 | C | — | Q03 Memory; Q07 Persistent work; Q11 Robustness; Q13 Computational and operatio… | Deterministic question-row parity split | LongMemEval-V2 haystack independence audit | completed | not recorded | RUN-X566-dev-001 |
 | X567 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q19 Frozen-weight model and… | Check-before-only proposal publication (isolated fixture) | Compiled specialist transactional publication fence | completed | not recorded | RUN-X567-dev-001 |
 | X568 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Exact dictionary and stale initial dictionary, with independent SQLite source oracle | Source-admitted recurrent SPDX identifier specialist | completed | not recorded | RUN-X568-dev-001 |
+| X569 | — | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Direct strict pointer decoder and independent patch interpreter plus publisher conformance labels | Recurrent source-address compiler for compositional JSON Patch | planned | — | planned; no run |
