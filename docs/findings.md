@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 569 |
 | `discoveries` | 77 |
-| `runs` | 562 |
+| `runs` | 563 |
 | `preregistrations` | 569 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 569 (9 planned, 61 development completed, 47 held-out completed). Runs: 562 (549 completed, 12 aborted).
+Experiments: 569 (8 planned, 61 development completed, 47 held-out completed). Runs: 563 (550 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -628,4 +628,4 @@ A negative result is retained; it is not a missing experiment.
 | X568 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Exact dictionary and stale initial dictionary, with independent SQLite source oracle | Source-admitted recurrent SPDX identifier specialist | completed | not recorded | RUN-X568-dev-001 |
 | X569 | D | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Direct strict pointer decoder and independent patch interpreter plus publisher conformance labels | Recurrent source-address compiler for compositional JSON Patch | completed | not recorded | RUN-X569-dev-001 |
 | X570 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Direct strict pointer decoder and independent patch interpreter plus publisher conformance labels | Quarantined external patch rows and recurrent source-address compiler | completed | not recorded | RUN-X570-dev-001 |
-| X571 | — | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Direct strict pointer decoder in same durable engine, independent immutable reference | Durable atomic source-addressed patch batches | planned | — | planned; no run |
+| X571 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Direct strict pointer decoder in same durable engine, independent immutable reference | Durable atomic source-addressed patch batches | completed | not recorded | RUN-X571-dev-001 |

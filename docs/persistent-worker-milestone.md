@@ -113,3 +113,9 @@ Both sources required explicit row-level duplicate quarantine after X569
 strict admission aborted. Forty-two public eligible cases, exact source
 labels and 281 corruption holds. Next durable source-address revision
 workflow; microbenchmark order confounds mean no performance adoption.
+
+[X571 source-addressed batch checkpoints](../runs/X571-dev-001/README.md)
+connects the X570 compiled proposer to a transactional local worker.
+Staged partial failure does not publish; working and ready stale
+jobs held, 29 source-correct settlements, four abrupt exits per arm
+per replay. No fresh language, authority or economic adoption.

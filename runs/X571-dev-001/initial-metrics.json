@@ -1,0 +1,79 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "stats": {
+    "eligible": 42,
+    "success": 29,
+    "errors": 13,
+    "normal_steps": 56,
+    "stale_settle_holds": 43,
+    "stale_stage_holds": 43,
+    "active_revision_holds": 43,
+    "malformed_holds": 731,
+    "actual_exits_per_arm": 4,
+    "stored": 29,
+    "jobs": 129,
+    "synthetic_changed_prefix": true
+  },
+  "source": {
+    "spec_tests.json": {
+      "rows": 17,
+      "sha256": "a26b050292207033e5cccc5d6102b7bd6f8add7db0d0680e5d46a7ecf40a8c7b"
+    },
+    "tests.json": {
+      "rows": 95,
+      "sha256": "de3dce3d0d5029fed83007e50b54607750dd3d1478d3c59ca35fdc18fb1a04ae"
+    }
+  },
+  "mismatch": [],
+  "crash_case": [
+    "spec_tests.json",
+    8
+  ],
+  "synthetic_case": [
+    "spec_tests.json",
+    3
+  ],
+  "canonical_sha256": "d2d63c7ad3fcfc15dceb46d80cd388b03b853f6e4e5b6d9838f2708c82f955c2",
+  "runs": [
+    {
+      "digest": "d2d63c7ad3fcfc15dceb46d80cd388b03b853f6e4e5b6d9838f2708c82f955c2",
+      "timings": {
+        "direct": {
+          "cpu": 0.12660591899999996,
+          "child_cpu": 0.014837999999999999
+        },
+        "recurrent": {
+          "cpu": 0.11087116700000005,
+          "child_cpu": 0.014123999999999998
+        }
+      },
+      "wall": 0.2634464810000168,
+      "cpu": 0.24169465300000004,
+      "rss_kib": 27280
+    },
+    {
+      "digest": "d2d63c7ad3fcfc15dceb46d80cd388b03b853f6e4e5b6d9838f2708c82f955c2",
+      "timings": {
+        "recurrent": {
+          "cpu": 0.12665276800000003,
+          "child_cpu": 0.012854999999999998
+        },
+        "direct": {
+          "cpu": 0.09684189599999998,
+          "child_cpu": 0.010961999999999998
+        }
+      },
+      "wall": 0.24036743699997487,
+      "cpu": 0.227815936,
+      "rss_kib": 26944
+    }
+  ],
+  "audit_cpu": 0.018675527999999997
+}
