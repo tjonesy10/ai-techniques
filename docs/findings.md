@@ -14,17 +14,17 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `techniques` | 548 |
 | `results` | 533 |
 | `limitations` | 467 |
-| `artifacts` | 142 |
+| `artifacts` | 143 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 577 |
+| `experiments` | 578 |
 | `discoveries` | 80 |
-| `runs` | 571 |
-| `preregistrations` | 577 |
+| `runs` | 572 |
+| `preregistrations` | 578 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 577 (8 planned, 61 development completed, 47 held-out completed). Runs: 571 (558 completed, 12 aborted).
+Experiments: 578 (8 planned, 61 development completed, 47 held-out completed). Runs: 572 (559 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -637,3 +637,4 @@ A negative result is retained; it is not a missing experiment.
 | X577 | C | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X576 first-sense and lexical overlap | Actual Dory binary discourse competence | completed | not recorded | RUN-X577-dev-001 |
 | X578 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Exact typed rules, always-first, lexical overlap | Eos CPU typed-decision qualification | completed | not recorded | RUN-X578-dev-001 |
 | X579 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Pinned raw Rust tokenizer JSON | Eos tokenizer parity and candidate endpoint audit | completed | not recorded | RUN-X579-dev-001 |
+| X580 | C | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Publisher balanced v1 exact prompt and source identity | CLadder causal source admission and grouped cohort freeze | completed | not recorded | RUN-X580-dev-001 |

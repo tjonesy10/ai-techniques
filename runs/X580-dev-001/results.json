@@ -1,0 +1,468 @@
+{
+  "archive_sha256": "9fdae052b1ebe4ee6a19fdfb3e1eb88a381c7345df394cea524bcce97e2349b3",
+  "members": {
+    "cladder-v1-meta-models.json": "f288ed9046a1ef5e39c0dbf6b971b8a3a485887130b7831dc5da4fe2af5d64b5",
+    "cladder-v1-q-aggregate.json": "59ecdc5ac2a6b4583b798b1aaf7bab3744316762769325adea69317ac1b4ae40",
+    "cladder-v1-q-anticommonsense.json": "026541452ea3481419f69a4c987fa09ed7985b8f55a3d519254e0ecbccc0759d",
+    "cladder-v1-q-balanced.json": "7ca1e3c0aa3d0e3ab7f0a31d469c9a7ce738526c7a78b2e5649d17670c27b699",
+    "cladder-v1-q-commonsense.json": "942c6f32dc7cec0b09e279a1bad3454c419ee8dc1d9da076dd6afe237cf47c22",
+    "cladder-v1-q-easy.json": "6da16904f4673309c7486fbbca6fdafe62fc3564adb9aba0d34db2756963112a",
+    "cladder-v1-q-hard.json": "666b2d3de2f47e9ade5f59158cc5eb7f90ab1ef8240e2a6292ac459654695f55",
+    "cladder-v1-q-noncommonsense.json": "7a22b2a516c1b29106b240a729e24d1f181fa66a3aaaff054fee46e1830a600a"
+  },
+  "model_count": 7064,
+  "inventory": {
+    "aggregate": {
+      "rows": 10560,
+      "models": 4452,
+      "stories": 47,
+      "graph_families": 10,
+      "query_types": {
+        "nie": 828,
+        "marginal": 1644,
+        "nde": 384,
+        "backadj": 1644,
+        "ate": 1476,
+        "ett": 1296,
+        "correlation": 1476,
+        "collider_bias": 168,
+        "exp_away": 168,
+        "det-counterfactual": 1476
+      },
+      "rungs": {
+        "3": 3984,
+        "1": 3288,
+        "2": 3288
+      },
+      "distinct_normalized": 9297,
+      "balanced_id_overlap": 522,
+      "balanced_prompt_overlap": 1915
+    },
+    "anticommonsense": {
+      "rows": 10392,
+      "models": 2330,
+      "stories": 37,
+      "graph_families": 10,
+      "query_types": {
+        "ate": 1518,
+        "ett": 1288,
+        "nie": 874,
+        "nde": 552,
+        "marginal": 1702,
+        "correlation": 1518,
+        "backadj": 1702,
+        "exp_away": 184,
+        "collider_bias": 184,
+        "det-counterfactual": 870
+      },
+      "rungs": {
+        "2": 3404,
+        "3": 3584,
+        "1": 3404
+      },
+      "distinct_normalized": 8772,
+      "balanced_id_overlap": 3238,
+      "balanced_prompt_overlap": 2771
+    },
+    "balanced": {
+      "rows": 10112,
+      "models": 5268,
+      "stories": 47,
+      "graph_families": 10,
+      "query_types": {
+        "nde": 316,
+        "ate": 1422,
+        "marginal": 1580,
+        "nie": 790,
+        "backadj": 1580,
+        "ett": 1264,
+        "correlation": 1422,
+        "exp_away": 158,
+        "collider_bias": 158,
+        "det-counterfactual": 1422
+      },
+      "rungs": {
+        "3": 3792,
+        "2": 3160,
+        "1": 3160
+      },
+      "distinct_normalized": 8917,
+      "balanced_id_overlap": 10112,
+      "balanced_prompt_overlap": 8917
+    },
+    "commonsense": {
+      "rows": 10392,
+      "models": 2330,
+      "stories": 37,
+      "graph_families": 10,
+      "query_types": {
+        "ate": 1518,
+        "ett": 1288,
+        "nie": 874,
+        "nde": 552,
+        "marginal": 1702,
+        "correlation": 1518,
+        "backadj": 1702,
+        "exp_away": 184,
+        "collider_bias": 184,
+        "det-counterfactual": 870
+      },
+      "rungs": {
+        "2": 3404,
+        "3": 3584,
+        "1": 3404
+      },
+      "distinct_normalized": 8676,
+      "balanced_id_overlap": 3238,
+      "balanced_prompt_overlap": 2689
+    },
+    "easy": {
+      "rows": 10560,
+      "models": 3054,
+      "stories": 47,
+      "graph_families": 10,
+      "query_types": {
+        "ate": 1476,
+        "marginal": 1644,
+        "nie": 828,
+        "backadj": 1644,
+        "ett": 1296,
+        "nde": 384,
+        "correlation": 1476,
+        "exp_away": 168,
+        "collider_bias": 168,
+        "det-counterfactual": 1476
+      },
+      "rungs": {
+        "2": 3288,
+        "1": 3288,
+        "3": 3984
+      },
+      "distinct_normalized": 9257,
+      "balanced_id_overlap": 2100,
+      "balanced_prompt_overlap": 2000
+    },
+    "hard": {
+      "rows": 10556,
+      "models": 3049,
+      "stories": 47,
+      "graph_families": 10,
+      "query_types": {
+        "ate": 1475,
+        "marginal": 1644,
+        "correlation": 1475,
+        "nie": 827,
+        "backadj": 1644,
+        "ett": 1295,
+        "nde": 384,
+        "collider_bias": 168,
+        "exp_away": 168,
+        "det-counterfactual": 1476
+      },
+      "rungs": {
+        "2": 3287,
+        "1": 3287,
+        "3": 3982
+      },
+      "distinct_normalized": 9248,
+      "balanced_id_overlap": 2116,
+      "balanced_prompt_overlap": 1971
+    },
+    "noncommonsense": {
+      "rows": 10240,
+      "models": 2329,
+      "stories": 10,
+      "graph_families": 10,
+      "query_types": {
+        "ett": 1280,
+        "nie": 800,
+        "marginal": 1600,
+        "backadj": 1600,
+        "correlation": 1440,
+        "ate": 1440,
+        "exp_away": 160,
+        "collider_bias": 160,
+        "nde": 320,
+        "det-counterfactual": 1440
+      },
+      "rungs": {
+        "3": 3840,
+        "1": 3200,
+        "2": 3200
+      },
+      "distinct_normalized": 8837,
+      "balanced_id_overlap": 3224,
+      "balanced_prompt_overlap": 3457
+    }
+  },
+  "balanced_prompt_inventory_sha256": "005b16c8fca431572ad240e4dc24e8a62893160d598dc551ea49379005b5bde9",
+  "excluded_duplicate_prompt_rows": 1561,
+  "cohort": [
+    {
+      "id": 18296,
+      "model": 5669,
+      "story": "neg_mediation",
+      "graph": "mediation",
+      "query": "marginal",
+      "rung": 1,
+      "prompt_sha256": "8424814323772e2aca0fc4b26f1addeef843f5b2a626b2f0bd99d8f07e672b28",
+      "normalized_sha256": "7a6747d2b409663ab4eefa4ee669d60efc4357a767f0b475ec33123f3746d90a",
+      "split": "qualification"
+    },
+    {
+      "id": 27763,
+      "model": 6660,
+      "story": "nonsense5",
+      "graph": "fork",
+      "query": "correlation",
+      "rung": 1,
+      "prompt_sha256": "a22c8833a62020c4c1984ba2832a76d4246f393e46b3d5a8f713496acc0098aa",
+      "normalized_sha256": "3267b1cf807c23e8c0c14d01221bf7dd2776a783cba775cfe82b579912b40d1a",
+      "split": "qualification"
+    },
+    {
+      "id": 23887,
+      "model": 2921,
+      "story": "nonsense7",
+      "graph": "chain",
+      "query": "correlation",
+      "rung": 1,
+      "prompt_sha256": "874d95bbafe84d03c30b9092c2ddb799e51544369c000252f6b903491081ae10",
+      "normalized_sha256": "8b3ffa947e8f1bc10d9e0cca113c464819ee6f49f1f6a64e28b5c66b299b0ee1",
+      "split": "qualification"
+    },
+    {
+      "id": 15437,
+      "model": 5003,
+      "story": "candle",
+      "graph": "fork",
+      "query": "correlation",
+      "rung": 1,
+      "prompt_sha256": "504709f23c64387c4d3be598f7899d44c840fda27ce6ad2a89500de28ccc6ec3",
+      "normalized_sha256": "e34d46b3b232da6655ff32b48855cce2df18ecf7e79de98451a05b2142e76043",
+      "split": "qualification"
+    },
+    {
+      "id": 27209,
+      "model": 6531,
+      "story": "nonsense4",
+      "graph": "arrowhead",
+      "query": "ate",
+      "rung": 2,
+      "prompt_sha256": "acb959dae545e6bfd9b48f5398519cc963279221e0687d14220adc77e59c419e",
+      "normalized_sha256": "98fe2e092497448371c4bc4911eb6525bbe9dfa9eeb7826cfab182122c225ffa",
+      "split": "qualification"
+    },
+    {
+      "id": 6610,
+      "model": 4272,
+      "story": "college_wage",
+      "graph": "IV",
+      "query": "ate",
+      "rung": 2,
+      "prompt_sha256": "7b8454c59d7daca9f3727999314dd55d7d1090d38b13a4bc81727b5645d2b963",
+      "normalized_sha256": "d4818d02c773409ab286e85585d3ea215884979d7c9b6031b779cc57616d396b",
+      "split": "qualification"
+    },
+    {
+      "id": 321,
+      "model": 72,
+      "story": "firing_employee",
+      "graph": "diamondcut",
+      "query": "ate",
+      "rung": 2,
+      "prompt_sha256": "23196311dc4d491318d8a53631c1f401b75c17c5d95ec26ebb670bd2ba81c09d",
+      "normalized_sha256": "699250e4cea382ab5e2164ec7b8bd1f6ee18a80a6fba972ea403103ef2e885dd",
+      "split": "qualification"
+    },
+    {
+      "id": 2695,
+      "model": 620,
+      "story": "hospitalization",
+      "graph": "collision",
+      "query": "collider_bias",
+      "rung": 2,
+      "prompt_sha256": "597cdb2483138b8601b7930da504443e9c1ef3f87fee12f02590f355b7d56f34",
+      "normalized_sha256": "81671f5f98fda7a3be0b092ffa323a002ef19dcc2b4837a86a7b634608bdb687",
+      "split": "qualification"
+    },
+    {
+      "id": 24949,
+      "model": 3168,
+      "story": "nonsense9",
+      "graph": "frontdoor",
+      "query": "ett",
+      "rung": 3,
+      "prompt_sha256": "7476dc1c631080bd67cc484bef9954b5b63ce4ed66c7a6d88f31c812e3f47ca6",
+      "normalized_sha256": "1d08df4b8100bfd3070292dd31629694921bd0684f1d6a22728144a194c4b448",
+      "split": "qualification"
+    },
+    {
+      "id": 6441,
+      "model": 4234,
+      "story": "college_salary",
+      "graph": "chain",
+      "query": "nie",
+      "rung": 3,
+      "prompt_sha256": "3e253005623772c6cc822d0a46e56dfa8f6334640b96d075a3a6538db98486b0",
+      "normalized_sha256": "086828ee3669ffca565e464e1339550fae8700065fcbf13b3ee3bdbffbb6fe97",
+      "split": "qualification"
+    },
+    {
+      "id": 26786,
+      "model": 6432,
+      "story": "nonsense3",
+      "graph": "arrowhead",
+      "query": "nde",
+      "rung": 3,
+      "prompt_sha256": "35c01b29e9a03089ccb9351de37ae2bb115ada4f3da8934b22b377c8d0312f5c",
+      "normalized_sha256": "1a6e219318a69c4911a544e2171ea27122212c03bf5436db99a62f3137aeb895",
+      "split": "qualification"
+    },
+    {
+      "id": 2188,
+      "model": 518,
+      "story": "gender_admission",
+      "graph": "mediation",
+      "query": "nie",
+      "rung": 3,
+      "prompt_sha256": "1441a21602b708f4fde06c9e424be57ab377dc02367a954ca60e46782c1a0f1a",
+      "normalized_sha256": "ef71ea93a2357cd1a9b6da736a4f4e0c8e1e9f3aae5905f29482f81e595dc021",
+      "split": "qualification"
+    },
+    {
+      "id": 21975,
+      "model": 2487,
+      "story": "nonsense2",
+      "graph": "arrowhead",
+      "query": "correlation",
+      "rung": 1,
+      "prompt_sha256": "0db51d78ca628c9bef04b8957ecbb1fed914b6f5d7e5952a075ace19b528a9e1",
+      "normalized_sha256": "e20d3cce1e0d4c957470d4f66eba27d675ddc8669dc5ce288fbe99eb8a074c21",
+      "split": "reserved"
+    },
+    {
+      "id": 14032,
+      "model": 1947,
+      "story": "simpson_drug",
+      "graph": "confounding",
+      "query": "correlation",
+      "rung": 1,
+      "prompt_sha256": "b93aaf4a103abb68c54e88255a7cea4011cd5a808d95e8d7f040d3c35ff8be67",
+      "normalized_sha256": "af6d0171470e52012c7371fd09744236d618c15c15498a8ddc8b41a9a996498a",
+      "split": "reserved"
+    },
+    {
+      "id": 15634,
+      "model": 5054,
+      "story": "firing_squad",
+      "graph": "diamond",
+      "query": "marginal",
+      "rung": 1,
+      "prompt_sha256": "75e37dde672182a95389acec02afbe8aa5bdc9f5d87c3b0d9e176286df7fe323",
+      "normalized_sha256": "6c2dc346d265145088373210c0fa64f1d1557682dd942de2161b3e61fd3ccc80",
+      "split": "reserved"
+    },
+    {
+      "id": 17975,
+      "model": 5610,
+      "story": "man_in_relationship",
+      "graph": "collision",
+      "query": "marginal",
+      "rung": 1,
+      "prompt_sha256": "ae2ec53a6e0c8c2e608cf4526840a181fe3ceeb3644106e4f8bb20ed96eeeab0",
+      "normalized_sha256": "3b8d095502559b2ba2d01e125430fb71db43ec994de63b9296521a121647e76c",
+      "split": "reserved"
+    },
+    {
+      "id": 586,
+      "model": 132,
+      "story": "floor_wet",
+      "graph": "diamond",
+      "query": "ate",
+      "rung": 2,
+      "prompt_sha256": "a250cbeef5fb8bfc63eb762ef2ba83a22296b5391246fae7decb38c1e8cf16f2",
+      "normalized_sha256": "43f1efbcf26fd22006641f517a9cd3bf6950c917bc978d93265a3dc4c08bc2bb",
+      "split": "reserved"
+    },
+    {
+      "id": 27973,
+      "model": 6707,
+      "story": "nonsense6",
+      "graph": "frontdoor",
+      "query": "ate",
+      "rung": 2,
+      "prompt_sha256": "40584195bacb59364291b052b412517751163ab6b9a7e3287195365ee42232f2",
+      "normalized_sha256": "87b8f3b00a25e4372efc4a7b2bed115236c60f6fa189b0a08adb4b2fd94d9ba6",
+      "split": "reserved"
+    },
+    {
+      "id": 25214,
+      "model": 6073,
+      "story": "nonsense0",
+      "graph": "chain",
+      "query": "ate",
+      "rung": 2,
+      "prompt_sha256": "be0747a9069a52eb80bd1c74d616ab9a839a5038092debab5e87f8284325f3ab",
+      "normalized_sha256": "b6c15593c0113f6acce02bb9ede309134cc07ce24749bdae41614af5bcb76c46",
+      "split": "reserved"
+    },
+    {
+      "id": 16509,
+      "model": 5257,
+      "story": "blood_pressure",
+      "graph": "mediation",
+      "query": "ate",
+      "rung": 2,
+      "prompt_sha256": "77c319ef5825068dfa2cab07315f018cd24311331b47292812645e39cc0e3f70",
+      "normalized_sha256": "57ff2adf1a35767bd3c0403bcba8a00907108f99bb21296de6938388ffb85e12",
+      "split": "reserved"
+    },
+    {
+      "id": 3332,
+      "model": 758,
+      "story": "orange_scurvy",
+      "graph": "chain",
+      "query": "nie",
+      "rung": 3,
+      "prompt_sha256": "1ff08bb4a4f3177770a3e9703c8b750d1d13ac9bd9cb0420b982f49824985845",
+      "normalized_sha256": "2802fe11bb9baffecc1c7251b6a00e3e0f60cef002f6727608b088361ca0a854",
+      "split": "reserved"
+    },
+    {
+      "id": 20083,
+      "model": 3382,
+      "story": "vaccine_kills",
+      "graph": "diamond",
+      "query": "det-counterfactual",
+      "rung": 3,
+      "prompt_sha256": "979c20204bfde48275b96eb5d62a6242d6a4104cceff567ad2df684c6bba1de2",
+      "normalized_sha256": "f8615648a6e401cb95fff7bd2df68e4dbaf70deb392d7ffce637788b003099ba",
+      "split": "reserved"
+    },
+    {
+      "id": 20525,
+      "model": 3453,
+      "story": "simpson_kidneystone",
+      "graph": "confounding",
+      "query": "det-counterfactual",
+      "rung": 3,
+      "prompt_sha256": "3e7d9932e366cb26299d4d0ac45e1c344419a1c8969398dade505d0c4b19b235",
+      "normalized_sha256": "2eb557b0dd5bb389978e12b47e99844f87a6b44c32331c53fc172edc53489d37",
+      "split": "reserved"
+    },
+    {
+      "id": 957,
+      "model": 224,
+      "story": "getting_tanned",
+      "graph": "fork",
+      "query": "ett",
+      "rung": 3,
+      "prompt_sha256": "57290b1bcffd2cc458c8e9b4496e072f05b1e862ecf1948075b26c1f53211e96",
+      "normalized_sha256": "ba489aec9ea7cf2c37ae29f4e99f40b759fff530a0eded94be790b8d433ef408",
+      "split": "reserved"
+    }
+  ],
+  "cpu_s": 5.143895561,
+  "wall_s": 5.155511696000076
+}
