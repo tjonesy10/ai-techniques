@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [16:00 alphaXiv scan](research-scans/2026-12-31-1600.md): CaDO engine repair improves 16/18 comparisons but still mislabels six CLadder repairs; formal query identity must be checked separately. CMoC supplies a state-machine intermediate form, not completed formal verification. X587 focuses on intent and source scope before numerical release. No reproduction.
+
 - [X586 NIST factorial source guard](../runs/X586-dev-001/README.md): 6,591 identified exact per arm, zero unsupported vs 5,732 available-cell guesses (1,797 wrong signs); all 11,554 unsupported have constructive nonidentifiability witnesses. Six gates/8 mutations, guard slower. Retrospective 32-cell data, exact historical contrasts not population causality. Next freeze natural-language estimand selection and confirm scope before release.
 
 - [X585 interval and prepublication guard](../runs/X585-dev-001/README.md): 1,540 vs 1,516 correct, six integrity gates/8 mutations, 4 paired repeats; active read reduction 8.07%, 2/4 CPU wins, adoption fails. Closed-catalog guard cannot distinguish unobserved interaction from valid model; explicit counterexample. Next independent catalog admission/identifiability contract on a bounded real source. Keep fixed acquisition default.
