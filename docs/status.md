@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X596 actual Dory proposal freeze](../runs/X596-dev-001/README.md): pinned runtime restored; 5/5 one-loop and 4/5 two-loop receipts, 2/1 nonempty strict JSON, second depth timed out after 420s. 4,447.2 CPU s total. Five typed source proposals frozen before inference; eight mutation controls, exact receipt replay and two tests. No labels or competence claims. Next independent evaluator-only grading of these five, without tuning or retrying.
+
 - [X595 fresh symbolic cohort](../runs/X595-dev-001/README.md): all 12 public contracts exact, 37 receipts, five source-isolated symbolic inputs (4 identification, 1 sketch), 7 excluded by input type; eight mutants, exact replay and two tests. No reference labels/model inference, disposable runtime absent. Next freeze actual Dory response/baseline protocol and rehydrate pinned backend before any reference access.
 
 - [X594 frozen evaluator comparison](../runs/X594-dev-001/README.md): 6/6 exact conceptual DAGs and skeletons, 25 edges; four exact sketch responses and two conditional conceptual Boolean matches, but both operational HOLD. Nine mutations rejected, exact comparison/audit replay. Public development, no model score. Next preregister fresh source-isolated symbolic tasks and actual model/backend vs typed baseline before opening references.
