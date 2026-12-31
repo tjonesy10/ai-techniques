@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X589 canonical publication identity](../runs/X589-dev-001/README.md): all 85 bibliography hashes match X588; 68/69 DOI records acquired, 77 directories verified, 8 held. Merge 139 directory components to 127; 66 eligible, 8 qualification/12 reserve; six mechanical gates. Replacement split provisional, **no scoring** before actual study scope and rights check. Next qualification row 7 DOI 10.1111/ajps.12504 and subsequent source groups, independent reconstruction before labels.
+
 - [X588 independently authored causal catalog](../runs/X588-dev-001/README.md): 174 CSV/JSON rows, 139 directory components, six mechanical gates, 3 targeted tests. Bibliographic diagnostic on all 85 research directories found 69 distinct declared DOIs, five unresolved, seven duplicate groups, one qualification/reserve collision. **Hold both cohorts for source isolation**; next canonical publication identity and rights checks, then freeze corrected split; no labels or inference.
 
 - [X587 typed estimand identity](../runs/X587-dev-001/README.md): 164/164 correct fixture-confirmed, grammar 122, keywords 34 plus 82 wrong-intent releases (19 numerically equal), all eight substitutions held, six gates and exact two-replay receipts. 36 known intents/432 synthetic bindings; no human burden or autonomy claim. Next separately authored public query-identity source admission, not another synthetic parser sweep.
