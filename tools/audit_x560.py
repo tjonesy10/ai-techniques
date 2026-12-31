@@ -96,7 +96,7 @@ def audit(result):
                 stratum = ":".join(name.split(":")[2:])
                 key = (stratum,arm)
                 s = strata.setdefault(key, {"correct":0,"fallback":0,"row_visits":0,"total":0})
-                s["correct"]+=int(correct); s["fallback"]+=int(fallback); s["row_visits"]+=visits; s["total"]+=1
+                s["correct"]+=int(correct); s["fallback"]+=int(fallback); s["row_visits"]+=int(visits); s["total"]+=1
     gates[0] &= set(result["trace"]) == expected_ids and len(expected_ids)*16 == 576
     for arm, vals in totals.items():
         gates[1] &= all(result["metrics"][arm][f] == v for f,v in vals.items())

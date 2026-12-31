@@ -1,0 +1,288 @@
+{
+  "economies": [
+    {
+      "cpu_ratio": 5.0613720854994515,
+      "gates": [
+        false,
+        false
+      ],
+      "row_savings": -0.08876772280092582
+    },
+    {
+      "cpu_ratio": 5.191553182532521,
+      "gates": [
+        false,
+        false
+      ],
+      "row_savings": -0.08876772280092582
+    }
+  ],
+  "integrity_gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "max_approx_error": 0.3674139659433606,
+  "mutants": 4608,
+  "replays": [
+    {
+      "fixture_cpu": 0.099437098,
+      "metrics": {
+        "exact": {
+          "correct": 576,
+          "cpu": 0.022560940999999973,
+          "cpu_per_correct": 3.916830034722218e-05,
+          "fallback": 0,
+          "row_visits": 1327104,
+          "summary_bytes": 0,
+          "wall": 0.022562596999989637
+        },
+        "frozen": {
+          "correct": 546,
+          "cpu": 0.007785438000000006,
+          "cpu_per_correct": 1.4259043956043966e-05,
+          "fallback": 0,
+          "row_visits": 248832,
+          "summary_bytes": 0,
+          "wall": 0.007788144000016928
+        },
+        "guarded": {
+          "correct": 576,
+          "cpu": 0.11418931699999996,
+          "cpu_per_correct": 0.0001982453420138888,
+          "fallback": 406,
+          "row_visits": 1444908,
+          "summary_bytes": 2949120,
+          "wall": 0.11419541999998728
+        },
+        "routed": {
+          "correct": 567,
+          "cpu": 0.11391373699999999,
+          "cpu_per_correct": 0.00020090606172839504,
+          "fallback": 0,
+          "row_visits": 487980,
+          "summary_bytes": 2949120,
+          "wall": 0.11394046499998467
+        }
+      },
+      "peak_rss_kib": 56908
+    },
+    {
+      "fixture_cpu": 0.11978938099999999,
+      "metrics": {
+        "exact": {
+          "correct": 576,
+          "cpu": 0.024631123000000005,
+          "cpu_per_correct": 4.276236631944445e-05,
+          "fallback": 0,
+          "row_visits": 1327104,
+          "summary_bytes": 0,
+          "wall": 0.024632101000008788
+        },
+        "frozen": {
+          "correct": 546,
+          "cpu": 0.008575613999999981,
+          "cpu_per_correct": 1.5706252747252714e-05,
+          "fallback": 0,
+          "row_visits": 248832,
+          "summary_bytes": 0,
+          "wall": 0.008630729999993036
+        },
+        "guarded": {
+          "correct": 576,
+          "cpu": 0.12787378500000002,
+          "cpu_per_correct": 0.00022200309895833336,
+          "fallback": 406,
+          "row_visits": 1444908,
+          "summary_bytes": 2949120,
+          "wall": 0.12787963300002048
+        },
+        "routed": {
+          "correct": 567,
+          "cpu": 0.10300020100000001,
+          "cpu_per_correct": 0.0001816582028218695,
+          "fallback": 0,
+          "row_visits": 487980,
+          "summary_bytes": 2949120,
+          "wall": 0.10348091399998793
+        }
+      },
+      "peak_rss_kib": 56612
+    }
+  ],
+  "strata": {
+    "clustered:0.01/exact": {
+      "correct": 96,
+      "fallback": 0,
+      "row_visits": 221184,
+      "total": 96
+    },
+    "clustered:0.01/frozen": {
+      "correct": 96,
+      "fallback": 0,
+      "row_visits": 41472,
+      "total": 96
+    },
+    "clustered:0.01/guarded": {
+      "correct": 96,
+      "fallback": 48,
+      "row_visits": 202674,
+      "total": 96
+    },
+    "clustered:0.01/routed": {
+      "correct": 96,
+      "fallback": 0,
+      "row_visits": 81330,
+      "total": 96
+    },
+    "clustered:0.15/exact": {
+      "correct": 96,
+      "fallback": 0,
+      "row_visits": 221184,
+      "total": 96
+    },
+    "clustered:0.15/frozen": {
+      "correct": 93,
+      "fallback": 0,
+      "row_visits": 41472,
+      "total": 96
+    },
+    "clustered:0.15/guarded": {
+      "correct": 96,
+      "fallback": 78,
+      "row_visits": 261042,
+      "total": 96
+    },
+    "clustered:0.15/routed": {
+      "correct": 96,
+      "fallback": 0,
+      "row_visits": 81330,
+      "total": 96
+    },
+    "clustered:1.0/exact": {
+      "correct": 96,
+      "fallback": 0,
+      "row_visits": 221184,
+      "total": 96
+    },
+    "clustered:1.0/frozen": {
+      "correct": 84,
+      "fallback": 0,
+      "row_visits": 41472,
+      "total": 96
+    },
+    "clustered:1.0/guarded": {
+      "correct": 96,
+      "fallback": 78,
+      "row_visits": 261042,
+      "total": 96
+    },
+    "clustered:1.0/routed": {
+      "correct": 96,
+      "fallback": 0,
+      "row_visits": 81330,
+      "total": 96
+    },
+    "shuffled:0.01/exact": {
+      "correct": 96,
+      "fallback": 0,
+      "row_visits": 221184,
+      "total": 96
+    },
+    "shuffled:0.01/frozen": {
+      "correct": 96,
+      "fallback": 0,
+      "row_visits": 41472,
+      "total": 96
+    },
+    "shuffled:0.01/guarded": {
+      "correct": 96,
+      "fallback": 46,
+      "row_visits": 198066,
+      "total": 96
+    },
+    "shuffled:0.01/routed": {
+      "correct": 96,
+      "fallback": 0,
+      "row_visits": 81330,
+      "total": 96
+    },
+    "shuffled:0.15/exact": {
+      "correct": 96,
+      "fallback": 0,
+      "row_visits": 221184,
+      "total": 96
+    },
+    "shuffled:0.15/frozen": {
+      "correct": 93,
+      "fallback": 0,
+      "row_visits": 41472,
+      "total": 96
+    },
+    "shuffled:0.15/guarded": {
+      "correct": 96,
+      "fallback": 78,
+      "row_visits": 261042,
+      "total": 96
+    },
+    "shuffled:0.15/routed": {
+      "correct": 93,
+      "fallback": 0,
+      "row_visits": 81330,
+      "total": 96
+    },
+    "shuffled:1.0/exact": {
+      "correct": 96,
+      "fallback": 0,
+      "row_visits": 221184,
+      "total": 96
+    },
+    "shuffled:1.0/frozen": {
+      "correct": 84,
+      "fallback": 0,
+      "row_visits": 41472,
+      "total": 96
+    },
+    "shuffled:1.0/guarded": {
+      "correct": 96,
+      "fallback": 78,
+      "row_visits": 261042,
+      "total": 96
+    },
+    "shuffled:1.0/routed": {
+      "correct": 90,
+      "fallback": 0,
+      "row_visits": 81330,
+      "total": 96
+    }
+  },
+  "totals": {
+    "exact": {
+      "correct": 576,
+      "fallback": 0,
+      "row_visits": 1327104,
+      "summary_bytes": 0
+    },
+    "frozen": {
+      "correct": 546,
+      "fallback": 0,
+      "row_visits": 248832,
+      "summary_bytes": 0
+    },
+    "guarded": {
+      "correct": 576,
+      "fallback": 406,
+      "row_visits": 1444908,
+      "summary_bytes": 2949120
+    },
+    "routed": {
+      "correct": 567,
+      "fallback": 0,
+      "row_visits": 487980,
+      "summary_bytes": 2949120
+    }
+  }
+}

@@ -19,3 +19,15 @@ When local checkpoints and compatible runtimes are available, use Dory2.0 and In
 ## Implementation candidate: nano-inkling
 
 [Source review and test plan](nano-inkling-review.md): model-specific CUDA runtime with per-visit bounded sliding KV, mapped host experts, frequency-per-byte placement, measured prefill split and verified greedy speculation. Author reports 8.9 s for 256 generated tokens from an 8k prompt on an A100 capped at 8 GB GPU memory versus 17.7 s for llama.cpp; peak host RAM still 18 GiB. Current CPU coordinator cannot run it. First compare exact reference and optimized paths with matched precision, then placement and KV/speculative variants; no paid hardware or downloads initiated.
+
+## December 31: routed chunk reuse and guarded decisions
+
+[ROLM author results](research-scans/2026-12-31-0000.md) address cache
+read bandwidth rather than weight storage and show Dory2.0-4B 90→53 ms
+decode steps at 128K on A100. This is an approximate shared-last-loop
+cache method. [X560](../runs/X560-dev-001/README.md) qualifies a separate
+single-head conservative error bound and exact fallback on synthetic
+query trajectories. Unchecked routing changes nine of 576 decisions;
+guarding recovers all but costs more row visits and fivefold CPU time.
+Do not assume model-wide output equivalence or apply these CPU timings to
+the authors' custom GPU implementation.

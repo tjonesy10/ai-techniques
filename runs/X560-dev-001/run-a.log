@@ -1,0 +1,46 @@
+{
+  "metrics": {
+    "exact": {
+      "cpu": 0.022560940999999973,
+      "wall": 0.022562596999989637,
+      "correct": 576,
+      "fallback": 0,
+      "row_visits": 1327104,
+      "summary_bytes": 0,
+      "cpu_per_correct": 3.916830034722218e-05
+    },
+    "frozen": {
+      "cpu": 0.007785438000000006,
+      "wall": 0.007788144000016928,
+      "correct": 546,
+      "fallback": 0,
+      "row_visits": 248832,
+      "summary_bytes": 0,
+      "cpu_per_correct": 1.4259043956043966e-05
+    },
+    "routed": {
+      "cpu": 0.11391373699999999,
+      "wall": 0.11394046499998467,
+      "correct": 567,
+      "fallback": 0,
+      "row_visits": 487980,
+      "summary_bytes": 2949120,
+      "cpu_per_correct": 0.00020090606172839504
+    },
+    "guarded": {
+      "cpu": 0.11418931699999996,
+      "wall": 0.11419541999998728,
+      "correct": 576,
+      "fallback": 406,
+      "row_visits": 1444908,
+      "summary_bytes": 2949120,
+      "cpu_per_correct": 0.0001982453420138888
+    }
+  },
+  "fixture_cpu": 0.099437098,
+  "peak_rss_kib": 56908
+}
+
+real	0m0.486s
+user	0m0.370s
+sys	0m0.116s

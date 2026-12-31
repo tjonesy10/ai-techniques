@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 558 |
 | `discoveries` | 75 |
-| `runs` | 551 |
+| `runs` | 552 |
 | `preregistrations` | 558 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 558 (9 planned, 61 development completed, 47 held-out completed). Runs: 551 (540 completed, 10 aborted).
+Experiments: 558 (8 planned, 61 development completed, 47 held-out completed). Runs: 552 (541 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -617,4 +617,4 @@ A negative result is retained; it is not a missing experiment.
 | X557 | C | — | Q02 Architecture; Q04 Critical thinking; Q10 Trust and control; Q13 Computation… | Always lexical, selective lexical, all native NLI | Selective frozen neural intent recovery with out-of-catalog controls | completed | not recorded | RUN-X557-heldout-001 |
 | X558 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Full catalog fixture approval; word overlap vs character-trigram advisory menus | Durable verified schema validation with advisory lexical catalog routing | completed | not recorded | RUN-X558-heldout-001 |
 | X559 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Full menu vs two-stage explicit keyword vs prebound keyword (conditional) | Structured schema category clarification and verified publication | completed | not recorded | RUN-X559-heldout-001 |
-| X560 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Sequential exact attention vs frozen output vs routed chunks vs bound-gated exact fallback | Error-bounded routed attention reuse across recurrent passes | planned | — | planned; no run |
+| X560 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Sequential exact attention vs frozen output vs routed chunks vs bound-gated exact fallback | Error-bounded routed attention reuse across recurrent passes | completed | not recorded | RUN-X560-dev-001 |
