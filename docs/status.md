@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X584 durable decision-directed causal evidence](../runs/X584-dev-001/README.md): 832 correct determinate/608 HOLD per arm, exact authorized oracle matched, active reads 1,216 vs 1,472 (−17.39%), single-run CPU −5.73%; 12 interrupted inserts recover and six mutation controls held. All six integrity gates; synthetic complete catalog, no real-world causal inference. Next X585 counterbalance timing and test noisy/missing evidence/outside-family failures; independent pre-release verification.
+
 - [Freehand harness](research-scans/2026-12-31-freehand.md): frontier-model score/cost gains reverse on lower tiers; flexibility in solving strategy, not in permissions, budget or independent verification. No replication. X584 remains next.
 
 - [Recurloop](research-scans/2026-12-31-recurloop.md): separate token/history pathways and finite parallel KV; 400M matched CE needs 0.418x training FLOPs, 1.3B two-pass doubles KV, 93% one-pass H100 rate. Four pinned checkpoints; no license confirmed. [Defensive audit evaluation](research-scans/2026-12-31-cyberplayground.md): independent recall not security completeness. X584 remains next; no reproduction.

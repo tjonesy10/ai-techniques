@@ -1,0 +1,61 @@
+{
+  "metrics": {
+    "active": {
+      "releases": 832,
+      "holds": 608,
+      "reads": 1216,
+      "full_oracle": 832,
+      "per_target": {
+        "X": {
+          "releases": 288,
+          "reads": 384
+        },
+        "Z": {
+          "releases": 288,
+          "reads": 384
+        },
+        "J": {
+          "releases": 256,
+          "reads": 448
+        }
+      },
+      "cpu_s": 0.862301707,
+      "wall_s": 0.875742023999976,
+      "cpu_per_release": 0.0010364203209134615
+    },
+    "fixed": {
+      "releases": 832,
+      "holds": 608,
+      "reads": 1472,
+      "full_oracle": 832,
+      "per_target": {
+        "X": {
+          "releases": 288,
+          "reads": 384
+        },
+        "Z": {
+          "releases": 288,
+          "reads": 576
+        },
+        "J": {
+          "releases": 256,
+          "reads": 512
+        }
+      },
+      "cpu_s": 0.914680727,
+      "wall_s": 0.9288791540000148,
+      "cpu_per_release": 0.001099375873798077
+    }
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "source_reads_reduction": 0.17391304347826086,
+  "adoption": true,
+  "audit_cpu_s": 0.08000336899999999
+}
