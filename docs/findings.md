@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 588 |
 | `discoveries` | 89 |
-| `runs` | 581 |
+| `runs` | 582 |
 | `preregistrations` | 588 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 588 (9 planned, 61 development completed, 47 held-out completed). Runs: 581 (568 completed, 12 aborted).
+Experiments: 588 (8 planned, 61 development completed, 47 held-out completed). Runs: 582 (569 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -647,4 +647,4 @@ A negative result is retained; it is not a missing experiment.
 | X587 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | Keyword global-contrast proposer and conservative controlled grammar; exact typed oracle | Source-certified natural-language estimand identity and typed confirmation | completed | not recorded | RUN-X587-dev-001 |
 | X588 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | Naive row split versus source-connected group exposure boundary | Real-data causal intent catalog group admission | completed | not recorded | RUN-X588-dev-001 |
 | X589 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X588 directory-only connected groups | Canonical causal benchmark publication identity quarantine | completed | not recorded | RUN-X589-dev-001 |
-| X590 | — | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X589 publication-metadata-only admission | Original causal study scope and rights qualification | planned | — | planned; no run |
+| X590 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X589 publication-metadata-only admission | Original causal study scope and rights qualification | completed | not recorded | RUN-X590-dev-001 |

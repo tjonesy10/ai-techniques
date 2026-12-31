@@ -1,6 +1,8 @@
 # Current state and next work
 
-- [18:00 alphaXiv scan](research-scans/2026-12-31-1800.md): MemGist narrowly trails full context only at unequal reasoning budgets; matched full context leads by 6.72 pp. SpillKV still releases stale instructions in 22.2% of small changed-instruction tests; AOD protects continuation state but does not demonstrate equal downstream quality or faster full-KV decoding. No replication. X590 independent primary-source qualification remains next.
+- [X590 original-study qualification](../runs/X590-dev-001/README.md): 7/8 study groups accessible, 2 detailed methods, five archive metadata requests HTTP 403. 0/14 complete scope or exact original dataset identity, 0/8 explicit data rights; 0 admitted, threshold fails. Eight audit mutations rejected, two tests and byte-exact replay pass. No reserve or scoring. Pivot to a smaller separately authored explicitly licensed causal source with independent ground truth.
+
+- [18:00 alphaXiv scan](research-scans/2026-12-31-1800.md): MemGist narrowly trails full context only at unequal reasoning budgets; matched full context leads by 6.72 pp. SpillKV still releases stale instructions in 22.2% of small changed-instruction tests; AOD protects continuation state but does not demonstrate equal downstream quality or faster full-KV decoding. No replication. X590 independent primary-source qualification completed with all rows held.
 
 - [X589 canonical publication identity](../runs/X589-dev-001/README.md): all 85 bibliography hashes match X588; 68/69 DOI records acquired, 77 directories verified, 8 held. Merge 139 directory components to 127; 66 eligible, 8 qualification/12 reserve; six mechanical gates. Replacement split provisional, **no scoring** before actual study scope and rights check. Next qualification row 7 DOI 10.1111/ajps.12504 and subsequent source groups, independent reconstruction before labels.
 
