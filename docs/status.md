@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [08:00 alphaXiv scan](research-scans/2026-12-31-0800.md): memory-based repulsion improves mutable parallel answer slots, not causal autoregressive models; shortest-first beats semantic retention under one fixed token budget. Preserve exact verification and immutable source records; no adoption.
+
 - [X429 live Dec 31 receipt](../runs/X429-calendar-001/README.md): current main 571 report rows, 100 new since Dec 29, zero link/preregistration gaps, exact full/incremental/repeat and three corruption controls. Recomputed 17.51% of rows; CPU 0.244 vs 0.254 s. Dec 30 missed, no backfill; next live Jan 1 07:30–11:30 UTC.
 
 - [X574 candidate inventory leakage](../runs/X574-dev-001/README.md): 32 qualification pairs, 256 candidate records, all 64 sentences match exactly one WordNet 3.1 candidate example, 0/64 exposed after stripping quotes. All six integrity gates, separate full scan/index.sense and four mutants, exact replay. Full gloss is answer-bearing same-origin evidence; no model/gold/assessment score. Next independently annotated non-WordNet-example text source rather than inventory-conditioned GrainWiC claims.
