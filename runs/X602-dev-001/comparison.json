@@ -1,0 +1,64 @@
+{
+  "all_hold_baseline": {
+    "answer_coverage": 0,
+    "graph_coverage": 0,
+    "operational_releases": 0
+  },
+  "mutations_rejected": 15,
+  "rows": [
+    {
+      "answer_status": "hold",
+      "directed_exact": true,
+      "edges_matched": 5,
+      "edges_proposed": 5,
+      "edges_reference": 5,
+      "latent_exact": true,
+      "measured_calibration_only": 2,
+      "measured_main": 2,
+      "measured_reference_available": false,
+      "nodes_exact": true,
+      "observed_exact": true,
+      "operational": "HOLD",
+      "publisher_identifiable": true,
+      "query_exact": null,
+      "scene_id": "scene_000019",
+      "task_id": "counterfactual_identification__identifiable_boolean__ett"
+    },
+    {
+      "answer_status": "hold",
+      "directed_exact": true,
+      "edges_matched": 7,
+      "edges_proposed": 7,
+      "edges_reference": 7,
+      "latent_exact": true,
+      "measured_calibration_only": 3,
+      "measured_main": 4,
+      "measured_reference_available": false,
+      "nodes_exact": true,
+      "observed_exact": true,
+      "operational": "HOLD",
+      "publisher_identifiable": true,
+      "query_exact": null,
+      "scene_id": "scene_000283",
+      "task_id": "counterfactual_identification__identifiable_boolean__nde"
+    },
+    {
+      "answer_status": "correct",
+      "directed_exact": true,
+      "edges_matched": 3,
+      "edges_proposed": 3,
+      "edges_reference": 3,
+      "latent_exact": true,
+      "measured_calibration_only": 1,
+      "measured_main": 2,
+      "measured_reference_available": false,
+      "nodes_exact": true,
+      "observed_exact": true,
+      "operational": "HOLD",
+      "publisher_identifiable": null,
+      "query_exact": null,
+      "scene_id": "scene_000391",
+      "task_id": "causal_sketch__edges_only"
+    }
+  ]
+}

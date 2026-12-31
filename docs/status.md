@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X602 frozen dual-axis evaluation](../runs/X602-dev-001/README.md): 3/3 graphs and conceptual observed/latent masks, 15/15 edges; 1/3 full task answer, two unsupported holds, all operational HOLD; 15 corrupted claims, three regression tests, exact replay. Physical measurement map not independently scored. Six gates; next ATE-enriched remaining singleton cohort selected by public task metadata before interpretation.
+
 - [X601 dual-axis dispatch](../runs/X601-dev-001/README.md): three fresh source hypotheses, 14 named nodes (six calibration-only), one sketch candidate/two unsupported holds. 20 invalid controls, five integrity gates; no ATE tasks so empirical dispatch gate incomplete. Next reference-only evaluation then ATE-enriched fresh cohort selected by public task metadata.
 
 - [X600 frozen causal reference comparison](../runs/X600-dev-001/README.md): 4/4 exact nodes/graphs, 13/13 directed edges, 2/2 adjustment families; conceptual observed 3/4 (calibration-only ambiguity), 1/4 full task coverage and all operational HOLD. 14 invalid controls and three regression tests, exact replay. Next separate conceptual and measured availability and complete bounded task dispatch on fresh scenes; no tuning on scored labels.

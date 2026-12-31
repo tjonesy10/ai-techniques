@@ -1,0 +1,166 @@
+{
+  "evaluator_source": {
+    "blob_sha1": "0cc0297a1ec7dab73d6ee63b3a2d1160f8e4176c",
+    "bytes": 183717,
+    "path": "causalds/grader.py",
+    "sha256": "b36f36413dd4185530dce45dbe9327dc385aeb3ab79fa9d3aa34b1f9a145e75c"
+  },
+  "frozen_sha256": {
+    "bindings.json": "b4b145e073c4379d719debcf6d9be7c428f4fd5af7cf86dcf48a35f2525d8739",
+    "manifest.json": "e8bad280046c4d239d32c8aa51c1d618e1046646b943895c6232f3bfed5c8697"
+  },
+  "references": [
+    {
+      "edges": [
+        [
+          "febf30f2f37e24e156d8d8d39b601bf98a0637fcd138b442f17ba7c9093dcbd8",
+          "c46c3716b794d72097741bbc658db18b3710b00ef32baff65a7cb3beb795ff63"
+        ],
+        [
+          "febf30f2f37e24e156d8d8d39b601bf98a0637fcd138b442f17ba7c9093dcbd8",
+          "3a55eac521f2f98c61ad614cbff480792bebbb9c7fd2dd6629652b323a60441c"
+        ],
+        [
+          "c46c3716b794d72097741bbc658db18b3710b00ef32baff65a7cb3beb795ff63",
+          "3a55eac521f2f98c61ad614cbff480792bebbb9c7fd2dd6629652b323a60441c"
+        ],
+        [
+          "dd5d3e2445a0afb6859c8b1f169cc7b4ed2266f8a2e3e46ffbacb628fd740745",
+          "c46c3716b794d72097741bbc658db18b3710b00ef32baff65a7cb3beb795ff63"
+        ],
+        [
+          "dd5d3e2445a0afb6859c8b1f169cc7b4ed2266f8a2e3e46ffbacb628fd740745",
+          "3a55eac521f2f98c61ad614cbff480792bebbb9c7fd2dd6629652b323a60441c"
+        ]
+      ],
+      "identifiable": true,
+      "latent": [],
+      "nodes": [
+        "febf30f2f37e24e156d8d8d39b601bf98a0637fcd138b442f17ba7c9093dcbd8",
+        "c46c3716b794d72097741bbc658db18b3710b00ef32baff65a7cb3beb795ff63",
+        "dd5d3e2445a0afb6859c8b1f169cc7b4ed2266f8a2e3e46ffbacb628fd740745",
+        "3a55eac521f2f98c61ad614cbff480792bebbb9c7fd2dd6629652b323a60441c"
+      ],
+      "observed": [
+        "febf30f2f37e24e156d8d8d39b601bf98a0637fcd138b442f17ba7c9093dcbd8",
+        "c46c3716b794d72097741bbc658db18b3710b00ef32baff65a7cb3beb795ff63",
+        "dd5d3e2445a0afb6859c8b1f169cc7b4ed2266f8a2e3e46ffbacb628fd740745",
+        "3a55eac521f2f98c61ad614cbff480792bebbb9c7fd2dd6629652b323a60441c"
+      ],
+      "query": null,
+      "scene_id": "scene_000019",
+      "source": {
+        "blob_sha1": "ba7510b17c2b0d48283388dafaa7ebea1a53c5a5",
+        "bytes": 1132967,
+        "path": "data/benchmark/main/scenes_private/scene_000019/ground_truth.json",
+        "sha256": "901a8b7cfa5daa4f09772e9838e9d263a8294eb759d11ce31b7f23766bf4c00c"
+      },
+      "task_id": "counterfactual_identification__identifiable_boolean__ett",
+      "valid_sets": null,
+      "variant": "proxy"
+    },
+    {
+      "edges": [
+        [
+          "22c35161804d06c5d66a4539dad36d4331fb8503bec3df17360055e1d25cf133",
+          "a99315e594aae0bb8a5229f8343a288231acf6e6172e0ced3138b6f2c1217020"
+        ],
+        [
+          "a99315e594aae0bb8a5229f8343a288231acf6e6172e0ced3138b6f2c1217020",
+          "ded146fb1adc06a70c6744fa3df0453a62f13b456f5bcb848c9e97aa868e601f"
+        ],
+        [
+          "a99315e594aae0bb8a5229f8343a288231acf6e6172e0ced3138b6f2c1217020",
+          "bbb003ba8bdc85fe2dbcaedf2c1125822922592557cbbcaab89b4566e80b6d91"
+        ],
+        [
+          "a99315e594aae0bb8a5229f8343a288231acf6e6172e0ced3138b6f2c1217020",
+          "9de70d7f06feb26ff3b501cdd8643d25831f0ac4307f08256ca3f094cabe7d17"
+        ],
+        [
+          "bbb003ba8bdc85fe2dbcaedf2c1125822922592557cbbcaab89b4566e80b6d91",
+          "9de70d7f06feb26ff3b501cdd8643d25831f0ac4307f08256ca3f094cabe7d17"
+        ],
+        [
+          "4c83200c985760924dd6c6491b1cc38e878fbde328286551bf94c45616c3c8c7",
+          "9de70d7f06feb26ff3b501cdd8643d25831f0ac4307f08256ca3f094cabe7d17"
+        ],
+        [
+          "43251d6eb1b9abd0491561e302c9eca0e27e411205035e66bccb5e249e764658",
+          "9de70d7f06feb26ff3b501cdd8643d25831f0ac4307f08256ca3f094cabe7d17"
+        ]
+      ],
+      "identifiable": true,
+      "latent": [],
+      "nodes": [
+        "22c35161804d06c5d66a4539dad36d4331fb8503bec3df17360055e1d25cf133",
+        "a99315e594aae0bb8a5229f8343a288231acf6e6172e0ced3138b6f2c1217020",
+        "ded146fb1adc06a70c6744fa3df0453a62f13b456f5bcb848c9e97aa868e601f",
+        "bbb003ba8bdc85fe2dbcaedf2c1125822922592557cbbcaab89b4566e80b6d91",
+        "9de70d7f06feb26ff3b501cdd8643d25831f0ac4307f08256ca3f094cabe7d17",
+        "4c83200c985760924dd6c6491b1cc38e878fbde328286551bf94c45616c3c8c7",
+        "43251d6eb1b9abd0491561e302c9eca0e27e411205035e66bccb5e249e764658"
+      ],
+      "observed": [
+        "22c35161804d06c5d66a4539dad36d4331fb8503bec3df17360055e1d25cf133",
+        "a99315e594aae0bb8a5229f8343a288231acf6e6172e0ced3138b6f2c1217020",
+        "ded146fb1adc06a70c6744fa3df0453a62f13b456f5bcb848c9e97aa868e601f",
+        "bbb003ba8bdc85fe2dbcaedf2c1125822922592557cbbcaab89b4566e80b6d91",
+        "9de70d7f06feb26ff3b501cdd8643d25831f0ac4307f08256ca3f094cabe7d17",
+        "4c83200c985760924dd6c6491b1cc38e878fbde328286551bf94c45616c3c8c7",
+        "43251d6eb1b9abd0491561e302c9eca0e27e411205035e66bccb5e249e764658"
+      ],
+      "query": null,
+      "scene_id": "scene_000283",
+      "source": {
+        "blob_sha1": "8ad8e34e273eb46df1126eaa9efd531fcf951354",
+        "bytes": 1325801,
+        "path": "data/benchmark/main/scenes_private/scene_000283/ground_truth.json",
+        "sha256": "6c0e2cf3d193c1cec3a6b36bfd90024ac2a8c8aca6cf1df8e3abcea104fd7411"
+      },
+      "task_id": "counterfactual_identification__identifiable_boolean__nde",
+      "valid_sets": null,
+      "variant": "proxy"
+    },
+    {
+      "edges": [
+        [
+          "14db3ffe02575dbc409782d8b5a40d80908a68e42dd826beda65f9fe37e37a2d",
+          "10361d905380273180a27f22bbf17fd2eac6a1a9440c1ad2dac0c432d9d2abee"
+        ],
+        [
+          "14db3ffe02575dbc409782d8b5a40d80908a68e42dd826beda65f9fe37e37a2d",
+          "e83e9a7e1f4c6aa02e622cb65bba4543eb5c16b2075d903b4fb8a59afd5e2168"
+        ],
+        [
+          "10361d905380273180a27f22bbf17fd2eac6a1a9440c1ad2dac0c432d9d2abee",
+          "e83e9a7e1f4c6aa02e622cb65bba4543eb5c16b2075d903b4fb8a59afd5e2168"
+        ]
+      ],
+      "identifiable": null,
+      "latent": [],
+      "nodes": [
+        "14db3ffe02575dbc409782d8b5a40d80908a68e42dd826beda65f9fe37e37a2d",
+        "10361d905380273180a27f22bbf17fd2eac6a1a9440c1ad2dac0c432d9d2abee",
+        "e83e9a7e1f4c6aa02e622cb65bba4543eb5c16b2075d903b4fb8a59afd5e2168"
+      ],
+      "observed": [
+        "14db3ffe02575dbc409782d8b5a40d80908a68e42dd826beda65f9fe37e37a2d",
+        "10361d905380273180a27f22bbf17fd2eac6a1a9440c1ad2dac0c432d9d2abee",
+        "e83e9a7e1f4c6aa02e622cb65bba4543eb5c16b2075d903b4fb8a59afd5e2168"
+      ],
+      "query": null,
+      "scene_id": "scene_000391",
+      "source": {
+        "blob_sha1": "c96583ceae24efd156b4884a32ce3c84c160dfd9",
+        "bytes": 762702,
+        "path": "data/benchmark/main/scenes_private/scene_000391/ground_truth.json",
+        "sha256": "bbd75402559e55041adc6942cf4bdd5d685dd7c75709f9674454ffa37c60146d"
+      },
+      "task_id": "causal_sketch__edges_only",
+      "valid_sets": null,
+      "variant": "proxy"
+    }
+  ],
+  "revision": "b1d8abbc1bc1c54d3e7aaa33a504070e883b7da2"
+}
