@@ -101,3 +101,44 @@ if __name__=='__main__':
     folder=Path(sys.argv[1]);a=json.loads(Path(sys.argv[2]).read_text());b=json.loads(Path(sys.argv[3]).read_text())
     if a!=b:raise ValueError('replay')
     print(json.dumps(audit(folder,a),indent=2,sort_keys=True))
+
+def audit_gold(folder,cohort,result):
+    """Recount selected gold by scanning exact keys; no producer scorer."""
+    gold_path=folder/'ALLamended.gold.key.txt'
+    raw=gold_path.read_bytes()
+    ident=result['gold']
+    if (len(raw),hashlib.sha256(raw).hexdigest(),hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()) != (ident['bytes'],ident['sha256'],ident['git_blob']) or ident['bytes']!=231738 or ident['git_blob']!='de5bbff78a903817b67291ee1cbdfa7048d24231':
+        raise ValueError('gold pin')
+    selected={r['id']:r for r in cohort['rows']}
+    gold={}
+    for line in raw.splitlines():
+        fields=line.decode('ascii').split()
+        if fields[0] in gold:raise ValueError('duplicate gold')
+        gold[fields[0]]=set(fields[1:])
+    keys={k for i in selected for k in gold[i]}
+    offsets={}
+    with tarfile.open(folder/'wn.tar.gz','r:gz') as tar:
+        for line in tar.extractfile('dict/index.sense'):
+            k,o,*_=line.decode().split()
+            if k in keys:offsets[k]=int(o)
+    actual, _=read(folder/'ALLamended.data.xml')
+    selected_targets={i:(l,p) for _,i,l,p,*_ in actual if i in selected}
+    expected=[]
+    for r in cohort['rows']:
+        i=r['id'];l,p=selected_targets[i]
+        for k in gold[i]:
+            if k.split('%')[0]!=l or not k.startswith(l+'%'+{'NOUN':'1','VERB':'2'}[p]):raise ValueError('label binding')
+        allowed=[j for j,o in enumerate(r['menu_offsets']) if o in {offsets[k] for k in gold[i]}]
+        if not allowed:raise ValueError('label missing')
+        expected.append({'id':i,'allowed_choices':allowed,'first_correct':0 in allowed,'lexical_correct':r['lexical_choice'] in allowed})
+    def verify(v):
+        if v['rows']!=expected or v['all_gold_rows']!=len(gold) or           v['first_correct']!=sum(r['first_correct'] for r in expected) or           v['lexical_correct']!=sum(r['lexical_correct'] for r in expected) or           v['ambiguous']!=sum(len(r['allowed_choices'])>1 for r in expected):raise ValueError('gold result')
+    verify(result)
+    rejected=[]
+    for name,fn in [('wrong_gold_choice',lambda v:v['rows'][0].update(allowed_choices=[1-v['rows'][0]['allowed_choices'][0]])),
+                    ('wrong_baseline',lambda v:v.update(first_correct=v['first_correct']+1))]:
+        m=deepcopy(result);fn(m)
+        try:verify(m)
+        except ValueError:rejected.append(name)
+        else:raise AssertionError(name)
+    return {'recounted_gold':len(expected),'first_correct':result['first_correct'],'lexical_correct':result['lexical_correct'],'mutants_rejected':rejected}

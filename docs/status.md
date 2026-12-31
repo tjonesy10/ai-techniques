@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X576 binary discourse cohort](../runs/X576-dev-001/README.md): all six integrity gates, 630 eligible binary menus, 16 document/lemma/sentence-disjoint rows, 32 independently reconstructed prompt hashes, 4,917 gold IDs and 16 exact memberships, seven corruption controls. First sense 14/16, lexical 9/16. No model score; fixed next gate requires 16/16 both orders. Reserve 42D, no label-selected exclusions.
+
 - [X575 independent discourse menu admission](../runs/X575-dev-001/README.md): 4,051 ALLamended and 308 42D noun/verb targets, complete polysemous menus; one exact full-gloss match in ALL, zero prefix matches and zero cross-source sentence overlap. 1,642 menus independently recounted; five mutants rejected. Frozen 32-document gate fails (ALL has 23 documents); no cohort or scores. Next preregister smaller development-only qualification or new source; reserve 42D challenge.
 
 - [08:00 alphaXiv scan](research-scans/2026-12-31-0800.md): memory-based repulsion improves mutable parallel answer slots, not causal autoregressive models; shortest-first beats semantic retention under one fixed token budget. Preserve exact verification and immutable source records; no adoption.

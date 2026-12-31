@@ -1,0 +1,57 @@
+[
+  {
+    "command": [
+      "tools.x576_wsd_cohort",
+      "prepare",
+      "/tmp/x576",
+      "runs/X576-dev-001/cohort.json"
+    ],
+    "cpu_s": 1.034112,
+    "wall_s": 1.0347961650000173,
+    "peak_child_rss_kib": 86424
+  },
+  {
+    "command": [
+      "tools.x576_wsd_cohort",
+      "prepare",
+      "/tmp/x576",
+      "/tmp/x576/reverse.json",
+      "--reverse"
+    ],
+    "cpu_s": 0.829434,
+    "wall_s": 0.8302431730000137,
+    "peak_child_rss_kib": 86424
+  },
+  {
+    "command": [
+      "tools.audit_x576",
+      "/tmp/x576",
+      "runs/X576-dev-001/cohort.json",
+      "/tmp/x576/reverse.json"
+    ],
+    "cpu_s": 1.083132,
+    "wall_s": 1.0840062820000185,
+    "peak_child_rss_kib": 86424
+  },
+  {
+    "command": [
+      "tools.x576_wsd_cohort",
+      "gold",
+      "/tmp/x576",
+      "runs/X576-dev-001/gold-audit.json",
+      "runs/X576-dev-001/cohort.json"
+    ],
+    "cpu_s": 2.818221,
+    "wall_s": 2.8228126979999786,
+    "peak_child_rss_kib": 124836,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "tools.audit_x576.audit_gold"
+    ],
+    "cpu_s": 1.00116675,
+    "wall_s": 1.0166790119999973,
+    "peak_rss_kib": 19628
+  }
+]
