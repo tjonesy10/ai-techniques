@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [20:00 alphaXiv scan](research-scans/2026-12-31-2000.md): COAL reduces loop and cache work on diffusion models; depth-specific weight edits require all-exit checks; Mindfall warm injection roughly matches exact warm-prefix hits, not cold-prefill speedup. No replication. X594 evaluator-only comparison next.
+
 - [X593 public graph reconstruction](../runs/X593-dev-001/README.md): six source-bound proposals, 25 nodes/25 edges, four sketches and two operational holds; 18 receipts, nine mutants, exact replay. Two conditional conceptual identification judgments retained separately from proxy-observation adequacy. No grading/inference. Next freeze evaluator-only comparison against fixed proposals; no semantic accuracy claimed.
 
 - [X592 CausalDS task contracts](../runs/X592-dev-001/README.md): 12/12 exact official-exam public contracts, 6 symbolic graph candidates (4 sketch, 2 counterfactual identification), 13 verified receipts, seven mutants and three tests. Shared exam file transported nonqualification prompts but only selected rows projected; no grades, tables or model. Next preregister independent public-story graph/intent audit, then evaluator-only reference comparison; hold ambiguity and missing evidence.

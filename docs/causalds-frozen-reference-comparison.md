@@ -1,0 +1,7 @@
+# X594: Compare frozen public graph proposals to evaluator-only references
+
+Use exactly six fixed X593 proposals (SHA256 999ffc00d633209c34d882dd8c42dc6954f58aa2f44088d078dad120efc7e1d4), upstream revision b1d8abbc1bc1c54d3e7aaa33a504070e883b7da2. No reserve, labels outside selected tasks, tables, training or model calls.
+
+Before acquiring evaluator fields, read pinned evaluator source, establish exact task semantics, and identify reference paths. Acquire only six scenes and exact task IDs, retain source receipts, project necessary evaluator fields, and never execute third-party code. If no admissible reference yields the task answer, HOLD rather than infer from proposal. Compare conceptual DAG directed edges and skeletons by exact node identity (explicitly record mapping and source); separately compare the requested output type: directed edges, undirected skeleton or conditional conceptual identifiability. Keep operational proxy adequacy and holds separate, not awarded benchmark correctness. Report missing/extra edges and mismatch reasons. Never change X593 proposals. No model-performance, independent holdout or causal-world truth claim.
+
+Gates: unchanged proposal hash, exact source identity and selected task scope, explicit reference semantics for all six or HOLD, independent mechanical recomputation of matches, reject six deliberately invalid reference/mapping/score receipts, byte-identical replay. Report counts even if low. Budget 12 minutes / 60 CPU seconds. No power, paid compute, or external code execution.
