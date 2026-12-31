@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 566 |
 | `discoveries` | 77 |
-| `runs` | 559 |
+| `runs` | 560 |
 | `preregistrations` | 566 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 566 (9 planned, 61 development completed, 47 held-out completed). Runs: 559 (547 completed, 11 aborted).
+Experiments: 566 (8 planned, 61 development completed, 47 held-out completed). Runs: 560 (548 completed, 11 aborted).
 
 ## Negative and cautionary results
 
@@ -625,4 +625,4 @@ A negative result is retained; it is not a missing experiment.
 | X565 | C | — | Q02 Architecture; Q11 Robustness; Q13 Computational and operational efficiency;… | Explicit coordinate conversion plus original fitted head | Affine revision compilation into actual fitted heads | completed | not recorded | RUN-X565-dev-001 |
 | X566 | C | — | Q03 Memory; Q07 Persistent work; Q11 Robustness; Q13 Computational and operatio… | Deterministic question-row parity split | LongMemEval-V2 haystack independence audit | completed | not recorded | RUN-X566-dev-001 |
 | X567 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q19 Frozen-weight model and… | Check-before-only proposal publication (isolated fixture) | Compiled specialist transactional publication fence | completed | not recorded | RUN-X567-dev-001 |
-| X568 | — | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Exact dictionary and stale initial dictionary, with independent SQLite source oracle | Source-admitted recurrent SPDX identifier specialist | planned | — | planned; no run |
+| X568 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Exact dictionary and stale initial dictionary, with independent SQLite source oracle | Source-admitted recurrent SPDX identifier specialist | completed | not recorded | RUN-X568-dev-001 |

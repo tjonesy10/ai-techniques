@@ -100,3 +100,9 @@ before the lock and scope/epoch/depth/transform are reread at local commit.
 Four stale writes prevented and four actual exits recovered per replay.
 Synthetic authority only; Rust/Lean correspondence and real text semantics
 are still separate obligations. Preserve immutable historical receipts.
+
+[X568 source-admitted identifier specialist](../runs/X568-dev-001/README.md)
+integrates genuine SPDX release blobs with a derived recurrent bank and
+transactional current/historical receipts. Source/revision checking is
+useful independent of computation choice; direct dictionary wins CPU.
+No natural-language or economic adoption.

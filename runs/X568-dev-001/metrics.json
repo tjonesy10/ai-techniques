@@ -1,0 +1,129 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "economic_eligible": false,
+  "canonical_sha256": "4e3c8c1d32d3c4b8fbc629098fd98d12bcee3986224435620487ed87bab023a8",
+  "stats": {
+    "wrong_stale": 69,
+    "queries": 8685,
+    "exits": 6,
+    "mutants": 39,
+    "stale": 61,
+    "unchanged": 32,
+    "changed": 29
+  },
+  "stored": 8691,
+  "sources": [
+    {
+      "version": "3.27.0",
+      "source": "157789ba91984aecba5c67b84168dbbd41a235b910a7569aa64bf42a88b24290",
+      "bank": "073c8970da37cf31521005c284fb33e3a09baf59bd1012543e9f42d8cb516e50",
+      "structure": "5c20651e3a922f1eb39cf1ed2fc71a2a5bf99195700725d8d3e8cc97ae85f180",
+      "prefixes": 4507,
+      "rows": 699,
+      "weight_array_bytes": 1226156
+    },
+    {
+      "version": "3.28.0",
+      "source": "f728c534d8bd1044fc515a2ddb2292be99559021d830bfa3281be0bcd36302ee",
+      "bank": "0b0407f3df63c886d0d6c8dc5f75c942ba2e449df507f3fcf778086a37d8efdf",
+      "structure": "474ed697b32081d69ea0d6620b53f65760cb0dc3d6f55ec58017d4cb64a33145",
+      "prefixes": 4790,
+      "rows": 727,
+      "weight_array_bytes": 1303132
+    },
+    {
+      "version": "3.29.0",
+      "source": "47d1cc681abe31166b342b6cc4aab13a6ba8ea5c48794697fe3bf8b1dbaf509a",
+      "bank": "57df797a26500f4eefc555a1c47a5653329ca51d474a42e7aa26258516eaeebf",
+      "structure": "fdc9b5772721b58a95a2a4bab0593c49695362a80ed3b5b3a15cdd6ed5e77952",
+      "prefixes": 4898,
+      "rows": 740,
+      "weight_array_bytes": 1332508
+    }
+  ],
+  "queries_per_release": 2895,
+  "runs": [
+    {
+      "timings": {
+        "3.27.0": {
+          "acquisition_cpu": 0.0055402170000000694,
+          "direct_build_cpu": 1.719599999994159e-05,
+          "direct_query_cpu": 0.0024447290000000343,
+          "bank_build_cpu": 0.04934551900000006,
+          "bank_query_cpu": 0.510020606,
+          "publication_including_controls_cpu": 0.322718646,
+          "direct_metadata_bytes": 40166
+        },
+        "3.28.0": {
+          "acquisition_cpu": 0.004799403000000035,
+          "direct_build_cpu": 0.0001449659999999131,
+          "direct_query_cpu": 0.0007742320000001524,
+          "bank_build_cpu": 0.05430928699999993,
+          "bank_query_cpu": 0.39609935399999996,
+          "publication_including_controls_cpu": 0.19571742800000003,
+          "direct_metadata_bytes": 41937
+        },
+        "3.29.0": {
+          "acquisition_cpu": 0.004541740000000072,
+          "direct_build_cpu": 6.285400000027863e-05,
+          "direct_query_cpu": 0.0005213660000000786,
+          "bank_build_cpu": 0.08498110099999989,
+          "bank_query_cpu": 0.4518435319999998,
+          "publication_including_controls_cpu": 0.28798848500000007,
+          "direct_metadata_bytes": 42750
+        }
+      },
+      "direct_total_cpu": 0.003965343000000399,
+      "recurrent_total_cpu": 1.5465993989999998,
+      "cpu": 2.411832382,
+      "child_cpu": 0.059149,
+      "wall": 2.444803643,
+      "rss_kib": 59216
+    },
+    {
+      "timings": {
+        "3.27.0": {
+          "acquisition_cpu": 0.0053925569999999645,
+          "direct_build_cpu": 1.3710000000055622e-05,
+          "direct_query_cpu": 0.0008854980000000401,
+          "bank_build_cpu": 0.04181116499999993,
+          "bank_query_cpu": 0.44255711900000005,
+          "publication_including_controls_cpu": 0.25631716300000007,
+          "direct_metadata_bytes": 40166
+        },
+        "3.28.0": {
+          "acquisition_cpu": 0.004002728000000011,
+          "direct_build_cpu": 0.0001025319999998775,
+          "direct_query_cpu": 0.0005219770000000068,
+          "bank_build_cpu": 0.04337268899999991,
+          "bank_query_cpu": 0.4555010049999999,
+          "publication_including_controls_cpu": 0.24372749399999982,
+          "direct_metadata_bytes": 41937
+        },
+        "3.29.0": {
+          "acquisition_cpu": 0.005380288000000011,
+          "direct_build_cpu": 4.403499999972027e-05,
+          "direct_query_cpu": 0.0005074460000003,
+          "bank_build_cpu": 0.07582471700000015,
+          "bank_query_cpu": 0.348347011,
+          "publication_including_controls_cpu": 0.17187614099999982,
+          "direct_metadata_bytes": 42750
+        }
+      },
+      "direct_total_cpu": 0.0020751980000000003,
+      "recurrent_total_cpu": 1.4074137059999998,
+      "cpu": 2.136290087,
+      "child_cpu": 0.039518,
+      "wall": 2.16098750499998,
+      "rss_kib": 59396
+    }
+  ],
+  "audit_cpu": 0.366584898
+}
