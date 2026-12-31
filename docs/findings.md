@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 570 |
 | `discoveries` | 78 |
-| `runs` | 563 |
+| `runs` | 564 |
 | `preregistrations` | 570 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 570 (9 planned, 61 development completed, 47 held-out completed). Runs: 563 (550 completed, 12 aborted).
+Experiments: 570 (8 planned, 61 development completed, 47 held-out completed). Runs: 564 (551 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -629,4 +629,4 @@ A negative result is retained; it is not a missing experiment.
 | X569 | D | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Direct strict pointer decoder and independent patch interpreter plus publisher conformance labels | Recurrent source-address compiler for compositional JSON Patch | completed | not recorded | RUN-X569-dev-001 |
 | X570 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q13 Computational and operat… | Direct strict pointer decoder and independent patch interpreter plus publisher conformance labels | Quarantined external patch rows and recurrent source-address compiler | completed | not recorded | RUN-X570-dev-001 |
 | X571 | C | — | Q02 Architecture; Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q13 C… | Direct strict pointer decoder in same durable engine, independent immutable reference | Durable atomic source-addressed patch batches | completed | not recorded | RUN-X571-dev-001 |
-| X572 | — | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Independent pairwise graph/BFS vs inverted-index union | GrainWiC lexical-sense source qualification | planned | — | planned; no run |
+| X572 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Independent pairwise graph/BFS vs inverted-index union | GrainWiC lexical-sense source qualification | completed | not recorded | RUN-X572-dev-001 |

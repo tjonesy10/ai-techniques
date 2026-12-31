@@ -1,6 +1,8 @@
 # Current state and next work
 
-- [06:00 alphaXiv scan](research-scans/2026-12-31-0600.md): DynaCAST matched recurrent-state objective improves long-horizon scores but expensive and public toy-only artifact; Loop.xpu marginal cost beats maximizing speculative commits on mobile NPU; residual closure is contract-relative theory. [X572 preregistered](grainwic-source-admission.md) fresh lexical-sense source groups before model competence scoring.
+- [X572 GrainWiC source admission](../runs/X572-dev-001/README.md): six gates, 3,981 unique pairs/937 normalized cross-config exposure components, one bad offset/one duplicate; both 32+32 frozen fine cohorts disjoint. All 1,402 coarse parity test rows and 141/581 fine share training components in their own config. No labels consumed for selection or model result. Next freeze actual Dory lexical-sense competence on qualification only; no weight change without competence or gold definitions as hints.
+
+- [06:00 alphaXiv scan](research-scans/2026-12-31-0600.md): DynaCAST matched recurrent-state objective improves long-horizon scores but expensive and public toy-only artifact; Loop.xpu marginal cost beats maximizing speculative commits on mobile NPU; residual closure is contract-relative theory. [X572](grainwic-source-admission.md) fresh lexical-sense source groups admitted before model competence scoring.
 
 - [X571 durable atomic patch batches](../runs/X571-dev-001/README.md): six gates on same 42 public typed cases; 29 exact settlements, 13 source error holds, 731 malformed controls and 43 active revision holds per arm/replay. Failed staged prefix never publishes; four actual exits per arm/replay reconcile identical receipts. CPU direction reverses with arm order; no recurrent adoption. Next fresh model-dependent task and typed cross-source dependencies.
 
