@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 581 |
+| `experiments` | 582 |
 | `discoveries` | 87 |
 | `runs` | 575 |
-| `preregistrations` | 581 |
+| `preregistrations` | 582 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 581 (8 planned, 61 development completed, 47 held-out completed). Runs: 575 (562 completed, 12 aborted).
+Experiments: 582 (9 planned, 61 development completed, 47 held-out completed). Runs: 575 (562 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -641,3 +641,4 @@ A negative result is retained; it is not a missing experiment.
 | X581 | C | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Pinned publisher qualification answers after label-blind reconstruction | Qualification-only independent CLadder causal label reconstruction | completed | not recorded | RUN-X581-dev-001 |
 | X582 | C | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Association-as-causation and always-HOLD | Matched causal twins and counterfactual text perturbations | completed | not recorded | RUN-X582-dev-001 |
 | X583 | C | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Exact typed enumerator, association shortcut and always-HOLD | Actual Dory loop-depth causal twin qualification | completed | not recorded | RUN-X583-dev-001 |
+| X584 | — | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Fixed-order two-read exact consensus, full authorized evidence, always HOLD, true-world oracle | Durable decision-directed causal evidence acquisition | planned | — | planned; no run |
