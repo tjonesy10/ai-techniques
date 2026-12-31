@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [Recurloop](research-scans/2026-12-31-recurloop.md): separate token/history pathways and finite parallel KV; 400M matched CE needs 0.418x training FLOPs, 1.3B two-pass doubles KV, 93% one-pass H100 rate. Four pinned checkpoints; no license confirmed. [Defensive audit evaluation](research-scans/2026-12-31-cyberplayground.md): independent recall not security completeness. X584 remains next; no reproduction.
+
 - [SMAT review](research-scans/2026-12-31-smat.md): dynamic peer teams beat independent union on four of five selected ProgramBench tasks; mutable board reduces obsolete claim retrieval; high-budget local SMT result not official competition reproduction. Test bounded 2–8 workers, preserve lease/revision authority. No replication; X584 next.
 
 - [Dedicated memory writer](research-scans/2026-12-31-memory-writer.md): specialized 9B writers improve private development scores, efficient mode uses 52.1% fewer serialized tokens with QA loss; preliminary 0.8B lead. Add-only records require independent lifecycle, source and permissions checks. No replication.
