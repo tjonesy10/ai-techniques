@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 591 |
 | `discoveries` | 89 |
-| `runs` | 584 |
+| `runs` | 585 |
 | `preregistrations` | 591 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 591 (9 planned, 61 development completed, 47 held-out completed). Runs: 584 (571 completed, 12 aborted).
+Experiments: 591 (8 planned, 61 development completed, 47 held-out completed). Runs: 585 (572 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -650,4 +650,4 @@ A negative result is retained; it is not a missing experiment.
 | X590 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X589 publication-metadata-only admission | Original causal study scope and rights qualification | completed | not recorded | RUN-X590-dev-001 |
 | X591 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X590 original-study qualification failed; no executable reference cohort | CausalDS public source boundary qualification | completed | not recorded | RUN-X591-dev-001 |
 | X592 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X591 verified public story/schema identity only | CausalDS public exam contract isolation | completed | not recorded | RUN-X592-dev-001 |
-| X593 | — | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X592 metadata-only symbolic candidate isolation | CausalDS public graph and intent reconstruction | planned | — | planned; no run |
+| X593 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X592 metadata-only symbolic candidate isolation | CausalDS public graph and intent reconstruction | completed | not recorded | RUN-X593-dev-001 |

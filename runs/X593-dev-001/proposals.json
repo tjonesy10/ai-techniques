@@ -1,0 +1,471 @@
+[
+  {
+    "disposition": "HOLD",
+    "edges": [
+      {
+        "line": 3,
+        "source": "Contact with Rabid Animal",
+        "target": "Rabies Virus Infection"
+      },
+      {
+        "line": 5,
+        "source": "Rabies Virus Infection",
+        "target": "Hydrophobia Symptom"
+      }
+    ],
+    "estimand": {
+      "conditional_conceptual_identifiable": true,
+      "kind": "nde",
+      "mediators": [
+        "Rabies Virus Infection"
+      ],
+      "x": "Contact with Rabid Animal",
+      "x0": 0,
+      "x1": 1,
+      "y": "Hydrophobia Symptom"
+    },
+    "notes": "Conceptual chain implies zero NDE if graph is complete and exclusion holds; observed exposure has only proxy columns. Do not conflate conceptual distribution with observed proxy distribution.",
+    "observation_columns": {
+      "Contact with Rabid Animal": [
+        "Contact with Rabid Animal1",
+        "Contact with Rabid Animal2",
+        "Contact with Rabid Animal3",
+        "Contact with Rabid Animal4",
+        "Contact with Rabid Animal5",
+        "Contact with Rabid Animal6",
+        "Contact with Rabid Animal7",
+        "Contact with Rabid Animal8",
+        "Contact with Rabid Animal9"
+      ],
+      "Hydrophobia Symptom": [
+        "Hydrophobia Symptom"
+      ],
+      "Rabies Virus Infection": [
+        "Rabies Virus Infection"
+      ]
+    },
+    "output_variant": "identifiable_boolean",
+    "public_projection_sha256": "20dbac6e722498407041391544bc1453f1f7d675c87758e5c75523f2e5ad2379",
+    "response": null,
+    "scene_id": "scene_000089",
+    "source_digests": {
+      "data/benchmark/main/scenes/scene_000089/story.md": "4290fddb6f28ce750ae9465fca9fc2dc496d02ca85b04c1da01075e8ab79fed8",
+      "data/benchmark/main/scenes/scene_000089/variants/proxy/schema.json": "ee6b76aa0884c63abd8dfc289aedd6d2d7d05c759f5114ee4f67158396c5ecbe",
+      "data/benchmark/main/scenes/scene_000089/variants/proxy/tasks.json": "e22ab0d4842548037aefe45e22fd317d453eef3b5cdb8a64f9c8d5da4abe68e7"
+    },
+    "task_digest": "d31a2d118346fae3c29c99766ad3a0ece0d1e83840eb02196312124a0a31cc15",
+    "task_id": "counterfactual_identification__identifiable_boolean__nde",
+    "variables": {
+      "Contact with Rabid Animal": "proxy_only",
+      "Hydrophobia Symptom": "direct",
+      "Rabies Virus Infection": "direct"
+    }
+  },
+  {
+    "disposition": "PROPOSE",
+    "edges": [
+      {
+        "line": 5,
+        "source": "Annual Precipitation Deficit",
+        "target": "Hydrological Drought Occurrence"
+      },
+      {
+        "line": 5,
+        "source": "Watershed Groundwater Storage Capacity",
+        "target": "Hydrological Drought Occurrence"
+      },
+      {
+        "line": 7,
+        "source": "Watershed Groundwater Storage Capacity",
+        "target": "Severe Municipal Water Shortage"
+      },
+      {
+        "line": 7,
+        "source": "Hydrological Drought Occurrence",
+        "target": "Severe Municipal Water Shortage"
+      }
+    ],
+    "estimand": null,
+    "notes": "Hidden capacity retained; no direct precipitation-to-shortage edge asserted.",
+    "observation_columns": {
+      "Annual Precipitation Deficit": [
+        "Annual Precipitation Deficit1",
+        "Annual Precipitation Deficit2"
+      ],
+      "Hydrological Drought Occurrence": [
+        "Hydrological Drought Occurrence1",
+        "Hydrological Drought Occurrence2",
+        "Hydrological Drought Occurrence3",
+        "Hydrological Drought Occurrence4",
+        "Hydrological Drought Occurrence5",
+        "Hydrological Drought Occurrence6",
+        "Hydrological Drought Occurrence7",
+        "Hydrological Drought Occurrence8"
+      ],
+      "Severe Municipal Water Shortage": [
+        "Severe Municipal Water Shortage"
+      ],
+      "Watershed Groundwater Storage Capacity": []
+    },
+    "output_variant": "edges_only",
+    "public_projection_sha256": "e3dbed7bcda4d492b665b8c7e14c881e67d031aac845c2e068e92c1a96e14bec",
+    "response": {
+      "edges": [
+        {
+          "from": "Annual Precipitation Deficit",
+          "to": "Hydrological Drought Occurrence"
+        },
+        {
+          "from": "Watershed Groundwater Storage Capacity",
+          "to": "Hydrological Drought Occurrence"
+        },
+        {
+          "from": "Watershed Groundwater Storage Capacity",
+          "to": "Severe Municipal Water Shortage"
+        },
+        {
+          "from": "Hydrological Drought Occurrence",
+          "to": "Severe Municipal Water Shortage"
+        }
+      ]
+    },
+    "scene_id": "scene_000650",
+    "source_digests": {
+      "data/benchmark/main/scenes/scene_000650/story.md": "3a2895fe90dbbc07303327eaad07d2634733051d81848889c64d3c34c83286cc",
+      "data/benchmark/main/scenes/scene_000650/variants/proxy/schema.json": "a0af8e8b805df50bc4272299129903bdbc3a522aece71b9267ea7d3ffecbc32e",
+      "data/benchmark/main/scenes/scene_000650/variants/proxy/tasks.json": "dea9e4ca0e0144a3d61ad6dab27d15813b79cef33b1bedf0886c77f1038f0b6b"
+    },
+    "task_digest": "0bd31bfe1516874ee16b50ac05a7de8dc11a199dc8b557d590e86029e5a06e4e",
+    "task_id": "causal_sketch__edges_only",
+    "variables": {
+      "Annual Precipitation Deficit": "proxy_only",
+      "Hydrological Drought Occurrence": "proxy_only",
+      "Severe Municipal Water Shortage": "direct",
+      "Watershed Groundwater Storage Capacity": "latent"
+    }
+  },
+  {
+    "disposition": "PROPOSE",
+    "edges": [
+      {
+        "line": 5,
+        "source": "Pathogen Inoculum Size",
+        "target": "Intestinal Pathophysiology Burden"
+      },
+      {
+        "line": 5,
+        "source": "Host Mucosal Immunity",
+        "target": "Intestinal Pathophysiology Burden"
+      },
+      {
+        "line": 7,
+        "source": "Host Mucosal Immunity",
+        "target": "Acute Diarrhea Occurrence"
+      },
+      {
+        "line": 7,
+        "source": "Intestinal Pathophysiology Burden",
+        "target": "Acute Diarrhea Occurrence"
+      }
+    ],
+    "estimand": null,
+    "notes": "Return undirected adjacencies only, retaining hidden immunity.",
+    "observation_columns": {
+      "Acute Diarrhea Occurrence": [
+        "Acute Diarrhea Occurrence"
+      ],
+      "Host Mucosal Immunity": [],
+      "Intestinal Pathophysiology Burden": [
+        "Intestinal Pathophysiology Burden"
+      ],
+      "Pathogen Inoculum Size": [
+        "Pathogen Inoculum Size"
+      ]
+    },
+    "output_variant": "skeleton_edges",
+    "public_projection_sha256": "8bda09602a90838415b430188d2e290d74e75218c82416481f0ce363d694f0ef",
+    "response": {
+      "skeleton_edges": [
+        {
+          "a": "Intestinal Pathophysiology Burden",
+          "b": "Pathogen Inoculum Size"
+        },
+        {
+          "a": "Host Mucosal Immunity",
+          "b": "Intestinal Pathophysiology Burden"
+        },
+        {
+          "a": "Acute Diarrhea Occurrence",
+          "b": "Host Mucosal Immunity"
+        },
+        {
+          "a": "Acute Diarrhea Occurrence",
+          "b": "Intestinal Pathophysiology Burden"
+        }
+      ]
+    },
+    "scene_id": "scene_000681",
+    "source_digests": {
+      "data/benchmark/main/scenes/scene_000681/story.md": "8f6f03160c2f453e461cb471d18efe3b05b38c79c40b08f4f71fe37a37c16867",
+      "data/benchmark/main/scenes/scene_000681/variants/clean/schema.json": "1bcc246665f9094d8e5beea21ae2e20cccf189bb6b824aa0e010d7ad441db7bf",
+      "data/benchmark/main/scenes/scene_000681/variants/clean/tasks.json": "eff9ed78a58b1e87f635371fb01aca4f38448ce1a7fa1b1cbf897f6d42479d77"
+    },
+    "task_digest": "35f6ded66f1d07263f8b00b9bb20e02b33cdd8560dd6b973c92647b7cbbb3c30",
+    "task_id": "causal_sketch__skeleton_edges",
+    "variables": {
+      "Acute Diarrhea Occurrence": "direct",
+      "Host Mucosal Immunity": "latent",
+      "Intestinal Pathophysiology Burden": "direct",
+      "Pathogen Inoculum Size": "direct"
+    }
+  },
+  {
+    "disposition": "HOLD",
+    "edges": [
+      {
+        "line": 3,
+        "source": "Childhood Socioeconomic Status Index",
+        "target": "Adult Height"
+      },
+      {
+        "line": 3,
+        "source": "Childhood Socioeconomic Status Index",
+        "target": "Cumulative Alcohol Consumption"
+      },
+      {
+        "line": 5,
+        "source": "Paternal Genetic Height Score",
+        "target": "Adult Height"
+      },
+      {
+        "line": 5,
+        "source": "Paternal Genetic Height Score",
+        "target": "Paternal DNA Methylation Level at Growth-Associated Loci"
+      },
+      {
+        "line": 5,
+        "source": "Paternal DNA Methylation Level at Growth-Associated Loci",
+        "target": "Adult Height"
+      },
+      {
+        "line": 7,
+        "source": "Cumulative Alcohol Consumption",
+        "target": "Cognitive Impairment Severity Score"
+      },
+      {
+        "line": 7,
+        "source": "Cumulative Alcohol Consumption",
+        "target": "Thiamine Deficiency Status"
+      },
+      {
+        "line": 7,
+        "source": "Thiamine Deficiency Status",
+        "target": "Cognitive Impairment Severity Score"
+      }
+    ],
+    "estimand": {
+      "adjustment": [
+        "Cumulative Alcohol Consumption"
+      ],
+      "conditional_conceptual_identifiable": true,
+      "kind": "ett",
+      "mediators": [],
+      "x": "Thiamine Deficiency Status",
+      "x0": 0,
+      "x1": 1,
+      "y": "Cognitive Impairment Severity Score"
+    },
+    "notes": "Conceptually adjustment for alcohol blocks the backdoor if graph complete, consistency and positivity hold; treatment has only proxy columns and neither measurement identification nor support is established.",
+    "observation_columns": {
+      "Adult Height": [
+        "Adult Height"
+      ],
+      "Childhood Socioeconomic Status Index": [
+        "Childhood Socioeconomic Status Index"
+      ],
+      "Cognitive Impairment Severity Score": [
+        "Cognitive Impairment Severity Score"
+      ],
+      "Cumulative Alcohol Consumption": [
+        "Cumulative Alcohol Consumption"
+      ],
+      "Paternal DNA Methylation Level at Growth-Associated Loci": [
+        "Paternal DNA Methylation Level at Growth-Associated Loci1",
+        "Paternal DNA Methylation Level at Growth-Associated Loci2",
+        "Paternal DNA Methylation Level at Growth-Associated Loci3"
+      ],
+      "Paternal Genetic Height Score": [
+        "Paternal Genetic Height Score"
+      ],
+      "Thiamine Deficiency Status": [
+        "Thiamine Deficiency Status1",
+        "Thiamine Deficiency Status2",
+        "Thiamine Deficiency Status3",
+        "Thiamine Deficiency Status4",
+        "Thiamine Deficiency Status5",
+        "Thiamine Deficiency Status6",
+        "Thiamine Deficiency Status7",
+        "Thiamine Deficiency Status8"
+      ]
+    },
+    "output_variant": "identifiable_boolean",
+    "public_projection_sha256": "937c121e4828d9a411445f85bd252cacef74fb835bb64addb47f5b4aacc4daa3",
+    "response": null,
+    "scene_id": "scene_000802",
+    "source_digests": {
+      "data/benchmark/main/scenes/scene_000802/story.md": "6f0728912a7bfa76d08e304a017c8331cb69068dc70d9b34b1553fdfe3086aaf",
+      "data/benchmark/main/scenes/scene_000802/variants/proxy/schema.json": "1d895556af9680f451ea2057b0deada31100530a3b57c12375e3f754dff96ce0",
+      "data/benchmark/main/scenes/scene_000802/variants/proxy/tasks.json": "2a21a1b700ae438ca1fa18a30e27f682db699d4acdbd37207263ab83af7e005d"
+    },
+    "task_digest": "8348569c9d3283dee09ab5c7baf1bef76f4ed6bc608f679cafce261615122316",
+    "task_id": "counterfactual_identification__identifiable_boolean__ett",
+    "variables": {
+      "Adult Height": "direct",
+      "Childhood Socioeconomic Status Index": "direct",
+      "Cognitive Impairment Severity Score": "direct",
+      "Cumulative Alcohol Consumption": "direct",
+      "Paternal DNA Methylation Level at Growth-Associated Loci": "proxy_only",
+      "Paternal Genetic Height Score": "direct",
+      "Thiamine Deficiency Status": "proxy_only"
+    }
+  },
+  {
+    "disposition": "PROPOSE",
+    "edges": [
+      {
+        "line": 3,
+        "source": "Hydraulic Fracturing Operations",
+        "target": "Well Integrity Failure"
+      },
+      {
+        "line": 3,
+        "source": "Hydraulic Fracturing Operations",
+        "target": "Groundwater Contamination"
+      },
+      {
+        "line": 3,
+        "source": "Well Integrity Failure",
+        "target": "Groundwater Contamination"
+      }
+    ],
+    "estimand": null,
+    "notes": "All three conceptual nodes directly named in schema.",
+    "observation_columns": {
+      "Groundwater Contamination": [
+        "Groundwater Contamination"
+      ],
+      "Hydraulic Fracturing Operations": [
+        "Hydraulic Fracturing Operations"
+      ],
+      "Well Integrity Failure": [
+        "Well Integrity Failure"
+      ]
+    },
+    "output_variant": "edges_only",
+    "public_projection_sha256": "3901480b47096b823702eeb7da9e8be764803619385044617481618b08c76d7c",
+    "response": {
+      "edges": [
+        {
+          "from": "Hydraulic Fracturing Operations",
+          "to": "Well Integrity Failure"
+        },
+        {
+          "from": "Hydraulic Fracturing Operations",
+          "to": "Groundwater Contamination"
+        },
+        {
+          "from": "Well Integrity Failure",
+          "to": "Groundwater Contamination"
+        }
+      ]
+    },
+    "scene_id": "scene_000836",
+    "source_digests": {
+      "data/benchmark/main/scenes/scene_000836/story.md": "00c126d51b793d3d2bb606ce0db8847fd3231fa4205b17d415357d1b88ca434c",
+      "data/benchmark/main/scenes/scene_000836/variants/clean/schema.json": "7308d3acf6eb272310f25d9c902cb42c564e104abcefe56c1375a8b6bc54de2d",
+      "data/benchmark/main/scenes/scene_000836/variants/clean/tasks.json": "2cffc540c4b163ca9b85795272b8957cb083079c95c5264cc4987a48a5ec09d4"
+    },
+    "task_digest": "30215887f98630c20984229ff6a9d6bc2a25ca414f58699e3e0dda99785846dc",
+    "task_id": "causal_sketch__edges_only",
+    "variables": {
+      "Groundwater Contamination": "direct",
+      "Hydraulic Fracturing Operations": "direct",
+      "Well Integrity Failure": "direct"
+    }
+  },
+  {
+    "disposition": "PROPOSE",
+    "edges": [
+      {
+        "line": 3,
+        "source": "Chronic Regional Poverty Level",
+        "target": "Famine Occurrence"
+      },
+      {
+        "line": 3,
+        "source": "Severe Drought Event",
+        "target": "Famine Occurrence"
+      },
+      {
+        "line": 5,
+        "source": "Chronic Regional Poverty Level",
+        "target": "Induced Abortion Practice"
+      },
+      {
+        "line": 5,
+        "source": "Famine Occurrence",
+        "target": "Induced Abortion Practice"
+      }
+    ],
+    "estimand": null,
+    "notes": "Poverty unobserved; drought explicitly only indirect for fertility outcome.",
+    "observation_columns": {
+      "Chronic Regional Poverty Level": [],
+      "Famine Occurrence": [
+        "Famine Occurrence"
+      ],
+      "Induced Abortion Practice": [
+        "Induced Abortion Practice"
+      ],
+      "Severe Drought Event": [
+        "Severe Drought Event"
+      ]
+    },
+    "output_variant": "edges_only",
+    "public_projection_sha256": "58d6d833dbcbdc6fb486723a4f82ae045f4e1d703a39200ad75c06c335d3ed03",
+    "response": {
+      "edges": [
+        {
+          "from": "Chronic Regional Poverty Level",
+          "to": "Famine Occurrence"
+        },
+        {
+          "from": "Severe Drought Event",
+          "to": "Famine Occurrence"
+        },
+        {
+          "from": "Chronic Regional Poverty Level",
+          "to": "Induced Abortion Practice"
+        },
+        {
+          "from": "Famine Occurrence",
+          "to": "Induced Abortion Practice"
+        }
+      ]
+    },
+    "scene_id": "scene_000974",
+    "source_digests": {
+      "data/benchmark/main/scenes/scene_000974/story.md": "f6b9b574f26ed4392e90e41fb579940a1ab5db3840b1d0ba850a52c8aa1aa3ed",
+      "data/benchmark/main/scenes/scene_000974/variants/clean/schema.json": "aa0685e330e8982c5028f5ae9e3e6a6ab7e56f489477471ebc77b47fb0e563af",
+      "data/benchmark/main/scenes/scene_000974/variants/clean/tasks.json": "9a55dbf10bfa70c4fbc35f74aac9fcd4ee0b44319854eaa5945e06136f1ade46"
+    },
+    "task_digest": "ea2dd82333032406a5813b1840cab47eeb750ef00664006936e506b727a5ed42",
+    "task_id": "causal_sketch__edges_only",
+    "variables": {
+      "Chronic Regional Poverty Level": "latent",
+      "Famine Occurrence": "direct",
+      "Induced Abortion Practice": "direct",
+      "Severe Drought Event": "direct"
+    }
+  }
+]

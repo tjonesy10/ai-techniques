@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X593 public graph reconstruction](../runs/X593-dev-001/README.md): six source-bound proposals, 25 nodes/25 edges, four sketches and two operational holds; 18 receipts, nine mutants, exact replay. Two conditional conceptual identification judgments retained separately from proxy-observation adequacy. No grading/inference. Next freeze evaluator-only comparison against fixed proposals; no semantic accuracy claimed.
+
 - [X592 CausalDS task contracts](../runs/X592-dev-001/README.md): 12/12 exact official-exam public contracts, 6 symbolic graph candidates (4 sketch, 2 counterfactual identification), 13 verified receipts, seven mutants and three tests. Shared exam file transported nonqualification prompts but only selected rows projected; no grades, tables or model. Next preregister independent public-story graph/intent audit, then evaluator-only reference comparison; hold ambiguity and missing evidence.
 
 - [X591 CausalDS public source boundary](../runs/X591-dev-001/README.md): CC0 release with CauseNet CC BY 4.0 provenance; 7/100 main scene IDs and one additional exact blob overlap with ablation bundles, all held. 12 qualification/20 reserve, 24 pinned public story/schema receipts, all mechanical gates and three tests, exact replay. No task, table, grading or inference. Next isolate selected task contracts and independently reconstruct graph-based identification/abstention before actual model scoring.
