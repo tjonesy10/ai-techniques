@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/tmp/x561-exp/tools/x561_cldr_report.py", line 93, in <module>
+    run(a.root, a.output, a.reverse)
+  File "/tmp/x561-exp/tools/x561_cldr_report.py", line 29, in run
+    data["direct"][v] = rt.report(*rt.parse(v, a, b))
+                                   ^^^^^^^^^^^^^^^^^
+  File "/tmp/x561-exp/runtime/cldr_source_report.py", line 33, in parse
+    or en["identity"]["version"]["_cldrVersion"] != str(release)
+       ~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'version'
+
+real	0m0.088s
+user	0m0.061s
+sys	0m0.027s

@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X561 acquisition aborted](../runs/X561-heldout-001/README.md): all ten pinned files acquired; CLDR 46/47 English identity lacks version metadata. No scored replay. X562 preregisters a development repair with externally pinned Git object identity, not weaker version checks.
+
 - [X560 certified recurrent attention reuse](../runs/X560-dev-001/README.md): six integrity gates, 4,608 numerical receipts and mutated decisions independently checked. Routed 567/576 versus frozen 546 and exact 576; guarded exact 576/576 but 406 fallbacks, 8.88% more logical row visits, 5.06–5.19x CPU/correct. Both economic gates fail. Synthetic one head only; retain exact CPU attention. [00:00 alphaXiv scan](research-scans/2026-12-31-0000.md) reviews ROLM, revisits long-horizon state checking. Next typed source acquisition/dependent work; avoid threshold tuning.
 
 - [X559 explicit category clarification](../runs/X559-heldout-001/README.md): 47 fresh source groups, 234 tests, 4,212 exact receipts, 10,296 held controls, 12 actual exits, six integrity gates. Two-stage keyword selection saves 62.8% choices but doubles rounds; prebound keyword saves 75.3%, all conditional gates pass. Keyword comes from explicit fixture metadata, not model inference or instance type. Next acquire typed request input at source or move to new dependent-work workload; stop schema-menu optimization.
