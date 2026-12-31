@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 585 |
+| `experiments` | 586 |
 | `discoveries` | 88 |
 | `runs` | 579 |
-| `preregistrations` | 585 |
+| `preregistrations` | 586 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 585 (8 planned, 61 development completed, 47 held-out completed). Runs: 579 (566 completed, 12 aborted).
+Experiments: 586 (9 planned, 61 development completed, 47 held-out completed). Runs: 579 (566 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -645,3 +645,4 @@ A negative result is retained; it is not a missing experiment.
 | X585 | C | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Fixed-order same budget, full authorized evidence, exact oracle | Interval causal evidence and independent publication gate | completed | not recorded | RUN-X585-dev-001 |
 | X586 | C | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Available-cell signed averages, complete source oracle | Source-admitted factorial contrast identifiability | completed | not recorded | RUN-X586-dev-001 |
 | X587 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | Keyword global-contrast proposer and conservative controlled grammar; exact typed oracle | Source-certified natural-language estimand identity and typed confirmation | completed | not recorded | RUN-X587-dev-001 |
+| X588 | — | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | Naive row split versus source-connected group exposure boundary | Real-data causal intent catalog group admission | planned | — | planned; no run |
