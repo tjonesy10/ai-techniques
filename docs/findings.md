@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 599 |
+| `experiments` | 600 |
 | `discoveries` | 90 |
 | `runs` | 593 |
-| `preregistrations` | 599 |
+| `preregistrations` | 600 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 599 (8 planned, 61 development completed, 47 held-out completed). Runs: 593 (580 completed, 12 aborted).
+Experiments: 600 (9 planned, 61 development completed, 47 held-out completed). Runs: 593 (580 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -659,3 +659,4 @@ A negative result is retained; it is not a missing experiment.
 | X599 | D | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X598 exact typed solver and independent oracle; prior public X595 source-only contract admission | Fresh source-only graph and observation binding | completed | not recorded | RUN-X599-dev-001 |
 | X600 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | All HOLD, X599 frozen source-only proposals and X598 exact specialist | Independent reference comparison of frozen CausalDS bindings | completed | not recorded | RUN-X600-dev-001 |
 | X601 | D | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X599 one-axis source binding; X598 exact backdoor specialist; X600 reference check | Dual-axis source binding and bounded causal task dispatch | completed | not recorded | RUN-X601-dev-001 |
+| X602 | — | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | All HOLD; X601 frozen typed hypotheses | Frozen dual-axis causal reference comparison | planned | — | planned; no run |
