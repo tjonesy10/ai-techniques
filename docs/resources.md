@@ -423,3 +423,9 @@ Proposed next bounded study, not yet preregistered: independently validate the s
 - **Resource ID:** R-openclaw-gym
 - **Source:** [pinned repository](https://github.com/vincentkoc/openclaw-gym/tree/0517ac0ef991407cdb0988db5ffdfac06cfd5329), MIT software and synthetic examples; external task/dependency terms separate. User supplied 2026-12-31.
 - **Use:** Independent task grading, episode collection, offline RL transitions, reward validity, budget reservations and tool-set ablations. [Source review and bounded proposed integration](research-scans/2026-12-31-openclaw-gym.md). No execution or replication.
+
+## Autoresearch Swarm / ClawPatch
+
+- **Resource ID:** R-autoresearch-swarm-clawpatch
+- **Source:** [Swarm pinned](https://github.com/vincentkoc/autoresearch-swarm/tree/c2a5de90606a1ffd3474620cd5a45a7a895a228d), [ClawPatch pinned](https://github.com/openclaw/clawpatch/tree/a99dde6679985b288fdafaf28757d4a1b6b451ca), both MIT. User supplied December 31, 2026.
+- **Use:** [Updated review and proposed controlled comparison](research-scans/2026-12-31-research-swarm-clawpatch.md): persistent trial/attempt state, proxy-vs-truth audits, source-bound findings, independently verified repairs, explicitly gated publication. [Prior profile review](vincent-koc-project-review.md) also covers QwenGameBoy and ShellBench. No execution or replication.
