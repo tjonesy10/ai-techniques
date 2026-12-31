@@ -1,0 +1,37 @@
+[
+  {
+    "command": [
+      "tools.x575_wsd_admission",
+      "/tmp/x575",
+      "/tmp/x575/forward.json"
+    ],
+    "wall_s": 7.109373137000034,
+    "cpu_s": 7.103695,
+    "peak_child_rss_kib": 91720,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "tools.x575_wsd_admission",
+      "/tmp/x575",
+      "/tmp/x575/reverse.json",
+      "--reverse"
+    ],
+    "wall_s": 7.487026483000022,
+    "cpu_s": 7.472752000000002,
+    "peak_child_rss_kib": 91720,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "tools.audit_x575",
+      "/tmp/x575",
+      "/tmp/x575/forward.json",
+      "/tmp/x575/reverse.json"
+    ],
+    "wall_s": 2.5686501380000095,
+    "cpu_s": 2.5577259999999997,
+    "peak_child_rss_kib": 91720,
+    "returncode": 0
+  }
+]

@@ -382,3 +382,7 @@ for synthetic web and enterprise memory trajectories. [X566 admission audit](../
 - **Limitations:** public regression fixtures, not uncontaminated training or general language-understanding evidence. No original source copied into this repository; license for redistribution or training not independently qualified. Use exact row semantics, not last-member-wins decoding. Other operations are outside tested scope.
 
 - [GrainWiC pinned evaluation-only lexical sense pairs](https://huggingface.co/datasets/cardiffnlp/GrainWiC/tree/c0eae8a9555a11cba7c6c9fa6420ce21876cc7de): [X572 source admission](../runs/X572-dev-001/README.md), 32+32 frozen fine groups, independent graph replay. No raw redistribution, evaluation tuning or gold-definition leakage.
+
+### Independently annotated sense contexts
+
+- [Maru et al. WSD hard benchmark](https://github.com/SapienzaNLP/wsd-hard-benchmark/tree/74ff055519b3c426330df9974a6603a0e638a3db), [primary paper](https://aclanthology.org/2022.acl-long.324/), CC BY-NC 4.0, 42D BNC fragment terms. [X575](../runs/X575-dev-001/README.md) verifies source/menu metadata, but ALLamended has only 23 XML document IDs; 32-document qualification held. No scores or raw redistribution. 42D is a rare-sense challenge, not a balanced competence gate.

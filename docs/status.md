@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X575 independent discourse menu admission](../runs/X575-dev-001/README.md): 4,051 ALLamended and 308 42D noun/verb targets, complete polysemous menus; one exact full-gloss match in ALL, zero prefix matches and zero cross-source sentence overlap. 1,642 menus independently recounted; five mutants rejected. Frozen 32-document gate fails (ALL has 23 documents); no cohort or scores. Next preregister smaller development-only qualification or new source; reserve 42D challenge.
+
 - [08:00 alphaXiv scan](research-scans/2026-12-31-0800.md): memory-based repulsion improves mutable parallel answer slots, not causal autoregressive models; shortest-first beats semantic retention under one fixed token budget. Preserve exact verification and immutable source records; no adoption.
 
 - [X429 live Dec 31 receipt](../runs/X429-calendar-001/README.md): current main 571 report rows, 100 new since Dec 29, zero link/preregistration gaps, exact full/incremental/repeat and three corruption controls. Recomputed 17.51% of rows; CPU 0.244 vs 0.254 s. Dec 30 missed, no backfill; next live Jan 1 07:30–11:30 UTC.

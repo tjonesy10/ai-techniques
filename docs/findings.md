@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 139 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 572 |
+| `experiments` | 573 |
 | `discoveries` | 79 |
-| `runs` | 566 |
-| `preregistrations` | 572 |
+| `runs` | 567 |
+| `preregistrations` | 573 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 572 (8 planned, 61 development completed, 47 held-out completed). Runs: 566 (553 completed, 12 aborted).
+Experiments: 573 (8 planned, 61 development completed, 47 held-out completed). Runs: 567 (554 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -632,3 +632,4 @@ A negative result is retained; it is not a missing experiment.
 | X572 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Independent pairwise graph/BFS vs inverted-index union | GrainWiC lexical-sense source qualification | completed | not recorded | RUN-X572-dev-001 |
 | X573 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Constant same/different, chance, fixed lexical Jaccard | Dory fine-grained lexical-sense competence | completed | not recorded | RUN-X573-dev-001 |
 | X574 | C | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Complete original glosses vs definition-only inventory; exact source admission, no model | WordNet candidate inventory exposure | completed | not recorded | RUN-X574-dev-001 |
+| X575 | C | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Full gloss versus definition prefix; no model | Independent discourse sense-menu admission | completed | not recorded | RUN-X575-dev-001 |
