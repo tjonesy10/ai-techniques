@@ -1,0 +1,55 @@
+{
+  "stats": {
+    "guard": {
+      "correct": 6591,
+      "identified": 6591,
+      "holds": 11554,
+      "unsupported_releases": 0,
+      "unsupported_exact_coincidences": 0,
+      "wrong_sign": 0,
+      "wrong_value": 0,
+      "cpu_s": 0.811864414,
+      "wall_s": 0.8107605550000017,
+      "repeat_cpu_s": 0.8029535700000001
+    },
+    "available": {
+      "correct": 6591,
+      "identified": 6591,
+      "holds": 5822,
+      "unsupported_releases": 5732,
+      "unsupported_exact_coincidences": 0,
+      "wrong_sign": 1797,
+      "wrong_value": 5732,
+      "cpu_s": 0.3319738700000001,
+      "wall_s": 0.3304932620000045,
+      "repeat_cpu_s": 0.46413868299999983
+    }
+  },
+  "witnesses": 11554,
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "mean": 546.8959375,
+  "main_effects": [
+    10.573125,
+    20.908125,
+    -39.786875,
+    -198.473125,
+    -64.859375
+  ],
+  "main_effect_ss": [
+    894.33,
+    3497.2,
+    12663.96,
+    315132.65,
+    33653.91
+  ],
+  "source_sha256": "c03ab9523a15228801dcbc2b388a1ddae092b57ea4217daf89390e85c9aa9771",
+  "audit_cpu_s": 0.9621338070000001,
+  "adoption": true
+}

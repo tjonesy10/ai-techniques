@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X586 NIST factorial source guard](../runs/X586-dev-001/README.md): 6,591 identified exact per arm, zero unsupported vs 5,732 available-cell guesses (1,797 wrong signs); all 11,554 unsupported have constructive nonidentifiability witnesses. Six gates/8 mutations, guard slower. Retrospective 32-cell data, exact historical contrasts not population causality. Next freeze natural-language estimand selection and confirm scope before release.
+
 - [X585 interval and prepublication guard](../runs/X585-dev-001/README.md): 1,540 vs 1,516 correct, six integrity gates/8 mutations, 4 paired repeats; active read reduction 8.07%, 2/4 CPU wins, adoption fails. Closed-catalog guard cannot distinguish unobserved interaction from valid model; explicit counterexample. Next independent catalog admission/identifiability contract on a bounded real source. Keep fixed acquisition default.
 
 - [X584 durable decision-directed causal evidence](../runs/X584-dev-001/README.md): 832 correct determinate/608 HOLD per arm, exact authorized oracle matched, active reads 1,216 vs 1,472 (−17.39%), single-run CPU −5.73%; 12 interrupted inserts recover and six mutation controls held. All six integrity gates; synthetic complete catalog, no real-world causal inference. Next X585 counterbalance timing and test noisy/missing evidence/outside-family failures; independent pre-release verification.

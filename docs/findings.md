@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 583 |
+| `experiments` | 584 |
 | `discoveries` | 87 |
-| `runs` | 577 |
-| `preregistrations` | 583 |
+| `runs` | 578 |
+| `preregistrations` | 584 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 583 (8 planned, 61 development completed, 47 held-out completed). Runs: 577 (564 completed, 12 aborted).
+Experiments: 584 (8 planned, 61 development completed, 47 held-out completed). Runs: 578 (565 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -643,3 +643,4 @@ A negative result is retained; it is not a missing experiment.
 | X583 | C | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Exact typed enumerator, association shortcut and always-HOLD | Actual Dory loop-depth causal twin qualification | completed | not recorded | RUN-X583-dev-001 |
 | X584 | C | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Fixed-order two-read exact consensus, full authorized evidence, always HOLD, true-world oracle | Durable decision-directed causal evidence acquisition | completed | not recorded | RUN-X584-dev-001 |
 | X585 | C | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Fixed-order same budget, full authorized evidence, exact oracle | Interval causal evidence and independent publication gate | completed | not recorded | RUN-X585-dev-001 |
+| X586 | C | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Available-cell signed averages, complete source oracle | Source-admitted factorial contrast identifiability | completed | not recorded | RUN-X586-dev-001 |
