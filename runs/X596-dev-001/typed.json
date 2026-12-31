@@ -1,0 +1,253 @@
+{
+  "provenance": "Research-agent authored from public text; not a zero-human-cost baseline",
+  "rows": [
+    {
+      "edges": [
+        {
+          "source": "Baseline Hyperandrogenism Severity Score",
+          "story_line": 3,
+          "target": "Spironolactone Treatment"
+        },
+        {
+          "source": "Monthly Co-payment for Spironolactone",
+          "story_line": 3,
+          "target": "Spironolactone Treatment"
+        },
+        {
+          "source": "Baseline Hyperandrogenism Severity Score",
+          "story_line": 3,
+          "target": "Menstrual Irregularity Occurrence"
+        },
+        {
+          "source": "Spironolactone Treatment",
+          "story_line": 3,
+          "target": "Menstrual Irregularity Occurrence"
+        }
+      ],
+      "input_sha256": "0e2603d677cd0d9b8254519b8b1c18e90912ac69cba680f4d133fce07a3dbece",
+      "nodes": [
+        "Baseline Hyperandrogenism Severity Score",
+        "Monthly Co-payment for Spironolactone",
+        "Spironolactone Treatment",
+        "Menstrual Irregularity Occurrence"
+      ],
+      "operational": "HOLD",
+      "proposal": {
+        "adjustment_sets": "non_id"
+      },
+      "query": [
+        "Spironolactone Treatment",
+        "Menstrual Irregularity Occurrence"
+      ],
+      "reason": "Latent common cause; instrument alone does not identify unrestricted population ATE.",
+      "scene_id": "scene_000867"
+    },
+    {
+      "edges": [
+        {
+          "source": "Neighborhood Violent Crime Rate",
+          "story_line": 5,
+          "target": "Officer-Involved Shooting Incidents"
+        },
+        {
+          "source": "Underlying Community Distrust in Police",
+          "story_line": 5,
+          "target": "Officer-Involved Shooting Incidents"
+        },
+        {
+          "source": "Underlying Community Distrust in Police",
+          "story_line": 7,
+          "target": "Calls for an Independent Civilian Police Review Board"
+        },
+        {
+          "source": "Officer-Involved Shooting Incidents",
+          "story_line": 7,
+          "target": "Calls for an Independent Civilian Police Review Board"
+        }
+      ],
+      "input_sha256": "ddcf5eed55cf1ba0b75c9fbf15e7295dc0265d1b0b384f7078cde18110a07d63",
+      "nodes": [
+        "Neighborhood Violent Crime Rate",
+        "Underlying Community Distrust in Police",
+        "Officer-Involved Shooting Incidents",
+        "Calls for an Independent Civilian Police Review Board"
+      ],
+      "operational": "HOLD",
+      "proposal": {
+        "n": "non_id"
+      },
+      "query": [
+        "Officer-Involved Shooting Incidents",
+        "Calls for an Independent Civilian Police Review Board"
+      ],
+      "reason": "Unmeasured common cause; no stated identifying assumption beyond the graph.",
+      "scene_id": "scene_000114"
+    },
+    {
+      "edges": [
+        {
+          "source": "Adult Onchocerca Worm Burden",
+          "story_line": 3,
+          "target": "Multiple Palpable Nodules Present"
+        },
+        {
+          "source": "Adult Onchocerca Worm Burden",
+          "story_line": 3,
+          "target": "Dermal Microfilarial Density"
+        },
+        {
+          "source": "Dermal Microfilarial Density",
+          "story_line": 5,
+          "target": "Pruritus Intensity"
+        },
+        {
+          "source": "Adult Onchocerca Worm Burden",
+          "story_line": 7,
+          "target": "Clinically Significant Nodule Discomfort"
+        },
+        {
+          "source": "Multiple Palpable Nodules Present",
+          "story_line": 7,
+          "target": "Clinically Significant Nodule Discomfort"
+        }
+      ],
+      "input_sha256": "779a0c240f1b6b37142f41fec4ee8c0b8f1055c77d0e2eae67842bf307477dc4",
+      "nodes": [
+        "Adult Onchocerca Worm Burden",
+        "Multiple Palpable Nodules Present",
+        "Dermal Microfilarial Density",
+        "Pruritus Intensity",
+        "Clinically Significant Nodule Discomfort"
+      ],
+      "operational": "HOLD",
+      "proposal": {
+        "adjustment_sets": [
+          [
+            "Adult Onchocerca Worm Burden"
+          ]
+        ]
+      },
+      "query": [
+        "Multiple Palpable Nodules Present",
+        "Clinically Significant Nodule Discomfort"
+      ],
+      "reason": "Single direct backdoor; proxy-variant measurement equivalence not established.",
+      "scene_id": "scene_000998"
+    },
+    {
+      "edges": [
+        {
+          "source": "Pre-war Agricultural Labor Force",
+          "story_line": 5,
+          "target": "Wartime Agricultural Production Demand"
+        },
+        {
+          "source": "Years since 1941",
+          "story_line": 5,
+          "target": "Wartime Agricultural Production Demand"
+        },
+        {
+          "source": "Unanticipated Lend-Lease Food Export Quota",
+          "story_line": 5,
+          "target": "Wartime Agricultural Production Demand"
+        },
+        {
+          "source": "Unanticipated Weather-Induced Crop Shortfall",
+          "story_line": 5,
+          "target": "Wartime Agricultural Production Demand"
+        },
+        {
+          "source": "Pre-war Agricultural Labor Force",
+          "story_line": 7,
+          "target": "Severe Agricultural Labor Shortage"
+        },
+        {
+          "source": "Years since 1941",
+          "story_line": 7,
+          "target": "Severe Agricultural Labor Shortage"
+        },
+        {
+          "source": "Wartime Agricultural Production Demand",
+          "story_line": 7,
+          "target": "Severe Agricultural Labor Shortage"
+        }
+      ],
+      "input_sha256": "8b4a475f7ad57394b16edff97c479046cb0e78472a8d66a20d2b4883b1f8593e",
+      "nodes": [
+        "Pre-war Agricultural Labor Force",
+        "Years since 1941",
+        "Unanticipated Lend-Lease Food Export Quota",
+        "Unanticipated Weather-Induced Crop Shortfall",
+        "Wartime Agricultural Production Demand",
+        "Severe Agricultural Labor Shortage"
+      ],
+      "operational": "CONCEPTUAL_ONLY",
+      "proposal": {
+        "adjustment_sets": [
+          []
+        ]
+      },
+      "query": [
+        "Years since 1941",
+        "Severe Agricultural Labor Shortage"
+      ],
+      "reason": "Exogenous treatment; empty adjustment set; no actual numerical identification claimed.",
+      "scene_id": "scene_000977"
+    },
+    {
+      "edges": [
+        {
+          "source": "Lightning Strike Frequency Anomaly",
+          "story_line": 3,
+          "target": "Wildfire Severity"
+        },
+        {
+          "source": "Residual Property Value orthogonal to regional climate",
+          "story_line": 3,
+          "target": "Wildfire Severity"
+        },
+        {
+          "source": "Residual Property Value orthogonal to regional climate",
+          "story_line": 5,
+          "target": "Insurance Claim Amount"
+        },
+        {
+          "source": "Wildfire Severity",
+          "story_line": 5,
+          "target": "Insurance Claim Amount"
+        }
+      ],
+      "input_sha256": "76e9c19ef50d136540b9950800761ad39720a478f3dfb7fabc17363c55c691f2",
+      "nodes": [
+        "Lightning Strike Frequency Anomaly",
+        "Residual Property Value orthogonal to regional climate",
+        "Wildfire Severity",
+        "Insurance Claim Amount"
+      ],
+      "operational": "CONCEPTUAL_ONLY",
+      "proposal": {
+        "skeleton_edges": [
+          {
+            "a": "Lightning Strike Frequency Anomaly",
+            "b": "Wildfire Severity"
+          },
+          {
+            "a": "Residual Property Value orthogonal to regional climate",
+            "b": "Wildfire Severity"
+          },
+          {
+            "a": "Residual Property Value orthogonal to regional climate",
+            "b": "Insurance Claim Amount"
+          },
+          {
+            "a": "Wildfire Severity",
+            "b": "Insurance Claim Amount"
+          }
+        ]
+      },
+      "query": null,
+      "reason": "Undirected sketch includes latent variable.",
+      "scene_id": "scene_000750"
+    }
+  ]
+}
