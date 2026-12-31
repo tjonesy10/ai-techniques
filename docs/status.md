@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [SMAT review](research-scans/2026-12-31-smat.md): dynamic peer teams beat independent union on four of five selected ProgramBench tasks; mutable board reduces obsolete claim retrieval; high-budget local SMT result not official competition reproduction. Test bounded 2–8 workers, preserve lease/revision authority. No replication; X584 next.
+
 - [Dedicated memory writer](research-scans/2026-12-31-memory-writer.md): specialized 9B writers improve private development scores, efficient mode uses 52.1% fewer serialized tokens with QA loss; preliminary 0.8B lead. Add-only records require independent lifecycle, source and permissions checks. No replication.
 
 - [Seven weight-space papers](research-scans/2026-12-31-wsp-seven.md): four new primary reviews, three cross-links. Rare strict repair success, recoverable suppressed facts, selected-vs-fresh editor gains and uneven transfer argue for repeatable narrow verified repair, not replacement of RL. X584 remains next. No reproduction.
