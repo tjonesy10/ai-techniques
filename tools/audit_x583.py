@@ -73,6 +73,8 @@ def audit(cohort,report,folder):
         assert h(raw)==p["raw_sha256"]
         lines=raw.decode().splitlines()
         if not p["exit_code"]:assert len(lines)==17 and lines[0].startswith("LOAD\t")
+        if len(lines)>1:
+            assert any(re.search(r"Using metadata override.*dory2\.num_loops.*= "+str(d)+r"$", text) for text in p["loop_lines"])
         for line in lines:
             if line.startswith("LOAD\t"):continue
             parts=line.split("\t")
@@ -112,6 +114,7 @@ def audit(cohort,report,folder):
         assert (m["cpu_s"],m["wall_s"],m["cpu_per_both_correct"])==(cpu,wall,cpu/len(correct) if correct else None)
     a,b=[report["metrics"][str(d)] for d in (1,2)]
     assert report["deeper_worthwhile"]==(len(seen)==64 and b["both_correct"]>=a["both_correct"]+2 and b["false_causal_releases"]<=a["false_causal_releases"] and a["cpu_per_both_correct"] is not None and b["cpu_per_both_correct"] is not None and b["cpu_per_both_correct"]<a["cpu_per_both_correct"])
+    assert sum(p["cpu_s"] for p in processes)<=2401
     complete=len(seen)==64 and len(processes)==4 and all(not p["exit_code"] for p in processes)
     return {"receipts":len(seen),"complete":complete,"independent_counts_match":True,
             "cpu_s":sum(p["cpu_s"] for p in processes),"loop_lines":[p["loop_lines"] for p in processes]}

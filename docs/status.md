@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X583 Dory causal qualification](../runs/X583-dev-001/README.md): six integrity gates and 64 actual causal readouts; one/two loops 0/16 and 2/16 both-order, latter HOLD only; shortcut 6/16, always-HOLD 4/16, exact 16/16. CPU 959.7/1293.1 s; both competence and deeper effort fail. Next source-bound evolving causal mechanism/evidence acquisition, not further same-family depth tests.
+
 - [X582 matched causal twins](../runs/X582-dev-001/README.md): 288/288 exact typed labels; association shortcut 132/288 and falsely releases all 96 nonidentified contrasts. 144 name swaps, 72 indistinguishable prompt pairs, six corruptions and exact repeat. Only 186 unique prompts/10 probability pairs; next freeze disjoint parameter pairs for actual model diagnostic, not CLadder reserve.
 
 - [X581 CLadder independent qualification](../runs/X581-dev-001/README.md): 7/12 admitted, all seven match source, five held; coverage failed. No model or reserved labels.

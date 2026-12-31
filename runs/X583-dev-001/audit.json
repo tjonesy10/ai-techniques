@@ -1,0 +1,32 @@
+{
+  "receipts": 64,
+  "complete": true,
+  "independent_counts_match": true,
+  "cpu_s": 2252.7863479999996,
+  "loop_lines": [
+    [
+      "llama_model_loader: - kv  21:                            dory2.num_loops u32              = 4",
+      "validate_override: Using metadata override (  int) 'dory2.num_loops' = 1"
+    ],
+    [
+      "llama_model_loader: - kv  21:                            dory2.num_loops u32              = 4",
+      "validate_override: Using metadata override (  int) 'dory2.num_loops' = 1"
+    ],
+    [
+      "llama_model_loader: - kv  21:                            dory2.num_loops u32              = 4",
+      "validate_override: Using metadata override (  int) 'dory2.num_loops' = 2"
+    ],
+    [
+      "llama_model_loader: - kv  21:                            dory2.num_loops u32              = 4",
+      "validate_override: Using metadata override (  int) 'dory2.num_loops' = 2"
+    ]
+  ],
+  "mutants_rejected": [
+    "deleted",
+    "duplicate",
+    "nonfinite",
+    "wrong_hash",
+    "wrong_label",
+    "wrong_prediction"
+  ]
+}
