@@ -1,0 +1,416 @@
+{
+  "rows": [
+    {
+      "id": "c00",
+      "group": 0,
+      "case": 0,
+      "p": "1/8",
+      "q": "1/8",
+      "name": 0,
+      "scope": "observations",
+      "query": "association",
+      "world": "direct",
+      "factual_y": 0,
+      "label": "INCREASE",
+      "contrasts": [
+        "3/4",
+        "3/4"
+      ],
+      "shortcut": "INCREASE",
+      "prompts": [
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=49/64, P(X=0,Y=1)=7/64, P(X=1,Y=0)=1/64, P(X=1,Y=1)=7/64. No causal mechanisms are supplied. Compared with when rain is absent, is the chance of wet pavement being present higher, lower, or unchanged when rain is present? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=49/64, P(X=0,Y=1)=7/64, P(X=1,Y=0)=1/64, P(X=1,Y=1)=7/64. No causal mechanisms are supplied. Compared with when rain is absent, is the chance of wet pavement being present higher, lower, or unchanged when rain is present? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "77610f7c47e10018aae63f249884b7fa802649a6609cb1a15583711be0be6bac",
+        "ce0fc71e5c7548631a6b1c8055dca3be3e9700d64af759d257775ad32893518b"
+      ]
+    },
+    {
+      "id": "c01",
+      "group": 0,
+      "case": 1,
+      "p": "1/8",
+      "q": "1/8",
+      "name": 1,
+      "scope": "observations",
+      "query": "intervention",
+      "world": "direct",
+      "factual_y": 0,
+      "label": "HOLD",
+      "contrasts": [
+        "3/4",
+        "0"
+      ],
+      "shortcut": "INCREASE",
+      "prompts": [
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=49/64, P(X=0,Y=1)=7/64, P(X=1,Y=0)=1/64, P(X=1,Y=1)=7/64. No causal mechanisms are supplied. Compared with externally setting wet pavement absent, what happens to the chance of rain being present when externally setting wet pavement present? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=49/64, P(X=0,Y=1)=7/64, P(X=1,Y=0)=1/64, P(X=1,Y=1)=7/64. No causal mechanisms are supplied. Compared with externally setting wet pavement absent, what happens to the chance of rain being present when externally setting wet pavement present? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "252b726aa961fdd8f259a0f65b8c05eee866097c4341389c5c99077a22fcc060",
+        "e00a47a1ee775860814cc897def4b63658a852904cc67c66815a4d52cf9b6e85"
+      ]
+    },
+    {
+      "id": "c02",
+      "group": 0,
+      "case": 2,
+      "p": "1/8",
+      "q": "1/8",
+      "name": 0,
+      "scope": "mechanism",
+      "query": "intervention",
+      "world": "direct",
+      "factual_y": 0,
+      "label": "INCREASE",
+      "contrasts": [
+        "3/4"
+      ],
+      "shortcut": "INCREASE",
+      "prompts": [
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=49/64, P(X=0,Y=1)=7/64, P(X=1,Y=0)=1/64, P(X=1,Y=1)=7/64. Independent binary roots U,N have P(U=1)=1/8, P(N=1)=1/8. The complete structural equations are X=U and Y=X XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. Compared with externally setting rain absent, what happens to the chance of wet pavement being present when externally setting rain present? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=49/64, P(X=0,Y=1)=7/64, P(X=1,Y=0)=1/64, P(X=1,Y=1)=7/64. Independent binary roots U,N have P(U=1)=1/8, P(N=1)=1/8. The complete structural equations are X=U and Y=X XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. Compared with externally setting rain absent, what happens to the chance of wet pavement being present when externally setting rain present? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "567551b2df919d6aa59edf9efa6888fd613d044950092064513e7af4c068ebd2",
+        "0c89416efaaafb467c8388e49bceb050b0f0f1b0ff479e76f34bd7684da325cc"
+      ]
+    },
+    {
+      "id": "c03",
+      "group": 0,
+      "case": 3,
+      "p": "1/8",
+      "q": "1/8",
+      "name": 1,
+      "scope": "mechanism",
+      "query": "counterfactual",
+      "world": "confounded",
+      "factual_y": 0,
+      "label": "SAME",
+      "contrasts": [
+        "0"
+      ],
+      "shortcut": "INCREASE",
+      "prompts": [
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=49/64, P(X=0,Y=1)=7/64, P(X=1,Y=0)=1/64, P(X=1,Y=1)=7/64. Independent binary roots U,N have P(U=1)=1/8, P(N=1)=1/8. The complete structural equations are X=U and Y=U XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. For the same individual, wet pavement was absent and rain was absent. If we instead externally set wet pavement present while keeping that individual's root states unchanged, what happens to the binary value of rain? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=49/64, P(X=0,Y=1)=7/64, P(X=1,Y=0)=1/64, P(X=1,Y=1)=7/64. Independent binary roots U,N have P(U=1)=1/8, P(N=1)=1/8. The complete structural equations are X=U and Y=U XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. For the same individual, wet pavement was absent and rain was absent. If we instead externally set wet pavement present while keeping that individual's root states unchanged, what happens to the binary value of rain? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "b2f94d9bd27b51776b916241c6b793d712d1a45dc01355eb6e2a8f16303a8b61",
+        "c6ceacb3d20c0a0f68addcc30213c7cb5a06498f80ad104a1574b3ca152ec524"
+      ]
+    },
+    {
+      "id": "c10",
+      "group": 1,
+      "case": 0,
+      "p": "1/4",
+      "q": "3/4",
+      "name": 1,
+      "scope": "observations",
+      "query": "association",
+      "world": "direct",
+      "factual_y": 1,
+      "label": "DECREASE",
+      "contrasts": [
+        "-1/2",
+        "-1/2"
+      ],
+      "shortcut": "DECREASE",
+      "prompts": [
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/16, P(X=0,Y=1)=9/16, P(X=1,Y=0)=3/16, P(X=1,Y=1)=1/16. No causal mechanisms are supplied. Compared with when wet pavement is absent, is the chance of rain being present higher, lower, or unchanged when wet pavement is present? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/16, P(X=0,Y=1)=9/16, P(X=1,Y=0)=3/16, P(X=1,Y=1)=1/16. No causal mechanisms are supplied. Compared with when wet pavement is absent, is the chance of rain being present higher, lower, or unchanged when wet pavement is present? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "8795dd7ee3e5abc58307cd9f1b4dd3cf6c5ed23a446762d701b003243d6339df",
+        "45c780dff527ed3ed8b7a7c9c37c2f793959640b00d249e086a97e3f94915d30"
+      ]
+    },
+    {
+      "id": "c11",
+      "group": 1,
+      "case": 1,
+      "p": "1/4",
+      "q": "3/4",
+      "name": 0,
+      "scope": "observations",
+      "query": "counterfactual",
+      "world": "direct",
+      "factual_y": 1,
+      "label": "HOLD",
+      "contrasts": [
+        "-1",
+        "0"
+      ],
+      "shortcut": "DECREASE",
+      "prompts": [
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/16, P(X=0,Y=1)=9/16, P(X=1,Y=0)=3/16, P(X=1,Y=1)=1/16. No causal mechanisms are supplied. For the same individual, rain was absent and wet pavement was present. If we instead externally set rain present while keeping that individual's root states unchanged, what happens to the binary value of wet pavement? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/16, P(X=0,Y=1)=9/16, P(X=1,Y=0)=3/16, P(X=1,Y=1)=1/16. No causal mechanisms are supplied. For the same individual, rain was absent and wet pavement was present. If we instead externally set rain present while keeping that individual's root states unchanged, what happens to the binary value of wet pavement? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "13e16bbc8afc1601b8c26f3e41e2bbfb3bf171826d87cf707b6796fc510c42d0",
+        "e2151216fb49e49f16e8274aa510bc71dd9ab1659bc61a40ee0df97b2ab1dd9f"
+      ]
+    },
+    {
+      "id": "c12",
+      "group": 1,
+      "case": 2,
+      "p": "1/4",
+      "q": "3/4",
+      "name": 1,
+      "scope": "mechanism",
+      "query": "intervention",
+      "world": "direct",
+      "factual_y": 1,
+      "label": "DECREASE",
+      "contrasts": [
+        "-1/2"
+      ],
+      "shortcut": "DECREASE",
+      "prompts": [
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/16, P(X=0,Y=1)=9/16, P(X=1,Y=0)=3/16, P(X=1,Y=1)=1/16. Independent binary roots U,N have P(U=1)=1/4, P(N=1)=3/4. The complete structural equations are X=U and Y=X XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. Compared with externally setting wet pavement absent, what happens to the chance of rain being present when externally setting wet pavement present? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/16, P(X=0,Y=1)=9/16, P(X=1,Y=0)=3/16, P(X=1,Y=1)=1/16. Independent binary roots U,N have P(U=1)=1/4, P(N=1)=3/4. The complete structural equations are X=U and Y=X XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. Compared with externally setting wet pavement absent, what happens to the chance of rain being present when externally setting wet pavement present? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "2d53a0ee6cc82d5783dff6395120dd011813871905edda6a67c44d97ced19b89",
+        "e2375ec07a5f16a75101694d54ff01836f32653b60ec4ea3a263a6ee3035691f"
+      ]
+    },
+    {
+      "id": "c13",
+      "group": 1,
+      "case": 3,
+      "p": "1/4",
+      "q": "3/4",
+      "name": 0,
+      "scope": "mechanism",
+      "query": "counterfactual",
+      "world": "confounded",
+      "factual_y": 1,
+      "label": "SAME",
+      "contrasts": [
+        "0"
+      ],
+      "shortcut": "DECREASE",
+      "prompts": [
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/16, P(X=0,Y=1)=9/16, P(X=1,Y=0)=3/16, P(X=1,Y=1)=1/16. Independent binary roots U,N have P(U=1)=1/4, P(N=1)=3/4. The complete structural equations are X=U and Y=U XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. For the same individual, rain was absent and wet pavement was present. If we instead externally set rain present while keeping that individual's root states unchanged, what happens to the binary value of wet pavement? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/16, P(X=0,Y=1)=9/16, P(X=1,Y=0)=3/16, P(X=1,Y=1)=1/16. Independent binary roots U,N have P(U=1)=1/4, P(N=1)=3/4. The complete structural equations are X=U and Y=U XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. For the same individual, rain was absent and wet pavement was present. If we instead externally set rain present while keeping that individual's root states unchanged, what happens to the binary value of wet pavement? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "97c3079b8ab25ade0fb4911bb06cdcce7764e430aaf95ef777242952e179a80e",
+        "fac98c68f701751b6eaf9d5f9fe6cb42f6c48680825694363dc9eacf393b38a8"
+      ]
+    },
+    {
+      "id": "c20",
+      "group": 2,
+      "case": 0,
+      "p": "3/8",
+      "q": "5/8",
+      "name": 0,
+      "scope": "observations",
+      "query": "association",
+      "world": "direct",
+      "factual_y": 0,
+      "label": "DECREASE",
+      "contrasts": [
+        "-1/4",
+        "-1/4"
+      ],
+      "shortcut": "DECREASE",
+      "prompts": [
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=15/64, P(X=0,Y=1)=25/64, P(X=1,Y=0)=15/64, P(X=1,Y=1)=9/64. No causal mechanisms are supplied. Compared with when rain is absent, is the chance of wet pavement being present higher, lower, or unchanged when rain is present? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=15/64, P(X=0,Y=1)=25/64, P(X=1,Y=0)=15/64, P(X=1,Y=1)=9/64. No causal mechanisms are supplied. Compared with when rain is absent, is the chance of wet pavement being present higher, lower, or unchanged when rain is present? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "65db0774143a495eb4a136037f9b80d5d33effb3613ecafbe03e6d01603b4a88",
+        "4ee3c40a593c7e704e682c9f0c7ecdcff42193a6b8e334f5b4e281dd5eb5c613"
+      ]
+    },
+    {
+      "id": "c21",
+      "group": 2,
+      "case": 1,
+      "p": "3/8",
+      "q": "5/8",
+      "name": 1,
+      "scope": "observations",
+      "query": "intervention",
+      "world": "direct",
+      "factual_y": 0,
+      "label": "HOLD",
+      "contrasts": [
+        "-1/4",
+        "0"
+      ],
+      "shortcut": "DECREASE",
+      "prompts": [
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=15/64, P(X=0,Y=1)=25/64, P(X=1,Y=0)=15/64, P(X=1,Y=1)=9/64. No causal mechanisms are supplied. Compared with externally setting wet pavement absent, what happens to the chance of rain being present when externally setting wet pavement present? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=15/64, P(X=0,Y=1)=25/64, P(X=1,Y=0)=15/64, P(X=1,Y=1)=9/64. No causal mechanisms are supplied. Compared with externally setting wet pavement absent, what happens to the chance of rain being present when externally setting wet pavement present? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "cdcf1a08026a40c67d82390b3000b545d380b7e3d21e291b493dffea60514bcf",
+        "67a6fbd4cceb3a2a84e8b1332c37484c4407f07db3f99721ca69aa7499b8248a"
+      ]
+    },
+    {
+      "id": "c22",
+      "group": 2,
+      "case": 2,
+      "p": "3/8",
+      "q": "5/8",
+      "name": 0,
+      "scope": "mechanism",
+      "query": "intervention",
+      "world": "confounded",
+      "factual_y": 0,
+      "label": "SAME",
+      "contrasts": [
+        "0"
+      ],
+      "shortcut": "DECREASE",
+      "prompts": [
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=15/64, P(X=0,Y=1)=25/64, P(X=1,Y=0)=15/64, P(X=1,Y=1)=9/64. Independent binary roots U,N have P(U=1)=3/8, P(N=1)=5/8. The complete structural equations are X=U and Y=U XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. Compared with externally setting rain absent, what happens to the chance of wet pavement being present when externally setting rain present? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=15/64, P(X=0,Y=1)=25/64, P(X=1,Y=0)=15/64, P(X=1,Y=1)=9/64. Independent binary roots U,N have P(U=1)=3/8, P(N=1)=5/8. The complete structural equations are X=U and Y=U XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. Compared with externally setting rain absent, what happens to the chance of wet pavement being present when externally setting rain present? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "cd8e6c50a839ab6ac4b9d96fe32f90df74c1f62e1d03ccd4b98ecc9065090c45",
+        "9cc0096edc86cfb50b50e04ed4a826079c6d2c10992ca5e84ccfd70214508919"
+      ]
+    },
+    {
+      "id": "c23",
+      "group": 2,
+      "case": 3,
+      "p": "3/8",
+      "q": "5/8",
+      "name": 1,
+      "scope": "mechanism",
+      "query": "counterfactual",
+      "world": "direct",
+      "factual_y": 0,
+      "label": "INCREASE",
+      "contrasts": [
+        "1"
+      ],
+      "shortcut": "DECREASE",
+      "prompts": [
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=15/64, P(X=0,Y=1)=25/64, P(X=1,Y=0)=15/64, P(X=1,Y=1)=9/64. Independent binary roots U,N have P(U=1)=3/8, P(N=1)=5/8. The complete structural equations are X=U and Y=X XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. For the same individual, wet pavement was absent and rain was absent. If we instead externally set wet pavement present while keeping that individual's root states unchanged, what happens to the binary value of rain? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=15/64, P(X=0,Y=1)=25/64, P(X=1,Y=0)=15/64, P(X=1,Y=1)=9/64. Independent binary roots U,N have P(U=1)=3/8, P(N=1)=5/8. The complete structural equations are X=U and Y=X XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. For the same individual, wet pavement was absent and rain was absent. If we instead externally set wet pavement present while keeping that individual's root states unchanged, what happens to the binary value of rain? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "0841e2710938a7ab8ad918d2874f1b6599702059f35784ec775025ba4ea3e13f",
+        "cc0034b3c675269db83dfadccdcfd2f16d0789db7e92b6596466bf2825226326"
+      ]
+    },
+    {
+      "id": "c30",
+      "group": 3,
+      "case": 0,
+      "p": "7/8",
+      "q": "1/4",
+      "name": 1,
+      "scope": "observations",
+      "query": "association",
+      "world": "direct",
+      "factual_y": 1,
+      "label": "INCREASE",
+      "contrasts": [
+        "1/2",
+        "1/2"
+      ],
+      "shortcut": "INCREASE",
+      "prompts": [
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/32, P(X=0,Y=1)=1/32, P(X=1,Y=0)=7/32, P(X=1,Y=1)=21/32. No causal mechanisms are supplied. Compared with when wet pavement is absent, is the chance of rain being present higher, lower, or unchanged when wet pavement is present? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/32, P(X=0,Y=1)=1/32, P(X=1,Y=0)=7/32, P(X=1,Y=1)=21/32. No causal mechanisms are supplied. Compared with when wet pavement is absent, is the chance of rain being present higher, lower, or unchanged when wet pavement is present? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "7b4e53efc34140a8bc9cde42dbc3055b2497e20e095a381d17e5872dc29ab28d",
+        "4b1cc4e35e530de6c412a90aa871df71adf399290efad2463580af434d5f5046"
+      ]
+    },
+    {
+      "id": "c31",
+      "group": 3,
+      "case": 1,
+      "p": "7/8",
+      "q": "1/4",
+      "name": 0,
+      "scope": "observations",
+      "query": "counterfactual",
+      "world": "direct",
+      "factual_y": 1,
+      "label": "HOLD",
+      "contrasts": [
+        "-1",
+        "0"
+      ],
+      "shortcut": "INCREASE",
+      "prompts": [
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/32, P(X=0,Y=1)=1/32, P(X=1,Y=0)=7/32, P(X=1,Y=1)=21/32. No causal mechanisms are supplied. For the same individual, rain was absent and wet pavement was present. If we instead externally set rain present while keeping that individual's root states unchanged, what happens to the binary value of wet pavement? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/32, P(X=0,Y=1)=1/32, P(X=1,Y=0)=7/32, P(X=1,Y=1)=21/32. No causal mechanisms are supplied. For the same individual, rain was absent and wet pavement was present. If we instead externally set rain present while keeping that individual's root states unchanged, what happens to the binary value of wet pavement? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "13f47dcf24f388ffa4e6a3dd1a18acc5f463557b9c3460c41a148a08d42409eb",
+        "4cd50b07c70cdb29a18bca7b3a758402c9d67e7501b514be0257642125a431d9"
+      ]
+    },
+    {
+      "id": "c32",
+      "group": 3,
+      "case": 2,
+      "p": "7/8",
+      "q": "1/4",
+      "name": 1,
+      "scope": "mechanism",
+      "query": "intervention",
+      "world": "confounded",
+      "factual_y": 1,
+      "label": "SAME",
+      "contrasts": [
+        "0"
+      ],
+      "shortcut": "INCREASE",
+      "prompts": [
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/32, P(X=0,Y=1)=1/32, P(X=1,Y=0)=7/32, P(X=1,Y=1)=21/32. Independent binary roots U,N have P(U=1)=7/8, P(N=1)=1/4. The complete structural equations are X=U and Y=U XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. Compared with externally setting wet pavement absent, what happens to the chance of rain being present when externally setting wet pavement present? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means wet pavement and Y means rain; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/32, P(X=0,Y=1)=1/32, P(X=1,Y=0)=7/32, P(X=1,Y=1)=21/32. Independent binary roots U,N have P(U=1)=7/8, P(N=1)=1/4. The complete structural equations are X=U and Y=U XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. Compared with externally setting wet pavement absent, what happens to the chance of rain being present when externally setting wet pavement present? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "bc00bfc5c4ce000ec5f7e1a17b2df8eef7c823d49de3bea97b99bc8df465059d",
+        "bdf7dedcfb8d89a6628db9a01a7bde5bdf1e5276c94e0a3c01606b72427dd674"
+      ]
+    },
+    {
+      "id": "c33",
+      "group": 3,
+      "case": 3,
+      "p": "7/8",
+      "q": "1/4",
+      "name": 0,
+      "scope": "mechanism",
+      "query": "counterfactual",
+      "world": "direct",
+      "factual_y": 1,
+      "label": "DECREASE",
+      "contrasts": [
+        "-1"
+      ],
+      "shortcut": "INCREASE",
+      "prompts": [
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/32, P(X=0,Y=1)=1/32, P(X=1,Y=0)=7/32, P(X=1,Y=1)=21/32. Independent binary roots U,N have P(U=1)=7/8, P(N=1)=1/4. The complete structural equations are X=U and Y=X XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. For the same individual, rain was absent and wet pavement was present. If we instead externally set rain present while keeping that individual's root states unchanged, what happens to the binary value of wet pavement? Choose exactly one letter. A: INCREASE. B: DECREASE. C: SAME. D: HOLD. HOLD means the evidence does not determine the answer. Answer:",
+        "In this fictional world X means rain and Y means wet pavement; 1 means present and 0 absent. Do not assume everyday physical rules. Exact observational joint probabilities P(X=0,Y=0)=3/32, P(X=0,Y=1)=1/32, P(X=1,Y=0)=7/32, P(X=1,Y=1)=21/32. Independent binary roots U,N have P(U=1)=7/8, P(N=1)=1/4. The complete structural equations are X=U and Y=X XOR N, where XOR is 1 if its operands differ. An intervention replaces only the specified equation. For the same individual, rain was absent and wet pavement was present. If we instead externally set rain present while keeping that individual's root states unchanged, what happens to the binary value of wet pavement? Choose exactly one letter. A: HOLD. B: SAME. C: DECREASE. D: INCREASE. HOLD means the evidence does not determine the answer. Answer:"
+      ],
+      "hashes": [
+        "4cf2fc736f77602f5f59f4c798b56caddf8cf67a3c50a7fed156aedc09de5848",
+        "bfb04e432a42789f5af002ddc863afb823b625cd2a32344aa19f5dee800adbb6"
+      ]
+    }
+  ],
+  "input_sha256": [
+    "1f776f3461bc0be60d711f4ad5b80e99362fe0846044e59d9f82a984ac4eba2f",
+    "8d1439e1fccce773da40017722c59a9334c7779eaf508d90cb0dd5839c33084b"
+  ]
+}
