@@ -1,0 +1,235 @@
+{
+  "schema": "x581-proposal-v1",
+  "cohort_sha256": "d774c7a67a567dbcff4f7c40108223b464fbd9af3de05a61d3ce239cf7a18410",
+  "archive_sha256": "9fdae052b1ebe4ee6a19fdfb3e1eb88a381c7345df394cea524bcce97e2349b3",
+  "records": [
+    {
+      "id": 321,
+      "rung": 2,
+      "model": 72,
+      "prompt_sha256": "23196311dc4d491318d8a53631c1f401b75c17c5d95ec26ebb670bd2ba81c09d",
+      "query": "ate",
+      "direction": -1,
+      "contrast_exact": "91818517762706071462505920380235516688065508511399/250000000000000000000000000000000000000000000000000",
+      "contrast": 0.36727407105082427,
+      "rounding_bounds": null,
+      "probability_checks": 5,
+      "decision": "hold",
+      "hold_reason": "duplicate_condition_text"
+    },
+    {
+      "id": 2188,
+      "rung": 3,
+      "model": 518,
+      "prompt_sha256": "1441a21602b708f4fde06c9e424be57ab377dc02367a954ca60e46782c1a0f1a",
+      "query": "nie",
+      "direction": 1,
+      "contrast_exact": "-3373504548482603997854931797799/12500000000000000000000000000000",
+      "contrast": -0.2698803638786083,
+      "rounding_bounds": [
+        -0.2793,
+        -0.2585
+      ],
+      "probability_checks": 6,
+      "decision": "no",
+      "hold_reason": null
+    },
+    {
+      "id": 2695,
+      "rung": 2,
+      "model": 620,
+      "prompt_sha256": "597cdb2483138b8601b7930da504443e9c1ef3f87fee12f02590f355b7d56f34",
+      "query": "collider_bias",
+      "direction": 0,
+      "contrast_exact": "0",
+      "contrast": 0.0,
+      "rounding_bounds": null,
+      "probability_checks": 1,
+      "decision": "yes",
+      "hold_reason": null,
+      "pearson": -0.07582864278068041,
+      "conditional_risk_difference": -0.05076437914217273,
+      "source_key_mislabels_pearson": true
+    },
+    {
+      "id": 6441,
+      "rung": 3,
+      "model": 4234,
+      "prompt_sha256": "3e253005623772c6cc822d0a46e56dfa8f6334640b96d075a3a6538db98486b0",
+      "query": "nie",
+      "direction": 1,
+      "contrast_exact": "90552648585635305511362882983087/312500000000000000000000000000000",
+      "contrast": 0.289768475474033,
+      "rounding_bounds": [
+        0.28,
+        0.3
+      ],
+      "probability_checks": 2,
+      "decision": "yes",
+      "hold_reason": null
+    },
+    {
+      "id": 6610,
+      "rung": 2,
+      "model": 4272,
+      "prompt_sha256": "7b8454c59d7daca9f3727999314dd55d7d1090d38b13a4bc81727b5645d2b963",
+      "query": "ate",
+      "direction": -1,
+      "contrast_exact": "-1069377986641969440808546619893/4000000000000000000000000000000",
+      "contrast": -0.26734449666049237,
+      "rounding_bounds": null,
+      "probability_checks": 4,
+      "decision": "hold",
+      "hold_reason": "iv_ate_not_identified; source_probability_mismatch",
+      "source_probability_mismatches": [
+        {
+          "term": "p(Y | V2)",
+          "cell": 0,
+          "reconstructed": 0.40429644675061027,
+          "source": 0.4000949431273418
+        },
+        {
+          "term": "p(Y | V2)",
+          "cell": 1,
+          "reconstructed": 0.5079921796955532,
+          "source": 0.5086956991035697
+        }
+      ],
+      "wald_ratio": -0.2673444966604924
+    },
+    {
+      "id": 15437,
+      "rung": 1,
+      "model": 5003,
+      "prompt_sha256": "504709f23c64387c4d3be598f7899d44c840fda27ce6ad2a89500de28ccc6ec3",
+      "query": "correlation",
+      "direction": 1,
+      "contrast_exact": "-34018925545449018285857181914022107/100000000000000000000000000000000000",
+      "contrast": -0.3401892554544902,
+      "rounding_bounds": [
+        -0.05405,
+        -0.03515
+      ],
+      "probability_checks": 3,
+      "decision": "no",
+      "hold_reason": null,
+      "rounding_bound_units": "cross_multiplied_risk_difference"
+    },
+    {
+      "id": 18296,
+      "rung": 1,
+      "model": 5669,
+      "prompt_sha256": "8424814323772e2aca0fc4b26f1addeef843f5b2a626b2f0bd99d8f07e672b28",
+      "query": "marginal",
+      "direction": -1,
+      "contrast_exact": "1888762938754925938977450766906375390520026331/31250000000000000000000000000000000000000000000",
+      "contrast": 0.06044041404015763,
+      "rounding_bounds": [
+        0.0564,
+        0.0676
+      ],
+      "probability_checks": 3,
+      "decision": "no",
+      "hold_reason": null
+    },
+    {
+      "id": 23887,
+      "rung": 1,
+      "model": 2921,
+      "prompt_sha256": "874d95bbafe84d03c30b9092c2ddb799e51544369c000252f6b903491081ae10",
+      "query": "correlation",
+      "direction": 1,
+      "contrast_exact": "146908534316475615922512635532699/2000000000000000000000000000000000",
+      "contrast": 0.0734542671582378,
+      "rounding_bounds": [
+        -0.00025,
+        0.01325
+      ],
+      "probability_checks": 3,
+      "decision": "hold",
+      "hold_reason": "rounding_or_near_zero",
+      "rounding_bound_units": "cross_multiplied_risk_difference"
+    },
+    {
+      "id": 24949,
+      "rung": 3,
+      "model": 3168,
+      "prompt_sha256": "7476dc1c631080bd67cc484bef9954b5b63ce4ed66c7a6d88f31c812e3f47ca6",
+      "query": "ett",
+      "direction": 1,
+      "contrast_exact": "98393779597448616098488227927933807251962454470716909408092183253/3956838088932223839916180112977585900000000000000000000000000000000",
+      "contrast": 0.024866769219763742,
+      "rounding_bounds": [
+        0.0146,
+        0.03
+      ],
+      "probability_checks": 6,
+      "decision": "yes",
+      "hold_reason": null
+    },
+    {
+      "id": 26786,
+      "rung": 3,
+      "model": 6432,
+      "prompt_sha256": "35c01b29e9a03089ccb9351de37ae2bb115ada4f3da8934b22b377c8d0312f5c",
+      "query": "nde",
+      "direction": 1,
+      "contrast_exact": "-4513624437839989066389089295870473083762195859577/12500000000000000000000000000000000000000000000000",
+      "contrast": -0.36108995502719915,
+      "rounding_bounds": null,
+      "probability_checks": 9,
+      "decision": "hold",
+      "hold_reason": "mediator_outcome_confounding"
+    },
+    {
+      "id": 27209,
+      "rung": 2,
+      "model": 6531,
+      "prompt_sha256": "acb959dae545e6bfd9b48f5398519cc963279221e0687d14220adc77e59c419e",
+      "query": "ate",
+      "direction": 1,
+      "contrast_exact": "6946743289479350575127212109279246222196617019/250000000000000000000000000000000000000000000000",
+      "contrast": 0.0277869731579174,
+      "rounding_bounds": [
+        0.0,
+        0.02
+      ],
+      "probability_checks": 2,
+      "decision": "hold",
+      "hold_reason": "source_probability_mismatch",
+      "source_probability_mismatches": [
+        {
+          "term": "p(Y | X)",
+          "cell": 0,
+          "reconstructed": 0.6496319572403046,
+          "source": 0.6381536195436036
+        },
+        {
+          "term": "p(Y | X)",
+          "cell": 1,
+          "reconstructed": 0.6774189303982221,
+          "source": 0.6490696427905689
+        }
+      ]
+    },
+    {
+      "id": 27763,
+      "rung": 1,
+      "model": 6660,
+      "prompt_sha256": "a22c8833a62020c4c1984ba2832a76d4246f393e46b3d5a8f713496acc0098aa",
+      "query": "correlation",
+      "direction": -1,
+      "contrast_exact": "208213265114606333306853190367089/1000000000000000000000000000000000",
+      "contrast": 0.20821326511460633,
+      "rounding_bounds": [
+        0.0193,
+        0.0351
+      ],
+      "probability_checks": 3,
+      "decision": "no",
+      "hold_reason": null,
+      "rounding_bound_units": "cross_multiplied_risk_difference"
+    }
+  ],
+  "cpu_s": 1.323462268
+}
