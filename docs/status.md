@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X587 typed estimand identity](../runs/X587-dev-001/README.md): 164/164 correct fixture-confirmed, grammar 122, keywords 34 plus 82 wrong-intent releases (19 numerically equal), all eight substitutions held, six gates and exact two-replay receipts. 36 known intents/432 synthetic bindings; no human burden or autonomy claim. Next separately authored public query-identity source admission, not another synthetic parser sweep.
+
 - [16:00 alphaXiv scan](research-scans/2026-12-31-1600.md): CaDO engine repair improves 16/18 comparisons but still mislabels six CLadder repairs; formal query identity must be checked separately. CMoC supplies a state-machine intermediate form, not completed formal verification. X587 focuses on intent and source scope before numerical release. No reproduction.
 
 - [X586 NIST factorial source guard](../runs/X586-dev-001/README.md): 6,591 identified exact per arm, zero unsupported vs 5,732 available-cell guesses (1,797 wrong signs); all 11,554 unsupported have constructive nonidentifiability witnesses. Six gates/8 mutations, guard slower. Retrospective 32-cell data, exact historical contrasts not population causality. Next freeze natural-language estimand selection and confirm scope before release.

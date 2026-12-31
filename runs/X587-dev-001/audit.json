@@ -1,0 +1,69 @@
+{
+  "stats": {
+    "confirmed": {
+      "identified": 164,
+      "advisory_exact": 324,
+      "confirmation_count": 432,
+      "correct": 164,
+      "holds": 556,
+      "cpu_s": 0.027444568000000003,
+      "wall_s": 0.02744871099997681,
+      "repeat_cpu_s": 0.037260129,
+      "repeat_wall_s": 0.037262915999974666
+    },
+    "grammar": {
+      "identified": 164,
+      "advisory_exact": 324,
+      "confirmation_count": 0,
+      "correct": 122,
+      "holds": 598,
+      "cpu_s": 0.016638930999999996,
+      "wall_s": 0.016642267000008815,
+      "repeat_cpu_s": 0.020487672999999984,
+      "repeat_wall_s": 0.020490659000017786
+    },
+    "keyword": {
+      "identified": 164,
+      "advisory_exact": 204,
+      "confirmation_count": 0,
+      "correct": 34,
+      "holds": 604,
+      "wrong_intent": 82,
+      "unsupported": 44,
+      "wrong_release": 82,
+      "equal_value_wrong_identity": 19,
+      "cpu_s": 0.04632009499999998,
+      "wall_s": 0.04632120300004772,
+      "repeat_cpu_s": 0.05026142,
+      "repeat_wall_s": 0.05026498299997684
+    }
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "groups": {
+    "marginal": 12,
+    "conditional": 12,
+    "interaction": 12,
+    "ambiguous": 12,
+    "other": 12
+  },
+  "mutations": {
+    "axes": true,
+    "context": true,
+    "digest": true,
+    "orientation": true,
+    "permission": true,
+    "request": true,
+    "revision": true,
+    "unconfirmed": true
+  },
+  "source_sha256": "c03ab9523a15228801dcbc2b388a1ddae092b57ea4217daf89390e85c9aa9771",
+  "questions_sha256": "db5e351559af8f933e6f918fe5e6f7258ae90efc4caf9ca1a14605f263ec618c",
+  "audit_cpu_s": 0.177428133
+}
