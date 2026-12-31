@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [06:00 alphaXiv scan](research-scans/2026-12-31-0600.md): DynaCAST matched recurrent-state objective improves long-horizon scores but expensive and public toy-only artifact; Loop.xpu marginal cost beats maximizing speculative commits on mobile NPU; residual closure is contract-relative theory. [X572 preregistered](grainwic-source-admission.md) fresh lexical-sense source groups before model competence scoring.
+
 - [X571 durable atomic patch batches](../runs/X571-dev-001/README.md): six gates on same 42 public typed cases; 29 exact settlements, 13 source error holds, 731 malformed controls and 43 active revision holds per arm/replay. Failed staged prefix never publishes; four actual exits per arm/replay reconcile identical receipts. CPU direction reverses with arm order; no recurrent adoption. Next fresh model-dependent task and typed cross-source dependencies.
 
 - [X570 compositional source-address workflow](../runs/X570-dev-001/README.md): six gates, 42 real eligible patch cases, 29 successes/13 expected errors, 54 steps, 281 invalid controls including 20 stale. Two duplicate rows quarantined after [X569 strict admission abort](../runs/X569-dev-001/README.md). Exact finite transducer in FP32/64; numerical CPU gate passes on millisecond timings but direct-first cold-cache confound prevents adoption. Next durable multi-stage source-address workflow and fresh economic control.
