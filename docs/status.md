@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X566 LongMemEval-V2 source admission](../runs/X566-dev-001/README.md): six metadata gates, 451 questions and both pinned haystack maps. All 227 hash-split test questions share training trajectories; 55 enterprise dynamic text-question candidates form one component in each tier. No disjoint enterprise split or verified text answerability. Use descriptive fixed-cohort testing only after independent evidence and reader qualification; no model scoring.
+
 - [X565 affine head revisions](../runs/X565-dev-001/README.md): six gates on actual X494 fitted weight artifacts and synthetic declared reversible feature changes. 2,176 exact-reference decisions, 80 invalid controls held per replay, 455 unadapted disagreements; head-path CPU down 29.84%/28.12%, no semantic or whole-model gain. Diagnostics did not reach abstention boundary; next real independently defined feature migration and full worker accounting, not more synthetic transforms.
 
 - [X564 matched native LastKV training](../runs/X564-dev-001/README.md): six integrity gates, 4,608 heldout receipts and 2,304 updates, exact repeat. Shared 49/768, full 51/768, local 47/768 (chance 48 expected), exact dictionary lookup 768/768. Full baseline fails competence; shared CPU/correct worse, no adoption. Do not extend training on this cohort. Next competent checkpoint or separate preregistered baseline-qualified task; exact source-bound memory for known keys.

@@ -85,3 +85,11 @@ truth. Compile only source-authorized coordinate maps and keep old
 artifacts immutable; make current encoder revision part of applicability.
 A future real migration must demonstrate score-bound fidelity, unchanged
 semantic acceptance, and end-to-end worker economics. No W1 adoption yet.
+
+[X566 LongMemEval-V2](../runs/X566-dev-001/README.md) provides an external
+W1/W2 memory evaluation candidate, but 55 dynamic-state enterprise
+questions are only one connected source-exposure group, even at medium
+tier. Do not tune on a question-row split then claim independent
+transfer. A same-haystack comparison may measure practical cost/quality
+after text-only evidence adjudication and oracle reader competence.
+No trajectory or reader test yet; active weight-space track remains primary.

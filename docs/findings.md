@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 563 |
+| `experiments` | 564 |
 | `discoveries` | 76 |
-| `runs` | 557 |
-| `preregistrations` | 563 |
+| `runs` | 558 |
+| `preregistrations` | 564 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 563 (8 planned, 61 development completed, 47 held-out completed). Runs: 557 (545 completed, 11 aborted).
+Experiments: 564 (8 planned, 61 development completed, 47 held-out completed). Runs: 558 (546 completed, 11 aborted).
 
 ## Negative and cautionary results
 
@@ -623,3 +623,4 @@ A negative result is retained; it is not a missing experiment.
 | X563 | C | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q20… | Independent token-major explicit history oracle and native force_full_kv | Native LastKV small CPU causal and incremental qualification | completed | not recorded | RUN-X563-dev-001 |
 | X564 | C | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q20… | Native force_full_kv, independent local window, exact lookup | Native LastKV matched associative recall training | completed | not recorded | RUN-X564-dev-001 |
 | X565 | C | — | Q02 Architecture; Q11 Robustness; Q13 Computational and operational efficiency;… | Explicit coordinate conversion plus original fitted head | Affine revision compilation into actual fitted heads | completed | not recorded | RUN-X565-dev-001 |
+| X566 | C | — | Q03 Memory; Q07 Persistent work; Q11 Robustness; Q13 Computational and operatio… | Deterministic question-row parity split | LongMemEval-V2 haystack independence audit | completed | not recorded | RUN-X566-dev-001 |
