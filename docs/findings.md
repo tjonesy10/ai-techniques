@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 145 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 579 |
+| `experiments` | 580 |
 | `discoveries` | 81 |
-| `runs` | 573 |
-| `preregistrations` | 579 |
+| `runs` | 574 |
+| `preregistrations` | 580 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 579 (8 planned, 61 development completed, 47 held-out completed). Runs: 573 (560 completed, 12 aborted).
+Experiments: 580 (8 planned, 61 development completed, 47 held-out completed). Runs: 574 (561 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -639,3 +639,4 @@ A negative result is retained; it is not a missing experiment.
 | X579 | C | — | Q02 Architecture; Q04 Critical thinking; Q13 Computational and operational effi… | Pinned raw Rust tokenizer JSON | Eos tokenizer parity and candidate endpoint audit | completed | not recorded | RUN-X579-dev-001 |
 | X580 | C | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Publisher balanced v1 exact prompt and source identity | CLadder causal source admission and grouped cohort freeze | completed | not recorded | RUN-X580-dev-001 |
 | X581 | C | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Pinned publisher qualification answers after label-blind reconstruction | Qualification-only independent CLadder causal label reconstruction | completed | not recorded | RUN-X581-dev-001 |
+| X582 | C | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Association-as-causation and always-HOLD | Matched causal twins and counterfactual text perturbations | completed | not recorded | RUN-X582-dev-001 |

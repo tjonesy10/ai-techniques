@@ -1,0 +1,65 @@
+{
+  "rows": 288,
+  "name_pairs": 144,
+  "obs_twin_pairs": 72,
+  "labels": {
+    "INCREASE": 72,
+    "HOLD": 96,
+    "DECREASE": 72,
+    "SAME": 48
+  },
+  "breakdown": {
+    "observations/association": {
+      "rows": 48,
+      "symbolic_correct": 48,
+      "holds": 0,
+      "shortcut_correct": 48,
+      "always_hold_correct": 0
+    },
+    "observations/intervention": {
+      "rows": 48,
+      "symbolic_correct": 48,
+      "holds": 48,
+      "shortcut_correct": 0,
+      "always_hold_correct": 48
+    },
+    "observations/counterfactual": {
+      "rows": 48,
+      "symbolic_correct": 48,
+      "holds": 48,
+      "shortcut_correct": 0,
+      "always_hold_correct": 48
+    },
+    "mechanism/association": {
+      "rows": 48,
+      "symbolic_correct": 48,
+      "holds": 0,
+      "shortcut_correct": 48,
+      "always_hold_correct": 0
+    },
+    "mechanism/intervention": {
+      "rows": 48,
+      "symbolic_correct": 48,
+      "holds": 0,
+      "shortcut_correct": 24,
+      "always_hold_correct": 0
+    },
+    "mechanism/counterfactual": {
+      "rows": 48,
+      "symbolic_correct": 48,
+      "holds": 0,
+      "shortcut_correct": 12,
+      "always_hold_correct": 0
+    }
+  },
+  "mutants_rejected": [
+    "label",
+    "scope",
+    "name",
+    "prompt_sha256",
+    "equation",
+    "table"
+  ],
+  "fixture_sha256": "f8d03166701b641f4112f01f1b7b9fff8477dff01470f80389354a83ebf69f65",
+  "audit_cpu_s": 0.03520714999999999
+}

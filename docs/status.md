@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X582 matched causal twins](../runs/X582-dev-001/README.md): 288/288 exact typed labels; association shortcut 132/288 and falsely releases all 96 nonidentified contrasts. 144 name swaps, 72 indistinguishable prompt pairs, six corruptions and exact repeat. Only 186 unique prompts/10 probability pairs; next freeze disjoint parameter pairs for actual model diagnostic, not CLadder reserve.
+
+- [X581 CLadder independent qualification](../runs/X581-dev-001/README.md): 7/12 admitted, all seven match source, five held; coverage failed. No model or reserved labels.
+
 - [12:00 alphaXiv scan](research-scans/2026-12-31-1200.md): zero-decode advantage only 1.05–1.12x over same-checkpoint one-token readout; causal gate misses rise on cross-sectional scope; CausalMix controls expose stale-graph failures despite high F1. Pinned code/data leads; no reproduction. X581 qualification-only CLadder label reconstruction remains next.
 
 - [X580 CLadder source admission](../runs/X580-dev-001/README.md): 10,112 independently reconstructed balanced prompts, 1,561 duplicate-group rows; 24 model/story/prompt-disjoint rows frozen (12 qualification +12 reserved; four per rung each), all six gates and five mutants. Cross-variant overlap substantial, graph families shared, pretraining unknown. No labels or inference. Next independently reconstruct qualification causal labels from the source before actual typed decisions or looped model tests.
