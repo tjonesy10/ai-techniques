@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X585 interval and prepublication guard](../runs/X585-dev-001/README.md): 1,540 vs 1,516 correct, six integrity gates/8 mutations, 4 paired repeats; active read reduction 8.07%, 2/4 CPU wins, adoption fails. Closed-catalog guard cannot distinguish unobserved interaction from valid model; explicit counterexample. Next independent catalog admission/identifiability contract on a bounded real source. Keep fixed acquisition default.
+
 - [X584 durable decision-directed causal evidence](../runs/X584-dev-001/README.md): 832 correct determinate/608 HOLD per arm, exact authorized oracle matched, active reads 1,216 vs 1,472 (−17.39%), single-run CPU −5.73%; 12 interrupted inserts recover and six mutation controls held. All six integrity gates; synthetic complete catalog, no real-world causal inference. Next X585 counterbalance timing and test noisy/missing evidence/outside-family failures; independent pre-release verification.
 
 - [Freehand harness](research-scans/2026-12-31-freehand.md): frontier-model score/cost gains reverse on lower tiers; flexibility in solving strategy, not in permissions, budget or independent verification. No replication. X584 remains next.
