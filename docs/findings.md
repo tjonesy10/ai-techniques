@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 593 |
+| `experiments` | 594 |
 | `discoveries` | 90 |
 | `runs` | 587 |
-| `preregistrations` | 593 |
+| `preregistrations` | 594 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 593 (8 planned, 61 development completed, 47 held-out completed). Runs: 587 (574 completed, 12 aborted).
+Experiments: 594 (9 planned, 61 development completed, 47 held-out completed). Runs: 587 (574 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -653,3 +653,4 @@ A negative result is retained; it is not a missing experiment.
 | X593 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X592 metadata-only symbolic candidate isolation | CausalDS public graph and intent reconstruction | completed | not recorded | RUN-X593-dev-001 |
 | X594 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X593 frozen public graph proposals | CausalDS frozen graph reference comparison | completed | not recorded | RUN-X594-dev-001 |
 | X595 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X591 unassigned component metadata; X592 task contract | Fresh CausalDS symbolic model input freeze | completed | not recorded | RUN-X595-dev-001 |
+| X596 | — | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | All HOLD and independently agent-authored source-bound typed graphs; same prompts at one/two loops | Pinned Dory structured causal proposal freeze | planned | — | planned; no run |
