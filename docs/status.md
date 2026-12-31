@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [Dedicated memory writer](research-scans/2026-12-31-memory-writer.md): specialized 9B writers improve private development scores, efficient mode uses 52.1% fewer serialized tokens with QA loss; preliminary 0.8B lead. Add-only records require independent lifecycle, source and permissions checks. No replication.
+
+- [Seven weight-space papers](research-scans/2026-12-31-wsp-seven.md): four new primary reviews, three cross-links. Rare strict repair success, recoverable suppressed facts, selected-vs-fresh editor gains and uneven transfer argue for repeatable narrow verified repair, not replacement of RL. X584 remains next. No reproduction.
+
 - [14:00 alphaXiv scan](research-scans/2026-12-31-1400.md): VERSA multiple-rule planning beats MAP on constructed tasks, but evidence-updated enumeration has lower log loss than learned flow; risk bounds require independent error control. STITCH synthetic monitor fails real transfer, lexical and feature baselines preferred; WebGNN structural latency and full-edit quality differ. Next X584 exact version-space evidence acquisition with delayed settlement, revision and authority checks. No reproduction.
 
 - [X583 Dory causal qualification](../runs/X583-dev-001/README.md): six integrity gates and 64 actual causal readouts; one/two loops 0/16 and 2/16 both-order, latter HOLD only; shortcut 6/16, always-HOLD 4/16, exact 16/16. CPU 959.7/1293.1 s; both competence and deeper effort fail. Next source-bound evolving causal mechanism/evidence acquisition, not further same-family depth tests.
