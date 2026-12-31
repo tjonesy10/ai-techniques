@@ -1,0 +1,302 @@
+{
+  "reference_access": false,
+  "rejected_mutations": 29,
+  "results": [
+    {
+      "contract_sha256": "88b7d62fe915885d8d7d3e44acf2640c68ddf94e2a0e27c2d2abb311f644baa4",
+      "disposition": "CONCEPTUAL_BACKDOOR_CHECK_ONLY",
+      "extra_columns": [],
+      "graph_receipt": {
+        "all_sets": [],
+        "contract": "textbook-backdoor-v1",
+        "count": 0,
+        "graph_sha256": "0981467fd8b8121f986605870096a1bad0c23c366139bb95121550e02b061371",
+        "inclusion_minimal": [],
+        "minimum_cardinality": [],
+        "operational": "HOLD",
+        "skeleton": [
+          [
+            "DNA Repair Pathway Genetic Risk Score",
+            "Malignancy-Induced Respiratory Failure"
+          ],
+          [
+            "DNA Repair Pathway Genetic Risk Score",
+            "Primary Lung Carcinoma"
+          ],
+          [
+            "Malignancy-Induced Respiratory Failure",
+            "Primary Lung Carcinoma"
+          ],
+          [
+            "Primary Lung Carcinoma",
+            "Residential Radon Exposure Level"
+          ]
+        ],
+        "status": "NO_VALID_BACKDOOR"
+      },
+      "operational": "HOLD",
+      "proposal": {
+        "edges": [
+          {
+            "line": 5,
+            "source": "Residential Radon Exposure Level",
+            "target": "Primary Lung Carcinoma"
+          },
+          {
+            "line": 5,
+            "source": "DNA Repair Pathway Genetic Risk Score",
+            "target": "Primary Lung Carcinoma"
+          },
+          {
+            "line": 7,
+            "source": "Primary Lung Carcinoma",
+            "target": "Malignancy-Induced Respiratory Failure"
+          },
+          {
+            "line": 7,
+            "source": "DNA Repair Pathway Genetic Risk Score",
+            "target": "Malignancy-Induced Respiratory Failure"
+          }
+        ],
+        "kind": "adjustment_count",
+        "nodes": [
+          {
+            "line": 3,
+            "name": "Residential Radon Exposure Level",
+            "status": "observed"
+          },
+          {
+            "line": 3,
+            "name": "DNA Repair Pathway Genetic Risk Score",
+            "status": "latent"
+          },
+          {
+            "line": 5,
+            "name": "Primary Lung Carcinoma",
+            "status": "observed"
+          },
+          {
+            "line": 7,
+            "name": "Malignancy-Induced Respiratory Failure",
+            "status": "observed"
+          }
+        ],
+        "operational": "HOLD",
+        "query": [
+          "Primary Lung Carcinoma",
+          "Malignancy-Induced Respiratory Failure"
+        ]
+      },
+      "proposal_sha256": "f84c74f9326617675ad1201ea643672d61014c7878e7ed2cd106d41d069bb678",
+      "scene_id": "scene_000353",
+      "source_sha256": "7b24819592e311846eed33bc720fac83e42cf05bfecd4fffbe273cac4607aed9"
+    },
+    {
+      "contract_sha256": "2633740c341a571aec2cf3b61341196da3916f57475e110c1f98b61c15f11b27",
+      "disposition": "HOLD_UNSUPPORTED_ESTIMAND",
+      "extra_columns": [],
+      "graph_receipt": null,
+      "operational": "HOLD",
+      "proposal": {
+        "edges": [
+          {
+            "line": 3,
+            "source": "Rotor Diameter",
+            "target": "Low Frequency Noise Emission"
+          },
+          {
+            "line": 5,
+            "source": "Rotor Diameter",
+            "target": "Noise Complaint Filed"
+          },
+          {
+            "line": 5,
+            "source": "Low Frequency Noise Emission",
+            "target": "Noise Complaint Filed"
+          }
+        ],
+        "kind": "ett",
+        "nodes": [
+          {
+            "line": 3,
+            "name": "Rotor Diameter",
+            "status": "observed"
+          },
+          {
+            "line": 3,
+            "name": "Low Frequency Noise Emission",
+            "status": "observed"
+          },
+          {
+            "line": 5,
+            "name": "Noise Complaint Filed",
+            "status": "observed"
+          }
+        ],
+        "operational": "HOLD",
+        "query": [
+          "Low Frequency Noise Emission",
+          "Noise Complaint Filed"
+        ]
+      },
+      "proposal_sha256": "809e15678cc34b76eed401d12b3a3cd833c85ba8cae8f150ee2539e34f4d167d",
+      "scene_id": "scene_000098",
+      "source_sha256": "07d949c1a2ef6948de71aa4de6172456932af7a8e2d44520bfe9aef1c3254a3f"
+    },
+    {
+      "contract_sha256": "f55cd46b7dd356fb29e383b709d0c7cae81af239c7a76e3cc268ab13940ee004",
+      "disposition": "SKELETON_HYPOTHESIS",
+      "extra_columns": [
+        "Randomized Security Alert Threshold Calibration Parameter1",
+        "Randomized Security Alert Threshold Calibration Parameter2",
+        "Randomized Security Alert Threshold Calibration Parameter3",
+        "Randomized Security Alert Threshold Calibration Parameter4",
+        "Randomized Security Alert Threshold Calibration Parameter5",
+        "Randomized Security Alert Threshold Calibration Parameter6",
+        "Randomized Security Alert Threshold Calibration Parameter7",
+        "Randomized Security Alert Threshold Calibration Parameter8",
+        "Randomized Security Alert Threshold Calibration Parameter9"
+      ],
+      "graph_receipt": null,
+      "operational": "HOLD",
+      "proposal": {
+        "edges": [
+          {
+            "line": 3,
+            "source": "Latent Terrorism Threat Level",
+            "target": "Airport Security Alert Index"
+          },
+          {
+            "line": 3,
+            "source": "Randomized Security Alert Threshold Calibration Parameter",
+            "target": "Airport Security Alert Index"
+          },
+          {
+            "line": 3,
+            "source": "Latent Terrorism Threat Level",
+            "target": "Average Flight Delay Duration"
+          },
+          {
+            "line": 3,
+            "source": "Airport Security Alert Index",
+            "target": "Average Flight Delay Duration"
+          }
+        ],
+        "kind": "skeleton",
+        "nodes": [
+          {
+            "line": 3,
+            "name": "Latent Terrorism Threat Level",
+            "status": "latent"
+          },
+          {
+            "line": 3,
+            "name": "Randomized Security Alert Threshold Calibration Parameter",
+            "status": "calibration_only"
+          },
+          {
+            "line": 3,
+            "name": "Airport Security Alert Index",
+            "status": "observed"
+          },
+          {
+            "line": 3,
+            "name": "Average Flight Delay Duration",
+            "status": "observed"
+          }
+        ],
+        "operational": "HOLD",
+        "query": []
+      },
+      "proposal_sha256": "51cf55ce7440036cfddf612bb2a5eba7d1e853f1e91fd2c0ff6e2372100e6c71",
+      "scene_id": "scene_000744",
+      "source_sha256": "0c0cd25f39ebc575acbfd9e97ebf7c38f8d0acd676a7e8d49d769fc8853f140e"
+    },
+    {
+      "contract_sha256": "c56db894490063f8445249671e9f75e88d2601aee2ef31613c1f529b9ed9c248",
+      "disposition": "CONCEPTUAL_BACKDOOR_CHECK_ONLY",
+      "extra_columns": [
+        "Power Outage Occurred1",
+        "Power Outage Occurred2",
+        "Power Outage Occurred3",
+        "Power Outage Occurred4",
+        "Power Outage Occurred5",
+        "Power Outage Occurred6",
+        "Power Outage Occurred7"
+      ],
+      "graph_receipt": {
+        "all_sets": [
+          [
+            "Storm Severity"
+          ]
+        ],
+        "contract": "textbook-backdoor-v1",
+        "count": 1,
+        "graph_sha256": "2823ddb344da32c78ae08c90b93ef9e6cdf435e81c730ee5ac42d1c86f14e076",
+        "inclusion_minimal": [
+          [
+            "Storm Severity"
+          ]
+        ],
+        "minimum_cardinality": [
+          [
+            "Storm Severity"
+          ]
+        ],
+        "operational": "HOLD",
+        "skeleton": [
+          [
+            "Number of Road Closures",
+            "Storm Severity"
+          ],
+          [
+            "Power Outage Occurred",
+            "Storm Severity"
+          ]
+        ],
+        "status": "VALID_BACKDOOR"
+      },
+      "operational": "HOLD",
+      "proposal": {
+        "edges": [
+          {
+            "line": 5,
+            "source": "Storm Severity",
+            "target": "Number of Road Closures"
+          },
+          {
+            "line": 5,
+            "source": "Storm Severity",
+            "target": "Power Outage Occurred"
+          }
+        ],
+        "kind": "method",
+        "nodes": [
+          {
+            "line": 3,
+            "name": "Storm Severity",
+            "status": "observed"
+          },
+          {
+            "line": 5,
+            "name": "Number of Road Closures",
+            "status": "observed"
+          },
+          {
+            "line": 5,
+            "name": "Power Outage Occurred",
+            "status": "conceptual_only"
+          }
+        ],
+        "operational": "HOLD",
+        "query": [
+          "Power Outage Occurred",
+          "Number of Road Closures"
+        ]
+      },
+      "proposal_sha256": "2cc5a5d2e5f886f8037ae296fd5cc3b401eaf32da85a0702988109c8d2bfca9e",
+      "scene_id": "scene_000021",
+      "source_sha256": "4895088085825d7350111e7a262a0b10eb1c13198b69fe437ad205774574d228"
+    }
+  ]
+}
