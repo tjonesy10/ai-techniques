@@ -1,0 +1,42 @@
+{
+  "restoration": [
+    {
+      "family": "dory",
+      "sha256": "ba476fb88f856d329ce98786e26b6574b2c556864f9651132d46a0589b74272c",
+      "runtime_revision": "c7a2009584dce855eb7dece379010e89f1ceb521",
+      "weight_state": "download_verified",
+      "weight_setup_wall_s": 166.57387927800005,
+      "runtime_setup_wall_s": 108.37699364000002
+    }
+  ],
+  "probe_link_retry": "initial -llama link failed; versioned library paths succeeded before inference",
+  "probe_build_wall_s": null,
+  "inference_start": "2026-12-31T09:38:07.691768753Z",
+  "loop_override_log_checks": [
+    {
+      "depth": 1,
+      "view": 0,
+      "logged_override": 1,
+      "log_sha256": "91f0a4ead632f526af5351fcb96be6e202f83457fd26561d7427a423f2495b30"
+    },
+    {
+      "depth": 1,
+      "view": 1,
+      "logged_override": 1,
+      "log_sha256": "b03b1597523259d66b311b1a89d1c1af809dfaa726036f660e6f9a2500ae6978"
+    },
+    {
+      "depth": 2,
+      "view": 0,
+      "logged_override": 2,
+      "log_sha256": "9b442815e1b157da392ec23d84506e4c75445ebd767ce154cf192ececfec794e"
+    },
+    {
+      "depth": 2,
+      "view": 1,
+      "logged_override": 2,
+      "log_sha256": "1181b487648f76282f49d71af808b4399a2af2817d70fc2f3264b454f1f64aef"
+    }
+  ],
+  "canonical_changes_between_depths": 4
+}

@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X577 actual Dory binary discourse qualification](../runs/X577-dev-001/README.md): all six integrity gates, 64 restricted A/B predictions, both depths 9/16 vs first-sense 14/16 and lexical 9/16; four order-unstable each, CPU 635→691 s. Neither competence gate; no tuning/weight edit or 42D assessment. Next separate rare-sense development or typed clarification, not a repeat.
+
 - [X576 binary discourse cohort](../runs/X576-dev-001/README.md): all six integrity gates, 630 eligible binary menus, 16 document/lemma/sentence-disjoint rows, 32 independently reconstructed prompt hashes, 4,917 gold IDs and 16 exact memberships, seven corruption controls. First sense 14/16, lexical 9/16. No model score; fixed next gate requires 16/16 both orders. Reserve 42D, no label-selected exclusions.
 
 - [X575 independent discourse menu admission](../runs/X575-dev-001/README.md): 4,051 ALLamended and 308 42D noun/verb targets, complete polysemous menus; one exact full-gloss match in ALL, zero prefix matches and zero cross-source sentence overlap. 1,642 menus independently recounted; five mutants rejected. Frozen 32-document gate fails (ALL has 23 documents); no cohort or scores. Next preregister smaller development-only qualification or new source; reserve 42D challenge.

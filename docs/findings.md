@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 139 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 574 |
+| `experiments` | 575 |
 | `discoveries` | 79 |
-| `runs` | 568 |
-| `preregistrations` | 574 |
+| `runs` | 569 |
+| `preregistrations` | 575 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 574 (8 planned, 61 development completed, 47 held-out completed). Runs: 568 (555 completed, 12 aborted).
+Experiments: 575 (8 planned, 61 development completed, 47 held-out completed). Runs: 569 (556 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -634,3 +634,4 @@ A negative result is retained; it is not a missing experiment.
 | X574 | C | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Complete original glosses vs definition-only inventory; exact source admission, no model | WordNet candidate inventory exposure | completed | not recorded | RUN-X574-dev-001 |
 | X575 | C | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Full gloss versus definition prefix; no model | Independent discourse sense-menu admission | completed | not recorded | RUN-X575-dev-001 |
 | X576 | C | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | First sense and lexical overlap | Binary discourse qualification cohort | completed | not recorded | RUN-X576-dev-001 |
+| X577 | C | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X576 first-sense and lexical overlap | Actual Dory binary discourse competence | completed | not recorded | RUN-X577-dev-001 |
