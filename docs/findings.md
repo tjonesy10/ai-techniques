@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 558 |
+| `experiments` | 559 |
 | `discoveries` | 75 |
 | `runs` | 552 |
-| `preregistrations` | 558 |
+| `preregistrations` | 559 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 558 (8 planned, 61 development completed, 47 held-out completed). Runs: 552 (541 completed, 10 aborted).
+Experiments: 559 (9 planned, 61 development completed, 47 held-out completed). Runs: 552 (541 completed, 10 aborted).
 
 ## Negative and cautionary results
 
@@ -618,3 +618,4 @@ A negative result is retained; it is not a missing experiment.
 | X558 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Full catalog fixture approval; word overlap vs character-trigram advisory menus | Durable verified schema validation with advisory lexical catalog routing | completed | not recorded | RUN-X558-heldout-001 |
 | X559 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Full menu vs two-stage explicit keyword vs prebound keyword (conditional) | Structured schema category clarification and verified publication | completed | not recorded | RUN-X559-heldout-001 |
 | X560 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Sequential exact attention vs frozen output vs routed chunks vs bound-gated exact fallback | Error-bounded routed attention reuse across recurrent passes | completed | not recorded | RUN-X560-dev-001 |
+| X561 | — | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Direct parse-once join vs source-closed durable atomic batch | Version-bound two-source currency metadata report acquisition | planned | — | planned; no run |
