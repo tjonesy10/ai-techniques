@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 560 |
 | `discoveries` | 75 |
-| `runs` | 553 |
+| `runs` | 554 |
 | `preregistrations` | 560 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 560 (9 planned, 61 development completed, 47 held-out completed). Runs: 553 (541 completed, 11 aborted).
+Experiments: 560 (8 planned, 61 development completed, 47 held-out completed). Runs: 554 (542 completed, 11 aborted).
 
 ## Negative and cautionary results
 
@@ -619,4 +619,4 @@ A negative result is retained; it is not a missing experiment.
 | X559 | C | — | Q02 Architecture; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and con… | Full menu vs two-stage explicit keyword vs prebound keyword (conditional) | Structured schema category clarification and verified publication | completed | not recorded | RUN-X559-heldout-001 |
 | X560 | C | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Sequential exact attention vs frozen output vs routed chunks vs bound-gated exact fallback | Error-bounded routed attention reuse across recurrent passes | completed | not recorded | RUN-X560-dev-001 |
 | X561 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Direct parse-once join vs source-closed durable atomic batch | Version-bound two-source currency metadata report acquisition | completed | not recorded | RUN-X561-heldout-001 |
-| X562 | — | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Direct parse-once join vs source-closed durable atomic batch | Git blob source closure across CLDR identity migration | planned | — | planned; no run |
+| X562 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Direct parse-once join vs source-closed durable atomic batch | Git blob source closure across CLDR identity migration | completed | not recorded | RUN-X562-dev-001 |

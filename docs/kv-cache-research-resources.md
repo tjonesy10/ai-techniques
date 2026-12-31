@@ -41,3 +41,62 @@ The key question is not just which cache is smallest or fastest, but which prese
 **Measured scope:** four machines, each 8×H200, 1.8 TiB host DRAM, 96 CPU cores, eight 400 Gb/s NICs; FP8 KV, TP8, SGLang 0.5.22. 196.3–200 GB/s fragmented coalesced vs contiguous 216.3 GB/s. GLM 16K–128K cached, 2K–8K fresh tokens: 0.3–4.8% overhead vs HBM-resident prefill (95.4–99.7% inverse latency); at 16K prefix and 128–256 fresh tokens, 40.5–52.2% overhead. Isolated data-plane excludes 9.4–23.2ms metadata lookup; end-to-end includes it. Max 19.9× lower TTFT (GLM RAG), 3.13× more throughput (DeepSeek RAG); Agent GLM 1.46× vs Mooncake, 2.08× vs LMCache, 2.47× vs FlexKV at 1.0–1.2s TTFT. Not universal speedups. Full median TTFT 1.12s, no streaming 1.78, no global control 1.58, no pacing 1.34; local eviction wasted 22.4% of capacity by orphaning suffixes. Extra 56 CPU workers and 96 MiB host rings per node; 64-node study is egress simulation only; hot-document load and source fan-in cause contention. Code/artifacts promised; full cluster not available locally.
 
 **Lab adaptation:** complement SlackTier and prior deadline-aware storage work, not replace low-bit KV or context reduction. On one CPU use explicit finite buffers, exact versioned prefix fingerprints, read-ahead, deadline aware scheduling and eviction; compare sequential fetch, eager staging, fixed-rate and deadline-aware under both short/long extensions. Independently check token/weight/config/prefix identity, no cross-session cache reuse and no orphaned descendants, interrupted pin cleanup, byte and time cost including metadata. Model-based bandwidth simulation is not measured remote throughput; measure actual cold/warm local read and recompute on Dory/Inkling where possible.
+
+## LastKV: cross-depth recurrence and shared history
+
+Maintainer supplied [LastKV](https://github.com/Zefan-Cai/LastKV) and
+[checkpoint collection](https://huggingface.co/collections/ZefanCai/lastkv)
+Dec 30. Read the [author's December release](https://zefancai.com/en/blog/lastkv/),
+[MIT repository](https://github.com/Zefan-Cai/LastKV/tree/16481546c8b85acbe2e6f663ad0b69990330e0e4)
+and [Apache-2.0 Qwen model card](https://huggingface.co/ZefanCai/LastKV-Qwen4-Preview/tree/d48c500c8b85e7bc4a8b2279c2d87c054223d569).
+Prioritize language; video/3D results not transferred.
+
+LastKV retains layer-local attention in the current chunk, uses a learned
+blend for the preceding chunk, and retains only the final global
+attention layer's KV for older chunks. Persistent storage at chunk
+boundaries scales as T + (L-1)C versus LT for identical per-layer KV
+dimensions. This creates cross-depth temporal feedback, unlike pure
+KV eviction or quantization. Exact online-softmax merging within the
+new architecture is not equivalent to the original full-KV model.
+Adaptation or training required; dense attention work still quadratic,
+and training activations are not compressed by the same ratio.
+
+**Author-reported** Qwen4-35B-A3B retrofit (30 GDN layers, ten global
+attention layers, donor layer 27, chunk 2048, sink 1024, rank-128 dynamic
+adapter): BF16 global KV 20 to 2 KiB/token; 16-suite mean 64.9% to
+62.0% (95.5% relative retention). SWE-bench-Pro 33/51 to 32/51,
+OfficeQA-Pro 88.2% relative retention and LongBench-v2 83%. Blog
+reports long-context H100 FP8 decode throughput 2.54x at 256K, 4.49x
+at 1M (unique prompts, larger batches); single-stream latency not
+improved. Model card has different reported numbers (2.25x and 6.5x
+1M capacity ratio vs blog 2.54x and 6.7x), so preserve as separately
+reported configurations, not independent confirmation. No wall power
+or measured CPU throughput. Author says <0.1% pretraining compute,
+not a low absolute adaptation budget. Mixed quality scores mask
+important task-level losses.
+
+**Actual availability check:** HF API metadata at revision
+d48c500c8eb7e7bc4a8b2279c2d87c054223d569 lists 56,823,261,843
+safetensor parameters (35 I64, remainder BF16), 113,646,872,640
+safetensor bytes incl. 156,913,460-byte adapter; 33 full model shards.
+The advertised 35B/3B active base is not the complete released file
+size. No inference provider appears on model card/API. Current local
+cloud computer has 9.7 GiB RAM and no NVIDIA device. Do not download
+or serve the released checkpoint on this machine, or execute remote
+code/vLLM patch automatically. The MIT pretraining example includes
+CPU smoke configuration and 124M/760M presets; these are architecture
+presets, not released trained language checkpoints. No code installed
+or executed; no inference or benchmark reproduced.
+
+**Next real-model path:** review pinned small CPU implementation and
+test smoke forward/backward, causal masking, chunk boundary parity
+and storage accounting against exact full-history baseline. Only
+claim capability after training matched parameter/FLOP/token budgets
+and independent text tests; compare local/preceding/global histories
+and cross-depth ablation. Use a fixed small training budget only if
+available; no paid hardware. Distinguish from ROLM (reuse approximate
+attention over recurrent passes on already shared history), and the
+[X560 numerical bound](../runs/X560-dev-001/README.md) whose exact
+fallback erased CPU savings. Combining LastKV and ROLM is a hypothesis,
+not an implementation or result. Actual checkpoint traces and hardware
+are needed before claiming cache/compute improvements at model scale.
