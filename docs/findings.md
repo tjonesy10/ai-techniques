@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 137 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 561 |
+| `experiments` | 562 |
 | `discoveries` | 75 |
 | `runs` | 555 |
-| `preregistrations` | 561 |
+| `preregistrations` | 562 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 561 (8 planned, 61 development completed, 47 held-out completed). Runs: 555 (543 completed, 11 aborted).
+Experiments: 562 (9 planned, 61 development completed, 47 held-out completed). Runs: 555 (543 completed, 11 aborted).
 
 ## Negative and cautionary results
 
@@ -621,3 +621,4 @@ A negative result is retained; it is not a missing experiment.
 | X561 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Direct parse-once join vs source-closed durable atomic batch | Version-bound two-source currency metadata report acquisition | completed | not recorded | RUN-X561-heldout-001 |
 | X562 | C | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Direct parse-once join vs source-closed durable atomic batch | Git blob source closure across CLDR identity migration | completed | not recorded | RUN-X562-dev-001 |
 | X563 | C | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q20… | Independent token-major explicit history oracle and native force_full_kv | Native LastKV small CPU causal and incremental qualification | completed | not recorded | RUN-X563-dev-001 |
+| X564 | — | — | Q02 Architecture; Q03 Memory; Q13 Computational and operational efficiency; Q20… | Native force_full_kv, independent local window, exact lookup | Native LastKV matched associative recall training | planned | — | planned; no run |
