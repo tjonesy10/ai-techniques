@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [10:00 alphaXiv scan](research-scans/2026-12-31-1000.md): retry without thinking nearly matches a celebrated weight edit on MATH-500; separate repair retention remains promising. Decision 1.0 native typed policies add a concrete CPU qualification candidate (Eos-0.8B pinned metadata), not autonomous authority; inspect runtime before execution.
+
 - [X577 actual Dory binary discourse qualification](../runs/X577-dev-001/README.md): all six integrity gates, 64 restricted A/B predictions, both depths 9/16 vs first-sense 14/16 and lexical 9/16; four order-unstable each, CPU 635→691 s. Neither competence gate; no tuning/weight edit or 42D assessment. Next separate rare-sense development or typed clarification, not a repeat.
 
 - [X576 binary discourse cohort](../runs/X576-dev-001/README.md): all six integrity gates, 630 eligible binary menus, 16 document/lemma/sentence-disjoint rows, 32 independently reconstructed prompt hashes, 4,917 gold IDs and 16 exact memberships, seven corruption controls. First sense 14/16, lexical 9/16. No model score; fixed next gate requires 16/16 both orders. Reserve 42D, no label-selected exclusions.
