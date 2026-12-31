@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X591 CausalDS public source boundary](../runs/X591-dev-001/README.md): CC0 release with CauseNet CC BY 4.0 provenance; 7/100 main scene IDs and one additional exact blob overlap with ablation bundles, all held. 12 qualification/20 reserve, 24 pinned public story/schema receipts, all mechanical gates and three tests, exact replay. No task, table, grading or inference. Next isolate selected task contracts and independently reconstruct graph-based identification/abstention before actual model scoring.
+
 - [X590 original-study qualification](../runs/X590-dev-001/README.md): 7/8 study groups accessible, 2 detailed methods, five archive metadata requests HTTP 403. 0/14 complete scope or exact original dataset identity, 0/8 explicit data rights; 0 admitted, threshold fails. Eight audit mutations rejected, two tests and byte-exact replay pass. No reserve or scoring. Pivot to a smaller separately authored explicitly licensed causal source with independent ground truth.
 
 - [18:00 alphaXiv scan](research-scans/2026-12-31-1800.md): MemGist narrowly trails full context only at unequal reasoning budgets; matched full context leads by 6.72 pp. SpillKV still releases stale instructions in 22.2% of small changed-instruction tests; AOD protects continuation state but does not demonstrate equal downstream quality or faster full-KV decoding. No replication. X590 independent primary-source qualification completed with all rows held.
