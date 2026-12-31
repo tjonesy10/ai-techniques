@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X592 CausalDS task contracts](../runs/X592-dev-001/README.md): 12/12 exact official-exam public contracts, 6 symbolic graph candidates (4 sketch, 2 counterfactual identification), 13 verified receipts, seven mutants and three tests. Shared exam file transported nonqualification prompts but only selected rows projected; no grades, tables or model. Next preregister independent public-story graph/intent audit, then evaluator-only reference comparison; hold ambiguity and missing evidence.
+
 - [X591 CausalDS public source boundary](../runs/X591-dev-001/README.md): CC0 release with CauseNet CC BY 4.0 provenance; 7/100 main scene IDs and one additional exact blob overlap with ablation bundles, all held. 12 qualification/20 reserve, 24 pinned public story/schema receipts, all mechanical gates and three tests, exact replay. No task, table, grading or inference. Next isolate selected task contracts and independently reconstruct graph-based identification/abstention before actual model scoring.
 
 - [X590 original-study qualification](../runs/X590-dev-001/README.md): 7/8 study groups accessible, 2 detailed methods, five archive metadata requests HTTP 403. 0/14 complete scope or exact original dataset identity, 0/8 explicit data rights; 0 admitted, threshold fails. Eight audit mutations rejected, two tests and byte-exact replay pass. No reserve or scoring. Pivot to a smaller separately authored explicitly licensed causal source with independent ground truth.

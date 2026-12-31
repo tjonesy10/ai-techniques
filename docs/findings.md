@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 589 |
+| `experiments` | 590 |
 | `discoveries` | 89 |
-| `runs` | 583 |
-| `preregistrations` | 589 |
+| `runs` | 584 |
+| `preregistrations` | 590 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 589 (8 planned, 61 development completed, 47 held-out completed). Runs: 583 (570 completed, 12 aborted).
+Experiments: 590 (8 planned, 61 development completed, 47 held-out completed). Runs: 584 (571 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -649,3 +649,4 @@ A negative result is retained; it is not a missing experiment.
 | X589 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X588 directory-only connected groups | Canonical causal benchmark publication identity quarantine | completed | not recorded | RUN-X589-dev-001 |
 | X590 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X589 publication-metadata-only admission | Original causal study scope and rights qualification | completed | not recorded | RUN-X590-dev-001 |
 | X591 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X590 original-study qualification failed; no executable reference cohort | CausalDS public source boundary qualification | completed | not recorded | RUN-X591-dev-001 |
+| X592 | C | — | Q04 Critical thinking; Q07 Persistent work; Q08 World models; Q10 Trust and con… | X591 verified public story/schema identity only | CausalDS public exam contract isolation | completed | not recorded | RUN-X592-dev-001 |

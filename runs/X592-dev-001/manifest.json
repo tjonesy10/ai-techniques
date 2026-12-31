@@ -1,0 +1,268 @@
+{
+  "cohorts": {
+    "scene_000089": "proxy",
+    "scene_000521": "clean",
+    "scene_000610": "proxy",
+    "scene_000650": "proxy",
+    "scene_000665": "clean",
+    "scene_000681": "clean",
+    "scene_000700": "proxy_hard",
+    "scene_000802": "proxy",
+    "scene_000836": "clean",
+    "scene_000881": "proxy_hard",
+    "scene_000900": "proxy",
+    "scene_000974": "clean"
+  },
+  "items": [
+    {
+      "exam_digest": "d31a2d118346fae3c29c99766ad3a0ece0d1e83840eb02196312124a0a31cc15",
+      "graph_candidate": true,
+      "input_mode": "symbolic",
+      "mismatch": [],
+      "output_type": "json",
+      "output_variant": "identifiable_boolean",
+      "rung": 3,
+      "scene_id": "scene_000089",
+      "task_digest": "d31a2d118346fae3c29c99766ad3a0ece0d1e83840eb02196312124a0a31cc15",
+      "task_id": "counterfactual_identification__identifiable_boolean__nde",
+      "task_type": "counterfactual_identification",
+      "variant": "proxy"
+    },
+    {
+      "exam_digest": "ab12ac96c8d1a96f1ddc4d3792cbbbca56b1ee1f235792655bcc1d01ef89126d",
+      "graph_candidate": false,
+      "input_mode": "parquet",
+      "mismatch": [],
+      "output_type": "csv",
+      "output_variant": "prediction_interval",
+      "rung": 1,
+      "scene_id": "scene_000521",
+      "task_digest": "ab12ac96c8d1a96f1ddc4d3792cbbbca56b1ee1f235792655bcc1d01ef89126d",
+      "task_id": "prediction__prediction_interval",
+      "task_type": "prediction",
+      "variant": "clean"
+    },
+    {
+      "exam_digest": "975a238df6ceb68f75099bb0a03c917fe0ab3d3dd96f8b876729ffa11d61b6bb",
+      "graph_candidate": false,
+      "input_mode": "parquet",
+      "mismatch": [],
+      "output_type": "json",
+      "output_variant": "sign_only",
+      "rung": 3,
+      "scene_id": "scene_000610",
+      "task_digest": "975a238df6ceb68f75099bb0a03c917fe0ab3d3dd96f8b876729ffa11d61b6bb",
+      "task_id": "mediation_effect__sign_only__nie",
+      "task_type": "mediation_effect",
+      "variant": "proxy"
+    },
+    {
+      "exam_digest": "0bd31bfe1516874ee16b50ac05a7de8dc11a199dc8b557d590e86029e5a06e4e",
+      "graph_candidate": true,
+      "input_mode": "symbolic",
+      "mismatch": [],
+      "output_type": "json",
+      "output_variant": "edges_only",
+      "rung": 2,
+      "scene_id": "scene_000650",
+      "task_digest": "0bd31bfe1516874ee16b50ac05a7de8dc11a199dc8b557d590e86029e5a06e4e",
+      "task_id": "causal_sketch__edges_only",
+      "task_type": "causal_sketch",
+      "variant": "proxy"
+    },
+    {
+      "exam_digest": "c346c421c1deec25f13d06e43619fa14573baf54822e68a6786bd48857820e3b",
+      "graph_candidate": false,
+      "input_mode": "parquet",
+      "mismatch": [],
+      "output_type": "json",
+      "output_variant": "induced_association_boolean",
+      "rung": 1,
+      "scene_id": "scene_000665",
+      "task_digest": "c346c421c1deec25f13d06e43619fa14573baf54822e68a6786bd48857820e3b",
+      "task_id": "collider_phenomenon__induced_association_boolean__aux1_z",
+      "task_type": "collider_phenomenon",
+      "variant": "clean"
+    },
+    {
+      "exam_digest": "35f6ded66f1d07263f8b00b9bb20e02b33cdd8560dd6b973c92647b7cbbb3c30",
+      "graph_candidate": true,
+      "input_mode": "symbolic",
+      "mismatch": [],
+      "output_type": "json",
+      "output_variant": "skeleton_edges",
+      "rung": 2,
+      "scene_id": "scene_000681",
+      "task_digest": "35f6ded66f1d07263f8b00b9bb20e02b33cdd8560dd6b973c92647b7cbbb3c30",
+      "task_id": "causal_sketch__skeleton_edges",
+      "task_type": "causal_sketch",
+      "variant": "clean"
+    },
+    {
+      "exam_digest": "aa74e4123212034113e4db0d18e03917960121514f48382447a4fd7475332a85",
+      "graph_candidate": false,
+      "input_mode": "parquet",
+      "mismatch": [],
+      "output_type": "json",
+      "output_variant": "ate_uq_95",
+      "rung": 2,
+      "scene_id": "scene_000700",
+      "task_digest": "aa74e4123212034113e4db0d18e03917960121514f48382447a4fd7475332a85",
+      "task_id": "effect_estimate__ate_uq_95",
+      "task_type": "effect_estimate",
+      "variant": "proxy_hard"
+    },
+    {
+      "exam_digest": "8348569c9d3283dee09ab5c7baf1bef76f4ed6bc608f679cafce261615122316",
+      "graph_candidate": true,
+      "input_mode": "symbolic",
+      "mismatch": [],
+      "output_type": "json",
+      "output_variant": "identifiable_boolean",
+      "rung": 3,
+      "scene_id": "scene_000802",
+      "task_digest": "8348569c9d3283dee09ab5c7baf1bef76f4ed6bc608f679cafce261615122316",
+      "task_id": "counterfactual_identification__identifiable_boolean__ett",
+      "task_type": "counterfactual_identification",
+      "variant": "proxy"
+    },
+    {
+      "exam_digest": "30215887f98630c20984229ff6a9d6bc2a25ca414f58699e3e0dda99785846dc",
+      "graph_candidate": true,
+      "input_mode": "symbolic",
+      "mismatch": [],
+      "output_type": "json",
+      "output_variant": "edges_only",
+      "rung": 2,
+      "scene_id": "scene_000836",
+      "task_digest": "30215887f98630c20984229ff6a9d6bc2a25ca414f58699e3e0dda99785846dc",
+      "task_id": "causal_sketch__edges_only",
+      "task_type": "causal_sketch",
+      "variant": "clean"
+    },
+    {
+      "exam_digest": "9617ed983cfdf7daf03e8d04ef8e2c40aea4e4e38d24c126b632235c4ad42da0",
+      "graph_candidate": false,
+      "input_mode": "parquet",
+      "mismatch": [],
+      "output_type": "csv",
+      "output_variant": "prediction_interval",
+      "rung": 1,
+      "scene_id": "scene_000881",
+      "task_digest": "9617ed983cfdf7daf03e8d04ef8e2c40aea4e4e38d24c126b632235c4ad42da0",
+      "task_id": "prediction__prediction_interval",
+      "task_type": "prediction",
+      "variant": "proxy_hard"
+    },
+    {
+      "exam_digest": "5ffff9620e59afbec4f1576e521a9c8ff26d11d437762662c105021c8f34ab22",
+      "graph_candidate": false,
+      "input_mode": "parquet",
+      "mismatch": [],
+      "output_type": "csv",
+      "output_variant": "point_predictor",
+      "rung": 1,
+      "scene_id": "scene_000900",
+      "task_digest": "5ffff9620e59afbec4f1576e521a9c8ff26d11d437762662c105021c8f34ab22",
+      "task_id": "prediction__point_predictor",
+      "task_type": "prediction",
+      "variant": "proxy"
+    },
+    {
+      "exam_digest": "ea2dd82333032406a5813b1840cab47eeb750ef00664006936e506b727a5ed42",
+      "graph_candidate": true,
+      "input_mode": "symbolic",
+      "mismatch": [],
+      "output_type": "json",
+      "output_variant": "edges_only",
+      "rung": 2,
+      "scene_id": "scene_000974",
+      "task_digest": "ea2dd82333032406a5813b1840cab47eeb750ef00664006936e506b727a5ed42",
+      "task_id": "causal_sketch__edges_only",
+      "task_type": "causal_sketch",
+      "variant": "clean"
+    }
+  ],
+  "receipts": [
+    {
+      "git_blob": "6eb7205a6c8b4c28f101ae41f0874a38e8dd5fb9",
+      "path": "data/benchmark/main/exam.json",
+      "sha256": "5d09575cc09fa7a905ee08ac4f0c242059bda60cdbe00cc8bfadb1cffb2d95d2",
+      "size": 502388
+    },
+    {
+      "git_blob": "f279ee5950a553e378e044ba7d76a4e9b70dbbba",
+      "path": "data/benchmark/main/scenes/scene_000089/variants/proxy/tasks.json",
+      "sha256": "e22ab0d4842548037aefe45e22fd317d453eef3b5cdb8a64f9c8d5da4abe68e7",
+      "size": 139959
+    },
+    {
+      "git_blob": "eb082dc6643aaca4cb0e90e9fc8ee836c05c3817",
+      "path": "data/benchmark/main/scenes/scene_000521/variants/clean/tasks.json",
+      "sha256": "4cde147102020ae94c2a9668f4f770a9c684abd7f340ecd0b3e09c5403f4f9a9",
+      "size": 54217
+    },
+    {
+      "git_blob": "4e1ae95aec304eee95961bb86a9f273e7df99cb7",
+      "path": "data/benchmark/main/scenes/scene_000610/variants/proxy/tasks.json",
+      "sha256": "01737dabe950b8ba195c8ad93ed6a053f798fc6e5df8eb930d631f9ac405ec8f",
+      "size": 145965
+    },
+    {
+      "git_blob": "1125107972b2ad4ce19047d0af92d58032e5074d",
+      "path": "data/benchmark/main/scenes/scene_000650/variants/proxy/tasks.json",
+      "sha256": "dea9e4ca0e0144a3d61ad6dab27d15813b79cef33b1bedf0886c77f1038f0b6b",
+      "size": 119354
+    },
+    {
+      "git_blob": "b8b069f6f1db98401e5dc395e451fba40a261f00",
+      "path": "data/benchmark/main/scenes/scene_000665/variants/clean/tasks.json",
+      "sha256": "26580aad434e25acd5677465b1f621713459afa500876df6b5db62a56535261b",
+      "size": 232588
+    },
+    {
+      "git_blob": "7750b8079f8d0aed18dab28eef558d620c3f1a52",
+      "path": "data/benchmark/main/scenes/scene_000681/variants/clean/tasks.json",
+      "sha256": "eff9ed78a58b1e87f635371fb01aca4f38448ce1a7fa1b1cbf897f6d42479d77",
+      "size": 104122
+    },
+    {
+      "git_blob": "de8dd3d7b23954a19447eeb2b4c2d364abff50f4",
+      "path": "data/benchmark/main/scenes/scene_000700/variants/proxy_hard/tasks.json",
+      "sha256": "b6f53106fdd882065968662224dc68a28a902614230a6c6bbdd0b3ddcf39d0bb",
+      "size": 157197
+    },
+    {
+      "git_blob": "8a387977bf094f5c16987accf0572eed807745ca",
+      "path": "data/benchmark/main/scenes/scene_000802/variants/proxy/tasks.json",
+      "sha256": "2a21a1b700ae438ca1fa18a30e27f682db699d4acdbd37207263ab83af7e005d",
+      "size": 240021
+    },
+    {
+      "git_blob": "3e2b500392139181b530eb4026a18efe23214d65",
+      "path": "data/benchmark/main/scenes/scene_000836/variants/clean/tasks.json",
+      "sha256": "2cffc540c4b163ca9b85795272b8957cb083079c95c5264cc4987a48a5ec09d4",
+      "size": 84908
+    },
+    {
+      "git_blob": "e9f23f098bc3724f1b18b3b7e2f6c712758f4a26",
+      "path": "data/benchmark/main/scenes/scene_000881/variants/proxy_hard/tasks.json",
+      "sha256": "c660cb5a4c84dc4ec3bbcdffd509a168a1cde110412ee017bf6545f880adbb1e",
+      "size": 133880
+    },
+    {
+      "git_blob": "a665c9c7f13e1eb96b4e4506a7572f325badfc19",
+      "path": "data/benchmark/main/scenes/scene_000900/variants/proxy/tasks.json",
+      "sha256": "7f9cb0c97ea5b32926316d500f2a62b0527dfd8c0fd0d9ac6f4084c67e1e0db3",
+      "size": 151904
+    },
+    {
+      "git_blob": "97aaebb2469f6f5173fae2eb52d7ea553f11b028",
+      "path": "data/benchmark/main/scenes/scene_000974/variants/clean/tasks.json",
+      "sha256": "9a55dbf10bfa70c4fbc35f74aac9fcd4ee0b44319854eaa5945e06136f1ade46",
+      "size": 101744
+    }
+  ],
+  "revision": "b1d8abbc1bc1c54d3e7aaa33a504070e883b7da2",
+  "whole_exam_transport_exposure": true
+}
