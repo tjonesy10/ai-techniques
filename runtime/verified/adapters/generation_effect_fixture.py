@@ -15,7 +15,9 @@ CREATE TABLE job(k TEXT PRIMARY KEY, payload TEXT NOT NULL, revision INTEGER NOT
  cap INTEGER NOT NULL CHECK(cap BETWEEN 1 AND 3), generation INTEGER NOT NULL DEFAULT 0,
  released INTEGER NOT NULL DEFAULT 0 CHECK(released IN(0,1)),
  requires_admission INTEGER NOT NULL DEFAULT 0 CHECK(requires_admission IN(0,1)),
- requires_auth INTEGER NOT NULL DEFAULT 0 CHECK(requires_auth IN(0,1)));
+ requires_auth INTEGER NOT NULL DEFAULT 0 CHECK(requires_auth IN(0,1)),
+ split_release INTEGER NOT NULL DEFAULT 0 CHECK(split_release IN(0,1)));
+CREATE TRIGGER immutable_split_release BEFORE UPDATE OF split_release ON job WHEN OLD.split_release!=NEW.split_release BEGIN SELECT RAISE(ABORT,'immutable release boundary'); END;
 CREATE TRIGGER immutable_auth_requirement BEFORE UPDATE OF requires_auth ON job WHEN OLD.requires_auth!=NEW.requires_auth BEGIN SELECT RAISE(ABORT,'immutable auth requirement'); END;
 CREATE TRIGGER immutable_admission_requirement BEFORE UPDATE OF requires_admission ON job WHEN OLD.requires_admission!=NEW.requires_admission BEGIN SELECT RAISE(ABORT,'immutable admission requirement'); END;
 CREATE TABLE admissions(k TEXT PRIMARY KEY REFERENCES job,payload TEXT NOT NULL,revision INTEGER NOT NULL,cap INTEGER NOT NULL);
@@ -43,11 +45,11 @@ def connect(path):
     db.execute("PRAGMA synchronous=FULL")
     return db
 
-def initialize(path,k,payload,cap=2,revision=0,requires_admission=False,requires_auth=False):
+def initialize(path,k,payload,cap=2,revision=0,requires_admission=False,requires_auth=False,split_release=False):
     with closing(connect(path)) as db:
         db.execute("PRAGMA journal_mode=WAL")
         db.executescript(SCHEMA)
-        db.execute("INSERT INTO job(k,payload,revision,cap,requires_admission,requires_auth) VALUES(?,?,?,?,?,?)",(k,payload,revision,cap,int(requires_admission),int(requires_auth)))
+        db.execute("INSERT INTO job(k,payload,revision,cap,requires_admission,requires_auth,split_release) VALUES(?,?,?,?,?,?,?)",(k,payload,revision,cap,int(requires_admission),int(requires_auth),int(split_release)))
         db.execute("INSERT INTO authority VALUES(?,?,1,1)",(k,revision))
 
 def observation(path,k):
@@ -81,7 +83,7 @@ def advance(path,k,expected,binary,crash=False,evidence=None):
     with closing(connect(path)) as db:
         db.execute("BEGIN IMMEDIATE")
         if not admitted(db,k):return "hold_admission"
-        payload,rev,cap,generation,released,requires_auth=db.execute("SELECT payload,revision,cap,generation,released,requires_auth FROM job WHERE k=?",(k,)).fetchone()
+        payload,rev,cap,generation,released,requires_auth,split_release=db.execute("SELECT payload,revision,cap,generation,released,requires_auth,split_release FROM job WHERE k=?",(k,)).fetchone()
         if generation!=expected: return "stale"
         current,read,write=db.execute("SELECT revision,read_ok,write_ok FROM authority WHERE k=?",(k,)).fetchone()
         row=db.execute("SELECT revision,payload,status FROM attempts WHERE k=? AND generation=?",(k,generation)).fetchone()
@@ -98,6 +100,7 @@ def advance(path,k,expected,binary,crash=False,evidence=None):
             if cursor.rowcount!=1:raise ValueError("reservation conflict")
             db.execute("INSERT INTO attempts VALUES(?,?,?,?,'pending')",(k,generation+1,rev,payload))
         elif decision=="release":
+            if split_release:return "hold_split"
             db.execute("INSERT INTO releases VALUES(?,?,?,?,?,?)",(k,generation,rev,payload,current,read))
             db.execute("UPDATE job SET released=1 WHERE k=?",(k,))
         db.execute("COMMIT")
