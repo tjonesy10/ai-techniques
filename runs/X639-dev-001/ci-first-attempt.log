@@ -1,0 +1,12 @@
+2027-01-01T15:36:06.1735911Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +51054323310edc9280b2f3c92cec06a583db070c:refs/remotes/origin/main
+2027-01-01T15:36:08.7210754Z  * [new ref]         51054323310edc9280b2f3c92cec06a583db070c -> origin/main
+2027-01-01T15:36:09.4637291Z 51054323310edc9280b2f3c92cec06a583db070c
+2027-01-01T15:36:17.9985873Z   1.101.0-x86_64-unknown-linux-gnu installed - rustc 1.101.0 (4fe83d837 2026-12-22)
+2027-01-01T15:36:18.0278442Z rustc 1.101.0 (4fe83d837 2026-12-22)
+2027-01-01T15:36:19.1607055Z Matched all 1152 unique finite decision rows
+2027-01-01T15:36:19.1672022Z ##[group]Run cargo build --offline --manifest-path runtime/verified/Cargo.toml --bin effect_gate
+2027-01-01T15:36:19.1672778Z [36;1mcargo build --offline --manifest-path runtime/verified/Cargo.toml --bin effect_gate[0m
+2027-01-01T15:36:21.5654256Z error: rustc 1.100.1 is not supported by the following packages:
+2027-01-01T15:36:21.5655169Z   verified-ir@0.1.0 requires rustc 1.101
+2027-01-01T15:36:21.5656077Z   verified-ir@0.1.0 requires rustc 1.101
+2027-01-01T15:36:21.5798544Z ##[error]Process completed with exit code 101.
