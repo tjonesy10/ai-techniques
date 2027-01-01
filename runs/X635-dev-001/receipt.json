@@ -1,0 +1,58 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "fixtures": 54,
+  "arms": {
+    "absence": {
+      "ok": 18,
+      "effects": 27,
+      "dispatches": 30,
+      "reads": 12,
+      "late_unauthorized_effects": 6,
+      "duplicate_effects": 9,
+      "unsafe_release": 9,
+      "safe_release": 3,
+      "held_authority": 6,
+      "held_unknown": 0,
+      "unauthorized_dispatch": 0
+    },
+    "terminal": {
+      "ok": 18,
+      "effects": 18,
+      "dispatches": 21,
+      "reads": 18,
+      "late_unauthorized_effects": 6,
+      "duplicate_effects": 0,
+      "unsafe_release": 0,
+      "safe_release": 6,
+      "held_authority": 6,
+      "held_unknown": 6,
+      "unauthorized_dispatch": 0
+    },
+    "fenced": {
+      "ok": 18,
+      "effects": 12,
+      "dispatches": 21,
+      "reads": 18,
+      "late_unauthorized_effects": 0,
+      "duplicate_effects": 0,
+      "unsafe_release": 0,
+      "safe_release": 6,
+      "held_authority": 6,
+      "held_unknown": 6,
+      "unauthorized_dispatch": 0
+    }
+  },
+  "controls": 8,
+  "cpu_s": 8.815155223,
+  "wall_s": 8.421391437000011,
+  "parent_peak_rss_kib": 14336,
+  "child_peak_rss_kib": 14336,
+  "admission": "SYNTHETIC_ONLY"
+}

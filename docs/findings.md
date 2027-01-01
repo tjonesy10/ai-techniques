@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 632 |
+| `experiments` | 633 |
 | `discoveries` | 90 |
-| `runs` | 626 |
-| `preregistrations` | 632 |
+| `runs` | 627 |
+| `preregistrations` | 633 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 632 (8 planned, 61 development completed, 47 held-out completed). Runs: 626 (613 completed, 12 aborted).
+Experiments: 633 (8 planned, 61 development completed, 47 held-out completed). Runs: 627 (614 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -692,3 +692,4 @@ A negative result is retained; it is not a missing experiment.
 | X632 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Durability-matched SQLite full journal replay | Transactional durable obligation ledger | completed | not recorded | RUN-X632-dev-001 |
 | X633 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Independent temporal-interval oracle plus complete materialized authority reconstruction | Concurrent durable obligation accounting | completed | not recorded | RUN-X633-dev-001 |
 | X634 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Authority-checked blind retry vs endpoint-capability-aware reconciliation; independent effect DB evaluator | Independent effect domain and lost acknowledgement reconciliation | completed | not recorded | RUN-X634-dev-001 |
+| X635 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Absence-based retry with no fence; terminal status with no fence; terminal status plus atomic endpoint fence | Asynchronous effect reconciliation and commit-time authority fence | completed | not recorded | RUN-X635-dev-001 |

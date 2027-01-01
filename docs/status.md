@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X635 asynchronous effect fencing](../runs/X635-dev-001/README.md): six gates, 54 synthetic cases and 72 actual worker dispatches. Absence-based retry nine duplicate effects/unsafe releases; exact terminal-status reconciliation eliminates duplicates but six late unauthorized effects remain without atomic endpoint fence. Fenced arm zero unsafe effects, six safe releases, six unknown holds. Next typed Rust transition contract and independent bounded comparison, then formal concurrent model.
+
 - [X634 separate effect-domain reconciliation](../runs/X634-dev-001/README.md): six gates, 144 synthetic cases, 72 actual endpoint process exits, both policies 21 safe releases; naive retry adds six duplicate-effect false successes, guard holds six unknowns instead. Nine controls caught, no unauthorized dispatch. Next asynchronous late commit/stale readback and endpoint fencing before Rust/formal implementation.
 
 - [X633 concurrent full-state audit](../runs/X633-dev-001/README.md): six gates, 48 actual worker processes in 12 fresh cases; 120 committed/replayed IDs, 162 acknowledgements, 24 conflicting payloads rejected, six exits reconciled, nine persistent mutations caught (including revision and value). No general concurrency proof or remote-effect claim. Next separate synthetic endpoint with independent effect ledger, response loss, idempotency and unknown-outcome hold.
