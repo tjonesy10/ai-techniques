@@ -8,6 +8,7 @@ on:
       - 'tools/x641_generation_receipt.py'
       - 'tools/x642_split_release.py'
       - 'tools/x643_authority_interleaving.py'
+      - 'tools/x644_verified_claim_workflow.py'
       - '.github/workflows/verified-rust.yml'
   pull_request:
     paths:
@@ -17,6 +18,7 @@ on:
       - 'tools/x641_generation_receipt.py'
       - 'tools/x642_split_release.py'
       - 'tools/x643_authority_interleaving.py'
+      - 'tools/x644_verified_claim_workflow.py'
       - '.github/workflows/verified-rust.yml'
 permissions:
   contents: read
@@ -49,3 +51,6 @@ jobs:
       - name: Explicit authority revocation interleavings
         run: |
           timeout 120s python3 -m tools.x643_authority_interleaving "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate"
+      - name: Real source-bound lab claim workflow
+        run: |
+          timeout 120s python3 -m tools.x644_verified_claim_workflow "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate"
