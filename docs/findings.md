@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 614 |
+| `experiments` | 615 |
 | `discoveries` | 90 |
-| `runs` | 608 |
-| `preregistrations` | 614 |
+| `runs` | 609 |
+| `preregistrations` | 615 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 614 (8 planned, 61 development completed, 47 held-out completed). Runs: 608 (595 completed, 12 aborted).
+Experiments: 615 (8 planned, 61 development completed, 47 held-out completed). Runs: 609 (596 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -674,3 +674,4 @@ A negative result is retained; it is not a missing experiment.
 | X614 | D | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Existing Rust receipt_gate binary and shared SQLite receipt adapter | Blood versus Rust bounded receipt parser and durable crash/restart worker | completed | not recorded | RUN-X614-dev-001 |
 | X615 | D | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Rust pinned receipt implementation with matched defect variant and contract | Independent Rust/Blood agent repair pilot | completed | not recorded | RUN-X615-dev-001 |
 | X616 | D | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Rust pinned receipt implementation with matched defect variant and contract | Cache-corrected fresh matched Rust/Blood agent repair pilot | completed | not recorded | RUN-X616-dev-001 |
+| X617 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X610 strict census and X611 chronological whole-document memberships; independent count formula | Source-isolated chronological next-event prefix admission | completed | not recorded | RUN-X617-dev-001 |

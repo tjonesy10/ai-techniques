@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X617 source-isolated prefixes](../runs/X617-dev-001/README.md): all six gates, exact cohort replay; 256,117 fit and 25,470 repair adjacent labels counted, no assessment sequence captured, no raw rows or scores. 108.097 CPU s and four regression tests. Next preregister fit-only baselines and matched trace-led residual repair; freeze before assessment.
+
 - [X611 chronological cohorts](../runs/X611-dev-001/README.md): all six gates; 20,590 fit, 2,510 repair, 12,957 assessment document groups and 40,292 quarantined (ties/crossing). All membership hashes replay; four regressions. No labels or scores. Next freeze fit/repair-only prefix extraction and grammar before reading outcome labels; keep assessment unavailable to discovery.
 
 - [X610 official XES census](../runs/X610-dev-001/README.md): all six integrity gates and document grouping ready; 251,734 unique nonempty traces, 1,595,923 named and timestamped events, 42 activities, 76,349 explicit purchasing documents. 19,365 traces with ties (233,463 repeated timestamp events), no adjacent decreases; 55.48 CPU s, 60.16 wall s, 62,180 KiB peak; four targeted tests. Aggregates only, no scores. Next preregister document-disjoint chronological cohort construction and tie quarantine policy before any label interpretation.
