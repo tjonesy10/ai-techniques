@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 634 |
+| `experiments` | 635 |
 | `discoveries` | 90 |
 | `runs` | 628 |
-| `preregistrations` | 634 |
+| `preregistrations` | 635 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 634 (8 planned, 61 development completed, 47 held-out completed). Runs: 628 (615 completed, 12 aborted).
+Experiments: 635 (9 planned, 61 development completed, 47 held-out completed). Runs: 628 (615 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -694,3 +694,4 @@ A negative result is retained; it is not a missing experiment.
 | X634 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Authority-checked blind retry vs endpoint-capability-aware reconciliation; independent effect DB evaluator | Independent effect domain and lost acknowledgement reconciliation | completed | not recorded | RUN-X634-dev-001 |
 | X635 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Absence-based retry with no fence; terminal status with no fence; terminal status plus atomic endpoint fence | Asynchronous effect reconciliation and commit-time authority fence | completed | not recorded | RUN-X635-dev-001 |
 | X636 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Independent decision table and four adversarial policy mutants | Typed effect transition contract and bounded scheduler exploration | completed | not recorded | RUN-X636-dev-001 |
+| X637 | — | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | X636 independent exhaustive truth table | Actual Rust bounded effect decision correspondence | planned | — | planned; no run |
