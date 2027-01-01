@@ -8,7 +8,8 @@
 | 2026-12-29 | [Day 1](2026-12-29.json), 07:35:23 UTC | 471 experiments, 456 completed runs, 205 explicitly independent-outcome-check runs, 43 additions, no changed/removed rows or link/preregistration gaps. Exact full/incremental/repeat; three corruptions rejected. |
 | 2026-12-30 | Missed | No accepted receipt existed when checked at 12:04 UTC, outside the frozen 07:30–11:30 UTC window. Do not backfill. The 8/8 primary gate can no longer pass. |
 | 2026-12-31 | [Day 3](2026-12-31.json), 07:30:54 UTC | 571 experiments, 553 completed runs, 302 explicitly independent-outcome-check runs; 100 additions since Dec 29, no changed/removed rows or link/preregistration gaps. Full/incremental/repeat exact; three corruption controls rejected. |
-| Jan 1–Jan 3 | Pending | One daily receipt each, never backfill. |
+| 2027-01-01 | [Day 4](2027-01-01.json), 07:30:07 UTC | 618 experiments, 600 completed runs, 331 explicitly independent-outcome-check runs; 47 additions, no changed/removed rows or link/preregistration gaps. Full/incremental/repeat exact; three corruption controls rejected. |
+| Jan 2–Jan 3 | Pending | One daily receipt each, never backfill. |
 | Jan 4 | Pending | Closing capture >=168 hours after first. |
 
 Both arms computed 428 rows on day 0; fresh-process CPU 0.243/0.202 seconds (full/incremental), approximately 29 MiB peak RSS. These cold singleton measurements are not evidence of a sustained efficiency gain. Same-day duplicate invocation rejected, unchanged receipt. No measured power or paid resources. Changes after preregistration remain excluded only for X429 itself; every other experiment is monitored. The typed report does not assert that claims are true or that legacy verification prose is false.
@@ -30,3 +31,7 @@ Day 1: recomputed 43/471 (9.13%) versus 471/471 full; isolated process CPU 0.327
 Day 3: recomputed 100/571 (17.51%) compared with 571/571 full. Isolated CPU 0.253529 vs 0.244242 seconds (repeat 0.191350); peak RSS 35,612 vs 35,100 KiB. Exact repeat, three corruptions rejected. The first invocation at 07:29:54 UTC was rejected as outside the frozen window; the live capture at 07:30:54 UTC succeeded. Dec 30 remains missing; the comparison spans two calendar dates and is not a one-day change count. Source commit 9fa26e288b7796de5666c2f08e7f5cecc53c3faa. Receipt SHA256 `b9d252c7c0f98cf95d70ba328a1a220aa7a498965915a12aef56c9f14eb16e35`.
 
 Day 3 checks: all seven ledger/build/link checks and diff check passed; target X429 worker test passed (1/1). The previous source commit had 701 full-suite tests (one skip); daily receipt and narrative only, full suite not rerun for this documentation-only commit.
+
+Day 4: recomputed 47/618 (7.61%) versus 618/618 full; isolated CPU 0.304540 vs 0.463030 seconds (repeat 0.358500), peak RSS 37,856 vs 37,732 KiB. Exact repeat, three corruptions rejected. Early invocation 07:29:40 UTC was refused; actual capture 07:30:07 UTC. Source commit 4266abdc135551eb3250b6e7b90f9aaaecbf002f. Receipt SHA256 `85107eea3ef0d2190bf4f4029a2b8ebaf4afd8aac447c609efcbd6ada1e0102d`. Dec 30 remains missing; no cumulative success or efficiency claim.
+
+Day 4 checks: all seven ledger/build/link checks and diff check passed (5012 records, 65 pinned resources); X429 worker regression 1/1 passed. Full suite not rerun for daily receipt/narrative only.
