@@ -1,0 +1,90 @@
+{
+  "revision": "6252f510f887f07b5050f7bb24fbd7be8df2744a",
+  "files": {
+    "manifest.json": "4be83c39b2516fdb382eb6dd880b3ede5c01aa46c41848788f53760965260a87",
+    "dory1-result.json": "f8b866508652c4b8f744f0329ee98eb3376fc564c14fa3daa0807532670f79ab",
+    "inkling3-result.json": "ccd5946a8668aac34a4f103568d4f735d60e0065e86598673ca68d0f771af01f",
+    "checksum.json": "e4f429a2346f54f7f577ca426d4f272c253cf80187c37f1b4c262ad24ea0cdca",
+    "report.json": "63c7b47601fbb1b44c6f989553a066ee8bbba88150d195dee62295f70271ca54"
+  },
+  "metadata": [
+    {
+      "id": "FP-X372-dory1-current",
+      "family": "x372-dory1-forward-cpu",
+      "cost_metric": "forward_cpu_s",
+      "cost_unit": "CPU seconds",
+      "experiment_id": "X372",
+      "run_id": "RUN-X372-heldout-001",
+      "label": "current",
+      "quality_metric": "correct_forced_choice_out_of_6",
+      "quality_direction": "higher",
+      "cost_kind": "measured",
+      "boundary": "Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy."
+    },
+    {
+      "id": "FP-X372-dory1-none",
+      "family": "x372-dory1-forward-cpu",
+      "cost_metric": "forward_cpu_s",
+      "cost_unit": "CPU seconds",
+      "experiment_id": "X372",
+      "run_id": "RUN-X372-heldout-001",
+      "label": "none",
+      "quality_metric": "correct_forced_choice_out_of_6",
+      "quality_direction": "higher",
+      "cost_kind": "measured",
+      "boundary": "Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy."
+    },
+    {
+      "id": "FP-X372-dory1-refresh",
+      "family": "x372-dory1-forward-cpu",
+      "cost_metric": "forward_cpu_s",
+      "cost_unit": "CPU seconds",
+      "experiment_id": "X372",
+      "run_id": "RUN-X372-heldout-001",
+      "label": "refresh",
+      "quality_metric": "correct_forced_choice_out_of_6",
+      "quality_direction": "higher",
+      "cost_kind": "measured",
+      "boundary": "Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy."
+    },
+    {
+      "id": "FP-X372-inkling3-current",
+      "family": "x372-inkling3-forward-cpu",
+      "cost_metric": "forward_cpu_s",
+      "cost_unit": "CPU seconds",
+      "experiment_id": "X372",
+      "run_id": "RUN-X372-heldout-001",
+      "label": "current",
+      "quality_metric": "correct_forced_choice_out_of_6",
+      "quality_direction": "higher",
+      "cost_kind": "measured",
+      "boundary": "Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy."
+    },
+    {
+      "id": "FP-X372-inkling3-none",
+      "family": "x372-inkling3-forward-cpu",
+      "cost_metric": "forward_cpu_s",
+      "cost_unit": "CPU seconds",
+      "experiment_id": "X372",
+      "run_id": "RUN-X372-heldout-001",
+      "label": "none",
+      "quality_metric": "correct_forced_choice_out_of_6",
+      "quality_direction": "higher",
+      "cost_kind": "measured",
+      "boundary": "Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy."
+    },
+    {
+      "id": "FP-X372-inkling3-refresh",
+      "family": "x372-inkling3-forward-cpu",
+      "cost_metric": "forward_cpu_s",
+      "cost_unit": "CPU seconds",
+      "experiment_id": "X372",
+      "run_id": "RUN-X372-heldout-001",
+      "label": "refresh",
+      "quality_metric": "correct_forced_choice_out_of_6",
+      "quality_direction": "higher",
+      "cost_kind": "measured",
+      "boundary": "Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy."
+    }
+  ]
+}
