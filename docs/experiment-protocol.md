@@ -52,3 +52,17 @@ Review gates:
 - **Promotion:** meet predeclared acceptance criteria and obtain a repeat/reproduction appropriate to the claim. Limited evidence supports only limited conclusions. New architecture combinations must pass ablations where feasible.
 
 Retain negative findings. Link corrected or superseded runs rather than selectively deleting inconvenient results. A narrower experiment may still be valuable if it resolves one uncertainty without violating earlier promises. Do not relax the 20 W target or change quality thresholds to make an architecture appear to pass.
+
+
+## 5. Reference: error-led agent evaluation
+
+[The Ultimate AI Agent Evals Resource Collection](https://generativeprogrammer.com/p/the-ultimate-ai-agent-evals-resource) (2026-12-19) is a curated learning index, not itself experimental evidence. Selected primary research abstracts reviewed:
+
+- [EvalGen / Who Validates the Validators?](https://arxiv.org/abs/2404.12272): human judgments can change evaluation criteria during development. Freeze the revised rubric and qualify it on fresh blinded examples before claiming a gain; preserve earlier rubric versions and results.
+- [AI Agents That Matter](https://arxiv.org/abs/2407.01502): jointly assess resources and accuracy, with independent holdouts and reproducible conditions. This matches the existing cost/quality gates.
+- [Towards a Science of AI Agent Reliability](https://proceedings.mlr.press/v306/rabanser26a.html): separate repeat consistency, robustness to perturbations, predictability of failures and severity of harm. An average accuracy increase cannot excuse a new critical failure.
+- [Log analysis is necessary for credible evaluation of AI agents](https://arxiv.org/abs/2605.08545): final outcome alone misses shortcut successes, harness failures and consequential extra actions. Inspect paired traces, source bindings, rejected actions and actual environment changes before attributing differences to a model. Authors' illustrative airline benchmark is not a result of this lab.
+
+**Applying the collection without inflating the eval suite:** start from observed failures in saved development traces, classify root causes, quantify impact and frequency, then fix deterministic defects directly and add a focused regression test. Build a reusable grader only for recurring, meaningful uncertainty. For a semantic grader, establish independent human or source-derived labels, include wrong-but-plausible and superficially different correct examples, test false accepts and false rejects separately, counterbalance ordering, and measure review cost. A grader that disagrees with accepted references remains advisory. Keep test-authoring and grader calibration data separate from frozen task assessment; a revised criterion requires a new version and appropriate fresh holdout. Inspect cost and reliability jointly, including retries, timeouts, unauthorized effects, and human-review minutes.
+
+**Tool leads, not dependencies:** Inspect AI (controlled solvers/scorers/sandboxes), Harbor (container task environments), Phoenix/Langfuse (trace review), Promptfoo/DeepEval (CI checks), and METR, tau-bench, AppWorld, AgentDojo, Terminal-Bench and MCPMark (task and verifier design). Evaluate reuse against existing local receipts and test harness before adding infrastructure. No installations, benchmark runs or adoption implied by this resource review.
