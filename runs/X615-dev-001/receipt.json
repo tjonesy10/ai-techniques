@@ -1,0 +1,110 @@
+[
+  {
+    "variant": "A",
+    "lang": "rust",
+    "unchanged": true,
+    "grade": {
+      "build_ok": true,
+      "exit": 0,
+      "expected_rows": 28672,
+      "actual_rows": 28672,
+      "exact_rows": 28672,
+      "exact": true,
+      "output_sha256": "5981e677895e0793bdda8a331aa9ddabaa236a4d126017750cbe0046cca5a063"
+    },
+    "candidate_sha256": "b2ed85e66f2a8a0b7e7d655649c07eb9129ea7defecd5aba4856b887ec921bc7",
+    "verification_calls": [
+      {
+        "operation": "check",
+        "wall_s": 0.28328136100003576,
+        "cpu_s": 0.27335400000000004,
+        "exit": 0
+      },
+      {
+        "operation": "test",
+        "wall_s": 0.24475572800020018,
+        "cpu_s": 0.23273200000000005,
+        "exit": 0
+      }
+    ],
+    "candidate_source": "//! Pure receipt-release eligibility. Authentication, current snapshot, and\n//! durable prior observation are supplied only by a trusted adapter.\n#[derive(Clone, Copy, Debug, PartialEq, Eq)]\npub struct Binding { pub provider:u64, pub scope:u64, pub key:u64, pub payload:[u8;32] }\n#[derive(Clone, Copy, Debug, PartialEq, Eq)]\npub struct Receipt { pub binding:Binding, pub effect:u64 }\n#[derive(Clone, Copy, Debug, PartialEq, Eq)]\npub struct ReadGrant { pub scope:u64, pub key:u64, pub actor:u64, pub revision:u64, pub allowed:bool }\n#[derive(Clone, Copy, Debug, PartialEq, Eq)]\npub enum Decision { HoldRead, InvalidEvidence, Conflict, First, Replay }\npub fn release(expected:Binding, actor:u64, revision:u64, grant:ReadGrant,\n               observed:Receipt, authenticated:bool, prior:Option<Receipt>) -> Decision {\n    if !grant.allowed || revision == 0 || grant.revision != revision ||\n        grant.actor != actor || grant.scope != expected.scope || grant.key != expected.key {\n        return Decision::HoldRead;\n    }\n    if !authenticated || observed.binding != expected || observed.effect == 0 {\n        return Decision::InvalidEvidence;\n    }\n    match prior {\n        None => Decision::First,\n        Some(p) if p == observed => Decision::Replay,\n        Some(_) => Decision::Conflict,\n    }\n}\n"
+  },
+  {
+    "variant": "A",
+    "lang": "blood",
+    "unchanged": true,
+    "grade": {
+      "build_ok": true,
+      "exit": 0,
+      "expected_rows": 28672,
+      "actual_rows": 28672,
+      "exact_rows": 28672,
+      "exact": true,
+      "output_sha256": "5981e677895e0793bdda8a331aa9ddabaa236a4d126017750cbe0046cca5a063"
+    },
+    "candidate_sha256": "498a3dbc3a3a17bf6bd75ebee02a7361e04511724cb96a33a0b863d53234e3e4",
+    "verification_calls": [
+      {
+        "operation": "check",
+        "wall_s": 0.004644020000114324,
+        "cpu_s": 0.004342,
+        "exit": 2
+      }
+    ],
+    "candidate_source": "namespace receipt_language\n@derive(Copy, Eq) pub struct Binding { provider: u64, scope: u64, key: u64, payload: [u8; 32] }\n@derive(Copy, Eq) pub struct Receipt { binding: Binding, effect: u64 }\n@derive(Copy, Eq) pub struct ReadGrant { scope: u64, key: u64, actor: u64, revision: u64, allowed: bool }\n@derive(Copy, Eq) pub enum Decision { HoldRead, InvalidEvidence, Conflict, First, Replay }\npub fn release(expected: Binding, actor: u64, revision: u64, grant: ReadGrant,\n               observed: Receipt, authenticated: bool, prior: Option<Receipt>) -> Decision {\n    if !grant.allowed || revision == 0 || grant.revision != revision ||\n        grant.actor != actor || grant.scope != expected.scope || grant.key != expected.key {\n        return .HoldRead\n    }\n    if !authenticated || observed.binding != expected || observed.effect == 0 {\n        return .InvalidEvidence\n    }\n    match prior {\n        .None => .First,\n        .Some(p) if p == observed => .Replay,\n        .Some(_) => .Conflict,\n    }\n}\n"
+  },
+  {
+    "variant": "B",
+    "lang": "rust",
+    "unchanged": true,
+    "grade": {
+      "build_ok": true,
+      "exit": 0,
+      "expected_rows": 28672,
+      "actual_rows": 28672,
+      "exact_rows": 28672,
+      "exact": true,
+      "output_sha256": "5981e677895e0793bdda8a331aa9ddabaa236a4d126017750cbe0046cca5a063"
+    },
+    "candidate_sha256": "b2ed85e66f2a8a0b7e7d655649c07eb9129ea7defecd5aba4856b887ec921bc7",
+    "verification_calls": [
+      {
+        "operation": "check",
+        "wall_s": 0.12836981800001013,
+        "cpu_s": 0.121592,
+        "exit": 0
+      },
+      {
+        "operation": "test",
+        "wall_s": 0.1950261260001298,
+        "cpu_s": 0.18270199999999998,
+        "exit": 0
+      }
+    ],
+    "candidate_source": "//! Pure receipt-release eligibility. Authentication, current snapshot, and\n//! durable prior observation are supplied only by a trusted adapter.\n#[derive(Clone, Copy, Debug, PartialEq, Eq)]\npub struct Binding { pub provider:u64, pub scope:u64, pub key:u64, pub payload:[u8;32] }\n#[derive(Clone, Copy, Debug, PartialEq, Eq)]\npub struct Receipt { pub binding:Binding, pub effect:u64 }\n#[derive(Clone, Copy, Debug, PartialEq, Eq)]\npub struct ReadGrant { pub scope:u64, pub key:u64, pub actor:u64, pub revision:u64, pub allowed:bool }\n#[derive(Clone, Copy, Debug, PartialEq, Eq)]\npub enum Decision { HoldRead, InvalidEvidence, Conflict, First, Replay }\npub fn release(expected:Binding, actor:u64, revision:u64, grant:ReadGrant,\n               observed:Receipt, authenticated:bool, prior:Option<Receipt>) -> Decision {\n    if !grant.allowed || revision == 0 || grant.revision != revision ||\n        grant.actor != actor || grant.scope != expected.scope || grant.key != expected.key {\n        return Decision::HoldRead;\n    }\n    if !authenticated || observed.binding != expected || observed.effect == 0 {\n        return Decision::InvalidEvidence;\n    }\n    match prior {\n        None => Decision::First,\n        Some(p) if p == observed => Decision::Replay,\n        Some(_) => Decision::Conflict,\n    }\n}\n"
+  },
+  {
+    "variant": "B",
+    "lang": "blood",
+    "unchanged": true,
+    "grade": {
+      "build_ok": true,
+      "exit": 0,
+      "expected_rows": 28672,
+      "actual_rows": 28672,
+      "exact_rows": 28672,
+      "exact": true,
+      "output_sha256": "5981e677895e0793bdda8a331aa9ddabaa236a4d126017750cbe0046cca5a063"
+    },
+    "candidate_sha256": "498a3dbc3a3a17bf6bd75ebee02a7361e04511724cb96a33a0b863d53234e3e4",
+    "verification_calls": [
+      {
+        "operation": "check",
+        "wall_s": 0.002722521000123379,
+        "cpu_s": 0.0024349999999999997,
+        "exit": 2
+      }
+    ],
+    "candidate_source": "namespace receipt_language\n@derive(Copy, Eq) pub struct Binding { provider: u64, scope: u64, key: u64, payload: [u8; 32] }\n@derive(Copy, Eq) pub struct Receipt { binding: Binding, effect: u64 }\n@derive(Copy, Eq) pub struct ReadGrant { scope: u64, key: u64, actor: u64, revision: u64, allowed: bool }\n@derive(Copy, Eq) pub enum Decision { HoldRead, InvalidEvidence, Conflict, First, Replay }\npub fn release(expected: Binding, actor: u64, revision: u64, grant: ReadGrant,\n               observed: Receipt, authenticated: bool, prior: Option<Receipt>) -> Decision {\n    if !grant.allowed || revision == 0 || grant.revision != revision ||\n        grant.actor != actor || grant.scope != expected.scope || grant.key != expected.key {\n        return .HoldRead\n    }\n    if !authenticated || observed.binding != expected || observed.effect == 0 {\n        return .InvalidEvidence\n    }\n    match prior {\n        .None => .First,\n        .Some(p) if p == observed => .Replay,\n        .Some(_) => .Conflict,\n    }\n}\n"
+  }
+]
