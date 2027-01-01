@@ -467,3 +467,8 @@ Proposed next bounded study, not yet preregistered: independently validate the s
 - **Resource ID:** R-design-system-template
 - **Source:** [Pinned repository](https://github.com/jtriley2p/design-system-template/tree/e35f88a9e9505ae172b0929bf32a730cb717aea9); no license established.
 - **Use:** [Reviewed constrained-library generation pattern](research-scans/2027-01-01-shell-reliable-software.md#design-system-template-constrained-generation); central typed tokens, generated targets, reusable skills and contract checks. No reuse or execution.
+
+## Heuristic learning
+- **Resource ID:** R-heuristic-learning
+- **Source:** [Zeng and Long 2612.48653](https://arxiv.org/abs/2612.48653), [pinned MIT source](https://github.com/giogio444/heuristic-learning/tree/07aae51ff077b46a40a29dc4dcc8f468eb47a2a8).
+- **Use:** [Primary review and text-first experiment direction](research-scans/2027-01-01-heuristic-learning.md): paired trace-led program revisions, module factorial comparisons, and replacement of learned decisions by simpler rules. No replication.
