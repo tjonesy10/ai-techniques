@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [16:00 alphaXiv scan](research-scans/2027-01-01-1600.md): 20 leads, 10 hot IDs, three primary reviews. Per-loop final-token agreement is not correctness; re-read input and cyclic convergence are architecture-sensitive; DLeap separates recall from verification. No replication. Keep X640 typed admission and receipt integration as the next execution milestone.
+
 - [X639 durable generation integration](../runs/X639-dev-001/README.md): actual Rust CI and Python reference agree on 30/30 materialized outcomes, six same-generation contests and six actual exits per arm, three malformed Rust inputs rejected. Initial CI build mismatch preserved and fixed explicitly. Single shared SQLite authority domain only; next integrate existing typed workflow admission and authenticated provider evidence.
 - [X638 formal concurrent reservation](../runs/X638-dev-001/README.md): independently checked final TLC release; both good configs close at 7,290 and 13,535 distinct states with all seven invariants, four mutants expose stale reservation, unauthorized commit/dispatch/release. Actual Rust/SQLite refinement remains open. Next durable reservation and gateway integration with actual stale-observation process tests.
 
