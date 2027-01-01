@@ -1,0 +1,26 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "reference_cases": 30,
+  "rust_cases": 30,
+  "exact_row_matches": 30,
+  "races_per_arm": 6,
+  "crashes_per_arm": 6,
+  "malformed_gate_controls": 3,
+  "effects_per_arm": 15,
+  "releases_per_arm": 9,
+  "reference_wall_s": 9.021150732000024,
+  "rust_ci_wall_s": 4.61423748,
+  "reference_parent_peak_rss_kib": 20096,
+  "rust_ci_parent_peak_rss_kib": 28396,
+  "first_ci_attempt": "build failed before Rust integration execution: wrong default rustc 1.100.1",
+  "ci_run": 53159835258,
+  "ci_job": 164617646633,
+  "admission": "SYNTHETIC_SINGLE_SQLITE_DOMAIN"
+}
