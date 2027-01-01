@@ -447,3 +447,13 @@ Proposed next bounded study, not yet preregistered: independently validate the s
 - **Resource ID:** R-latent-space-programming
 - **Source:** [CMU project page](https://latent-space-programming.github.io/), December 29, 2026; full paper pending at review.
 - **Use:** [Source review and text-first research proposal](research-scans/2027-01-01-latent-space-programming.md): scoped intermediate-state interventions, reusable skills and strict independent verification alongside weight-space programs. No reproduction or model execution.
+
+## Latent Concept Model and Code Vision
+- **Resource ID:** R-lcm-code-vision
+- **Sources:** [LCM Part I](https://carl-allen.github.io/latent_structure_part1.html), [pinned implementation](https://github.com/carl-allen/latent-concept-model/tree/968dce78349f060053131e8b6526bd5d7123a8cf), [pinned codebook](https://huggingface.co/datasets/carl-allen/qwen3-4b-lcm-codebook/tree/9e0a78bbf3439d31915fdba14aa0d09fd86ae69c), [Code Vision primary paper](https://hokindeng.com/code-vision.pdf).
+- **Use:** [Source review and cheap artifact preflight](research-scans/2027-01-01-concept-codebook-and-code-vision.md). Verified small sparse file and token indices; investigate concept-aligned handoffs and executable specialist synthesis against ordinary-code baselines. No model-quality reproduction.
+
+## Bias-optimal neural universal search
+- **Resource ID:** R-bonus-symbolic-learning
+- **Source:** [Schmidhuber et al., BONUS](https://arxiv.org/abs/2612.37003), December 22, 2026.
+- **Use:** [Primary-paper review and falsifiable symbolic-learning hypothesis](research-scans/2027-01-01-concept-codebook-and-code-vision.md#bias-optimal-neural-universal-search-bonus-and-symbolic-learning). Compare prior-guided symbolic search, scratch search, direct deterministic methods and neural adaptation at matched end-to-end budgets. No reproduction.
