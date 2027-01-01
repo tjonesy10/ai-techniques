@@ -1,6 +1,6 @@
 # Current state and next work
 
-- [X637 Rust correspondence](rust-effect-correspondence-proving-ground.md) preregistered: public standard CPU CI, pinned Rust 1.101.0, offline integration test for 1,152 oracle rows. Actual compiler result pending.
+- [X637 Rust correspondence](../runs/X637-dev-001/README.md) passed: actual pinned Rust 1.101.0 crate compiled on public standard CPU CI; all 1,152 unique oracle rows matched. Next separate formal concurrency model and actual adapter integration. No proof claim.
 
 - [X636 typed effect policy](../runs/X636-dev-001/README.md): six Python gates, 1,152 exact decision-table cases, 288 invalid status controls held; 72 reachable reference states/136 edges with no invariant violation, four mutants yield counterexamples. Rust module added but not compiled (no local toolchain). Next actual Rust correspondence and formal concurrent model; no deployment.
 
