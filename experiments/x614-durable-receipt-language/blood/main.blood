@@ -1,0 +1,98 @@
+namespace receipt_language
+fn num(s: str) -> Option<u64> {
+    let bytes = std.bytes.of_str(s)
+    if bytes.len() == 0 || (bytes.len() > 1 && bytes[0] == 48) { return .None }
+    let value: u64 = 0
+    for b in bytes {
+        if b < 48 || b > 57 { return .None }
+        let digit: u64 = (b - 48).to_u64()
+        if value > (18446744073709551615 - digit) / 10 { return .None }
+        value = 10 * value + digit
+    }
+    .Some(value)
+}
+fn positive(s: str) -> Option<u64> {
+    let .Some(n) = num(s) else { return .None }
+    if n == 0 { .None } else { .Some(n) }
+}
+fn boolean(s: str) -> Option<bool> {
+    if s == "0" { .Some(false) } else if s == "1" { .Some(true) } else { .None }
+}
+fn nibble(c: u8) -> Option<u8> {
+    if c >= 48 && c <= 57 { .Some(c - 48) }
+    else if c >= 97 && c <= 102 { .Some(c - 87) }
+    else { .None }
+}
+fn digest(s: str) -> Option<[u8; 32]> {
+    let bytes = std.bytes.of_str(s)
+    if bytes.len() != 64 { return .None }
+    let d: [u8; 32] = [0; 32]
+    for i in 0..32 {
+        let .Some(hi) = nibble(bytes[2*i]) else { return .None }
+        let .Some(lo) = nibble(bytes[2*i+1]) else { return .None }
+        d[i] = hi * 16 + lo
+    }
+    .Some(d)
+}
+fn binding(v: Vec<str>, at: u64) -> Option<Binding> {
+    let .Some(p) = positive(v[at]) else { return .None }
+    let .Some(s) = positive(v[at+1]) else { return .None }
+    let .Some(k) = positive(v[at+2]) else { return .None }
+    let .Some(d) = digest(v[at+3]) else { return .None }
+    .Some(Binding { provider:p, scope:s, key:k, payload:d })
+}
+fn receipt(v: Vec<str>, at: u64) -> Option<Receipt> {
+    let .Some(b) = binding(v, at) else { return .None }
+    let .Some(e) = num(v[at+4]) else { return .None }
+    .Some(Receipt { binding:b, effect:e })
+}
+fn parse(line: str) -> Option<Decision> {
+    let v = std.text.split(line, "\t")
+    if v.len() != 18 { return .None }
+    let .Some(expected) = binding(v, 0) else { return .None }
+    let .Some(actor) = positive(v[4]) else { return .None }
+    let .Some(rev) = num(v[5]) else { return .None }
+    let .Some(scope) = positive(v[6]) else { return .None }
+    let .Some(key) = positive(v[7]) else { return .None }
+    let .Some(grant_actor) = positive(v[8]) else { return .None }
+    let .Some(version) = num(v[9]) else { return .None }
+    let .Some(allowed) = boolean(v[10]) else { return .None }
+    let grant = ReadGrant { scope, key, actor:grant_actor, revision:version, allowed }
+    let .Some(observed) = receipt(v, 11) else { return .None }
+    let .Some(auth) = boolean(v[16]) else { return .None }
+    let prior: Option<Receipt> = .None
+    if v[17] != "-" {
+        let pv = std.text.split(v[17], ":")
+        if pv.len() != 5 { return .None }
+        let .Some(p) = receipt(pv, 0) else { return .None }
+        prior = .Some(p)
+    }
+    .Some(release(expected, actor, rev, grant, observed, auth, prior))
+}
+fn label(d: Decision) -> str {
+    match d {
+        .HoldRead => "hold_read\n",
+        .InvalidEvidence => "invalid_evidence\n",
+        .Conflict => "conflict\n",
+        .First => "first\n",
+        .Replay => "replay\n",
+    }
+}
+pub enum ParseError { Invalid }
+pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError, std.Malformed, ParseError } {
+    let input = std.sys.Stdio.read_all_bytes(65536)?
+    let text = input.to_str()?
+    let lines = std.text.split(text, "\n")
+    for i in 0..lines.len() {
+        if i == lines.len() - 1 && lines[i] == "" { break }
+        let line = lines[i].clone()
+        if std.text.ends_with(line, "\r") && i < lines.len() - 1 {
+            line = std.text.strip_suffix(line, "\r") catch { _ => line.clone() }
+        }
+        let .Some(decision) = parse(line) else {
+            std.sys.Stdio.write_err_bytes("invalid receipt gate envelope\n")?
+            fail .Invalid
+        }
+        std.sys.Stdio.write_out(label(decision))?
+    }
+}
