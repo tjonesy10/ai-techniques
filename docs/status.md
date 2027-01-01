@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [06:00 alphaXiv scan](research-scans/2027-01-01-0600.md): MPC action ranking weak despite state-model fit; evidence-gap tracking promising but simulated. [As-of source audit](trace-led-asof-evidence.md) holds static trace features, allows only observed timestamp transforms in a future frozen experiment. BPIC17 terms restrict reuse and require publication reporting; BPIC20 noncommercial scope held. CC BY synthetic external order log (10,000 cases, 63,836 events publisher-reported) metadata checked; next frozen source/chronology admission. No new data/score.
+
 - [X619 observed history diagnostic](../runs/X619-dev-001/README.md): 24,561 exact recurrent state recomputations, all six gates; max gain 45 (0.183pp) over suffix3, full-prefix empirical modal ceiling 19,226/24,561 (5,335 conflicts). No candidate qualifies; fit-only diagnostic, repair/assessment uncaptured. Next investigate separately documented as-of observables or fresh source and calibrated belief/abstention.
 
 - [X618 trace-led residual learning](../runs/X618-dev-001/README.md): six integrity gates, 25,470 chronological repair predictions, suffix 19,366 (76.03%); targeted 294 vs uniform 112 proposed rules, zero calibration admissions both, unchanged exact predictions and adoption false. Keep suffix. Do not retune on scored repair/assessment; investigate fit-only error strata and new source/split before further learning.
