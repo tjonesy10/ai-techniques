@@ -12,7 +12,12 @@ from contextlib import closing
 SCHEMA = """
 CREATE TABLE job(k TEXT PRIMARY KEY, payload TEXT NOT NULL, revision INTEGER NOT NULL,
  cap INTEGER NOT NULL CHECK(cap BETWEEN 1 AND 3), generation INTEGER NOT NULL DEFAULT 0,
- released INTEGER NOT NULL DEFAULT 0 CHECK(released IN(0,1)));
+ released INTEGER NOT NULL DEFAULT 0 CHECK(released IN(0,1)),
+ requires_admission INTEGER NOT NULL DEFAULT 0 CHECK(requires_admission IN(0,1)));
+CREATE TRIGGER immutable_admission_requirement BEFORE UPDATE OF requires_admission ON job WHEN OLD.requires_admission!=NEW.requires_admission BEGIN SELECT RAISE(ABORT,'immutable admission requirement'); END;
+CREATE TABLE admissions(k TEXT PRIMARY KEY REFERENCES job,payload TEXT NOT NULL,revision INTEGER NOT NULL,cap INTEGER NOT NULL);
+CREATE TRIGGER immutable_admission_update BEFORE UPDATE ON admissions BEGIN SELECT RAISE(ABORT,'immutable admission'); END;
+CREATE TRIGGER immutable_admission_delete BEFORE DELETE ON admissions BEGIN SELECT RAISE(ABORT,'immutable admission'); END;
 CREATE TABLE authority(k TEXT PRIMARY KEY REFERENCES job, revision INTEGER NOT NULL,
  read_ok INTEGER NOT NULL CHECK(read_ok IN(0,1)), write_ok INTEGER NOT NULL CHECK(write_ok IN(0,1)));
 CREATE TABLE attempts(k TEXT REFERENCES job, generation INTEGER, revision INTEGER NOT NULL,
@@ -30,12 +35,12 @@ def connect(path):
     db.execute("PRAGMA synchronous=FULL")
     return db
 
-def initialize(path,k,payload,cap=2):
+def initialize(path,k,payload,cap=2,revision=0,requires_admission=False):
     with closing(connect(path)) as db:
         db.execute("PRAGMA journal_mode=WAL")
         db.executescript(SCHEMA)
-        db.execute("INSERT INTO job(k,payload,revision,cap) VALUES(?,?,0,?)",(k,payload,cap))
-        db.execute("INSERT INTO authority VALUES(?,0,1,1)",(k,))
+        db.execute("INSERT INTO job(k,payload,revision,cap,requires_admission) VALUES(?,?,?,?,?)",(k,payload,revision,cap,int(requires_admission)))
+        db.execute("INSERT INTO authority VALUES(?,?,1,1)",(k,revision))
 
 def observation(path,k):
     with closing(connect(path)) as db:
@@ -58,10 +63,16 @@ def gate(binary,*fields):
     if result not in ("dispatch","retry","release","hold") or r.stderr:raise ValueError("gate protocol")
     return result
 
+def admitted(db,k):
+    job=db.execute("SELECT payload,revision,cap,requires_admission FROM job WHERE k=?",(k,)).fetchone()
+    if job is None:return False
+    return not job[3] or db.execute("SELECT payload,revision,cap FROM admissions WHERE k=?",(k,)).fetchone()==job[:3]
+
 def advance(path,k,expected,binary,crash=False):
     """Atomically compare snapshot generation, current exact status and current grant."""
     with closing(connect(path)) as db:
         db.execute("BEGIN IMMEDIATE")
+        if not admitted(db,k):return "hold_admission"
         payload,rev,cap,generation,released=db.execute("SELECT payload,revision,cap,generation,released FROM job WHERE k=?",(k,)).fetchone()
         if generation!=expected: return "stale"
         current,read,write=db.execute("SELECT revision,read_ok,write_ok FROM authority WHERE k=?",(k,)).fetchone()
@@ -88,9 +99,12 @@ def endpoint(path,k,generation,abort=False,crash=False):
     """Separate process owns endpoint completion, with atomic fence and terminal status."""
     with closing(connect(path)) as db:
         db.execute("BEGIN IMMEDIATE")
+        if not admitted(db,k):return "hold_admission"
         row=db.execute("SELECT revision,payload,status FROM attempts WHERE k=? AND generation=?",(k,generation)).fetchone()
         if row is None:return "missing"
         rev,payload,status=row
+        bound=db.execute("SELECT revision,payload FROM job WHERE k=? AND generation=?",(k,generation)).fetchone()
+        if status=="pending" and bound!=(rev,payload):return "hold_admission"
         if status!="pending":return status
         current,write=db.execute("SELECT revision,write_ok FROM authority WHERE k=?",(k,)).fetchone()
         status="aborted" if abort or (current,write)!=(rev,1) else "committed"

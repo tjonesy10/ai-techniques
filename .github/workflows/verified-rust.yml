@@ -4,11 +4,13 @@ on:
     paths:
       - 'runtime/verified/**'
       - 'tools/x639_generation_effect.py'
+      - 'tools/x640_workflow_generation.py'
       - '.github/workflows/verified-rust.yml'
   pull_request:
     paths:
       - 'runtime/verified/**'
       - 'tools/x639_generation_effect.py'
+      - 'tools/x640_workflow_generation.py'
       - '.github/workflows/verified-rust.yml'
 permissions:
   contents: read
@@ -28,3 +30,7 @@ jobs:
         run: |
           cargo +1.101.0 build --offline --manifest-path runtime/verified/Cargo.toml --bin effect_gate
           python3 -m tools.x639_generation_effect "$PWD/runtime/verified/target/debug/effect_gate"
+      - name: Actual typed workflow admission and generation binding
+        run: |
+          cargo +1.101.0 build --offline --manifest-path runtime/verified/Cargo.toml --bin evaluate
+          timeout 120s python3 -m tools.x640_workflow_generation "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate"
