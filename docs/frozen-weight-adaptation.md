@@ -68,3 +68,7 @@ Author-reported Table 5: OPRO test error 39.83→30.24, feasibility 6/8→7/8, b
 ### Capability-conditioned selective capacity
 
 [Description-conditioned FFN masks and task-specific restoration](carve-an-ability-review.md) add a separate intervention from activation steering: held-out task-selective neuron retention with unchanged base weights. A reconstruction fit changes weights and must be reported separately. Compare whole-system resource use with quantization, smaller specialists and exact tools before claiming a saving.
+
+### Recurrent-state editing
+
+[LPTune source audit](research-scans/2027-01-01-lptune.md) is a concrete one-time learned edit to recurrent state after first-token selection. Published paired coding traces reveal a favorable token/result tradeoff on one panel but lost solved tasks on HARD-51. Candidate for a matched-budget, independently graded small-model state intervention, not a drop-in 15.9M replacement for the 35B base model.
