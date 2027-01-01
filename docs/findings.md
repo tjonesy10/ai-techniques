@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 620 |
+| `experiments` | 621 |
 | `discoveries` | 90 |
-| `runs` | 614 |
-| `preregistrations` | 620 |
+| `runs` | 615 |
+| `preregistrations` | 621 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 620 (8 planned, 61 development completed, 47 held-out completed). Runs: 614 (601 completed, 12 aborted).
+Experiments: 621 (8 planned, 61 development completed, 47 held-out completed). Runs: 615 (602 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -680,3 +680,4 @@ A negative result is retained; it is not a missing experiment.
 | X620 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | Publisher identity and structural counts | Synthetic external order log aggregate source admission | completed | not recorded | RUN-X620-dev-001 |
 | X621 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X620 frozen parser and publisher counts | Classify the order CSV census rejection | completed | not recorded | RUN-X621-dev-001 |
 | X622 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X621 shape diagnostic and competing day/month interpretations | Enumerate order-log calendar interpretations | completed | not recorded | RUN-X622-dev-001 |
+| X623 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X622 month-first CSV; competing wall and UTC candidate projections | Same-source XES timestamp projection comparison | completed | not recorded | RUN-X623-dev-001 |

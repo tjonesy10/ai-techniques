@@ -1,0 +1,9 @@
+# X623 — XES and CSV clocks fail exact correspondence
+
+[Protocol](../../docs/order-log-xes-correspondence.md) was frozen in `3175d73eed8e963f1d15726b7775f25b00fe7d88` before either representation was fetched for this run. [Aggregate receipt](receipt.json).
+
+Five of six diagnostic gates pass. Both publisher bytes/checksums match, both projections have 63,836 events, 10,000 cases and eight activities; comparisons conserve multiplicities, and the aggregate replay is exact. The XES has explicit UTC offsets of zero on all 63,836 time:timestamp values, all lifecycle transitions are complete, and the predeclared optional start time key occurs on every event. But **neither endpoint correspondence holds**: CSV starts overlap eight XES completion projections and CSV ends overlap zero. UTC conversion and local wall-clock comparison give identical results. There are no duplicate projected keys in any tested arm. The sixth gate fails and source remains HOLD. Matching counts and a shared DOI do not establish same event clocks or mappings. No offset, case-key normalization, or transformation was fitted to rescue the negative result.
+
+5.405 CPU s, 53.353 wall s, 129,032 KiB peak RSS. Five targeted synthetic regressions passed; exact same-code aggregate replay is not an independent oracle. BPI reserve untouched, no outcomes or model scores, no raw source rows or inferred timezone.
+
+Next: preregister a narrow representation diagnostic, count exact case/activity multisets independent of timestamp, and test the explicitly named start time key's type and paired interval correspondence. Diagnose discrepancies before any admission, do not optimize a post-hoc offset to claim verification. If clocks remain unqualified, restrict later development to a single source with explicitly defined semantics or choose another permissively licensed source.

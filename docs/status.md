@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X623 XES projection correspondence](../runs/X623-dev-001/README.md): five/six diagnostic gates; both exact publisher files and dimensions, all 63,836 XES timestamps explicit UTC and complete, all events carry start time key. Exact comparison failed (eight start matches, zero end matches). HOLD; next frozen case/activity-only correspondence and explicit interval-key diagnostic without fitting offsets. Five regressions, exact aggregate replay. No BPI reserve or scores.
+
 - [X622 calendar interpretation](../runs/X622-dev-001/README.md): six diagnostic gates, all 63,836 rows and 127,672 timestamps parse month-first, 77,136 fields invalid under day-first; zero reversed intervals under surviving convention. Five tests, exact aggregate replay. Source HOLD: next pin publisher XES metadata, then freeze same-log interval correspondence/timezone check. No BPI reserve or score.
 
 - [08:00 alphaXiv scan](research-scans/2027-01-01-0800.md): per-iteration readouts versus cross-loop survival, folded policy refresh versus per-action inference, and incremental symbolic policy reachability. Three primary reviews; no adoption or replication. Keep exact state authoritative, independently require completion and safety, and account for compilation and refresh. Next X622 timestamp interpretation audit.

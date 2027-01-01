@@ -1,0 +1,83 @@
+{
+  "csv_identity": {
+    "bytes": 6127876,
+    "md5": "06ab51890efebe7642d58d8258b54551",
+    "sha256": "672dbb9cbf66979914f201123d6bb5ff7332a61e810cfa74dd17809b48a47727"
+  },
+  "xes_identity": {
+    "bytes": 32710718,
+    "md5": "b452fdf2f5ffc7d912986bda93c4205f",
+    "sha256": "2f05f4cfb196a04fed14082b38e1479b15309e05fec792be6e31fdde7750db8f"
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+  ],
+  "audit": {
+    "csv_dimensions": [
+      63836,
+      10000,
+      8
+    ],
+    "xes_dimensions": [
+      63836,
+      10000,
+      8
+    ],
+    "shape": {
+      "cases": 10000,
+      "activities": 8,
+      "lifecycle": {
+        "complete": 63836
+      },
+      "offsets": {
+        "0": 63836
+      },
+      "optional_date_key_presence": {
+        "start time": 63836
+      }
+    },
+    "comparisons": {
+      "start_wall": {
+        "overlap": 8,
+        "csv_only": 63828,
+        "xes_only": 63828,
+        "csv_duplicates": 0,
+        "xes_duplicates": 0,
+        "exact": false
+      },
+      "end_wall": {
+        "overlap": 0,
+        "csv_only": 63836,
+        "xes_only": 63836,
+        "csv_duplicates": 0,
+        "xes_duplicates": 0,
+        "exact": false
+      },
+      "start_utc_candidate": {
+        "overlap": 8,
+        "csv_only": 63828,
+        "xes_only": 63828,
+        "csv_duplicates": 0,
+        "xes_duplicates": 0,
+        "exact": false
+      },
+      "end_utc_candidate": {
+        "overlap": 0,
+        "csv_only": 63836,
+        "xes_only": 63836,
+        "csv_duplicates": 0,
+        "xes_duplicates": 0,
+        "exact": false
+      }
+    },
+    "admission": "HOLD"
+  },
+  "cpu_s": 5.405271572,
+  "wall_s": 53.35345735300001,
+  "peak_rss_kib": 129032
+}
