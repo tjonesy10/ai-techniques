@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 653 |
 | `discoveries` | 90 |
-| `runs` | 646 |
+| `runs` | 647 |
 | `preregistrations` | 653 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 653 (9 planned, 61 development completed, 47 held-out completed). Runs: 646 (633 completed, 12 aborted).
+Experiments: 653 (8 planned, 61 development completed, 47 held-out completed). Runs: 647 (634 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -712,4 +712,4 @@ A negative result is retained; it is not a missing experiment.
 | X652 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Self-pin admitted bytes with same transactional source and grant checks | Independent real source admission anchor | completed | not recorded | RUN-X652-dev-001 |
 | X653 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | At-admission self-pin with identical runtime checks | Durable independent source admission | completed | not recorded | RUN-X653-dev-001 |
 | X654 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Actual X653 Rust gated durable publication deriving pin from same immutable manifest | Minimal trusted snapshot lookup | completed | not recorded | RUN-X654-dev-001 |
-| X655 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Conservative lexical parser and separate typed oracle | Looped Dory source-revision intent proposals | planned | — | planned; no run |
+| X655 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Conservative lexical parser and separate typed oracle | Looped Dory source-revision intent proposals | completed | not recorded | RUN-X655-dev-001 |
