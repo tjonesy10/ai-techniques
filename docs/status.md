@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X651 bounded admission and provenance](../runs/X651-dev-001/README.md): TLC exhausts 52 and 54 distinct states in two good models; five targeted mutants violate expected invariants. A coherent pre-admission rewrite survives self-pinning. Next require independently pinned public bytes for a distinct read-only contract; abstract trusted anchor is not operational authentication.
+
 - [X650 atomic event-bound analytics publication](../runs/X650-dev-001/README.md): 112 actual compiled Rust/SQLite cases; event binding held all 24 equal-value or missing-event provenance corruptions, 32 bound publications/48 holds, eight exits and eight lock conflicts. All 390 prior integration rows, 240 graph rows and 1,152 policy rows pass. Local synthetic W0; next formal provenance boundary and distinct read-only contract.
 
 - [20:00 alphaXiv scan](research-scans/2027-01-01-2000.md): 23 leads, 10 hot handles, three primary reviews. Pinvice separates volatile and persistent state; Living Loops misses preregistered predictive thresholds; amnesic relay has observational, not matched causal evidence. X650 transfers evidence binding to W0 analytics.

@@ -1,0 +1,92 @@
+TLC2 Version 2026.12.31.144741 (rev: 7695719)
+Warning: Please run the Java VM, which executes TLC with a throughput optimized garbage collector, by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 32 and seed -1039246409934747417 with 1 worker on 9 cores with 512MB heap and 64MB offheap memory [pid: 137] (Linux 6.18.64 amd64, Debian 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /tmp/ai-coral/formal/X651/Provenance.tla
+Parsing file /tmp/tlc-86322283794403905/Naturals.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-86322283794403905/FiniteSets.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-86322283794403905/_TLCTrace.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-86322283794403905/Sequences.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-86322283794403905/TLC.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-86322283794403905/TLCExt.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /tmp/tlc-86322283794403905/Integers.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module Provenance
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module Provenance
+Starting... (2027-01-01 14:36:01)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2027-01-01 14:36:01.
+Error: Invariant NoSourceSubstitution is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ readOK = TRUE
+/\ projection = "original"
+/\ owner = "none"
+/\ bad = {}
+/\ published = FALSE
+/\ req = TRUE
+/\ event = "original"
+/\ cert = "none"
+/\ replayed = FALSE
+/\ admitted = "none"
+
+State 2: <Admit line 14, col 3 to line 18, col 88 of module Provenance>
+/\ readOK = TRUE
+/\ projection = "original"
+/\ owner = "none"
+/\ bad = {}
+/\ published = FALSE
+/\ req = TRUE
+/\ event = "original"
+/\ cert = "none"
+/\ replayed = FALSE
+/\ admitted = "original"
+
+State 3: <Begin("a") line 36, col 3 to line 40, col 91 of module Provenance>
+/\ readOK = TRUE
+/\ projection = "original"
+/\ owner = "a"
+/\ bad = {}
+/\ published = FALSE
+/\ req = TRUE
+/\ event = "original"
+/\ cert = "none"
+/\ replayed = FALSE
+/\ admitted = "original"
+
+State 4: <ChangeProjection line 21, col 3 to line 23, col 86 of module Provenance>
+/\ readOK = TRUE
+/\ projection = "changed"
+/\ owner = "a"
+/\ bad = {}
+/\ published = FALSE
+/\ req = TRUE
+/\ event = "original"
+/\ cert = "none"
+/\ replayed = FALSE
+/\ admitted = "original"
+
+State 5: <Commit line 46, col 3 to line 54, col 59 of module Provenance>
+/\ readOK = TRUE
+/\ projection = "changed"
+/\ owner = "none"
+/\ bad = {"source"}
+/\ published = TRUE
+/\ req = TRUE
+/\ event = "original"
+/\ cert = "original"
+/\ replayed = FALSE
+/\ admitted = "original"
+
+98 states generated, 35 distinct states found, 11 states left on queue.
+The depth of the complete state graph search is 5.
+Finished in 00s at (2027-01-01 14:36:01)
+Trace exploration spec path: ./Provenance_TTrace_1798835761.tla

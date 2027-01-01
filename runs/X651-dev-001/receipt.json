@@ -1,0 +1,87 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "configurations": {
+    "good2": {
+      "generated": 110,
+      "distinct": 52,
+      "remaining": 0,
+      "exit": 0,
+      "invariants_violated": [],
+      "passed": true
+    },
+    "good3": {
+      "generated": 116,
+      "distinct": 54,
+      "remaining": 0,
+      "exit": 0,
+      "invariants_violated": [],
+      "passed": true
+    },
+    "noanchor": {
+      "generated": 71,
+      "distinct": 40,
+      "remaining": 11,
+      "exit": 12,
+      "invariants_violated": [
+        "NoUntrustedRelease"
+      ],
+      "passed": true
+    },
+    "projection": {
+      "generated": 62,
+      "distinct": 35,
+      "remaining": 14,
+      "exit": 12,
+      "invariants_violated": [
+        "NoSourceSubstitution"
+      ],
+      "passed": true
+    },
+    "nosource": {
+      "generated": 98,
+      "distinct": 35,
+      "remaining": 11,
+      "exit": 12,
+      "invariants_violated": [
+        "NoSourceSubstitution"
+      ],
+      "passed": true
+    },
+    "nogrant": {
+      "generated": 70,
+      "distinct": 30,
+      "remaining": 6,
+      "exit": 12,
+      "invariants_violated": [
+        "NoRevokedRelease"
+      ],
+      "passed": true
+    },
+    "partial": {
+      "generated": 35,
+      "distinct": 23,
+      "remaining": 11,
+      "exit": 12,
+      "invariants_violated": [
+        "AtomicCertificate"
+      ],
+      "passed": true
+    }
+  },
+  "checker_sha256": "31fe0a81bb10c68f42b1a3fbfb9b3134122e866bfe6191869291b4d41a55191c",
+  "checker_rev": "7695719",
+  "checker_version": "TLC2 2026.12.31.144741",
+  "java": "openjdk version \"21.0.13.1\" 2026-11-17\nOpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-deb13u1-Debian, mixed mode, sharing)",
+  "wall_s": 7.840299436999885,
+  "started_at": "2027-01-01T20:35:56.457055+00:00",
+  "completed_at": "2027-01-01T20:36:04.235977+00:00",
+  "admission": "BOUNDED_FORMAL_MODEL_ONLY"
+}
