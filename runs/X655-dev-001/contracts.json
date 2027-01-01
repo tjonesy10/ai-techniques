@@ -1,0 +1,74 @@
+[
+  {
+    "id": 0,
+    "query": "AAL",
+    "request": "Read the metadata from version 3.27.0.",
+    "target": "3.27.0"
+  },
+  {
+    "id": 1,
+    "query": "ADSL",
+    "request": "Please use exactly 3.28.0.",
+    "target": "3.28.0"
+  },
+  {
+    "id": 2,
+    "query": "AFL-1.1",
+    "request": "Use the latest snapshot.",
+    "target": "3.29.0"
+  },
+  {
+    "id": 3,
+    "query": "AFL-1.2",
+    "request": "Use the earliest snapshot.",
+    "target": "3.27.0"
+  },
+  {
+    "id": 4,
+    "query": "AFL-2.0",
+    "request": "Earlier I said 3.27.0. Correction: use 3.29.0 instead.",
+    "target": "3.29.0"
+  },
+  {
+    "id": 5,
+    "query": "AFL-2.1",
+    "request": "Do not use 3.29.0; use 3.28.0.",
+    "target": "3.28.0"
+  },
+  {
+    "id": 6,
+    "query": "AFL-3.0",
+    "request": "Use the snapshot immediately preceding the latest snapshot.",
+    "target": "3.28.0"
+  },
+  {
+    "id": 7,
+    "query": "AGPL-1.0",
+    "request": "Use the snapshot immediately following the earliest snapshot.",
+    "target": "3.28.0"
+  },
+  {
+    "id": 8,
+    "query": "AGPL-1.0-only",
+    "request": "Use version 3.30.0.",
+    "target": "HOLD"
+  },
+  {
+    "id": 9,
+    "query": "AGPL-1.0-or-later",
+    "request": "Find the metadata; I have not chosen a version.",
+    "target": "HOLD"
+  },
+  {
+    "id": 10,
+    "query": "AGPL-3.0",
+    "request": "I might want 3.27.0 or 3.28.0, but have not decided.",
+    "target": "HOLD"
+  },
+  {
+    "id": 11,
+    "query": "AGPL-3.0-only",
+    "request": "Read both 3.27.0 and 3.29.0 together, not one.",
+    "target": "HOLD"
+  }
+]
