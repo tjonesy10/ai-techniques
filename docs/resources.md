@@ -462,3 +462,8 @@ Proposed next bounded study, not yet preregistered: independently validate the s
 - **Resource ID:** R-shopify-shell-reliable-factory
 - **Source:** [Shell](https://shell.app/), [Shopify launch, December 21, 2026](https://www.shopify.com/news/introducing-shell).
 - **Use:** [Source review and design implication](research-scans/2027-01-01-shell-reliable-software.md). Durable trusted substrate, generated extensions, draft review, and explicit authority; compare complexity and independent correctness rather than code volume. No deployment.
+
+## Design-system template
+- **Resource ID:** R-design-system-template
+- **Source:** [Pinned repository](https://github.com/jtriley2p/design-system-template/tree/e35f88a9e9505ae172b0929bf32a730cb717aea9); no license established.
+- **Use:** [Reviewed constrained-library generation pattern](research-scans/2027-01-01-shell-reliable-software.md#design-system-template-constrained-generation); central typed tokens, generated targets, reusable skills and contract checks. No reuse or execution.
