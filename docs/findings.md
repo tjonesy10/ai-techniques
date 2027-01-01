@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 638 |
 | `discoveries` | 90 |
-| `runs` | 631 |
+| `runs` | 632 |
 | `preregistrations` | 638 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 638 (9 planned, 61 development completed, 47 held-out completed). Runs: 631 (618 completed, 12 aborted).
+Experiments: 638 (8 planned, 61 development completed, 47 held-out completed). Runs: 632 (619 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -697,4 +697,4 @@ A negative result is retained; it is not a missing experiment.
 | X637 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | X636 independent exhaustive truth table | Actual Rust bounded effect decision correspondence | completed | not recorded | RUN-X637-dev-001 |
 | X638 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Correct TLC model and four single-fault mutant configurations | Formal two-worker cached-effect observation and reservation race model | completed | not recorded | RUN-X638-dev-001 |
 | X639 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness | X636 Python reference versus actual Rust gate with identical SQLite adapter; prior X638 model counterexamples | Durable generation reservation with actual Rust effect gate | completed | not recorded | RUN-X639-dev-001 |
-| X640 | — | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness | X639 generation-only plus independent materialized SQLite outcome oracle | Actual typed workflow admission bound to durable generation | planned | — | planned; no run |
+| X640 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness | X639 generation-only plus independent materialized SQLite outcome oracle | Actual typed workflow admission bound to durable generation | completed | not recorded | RUN-X640-dev-001 |

@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X640 typed workflow admission](../runs/X640-dev-001/README.md): actual compiled evaluator and gate, 45/45 exact materialized cases, 15 admissions and reservations, three effects/releases, no unadmitted effects; 30 regression rows match local Python, 1,152 policy decisions pass. Initial fixture failure preserved. Next generation-bound authenticated terminal evidence and current read authority. No distributed proof.
+
 - [16:00 alphaXiv scan](research-scans/2027-01-01-1600.md): 20 leads, 10 hot IDs, three primary reviews. Per-loop final-token agreement is not correctness; re-read input and cyclic convergence are architecture-sensitive; DLeap separates recall from verification. No replication. Keep X640 typed admission and receipt integration as the next execution milestone.
 
 - [X639 durable generation integration](../runs/X639-dev-001/README.md): actual Rust CI and Python reference agree on 30/30 materialized outcomes, six same-generation contests and six actual exits per arm, three malformed Rust inputs rejected. Initial CI build mismatch preserved and fixed explicitly. Single shared SQLite authority domain only; next integrate existing typed workflow admission and authenticated provider evidence.
