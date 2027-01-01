@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [Trace-led symbolic learning](trace-led-symbolic-learning.md): ten targeted discovery angles and Sol 6.2 xhigh synthesis select real purchase-to-pay next-event learning from errors, with strong cheap baselines and case-disjoint time splits. [X607](trace-led-source-admission.md) preregistered metadata-only admission; no source rows or model result.
+
+- [02:00 alphaXiv scan](research-scans/2027-01-01-0200.md): heuristic calibration economics depend on horizon; fixed loop residual replacement improves NLL with overhead; recurrent shortcut robustness depends on semantic definitions, label order and training origin. Primary reported evidence, no reproduction. Next trace-led symbolic learning.
+
 - [X606 frozen ATE reference comparison](../runs/X606-dev-001/README.md): 4/4 graphs/masks and full/minimum families, 18/18 edges, 3/4 canonical answers, one retained hold, all operational HOLD. No independent query/physical-map grade or proxy official parity. Six gates, 15 mutations, three regressions, exact replay. Next fresh trace-led symbolic learning, not repeating this cohort.
 
 - [X605 source-only ATE bindings](../runs/X605-dev-001/README.md): four frozen graph hypotheses, three conceptual candidates, one unsupported hold and all four operational HOLD. Six integrity gates, 28 mutations, two tests, exact replay. No semantic grading; next evaluator-only independent graph/mask/answer comparison on fixed proposals.
