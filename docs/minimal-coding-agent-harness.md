@@ -31,3 +31,5 @@ Extend the [swarm engineering experiment plan](swarm-engineering-review.md) with
 A small loop is a useful baseline, not proof that a particular model or coordination topology wins.
 
 See [LangChain ecosystem controls](langchain-ecosystem-controls.md) for pinned reusable alternatives and staged comparisons against this baseline.
+
+For a concrete database-specialized same-backbone comparison and an independently checked follow-up design, see [DBCooker](research-scans/2027-01-01-dbcooker.md).
