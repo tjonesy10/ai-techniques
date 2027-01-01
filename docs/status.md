@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X611 chronological cohorts](../runs/X611-dev-001/README.md): all six gates; 20,590 fit, 2,510 repair, 12,957 assessment document groups and 40,292 quarantined (ties/crossing). All membership hashes replay; four regressions. No labels or scores. Next freeze fit/repair-only prefix extraction and grammar before reading outcome labels; keep assessment unavailable to discovery.
+
 - [X610 official XES census](../runs/X610-dev-001/README.md): all six integrity gates and document grouping ready; 251,734 unique nonempty traces, 1,595,923 named and timestamped events, 42 activities, 76,349 explicit purchasing documents. 19,365 traces with ties (233,463 repeated timestamp events), no adjacent decreases; 55.48 CPU s, 60.16 wall s, 62,180 KiB peak; four targeted tests. Aggregates only, no scores. Next preregister document-disjoint chronological cohort construction and tie quarantine policy before any label interpretation.
 
 - [X609 diagnostic ordering](../runs/X609-dev-001/README.md): matched clean/doc/regenerated and stale findings; only one timed negative (58% faster); source-vs-published-copy SVG fixture attribution error stops oracle, all six adoption gates false. No CI changes. Next separate preregistration for corrected fresh source/site-copy mutations. BPI streaming census remains next data step.

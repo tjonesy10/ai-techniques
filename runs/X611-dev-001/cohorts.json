@@ -1,0 +1,63 @@
+{
+  "started_at": "2027-01-01T03:34:52.173883+00:00",
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "score_rows": 0,
+  "raw_bytes_published": 0,
+  "next_event_labels_created": 0,
+  "compressed": {
+    "bytes": 16901365,
+    "sha256": "43edc7abe7b53c75f53f91b6720ba20878de8a3216b5202ae22a0442b92e9c9a",
+    "md5": "ce574ae1049d29b3f9f28bf13c187fb5"
+  },
+  "utc_cut_days": [
+    "2018-07-26",
+    "2018-10-09"
+  ],
+  "cohorts": {
+    "fit": {
+      "documents": 20590,
+      "traces": 64409,
+      "events": 320526,
+      "membership_sha256": "78f8b4619940298522dc5a29a434078883c07e9703d19d60c7405ecbb8abbe0e"
+    },
+    "repair": {
+      "documents": 2510,
+      "traces": 8401,
+      "events": 33871,
+      "membership_sha256": "73de53f9b4da3679fb58a23b7866f596e8dd8faa51217ce09110b1a1d596274d"
+    },
+    "assessment": {
+      "documents": 12957,
+      "traces": 42916,
+      "events": 203769,
+      "membership_sha256": "faa5d0c6a47d03a4de3a757180f47f94ad7d0a9ce269276757b23c22c3e7d1ac"
+    },
+    "tie_hold": {
+      "documents": 14394,
+      "traces": 45900,
+      "events": 536168,
+      "membership_sha256": "58d0e49d908cf5b13621c2ffa16ed0235c2039d35a6bb871b7c35f09bb08986e"
+    },
+    "crossing_hold": {
+      "documents": 25898,
+      "traces": 90108,
+      "events": 501589,
+      "membership_sha256": "103304fa5ec4fa14732d1c0a88e1a298c8769bf26536c79fe0403ff6a265a271"
+    }
+  },
+  "conserved": true,
+  "classification_agreement": true,
+  "membership_replay": true,
+  "wall_s": 70.58074967800007,
+  "cpu_s": 65.72549000000001,
+  "peak_rss_kib": 91140,
+  "completed_at": "2027-01-01T03:36:02.754676+00:00",
+  "verdict": "ADMIT_COHORTS"
+}

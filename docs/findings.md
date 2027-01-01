@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 609 |
 | `discoveries` | 90 |
-| `runs` | 602 |
+| `runs` | 603 |
 | `preregistrations` | 609 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 609 (9 planned, 61 development completed, 47 held-out completed). Runs: 602 (589 completed, 12 aborted).
+Experiments: 609 (8 planned, 61 development completed, 47 held-out completed). Runs: 603 (590 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -668,4 +668,4 @@ A negative result is retained; it is not a missing experiment.
 | X608 | D | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without byte identity | Bounded official trace archive identity admission | completed | not recorded | RUN-X608-dev-001 |
 | X609 | D | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q12 Self-imp… | Existing seven structural checks then targeted offline profiler tests | Freshness-first diagnostic order under fixed verification scope | completed | not recorded | RUN-X609-dev-001 |
 | X610 | D | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without verified shape and explicit grouping | Strict streaming BPI trace shape census | completed | not recorded | RUN-X610-dev-001 |
-| X611 | — | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without verified temporal membership | Document-disjoint chronological XES admission | planned | — | planned; no run |
+| X611 | D | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without verified temporal membership | Document-disjoint chronological XES admission | completed | not recorded | RUN-X611-dev-001 |
