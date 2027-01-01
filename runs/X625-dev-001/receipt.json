@@ -1,0 +1,40 @@
+{
+  "source": {
+    "bytes": 32710718,
+    "md5": "b452fdf2f5ffc7d912986bda93c4205f",
+    "sha256": "2f05f4cfb196a04fed14082b38e1479b15309e05fec792be6e31fdde7750db8f"
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "audit": {
+    "cases": 10000,
+    "activities": 8,
+    "offsets": {
+      "start:0": 63836,
+      "end:0": 63836
+    },
+    "events": 63836,
+    "duplicate_intervals": 0,
+    "zero_duration": 0,
+    "tie_excess": 9,
+    "tie_groups": 9,
+    "tied_cases": 9,
+    "tied_case_events": 58,
+    "eligible_cases": 9991,
+    "eligible_events": 63778,
+    "file_order_decreases": 0,
+    "file_order_decrease_cases": 0,
+    "overlap_pairs": 428,
+    "overlap_cases": 428
+  },
+  "admission": "RETROSPECTIVE_COMPLETED_EVENT_ONLY",
+  "cpu_s": 4.649924416,
+  "wall_s": 39.89492032099997,
+  "peak_rss_kib": 83072
+}

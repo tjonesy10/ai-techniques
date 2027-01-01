@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 622 |
+| `experiments` | 623 |
 | `discoveries` | 90 |
-| `runs` | 616 |
-| `preregistrations` | 622 |
+| `runs` | 617 |
+| `preregistrations` | 623 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 622 (8 planned, 61 development completed, 47 held-out completed). Runs: 616 (603 completed, 12 aborted).
+Experiments: 623 (8 planned, 61 development completed, 47 held-out completed). Runs: 617 (604 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -682,3 +682,4 @@ A negative result is retained; it is not a missing experiment.
 | X622 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X621 shape diagnostic and competing day/month interpretations | Enumerate order-log calendar interpretations | completed | not recorded | RUN-X622-dev-001 |
 | X623 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X622 month-first CSV; competing wall and UTC candidate projections | Same-source XES timestamp projection comparison | completed | not recorded | RUN-X623-dev-001 |
 | X624 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X623 exact timestamp comparison; case/activity-only and paired interval controls | Isolate order-log identity and interval differences | completed | not recorded | RUN-X624-dev-001 |
+| X625 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X623/X624 cross-format HOLD; strict XES-only chronology | Qualify XES-only retrospective completion chronology | completed | not recorded | RUN-X625-dev-001 |

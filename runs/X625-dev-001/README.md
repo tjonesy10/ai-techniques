@@ -1,0 +1,9 @@
+# X625 — XES-only observation chronology qualifies for retrospective replay
+
+[Protocol](../../docs/order-log-xes-chronology.md) frozen at `59e4d18c7b529ffbdb36bfc28058eb08d0db095e` before the source fetch. [Receipt](receipt.json). All six registered gates pass, including exact pinned publisher identity and same-code aggregate replay.
+
+All 63,836 events across 10,000 nonempty cases and eight activities have typed start and completion dates with explicit zero UTC offset, strictly positive duration and no duplicate projected interval key. Nine cases contain one completion tie each (58 events total); quarantine those whole cases. This leaves 9,991 cases and 63,778 events eligible for a subsequent frozen chronology split, not yet a training or evaluation cohort. No adjacent file-order completion decreases, but 428 positive interval-overlap pairs across 428 cases. In particular, completion sequence is not necessarily start sequence or a causal dependency order; overlapping events cannot be assumed observable before completion.
+
+Scope: retrospective completed-event clock only. This does not qualify actual ingestion latency, other attributes (including case-wide values), causal claims, live operation or CSV timezone equivalence. No outcome labels captured for modeling, no predictions, scores, CSV or BPI reserve access, and no raw rows redistributed. 4.650 CPU s / 39.895 wall s / 83,072 KiB peak RSS; six synthetic regression tests. Same-code replay is not independent verification.
+
+Next: preregister a case-disjoint chronological split using case first/last completion, quarantine boundary-spanning and tied cases, and freeze fit/repair/assessment membership hashes without sequence labels. For later prediction, expose only completed past activity and timestamp transforms; withhold simultaneous, in-progress and future attributes. The overlap census provides a concrete stress stratum, not a reason to promote a model.

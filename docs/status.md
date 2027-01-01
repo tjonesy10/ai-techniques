@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X625 completed-event chronology](../runs/X625-dev-001/README.md): all six gates; 63,836 typed UTC intervals, zero exact duplicates/decreases, nine tied cases (58 events) quarantined; 9,991 cases/63,778 events eligible for future split. 428 positive interval overlaps; completion order not causal or live ingest order. Six tests, same-code replay. Next freeze case-disjoint completion-time cohorts; CSV and BPI reserve held, no labels/scores.
+
 - [10:00 alphaXiv scan](research-scans/2027-01-01-1000.md): four primary reviews; static edit composition remains uncertain, calibration-dependent edits do not qualify policy enforcement, GALA reduces reported Inkling KV payload without demonstrated latency gain, and explicit completion checks matter. Next X625 XES-only chronology qualification; no new model scores or adoption.
 
 - [X624 clock discrepancy](../runs/X624-dev-001/README.md): five/six gates; all 63,836 case/activity entries and 10,000 cases match; 58,788 singleton durations equal, endpoints differ exactly -7,200 or -3,600 seconds. No timezone inference/fitted correction or interval equality. Next qualify XES-only UTC chronology (duplicates/ties/overlap) before split or labels, keep CSV HOLD. Five tests and exact aggregate replay.
