@@ -11,6 +11,7 @@ on:
       - 'tools/x644_verified_claim_workflow.py'
       - 'tools/x646_atomic_source_publication.py'
       - 'tools/x647_bounded_claim_graph.py'
+      - 'tools/x649_atomic_inference_publication.py'
       - '.github/workflows/verified-rust.yml'
   pull_request:
     paths:
@@ -23,6 +24,7 @@ on:
       - 'tools/x644_verified_claim_workflow.py'
       - 'tools/x646_atomic_source_publication.py'
       - 'tools/x647_bounded_claim_graph.py'
+      - 'tools/x649_atomic_inference_publication.py'
       - '.github/workflows/verified-rust.yml'
 permissions:
   contents: read
@@ -64,3 +66,6 @@ jobs:
       - name: Direct versus bounded graph composition
         run: |
           timeout 120s python3 -m tools.x647_bounded_claim_graph "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate"
+      - name: Atomic historical inference evidence publication
+        run: |
+          timeout 120s python3 -m tools.x649_atomic_inference_publication "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate"

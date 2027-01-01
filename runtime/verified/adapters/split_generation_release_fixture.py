@@ -50,10 +50,16 @@ def _publish(local,provider,k,expected,binary,evidence,crash,timeout,locked,sour
         source_bound=l.execute("SELECT name FROM sqlite_master WHERE type='table' AND name='claim_source_binding'").fetchone() is not None
         if source_bound:
             if source_evidence is None:return "hold_source"
-            intent,source_generation,source_digest,request=source_evidence
+            intent,source_generation,source_digest,request=source_evidence[:4]
             if l.execute("SELECT intent FROM claim_source_binding WHERE k=?",(k,)).fetchone()!=(intent,):return "hold_source"
             if p.execute("SELECT request FROM contracts WHERE k=?",(k,)).fetchone()!=(request,):return "hold_source"
         elif source_evidence is not None:return "hold_source"
+        inference_bound=l.execute("SELECT name FROM sqlite_master WHERE type='table' AND name='claim_inference_binding'").fetchone() is not None
+        inference=source_evidence[4] if source_evidence is not None and len(source_evidence)==5 else None
+        if inference_bound:
+            if inference is None or not source_bound:return "hold_inference"
+            if l.execute("SELECT receipt_digest FROM claim_inference_binding WHERE k=?",(k,)).fetchone()!=(inference,):return "hold_inference"
+        elif inference is not None:return "hold_inference"
         job=p.execute("SELECT payload,revision,cap,generation,requires_auth,split_release,requires_admission FROM job WHERE k=?",(k,)).fetchone()
         if job is None or job[4:]!=(1,1,1) or not gen.admitted(p,k):return "hold"
         payload,rev,cap,generation=job[:4]
@@ -73,10 +79,13 @@ def _publish(local,provider,k,expected,binary,evidence,crash,timeout,locked,sour
         prior=l.execute("SELECT k,generation,revision,payload,tag,read_revision FROM published WHERE k=?",(k,)).fetchone()
         if prior is not None:
             if source_bound and l.execute("SELECT intent FROM claim_source_receipt WHERE k=?",(k,)).fetchone()!=(intent,):return "hold_source"
+            if inference_bound and l.execute("SELECT receipt_digest FROM claim_inference_receipt WHERE k=?",(k,)).fetchone()!=(inference,):return "hold_inference"
             return "replay" if prior==new else "hold"
         l.execute("INSERT INTO published VALUES(?,?,?,?,?,?)",new)
         if source_bound:
             l.execute("INSERT INTO claim_source_receipt VALUES(?,?,?,?)",(k,intent,source_generation,source_digest))
+        if inference_bound:
+            l.execute("INSERT INTO claim_inference_receipt VALUES(?,?)",(k,inference))
         if crash=="before":os._exit(94)
         l.execute("COMMIT")
         if crash=="after":os._exit(95)
