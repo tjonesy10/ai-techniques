@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X606 frozen ATE reference comparison](../runs/X606-dev-001/README.md): 4/4 graphs/masks and full/minimum families, 18/18 edges, 3/4 canonical answers, one retained hold, all operational HOLD. No independent query/physical-map grade or proxy official parity. Six gates, 15 mutations, three regressions, exact replay. Next fresh trace-led symbolic learning, not repeating this cohort.
+
 - [X605 source-only ATE bindings](../runs/X605-dev-001/README.md): four frozen graph hypotheses, three conceptual candidates, one unsupported hold and all four operational HOLD. Six integrity gates, 28 mutations, two tests, exact replay. No semantic grading; next evaluator-only independent graph/mask/answer comparison on fixed proposals.
 
 - [Agent factory feedback and CI](research-scans/2027-01-01-agent-factory-feedback.md): Microsoft placebo acceptance exposes wasted review; OpenClaw cost change is not matched workload; Vstack offers revision-aware claims. Current lab workflows inspected, no rollout.

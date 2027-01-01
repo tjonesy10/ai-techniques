@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 603 |
+| `experiments` | 604 |
 | `discoveries` | 90 |
-| `runs` | 597 |
-| `preregistrations` | 603 |
+| `runs` | 598 |
+| `preregistrations` | 604 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 603 (8 planned, 61 development completed, 47 held-out completed). Runs: 597 (584 completed, 12 aborted).
+Experiments: 604 (8 planned, 61 development completed, 47 held-out completed). Runs: 598 (585 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -663,3 +663,4 @@ A negative result is retained; it is not a missing experiment.
 | X603 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X591 unassigned singleton cohort; exclude all previous selected groups | Metadata-only ATE cohort admission | completed | not recorded | RUN-X603-dev-001 |
 | X604 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X603 frozen metadata selection and X601 exact contract projection | Frozen ATE source-only acquisition | completed | not recorded | RUN-X604-dev-001 |
 | X605 | D | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X601 source-addressed dispatcher and paired backdoor verifier | Source-only typed ATE bindings | completed | not recorded | RUN-X605-dev-001 |
+| X606 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | All HOLD and frozen X605 source proposals | Independent frozen ATE reference comparison | completed | not recorded | RUN-X606-dev-001 |
