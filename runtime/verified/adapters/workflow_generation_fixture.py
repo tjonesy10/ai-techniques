@@ -30,13 +30,13 @@ def payload_digest(graph,request,fingerprint,cap):
     return hashlib.sha256(b"workflow-generation/v1\0"+len(graph).to_bytes(8,"big")+graph+
         len(request).to_bytes(8,"big")+request+bytes.fromhex(fingerprint)+bytes([cap])).hexdigest()
 
-def provision(path,binary,graph,request,cap):
+def provision(path,binary,graph,request,cap,requires_auth=False):
     """Trusted test authority stages an exact contract; no admission."""
     k,rev,_=identity(request)
     if type(cap)!=int or not 1<=cap<=3:raise ValueError("cap")
     fingerprint=hashlib.sha256(Path(binary).read_bytes()).hexdigest()
     payload=payload_digest(graph,request,fingerprint,cap)
-    generation.initialize(path,k,payload,cap,rev,True)
+    generation.initialize(path,k,payload,cap,rev,True,requires_auth)
     with closing(generation.connect(path)) as db:
         db.executescript(CONTRACT)
         db.execute("INSERT INTO contracts VALUES(?,?,?,?,?,?,?)",(k,graph,request,fingerprint,payload,rev,cap))

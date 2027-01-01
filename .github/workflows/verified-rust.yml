@@ -5,12 +5,14 @@ on:
       - 'runtime/verified/**'
       - 'tools/x639_generation_effect.py'
       - 'tools/x640_workflow_generation.py'
+      - 'tools/x641_generation_receipt.py'
       - '.github/workflows/verified-rust.yml'
   pull_request:
     paths:
       - 'runtime/verified/**'
       - 'tools/x639_generation_effect.py'
       - 'tools/x640_workflow_generation.py'
+      - 'tools/x641_generation_receipt.py'
       - '.github/workflows/verified-rust.yml'
 permissions:
   contents: read
@@ -34,3 +36,6 @@ jobs:
         run: |
           cargo +1.101.0 build --offline --manifest-path runtime/verified/Cargo.toml --bin evaluate
           timeout 120s python3 -m tools.x640_workflow_generation "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate"
+      - name: Authenticated generation terminal evidence
+        run: |
+          timeout 120s python3 -m tools.x641_generation_receipt "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate"
