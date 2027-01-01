@@ -1,6 +1,8 @@
 """Two local databases, provider-first locking; not a remote protocol."""
 from contextlib import closing
 import os
+import sqlite3
+from pathlib import Path
 from . import generation_effect_fixture as gen
 from . import generation_receipt_fixture as receipt
 
@@ -21,10 +23,29 @@ def provision(local,provider,k):
         l.execute("PRAGMA journal_mode=WAL");l.executescript(SCHEMA)
         l.execute("INSERT INTO binding VALUES(?,?,?)",row)
 
-def publish(local,provider,k,expected,binary,evidence,crash=""):
+def open_existing(path,timeout):
+    db=sqlite3.connect(Path(path).absolute().as_uri()+"?mode=rw",uri=True,isolation_level=None,timeout=timeout)
+    try:
+        db.execute("PRAGMA foreign_keys=ON")
+        db.execute("PRAGMA synchronous=FULL")
+        return db
+    except BaseException:
+        db.close()
+        raise
+
+def publish(local,provider,k,expected,binary,evidence,crash="",*,timeout=8,locked=None):
+    # Opening or locking unavailable authority must never create an empty store
+    # or return a release. Other failures propagate, without a success receipt.
+    try:
+        return _publish(local,provider,k,expected,binary,evidence,crash,timeout,locked)
+    except sqlite3.OperationalError:
+        return "hold_unavailable"
+
+def _publish(local,provider,k,expected,binary,evidence,crash,timeout,locked):
     """The provider's current grant lock spans consumer commit, after exact evidence."""
-    with closing(gen.connect(provider)) as p, closing(gen.connect(local)) as l:
+    with closing(open_existing(provider,timeout)) as p, closing(open_existing(local,timeout)) as l:
         p.execute("BEGIN IMMEDIATE")
+        if locked is not None:locked()
         l.execute("BEGIN IMMEDIATE")
         job=p.execute("SELECT payload,revision,cap,generation,requires_auth,split_release,requires_admission FROM job WHERE k=?",(k,)).fetchone()
         if job is None or job[4:]!=(1,1,1) or not gen.admitted(p,k):return "hold"

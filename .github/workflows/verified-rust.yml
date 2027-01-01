@@ -7,6 +7,7 @@ on:
       - 'tools/x640_workflow_generation.py'
       - 'tools/x641_generation_receipt.py'
       - 'tools/x642_split_release.py'
+      - 'tools/x643_authority_interleaving.py'
       - '.github/workflows/verified-rust.yml'
   pull_request:
     paths:
@@ -15,6 +16,7 @@ on:
       - 'tools/x640_workflow_generation.py'
       - 'tools/x641_generation_receipt.py'
       - 'tools/x642_split_release.py'
+      - 'tools/x643_authority_interleaving.py'
       - '.github/workflows/verified-rust.yml'
 permissions:
   contents: read
@@ -44,3 +46,6 @@ jobs:
       - name: Split provider and consumer durable publication
         run: |
           timeout 120s python3 -m tools.x642_split_release "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate"
+      - name: Explicit authority revocation interleavings
+        run: |
+          timeout 120s python3 -m tools.x643_authority_interleaving "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate"
