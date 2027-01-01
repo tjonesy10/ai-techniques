@@ -4,7 +4,7 @@ CONSTANTS Workers, Variant
 VARIABLES event, projection, req, readOK, admitted, owner, published, cert, replayed, bad
 vars == <<event, projection, req, readOK, admitted, owner, published, cert, replayed, bad>>
 None == "none"
-Anchor == 0
+Anchor == "original"
 Current == event = admitted /\ projection = event /\ req
 Init ==
   /\ event = Anchor /\ projection = Anchor /\ req = TRUE /\ readOK = TRUE
@@ -18,12 +18,12 @@ Admit ==
   /\ UNCHANGED <<event, projection, req, readOK, owner, published, cert, replayed, bad>>
 SourceFree == owner = None \/ Variant = "no_source_lock"
 ChangeProjection ==
-  /\ SourceFree /\ projection = 0
-  /\ projection' = 1
+  /\ SourceFree /\ projection = Anchor
+  /\ projection' = "changed"
   /\ UNCHANGED <<event, req, readOK, admitted, owner, published, cert, replayed, bad>>
 RewriteCoherently ==
-  /\ SourceFree /\ event = 0
-  /\ event' = 1 /\ projection' = 1
+  /\ SourceFree /\ event = Anchor
+  /\ event' = "changed" /\ projection' = "changed"
   /\ UNCHANGED <<req, readOK, admitted, owner, published, cert, replayed, bad>>
 DropRequirement ==
   /\ SourceFree /\ req /\ req' = FALSE
@@ -58,10 +58,10 @@ Next ==
   \/ Crash \/ Commit
 Spec == Init /\ [][Next]_vars
 TypeOK ==
-  /\ event \in 0..1 /\ projection \in 0..1 /\ req \in BOOLEAN
-  /\ readOK \in BOOLEAN /\ admitted \in {None, 0, 1}
+  /\ event \in {Anchor, "changed"} /\ projection \in {Anchor, "changed"} /\ req \in BOOLEAN
+  /\ readOK \in BOOLEAN /\ admitted \in {None, Anchor, "changed"}
   /\ owner \in Workers \cup {None} /\ published \in BOOLEAN
-  /\ cert \in {None, 0, 1} /\ replayed \in BOOLEAN
+  /\ cert \in {None, Anchor, "changed"} /\ replayed \in BOOLEAN
   /\ bad \subseteq {"untrusted", "source", "grant"}
 NoUntrustedRelease == "untrusted" \notin bad
 NoSourceSubstitution == "source" \notin bad

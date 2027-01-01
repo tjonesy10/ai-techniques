@@ -1,0 +1,59 @@
+TLC2 Version 2026.12.31.144741 (rev: 7695719)
+Warning: Please run the Java VM, which executes TLC with a throughput optimized garbage collector, by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 6 and seed -1209355527679417327 with 1 worker on 9 cores with 512MB heap and 64MB offheap memory [pid: 200] (Linux 6.18.64 amd64, Debian 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /tmp/ai-coral/formal/X651/Provenance.tla
+Parsing file /tmp/tlc-16471258772869692036/Naturals.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-16471258772869692036/FiniteSets.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-16471258772869692036/_TLCTrace.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-16471258772869692036/Sequences.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-16471258772869692036/TLC.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-16471258772869692036/TLCExt.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /tmp/tlc-16471258772869692036/Integers.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module Provenance
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module Provenance
+Starting... (2027-01-01 14:35:27)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2027-01-01 14:35:28.
+Error: Evaluating invariant TypeOK failed.
+Attempted to check equality of string "none" with non-string:
+0
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ readOK = TRUE
+/\ projection = 0
+/\ owner = "none"
+/\ bad = {}
+/\ published = FALSE
+/\ req = TRUE
+/\ event = 0
+/\ cert = "none"
+/\ replayed = FALSE
+/\ admitted = "none"
+
+State 2: <Admit line 14, col 3 to line 18, col 88 of module Provenance>
+/\ readOK = TRUE
+/\ projection = 0
+/\ owner = "none"
+/\ bad = {}
+/\ published = FALSE
+/\ req = TRUE
+/\ event = 0
+/\ cert = "none"
+/\ replayed = FALSE
+/\ admitted = 0
+
+2 states generated, 6 distinct states found, 4 states left on queue.
+The depth of the complete state graph search is 2.
+The average outdegree of the complete state graph is 1 (minimum is 1, the maximum 1 and the 95th percentile is 1).
+Finished in 00s at (2027-01-01 14:35:28)
+Trace exploration spec path: ./Provenance_TTrace_1798835727.tla
