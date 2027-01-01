@@ -3,6 +3,8 @@ numpy==2.2.6
 scipy==1.15.3
 scikit-learn==1.6.1
 joblib==1.5.1
+# Direct import in X169–X195 run scripts; also pulled in transitively by scikit-learn.
+threadpoolctl==3.8.0
 packaging==26.4
 # Quantized inference, tokenizer and graph tests (X197–X211).
 onnxruntime==1.21.0

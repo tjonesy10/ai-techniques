@@ -53,6 +53,7 @@ python3 tools/build_frontier.py --check
 python3 tools/build_site.py --check
 python3 tools/check_markdown_links.py
 python3 -m pip install -r requirements.txt
+python3 tools/check_declared_imports.py
 python3 -m unittest discover -s tests -v
 ```
 
