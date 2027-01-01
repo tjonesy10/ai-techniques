@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [18:00 alphaXiv scan](research-scans/2027-01-01-1800.md): 19 leads, 10 hot handles, three primary reviews. LoopBit combines ternary sharing with pass-specific corrections, but materialized BF16 decode is slower; coherent parallel drafting depends on exact trajectory verification; large-scale loop sharing adds few parameters but not free compute. No replication. Continue X644 source-to-typed-claim integration.
+
 - [X644 real research claim workflow](../runs/X644-dev-001/README.md): 30/30 actual Rust CI outcomes; six distinct checked Dory/Inkling ledger claims and six crash recoveries, 18 holds; 198 matched regressions and 1,152 policy rows. Reuse exact compiler with typed source-to-claim adapter next; no new model inference.
 - [X643 explicit authority interleavings](../runs/X643-dev-001/README.md): actual Rust CI 24/24; 15 unavailable holds, nine authority holds, three observed lock-contention events, six historical publications. 174 prior cases match and 1,152 policy rows pass. Local-only. Next integrate a bounded real read-only research workload.
 - [X642 split provider-consumer publication](../runs/X642-dev-001/README.md): actual compiled evaluator and gate, 45/45 two-store outcomes, 21 consumer publications, no provider releases, nine actual process exits and three two-process contests. 129 regressions and 1,152 policy rows pass. Local shared lock assumption, no distributed guarantee. Next revocation interleaving and unavailable authority.
