@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 606 |
+| `experiments` | 607 |
 | `discoveries` | 90 |
 | `runs` | 600 |
-| `preregistrations` | 606 |
+| `preregistrations` | 607 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 606 (8 planned, 61 development completed, 47 held-out completed). Runs: 600 (587 completed, 12 aborted).
+Experiments: 607 (9 planned, 61 development completed, 47 held-out completed). Runs: 600 (587 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -666,3 +666,4 @@ A negative result is retained; it is not a missing experiment.
 | X606 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | All HOLD and frozen X605 source proposals | Independent frozen ATE reference comparison | completed | not recorded | RUN-X606-dev-001 |
 | X607 | D | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without source admission | Trace-led symbolic learning source qualification | completed | not recorded | RUN-X607-dev-001 |
 | X608 | D | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without byte identity | Bounded official trace archive identity admission | completed | not recorded | RUN-X608-dev-001 |
+| X609 | — | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q12 Self-imp… | Existing seven structural checks then targeted offline profiler tests | Freshness-first diagnostic order under fixed verification scope | planned | — | planned; no run |
