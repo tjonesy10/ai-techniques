@@ -442,3 +442,8 @@ Proposed next bounded study, not yet preregistered: independently validate the s
 - **Resource ID:** R-agent-factory-feedback-ci
 - **Sources:** [Microsoft review-loop study](https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/), [OpenClaw CI study](https://vincent.build/openclaw-ci-cost-reduction/), [Vstack pinned](https://github.com/vincentkoc/vstack/tree/37f72b1cdffcfad1b6f13dd414af6ff7ab4cf662) (MIT), [AI Coding Dictionary pinned](https://github.com/mattpocock/dictionary-of-ai-coding/tree/8a56b8ae80dd184f83a958e898516bff52653633) (no reuse license established).
 - **Use:** [Reviewed evidence and candidate lab application](research-scans/2027-01-01-agent-factory-feedback.md). Separate verified findings from advice acceptance; evaluate revision-bound review/CI reuse and durable claims against existing baselines. No execution or installation.
+
+## Latent space programming
+- **Resource ID:** R-latent-space-programming
+- **Source:** [CMU project page](https://latent-space-programming.github.io/), December 29, 2026; full paper pending at review.
+- **Use:** [Source review and text-first research proposal](research-scans/2027-01-01-latent-space-programming.md): scoped intermediate-state interventions, reusable skills and strict independent verification alongside weight-space programs. No reproduction or model execution.
