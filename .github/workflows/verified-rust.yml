@@ -12,6 +12,7 @@ on:
       - 'tools/x646_atomic_source_publication.py'
       - 'tools/x647_bounded_claim_graph.py'
       - 'tools/x649_atomic_inference_publication.py'
+      - 'tools/x650_atomic_report_provenance.py'
       - '.github/workflows/verified-rust.yml'
   pull_request:
     paths:
@@ -25,6 +26,7 @@ on:
       - 'tools/x646_atomic_source_publication.py'
       - 'tools/x647_bounded_claim_graph.py'
       - 'tools/x649_atomic_inference_publication.py'
+      - 'tools/x650_atomic_report_provenance.py'
       - '.github/workflows/verified-rust.yml'
 permissions:
   contents: read
@@ -69,3 +71,6 @@ jobs:
       - name: Atomic historical inference evidence publication
         run: |
           timeout 120s python3 -m tools.x649_atomic_inference_publication "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate"
+      - name: Atomic event-bound analytics publication
+        run: |
+          timeout 120s python3 -m tools.x650_atomic_report_provenance "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate"
