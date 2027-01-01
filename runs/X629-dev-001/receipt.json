@@ -1,0 +1,102 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "source": {
+    "bytes": 32710718,
+    "md5": "b452fdf2f5ffc7d912986bda93c4205f",
+    "sha256": "2f05f4cfb196a04fed14082b38e1479b15309e05fec792be6e31fdde7750db8f"
+  },
+  "fit_cpu_s": 0.4631793110000002,
+  "table_commitments": {
+    "majority": "e7d6160f392bb545e735fcb23749ce0d225b4a06658a0581cfef643e01d5bc24",
+    "suffix1": "faf37a1fbf7a70038f7903a1e9a8a5c7fc283412163ad298663e66e8110c2a41",
+    "suffix2": "6b239da88e4bc9ba1773d6f7fa139d028974f5b59278c4f835b03a559e26a744",
+    "suffix3": "14602e2710115a697f5934b706dd92c5a1477e5cfd95fe9b836d835aa9e2ef81"
+  },
+  "table_keys": {
+    "majority": 1,
+    "suffix1": 8,
+    "suffix2": 19,
+    "suffix3": 32
+  },
+  "fit_counts_match": true,
+  "input": {
+    "cases": 1999,
+    "events": 12734,
+    "opportunities": 10735,
+    "membership_sha256": "78942f5f7592d34fc10d193197a2310d957b70500ca001e1b32e5280e040e5fd",
+    "input_sha256": "8b3bb73842bc3df0172476b77600268137eea7388cae5595fe1003468d57660c",
+    "reference_agreement": true
+  },
+  "prediction_commitments": {
+    "majority": {
+      "prediction_sha256": "590a522b41df8012bfde48ef09dd50456c74a4209408e49ab5c153fb81de2692",
+      "count": 10735,
+      "high_confidence": 0
+    },
+    "suffix1": {
+      "prediction_sha256": "5ae0b9937be2c199209c7e16830ec9c5473f056259e210e8c42f21afa2e0dde3",
+      "count": 10735,
+      "high_confidence": 5477
+    },
+    "suffix2": {
+      "prediction_sha256": "4ee0a70a137908f41dfbdc6a6455b6fa22be121ed0b60fbc3130a9c86b82b50c",
+      "count": 10735,
+      "high_confidence": 5621
+    },
+    "suffix3": {
+      "prediction_sha256": "27bc55ad61223b7d9dc01f97d2dfcf8e1c82e98c65a29fcf76df0372e5df34c2",
+      "count": 10735,
+      "high_confidence": 5621
+    }
+  },
+  "prediction_cpu_repeats": {
+    "majority": [
+      0.1238406009999995,
+      0.1678561839999997,
+      0.16402691100000055,
+      0.15998386999999958,
+      0.17222342200000007
+    ],
+    "suffix1": [
+      0.13997864800000137,
+      0.13581840099999987,
+      0.20858608999999895,
+      0.15973437199999907,
+      0.33540646600000024
+    ],
+    "suffix2": [
+      0.14364410799999838,
+      0.1677949690000009,
+      0.1875887649999992,
+      0.12399919799999992,
+      0.17148988799999998
+    ],
+    "suffix3": [
+      0.16399481800000082,
+      0.21187983499999952,
+      0.15579390300000107,
+      0.15080425900000094,
+      0.14934462300000106
+    ]
+  },
+  "median_cpu_s": {
+    "majority": 0.16402691100000055,
+    "suffix1": 0.15973437199999907,
+    "suffix2": 0.1677949690000009,
+    "suffix3": 0.15579390300000107
+  },
+  "cpu_s": 11.850636233,
+  "wall_s": 50.24800735300005,
+  "peak_rss_kib": 84864,
+  "scores": 0,
+  "raw_rows_published": 0,
+  "raw_predictions_published": 0,
+  "admission": "PREDICTIONS_FROZEN"
+}
