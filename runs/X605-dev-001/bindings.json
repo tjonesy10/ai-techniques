@@ -1,0 +1,668 @@
+{
+  "all_hold": true,
+  "manifest_sha256": "d7f5bd829df38bd95cd2d6a9ddc665346b178db83e3db9162f4727b9a5e3015a",
+  "mutations_rejected": 28,
+  "reference_access": false,
+  "rows": [
+    {
+      "answer": {
+        "n": 1
+      },
+      "axes": [
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "Airway Bacterial Load"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "Systemic Sepsis"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "Radiographic Infiltrate Volume"
+        }
+      ],
+      "contract_sha256": "a27a2b2a79741fe373c41feffdeb0efffbbad1beb5fee08fa4b693511000af08",
+      "extra_main": [],
+      "graph_receipt": {
+        "all_sets": [
+          [
+            "Airway Bacterial Load"
+          ]
+        ],
+        "contract": "textbook-backdoor-v1",
+        "count": 1,
+        "graph_sha256": "ec3e4ef5bf76fbde3ff56700298e4e9ed5a3f15ab05a7a4c01a7adc3cb41b82e",
+        "inclusion_minimal": [
+          [
+            "Airway Bacterial Load"
+          ]
+        ],
+        "minimum_cardinality": [
+          [
+            "Airway Bacterial Load"
+          ]
+        ],
+        "operational": "HOLD",
+        "skeleton": [
+          [
+            "Airway Bacterial Load",
+            "Radiographic Infiltrate Volume"
+          ],
+          [
+            "Airway Bacterial Load",
+            "Systemic Sepsis"
+          ],
+          [
+            "Radiographic Infiltrate Volume",
+            "Systemic Sepsis"
+          ]
+        ],
+        "status": "VALID_BACKDOOR"
+      },
+      "operational": "HOLD",
+      "proposal": {
+        "edges": [
+          {
+            "line": 5,
+            "source": "Airway Bacterial Load",
+            "target": "Systemic Sepsis"
+          },
+          {
+            "line": 3,
+            "source": "Airway Bacterial Load",
+            "target": "Radiographic Infiltrate Volume"
+          },
+          {
+            "line": 5,
+            "source": "Systemic Sepsis",
+            "target": "Radiographic Infiltrate Volume"
+          }
+        ],
+        "nodes": [
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Airway Bacterial Load"
+          },
+          {
+            "conceptual": "observed",
+            "line": 5,
+            "name": "Systemic Sepsis"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Radiographic Infiltrate Volume"
+          }
+        ],
+        "operational": "HOLD",
+        "query": [
+          "Systemic Sepsis",
+          "Radiographic Infiltrate Volume"
+        ]
+      },
+      "proposal_sha256": "512de7782b1da90b09f8ddbd2a28c429298bc03febe391727abcf0e73eec86ab",
+      "reason": "CONCEPTUAL_CANDIDATE",
+      "scene_id": "scene_000372",
+      "source_sha256": "28827c6ead39e0eb845452706f09ff309bf0204adbdcdcb8d064bedad2003f31"
+    },
+    {
+      "answer": null,
+      "axes": [
+        {
+          "conceptual": "latent",
+          "conceptual_basis": "source_hypothesis",
+          "measured": "absent",
+          "name": "Intrinsic Water Activity"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "Antifungal Preservative Concentration"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "Mold Presence"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "Spoilage Severity Index"
+        }
+      ],
+      "contract_sha256": "012102e9877a3734197b10b8e8b544917672e9227540af04ce7773615b173b13",
+      "extra_main": [],
+      "graph_receipt": {
+        "all_sets": [],
+        "contract": "textbook-backdoor-v1",
+        "count": 0,
+        "graph_sha256": "b5065af72afa632667d260e6238533bedc7ffa546a348e50de0e58e36c453f55",
+        "inclusion_minimal": [],
+        "minimum_cardinality": [],
+        "operational": "HOLD",
+        "skeleton": [
+          [
+            "Antifungal Preservative Concentration",
+            "Mold Presence"
+          ],
+          [
+            "Intrinsic Water Activity",
+            "Mold Presence"
+          ],
+          [
+            "Intrinsic Water Activity",
+            "Spoilage Severity Index"
+          ],
+          [
+            "Mold Presence",
+            "Spoilage Severity Index"
+          ]
+        ],
+        "status": "NO_VALID_BACKDOOR"
+      },
+      "operational": "HOLD",
+      "proposal": {
+        "edges": [
+          {
+            "line": 5,
+            "source": "Intrinsic Water Activity",
+            "target": "Mold Presence"
+          },
+          {
+            "line": 7,
+            "source": "Intrinsic Water Activity",
+            "target": "Spoilage Severity Index"
+          },
+          {
+            "line": 5,
+            "source": "Antifungal Preservative Concentration",
+            "target": "Mold Presence"
+          },
+          {
+            "line": 7,
+            "source": "Mold Presence",
+            "target": "Spoilage Severity Index"
+          }
+        ],
+        "nodes": [
+          {
+            "conceptual": "latent",
+            "line": 3,
+            "name": "Intrinsic Water Activity"
+          },
+          {
+            "conceptual": "observed",
+            "line": 5,
+            "name": "Antifungal Preservative Concentration"
+          },
+          {
+            "conceptual": "observed",
+            "line": 5,
+            "name": "Mold Presence"
+          },
+          {
+            "conceptual": "observed",
+            "line": 7,
+            "name": "Spoilage Severity Index"
+          }
+        ],
+        "operational": "HOLD",
+        "query": [
+          "Mold Presence",
+          "Spoilage Severity Index"
+        ]
+      },
+      "proposal_sha256": "3ea5ced7e2c5e9978233d46129b8dfbaa610318f0dbb9f6554cdbd60fcaa8d28",
+      "reason": "NO_BACKDOOR_NOT_NON_ID",
+      "scene_id": "scene_000741",
+      "source_sha256": "9d493c93de7619d1591cb0df079107d36c700d9b22899d2497074b6c050a5385"
+    },
+    {
+      "answer": {
+        "adjustment_sets": [
+          [
+            "South African Ancestry Proportion"
+          ],
+          [
+            "Weekly Cold Exposure Duration"
+          ]
+        ]
+      },
+      "axes": [
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "calibration_only",
+          "name": "South African Ancestry Proportion"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "KWE Risk Allele Presence"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "calibration_only",
+          "name": "Weekly Cold Exposure Duration"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "Erythema Severity Score"
+        }
+      ],
+      "contract_sha256": "e1a253636285a0a3e702741601611d53a839e1a7462eae14e875460cb17f381d",
+      "extra_main": [
+        "South African Ancestry Proportion1",
+        "South African Ancestry Proportion2",
+        "South African Ancestry Proportion3",
+        "South African Ancestry Proportion4",
+        "South African Ancestry Proportion5",
+        "South African Ancestry Proportion6",
+        "Weekly Cold Exposure Duration1",
+        "Weekly Cold Exposure Duration10",
+        "Weekly Cold Exposure Duration2",
+        "Weekly Cold Exposure Duration3",
+        "Weekly Cold Exposure Duration4",
+        "Weekly Cold Exposure Duration5",
+        "Weekly Cold Exposure Duration6",
+        "Weekly Cold Exposure Duration7",
+        "Weekly Cold Exposure Duration8",
+        "Weekly Cold Exposure Duration9"
+      ],
+      "graph_receipt": {
+        "all_sets": [
+          [
+            "South African Ancestry Proportion"
+          ],
+          [
+            "Weekly Cold Exposure Duration"
+          ],
+          [
+            "South African Ancestry Proportion",
+            "Weekly Cold Exposure Duration"
+          ]
+        ],
+        "contract": "textbook-backdoor-v1",
+        "count": 3,
+        "graph_sha256": "06990a5913c38df81236c63749cded53367bf9ce67a3eb6534c1a9d19111c099",
+        "inclusion_minimal": [
+          [
+            "South African Ancestry Proportion"
+          ],
+          [
+            "Weekly Cold Exposure Duration"
+          ]
+        ],
+        "minimum_cardinality": [
+          [
+            "South African Ancestry Proportion"
+          ],
+          [
+            "Weekly Cold Exposure Duration"
+          ]
+        ],
+        "operational": "HOLD",
+        "skeleton": [
+          [
+            "Erythema Severity Score",
+            "KWE Risk Allele Presence"
+          ],
+          [
+            "Erythema Severity Score",
+            "Weekly Cold Exposure Duration"
+          ],
+          [
+            "KWE Risk Allele Presence",
+            "South African Ancestry Proportion"
+          ],
+          [
+            "South African Ancestry Proportion",
+            "Weekly Cold Exposure Duration"
+          ]
+        ],
+        "status": "VALID_BACKDOOR"
+      },
+      "operational": "HOLD",
+      "proposal": {
+        "edges": [
+          {
+            "line": 3,
+            "source": "South African Ancestry Proportion",
+            "target": "KWE Risk Allele Presence"
+          },
+          {
+            "line": 3,
+            "source": "South African Ancestry Proportion",
+            "target": "Weekly Cold Exposure Duration"
+          },
+          {
+            "line": 5,
+            "source": "KWE Risk Allele Presence",
+            "target": "Erythema Severity Score"
+          },
+          {
+            "line": 5,
+            "source": "Weekly Cold Exposure Duration",
+            "target": "Erythema Severity Score"
+          }
+        ],
+        "nodes": [
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "South African Ancestry Proportion"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "KWE Risk Allele Presence"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Weekly Cold Exposure Duration"
+          },
+          {
+            "conceptual": "observed",
+            "line": 5,
+            "name": "Erythema Severity Score"
+          }
+        ],
+        "operational": "HOLD",
+        "query": [
+          "KWE Risk Allele Presence",
+          "Erythema Severity Score"
+        ]
+      },
+      "proposal_sha256": "1142f9ddc8d3c228ea2af075f5d9cd47ef0b0bcbacfc6393ec3678c250d0b51d",
+      "reason": "CONCEPTUAL_CANDIDATE",
+      "scene_id": "scene_000202",
+      "source_sha256": "4cdfd9ecf2391a05f387acf0bb5730e0a63c33e70905f1ff4f4180d0315868d4"
+    },
+    {
+      "answer": {
+        "adjustment_sets": [
+          [
+            "Level of Filipino Nationalist Consciousness"
+          ]
+        ]
+      },
+      "axes": [
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "Level of Filipino Nationalist Consciousness"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "Sales of Rizal's Novels Noli Me Tangere"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "Enrollment in Secular Private Academies"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "Propaganda Movement Anti-Friar Pamphlet Distribution"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "La Liga Filipina Membership"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "Katipunan Chapter Established in Province"
+        },
+        {
+          "conceptual": "observed",
+          "conceptual_basis": "task_mask",
+          "measured": "main",
+          "name": "Monthly Frequency of Armed Revolutionary Skirmishes"
+        }
+      ],
+      "contract_sha256": "5209c50e92c279bb56b169429803432b215a314a7eb4cb40b7cb39760be49962",
+      "extra_main": [],
+      "graph_receipt": {
+        "all_sets": [
+          [
+            "Level of Filipino Nationalist Consciousness"
+          ],
+          [
+            "Enrollment in Secular Private Academies",
+            "Level of Filipino Nationalist Consciousness"
+          ],
+          [
+            "La Liga Filipina Membership",
+            "Level of Filipino Nationalist Consciousness"
+          ],
+          [
+            "Level of Filipino Nationalist Consciousness",
+            "Propaganda Movement Anti-Friar Pamphlet Distribution"
+          ],
+          [
+            "Level of Filipino Nationalist Consciousness",
+            "Sales of Rizal's Novels Noli Me Tangere"
+          ],
+          [
+            "Enrollment in Secular Private Academies",
+            "La Liga Filipina Membership",
+            "Level of Filipino Nationalist Consciousness"
+          ],
+          [
+            "Enrollment in Secular Private Academies",
+            "Level of Filipino Nationalist Consciousness",
+            "Propaganda Movement Anti-Friar Pamphlet Distribution"
+          ],
+          [
+            "Enrollment in Secular Private Academies",
+            "Level of Filipino Nationalist Consciousness",
+            "Sales of Rizal's Novels Noli Me Tangere"
+          ],
+          [
+            "La Liga Filipina Membership",
+            "Level of Filipino Nationalist Consciousness",
+            "Propaganda Movement Anti-Friar Pamphlet Distribution"
+          ],
+          [
+            "La Liga Filipina Membership",
+            "Level of Filipino Nationalist Consciousness",
+            "Sales of Rizal's Novels Noli Me Tangere"
+          ],
+          [
+            "Level of Filipino Nationalist Consciousness",
+            "Propaganda Movement Anti-Friar Pamphlet Distribution",
+            "Sales of Rizal's Novels Noli Me Tangere"
+          ],
+          [
+            "Enrollment in Secular Private Academies",
+            "La Liga Filipina Membership",
+            "Level of Filipino Nationalist Consciousness",
+            "Propaganda Movement Anti-Friar Pamphlet Distribution"
+          ],
+          [
+            "Enrollment in Secular Private Academies",
+            "La Liga Filipina Membership",
+            "Level of Filipino Nationalist Consciousness",
+            "Sales of Rizal's Novels Noli Me Tangere"
+          ],
+          [
+            "Enrollment in Secular Private Academies",
+            "Level of Filipino Nationalist Consciousness",
+            "Propaganda Movement Anti-Friar Pamphlet Distribution",
+            "Sales of Rizal's Novels Noli Me Tangere"
+          ],
+          [
+            "La Liga Filipina Membership",
+            "Level of Filipino Nationalist Consciousness",
+            "Propaganda Movement Anti-Friar Pamphlet Distribution",
+            "Sales of Rizal's Novels Noli Me Tangere"
+          ],
+          [
+            "Enrollment in Secular Private Academies",
+            "La Liga Filipina Membership",
+            "Level of Filipino Nationalist Consciousness",
+            "Propaganda Movement Anti-Friar Pamphlet Distribution",
+            "Sales of Rizal's Novels Noli Me Tangere"
+          ]
+        ],
+        "contract": "textbook-backdoor-v1",
+        "count": 16,
+        "graph_sha256": "3bda7abb258402978cfd4c1861dbf7d989f07b5260f2f9084485d53832006578",
+        "inclusion_minimal": [
+          [
+            "Level of Filipino Nationalist Consciousness"
+          ]
+        ],
+        "minimum_cardinality": [
+          [
+            "Level of Filipino Nationalist Consciousness"
+          ]
+        ],
+        "operational": "HOLD",
+        "skeleton": [
+          [
+            "Enrollment in Secular Private Academies",
+            "Level of Filipino Nationalist Consciousness"
+          ],
+          [
+            "Katipunan Chapter Established in Province",
+            "Level of Filipino Nationalist Consciousness"
+          ],
+          [
+            "Katipunan Chapter Established in Province",
+            "Monthly Frequency of Armed Revolutionary Skirmishes"
+          ],
+          [
+            "La Liga Filipina Membership",
+            "Level of Filipino Nationalist Consciousness"
+          ],
+          [
+            "Level of Filipino Nationalist Consciousness",
+            "Monthly Frequency of Armed Revolutionary Skirmishes"
+          ],
+          [
+            "Level of Filipino Nationalist Consciousness",
+            "Propaganda Movement Anti-Friar Pamphlet Distribution"
+          ],
+          [
+            "Level of Filipino Nationalist Consciousness",
+            "Sales of Rizal's Novels Noli Me Tangere"
+          ]
+        ],
+        "status": "VALID_BACKDOOR"
+      },
+      "operational": "HOLD",
+      "proposal": {
+        "edges": [
+          {
+            "line": 3,
+            "source": "Level of Filipino Nationalist Consciousness",
+            "target": "Sales of Rizal's Novels Noli Me Tangere"
+          },
+          {
+            "line": 3,
+            "source": "Level of Filipino Nationalist Consciousness",
+            "target": "Enrollment in Secular Private Academies"
+          },
+          {
+            "line": 3,
+            "source": "Level of Filipino Nationalist Consciousness",
+            "target": "Propaganda Movement Anti-Friar Pamphlet Distribution"
+          },
+          {
+            "line": 3,
+            "source": "Level of Filipino Nationalist Consciousness",
+            "target": "La Liga Filipina Membership"
+          },
+          {
+            "line": 3,
+            "source": "Level of Filipino Nationalist Consciousness",
+            "target": "Katipunan Chapter Established in Province"
+          },
+          {
+            "line": 5,
+            "source": "Level of Filipino Nationalist Consciousness",
+            "target": "Monthly Frequency of Armed Revolutionary Skirmishes"
+          },
+          {
+            "line": 5,
+            "source": "Katipunan Chapter Established in Province",
+            "target": "Monthly Frequency of Armed Revolutionary Skirmishes"
+          }
+        ],
+        "nodes": [
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Level of Filipino Nationalist Consciousness"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Sales of Rizal's Novels Noli Me Tangere"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Enrollment in Secular Private Academies"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Propaganda Movement Anti-Friar Pamphlet Distribution"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "La Liga Filipina Membership"
+          },
+          {
+            "conceptual": "observed",
+            "line": 3,
+            "name": "Katipunan Chapter Established in Province"
+          },
+          {
+            "conceptual": "observed",
+            "line": 5,
+            "name": "Monthly Frequency of Armed Revolutionary Skirmishes"
+          }
+        ],
+        "operational": "HOLD",
+        "query": [
+          "Katipunan Chapter Established in Province",
+          "Monthly Frequency of Armed Revolutionary Skirmishes"
+        ]
+      },
+      "proposal_sha256": "707e129b31db938ebcdbcb165554a6a7aa40c5ece2d318ba3a493be5c58e34fb",
+      "reason": "CONCEPTUAL_CANDIDATE",
+      "scene_id": "scene_000511",
+      "source_sha256": "365512171422fb299cb5cde2268121861c0f60a6342343fe35d47207d2a62369"
+    }
+  ]
+}

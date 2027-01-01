@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X605 source-only ATE bindings](../runs/X605-dev-001/README.md): four frozen graph hypotheses, three conceptual candidates, one unsupported hold and all four operational HOLD. Six integrity gates, 28 mutations, two tests, exact replay. No semantic grading; next evaluator-only independent graph/mask/answer comparison on fixed proposals.
+
 - [Agent factory feedback and CI](research-scans/2027-01-01-agent-factory-feedback.md): Microsoft placebo acceptance exposes wasted review; OpenClaw cost change is not matched workload; Vstack offers revision-aware claims. Current lab workflows inspected, no rollout.
 
 - [X604 frozen ATE source admission](../runs/X604-dev-001/README.md): 13 exact receipts, four contracts and local source-only projections, 15 corrupted controls denied, two tests and exact replay. Six gates after serialization-boundary fix; no interpretation or reference access. Next preregister X605 source-only typed bindings on four frozen scenes, then independently grade.

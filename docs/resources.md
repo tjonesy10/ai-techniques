@@ -457,3 +457,8 @@ Proposed next bounded study, not yet preregistered: independently validate the s
 - **Resource ID:** R-bonus-symbolic-learning
 - **Source:** [Schmidhuber et al., BONUS](https://arxiv.org/abs/2612.37003), December 22, 2026.
 - **Use:** [Primary-paper review and falsifiable symbolic-learning hypothesis](research-scans/2027-01-01-concept-codebook-and-code-vision.md#bias-optimal-neural-universal-search-bonus-and-symbolic-learning). Compare prior-guided symbolic search, scratch search, direct deterministic methods and neural adaptation at matched end-to-end budgets. No reproduction.
+
+## Shell and reliability-first software factories
+- **Resource ID:** R-shopify-shell-reliable-factory
+- **Source:** [Shell](https://shell.app/), [Shopify launch, December 21, 2026](https://www.shopify.com/news/introducing-shell).
+- **Use:** [Source review and design implication](research-scans/2027-01-01-shell-reliable-software.md). Durable trusted substrate, generated extensions, draft review, and explicit authority; compare complexity and independent correctness rather than code volume. No deployment.
