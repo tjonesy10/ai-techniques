@@ -1,0 +1,51 @@
+namespace receipt_language
+fn bit(mask: u64, n: u64) -> bool { mask & (1 << n) != 0 }
+fn offset(mask: u64, n: u64) -> u64 { if bit(mask, n) { 1 } else { 0 } }
+fn case(mask: u64, mode: u64) -> Decision {
+    let expected = Binding { provider: 10, scope: 20, key: 30, payload: [0; 32] }
+    let rev: u64 = if bit(mask, 1) { 0 } else { 42 }
+    let grant = ReadGrant {
+        allowed: !bit(mask, 0),
+        revision: rev + offset(mask, 2),
+        actor: 90 + offset(mask, 3),
+        scope: 20 + offset(mask, 4),
+        key: 30 + offset(mask, 5),
+    }
+    let payload: [u8; 32] = [0; 32]
+    payload[31] = if bit(mask, 10) { 1 } else { 0 }
+    let observed = Receipt {
+        binding: Binding {
+            provider: 10 + offset(mask, 7),
+            scope: 20 + offset(mask, 8),
+            key: 30 + offset(mask, 9),
+            payload,
+        },
+        effect: if bit(mask, 11) { 0 } else { 77 },
+    }
+    let prior: Option<Receipt> = match mode {
+        0 => .None,
+        1 => .Some(observed),
+        _ => .Some(Receipt { effect: observed.effect + 1, binding: observed.binding }),
+    }
+    release(expected, 90, rev, grant, observed, !bit(mask, 6), prior)
+}
+fn label(d: Decision) -> u64 {
+    match d {
+        .HoldRead => 0, .InvalidEvidence => 1, .First => 2, .Replay => 3, .Conflict => 4,
+    }
+}
+pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError } {
+    for mask in 0..4096 {
+        for mode in 0..3 {
+            std.sys.Stdio.write_out("${label(case(mask, mode))}\n")?
+        }
+    }
+}
+test "complete matrix" {
+    for mask in 0..4096 {
+        for mode in 0..3 {
+            let gold: u64 = if mask % 64 != 0 { 0 } else if mask / 64 != 0 { 1 } else { 2 + mode }
+            assert label(case(mask, mode)) == gold
+        }
+    }
+}

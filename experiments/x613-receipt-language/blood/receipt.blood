@@ -1,0 +1,20 @@
+namespace receipt_language
+@derive(Copy, Eq) pub struct Binding { provider: u64, scope: u64, key: u64, payload: [u8; 32] }
+@derive(Copy, Eq) pub struct Receipt { binding: Binding, effect: u64 }
+@derive(Copy, Eq) pub struct ReadGrant { scope: u64, key: u64, actor: u64, revision: u64, allowed: bool }
+@derive(Copy, Eq) pub enum Decision { HoldRead, InvalidEvidence, Conflict, First, Replay }
+pub fn release(expected: Binding, actor: u64, revision: u64, grant: ReadGrant,
+               observed: Receipt, authenticated: bool, prior: Option<Receipt>) -> Decision {
+    if !grant.allowed || revision == 0 || grant.revision != revision ||
+        grant.actor != actor || grant.scope != expected.scope || grant.key != expected.key {
+        return .HoldRead
+    }
+    if !authenticated || observed.binding != expected || observed.effect == 0 {
+        return .InvalidEvidence
+    }
+    match prior {
+        .None => .First,
+        .Some(p) if p == observed => .Replay,
+        .Some(_) => .Conflict,
+    }
+}
