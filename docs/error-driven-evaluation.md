@@ -47,3 +47,7 @@ No model calls, new scored cohort, additional runtime release, or power measurem
 ## Trace-based evaluation infrastructure
 
 [Future AGI and TrajectDB review](future-agi-trajectdb-review.md): consider an optional offline trajectory store and typed failure-replay adapter. Preserve pending/skipped/failed evaluations rather than silently passing missing scores. Independently verify source and scope, reconstruct environment state or hold, and retain hard deterministic gates outside learned or composite judges. Assess actual ingestion, restore and review effort before adding infrastructure.
+
+## Software change verification
+
+The [agent verification loop](agent-verification-loop.md) translates Warp's verification and factory lessons into a scoped local diagnostic, premerge acceptance packet, independent behavior verification and formal-model correspondence. A local profiler records what was actually run without altering CI, shrinking tests or giving merge permission.
