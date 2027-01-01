@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [08:00 alphaXiv scan](research-scans/2027-01-01-0800.md): per-iteration readouts versus cross-loop survival, folded policy refresh versus per-action inference, and incremental symbolic policy reachability. Three primary reviews; no adoption or replication. Keep exact state authoritative, independently require completion and safety, and account for compilation and refresh. Next X622 timestamp interpretation audit.
+
 - [X621 timestamp diagnostic](../runs/X621-dev-001/README.md): six diagnostic gates; all 63,836 rows rectangular, all 127,672 timestamp fields have day-or-month-first shape, no other detected row failures. Exact source and diagnostic replay, four tests. No grammar adoption; next preregister ambiguity/calendar interpretation check and compare source-qualified same-log XES representation. BPI assessment untouched.
 
 - [X620 order source admission](../runs/X620-dev-001/README.md): official 6,127,876-byte CSV MD5 exact; strict source census stopped ValueError, remaining five gates not complete. HOLD, no label capture; four synthetic tests. Next preregister aggregate-only row-error classification before interpreting alternate timestamp grammar. BPI assessment untouched.
