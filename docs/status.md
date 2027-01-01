@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X657 TimeQA JSON Lines](../runs/X657-dev-001/README.md): all five structural gates and exact replay; 989 rows per mode, all 257 documents shared, 104 duplicate cross-mode document/question pairs. 138 qualification/119 reserve normalized context groups; eight regression tests. Next freeze qualification-only length-bounded panel with temporal evidence and label alignment checks; no model scores.
+
 - [X656 TimeQA source admission](../runs/X656-dev-001/README.md): both pinned downloads matched; strict array parser failed at line 2 column 1, HOLD. Four synthetic tests passed; no labels or model scores. Next freeze JSON Lines diagnostic.
 
 - [X655 actual Dory revision selection](../runs/X655-dev-001/README.md): 48 actual forwards, both-order correct 2/12 one loop to 6/12 two loops vs parser 8/12. CPU +39.4%, per both-correct -53.5%. Five equal-value wrong scope proposals held by authored intent guard. Adoption fails. Next qualify fresh independently authored revision-sensitive text, no reuse for tuning.

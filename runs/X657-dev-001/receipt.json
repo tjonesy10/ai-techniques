@@ -1,0 +1,62 @@
+{
+  "cohorts": [
+    {
+      "documents": 138,
+      "membership_sha256": "1903d5ab32f15d82a0e7e6e2f210fb17774160081da1d382290c3bdab88ecf90",
+      "rows": {
+        "easy": 532,
+        "hard": 532
+      }
+    },
+    {
+      "documents": 119,
+      "membership_sha256": "5bdad2213e08df4508b49709c5d2b2e06c96b2e02be1fc2bcbc0d4154c617e79",
+      "rows": {
+        "easy": 457,
+        "hard": 457
+      }
+    }
+  ],
+  "disjoint": true,
+  "easy": {
+    "documents": 257,
+    "max_context_words": 10855,
+    "max_question_words": 32,
+    "projection_sha256": "faa4522816c418e7ab2b679b89100411949b3d0abf8c90e0dd1a16807a74c832",
+    "rows": 989,
+    "unique_document_question_pairs": 987,
+    "year_literal_questions": 983
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "hard": {
+    "documents": 257,
+    "max_context_words": 10855,
+    "max_question_words": 32,
+    "projection_sha256": "0a63199fc59242ede203fcb2238db2afa0cec215f3493c74f2a0377d246c7e2b",
+    "rows": 989,
+    "unique_document_question_pairs": 988,
+    "year_literal_questions": 906
+  },
+  "overlap": {
+    "document_question_pairs": 104,
+    "documents": 257
+  },
+  "sources": {
+    "easy": {
+      "bytes": 26871461,
+      "git_blob": "03f1f430d6cdd95e6aead32ce4aef2bab08ebcd5",
+      "sha256": "be7bc2871d9c9ff6e97a368755c89cd1ade9ac7a4a7060b88104de281cc43407"
+    },
+    "hard": {
+      "bytes": 26871056,
+      "git_blob": "e26e2388309719fe7c638194309aa7690a005f27",
+      "sha256": "0318963bb2af931143be50ca24402d03c075c4b5a4898fda9bf4d5b2f0c6c188"
+    }
+  }
+}
