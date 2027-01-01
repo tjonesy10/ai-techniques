@@ -472,3 +472,8 @@ Proposed next bounded study, not yet preregistered: independently validate the s
 - **Resource ID:** R-heuristic-learning
 - **Source:** [Zeng and Long 2612.48653](https://arxiv.org/abs/2612.48653), [pinned MIT source](https://github.com/giogio444/heuristic-learning/tree/07aae51ff077b46a40a29dc4dcc8f468eb47a2a8).
 - **Use:** [Primary review and text-first experiment direction](research-scans/2027-01-01-heuristic-learning.md): paired trace-led program revisions, module factorial comparisons, and replacement of learned decisions by simpler rules. No replication.
+
+## Big O Speedrun
+- **Resource ID:** R-big-o-speedrun
+- **Source:** [Exact DFT challenge](https://bigospeedrun.com/exact-dft), [merged proof PR 454](https://github.com/bigospeedrun/verifier/pull/454).
+- **Use:** [Proof-gated algorithm research pattern](research-scans/2027-01-01-big-o-speedrun.md): exact challenge semantics, verified cost bound, independent kernel/audit, attribution and immutable publication. No local proof rebuild.
