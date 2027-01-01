@@ -10,7 +10,10 @@ SELECTION=ROOT/'runs/X603-dev-001/selection.json'
 SELECTION_SHA='5e877fcedbbca5c5322bddbe2dffed6cc6cb91c2c5f3befab09aeb70eaecab20'
 
 def admitted(tree,exam,claim):
-    if tree['sha']!=REV or tree['truncated'] or not verify_selection(tree,exam,claim):raise ValueError('selection evidence')
+    # The X603 verifier uses integer ledger keys; JSON object keys are strings.
+    canonical=copy.deepcopy(claim)
+    canonical['prior_hashes']={int(k):v for k,v in claim['prior_hashes'].items()}
+    if tree['sha']!=REV or tree['truncated'] or not verify_selection(tree,exam,canonical):raise ValueError('selection evidence')
     selected=claim['selected'];paths={EXAM}
     for row in selected:
         prefix=MAIN+row['scene_id'];variant=row['observation_variant']
