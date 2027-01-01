@@ -1,0 +1,74 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "configurations": {
+    "good2": {
+      "generated": 38965,
+      "distinct": 7290,
+      "remaining": 0,
+      "exit": 0,
+      "invariants_violated": [],
+      "passed": true
+    },
+    "good3": {
+      "generated": 72671,
+      "distinct": 13535,
+      "remaining": 0,
+      "exit": 0,
+      "invariants_violated": [],
+      "passed": true
+    },
+    "nocas": {
+      "generated": 161,
+      "distinct": 88,
+      "remaining": 62,
+      "exit": 12,
+      "invariants_violated": [
+        "NoUnsafeRetry"
+      ],
+      "passed": true
+    },
+    "nofence": {
+      "generated": 506,
+      "distinct": 233,
+      "remaining": 148,
+      "exit": 12,
+      "invariants_violated": [
+        "NoLateCommit"
+      ],
+      "passed": true
+    },
+    "stalegrant": {
+      "generated": 143,
+      "distinct": 80,
+      "remaining": 56,
+      "exit": 12,
+      "invariants_violated": [
+        "NoUnauthorizedDispatch"
+      ],
+      "passed": true
+    },
+    "noread": {
+      "generated": 2298,
+      "distinct": 857,
+      "remaining": 480,
+      "exit": 12,
+      "invariants_violated": [
+        "NoUnauthorizedRelease"
+      ],
+      "passed": true
+    }
+  },
+  "checker_sha256": "31fe0a81bb10c68f42b1a3fbfb9b3134122e866bfe6191869291b4d41a55191c",
+  "checker_rev": "7695719",
+  "checker_version": "TLC2 2026.12.31.144741",
+  "java": "OpenJDK 21.0.13.1",
+  "wall_s": 12.128156733,
+  "admission": "BOUNDED_FORMAL_MODEL_ONLY"
+}

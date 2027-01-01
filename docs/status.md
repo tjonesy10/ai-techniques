@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X638 formal concurrent reservation](../runs/X638-dev-001/README.md): independently checked final TLC release; both good configs close at 7,290 and 13,535 distinct states with all seven invariants, four mutants expose stale reservation, unauthorized commit/dispatch/release. Actual Rust/SQLite refinement remains open. Next durable reservation and gateway integration with actual stale-observation process tests.
+
 - [X637 Rust correspondence](../runs/X637-dev-001/README.md) passed: actual pinned Rust 1.101.0 crate compiled on public standard CPU CI; all 1,152 unique oracle rows matched. Next separate formal concurrency model and actual adapter integration. No proof claim.
 
 - [X636 typed effect policy](../runs/X636-dev-001/README.md): six Python gates, 1,152 exact decision-table cases, 288 invalid status controls held; 72 reachable reference states/136 edges with no invariant violation, four mutants yield counterexamples. Rust module added but not compiled (no local toolchain). Next actual Rust correspondence and formal concurrent model; no deployment.

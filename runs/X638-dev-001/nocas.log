@@ -1,0 +1,104 @@
+TLC2 Version 2026.12.31.144741 (rev: 7695719)
+Warning: Please run the Java VM, which executes TLC with a throughput optimized garbage collector, by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 129 and seed 2142621645464471736 with 1 worker on 9 cores with 512MB heap and 64MB offheap memory [pid: 105] (Linux 6.18.64 amd64, Debian 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /tmp/x638-work/EffectRace.tla
+Parsing file /tmp/tlc-11086454590256265760/Naturals.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-11086454590256265760/Sequences.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-11086454590256265760/FiniteSets.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-11086454590256265760/_TLCTrace.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-11086454590256265760/TLC.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-11086454590256265760/TLCExt.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /tmp/tlc-11086454590256265760/Integers.tla (jar:file:/tmp/formal-tools/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module EffectRace
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module EffectRace
+Starting... (2027-01-01 09:02:42)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2027-01-01 09:02:42.
+Error: Invariant NoUnsafeRetry is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ readOK = TRUE
+/\ view = [ a |->
+      [ status |-> "unknown",
+        generation |-> 0,
+        permitWrite |-> TRUE,
+        permitRead |-> TRUE ],
+  b |->
+      [ status |-> "unknown",
+        generation |-> 0,
+        permitWrite |-> TRUE,
+        permitRead |-> TRUE ] ]
+/\ bad = {}
+/\ attempts = <<>>
+/\ writeOK = TRUE
+/\ rev = TRUE
+/\ released = FALSE
+
+State 2: <Observe("a","empty") line 18, col 3 to line 20, col 64 of module EffectRace>
+/\ readOK = TRUE
+/\ view = [ a |->
+      [ status |-> "empty",
+        generation |-> 0,
+        permitWrite |-> TRUE,
+        permitRead |-> TRUE ],
+  b |->
+      [ status |-> "unknown",
+        generation |-> 0,
+        permitWrite |-> TRUE,
+        permitRead |-> TRUE ] ]
+/\ bad = {}
+/\ attempts = <<>>
+/\ writeOK = TRUE
+/\ rev = TRUE
+/\ released = FALSE
+
+State 3: <Dispatch("a") line 34, col 3 to line 42, col 55 of module EffectRace>
+/\ readOK = TRUE
+/\ view = [ a |->
+      [ status |-> "empty",
+        generation |-> 0,
+        permitWrite |-> TRUE,
+        permitRead |-> TRUE ],
+  b |->
+      [ status |-> "unknown",
+        generation |-> 0,
+        permitWrite |-> TRUE,
+        permitRead |-> TRUE ] ]
+/\ bad = {}
+/\ attempts = <<"pending">>
+/\ writeOK = TRUE
+/\ rev = TRUE
+/\ released = FALSE
+
+State 4: <Dispatch("a") line 34, col 3 to line 42, col 55 of module EffectRace>
+/\ readOK = TRUE
+/\ view = [ a |->
+      [ status |-> "empty",
+        generation |-> 0,
+        permitWrite |-> TRUE,
+        permitRead |-> TRUE ],
+  b |->
+      [ status |-> "unknown",
+        generation |-> 0,
+        permitWrite |-> TRUE,
+        permitRead |-> TRUE ] ]
+/\ bad = {"retry"}
+/\ attempts = <<"pending", "pending">>
+/\ writeOK = TRUE
+/\ rev = TRUE
+/\ released = FALSE
+
+161 states generated, 88 distinct states found, 62 states left on queue.
+The depth of the complete state graph search is 4.
+Finished in 00s at (2027-01-01 09:02:42)
+Trace exploration spec path: ./EffectRace_TTrace_1798815761.tla

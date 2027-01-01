@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 636 |
 | `discoveries` | 90 |
-| `runs` | 629 |
+| `runs` | 630 |
 | `preregistrations` | 636 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 636 (9 planned, 61 development completed, 47 held-out completed). Runs: 629 (616 completed, 12 aborted).
+Experiments: 636 (8 planned, 61 development completed, 47 held-out completed). Runs: 630 (617 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -695,4 +695,4 @@ A negative result is retained; it is not a missing experiment.
 | X635 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Absence-based retry with no fence; terminal status with no fence; terminal status plus atomic endpoint fence | Asynchronous effect reconciliation and commit-time authority fence | completed | not recorded | RUN-X635-dev-001 |
 | X636 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Independent decision table and four adversarial policy mutants | Typed effect transition contract and bounded scheduler exploration | completed | not recorded | RUN-X636-dev-001 |
 | X637 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | X636 independent exhaustive truth table | Actual Rust bounded effect decision correspondence | completed | not recorded | RUN-X637-dev-001 |
-| X638 | — | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Correct TLC model and four single-fault mutant configurations | Formal two-worker cached-effect observation and reservation race model | planned | — | planned; no run |
+| X638 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Correct TLC model and four single-fault mutant configurations | Formal two-worker cached-effect observation and reservation race model | completed | not recorded | RUN-X638-dev-001 |
