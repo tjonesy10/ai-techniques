@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 651 |
 | `discoveries` | 90 |
-| `runs` | 644 |
+| `runs` | 645 |
 | `preregistrations` | 651 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 651 (9 planned, 61 development completed, 47 held-out completed). Runs: 644 (631 completed, 12 aborted).
+Experiments: 651 (8 planned, 61 development completed, 47 held-out completed). Runs: 645 (632 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -710,4 +710,4 @@ A negative result is retained; it is not a missing experiment.
 | X650 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Current report projection validation and X649 local source fence | Atomic event-bound analytics publication | completed | not recorded | RUN-X650-dev-001 |
 | X651 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X650 event identity only at admission; five one-change model mutants | Formal admission and provenance publication boundary | completed | not recorded | RUN-X651-dev-001 |
 | X652 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Self-pin admitted bytes with same transactional source and grant checks | Independent real source admission anchor | completed | not recorded | RUN-X652-dev-001 |
-| X653 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | At-admission self-pin with identical runtime checks | Durable independent source admission | planned | — | planned; no run |
+| X653 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | At-admission self-pin with identical runtime checks | Durable independent source admission | completed | not recorded | RUN-X653-dev-001 |

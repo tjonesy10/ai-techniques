@@ -1,0 +1,87 @@
+{
+  "metrics": {
+    "gates": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "cases": 90,
+    "self_publications": 24,
+    "self_altered": 18,
+    "self_equal_answer_altered": 12,
+    "anchored_publications": 24,
+    "anchored_holds": 42,
+    "admission_holds": 18,
+    "later_holds": 24,
+    "actual_exits": 12,
+    "lock_conflicts": 6,
+    "post_mutation_replay_holds": 6,
+    "regression_matches": 502,
+    "graph_replay_matches": 240,
+    "rust_policy_rows": 1152,
+    "wall_s": 7.36874114699998
+  },
+  "ci_run": 53203006101,
+  "ci_job": 164754223475,
+  "checks_run": 53203006116,
+  "checks_conclusion": "success",
+  "implementation_commit": "8c80db765a5f665d63f226eef0dac483f4ede350",
+  "regressions": [
+    [
+      "X639-dev-001/compiled-rust.json",
+      "30 True"
+    ],
+    [
+      "X640-dev-001/compiled-workflow.json",
+      "45 True"
+    ],
+    [
+      "X641-dev-001/compiled-authenticated.json",
+      "54 True"
+    ],
+    [
+      "X642-dev-001/compiled-split.json",
+      "45 True"
+    ],
+    [
+      "X643-dev-001/compiled-interleaving.json",
+      "24 True"
+    ],
+    [
+      "X644-dev-001/compiled-claims.json",
+      "30 True"
+    ],
+    [
+      "X646-dev-001/compiled-source.json",
+      "60 True"
+    ],
+    [
+      "X647-dev-001/measurement-1.json",
+      "60 True"
+    ],
+    [
+      "X647-dev-001/measurement-2.json",
+      "60 True"
+    ],
+    [
+      "X647-dev-001/measurement-3.json",
+      "60 True"
+    ],
+    [
+      "X647-dev-001/measurement-4.json",
+      "60 True"
+    ],
+    [
+      "X649-dev-001/compiled-inference.json",
+      "102 True"
+    ],
+    [
+      "X650-dev-001/compiled-report.json",
+      "112 True"
+    ]
+  ],
+  "scope": "Historical manifest trusted; compiled Rust gate, Python/SQLite source hashing and transaction boundary. Local fixture only."
+}

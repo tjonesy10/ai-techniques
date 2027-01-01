@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X653 durable independently anchored source admission](../runs/X653-dev-001/README.md): 90 actual Rust/SQLite cases; self-pin admits 18 altered bytes (12 equal-answer), independent pin holds all; 24 anchored publications, 42 holds, 12 real exits, six lock conflicts. 502 prior integration and 240 graph rows match. Next simplify immutable trust configuration and compare direct read-only execution.
+
+- [22:00 alphaXiv scan](research-scans/2027-01-01-2200.md): 25 leads, 10 hot handles, three primary reviews: CPU swarm refinement versus more model calls, frozen Lean cut validity and separate utility, versioned improvement and forgetting. No replication.
+
 - [X652 independent public source admission](../runs/X652-dev-001/README.md): six gates, 336 cases per replay; all three pinned SPDX releases match. Self-pinning accepts 72 altered inputs (48 equal-answer), independent pin holds all; both arms hold 72 post-admission/projection controls. Next integrate manifest admission into actual Rust durable worker. Python in-memory transaction only.
 
 - [X651 bounded admission and provenance](../runs/X651-dev-001/README.md): TLC exhausts 52 and 54 distinct states in two good models; five targeted mutants violate expected invariants. A coherent pre-admission rewrite survives self-pinning. Next require independently pinned public bytes for a distinct read-only contract; abstract trusted anchor is not operational authentication.
