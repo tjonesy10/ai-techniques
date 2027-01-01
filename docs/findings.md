@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 610 |
 | `discoveries` | 90 |
-| `runs` | 603 |
+| `runs` | 604 |
 | `preregistrations` | 610 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 610 (9 planned, 61 development completed, 47 held-out completed). Runs: 603 (590 completed, 12 aborted).
+Experiments: 610 (8 planned, 61 development completed, 47 held-out completed). Runs: 604 (591 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -669,4 +669,4 @@ A negative result is retained; it is not a missing experiment.
 | X609 | D | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q12 Self-imp… | Existing seven structural checks then targeted offline profiler tests | Freshness-first diagnostic order under fixed verification scope | completed | not recorded | RUN-X609-dev-001 |
 | X610 | D | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without verified shape and explicit grouping | Strict streaming BPI trace shape census | completed | not recorded | RUN-X610-dev-001 |
 | X611 | D | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without verified temporal membership | Document-disjoint chronological XES admission | completed | not recorded | RUN-X611-dev-001 |
-| X612 | — | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Pinned Cawl whole-span grammar and passive/random exact candidate banks | Heuristic operator ambiguity and scope | planned | — | planned; no run |
+| X612 | D | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Pinned Cawl whole-span grammar and passive/random exact candidate banks | Heuristic operator ambiguity and scope | completed | not recorded | RUN-X612-dev-001 |

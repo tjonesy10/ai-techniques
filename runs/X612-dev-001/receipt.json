@@ -1,0 +1,271 @@
+{
+  "arms": {
+    "cawl_active": {
+      "cpu_s": 0.004019445999999996,
+      "regimes": {
+        "identity": {
+          "correct": 144,
+          "extra_labels": 12,
+          "held": 0,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "extra_labels": 12,
+          "held": 144,
+          "wrong": 0
+        },
+        "rotate": {
+          "correct": 0,
+          "extra_labels": 12,
+          "held": 144,
+          "wrong": 0
+        },
+        "unresolved": {
+          "correct": 96,
+          "extra_labels": 12,
+          "held": 0,
+          "wrong": 48
+        }
+      }
+    },
+    "cawl_random": {
+      "cpu_s": 0.004002221,
+      "regimes": {
+        "identity": {
+          "correct": 144,
+          "extra_labels": 12,
+          "held": 0,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 40,
+          "extra_labels": 12,
+          "held": 24,
+          "wrong": 80
+        },
+        "rotate": {
+          "correct": 20,
+          "extra_labels": 12,
+          "held": 84,
+          "wrong": 40
+        },
+        "unresolved": {
+          "correct": 96,
+          "extra_labels": 12,
+          "held": 0,
+          "wrong": 48
+        }
+      }
+    },
+    "cawl_zero": {
+      "cpu_s": 0.007897612999999998,
+      "regimes": {
+        "identity": {
+          "correct": 144,
+          "extra_labels": 0,
+          "held": 0,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 48,
+          "extra_labels": 0,
+          "held": 0,
+          "wrong": 96
+        },
+        "rotate": {
+          "correct": 48,
+          "extra_labels": 0,
+          "held": 0,
+          "wrong": 96
+        },
+        "unresolved": {
+          "correct": 96,
+          "extra_labels": 0,
+          "held": 0,
+          "wrong": 48
+        }
+      }
+    },
+    "expanded_active": {
+      "cpu_s": 0.004095169999999995,
+      "regimes": {
+        "identity": {
+          "correct": 144,
+          "extra_labels": 12,
+          "held": 0,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 144,
+          "extra_labels": 12,
+          "held": 0,
+          "wrong": 0
+        },
+        "rotate": {
+          "correct": 0,
+          "extra_labels": 12,
+          "held": 144,
+          "wrong": 0
+        },
+        "unresolved": {
+          "correct": 48,
+          "extra_labels": 12,
+          "held": 96,
+          "wrong": 0
+        }
+      }
+    },
+    "expanded_random": {
+      "cpu_s": 0.0,
+      "regimes": {
+        "identity": {
+          "correct": 88,
+          "extra_labels": 12,
+          "held": 56,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 64,
+          "extra_labels": 12,
+          "held": 80,
+          "wrong": 0
+        },
+        "rotate": {
+          "correct": 0,
+          "extra_labels": 12,
+          "held": 124,
+          "wrong": 20
+        },
+        "unresolved": {
+          "correct": 48,
+          "extra_labels": 12,
+          "held": 96,
+          "wrong": 0
+        }
+      }
+    },
+    "expanded_zero": {
+      "cpu_s": 0.0,
+      "regimes": {
+        "identity": {
+          "correct": 48,
+          "extra_labels": 0,
+          "held": 96,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 48,
+          "extra_labels": 0,
+          "held": 96,
+          "wrong": 0
+        },
+        "rotate": {
+          "correct": 0,
+          "extra_labels": 0,
+          "held": 96,
+          "wrong": 48
+        },
+        "unresolved": {
+          "correct": 48,
+          "extra_labels": 0,
+          "held": 96,
+          "wrong": 0
+        }
+      }
+    },
+    "narrow_active": {
+      "cpu_s": 0.0,
+      "regimes": {
+        "identity": {
+          "correct": 144,
+          "extra_labels": 12,
+          "held": 0,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 48,
+          "extra_labels": 12,
+          "held": 0,
+          "wrong": 96
+        },
+        "rotate": {
+          "correct": 48,
+          "extra_labels": 12,
+          "held": 0,
+          "wrong": 96
+        },
+        "unresolved": {
+          "correct": 96,
+          "extra_labels": 12,
+          "held": 0,
+          "wrong": 48
+        }
+      }
+    },
+    "narrow_random": {
+      "cpu_s": 0.0,
+      "regimes": {
+        "identity": {
+          "correct": 144,
+          "extra_labels": 12,
+          "held": 0,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 40,
+          "extra_labels": 12,
+          "held": 24,
+          "wrong": 80
+        },
+        "rotate": {
+          "correct": 20,
+          "extra_labels": 12,
+          "held": 84,
+          "wrong": 40
+        },
+        "unresolved": {
+          "correct": 96,
+          "extra_labels": 12,
+          "held": 0,
+          "wrong": 48
+        }
+      }
+    },
+    "narrow_zero": {
+      "cpu_s": 0.004024514000000007,
+      "regimes": {
+        "identity": {
+          "correct": 144,
+          "extra_labels": 0,
+          "held": 0,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 48,
+          "extra_labels": 0,
+          "held": 0,
+          "wrong": 96
+        },
+        "rotate": {
+          "correct": 48,
+          "extra_labels": 0,
+          "held": 0,
+          "wrong": 96
+        },
+        "unresolved": {
+          "correct": 96,
+          "extra_labels": 0,
+          "held": 0,
+          "wrong": 48
+        }
+      }
+    }
+  },
+  "assessment_per_arm": 576,
+  "fixtures": 48,
+  "gates": [
+    true,
+    true
+  ]
+}
