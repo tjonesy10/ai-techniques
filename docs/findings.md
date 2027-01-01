@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 651 |
+| `experiments` | 652 |
 | `discoveries` | 90 |
 | `runs` | 645 |
-| `preregistrations` | 651 |
+| `preregistrations` | 652 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 651 (8 planned, 61 development completed, 47 held-out completed). Runs: 645 (632 completed, 12 aborted).
+Experiments: 652 (9 planned, 61 development completed, 47 held-out completed). Runs: 645 (632 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -711,3 +711,4 @@ A negative result is retained; it is not a missing experiment.
 | X651 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X650 event identity only at admission; five one-change model mutants | Formal admission and provenance publication boundary | completed | not recorded | RUN-X651-dev-001 |
 | X652 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Self-pin admitted bytes with same transactional source and grant checks | Independent real source admission anchor | completed | not recorded | RUN-X652-dev-001 |
 | X653 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | At-admission self-pin with identical runtime checks | Durable independent source admission | completed | not recorded | RUN-X653-dev-001 |
+| X654 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Actual X653 Rust gated durable publication deriving pin from same immutable manifest | Minimal trusted snapshot lookup | planned | — | planned; no run |

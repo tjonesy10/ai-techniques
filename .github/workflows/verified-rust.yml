@@ -14,6 +14,7 @@ on:
       - 'tools/x649_atomic_inference_publication.py'
       - 'tools/x650_atomic_report_provenance.py'
       - 'tools/x653_durable_source_anchor.py'
+      - 'tools/x654_minimal_lookup.py'
       - '.github/workflows/verified-rust.yml'
   pull_request:
     paths:
@@ -29,6 +30,7 @@ on:
       - 'tools/x649_atomic_inference_publication.py'
       - 'tools/x650_atomic_report_provenance.py'
       - 'tools/x653_durable_source_anchor.py'
+      - 'tools/x654_minimal_lookup.py'
       - '.github/workflows/verified-rust.yml'
 permissions:
   contents: read
@@ -80,3 +82,6 @@ jobs:
         run: |
           python3 -m tools.x653_durable_source_anchor --fetch /tmp/x653-assets
           timeout 120s python3 -m tools.x653_durable_source_anchor "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate" /tmp/x653-assets
+      - name: Minimal trusted snapshot read versus durable workflow
+        run: |
+          timeout 120s python3 -m tools.x654_minimal_lookup "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate" /tmp/x653-assets
