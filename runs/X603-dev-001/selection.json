@@ -1,0 +1,96 @@
+{
+  "candidates": [
+    {
+      "input_mode": "symbolic",
+      "observation_variant": "proxy",
+      "output_type": "json",
+      "output_variant": "all_minimal_adjustment_sets",
+      "scene_id": "scene_000202",
+      "task_id": "identification__all_minimal_adjustment_sets",
+      "task_type": "identification"
+    },
+    {
+      "input_mode": "symbolic",
+      "observation_variant": "clean",
+      "output_type": "json",
+      "output_variant": "n_valid_adjustment_sets",
+      "scene_id": "scene_000372",
+      "task_id": "identification__n_valid_adjustment_sets",
+      "task_type": "identification"
+    },
+    {
+      "input_mode": "symbolic",
+      "observation_variant": "clean",
+      "output_type": "json",
+      "output_variant": "all_minimal_adjustment_sets",
+      "scene_id": "scene_000511",
+      "task_id": "identification__all_minimal_adjustment_sets",
+      "task_type": "identification"
+    },
+    {
+      "input_mode": "symbolic",
+      "observation_variant": "clean",
+      "output_type": "json",
+      "output_variant": "all_minimal_adjustment_sets",
+      "scene_id": "scene_000741",
+      "task_id": "identification__all_minimal_adjustment_sets",
+      "task_type": "identification"
+    }
+  ],
+  "exam_receipt": {
+    "git_blob": "6eb7205a6c8b4c28f101ae41f0874a38e8dd5fb9",
+    "path": "data/benchmark/main/exam.json",
+    "sha256": "5d09575cc09fa7a905ee08ac4f0c242059bda60cdbe00cc8bfadb1cffb2d95d2",
+    "size": 502388
+  },
+  "mutations_rejected": 9,
+  "prior_hashes": {
+    "591": "78ea7bde4881acb044cbef34085b0b8dce680435083d9c346f6361a9cc2502c7",
+    "595": "ca96eb72bd20e911f11ff31e496ce9b218c49cf2cb0ca6c863b724064eed151c",
+    "599": "90f6b5989e56609999c57d41537ec9f327ddd7d3f9559d9f11c5e854a678f6d1",
+    "601": "e8bad280046c4d239d32c8aa51c1d618e1046646b943895c6232f3bfed5c8697"
+  },
+  "reference_access": false,
+  "remaining": 32,
+  "revision": "b1d8abbc1bc1c54d3e7aaa33a504070e883b7da2",
+  "selected": [
+    {
+      "input_mode": "symbolic",
+      "observation_variant": "clean",
+      "output_type": "json",
+      "output_variant": "n_valid_adjustment_sets",
+      "scene_id": "scene_000372",
+      "task_id": "identification__n_valid_adjustment_sets",
+      "task_type": "identification"
+    },
+    {
+      "input_mode": "symbolic",
+      "observation_variant": "clean",
+      "output_type": "json",
+      "output_variant": "all_minimal_adjustment_sets",
+      "scene_id": "scene_000741",
+      "task_id": "identification__all_minimal_adjustment_sets",
+      "task_type": "identification"
+    },
+    {
+      "input_mode": "symbolic",
+      "observation_variant": "proxy",
+      "output_type": "json",
+      "output_variant": "all_minimal_adjustment_sets",
+      "scene_id": "scene_000202",
+      "task_id": "identification__all_minimal_adjustment_sets",
+      "task_type": "identification"
+    },
+    {
+      "input_mode": "symbolic",
+      "observation_variant": "clean",
+      "output_type": "json",
+      "output_variant": "all_minimal_adjustment_sets",
+      "scene_id": "scene_000511",
+      "task_id": "identification__all_minimal_adjustment_sets",
+      "task_type": "identification"
+    }
+  ],
+  "story_access": false,
+  "whole_exam_transport_exposure": true
+}
