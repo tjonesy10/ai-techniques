@@ -1,0 +1,1360 @@
+{
+  "summary": {
+    "rust": {
+      "warm_median_s": {
+        "check": 0.0227541059999794,
+        "test": 0.026387976000023627,
+        "build": 0.01903326699994068
+      },
+      "clean_median_s": 0.25378969899998083,
+      "mutation_median_s": 0.28695892800004685,
+      "caught": 12,
+      "correct_native_rows_per_output": 12288,
+      "binary_bytes": 453928,
+      "workspace_home_bytes": 3868556
+    },
+    "blood": {
+      "warm_median_s": {
+        "check": 0.009880433000034827,
+        "test": 0.16935443999989275,
+        "build": 0.043015417999981764
+      },
+      "clean_median_s": 1.4715145989999883,
+      "mutation_median_s": 0.5650539785000319,
+      "caught": 12,
+      "correct_native_rows_per_output": 12288,
+      "binary_bytes": 295072,
+      "workspace_home_bytes": 8603626
+    }
+  },
+  "measurements": {
+    "warm": {
+      "rust": [
+        {
+          "operation": "check",
+          "wall_s": 0.02770255100006125,
+          "cpu_s": 0.019156000000000617,
+          "returncode": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_tail": "    Finished `dev` profile [unoptimized] target(s) in 0.00s\n"
+        },
+        {
+          "operation": "test",
+          "wall_s": 0.02224949200001447,
+          "cpu_s": 0.01993599999999951,
+          "returncode": 0,
+          "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+          "stderr_tail": "    Finished `test` profile [unoptimized] target(s) in 0.01s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+        },
+        {
+          "operation": "build",
+          "wall_s": 0.018507580000004964,
+          "cpu_s": 0.01718300000000017,
+          "returncode": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_tail": "    Finished `dev` profile [unoptimized] target(s) in 0.01s\n"
+        },
+        {
+          "operation": "output",
+          "wall_s": 0.007285760000058872,
+          "cpu_s": 0.006898000000000515,
+          "returncode": 0,
+          "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+          "stderr_tail": "",
+          "exact_rows": 12288
+        },
+        {
+          "operation": "check",
+          "wall_s": 0.02275417099997412,
+          "cpu_s": 0.018973000000000795,
+          "returncode": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_tail": "    Finished `dev` profile [unoptimized] target(s) in 0.01s\n"
+        },
+        {
+          "operation": "test",
+          "wall_s": 0.024967330999970727,
+          "cpu_s": 0.02272199999999991,
+          "returncode": 0,
+          "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+          "stderr_tail": "    Finished `test` profile [unoptimized] target(s) in 0.01s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+        },
+        {
+          "operation": "build",
+          "wall_s": 0.01903326699994068,
+          "cpu_s": 0.017799999999999372,
+          "returncode": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_tail": "    Finished `dev` profile [unoptimized] target(s) in 0.01s\n"
+        },
+        {
+          "operation": "output",
+          "wall_s": 0.007975919000045906,
+          "cpu_s": 0.006948000000000398,
+          "returncode": 0,
+          "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+          "stderr_tail": "",
+          "exact_rows": 12288
+        },
+        {
+          "operation": "check",
+          "wall_s": 0.0227541059999794,
+          "cpu_s": 0.022346999999999895,
+          "returncode": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_tail": "    Finished `dev` profile [unoptimized] target(s) in 0.01s\n"
+        },
+        {
+          "operation": "test",
+          "wall_s": 0.033358096000029036,
+          "cpu_s": 0.03266100000000005,
+          "returncode": 0,
+          "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+          "stderr_tail": "    Finished `test` profile [unoptimized] target(s) in 0.02s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+        },
+        {
+          "operation": "build",
+          "wall_s": 0.02678348199992797,
+          "cpu_s": 0.02352500000000024,
+          "returncode": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_tail": "    Finished `dev` profile [unoptimized] target(s) in 0.01s\n"
+        },
+        {
+          "operation": "output",
+          "wall_s": 0.015053652000005968,
+          "cpu_s": 0.014171000000000156,
+          "returncode": 0,
+          "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+          "stderr_tail": "",
+          "exact_rows": 12288
+        },
+        {
+          "operation": "check",
+          "wall_s": 0.0167093960000102,
+          "cpu_s": 0.015289000000000108,
+          "returncode": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_tail": "    Finished `dev` profile [unoptimized] target(s) in 0.00s\n"
+        },
+        {
+          "operation": "test",
+          "wall_s": 0.026387976000023627,
+          "cpu_s": 0.023785000000000167,
+          "returncode": 0,
+          "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+          "stderr_tail": "    Finished `test` profile [unoptimized] target(s) in 0.01s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+        },
+        {
+          "operation": "build",
+          "wall_s": 0.01678976200003035,
+          "cpu_s": 0.013832999999999984,
+          "returncode": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_tail": "    Finished `dev` profile [unoptimized] target(s) in 0.00s\n"
+        },
+        {
+          "operation": "output",
+          "wall_s": 0.0070761790000233304,
+          "cpu_s": 0.006083000000000283,
+          "returncode": 0,
+          "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+          "stderr_tail": "",
+          "exact_rows": 12288
+        },
+        {
+          "operation": "check",
+          "wall_s": 0.020698150000043825,
+          "cpu_s": 0.019521999999999373,
+          "returncode": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_tail": "    Finished `dev` profile [unoptimized] target(s) in 0.01s\n"
+        },
+        {
+          "operation": "test",
+          "wall_s": 0.037623075000055906,
+          "cpu_s": 0.03666500000000017,
+          "returncode": 0,
+          "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+          "stderr_tail": "    Finished `test` profile [unoptimized] target(s) in 0.01s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+        },
+        {
+          "operation": "build",
+          "wall_s": 0.036552682999968056,
+          "cpu_s": 0.03573000000000004,
+          "returncode": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_tail": "    Finished `dev` profile [unoptimized] target(s) in 0.01s\n"
+        },
+        {
+          "operation": "output",
+          "wall_s": 0.013946959999998398,
+          "cpu_s": 0.012037999999999549,
+          "returncode": 0,
+          "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+          "stderr_tail": "",
+          "exact_rows": 12288
+        }
+      ],
+      "blood": [
+        {
+          "operation": "check",
+          "wall_s": 0.011539584000047398,
+          "cpu_s": 0.011174000000000461,
+          "returncode": 0,
+          "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "test",
+          "wall_s": 0.18475658700003805,
+          "cpu_s": 0.21856599999999915,
+          "returncode": 0,
+          "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "build",
+          "wall_s": 0.04196678400001019,
+          "cpu_s": 0.041260000000000296,
+          "returncode": 0,
+          "stdout_sha256": "5171b98770ca3f2468570aac55eaa3da639acaf64677fcdceb10f21fca67ab32",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "output",
+          "wall_s": 0.012449143000026197,
+          "cpu_s": 0.011823999999999835,
+          "returncode": 0,
+          "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+          "stderr_tail": "",
+          "exact_rows": 12288
+        },
+        {
+          "operation": "check",
+          "wall_s": 0.009880433000034827,
+          "cpu_s": 0.009529000000000565,
+          "returncode": 0,
+          "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "test",
+          "wall_s": 0.15906172100005733,
+          "cpu_s": 0.16467899999999958,
+          "returncode": 0,
+          "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "build",
+          "wall_s": 0.1059600189998946,
+          "cpu_s": 0.10654899999999934,
+          "returncode": 0,
+          "stdout_sha256": "5171b98770ca3f2468570aac55eaa3da639acaf64677fcdceb10f21fca67ab32",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "output",
+          "wall_s": 0.03068769199990129,
+          "cpu_s": 0.030298000000000158,
+          "returncode": 0,
+          "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+          "stderr_tail": "",
+          "exact_rows": 12288
+        },
+        {
+          "operation": "check",
+          "wall_s": 0.009511593000070206,
+          "cpu_s": 0.00911299999999926,
+          "returncode": 0,
+          "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "test",
+          "wall_s": 0.16935443999989275,
+          "cpu_s": 0.2077170000000006,
+          "returncode": 0,
+          "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "build",
+          "wall_s": 0.043015417999981764,
+          "cpu_s": 0.04333299999999962,
+          "returncode": 0,
+          "stdout_sha256": "5171b98770ca3f2468570aac55eaa3da639acaf64677fcdceb10f21fca67ab32",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "output",
+          "wall_s": 0.015488616000084221,
+          "cpu_s": 0.014477000000000295,
+          "returncode": 0,
+          "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+          "stderr_tail": "",
+          "exact_rows": 12288
+        },
+        {
+          "operation": "check",
+          "wall_s": 0.011857104999990042,
+          "cpu_s": 0.011523999999999646,
+          "returncode": 0,
+          "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "test",
+          "wall_s": 0.13017846600007488,
+          "cpu_s": 0.16080800000000028,
+          "returncode": 0,
+          "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "build",
+          "wall_s": 0.038812626999970234,
+          "cpu_s": 0.0411709999999994,
+          "returncode": 0,
+          "stdout_sha256": "5171b98770ca3f2468570aac55eaa3da639acaf64677fcdceb10f21fca67ab32",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "output",
+          "wall_s": 0.009180689999993774,
+          "cpu_s": 0.008856000000000641,
+          "returncode": 0,
+          "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+          "stderr_tail": "",
+          "exact_rows": 12288
+        },
+        {
+          "operation": "check",
+          "wall_s": 0.007682692999992469,
+          "cpu_s": 0.0073590000000001154,
+          "returncode": 0,
+          "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "test",
+          "wall_s": 0.2500297540000247,
+          "cpu_s": 0.2799480000000001,
+          "returncode": 0,
+          "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "build",
+          "wall_s": 0.057302110000023276,
+          "cpu_s": 0.05464199999999941,
+          "returncode": 0,
+          "stdout_sha256": "5171b98770ca3f2468570aac55eaa3da639acaf64677fcdceb10f21fca67ab32",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "output",
+          "wall_s": 0.019134989999997742,
+          "cpu_s": 0.01812700000000067,
+          "returncode": 0,
+          "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+          "stderr_tail": "",
+          "exact_rows": 12288
+        }
+      ]
+    },
+    "clean": {
+      "rust": [
+        [
+          {
+            "operation": "build",
+            "wall_s": 0.25378969899998083,
+            "cpu_s": 0.2537709999999995,
+            "returncode": 0,
+            "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/clean0/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.24s\n"
+          },
+          {
+            "operation": "output",
+            "wall_s": 0.010359932000028493,
+            "cpu_s": 0.008918000000000426,
+            "returncode": 0,
+            "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+            "stderr_tail": "",
+            "exact_rows": 12288
+          }
+        ],
+        [
+          {
+            "operation": "build",
+            "wall_s": 0.2581082519999427,
+            "cpu_s": 0.2504439999999999,
+            "returncode": 0,
+            "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/clean1/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.25s\n"
+          },
+          {
+            "operation": "output",
+            "wall_s": 0.0073380530000122235,
+            "cpu_s": 0.006717999999999336,
+            "returncode": 0,
+            "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+            "stderr_tail": "",
+            "exact_rows": 12288
+          }
+        ],
+        [
+          {
+            "operation": "build",
+            "wall_s": 0.20102148499995565,
+            "cpu_s": 0.22837900000000033,
+            "returncode": 0,
+            "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/clean2/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.18s\n"
+          },
+          {
+            "operation": "output",
+            "wall_s": 0.010197601999948347,
+            "cpu_s": 0.008312999999999349,
+            "returncode": 0,
+            "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+            "stderr_tail": "",
+            "exact_rows": 12288
+          }
+        ]
+      ],
+      "blood": [
+        [
+          {
+            "operation": "build",
+            "wall_s": 1.5999215529999447,
+            "cpu_s": 1.9894910000000001,
+            "returncode": 0,
+            "stdout_sha256": "5171b98770ca3f2468570aac55eaa3da639acaf64677fcdceb10f21fca67ab32",
+            "stderr_tail": ""
+          },
+          {
+            "operation": "output",
+            "wall_s": 0.012767944000074749,
+            "cpu_s": 0.012267999999998835,
+            "returncode": 0,
+            "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+            "stderr_tail": "",
+            "exact_rows": 12288
+          }
+        ],
+        [
+          {
+            "operation": "build",
+            "wall_s": 1.4715145989999883,
+            "cpu_s": 1.7278260000000003,
+            "returncode": 0,
+            "stdout_sha256": "5171b98770ca3f2468570aac55eaa3da639acaf64677fcdceb10f21fca67ab32",
+            "stderr_tail": ""
+          },
+          {
+            "operation": "output",
+            "wall_s": 0.020374352000089857,
+            "cpu_s": 0.019948000000001187,
+            "returncode": 0,
+            "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+            "stderr_tail": "",
+            "exact_rows": 12288
+          }
+        ],
+        [
+          {
+            "operation": "build",
+            "wall_s": 1.422576053000057,
+            "cpu_s": 1.6670440000000006,
+            "returncode": 0,
+            "stdout_sha256": "5171b98770ca3f2468570aac55eaa3da639acaf64677fcdceb10f21fca67ab32",
+            "stderr_tail": ""
+          },
+          {
+            "operation": "output",
+            "wall_s": 0.017874659999961295,
+            "cpu_s": 0.017428999999999917,
+            "returncode": 0,
+            "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+            "stderr_tail": "",
+            "exact_rows": 12288
+          }
+        ]
+      ]
+    },
+    "mutations": {
+      "rust": [
+        {
+          "name": "allowed",
+          "wall_s": 0.4349310659999901,
+          "cpu_s": 0.42544000000000004,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.06635362399993028,
+              "cpu_s": 0.06279100000000071,
+              "returncode": 0,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "    Checking receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.05s\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.16657061000000795,
+              "cpu_s": 0.18084899999999848,
+              "returncode": 101,
+              "stdout_sha256": "722bcb86ff18a06a230d83d7838874ef0ab7049733022060d703dbdf74ce127d",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.13s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\nerror: test failed, to rerun pass `--bin receipt-language`\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.2012070959999619,
+              "cpu_s": 0.18180000000000085,
+              "returncode": 0,
+              "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.19s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+            }
+          ]
+        },
+        {
+          "name": "nonzero_revision",
+          "wall_s": 0.19817973499993968,
+          "cpu_s": 0.21066600000000157,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.05323271399993246,
+              "cpu_s": 0.05793700000000257,
+              "returncode": 0,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "    Checking receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.04s\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.07341117099997518,
+              "cpu_s": 0.0783699999999996,
+              "returncode": 101,
+              "stdout_sha256": "b0a93c770cdca9014d6c2c2831f17d57c927daa308bca7cf7ce2bc6a2f01c09f",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.06s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\nerror: test failed, to rerun pass `--bin receipt-language`\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.07117212300011033,
+              "cpu_s": 0.0743589999999994,
+              "returncode": 0,
+              "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.06s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+            }
+          ]
+        },
+        {
+          "name": "revision_match",
+          "wall_s": 0.2682147760000362,
+          "cpu_s": 0.27026399999999917,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.04901540200000909,
+              "cpu_s": 0.04719399999999929,
+              "returncode": 0,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "    Checking receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.04s\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.1306824340000503,
+              "cpu_s": 0.1316430000000004,
+              "returncode": 101,
+              "stdout_sha256": "a7ac4dd002a4803ca708fdc8b501b2261b89753719379e87cbd6a73bce78dfba",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.12s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\nerror: test failed, to rerun pass `--bin receipt-language`\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.08817560699992555,
+              "cpu_s": 0.09142699999999948,
+              "returncode": 0,
+              "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.08s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+            }
+          ]
+        },
+        {
+          "name": "actor",
+          "wall_s": 0.23631892899993545,
+          "cpu_s": 0.22545899999999897,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.03736478600001192,
+              "cpu_s": 0.02962699999999785,
+              "returncode": 0,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "                    ^^^^^ help: if this is intentional, prefix it with an underscore: `_actor`\n   |\n   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default\n\nwarning: `receipt-language` (bin \"receipt-language\") generated 1 warning (run `cargo fix --bin \"receipt-language\" -p receipt-language` to apply 1 suggestion)\n    Finished `dev` profile [unoptimized] target(s) in 0.02s\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.11372573500000271,
+              "cpu_s": 0.11389700000000147,
+              "returncode": 101,
+              "stdout_sha256": "8758fbf8d4547c869ea8f77668c83a66719f15018952ca9b6edba671d9404a28",
+              "stderr_tail": "anguage` (bin \"receipt-language\" test) generated 1 warning (run `cargo fix --bin \"receipt-language\" -p receipt-language --tests` to apply 1 suggestion)\n    Finished `test` profile [unoptimized] target(s) in 0.10s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\nerror: test failed, to rerun pass `--bin receipt-language`\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.08301571900005911,
+              "cpu_s": 0.08193499999999965,
+              "returncode": 0,
+              "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.07s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+            }
+          ]
+        },
+        {
+          "name": "scope",
+          "wall_s": 0.24178853299997627,
+          "cpu_s": 0.25568400000000047,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.037787907999927484,
+              "cpu_s": 0.034580000000000055,
+              "returncode": 0,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "    Checking receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.03s\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.08621544400000403,
+              "cpu_s": 0.0941970000000012,
+              "returncode": 101,
+              "stdout_sha256": "2bebcb7140674d37e77b490add5cc4cf2806cb7d7ccadf0aebf34b71674b78a8",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.07s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\nerror: test failed, to rerun pass `--bin receipt-language`\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.11747664600000007,
+              "cpu_s": 0.12690699999999921,
+              "returncode": 0,
+              "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.10s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+            }
+          ]
+        },
+        {
+          "name": "key",
+          "wall_s": 0.36166617699996095,
+          "cpu_s": 0.36055199999999843,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.05224247199998899,
+              "cpu_s": 0.04802799999999863,
+              "returncode": 0,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "    Checking receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.04s\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.12666096700002072,
+              "cpu_s": 0.1305589999999981,
+              "returncode": 101,
+              "stdout_sha256": "e8dbf85922f1264fefe4ad5f512baf29f80071f65af44b554279f56a7379bebb",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.11s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\nerror: test failed, to rerun pass `--bin receipt-language`\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.1824341930000628,
+              "cpu_s": 0.1819650000000017,
+              "returncode": 0,
+              "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.17s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+            }
+          ]
+        },
+        {
+          "name": "authentication",
+          "wall_s": 0.21124404700003652,
+          "cpu_s": 0.21543000000000134,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.04335669299996425,
+              "cpu_s": 0.038782000000001204,
+              "returncode": 0,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "    ^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_authenticated`\n   |\n   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default\n\nwarning: `receipt-language` (bin \"receipt-language\") generated 1 warning (run `cargo fix --bin \"receipt-language\" -p receipt-language` to apply 1 suggestion)\n    Finished `dev` profile [unoptimized] target(s) in 0.03s\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.08268858199994611,
+              "cpu_s": 0.08754499999999865,
+              "returncode": 101,
+              "stdout_sha256": "a8ed2039fb36a2ab6722951c181471eab6ad148f5cc3cad1876924f9b4b72ffc",
+              "stderr_tail": "anguage` (bin \"receipt-language\" test) generated 1 warning (run `cargo fix --bin \"receipt-language\" -p receipt-language --tests` to apply 1 suggestion)\n    Finished `test` profile [unoptimized] target(s) in 0.07s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\nerror: test failed, to rerun pass `--bin receipt-language`\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.08488363899994056,
+              "cpu_s": 0.08910300000000149,
+              "returncode": 0,
+              "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.07s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+            }
+          ]
+        },
+        {
+          "name": "binding",
+          "wall_s": 0.3057030800000575,
+          "cpu_s": 0.3093299999999992,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.04076557899998079,
+              "cpu_s": 0.036405999999999494,
+              "returncode": 0,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "    Checking receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.03s\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.11502968599995711,
+              "cpu_s": 0.11750999999999934,
+              "returncode": 101,
+              "stdout_sha256": "42eec798e9f5a05abf10d1145cd3210f562bb4bedafb274895b487eff2d9ddda",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.10s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\nerror: test failed, to rerun pass `--bin receipt-language`\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.14950692100001106,
+              "cpu_s": 0.15541400000000039,
+              "returncode": 0,
+              "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.14s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+            }
+          ]
+        },
+        {
+          "name": "effect",
+          "wall_s": 0.3218266380000614,
+          "cpu_s": 0.3380100000000006,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.051017236999996385,
+              "cpu_s": 0.047162999999997623,
+              "returncode": 0,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "    Checking receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.04s\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.1357142299999623,
+              "cpu_s": 0.14685100000000162,
+              "returncode": 101,
+              "stdout_sha256": "f3602b3af0b91a387a3c4b9b8a6ca4fe26835ebb6f89f51185c9ead238ba13f7",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.12s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\nerror: test failed, to rerun pass `--bin receipt-language`\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.1347820099999808,
+              "cpu_s": 0.14399600000000135,
+              "returncode": 0,
+              "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.12s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+            }
+          ]
+        },
+        {
+          "name": "prior_equality",
+          "wall_s": 0.23787104199993792,
+          "cpu_s": 0.24693599999999805,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.041827775000001566,
+              "cpu_s": 0.038145000000000095,
+              "returncode": 0,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "    Checking receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.03s\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.10334090100002413,
+              "cpu_s": 0.10988299999999995,
+              "returncode": 101,
+              "stdout_sha256": "72ba2ae6e7f80e1831dcfafe142c950f4b8cc081750330cccaa3beb2e5fde9ae",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.09s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\nerror: test failed, to rerun pass `--bin receipt-language`\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.09240467799997987,
+              "cpu_s": 0.098907999999998,
+              "returncode": 0,
+              "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.08s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+            }
+          ]
+        },
+        {
+          "name": "none",
+          "wall_s": 0.3215104270000211,
+          "cpu_s": 0.32937300000000036,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.05218520699997953,
+              "cpu_s": 0.04823499999999825,
+              "returncode": 0,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "--- variant in this enum                   ^^^^^\n   |\n   = note: `Decision` has derived impls for the traits `Debug` and `Clone`, but these are intentionally ignored during dead code analysis\n   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\n\nwarning: `receipt-language` (bin \"receipt-language\") generated 1 warning\n    Finished `dev` profile [unoptimized] target(s) in 0.04s\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.10762108099993384,
+              "cpu_s": 0.11026700000000034,
+              "returncode": 101,
+              "stdout_sha256": "0bf5ff534bdabc2cc4c0253f7e9f3b628839d3dbe04917add23fa0bb7754004d",
+              "stderr_tail": "  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\n\nwarning: `receipt-language` (bin \"receipt-language\" test) generated 1 warning\n    Finished `test` profile [unoptimized] target(s) in 0.09s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\nerror: test failed, to rerun pass `--bin receipt-language`\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.1614055699999426,
+              "cpu_s": 0.17087100000000177,
+              "returncode": 0,
+              "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.15s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+            }
+          ]
+        },
+        {
+          "name": "conflict",
+          "wall_s": 0.4925064999999904,
+          "cpu_s": 0.558722000000003,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.05591632200003005,
+              "cpu_s": 0.05337000000000103,
+              "returncode": 0,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "  -------- variant in this enum         ^^^^^^^^\n   |\n   = note: `Decision` has derived impls for the traits `Debug` and `Clone`, but these are intentionally ignored during dead code analysis\n   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\n\nwarning: `receipt-language` (bin \"receipt-language\") generated 1 warning\n    Finished `dev` profile [unoptimized] target(s) in 0.04s\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.2142600859999675,
+              "cpu_s": 0.24409299999999945,
+              "returncode": 101,
+              "stdout_sha256": "7ca2728c397033d9e0843dc8015cb77badc4532f7be150472feab2229f81cd15",
+              "stderr_tail": "  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\n\nwarning: `receipt-language` (bin \"receipt-language\" test) generated 1 warning\n    Finished `test` profile [unoptimized] target(s) in 0.20s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\nerror: test failed, to rerun pass `--bin receipt-language`\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.2220307210000101,
+              "cpu_s": 0.2612590000000026,
+              "returncode": 0,
+              "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+              "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.20s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+            }
+          ]
+        }
+      ],
+      "blood": [
+        {
+          "name": "allowed",
+          "wall_s": 0.5049020290000499,
+          "cpu_s": 0.5809879999999996,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.03872922099992593,
+              "cpu_s": 0.038414999999998756,
+              "returncode": 0,
+              "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+              "stderr_tail": ""
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.30263767500002814,
+              "cpu_s": 0.34832899999999967,
+              "returncode": 1,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "query-v2 test scope=workspace\nreceipt_language.complete matrix (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in receipt_language:receipt_language.complete matrix (main.blood:48)\n2 != 0\n\n  rerun: blood test 'receipt_language.complete matrix' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.16291710099994816,
+              "cpu_s": 0.1942440000000012,
+              "returncode": 0,
+              "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+              "stderr_tail": ""
+            }
+          ]
+        },
+        {
+          "name": "nonzero_revision",
+          "wall_s": 0.39027568799997425,
+          "cpu_s": 0.45888499999999866,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.02467295799999647,
+              "cpu_s": 0.024437000000000708,
+              "returncode": 0,
+              "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+              "stderr_tail": ""
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.2112273960000266,
+              "cpu_s": 0.24806599999999968,
+              "returncode": 1,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "query-v2 test scope=workspace\nreceipt_language.complete matrix (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in receipt_language:receipt_language.complete matrix (main.blood:48)\n2 != 0\n\n  rerun: blood test 'receipt_language.complete matrix' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.15409068600001774,
+              "cpu_s": 0.18638199999999827,
+              "returncode": 0,
+              "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+              "stderr_tail": ""
+            }
+          ]
+        },
+        {
+          "name": "revision_match",
+          "wall_s": 0.4629888360000223,
+          "cpu_s": 0.5400050000000007,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.018751516999941487,
+              "cpu_s": 0.018508000000000635,
+              "returncode": 0,
+              "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+              "stderr_tail": ""
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.24519073300007221,
+              "cpu_s": 0.285814000000002,
+              "returncode": 1,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "query-v2 test scope=workspace\nreceipt_language.complete matrix (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in receipt_language:receipt_language.complete matrix (main.blood:48)\n2 != 0\n\n  rerun: blood test 'receipt_language.complete matrix' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.1987611660000539,
+              "cpu_s": 0.2356829999999981,
+              "returncode": 0,
+              "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+              "stderr_tail": ""
+            }
+          ]
+        },
+        {
+          "name": "actor",
+          "wall_s": 0.6224045080000451,
+          "cpu_s": 0.738544000000001,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.02939860599997246,
+              "cpu_s": 0.029030000000000555,
+              "returncode": 0,
+              "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+              "stderr_tail": ""
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.3060030440000219,
+              "cpu_s": 0.3813530000000007,
+              "returncode": 1,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "query-v2 test scope=workspace\nreceipt_language.complete matrix (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in receipt_language:receipt_language.complete matrix (main.blood:48)\n2 != 0\n\n  rerun: blood test 'receipt_language.complete matrix' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.28655667500004256,
+              "cpu_s": 0.3281609999999997,
+              "returncode": 0,
+              "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+              "stderr_tail": ""
+            }
+          ]
+        },
+        {
+          "name": "scope",
+          "wall_s": 0.5776387619999923,
+          "cpu_s": 0.6935740000000017,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.025410617000034108,
+              "cpu_s": 0.024222000000001742,
+              "returncode": 0,
+              "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+              "stderr_tail": ""
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.23861131900002874,
+              "cpu_s": 0.309669999999997,
+              "returncode": 1,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "query-v2 test scope=workspace\nreceipt_language.complete matrix (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in receipt_language:receipt_language.complete matrix (main.blood:48)\n2 != 0\n\n  rerun: blood test 'receipt_language.complete matrix' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.31322041900000386,
+              "cpu_s": 0.35968200000000294,
+              "returncode": 0,
+              "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+              "stderr_tail": ""
+            }
+          ]
+        },
+        {
+          "name": "key",
+          "wall_s": 0.581691386999978,
+          "cpu_s": 0.6763089999999998,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.034917464000045584,
+              "cpu_s": 0.03460799999999864,
+              "returncode": 0,
+              "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+              "stderr_tail": ""
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.35885120700004336,
+              "cpu_s": 0.42244300000000123,
+              "returncode": 1,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "query-v2 test scope=workspace\nreceipt_language.complete matrix (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in receipt_language:receipt_language.complete matrix (main.blood:48)\n2 != 0\n\n  rerun: blood test 'receipt_language.complete matrix' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.18757485300000099,
+              "cpu_s": 0.21925799999999995,
+              "returncode": 0,
+              "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+              "stderr_tail": ""
+            }
+          ]
+        },
+        {
+          "name": "authentication",
+          "wall_s": 0.3743606049999926,
+          "cpu_s": 0.452849999999998,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.01769474499997159,
+              "cpu_s": 0.017342999999996778,
+              "returncode": 0,
+              "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+              "stderr_tail": ""
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.19734015200003796,
+              "cpu_s": 0.240711000000001,
+              "returncode": 1,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "query-v2 test scope=workspace\nreceipt_language.complete matrix (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in receipt_language:receipt_language.complete matrix (main.blood:48)\n2 != 1\n\n  rerun: blood test 'receipt_language.complete matrix' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.15899659199999405,
+              "cpu_s": 0.1947960000000002,
+              "returncode": 0,
+              "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+              "stderr_tail": ""
+            }
+          ]
+        },
+        {
+          "name": "binding",
+          "wall_s": 0.567517194000061,
+          "cpu_s": 0.7880090000000024,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.019734057999926335,
+              "cpu_s": 0.0193329999999996,
+              "returncode": 0,
+              "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+              "stderr_tail": ""
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.3138006320000386,
+              "cpu_s": 0.45287400000000133,
+              "returncode": 1,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "query-v2 test scope=workspace\nreceipt_language.complete matrix (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in receipt_language:receipt_language.complete matrix (main.blood:48)\n2 != 1\n\n  rerun: blood test 'receipt_language.complete matrix' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.23349652299998525,
+              "cpu_s": 0.31580200000000147,
+              "returncode": 0,
+              "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+              "stderr_tail": ""
+            }
+          ]
+        },
+        {
+          "name": "effect",
+          "wall_s": 0.7976137610000933,
+          "cpu_s": 1.0079279999999997,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.026553379000006316,
+              "cpu_s": 0.026018999999998016,
+              "returncode": 0,
+              "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+              "stderr_tail": ""
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.5788250949999565,
+              "cpu_s": 0.7196429999999978,
+              "returncode": 1,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "query-v2 test scope=workspace\nreceipt_language.complete matrix (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in receipt_language:receipt_language.complete matrix (main.blood:48)\n2 != 1\n\n  rerun: blood test 'receipt_language.complete matrix' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.19163905799996428,
+              "cpu_s": 0.2622660000000039,
+              "returncode": 0,
+              "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+              "stderr_tail": ""
+            }
+          ]
+        },
+        {
+          "name": "prior_equality",
+          "wall_s": 0.4333574319999798,
+          "cpu_s": 0.5318269999999998,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.018235440000012204,
+              "cpu_s": 0.01797899999999686,
+              "returncode": 0,
+              "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+              "stderr_tail": ""
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.2356483800000433,
+              "cpu_s": 0.29673300000000324,
+              "returncode": 1,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "query-v2 test scope=workspace\nreceipt_language.complete matrix (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in receipt_language:receipt_language.complete matrix (main.blood:48)\n4 != 3\n\n  rerun: blood test 'receipt_language.complete matrix' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.17915938900000583,
+              "cpu_s": 0.21711499999999972,
+              "returncode": 0,
+              "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+              "stderr_tail": ""
+            }
+          ]
+        },
+        {
+          "name": "none",
+          "wall_s": 0.6335504930000297,
+          "cpu_s": 0.7917190000000005,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.021048663000101442,
+              "cpu_s": 0.020766999999999314,
+              "returncode": 0,
+              "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+              "stderr_tail": ""
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.302752479999981,
+              "cpu_s": 0.4208980000000011,
+              "returncode": 1,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "query-v2 test scope=workspace\nreceipt_language.complete matrix (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in receipt_language:receipt_language.complete matrix (main.blood:48)\n3 != 2\n\n  rerun: blood test 'receipt_language.complete matrix' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.3093380600000728,
+              "cpu_s": 0.3500540000000001,
+              "returncode": 0,
+              "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+              "stderr_tail": ""
+            }
+          ]
+        },
+        {
+          "name": "conflict",
+          "wall_s": 0.5625907630000029,
+          "cpu_s": 0.8515759999999979,
+          "steps": [
+            {
+              "operation": "check",
+              "wall_s": 0.023032165000017812,
+              "cpu_s": 0.022155999999998954,
+              "returncode": 0,
+              "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+              "stderr_tail": ""
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.30763896499991006,
+              "cpu_s": 0.41096999999999895,
+              "returncode": 1,
+              "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderr_tail": "query-v2 test scope=workspace\nreceipt_language.complete matrix (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in receipt_language:receipt_language.complete matrix (main.blood:48)\n3 != 4\n\n  rerun: blood test 'receipt_language.complete matrix' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0\n"
+            },
+            {
+              "operation": "test",
+              "wall_s": 0.23140347399998973,
+              "cpu_s": 0.41845,
+              "returncode": 0,
+              "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+              "stderr_tail": ""
+            }
+          ]
+        }
+      ]
+    },
+    "initial": {
+      "rust": [
+        {
+          "operation": "check",
+          "wall_s": 0.2325631630000089,
+          "cpu_s": 0.228215,
+          "returncode": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_tail": "    Checking receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.22s\n"
+        },
+        {
+          "operation": "test",
+          "wall_s": 0.4794437130000233,
+          "cpu_s": 0.4885659999999999,
+          "returncode": 0,
+          "stdout_sha256": "acd7a6bc2a9a6b69ec49f9bbdc37dcc3e6268f094ca84b7238162f95cb061330",
+          "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `test` profile [unoptimized] target(s) in 0.46s\n     Running unittests src/main.rs (target/debug/build/receipt-language/779e8c84557efa2e/out/receipt_language-779e8c84557efa2e)\n"
+        },
+        {
+          "operation": "build",
+          "wall_s": 0.3290962999999465,
+          "cpu_s": 0.3487040000000001,
+          "returncode": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.31s\n"
+        },
+        {
+          "operation": "output",
+          "wall_s": 0.021692056000006232,
+          "cpu_s": 0.020028999999999852,
+          "returncode": 0,
+          "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+          "stderr_tail": "",
+          "exact_rows": 12288
+        }
+      ],
+      "blood": [
+        {
+          "operation": "check",
+          "wall_s": 0.15524137099998825,
+          "cpu_s": 0.22820400000000007,
+          "returncode": 0,
+          "stdout_sha256": "6df7c4d4ff013dba756ec601a2aac50f7db529170292416bc0225f84d008ad90",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "test",
+          "wall_s": 1.3741745390000233,
+          "cpu_s": 1.6655170000000001,
+          "returncode": 0,
+          "stdout_sha256": "5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "build",
+          "wall_s": 0.8803454960000181,
+          "cpu_s": 1.019704,
+          "returncode": 0,
+          "stdout_sha256": "5171b98770ca3f2468570aac55eaa3da639acaf64677fcdceb10f21fca67ab32",
+          "stderr_tail": ""
+        },
+        {
+          "operation": "output",
+          "wall_s": 0.012274490000095284,
+          "cpu_s": 0.01143899999999931,
+          "returncode": 0,
+          "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+          "stderr_tail": "",
+          "exact_rows": 12288
+        }
+      ]
+    },
+    "footprint": {
+      "rust": {
+        "binary_bytes": 453928,
+        "workspace_home_bytes": 3868556
+      },
+      "blood": {
+        "binary_bytes": 295072,
+        "workspace_home_bytes": 8603626
+      }
+    },
+    "restored_rust": [
+      {
+        "operation": "build",
+        "wall_s": 0.10314184200001364,
+        "cpu_s": 0.1263709999999989,
+        "returncode": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_tail": "   Compiling receipt-language v0.1.0 (/tmp/x613-bmc301jr/warm/rust)\n    Finished `dev` profile [unoptimized] target(s) in 0.09s\n"
+      },
+      {
+        "operation": "output",
+        "wall_s": 0.009902992999968774,
+        "cpu_s": 0.00895399999999924,
+        "returncode": 0,
+        "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+        "stderr_tail": "",
+        "exact_rows": 12288
+      }
+    ],
+    "source_sha_rust": "b2ed85e66f2a8a0b7e7d655649c07eb9129ea7defecd5aba4856b887ec921bc7",
+    "restored_blood": [
+      {
+        "operation": "build",
+        "wall_s": 0.036427393999929336,
+        "cpu_s": 0.03655000000000186,
+        "returncode": 0,
+        "stdout_sha256": "5171b98770ca3f2468570aac55eaa3da639acaf64677fcdceb10f21fca67ab32",
+        "stderr_tail": ""
+      },
+      {
+        "operation": "output",
+        "wall_s": 0.011974658999974963,
+        "cpu_s": 0.011582999999998123,
+        "returncode": 0,
+        "stdout_sha256": "078f16bd5b2ad344bcf85ec1db29fbec3815346423c0b12146a7f1dc2aa9d2e0",
+        "stderr_tail": "",
+        "exact_rows": 12288
+      }
+    ],
+    "source_sha_blood": "498a3dbc3a3a17bf6bd75ebee02a7361e04511724cb96a33a0b863d53234e3e4"
+  }
+}

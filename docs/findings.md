@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 610 |
+| `experiments` | 611 |
 | `discoveries` | 90 |
-| `runs` | 604 |
-| `preregistrations` | 610 |
+| `runs` | 605 |
+| `preregistrations` | 611 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 610 (8 planned, 61 development completed, 47 held-out completed). Runs: 604 (591 completed, 12 aborted).
+Experiments: 611 (8 planned, 61 development completed, 47 held-out completed). Runs: 605 (592 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -670,3 +670,4 @@ A negative result is retained; it is not a missing experiment.
 | X610 | D | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without verified shape and explicit grouping | Strict streaming BPI trace shape census | completed | not recorded | RUN-X610-dev-001 |
 | X611 | D | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without verified temporal membership | Document-disjoint chronological XES admission | completed | not recorded | RUN-X611-dev-001 |
 | X612 | D | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Pinned Cawl whole-span grammar and passive/random exact candidate banks | Heuristic operator ambiguity and scope | completed | not recorded | RUN-X612-dev-001 |
+| X613 | D | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Unchanged Rust receipt-release eligibility core on Rust 1.101.0 | Blood versus Rust native receipt gate verification loop | completed | not recorded | RUN-X613-dev-001 |

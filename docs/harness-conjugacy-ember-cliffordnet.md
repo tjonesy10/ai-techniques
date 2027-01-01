@@ -1,0 +1,13 @@
+# Research leads: Lisp harness conjugacy, consumer GPU decoding, geometric algebra
+
+## Harness conjugacy
+
+[Preprint and Lean source](https://github.com/LispMachineLab/harness-conjugacy); [classification proof](https://github.com/LispMachineLab/harness-conjugacy/blob/main/HarnessLisp/UniversalIso.lean). The theorem characterizes an abstract complete harness by stateful call-relation isomorphism to a reference machine. It assumes effective evaluation, coverage of all partial state transformations, and internal specialization under suitable value/snapshot numberings. In particular the modeled snapshot must be writable; an immutable host policy is outside it. This is not an empirical performance comparison or a proof of actual host safety or implementation equivalence. We reviewed claims and theorem source, not an independently rebuilt Lean proof. Design test: mutable symbolic guest program/state with exact serialization and replay, independent immutable policy/permission/budget and receipt publication boundary. Compare with ordinary Rust interpreter; include rejected attempts to modify protected state, crash replay and code-as-data round trips. No adoption solely because a theorem applies to an idealized machine.
+
+## Ember v2.2
+
+[Release](https://github.com/Kryzern/ember-engine/releases/tag/v2.2.0) and [checkpoint model card](https://huggingface.co/Kryzern/Ember-Glimmer-1.5-30B). Author reports 275.4 tok/s mean decode on RTX 5070 Ti, 12.85 GiB 4.06 bpw target plus 0.91 GiB draft, 95.43% next-token top-1 agreement against BF16 on 4,155 heldout tokens. Sensitivity-selected per-projection precision and DFlash-2 tree speculation are separable effects. These are publisher measurements; next-token agreement and needle recall do not establish task correctness, speed including prefill or full workload memory. Proposed factorial: uniform vs sensitivity-mixed precision, conventional vs speculative tree decoding, fixed target distribution and matched prompt/answer workloads, track exact accepted task outcomes, prefill/TTFT, total elapsed time and memory. Skip GPU replication until authorized suitable hardware.
+
+## CliffordNet
+
+[CliffordNet paper](https://arxiv.org/abs/2601.06793). Geometric product offers symmetric and antisymmetric relations in a shared algebra, with author-reported CIFAR-100 77.82% for 1.4M parameters. Vision results are not evidence of text reasoning. Candidate developmental test: causal 1D entity-role binding with swapped arguments and heldout relation combinations, compare ordinary bilinear/product features, attention and Clifford product at matched parameter count, CPU time and precision; include exact symbolic solver. Reject the higher-cost primitive if no independent relational advantage.
