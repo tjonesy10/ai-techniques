@@ -1,0 +1,56 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "raw_rows_published": 0,
+  "modeling_labels": 0,
+  "scores": 0,
+  "source": {
+    "bytes": 32710718,
+    "md5": "b452fdf2f5ffc7d912986bda93c4205f",
+    "sha256": "2f05f4cfb196a04fed14082b38e1479b15309e05fec792be6e31fdde7750db8f"
+  },
+  "cut_utc": [
+    "2017-12-14T11:39:00+00:00",
+    "2018-12-11T11:01:00+00:00"
+  ],
+  "cohorts": {
+    "fit": {
+      "cases": 5884,
+      "events": 37530,
+      "membership_sha256": "a605182f4e1cd4ff4a46a9e6d8b25860452769623dd7bf0d0265f28313111363"
+    },
+    "repair": {
+      "cases": 1888,
+      "events": 12099,
+      "membership_sha256": "21e627b01a9a32209bbe2c8fd2af88955ce79fcee3c23e3cd0d99b0eff2d67f0"
+    },
+    "assessment": {
+      "cases": 1999,
+      "events": 12734,
+      "membership_sha256": "78942f5f7592d34fc10d193197a2310d957b70500ca001e1b32e5280e040e5fd"
+    },
+    "tie_hold": {
+      "cases": 9,
+      "events": 58,
+      "membership_sha256": "b4b248d8ada1b07af2e8124135bc41b05049b85d5638f985c1bbbe1c7de7bfe5"
+    },
+    "crossing_hold": {
+      "cases": 220,
+      "events": 1415,
+      "membership_sha256": "36e892ed073cb6164bc5d7e9f4233af6098d2d2d1dda0c19535d1636dfa91c5a"
+    }
+  },
+  "conserved": true,
+  "classification_agreement": true,
+  "strictly_separated": true,
+  "cpu_s": 6.505280256,
+  "wall_s": 45.512193135000004,
+  "peak_rss_kib": 84096,
+  "admission": "ADMIT_COHORTS"
+}

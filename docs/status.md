@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X626 chronological cohorts](../runs/X626-dev-001/README.md): all six gates, 5,884 fit, 1,888 repair, 1,999 assessment cases; 229 tied/crossing cases held. Strict completion-time separation, case-disjoint hash replay, four tests. No modeling labels or scores. Next freeze fit/repair-only prefix extraction and verify all membership hashes; assessment sequences unavailable for modeling.
+
 - [X625 completed-event chronology](../runs/X625-dev-001/README.md): all six gates; 63,836 typed UTC intervals, zero exact duplicates/decreases, nine tied cases (58 events) quarantined; 9,991 cases/63,778 events eligible for future split. 428 positive interval overlaps; completion order not causal or live ingest order. Six tests, same-code replay. Next freeze case-disjoint completion-time cohorts; CSV and BPI reserve held, no labels/scores.
 
 - [10:00 alphaXiv scan](research-scans/2027-01-01-1000.md): four primary reviews; static edit composition remains uncertain, calibration-dependent edits do not qualify policy enforcement, GALA reduces reported Inkling KV payload without demonstrated latency gain, and explicit completion checks matter. Next X625 XES-only chronology qualification; no new model scores or adoption.
