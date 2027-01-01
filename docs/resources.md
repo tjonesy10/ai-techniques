@@ -482,3 +482,8 @@ Proposed next bounded study, not yet preregistered: independently validate the s
 - **Resource ID:** R-spectral-latent-diffusion
 - **Source:** [A Spectral Perspective on Latent Diffusion Language Models](https://arxiv.org/abs/2612.42077v1), December 25, 2026.
 - **Use:** [Primary-paper review](research-scans/2027-01-01-spectral-diffusion.md): separate computation clocks for long-range structure and local token binding; compare with explicit symbolic binding and matched-cost baselines. No reproduction.
+
+## PhaseAttn
+- **Resource ID:** R-phase-attn
+- **Source:** [Pinned MIT v12 source](https://github.com/jacksonjp0311-gif/phase-attn/tree/d75a3e7cf5f8d2316b0b904e89f6414dd94a2c53).
+- **Use:** [Source and receipt review](research-scans/2027-01-01-phase-attn.md): asymmetric KV quantization, rotary-key transfer, typed cache compatibility and falsifiable attention diagnostics. Author-reported results only.
