@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 612 |
+| `experiments` | 614 |
 | `discoveries` | 90 |
-| `runs` | 606 |
-| `preregistrations` | 612 |
+| `runs` | 608 |
+| `preregistrations` | 614 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 612 (8 planned, 61 development completed, 47 held-out completed). Runs: 606 (593 completed, 12 aborted).
+Experiments: 614 (8 planned, 61 development completed, 47 held-out completed). Runs: 608 (595 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -672,3 +672,5 @@ A negative result is retained; it is not a missing experiment.
 | X612 | D | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Pinned Cawl whole-span grammar and passive/random exact candidate banks | Heuristic operator ambiguity and scope | completed | not recorded | RUN-X612-dev-001 |
 | X613 | D | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Unchanged Rust receipt-release eligibility core on Rust 1.101.0 | Blood versus Rust native receipt gate verification loop | completed | not recorded | RUN-X613-dev-001 |
 | X614 | D | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Existing Rust receipt_gate binary and shared SQLite receipt adapter | Blood versus Rust bounded receipt parser and durable crash/restart worker | completed | not recorded | RUN-X614-dev-001 |
+| X615 | D | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Rust pinned receipt implementation with matched defect variant and contract | Independent Rust/Blood agent repair pilot | completed | not recorded | RUN-X615-dev-001 |
+| X616 | D | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Rust pinned receipt implementation with matched defect variant and contract | Cache-corrected fresh matched Rust/Blood agent repair pilot | completed | not recorded | RUN-X616-dev-001 |
