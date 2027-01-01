@@ -10,7 +10,7 @@ CASES=("approved","no_admission","incomplete","deny","verification","wrong_ident
 SEEDS=(640,641,642)
 BASE=Path("runtime/verified/fixtures/onboarding.ir").read_bytes()
 def scenario(db,seed,case,evaluator,gate):
-    graph=BASE.replace(b"1 10 6 100",b"1 6 6 100") if case!="fake_completion" else BASE
+    graph=BASE.replace(b"1 10 6 100",b"1 10 6 6") if case!="fake_completion" else BASE.replace(b"1 10 6 100",b"1 10 7 100")
     request=f"run{seed} tenant1 supplier task7 1 fake-v1 deterministic-v1 fixture-v1 complete act 1 1 1 1 0 0\n".encode()
     if case=="incomplete":request=request.replace(b"complete act",b"missing act")
     if case=="deny":request=request.replace(b"1 1 1 1 0 0",b"1 0 1 1 0 0")
@@ -33,7 +33,10 @@ def scenario(db,seed,case,evaluator,gate):
         out=admit()
         if case in ("pre_revoke","pre_revision"):expected_admission="hold"
         elif case in ("approved","late_revision","retry_cap","corrupt_job","corrupt_attempt"):expected_admission="admitted"
-    assert out==expected_admission,(seed,case,out)
+    if out!=expected_admission:
+        with generation.connect(db) as c:
+            traces=c.execute("SELECT trace FROM runs").fetchall() if c.execute("SELECT 1 FROM sqlite_master WHERE name='runs'").fetchone() else []
+        raise AssertionError((seed,case,out,expected_admission,traces))
     if case=="approved":
         assert admit()=="replay" and a(0)=="dispatch" and e(1)=="committed" and a(1)=="release" and a(1)=="hold"
     elif case=="late_revision":
@@ -64,6 +67,15 @@ def scenario(db,seed,case,evaluator,gate):
         assert all(row==(k,digest,1,2) for row in admit_rows)
         assert all(row[:4]==(k,i,1,"wrong" if case=="corrupt_attempt" else digest) for i,row in enumerate(attempts,1))
         assert all(row==(k,1,1,digest,1,1) for row in effects+releases)
+        has_runs=c.execute("SELECT 1 FROM sqlite_master WHERE name='runs'").fetchone()
+        traces=c.execute("SELECT trace FROM runs").fetchall() if has_runs else []
+        if case in ("no_admission","changed_graph","changed_request"):assert traces==[]
+        else:
+            assert len(traces)==1
+            parts=traces[0][0].decode().strip().split("\t")
+            if case=="fake_completion":assert parts[1:3]==["done","Completed"],parts
+            elif case in ("approved","pre_revoke","pre_revision","late_revision","retry_cap","corrupt_job","corrupt_attempt"):
+                assert parts[1:7]==["budget","Approved","6","4","6","Some(Act)"],parts
         assert c.execute("PRAGMA integrity_check").fetchone()==("ok",)
     return {"seed":seed,"case":case,"admission":out,"admissions":result[0],"generation":gen,"statuses":list(result[2]),"effects":result[3],"releases":result[4]}
 def main(evaluator,gate):
