@@ -437,3 +437,8 @@ Proposed next bounded study, not yet preregistered: independently validate the s
 - **Resource ID:** R-cookout
 - **Source:** [Pinned repository](https://github.com/mattpocock/cookout/tree/e0e2e22af24bd4b5c371645f58ffd7bb42ff2058), MIT; user supplied December 31, 2026.
 - **Use:** [Source review and bounded coordination comparison](research-scans/2026-12-31-cookout.md): human/agent message board, agent identity and revocation, mention-triggered sessions, pending decisions, acknowledgement and recovery. Board conversation is not a trusted job ledger or authorization; Claude Code joining is the currently documented integration. No execution or deployment.
+
+## Agent factory feedback, CI and coordination
+- **Resource ID:** R-agent-factory-feedback-ci
+- **Sources:** [Microsoft review-loop study](https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/), [OpenClaw CI study](https://vincent.build/openclaw-ci-cost-reduction/), [Vstack pinned](https://github.com/vincentkoc/vstack/tree/37f72b1cdffcfad1b6f13dd414af6ff7ab4cf662) (MIT), [AI Coding Dictionary pinned](https://github.com/mattpocock/dictionary-of-ai-coding/tree/8a56b8ae80dd184f83a958e898516bff52653633) (no reuse license established).
+- **Use:** [Reviewed evidence and candidate lab application](research-scans/2027-01-01-agent-factory-feedback.md). Separate verified findings from advice acceptance; evaluate revision-bound review/CI reuse and durable claims against existing baselines. No execution or installation.

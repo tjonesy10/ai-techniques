@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [Agent factory feedback and CI](research-scans/2027-01-01-agent-factory-feedback.md): Microsoft placebo acceptance exposes wasted review; OpenClaw cost change is not matched workload; Vstack offers revision-aware claims. Current lab workflows inspected, no rollout.
+
 - [X604 frozen ATE source admission](../runs/X604-dev-001/README.md): 13 exact receipts, four contracts and local source-only projections, 15 corrupted controls denied, two tests and exact replay. Six gates after serialization-boundary fix; no interpretation or reference access. Next preregister X605 source-only typed bindings on four frozen scenes, then independently grade.
 
 - [X603 ATE metadata selection](../runs/X603-dev-001/README.md): four eligible remaining singleton tasks, one count and three minimum-set, no method label. Six gates, nine corruptions, exact replay. Next freeze public source-only X601 bindings on these four, then independently grade.
