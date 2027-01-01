@@ -1,0 +1,7 @@
+# X641 — authenticated generation terminal evidence
+
+The actual Rust workflow evaluator and effect gate ran against the shared SQLite adapter on pinned Rust 1.101.0 CPU CI. All 54 frozen materialized cases matched. Sixty reservations, 54 persisted terminal receipts, 45 synthetic effects and nine releases. All 45 invalid or unauthorized final transitions held; nine attempted immutable terminal/downgrade mutations were rejected. The independent wire encoder reproduced the persisted HMAC tags. A valid signature alone was insufficient: correctly signed wrong identity, payload, revision, issuer, status, stale generation, and absent committed observation did not permit release or retry.
+
+The [CI run](https://github.com/tjonesy10/ai-techniques/actions/runs/53168196295) also passed 1,152 prior Rust policy decisions, all 30 X639 cases (exact local Python correspondence), and all 45 X640 cases (exact previous CI correspondence). The test uses public fixture keys, an immutable trusted local provisioning boundary and one shared SQLite authority domain. It is not a proof of real cryptographic security, distributed authorization, model correctness or operational effects; no performance adoption or power claim.
+
+Next: separate authority domains, explicitly fenced read snapshots and interruption-safe reconciliation. See [protocol](../../docs/generation-terminal-receipts.md) and [receipt](receipt.json).

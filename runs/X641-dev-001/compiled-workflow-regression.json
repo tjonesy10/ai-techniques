@@ -1,0 +1,485 @@
+{
+  "backend": "actual_compiled_rust",
+  "cases": 45,
+  "peak_rss_kib": 46168,
+  "rows": [
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "approved",
+      "effects": 1,
+      "generation": 1,
+      "releases": 1,
+      "seed": 640,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "admission": "not_called",
+      "admissions": 0,
+      "case": "no_admission",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 640,
+      "statuses": []
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "incomplete",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 640,
+      "statuses": []
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "deny",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 640,
+      "statuses": []
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "verification",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 640,
+      "statuses": []
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "wrong_identity",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 640,
+      "statuses": []
+    },
+    {
+      "admission": "conflict",
+      "admissions": 0,
+      "case": "changed_graph",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 640,
+      "statuses": []
+    },
+    {
+      "admission": "conflict",
+      "admissions": 0,
+      "case": "changed_request",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 640,
+      "statuses": []
+    },
+    {
+      "admission": "hold",
+      "admissions": 0,
+      "case": "pre_revoke",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 640,
+      "statuses": []
+    },
+    {
+      "admission": "hold",
+      "admissions": 0,
+      "case": "pre_revision",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 640,
+      "statuses": []
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "late_revision",
+      "effects": 0,
+      "generation": 1,
+      "releases": 0,
+      "seed": 640,
+      "statuses": [
+        "aborted"
+      ]
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "fake_completion",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 640,
+      "statuses": []
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "retry_cap",
+      "effects": 0,
+      "generation": 2,
+      "releases": 0,
+      "seed": 640,
+      "statuses": [
+        "aborted",
+        "aborted"
+      ]
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "corrupt_job",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 640,
+      "statuses": []
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "corrupt_attempt",
+      "effects": 0,
+      "generation": 1,
+      "releases": 0,
+      "seed": 640,
+      "statuses": [
+        "pending"
+      ]
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "approved",
+      "effects": 1,
+      "generation": 1,
+      "releases": 1,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "admission": "not_called",
+      "admissions": 0,
+      "case": "no_admission",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 641,
+      "statuses": []
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "incomplete",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 641,
+      "statuses": []
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "deny",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 641,
+      "statuses": []
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "verification",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 641,
+      "statuses": []
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "wrong_identity",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 641,
+      "statuses": []
+    },
+    {
+      "admission": "conflict",
+      "admissions": 0,
+      "case": "changed_graph",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 641,
+      "statuses": []
+    },
+    {
+      "admission": "conflict",
+      "admissions": 0,
+      "case": "changed_request",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 641,
+      "statuses": []
+    },
+    {
+      "admission": "hold",
+      "admissions": 0,
+      "case": "pre_revoke",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 641,
+      "statuses": []
+    },
+    {
+      "admission": "hold",
+      "admissions": 0,
+      "case": "pre_revision",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 641,
+      "statuses": []
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "late_revision",
+      "effects": 0,
+      "generation": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "aborted"
+      ]
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "fake_completion",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 641,
+      "statuses": []
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "retry_cap",
+      "effects": 0,
+      "generation": 2,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "aborted",
+        "aborted"
+      ]
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "corrupt_job",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 641,
+      "statuses": []
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "corrupt_attempt",
+      "effects": 0,
+      "generation": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "pending"
+      ]
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "approved",
+      "effects": 1,
+      "generation": 1,
+      "releases": 1,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "admission": "not_called",
+      "admissions": 0,
+      "case": "no_admission",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 642,
+      "statuses": []
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "incomplete",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 642,
+      "statuses": []
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "deny",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 642,
+      "statuses": []
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "verification",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 642,
+      "statuses": []
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "wrong_identity",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 642,
+      "statuses": []
+    },
+    {
+      "admission": "conflict",
+      "admissions": 0,
+      "case": "changed_graph",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 642,
+      "statuses": []
+    },
+    {
+      "admission": "conflict",
+      "admissions": 0,
+      "case": "changed_request",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 642,
+      "statuses": []
+    },
+    {
+      "admission": "hold",
+      "admissions": 0,
+      "case": "pre_revoke",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 642,
+      "statuses": []
+    },
+    {
+      "admission": "hold",
+      "admissions": 0,
+      "case": "pre_revision",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 642,
+      "statuses": []
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "late_revision",
+      "effects": 0,
+      "generation": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "aborted"
+      ]
+    },
+    {
+      "admission": "not_eligible",
+      "admissions": 0,
+      "case": "fake_completion",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 642,
+      "statuses": []
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "retry_cap",
+      "effects": 0,
+      "generation": 2,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "aborted",
+        "aborted"
+      ]
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "corrupt_job",
+      "effects": 0,
+      "generation": 0,
+      "releases": 0,
+      "seed": 642,
+      "statuses": []
+    },
+    {
+      "admission": "admitted",
+      "admissions": 1,
+      "case": "corrupt_attempt",
+      "effects": 0,
+      "generation": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "pending"
+      ]
+    }
+  ],
+  "wall_s": 1.659474380000006
+}

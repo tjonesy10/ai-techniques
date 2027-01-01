@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X641 generation-bound terminal evidence](../runs/X641-dev-001/README.md): actual compiled evaluator/gate, all 54 materialized cases pass; nine authorized releases, 45 final holds, nine immutable mutation controls rejected, 75 regression rows exact, 1,152 policy rows pass. Public fixture keys and shared SQLite only. Next separate authority domains and interruption-safe reconciliation.
+
 - [X640 typed workflow admission](../runs/X640-dev-001/README.md): actual compiled evaluator and gate, 45/45 exact materialized cases, 15 admissions and reservations, three effects/releases, no unadmitted effects; 30 regression rows match local Python, 1,152 policy decisions pass. Initial fixture failure preserved. Next generation-bound authenticated terminal evidence and current read authority. No distributed proof.
 
 - [16:00 alphaXiv scan](research-scans/2027-01-01-1600.md): 20 leads, 10 hot IDs, three primary reviews. Per-loop final-token agreement is not correctness; re-read input and cyclic convergence are architecture-sensitive; DLeap separates recall from verification. No replication. Keep X640 typed admission and receipt integration as the next execution milestone.
