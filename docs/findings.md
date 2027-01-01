@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 605 |
+| `experiments` | 606 |
 | `discoveries` | 90 |
 | `runs` | 599 |
-| `preregistrations` | 605 |
+| `preregistrations` | 606 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 605 (8 planned, 61 development completed, 47 held-out completed). Runs: 599 (586 completed, 12 aborted).
+Experiments: 606 (9 planned, 61 development completed, 47 held-out completed). Runs: 599 (586 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -665,3 +665,4 @@ A negative result is retained; it is not a missing experiment.
 | X605 | D | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X601 source-addressed dispatcher and paired backdoor verifier | Source-only typed ATE bindings | completed | not recorded | RUN-X605-dev-001 |
 | X606 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | All HOLD and frozen X605 source proposals | Independent frozen ATE reference comparison | completed | not recorded | RUN-X606-dev-001 |
 | X607 | D | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without source admission | Trace-led symbolic learning source qualification | completed | not recorded | RUN-X607-dev-001 |
+| X608 | — | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without byte identity | Bounded official trace archive identity admission | planned | — | planned; no run |
