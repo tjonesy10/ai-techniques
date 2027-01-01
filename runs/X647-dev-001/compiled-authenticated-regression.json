@@ -1,0 +1,608 @@
+{
+  "backend": "actual_compiled_rust",
+  "cases": 54,
+  "peak_rss_kib": 27840,
+  "rows": [
+    {
+      "case": "correct",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 1,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "retry",
+      "effects": 1,
+      "generation": 2,
+      "receipts": 2,
+      "releases": 1,
+      "seed": 641,
+      "statuses": [
+        "aborted",
+        "committed"
+      ]
+    },
+    {
+      "case": "missing_commit",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "missing_abort",
+      "effects": 0,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "aborted"
+      ]
+    },
+    {
+      "case": "forged",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_payload",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_revision",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_issuer",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_job",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_status",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "stale_generation",
+      "effects": 1,
+      "generation": 2,
+      "receipts": 2,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "aborted",
+        "committed"
+      ]
+    },
+    {
+      "case": "malformed",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "read_revoked",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "write_revoked",
+      "effects": 0,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "aborted"
+      ]
+    },
+    {
+      "case": "revision_changed",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "missing_observation",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 0,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "pending_signed",
+      "effects": 0,
+      "generation": 1,
+      "receipts": 0,
+      "releases": 0,
+      "seed": 641,
+      "statuses": [
+        "pending"
+      ]
+    },
+    {
+      "case": "terminal_mutation",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 1,
+      "seed": 641,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "correct",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 1,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "retry",
+      "effects": 1,
+      "generation": 2,
+      "receipts": 2,
+      "releases": 1,
+      "seed": 642,
+      "statuses": [
+        "aborted",
+        "committed"
+      ]
+    },
+    {
+      "case": "missing_commit",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "missing_abort",
+      "effects": 0,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "aborted"
+      ]
+    },
+    {
+      "case": "forged",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_payload",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_revision",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_issuer",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_job",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_status",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "stale_generation",
+      "effects": 1,
+      "generation": 2,
+      "receipts": 2,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "aborted",
+        "committed"
+      ]
+    },
+    {
+      "case": "malformed",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "read_revoked",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "write_revoked",
+      "effects": 0,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "aborted"
+      ]
+    },
+    {
+      "case": "revision_changed",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "missing_observation",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 0,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "pending_signed",
+      "effects": 0,
+      "generation": 1,
+      "receipts": 0,
+      "releases": 0,
+      "seed": 642,
+      "statuses": [
+        "pending"
+      ]
+    },
+    {
+      "case": "terminal_mutation",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 1,
+      "seed": 642,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "correct",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 1,
+      "seed": 643,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "retry",
+      "effects": 1,
+      "generation": 2,
+      "receipts": 2,
+      "releases": 1,
+      "seed": 643,
+      "statuses": [
+        "aborted",
+        "committed"
+      ]
+    },
+    {
+      "case": "missing_commit",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "missing_abort",
+      "effects": 0,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "aborted"
+      ]
+    },
+    {
+      "case": "forged",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_payload",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_revision",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_issuer",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_job",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "wrong_status",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "stale_generation",
+      "effects": 1,
+      "generation": 2,
+      "receipts": 2,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "aborted",
+        "committed"
+      ]
+    },
+    {
+      "case": "malformed",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "read_revoked",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "write_revoked",
+      "effects": 0,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "aborted"
+      ]
+    },
+    {
+      "case": "revision_changed",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "missing_observation",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 0,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "committed"
+      ]
+    },
+    {
+      "case": "pending_signed",
+      "effects": 0,
+      "generation": 1,
+      "receipts": 0,
+      "releases": 0,
+      "seed": 643,
+      "statuses": [
+        "pending"
+      ]
+    },
+    {
+      "case": "terminal_mutation",
+      "effects": 1,
+      "generation": 1,
+      "receipts": 1,
+      "releases": 1,
+      "seed": 643,
+      "statuses": [
+        "committed"
+      ]
+    }
+  ],
+  "wall_s": 2.0594058639999986
+}

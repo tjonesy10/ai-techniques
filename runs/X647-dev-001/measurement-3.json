@@ -1,0 +1,1452 @@
+{
+  "arm": "graph",
+  "cases": 60,
+  "cpu_s": 3.443472,
+  "record": "X647_measurement",
+  "repeat": 1,
+  "rows": [
+    {
+      "actual_exit": 0,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "identical",
+      "model": "dory1",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 2,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "unrelated",
+      "model": "dory1",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "ambiguous",
+      "model": "dory1",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "value_changed",
+      "model": "dory1",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "operand_order",
+      "model": "dory1",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "revoked",
+      "model": "dory1",
+      "out": "hold",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "source_missing",
+      "model": "dory1",
+      "out": "hold_unavailable",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 1,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "crash_before",
+      "model": "dory1",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": true,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "publisher_first",
+      "model": "dory1",
+      "out": "first",
+      "publications": 1,
+      "replay": "hold_source",
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "legacy_bypass",
+      "model": "dory1",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "identical",
+      "model": "dory1",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 2,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "unrelated",
+      "model": "dory1",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "ambiguous",
+      "model": "dory1",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "value_changed",
+      "model": "dory1",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "operand_order",
+      "model": "dory1",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "revoked",
+      "model": "dory1",
+      "out": "hold",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "source_missing",
+      "model": "dory1",
+      "out": "hold_unavailable",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 1,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "crash_before",
+      "model": "dory1",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": true,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "publisher_first",
+      "model": "dory1",
+      "out": "first",
+      "publications": 1,
+      "replay": "hold_source",
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "legacy_bypass",
+      "model": "dory1",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "identical",
+      "model": "dory1",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 2,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "unrelated",
+      "model": "dory1",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "ambiguous",
+      "model": "dory1",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "value_changed",
+      "model": "dory1",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "operand_order",
+      "model": "dory1",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "revoked",
+      "model": "dory1",
+      "out": "hold",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "source_missing",
+      "model": "dory1",
+      "out": "hold_unavailable",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 1,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "crash_before",
+      "model": "dory1",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": true,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "publisher_first",
+      "model": "dory1",
+      "out": "first",
+      "publications": 1,
+      "replay": "hold_source",
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "legacy_bypass",
+      "model": "dory1",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "identical",
+      "model": "inkling3",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 2,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "unrelated",
+      "model": "inkling3",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "ambiguous",
+      "model": "inkling3",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "value_changed",
+      "model": "inkling3",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "operand_order",
+      "model": "inkling3",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "revoked",
+      "model": "inkling3",
+      "out": "hold",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "source_missing",
+      "model": "inkling3",
+      "out": "hold_unavailable",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 1,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "crash_before",
+      "model": "inkling3",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": true,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "publisher_first",
+      "model": "inkling3",
+      "out": "first",
+      "publications": 1,
+      "replay": "hold_source",
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "legacy_bypass",
+      "model": "inkling3",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "identical",
+      "model": "inkling3",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 2,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "unrelated",
+      "model": "inkling3",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "ambiguous",
+      "model": "inkling3",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "value_changed",
+      "model": "inkling3",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "operand_order",
+      "model": "inkling3",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "revoked",
+      "model": "inkling3",
+      "out": "hold",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "source_missing",
+      "model": "inkling3",
+      "out": "hold_unavailable",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 1,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "crash_before",
+      "model": "inkling3",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": true,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "publisher_first",
+      "model": "inkling3",
+      "out": "first",
+      "publications": 1,
+      "replay": "hold_source",
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "legacy_bypass",
+      "model": "inkling3",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "identical",
+      "model": "inkling3",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 2,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "unrelated",
+      "model": "inkling3",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "ambiguous",
+      "model": "inkling3",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "value_changed",
+      "model": "inkling3",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "operand_order",
+      "model": "inkling3",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "revoked",
+      "model": "inkling3",
+      "out": "hold",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "source_missing",
+      "model": "inkling3",
+      "out": "hold_unavailable",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 1,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "crash_before",
+      "model": "inkling3",
+      "out": "first",
+      "publications": 1,
+      "replay": "replay",
+      "source_generation": 1
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": 1,
+      "certificates": 1,
+      "contention": true,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "publisher_first",
+      "model": "inkling3",
+      "out": "first",
+      "publications": 1,
+      "replay": "hold_source",
+      "source_generation": 2
+    },
+    {
+      "actual_exit": 0,
+      "certificate_generation": null,
+      "certificates": 0,
+      "contention": false,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "legacy_bypass",
+      "model": "inkling3",
+      "out": "hold_source",
+      "publications": 0,
+      "replay": null,
+      "source_generation": 1
+    }
+  ],
+  "traces": [
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ],
+    [
+      "provision",
+      "admit",
+      "reserve",
+      "commit",
+      "observe",
+      "settle"
+    ]
+  ],
+  "wall_s": 4.477430212000002
+}

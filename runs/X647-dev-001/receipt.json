@@ -1,0 +1,70 @@
+{
+  "checks_run": 53182229854,
+  "ci_job": 164688354892,
+  "ci_run": 53182229757,
+  "implementation_commit": "c6ec72390ef1244b175c64fc4a704cf0a29c28cb",
+  "initial_failure_run": 53182103659,
+  "metrics": {
+    "cases": 240,
+    "direct_control_held": 1,
+    "gates": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "graph_adopted": false,
+    "graph_controls_held": 8,
+    "graph_cpu_savings": 0.05524348591463013,
+    "graph_validation_cpu_s": 2.2693250999999746e-06,
+    "measurements": [
+      {
+        "arm": "direct",
+        "cases": 60,
+        "cpu_s": 3.355396999999999,
+        "record": "X647_measurement",
+        "repeat": 0,
+        "wall_s": 4.434627255999999
+      },
+      {
+        "arm": "graph",
+        "cases": 60,
+        "cpu_s": 3.1104909999999997,
+        "record": "X647_measurement",
+        "repeat": 0,
+        "wall_s": 4.142911599000001
+      },
+      {
+        "arm": "graph",
+        "cases": 60,
+        "cpu_s": 3.443472,
+        "record": "X647_measurement",
+        "repeat": 1,
+        "wall_s": 4.477430212000002
+      },
+      {
+        "arm": "direct",
+        "cases": 60,
+        "cpu_s": 3.5818010000000005,
+        "record": "X647_measurement",
+        "repeat": 1,
+        "wall_s": 6.459659302999995
+      }
+    ],
+    "median_cpu_s": {
+      "direct": 3.4685989999999998,
+      "graph": 3.2769814999999998
+    },
+    "regression_rows": 288,
+    "routing_source_bytes": {
+      "compile_edges": 657,
+      "direct": 192,
+      "graph": 396
+    },
+    "rust_policy_rows": 1152
+  },
+  "registered_protocol_commit": "ec1deaceb1684dca6d39d8f7fe844b59d433fdb9",
+  "scope": "Local trusted fixture; repeated prior X646 workload, not upstream PocketFlow or independent external holdout."
+}

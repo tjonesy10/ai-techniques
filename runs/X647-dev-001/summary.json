@@ -1,0 +1,74 @@
+{
+  "backend": "actual_compiled_rust",
+  "cases": 240,
+  "controls": [
+    {
+      "callbacks": [],
+      "control": "duplicate",
+      "status": "hold"
+    },
+    {
+      "callbacks": [],
+      "control": "missing",
+      "status": "hold"
+    },
+    {
+      "callbacks": [],
+      "control": "unknown_node",
+      "status": "hold"
+    },
+    {
+      "callbacks": [],
+      "control": "cycle",
+      "status": "hold"
+    },
+    {
+      "callbacks": [],
+      "control": "early_terminal",
+      "status": "hold"
+    },
+    {
+      "callbacks": [],
+      "control": "skipped",
+      "status": "hold"
+    },
+    {
+      "callbacks": [],
+      "control": "wrong_label",
+      "status": "hold"
+    },
+    {
+      "callbacks": [
+        "provision",
+        "admit",
+        "reserve",
+        "commit"
+      ],
+      "control": "graph_unexpected_action",
+      "status": "hold"
+    },
+    {
+      "callbacks": [
+        "provision",
+        "admit",
+        "reserve",
+        "commit"
+      ],
+      "control": "direct_unexpected_action",
+      "status": "hold"
+    }
+  ],
+  "graph_adopted": false,
+  "graph_cpu_savings": 0.05524348591463013,
+  "graph_validation_cpu_s": 2.2693250999999746e-06,
+  "median_cpu_s": {
+    "direct": 3.4685989999999998,
+    "graph": 3.2769814999999998
+  },
+  "record": "X647_summary",
+  "routing_source_bytes": {
+    "compile_edges": 657,
+    "direct": 192,
+    "graph": 396
+  }
+}
