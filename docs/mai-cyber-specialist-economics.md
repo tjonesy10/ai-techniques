@@ -1,0 +1,11 @@
+# Specialist model economics: Microsoft MAI Cyber 2 Flash
+
+Reviewed January 1, 2027. Primary sources: [December 31 Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/) and [November 17 Microsoft AI announcement](https://microsoft.ai/news/introducing-mai-cyber-2-flash/). Relevant to [tiny-model improvement](tiny-model-improvement.md), [efficiency](efficiency-cost.md), and [verified compound runtime](verified-compound-ai-spec.md).
+
+Microsoft reports an internal defensive code-review evaluation where its specialist reached 85.14% recall versus 90.70% for the named frontier comparator at approximately 11% of model inference expenditure. At equal task count this corresponds arithmetically to roughly 8.5 times as many recalled known defects per inference dollar (0.8514 / 0.9070 / 0.11). This is an illustrative cost-normalized ratio on the reported test, not a measured whole-system cost, a price guarantee, or an assurance of equal quality. The 5% figure in the blog incorporates a limited promotion; do not use it as a durable baseline. Parameter count, training cost and resulting false-positive/review burden are not established by that comparison.
+
+The earlier announcement reports another favorable task-specific quality/cost comparison but discloses removal of 92/905 examples that shared projects and reports with training data; retained 813 examples were used for every comparator. This is a useful example of why source-family leakage must be declared rather than hiding it behind benchmark names.
+
+**Transfer to our non-security research:** Compare a narrow text/structured-data specialist, deterministic rules, general model and combined reviewer on the same unseen task families. Track verified accepted outputs, failure/abstention, unique contribution of each component, total inference and orchestration cost, human-review time, and robustness to ambiguous or shifted inputs. Distinguish price from compute and task success from dependable authority. Use only benign offline software-correctness and read-only business-data tasks in this lab; no live security testing, exploit generation, external actions or additional spending.
+
+No model run, architecture inference, independent benchmark replication or economic forecast was performed.
