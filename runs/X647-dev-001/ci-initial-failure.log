@@ -1,0 +1,16 @@
+2027-01-01T18:40:49.5094789Z ##[group]Run timeout 120s python3 -m tools.x646_atomic_source_publication "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate"
+2027-01-01T18:40:49.5096003Z [36;1mtimeout 120s python3 -m tools.x646_atomic_source_publication "$PWD/runtime/verified/target/debug/evaluate" "$PWD/runtime/verified/target/debug/effect_gate"[0m
+2027-01-01T18:40:50.3913778Z Traceback (most recent call last):
+2027-01-01T18:40:50.3917706Z   File "<frozen runpy>", line 198, in _run_module_as_main
+2027-01-01T18:40:50.3918320Z   File "<frozen runpy>", line 88, in _run_code
+2027-01-01T18:40:50.3919156Z   File "/home/runner/work/ai-techniques/ai-techniques/tools/x646_atomic_source_publication.py", line 117, in <module>
+2027-01-01T18:40:50.3919959Z     else:main(*sys.argv[1:])
+2027-01-01T18:40:50.3920286Z          ~~~~^^^^^^^^^^^^^^^
+2027-01-01T18:40:50.3921019Z   File "/home/runner/work/ai-techniques/ai-techniques/tools/x646_atomic_source_publication.py", line 106, in main
+2027-01-01T18:40:50.3921953Z     rows.append(scenario(folder,base,model,labels,mode,evaluator,gate))
+2027-01-01T18:40:50.3922547Z                 ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2027-01-01T18:40:50.3923356Z   File "/home/runner/work/ai-techniques/ai-techniques/tools/x646_atomic_source_publication.py", line 89, in scenario
+2027-01-01T18:40:50.3924334Z     assert json.loads(src_points)==(ambiguous if mode=="publisher_first" else points)
+2027-01-01T18:40:50.3924925Z                                     ^^^^^^^^^
+2027-01-01T18:40:50.3925352Z NameError: name 'ambiguous' is not defined
+2027-01-01T18:40:50.4130303Z ##[error]Process completed with exit code 1.

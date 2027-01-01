@@ -29,9 +29,9 @@ def scenario(folder,base,model,labels,mode,evaluator,gate,runner=direct,trace_si
         evidence=observe(p,k,1)
         return OK
     question=original;generation=1;points=base
-    replay=None;conflict=False;exits=0;out=None
+    replay=None;conflict=False;exits=0;out=None;ambiguous=None
     def settle():
-        nonlocal question,generation,points,replay,conflict,exits,out
+        nonlocal question,generation,points,replay,conflict,exits,out,ambiguous
         if mode in ("unrelated","ambiguous","value_changed","operand_order"):
             _,_,question,points,_=intent.scenario(base,model,labels,mode)
             if mode!="operand_order":source.update(s,points);generation=2
