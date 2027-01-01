@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 648 |
 | `discoveries` | 90 |
-| `runs` | 641 |
+| `runs` | 642 |
 | `preregistrations` | 648 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 648 (9 planned, 61 development completed, 47 held-out completed). Runs: 641 (628 completed, 12 aborted).
+Experiments: 648 (8 planned, 61 development completed, 47 held-out completed). Runs: 642 (629 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -707,4 +707,4 @@ A negative result is retained; it is not a missing experiment.
 | X647 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X646 direct stage sequence with actual Rust and SQLite | Bounded graph versus direct claim execution | completed | not recorded | RUN-X647-dev-001 |
 | X648 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Existing aggregate-only checked claim compiler | Historical inference receipt binding | completed | not recorded | RUN-X648-dev-001 |
 | X649 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X646 source-only publication | Atomic inference evidence publication | completed | not recorded | RUN-X649-dev-001 |
-| X650 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Current report projection validation and X649 local source fence | Atomic event-bound analytics publication | planned | — | planned; no run |
+| X650 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Current report projection validation and X649 local source fence | Atomic event-bound analytics publication | completed | not recorded | RUN-X650-dev-001 |

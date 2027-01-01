@@ -1,0 +1,9 @@
+# X650: atomic event-bound analytics publication
+
+[Protocol](../../docs/atomic-report-provenance.md) | [Actual Rust CI](https://github.com/tjonesy10/ai-techniques/actions/runs/53192133751) | [Materialized cases](compiled-report.json)
+
+Actual compiled Rust/SQLite completed all 112 cases across four W0 seeds and two report types (volume and order count). Projection-only validation published all 32 claims, including 24 invalid provenance substitutions. Event-bound validation published eight intact reports, rejected all 24 equal-value projection rewrites, coherent event rewrites and missing requirement events, and passed 48 additional controls: 24 publications and 24 holds. In total, 32 bound publications and 48 holds. Eight actual child exits recovered without partial publication; eight competing source writers encountered genuine SQLite lock contention; all eight subsequent replays after source mutation held. No provider releases. Every report was checked against the independent W0 oracle before controlled mutation; certificates, SQLite integrity and foreign keys were checked.
+
+This establishes a local transaction-bound distinction between equal answers and unchanged admitted evidence. Event identity is pinned at admission, not independently signed; trusted fixture/database assumptions and local lock order limit the claim. No distributed guarantee, employer data, live effects or inference. X650 completed in 4.952 wall seconds; no performance adoption claim. All 390 prior integration rows and 240 repeated graph rows match, and 1,152 finite policy rows pass. The implementation-freeze checks workflow also passed.
+
+Next: specify a small formal provenance/publication model and connect it to a different real read-only contract, including the limits of admission before and after alteration.

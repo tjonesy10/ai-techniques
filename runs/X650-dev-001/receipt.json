@@ -1,0 +1,33 @@
+{
+  "metrics": {
+    "gates": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "cases": 112,
+    "legacy_publications": 32,
+    "legacy_invalid_publications": 24,
+    "bound_publications": 32,
+    "bound_holds": 48,
+    "provenance_corruptions_held": 24,
+    "actual_exits": 8,
+    "contention": 8,
+    "post_mutation_replay_holds": 8,
+    "provider_releases": 0,
+    "regression_matches": 390,
+    "graph_replay_matches": 240,
+    "rust_policy_rows": 1152,
+    "wall_s": 4.951788633999996
+  },
+  "ci_run": 53192133751,
+  "ci_job": 164719698025,
+  "implementation_commit": "31fc99c0e4eda9dd2cb693a8b693ca193f0ef188",
+  "registered_protocol_commit": "74edd4562a1a44e8251bc9ebe8db3676c89372b8",
+  "scope": "Synthetic W0 local trusted event projection and immutable admission; no external authority or distributed guarantee.",
+  "checks_run": 53192133755,
+  "checks_conclusion": "success"
+}

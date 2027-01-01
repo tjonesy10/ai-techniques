@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X650 atomic event-bound analytics publication](../runs/X650-dev-001/README.md): 112 actual compiled Rust/SQLite cases; event binding held all 24 equal-value or missing-event provenance corruptions, 32 bound publications/48 holds, eight exits and eight lock conflicts. All 390 prior integration rows, 240 graph rows and 1,152 policy rows pass. Local synthetic W0; next formal provenance boundary and distinct read-only contract.
+
 - [20:00 alphaXiv scan](research-scans/2027-01-01-2000.md): 23 leads, 10 hot handles, three primary reviews. Pinvice separates volatile and persistent state; Living Loops misses preregistered predictive thresholds; amnesic relay has observational, not matched causal evidence. X650 transfers evidence binding to W0 analytics.
 
 - [X649 atomic inference evidence publication](../runs/X649-dev-001/README.md): 102 actual compiled Rust/SQLite cases; 24 invalid source-only publications withheld, 30 bound publications, 42 holds, 12 real exits recovered and six observed source-lock conflicts. 288 prior rows and 240 repeated graph rows match; 1,152 policy rows pass. Next different real durable contract and source admission; no independent scientific authentication.
