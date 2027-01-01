@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 641 |
 | `discoveries` | 90 |
-| `runs` | 634 |
+| `runs` | 635 |
 | `preregistrations` | 641 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 641 (9 planned, 61 development completed, 47 held-out completed). Runs: 634 (621 completed, 12 aborted).
+Experiments: 641 (8 planned, 61 development completed, 47 held-out completed). Runs: 635 (622 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -700,4 +700,4 @@ A negative result is retained; it is not a missing experiment.
 | X640 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness | X639 generation-only plus independent materialized SQLite outcome oracle | Actual typed workflow admission bound to durable generation | completed | not recorded | RUN-X640-dev-001 |
 | X641 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness | X640 typed workflow and X639 exact generation policy; independent materialized oracle | Authenticated generation-bound terminal evidence | completed | not recorded | RUN-X641-dev-001 |
 | X642 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness | X641 single shared authority plus independent two-file materialized oracle | Split provider and consumer generation publication | completed | not recorded | RUN-X642-dev-001 |
-| X643 | — | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness | X642 locked split release and cached-grant counterfactual | Explicit authority revocation interleavings | planned | — | planned; no run |
+| X643 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness | X642 locked split release and cached-grant counterfactual | Explicit authority revocation interleavings | completed | not recorded | RUN-X643-dev-001 |

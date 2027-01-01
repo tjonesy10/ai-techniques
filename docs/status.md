@@ -1,5 +1,6 @@
 # Current state and next work
 
+- [X643 explicit authority interleavings](../runs/X643-dev-001/README.md): actual Rust CI 24/24; 15 unavailable holds, nine authority holds, three observed lock-contention events, six historical publications. 174 prior cases match and 1,152 policy rows pass. Local-only. Next integrate a bounded real read-only research workload.
 - [X642 split provider-consumer publication](../runs/X642-dev-001/README.md): actual compiled evaluator and gate, 45/45 two-store outcomes, 21 consumer publications, no provider releases, nine actual process exits and three two-process contests. 129 regressions and 1,152 policy rows pass. Local shared lock assumption, no distributed guarantee. Next revocation interleaving and unavailable authority.
 
 - [X641 generation-bound terminal evidence](../runs/X641-dev-001/README.md): actual compiled evaluator/gate, all 54 materialized cases pass; nine authorized releases, 45 final holds, nine immutable mutation controls rejected, 75 regression rows exact, 1,152 policy rows pass. Public fixture keys and shared SQLite only. Next separate authority domains and interruption-safe reconciliation.
