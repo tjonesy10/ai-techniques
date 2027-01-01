@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X646 atomic source and authority publication](../runs/X646-dev-001/README.md): actual Rust CI 60/60, 24 certified local publications, 36 holds, six child exits recovered, six observed source lock conflicts and six legacy-path bypasses withheld. All 228 prior rows identical and 1,152 policy rows pass. Local-only; next compare direct composition with minimal graph routing.
+
 - [PocketFlow source review](research-scans/2027-01-01-pocketflow.md): Python core is a minimal graph runner; Rust variant adds typed states but still maps routes to strings and returns mutable-context results. Neither inspected core supplies the durable effect and authority guarantees. Compare minimal graph composition to direct state machine after X645 atomic revision fencing; no upstream execution or adoption.
 
 - [X645 current source-universe revalidation](../runs/X645-dev-001/README.md): 54/54 controlled cases, selected-row compiler 18 false releases and whole snapshot six false holds. All six gates, five repeats and four malformed controls pass; no operational release. Next bind re-resolution to atomic current generation and authority at durable publication.

@@ -1,0 +1,199 @@
+{
+  "backend": "actual_compiled_rust",
+  "cases": 24,
+  "rows": [
+    {
+      "case": "revoked_before",
+      "contention": false,
+      "out": "hold",
+      "publications": 0,
+      "seed": 643,
+      "stale_mutant": true
+    },
+    {
+      "case": "publisher_first",
+      "contention": true,
+      "out": "hold",
+      "publications": 1,
+      "seed": 643,
+      "stale_mutant": false
+    },
+    {
+      "case": "provider_locked",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 643,
+      "stale_mutant": false
+    },
+    {
+      "case": "consumer_locked",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 643,
+      "stale_mutant": false
+    },
+    {
+      "case": "provider_missing",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 643,
+      "stale_mutant": false
+    },
+    {
+      "case": "consumer_missing",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 643,
+      "stale_mutant": false
+    },
+    {
+      "case": "provider_bad_schema",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 643,
+      "stale_mutant": false
+    },
+    {
+      "case": "replay_revoked",
+      "contention": false,
+      "out": "hold",
+      "publications": 1,
+      "seed": 643,
+      "stale_mutant": true
+    },
+    {
+      "case": "revoked_before",
+      "contention": false,
+      "out": "hold",
+      "publications": 0,
+      "seed": 644,
+      "stale_mutant": true
+    },
+    {
+      "case": "publisher_first",
+      "contention": true,
+      "out": "hold",
+      "publications": 1,
+      "seed": 644,
+      "stale_mutant": false
+    },
+    {
+      "case": "provider_locked",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 644,
+      "stale_mutant": false
+    },
+    {
+      "case": "consumer_locked",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 644,
+      "stale_mutant": false
+    },
+    {
+      "case": "provider_missing",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 644,
+      "stale_mutant": false
+    },
+    {
+      "case": "consumer_missing",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 644,
+      "stale_mutant": false
+    },
+    {
+      "case": "provider_bad_schema",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 644,
+      "stale_mutant": false
+    },
+    {
+      "case": "replay_revoked",
+      "contention": false,
+      "out": "hold",
+      "publications": 1,
+      "seed": 644,
+      "stale_mutant": true
+    },
+    {
+      "case": "revoked_before",
+      "contention": false,
+      "out": "hold",
+      "publications": 0,
+      "seed": 645,
+      "stale_mutant": true
+    },
+    {
+      "case": "publisher_first",
+      "contention": true,
+      "out": "hold",
+      "publications": 1,
+      "seed": 645,
+      "stale_mutant": false
+    },
+    {
+      "case": "provider_locked",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 645,
+      "stale_mutant": false
+    },
+    {
+      "case": "consumer_locked",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 645,
+      "stale_mutant": false
+    },
+    {
+      "case": "provider_missing",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 645,
+      "stale_mutant": false
+    },
+    {
+      "case": "consumer_missing",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 645,
+      "stale_mutant": false
+    },
+    {
+      "case": "provider_bad_schema",
+      "contention": false,
+      "out": "hold_unavailable",
+      "publications": 0,
+      "seed": 645,
+      "stale_mutant": false
+    },
+    {
+      "case": "replay_revoked",
+      "contention": false,
+      "out": "hold",
+      "publications": 1,
+      "seed": 645,
+      "stale_mutant": true
+    }
+  ],
+  "wall_s": 3.405858075999994
+}

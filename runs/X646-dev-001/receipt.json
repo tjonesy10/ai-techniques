@@ -1,0 +1,118 @@
+{
+  "checks_run": 53181430410,
+  "ci_job": 164685832034,
+  "ci_run": 53181430368,
+  "implementation_commit": "e4eb42bba7a699013a55a74e35f580fbbcefd59b",
+  "metrics": {
+    "actual_child_exits": 6,
+    "cases": 60,
+    "gates": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "holds": 36,
+    "legacy_bypass_holds": 6,
+    "modes": {
+      "ambiguous": {
+        "cases": 6,
+        "conflicts": 0,
+        "exits": 0,
+        "outputs": {
+          "hold_source": 6
+        },
+        "publications": 0
+      },
+      "crash_before": {
+        "cases": 6,
+        "conflicts": 0,
+        "exits": 6,
+        "outputs": {
+          "first": 6
+        },
+        "publications": 6
+      },
+      "identical": {
+        "cases": 6,
+        "conflicts": 0,
+        "exits": 0,
+        "outputs": {
+          "first": 6
+        },
+        "publications": 6
+      },
+      "legacy_bypass": {
+        "cases": 6,
+        "conflicts": 0,
+        "exits": 0,
+        "outputs": {
+          "hold_source": 6
+        },
+        "publications": 0
+      },
+      "operand_order": {
+        "cases": 6,
+        "conflicts": 0,
+        "exits": 0,
+        "outputs": {
+          "hold_source": 6
+        },
+        "publications": 0
+      },
+      "publisher_first": {
+        "cases": 6,
+        "conflicts": 6,
+        "exits": 0,
+        "outputs": {
+          "first": 6
+        },
+        "publications": 6
+      },
+      "revoked": {
+        "cases": 6,
+        "conflicts": 0,
+        "exits": 0,
+        "outputs": {
+          "hold": 6
+        },
+        "publications": 0
+      },
+      "source_missing": {
+        "cases": 6,
+        "conflicts": 0,
+        "exits": 0,
+        "outputs": {
+          "hold_unavailable": 6
+        },
+        "publications": 0
+      },
+      "unrelated": {
+        "cases": 6,
+        "conflicts": 0,
+        "exits": 0,
+        "outputs": {
+          "first": 6
+        },
+        "publications": 6
+      },
+      "value_changed": {
+        "cases": 6,
+        "conflicts": 0,
+        "exits": 0,
+        "outputs": {
+          "hold_source": 6
+        },
+        "publications": 0
+      }
+    },
+    "publications": 24,
+    "regression_rows": 228,
+    "rust_policy_rows": 1152,
+    "source_lock_conflicts": 6,
+    "wall_s": 4.458846743999992
+  },
+  "scope": "Local SQLite fixture; no distributed guarantee, no operational releases or new inference."
+}
