@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X618 trace-led residual learning](../runs/X618-dev-001/README.md): six integrity gates, 25,470 chronological repair predictions, suffix 19,366 (76.03%); targeted 294 vs uniform 112 proposed rules, zero calibration admissions both, unchanged exact predictions and adoption false. Keep suffix. Do not retune on scored repair/assessment; investigate fit-only error strata and new source/split before further learning.
+
 - [X617 source-isolated prefixes](../runs/X617-dev-001/README.md): all six gates, exact cohort replay; 256,117 fit and 25,470 repair adjacent labels counted, no assessment sequence captured, no raw rows or scores. 108.097 CPU s and four regression tests. Next preregister fit-only baselines and matched trace-led residual repair; freeze before assessment.
 
 - [X611 chronological cohorts](../runs/X611-dev-001/README.md): all six gates; 20,590 fit, 2,510 repair, 12,957 assessment document groups and 40,292 quarantined (ties/crossing). All membership hashes replay; four regressions. No labels or scores. Next freeze fit/repair-only prefix extraction and grammar before reading outcome labels; keep assessment unavailable to discovery.

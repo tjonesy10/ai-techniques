@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 615 |
+| `experiments` | 616 |
 | `discoveries` | 90 |
-| `runs` | 609 |
-| `preregistrations` | 615 |
+| `runs` | 610 |
+| `preregistrations` | 616 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 615 (8 planned, 61 development completed, 47 held-out completed). Runs: 609 (596 completed, 12 aborted).
+Experiments: 616 (8 planned, 61 development completed, 47 held-out completed). Runs: 610 (597 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -675,3 +675,4 @@ A negative result is retained; it is not a missing experiment.
 | X615 | D | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Rust pinned receipt implementation with matched defect variant and contract | Independent Rust/Blood agent repair pilot | completed | not recorded | RUN-X615-dev-001 |
 | X616 | D | — | Q04 Critical thinking; Q06 Continual learning; Q10 Trust and control; Q13 Compu… | Rust pinned receipt implementation with matched defect variant and contract | Cache-corrected fresh matched Rust/Blood agent repair pilot | completed | not recorded | RUN-X616-dev-001 |
 | X617 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X610 strict census and X611 chronological whole-document memberships; independent count formula | Source-isolated chronological next-event prefix admission | completed | not recorded | RUN-X617-dev-001 |
+| X618 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | Global/last/suffix/typed/fixed categorical tree; uniform 2048 proposal labels | Trace-led residual next-event learning against uniform mining | completed | not recorded | RUN-X618-dev-001 |
