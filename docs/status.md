@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X609 diagnostic ordering](../runs/X609-dev-001/README.md): matched clean/doc/regenerated and stale findings; only one timed negative (58% faster); source-vs-published-copy SVG fixture attribution error stops oracle, all six adoption gates false. No CI changes. Next separate preregistration for corrected fresh source/site-copy mutations. BPI streaming census remains next data step.
+
 - [Trace-led symbolic learning](trace-led-symbolic-learning.md): ten targeted discovery angles and Sol 6.2 xhigh synthesis select real purchase-to-pay next-event learning from errors, with strong cheap baselines and case-disjoint time splits. [X607](../runs/X607-dev-001/README.md) six metadata gates pass: DataCite/repository version 1 and CC BY 4.0 agree, original 728,558,522-byte XES and reported MD5 pinned. No source rows or archive identity verification. [X608](../runs/X608-dev-001/README.md) official 16.9 MB gzip expands to exact publisher 728,558,522 bytes and MD5; independent decoder agrees SHA-256, all six gates, three regressions. Next preregister strict streaming shape census and case/time splits; no rows interpreted or model result.
 
 - [02:00 alphaXiv scan](research-scans/2027-01-01-0200.md): heuristic calibration economics depend on horizon; fixed loop residual replacement improves NLL with overhead; recurrent shortcut robustness depends on semantic definitions, label order and training origin. Primary reported evidence, no reproduction. Next trace-led symbolic learning.

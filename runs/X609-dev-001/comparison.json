@@ -1,0 +1,1339 @@
+{
+  "base": "fb5c6ad442e09352f82112a609c56dd173cf2d09",
+  "started_at": "2027-01-01T02:49:17.180399+00:00",
+  "python": "3.12.16",
+  "fixtures": [
+    {
+      "name": "clean",
+      "expected": null,
+      "changed_hashes": {},
+      "setup_wall_s": 0.16932087899999715,
+      "setup_cpu_s": 0.16864400000000002,
+      "oracle": [
+        {
+          "check": "corpus",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.3083662029999914,
+          "cpu_s": 0.3076049999999999
+        },
+        {
+          "check": "resources",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.04913684100000637,
+          "cpu_s": 0.048628000000000116
+        },
+        {
+          "check": "preregistrations",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.20551547200000186,
+          "cpu_s": 0.20487699999999998
+        },
+        {
+          "check": "findings",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.2940592249999838,
+          "cpu_s": 0.2935669999999999
+        },
+        {
+          "check": "frontier",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.18853062800002363,
+          "cpu_s": 0.18789299999999987
+        },
+        {
+          "check": "site",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.2962243479999813,
+          "cpu_s": 0.29454000000000047
+        },
+        {
+          "check": "markdown",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.980872464000015,
+          "cpu_s": 0.9773369999999999
+        },
+        {
+          "check": "unit",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.2848799719999988,
+          "cpu_s": 0.20033199999999995
+        }
+      ],
+      "oracle_valid": true,
+      "pairs": [
+        {
+          "repeat": 0,
+          "baseline": [
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.33283640600001263,
+              "cpu_s": 0.33176099999999975
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.059409358999999995,
+              "cpu_s": 0.05883399999999961
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.23157706099999587,
+              "cpu_s": 0.23105300000000017
+            },
+            {
+              "check": "findings",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.3924246390000121,
+              "cpu_s": 0.39110900000000015
+            },
+            {
+              "check": "frontier",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.19257627100000718,
+              "cpu_s": 0.18889900000000015
+            },
+            {
+              "check": "site",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.2091986800000143,
+              "cpu_s": 0.20769400000000005
+            },
+            {
+              "check": "markdown",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.8050935619999962,
+              "cpu_s": 0.8035819999999996
+            },
+            {
+              "check": "unit",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.24980711500001007,
+              "cpu_s": 0.16237700000000022
+            }
+          ],
+          "candidate": [
+            {
+              "check": "findings",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.3189501790000122,
+              "cpu_s": 0.318511
+            },
+            {
+              "check": "frontier",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.13989348699999482,
+              "cpu_s": 0.13733899999999988
+            },
+            {
+              "check": "site",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.21699432400001228,
+              "cpu_s": 0.2164229999999998
+            },
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.3179083539999965,
+              "cpu_s": 0.31730000000000125
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.045237641999989364,
+              "cpu_s": 0.04488999999999965
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.18553036099999076,
+              "cpu_s": 0.1847789999999998
+            },
+            {
+              "check": "markdown",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 1.2553948409999975,
+              "cpu_s": 1.2510250000000003
+            },
+            {
+              "check": "unit",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.3228454030000023,
+              "cpu_s": 0.24610599999999927
+            }
+          ]
+        },
+        {
+          "repeat": 1,
+          "candidate": [
+            {
+              "check": "findings",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.3979658500000198,
+              "cpu_s": 0.3976349999999993
+            },
+            {
+              "check": "frontier",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.16071858699999098,
+              "cpu_s": 0.159733000000001
+            },
+            {
+              "check": "site",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.2921957949999978,
+              "cpu_s": 0.29034099999999974
+            },
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.3580748560000018,
+              "cpu_s": 0.35762300000000025
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.1521249399999931,
+              "cpu_s": 0.15138800000000074
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.40365562100001284,
+              "cpu_s": 0.4024029999999996
+            },
+            {
+              "check": "markdown",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.8102628960000118,
+              "cpu_s": 0.8093809999999984
+            },
+            {
+              "check": "unit",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.23634132499998373,
+              "cpu_s": 0.14618200000000137
+            }
+          ],
+          "baseline": [
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.3159968939999942,
+              "cpu_s": 0.3148230000000005
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.04888203900000576,
+              "cpu_s": 0.04852099999999915
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.34460593599999356,
+              "cpu_s": 0.3417130000000004
+            },
+            {
+              "check": "findings",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.47368924500000276,
+              "cpu_s": 0.47324000000000055
+            },
+            {
+              "check": "frontier",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.5647913850000066,
+              "cpu_s": 0.5640429999999999
+            },
+            {
+              "check": "site",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.2397004979999906,
+              "cpu_s": 0.23837200000000003
+            },
+            {
+              "check": "markdown",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.7846697090000134,
+              "cpu_s": 0.782309999999999
+            },
+            {
+              "check": "unit",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.28056621199999654,
+              "cpu_s": 0.19491700000000023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "doc",
+      "expected": null,
+      "changed_hashes": {
+        "docs/agent-verification-loop.md": "7d67f7c469379351e0aedef777f4c859ad847a6143407cb7e38f96ba336444cd"
+      },
+      "setup_wall_s": 0.3801729230000035,
+      "setup_cpu_s": 0.37964900000000057,
+      "oracle": [
+        {
+          "check": "corpus",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.5944986620000066,
+          "cpu_s": 0.5939579999999989
+        },
+        {
+          "check": "resources",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.040208804000002374,
+          "cpu_s": 0.03920100000000026
+        },
+        {
+          "check": "preregistrations",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.2635525229999871,
+          "cpu_s": 0.26321500000000064
+        },
+        {
+          "check": "findings",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.3449704180000026,
+          "cpu_s": 0.34161100000000033
+        },
+        {
+          "check": "frontier",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.25019587799999954,
+          "cpu_s": 0.2497329999999991
+        },
+        {
+          "check": "site",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.17826751600000534,
+          "cpu_s": 0.17773299999999992
+        },
+        {
+          "check": "markdown",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.9036654639999995,
+          "cpu_s": 0.9029530000000001
+        },
+        {
+          "check": "unit",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.32292829100001086,
+          "cpu_s": 0.23549300000000173
+        }
+      ],
+      "oracle_valid": true,
+      "pairs": [
+        {
+          "repeat": 0,
+          "baseline": [
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.30482779199999754,
+              "cpu_s": 0.303253999999999
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.06596572499998388,
+              "cpu_s": 0.0655159999999988
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.24888725899998576,
+              "cpu_s": 0.24412300000000187
+            },
+            {
+              "check": "findings",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.48065987000001087,
+              "cpu_s": 0.47957999999999856
+            },
+            {
+              "check": "frontier",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.37765430000001743,
+              "cpu_s": 0.37620700000000085
+            },
+            {
+              "check": "site",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.4758429830000068,
+              "cpu_s": 0.4752149999999986
+            },
+            {
+              "check": "markdown",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 1.0866439059999777,
+              "cpu_s": 1.0800430000000034
+            },
+            {
+              "check": "unit",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.24298750199997698,
+              "cpu_s": 0.15845899999999702
+            }
+          ],
+          "candidate": [
+            {
+              "check": "findings",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.4099628209999935,
+              "cpu_s": 0.4095779999999998
+            },
+            {
+              "check": "frontier",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.15183641800001624,
+              "cpu_s": 0.150976
+            },
+            {
+              "check": "site",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.24748556199998006,
+              "cpu_s": 0.246931
+            },
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.42107938299997727,
+              "cpu_s": 0.4201440000000005
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.054456036000004815,
+              "cpu_s": 0.05388500000000107
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.2967738410000038,
+              "cpu_s": 0.2952079999999988
+            },
+            {
+              "check": "markdown",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.9743151499999954,
+              "cpu_s": 0.9728600000000007
+            },
+            {
+              "check": "unit",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.37528432499999553,
+              "cpu_s": 0.2902009999999997
+            }
+          ]
+        },
+        {
+          "repeat": 1,
+          "candidate": [
+            {
+              "check": "findings",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.37208961199999635,
+              "cpu_s": 0.3689220000000013
+            },
+            {
+              "check": "frontier",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.19994978299999389,
+              "cpu_s": 0.1956479999999985
+            },
+            {
+              "check": "site",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.3113799489999849,
+              "cpu_s": 0.3106039999999979
+            },
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.3366071419999912,
+              "cpu_s": 0.33465400000000045
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.05727297300001055,
+              "cpu_s": 0.054269000000001455
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.1841210230000172,
+              "cpu_s": 0.18381899999999973
+            },
+            {
+              "check": "markdown",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.7075027559999967,
+              "cpu_s": 0.7070089999999993
+            },
+            {
+              "check": "unit",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.19737735399999679,
+              "cpu_s": 0.10944299999999885
+            }
+          ],
+          "baseline": [
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.24179961900000535,
+              "cpu_s": 0.24035100000000398
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.025235266000009915,
+              "cpu_s": 0.024841999999999587
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.2143239340000207,
+              "cpu_s": 0.21401699999999835
+            },
+            {
+              "check": "findings",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.23610435300000177,
+              "cpu_s": 0.23574100000000442
+            },
+            {
+              "check": "frontier",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.11991472099998646,
+              "cpu_s": 0.11946999999999974
+            },
+            {
+              "check": "site",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.18744197200001622,
+              "cpu_s": 0.18701499999999882
+            },
+            {
+              "check": "markdown",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.6615934750000179,
+              "cpu_s": 0.6611849999999961
+            },
+            {
+              "check": "unit",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.21403695600000106,
+              "cpu_s": 0.12434100000000115
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "regenerated",
+      "expected": null,
+      "changed_hashes": {
+        "data/experiments.jsonl": "fc6a366947be71ccc4fe5fd1d4b3c22a30d200626a3f0cdf301e610a8229903c",
+        "docs/findings.md": "bf498e4e84f8720fd67e15d0b088fccc92d652de3c71d0997bd16ea6b42dc60e",
+        "site/index.html": "41978b2b2fbd7177f8f2339e7d5b64918fe29a6f74952d958e7fbc6f37a72899",
+        "site/experiments.html": "fd1ba521bb71c5348a717ab5bc3c6d7d4fa814dfa3df56e406baf8c33216b25b",
+        "site/findings.html": "718d6143f7fe9718e23594777b76cf390e63b52b6b433a1ccf3844ab36e66622",
+        "site/experiments/X608.html": "827167b2171025bbde787bc8f87e32fcc9290f1a12c4d5a876612140b68e4b76"
+      },
+      "setup_wall_s": 0.7209753710000086,
+      "setup_cpu_s": 0.6872299999999996,
+      "oracle": [
+        {
+          "check": "corpus",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.3212873329999866,
+          "cpu_s": 0.3209110000000024
+        },
+        {
+          "check": "resources",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.02863022200000387,
+          "cpu_s": 0.028321999999999292
+        },
+        {
+          "check": "preregistrations",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.15945496099999446,
+          "cpu_s": 0.15783799999999815
+        },
+        {
+          "check": "findings",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.30255447999999774,
+          "cpu_s": 0.30015200000000064
+        },
+        {
+          "check": "frontier",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.11373041400000261,
+          "cpu_s": 0.11192499999999939
+        },
+        {
+          "check": "site",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.1770434790000195,
+          "cpu_s": 0.17532800000000037
+        },
+        {
+          "check": "markdown",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.6388264550000144,
+          "cpu_s": 0.6344360000000009
+        },
+        {
+          "check": "unit",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.2165531820000126,
+          "cpu_s": 0.12485699999999866
+        }
+      ],
+      "oracle_valid": true,
+      "pairs": [
+        {
+          "repeat": 0,
+          "baseline": [
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.3438194370000076,
+              "cpu_s": 0.33945500000000095
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.042017260000022816,
+              "cpu_s": 0.04035000000000011
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.19524209799999426,
+              "cpu_s": 0.19422300000000092
+            },
+            {
+              "check": "findings",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.24366008200001943,
+              "cpu_s": 0.2421629999999979
+            },
+            {
+              "check": "frontier",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.1394103720000146,
+              "cpu_s": 0.13788600000000173
+            },
+            {
+              "check": "site",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.19023855699998649,
+              "cpu_s": 0.18979699999999866
+            },
+            {
+              "check": "markdown",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.826901864000007,
+              "cpu_s": 0.8241409999999973
+            },
+            {
+              "check": "unit",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.21961559700000066,
+              "cpu_s": 0.1292360000000059
+            }
+          ],
+          "candidate": [
+            {
+              "check": "findings",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.36061652300000446,
+              "cpu_s": 0.35910599999999704
+            },
+            {
+              "check": "frontier",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.15334479099999498,
+              "cpu_s": 0.15175500000000142
+            },
+            {
+              "check": "site",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.1864560879999999,
+              "cpu_s": 0.18493000000000137
+            },
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.2755674859999999,
+              "cpu_s": 0.2739210000000014
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.039268580999987535,
+              "cpu_s": 0.03718399999999633
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.19266170599999555,
+              "cpu_s": 0.19098100000000073
+            },
+            {
+              "check": "markdown",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.7338577000000157,
+              "cpu_s": 0.7316939999999974
+            },
+            {
+              "check": "unit",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.26921140199999627,
+              "cpu_s": 0.18195700000000414
+            }
+          ]
+        },
+        {
+          "repeat": 1,
+          "candidate": [
+            {
+              "check": "findings",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.4004079919999981,
+              "cpu_s": 0.39771499999999804
+            },
+            {
+              "check": "frontier",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.17641840000001707,
+              "cpu_s": 0.17421800000000331
+            },
+            {
+              "check": "site",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.26816323899998906,
+              "cpu_s": 0.26640699999999384
+            },
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.5403725440000073,
+              "cpu_s": 0.5391420000000053
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.07685789000001364,
+              "cpu_s": 0.07028999999999286
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.5603367109999908,
+              "cpu_s": 0.5571940000000026
+            },
+            {
+              "check": "markdown",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.9894990210000003,
+              "cpu_s": 0.9872700000000023
+            },
+            {
+              "check": "unit",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.2926540050000028,
+              "cpu_s": 0.20822199999999924
+            }
+          ],
+          "baseline": [
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.5064986069999975,
+              "cpu_s": 0.5002830000000031
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.06222504900000558,
+              "cpu_s": 0.06185499999999422
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.2673414770000022,
+              "cpu_s": 0.2650990000000064
+            },
+            {
+              "check": "findings",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.381350494000003,
+              "cpu_s": 0.380392999999998
+            },
+            {
+              "check": "frontier",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.15227998000000298,
+              "cpu_s": 0.15068399999999826
+            },
+            {
+              "check": "site",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.22498937899999305,
+              "cpu_s": 0.22341300000000075
+            },
+            {
+              "check": "markdown",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.859099585999985,
+              "cpu_s": 0.8326849999999979
+            },
+            {
+              "check": "unit",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.2760196080000128,
+              "cpu_s": 0.19591700000000145
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "findings",
+      "expected": "findings",
+      "changed_hashes": {
+        "docs/findings.md": "ac8faa041443f884e1b5cb9a1dcde1ed793f5cb667000c765b6fb3128c5c428e"
+      },
+      "setup_wall_s": 0.2958994899999823,
+      "setup_cpu_s": 0.2945489999999964,
+      "oracle": [
+        {
+          "check": "corpus",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.3316305840000098,
+          "cpu_s": 0.32761099999999743
+        },
+        {
+          "check": "resources",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.2634326310000006,
+          "cpu_s": 0.26299000000000206
+        },
+        {
+          "check": "preregistrations",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.23107849800001645,
+          "cpu_s": 0.22946300000000264
+        },
+        {
+          "check": "findings",
+          "status": "failed",
+          "code": 1,
+          "wall_s": 0.638300485000002,
+          "cpu_s": 0.6296409999999995
+        },
+        {
+          "check": "frontier",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.23372087100000272,
+          "cpu_s": 0.23105700000000695
+        },
+        {
+          "check": "site",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.4788491230000034,
+          "cpu_s": 0.4754769999999908
+        },
+        {
+          "check": "markdown",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 1.1763927129999843,
+          "cpu_s": 1.1757729999999995
+        },
+        {
+          "check": "unit",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.5945639980000124,
+          "cpu_s": 0.5030470000000093
+        }
+      ],
+      "oracle_valid": true,
+      "pairs": [
+        {
+          "repeat": 0,
+          "baseline": [
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.3338918640000088,
+              "cpu_s": 0.3330619999999911
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.06138107500001411,
+              "cpu_s": 0.0598500000000044
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.20913605799998436,
+              "cpu_s": 0.20876200000000011
+            },
+            {
+              "check": "findings",
+              "status": "failed",
+              "code": 1,
+              "wall_s": 0.2776135169999918,
+              "cpu_s": 0.27601800000000054
+            },
+            {
+              "check": "frontier",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "site",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "markdown",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "unit",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            }
+          ],
+          "candidate": [
+            {
+              "check": "findings",
+              "status": "failed",
+              "code": 1,
+              "wall_s": 0.41598758899999666,
+              "cpu_s": 0.41441300000000325
+            },
+            {
+              "check": "frontier",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "site",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "corpus",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "resources",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "preregistrations",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "markdown",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "unit",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            }
+          ]
+        },
+        {
+          "repeat": 1,
+          "candidate": [
+            {
+              "check": "findings",
+              "status": "failed",
+              "code": 1,
+              "wall_s": 0.35753151899999125,
+              "cpu_s": 0.35670999999999253
+            },
+            {
+              "check": "frontier",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "site",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "corpus",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "resources",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "preregistrations",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "markdown",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "unit",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            }
+          ],
+          "baseline": [
+            {
+              "check": "corpus",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.32088084099999037,
+              "cpu_s": 0.3145330000000044
+            },
+            {
+              "check": "resources",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.054179331000000275,
+              "cpu_s": 0.05382400000000587
+            },
+            {
+              "check": "preregistrations",
+              "status": "passed",
+              "code": 0,
+              "wall_s": 0.2632035999999971,
+              "cpu_s": 0.26263999999999044
+            },
+            {
+              "check": "findings",
+              "status": "failed",
+              "code": 1,
+              "wall_s": 0.32679637399999706,
+              "cpu_s": 0.3257390000000058
+            },
+            {
+              "check": "frontier",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "site",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "markdown",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            },
+            {
+              "check": "unit",
+              "status": "not_run",
+              "code": null,
+              "wall_s": null,
+              "cpu_s": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "frontier",
+      "expected": "frontier",
+      "changed_hashes": {
+        "site/frontier/x99-retrieval-query-latency.svg": "017a10468a5d6433a6acc9de87513ce17bc84af0ca161bb046fe9bf4cb6eeb16"
+      },
+      "setup_wall_s": 0.27128311100000246,
+      "setup_cpu_s": 0.269408999999996,
+      "oracle": [
+        {
+          "check": "corpus",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.39557371600000124,
+          "cpu_s": 0.39508299999999963
+        },
+        {
+          "check": "resources",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.05945751299998392,
+          "cpu_s": 0.059091000000002225
+        },
+        {
+          "check": "preregistrations",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.19768187999997622,
+          "cpu_s": 0.19735500000000172
+        },
+        {
+          "check": "findings",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.27168548099999157,
+          "cpu_s": 0.2710749999999962
+        },
+        {
+          "check": "frontier",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.10336484199999063,
+          "cpu_s": 0.10287199999999785
+        },
+        {
+          "check": "site",
+          "status": "failed",
+          "code": 1,
+          "wall_s": 0.186447424000022,
+          "cpu_s": 0.18615199999999987
+        },
+        {
+          "check": "markdown",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.7044754260000161,
+          "cpu_s": 0.7032300000000049
+        },
+        {
+          "check": "unit",
+          "status": "passed",
+          "code": 0,
+          "wall_s": 0.2344994690000135,
+          "cpu_s": 0.1672760000000011
+        }
+      ],
+      "oracle_valid": false,
+      "pairs": []
+    }
+  ],
+  "merge_authority": false,
+  "stop": "fixture oracle",
+  "gates": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "positives_median": [
+    2.6013636365000252,
+    2.807047230500004
+  ],
+  "negatives_median": [
+    0.923541329999992,
+    0.38675955399999395
+  ],
+  "stale_median": [
+    0.923541329999992,
+    0.38675955399999395
+  ],
+  "first_diagnoses_correct": 16,
+  "first_diagnoses_total": 16,
+  "wall_s": 51.30689263400001,
+  "cpu_s": 49.199922,
+  "completed_at": "2027-01-01T02:50:08.487324+00:00",
+  "verdict": "HOLD"
+}
