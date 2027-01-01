@@ -31,3 +31,9 @@ query trajectories. Unchecked routing changes nine of 576 decisions;
 guarding recovers all but costs more row visits and fivefold CPU time.
 Do not assume model-wide output equivalence or apply these CPU timings to
 the authors' custom GPU implementation.
+
+### ROLM implementation resource (January 1)
+
+Maintainer supplied [ROLM source](https://github.com/ZhixuDu/ROLM/tree/5e44ddb85416ed22a2af3d105870accba86fe26d), Apache-2.0, following the [already reviewed paper](https://arxiv.org/abs/2612.46794). Repository documents a reference implementation, randomized bound check, two fused Triton kernels and vLLM plugin. Dory2.0 requires a separate custom vLLM environment (author fork commit ff70447f1857821d232112f52091037130156fb5), BF16 model and last-loop cache mode with four recurrent loops. Shorter context gives much less benefit: 25.7 to 23.4 ms at 16K, versus 90.1 to 52.7 ms at 128K, both 16 requests on A100. With prompt processing included, Huginn throughput 61.2 to 98.8 tokens/s rather than 3.3x. Dory GSM8K 90.3 to 89.9 and LongBench v2 37.2 to 37.4; failure to reject a difference is not equivalence or exact output preservation. The chunk-level bound does not guarantee an unchanged answer.
+
+Our X560 CPU synthetic routed attention and guarded exact fallback failed the economic gate; no need to repeat the same numerical experiment merely because code is now available. Native vLLM GPU engine is the relevant new arm, when independently authorized hardware is available. Compare same revision, cache layout, batch/context, repeated seeds, exact and approximate outputs, end-to-end time and peak memory; retain exact fallback for verified tasks and keep short/context-single-user controls. No installation, remote-code execution or GPU test performed here.
