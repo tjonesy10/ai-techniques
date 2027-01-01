@@ -1,0 +1,13 @@
+# X633 — concurrent durable obligation accounting
+
+[Protocol](../../docs/concurrent-obligation-ledger-proving-ground.md), implementation and tests frozen at `85f3ce7f280f4987187b2eaab18ee8df34a336a6`. [Machine receipt](receipt.json). Six preregistered gates passed. The previous X632 ledger implementation was unchanged; an independent temporal oracle reconstructs full materialized state and checks each committed receipt against the observed serialized event order. This is a synthetic adversarial concurrency test, not general linearizability proof.
+
+- 12 cases; 48 actual worker processes, 192 planned attempts, 162 acknowledged receipts, 24 conflicting payload attempts rejected, and six deliberately interrupted calls reconciled.
+- 120 unique committed delivery IDs; all immutable receipt replays matched. Same ID with a conflicting payload lost deterministically relative to the actual committed winner (which payload wins is schedule-dependent).
+- Three pre-commit and three post-commit crashes. Parent validated exact durable prefix before retry; absent pre-commit event inserted once, post-commit event replayed with zero new event visits. Three revision cases raced old and new receipt with authoritative revision; independent oracle checks actual order, not an assumed order.
+- Nine durable corruption controls rejected: revision, value, accepted flag, deleted/extra materialized row, initial manifest value, stored payload, receipt and absent journal entry. Entire state comparison closes X632's missing-set-only audit gap.
+- Combined parent+child CPU 6.626 s, wall 2.033 s, peak parent and child RSS each 14,848 KiB; no performance baseline claimed. Two targeted tests; seven repository checks.
+
+No source authentication, business authorization, malicious mutation resistance, exhaustive schedule verification, disk/power-failure or remote side-effect guarantee. The trusted original manifest and planned delivery membership are known to the evaluator. Concurrency interleavings observed only; no proof that all timing schedules satisfy a specification. Preserve explicit authorization and unknown-outcome holds above the transport.
+
+Next: following the [mcpfs source review](../../docs/verified-compound-ai-competitive-landscape.md), separate transport acknowledgement and actual remote effect on a synthetic local endpoint with its own SQLite commit domain. Compare direct request and loss/retry/reconcile policies; require server idempotency identity or an independent readback, and hold unknown outcomes when neither exists. Test permission/revision checks at dispatch/settlement and independently count effects, not just journal entries. No real credentials or network effects.

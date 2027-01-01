@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X633 concurrent full-state audit](../runs/X633-dev-001/README.md): six gates, 48 actual worker processes in 12 fresh cases; 120 committed/replayed IDs, 162 acknowledgements, 24 conflicting payloads rejected, six exits reconciled, nine persistent mutations caught (including revision and value). No general concurrency proof or remote-effect claim. Next separate synthetic endpoint with independent effect ledger, response loss, idempotency and unknown-outcome hold.
+
 - [X632 durable obligation accounting](../runs/X632-dev-001/README.md): six gates, 54 exact fixtures per arm, 12 actual exits reconciled, 120 conflicting delivery IDs rejected, 2,584 immutable replays, four persistent mutations detected. Normal event visits down 93.8%, median CPU slightly worse, no performance adoption. Next full materialized authority audit and concurrency before any real workload.
 
 - [14:00 alphaXiv scan](research-scans/2027-01-01-1400.md): MemCodex, TamCoc and WSP standard library; 19 discovery leads and 10 hot handles. No replication or adoption.

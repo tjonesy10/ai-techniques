@@ -1,0 +1,146 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "cases": [
+    {
+      "seed": 43,
+      "kind": "normal",
+      "ok": true,
+      "committed": 10,
+      "acks": 14,
+      "conflicts": 2,
+      "recovered": 0,
+      "replays": 10
+    },
+    {
+      "seed": 43,
+      "kind": "revision",
+      "ok": true,
+      "committed": 10,
+      "acks": 14,
+      "conflicts": 2,
+      "recovered": 0,
+      "replays": 10
+    },
+    {
+      "seed": 43,
+      "kind": "precommit",
+      "ok": true,
+      "committed": 10,
+      "acks": 13,
+      "conflicts": 2,
+      "recovered": 1,
+      "replays": 10
+    },
+    {
+      "seed": 43,
+      "kind": "postcommit",
+      "ok": true,
+      "committed": 10,
+      "acks": 13,
+      "conflicts": 2,
+      "recovered": 1,
+      "replays": 10
+    },
+    {
+      "seed": 83,
+      "kind": "normal",
+      "ok": true,
+      "committed": 10,
+      "acks": 14,
+      "conflicts": 2,
+      "recovered": 0,
+      "replays": 10
+    },
+    {
+      "seed": 83,
+      "kind": "revision",
+      "ok": true,
+      "committed": 10,
+      "acks": 14,
+      "conflicts": 2,
+      "recovered": 0,
+      "replays": 10
+    },
+    {
+      "seed": 83,
+      "kind": "precommit",
+      "ok": true,
+      "committed": 10,
+      "acks": 13,
+      "conflicts": 2,
+      "recovered": 1,
+      "replays": 10
+    },
+    {
+      "seed": 83,
+      "kind": "postcommit",
+      "ok": true,
+      "committed": 10,
+      "acks": 13,
+      "conflicts": 2,
+      "recovered": 1,
+      "replays": 10
+    },
+    {
+      "seed": 137,
+      "kind": "normal",
+      "ok": true,
+      "committed": 10,
+      "acks": 14,
+      "conflicts": 2,
+      "recovered": 0,
+      "replays": 10
+    },
+    {
+      "seed": 137,
+      "kind": "revision",
+      "ok": true,
+      "committed": 10,
+      "acks": 14,
+      "conflicts": 2,
+      "recovered": 0,
+      "replays": 10
+    },
+    {
+      "seed": 137,
+      "kind": "precommit",
+      "ok": true,
+      "committed": 10,
+      "acks": 13,
+      "conflicts": 2,
+      "recovered": 1,
+      "replays": 10
+    },
+    {
+      "seed": 137,
+      "kind": "postcommit",
+      "ok": true,
+      "committed": 10,
+      "acks": 13,
+      "conflicts": 2,
+      "recovered": 1,
+      "replays": 10
+    }
+  ],
+  "totals": {
+    "ok": 12,
+    "committed": 120,
+    "acks": 162,
+    "conflicts": 24,
+    "recovered": 6,
+    "replays": 120
+  },
+  "mutation_controls": 9,
+  "cpu_s": 6.625510517,
+  "wall_s": 2.0334947530000136,
+  "parent_peak_rss_kib": 14848,
+  "child_peak_rss_kib": 14848,
+  "admission": "SYNTHETIC_ONLY"
+}

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 630 |
+| `experiments` | 631 |
 | `discoveries` | 90 |
-| `runs` | 624 |
-| `preregistrations` | 630 |
+| `runs` | 625 |
+| `preregistrations` | 631 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 630 (8 planned, 61 development completed, 47 held-out completed). Runs: 624 (611 completed, 12 aborted).
+Experiments: 631 (8 planned, 61 development completed, 47 held-out completed). Runs: 625 (612 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -690,3 +690,4 @@ A negative result is retained; it is not a missing experiment.
 | X630 | D | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X629 four fixed prediction commitments | Grade frozen retrospective assessment predictions | completed | not recorded | RUN-X630-dev-001 |
 | X631 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Exact full replay; count-only and ID-only diagnostic controls | Source-bound completion obligation ledger | completed | not recorded | RUN-X631-dev-001 |
 | X632 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Durability-matched SQLite full journal replay | Transactional durable obligation ledger | completed | not recorded | RUN-X632-dev-001 |
+| X633 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Independent temporal-interval oracle plus complete materialized authority reconstruction | Concurrent durable obligation accounting | completed | not recorded | RUN-X633-dev-001 |
