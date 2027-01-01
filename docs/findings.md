@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 602 |
 | `discoveries` | 90 |
-| `runs` | 595 |
+| `runs` | 596 |
 | `preregistrations` | 602 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 602 (9 planned, 61 development completed, 47 held-out completed). Runs: 595 (582 completed, 12 aborted).
+Experiments: 602 (8 planned, 61 development completed, 47 held-out completed). Runs: 596 (583 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -661,4 +661,4 @@ A negative result is retained; it is not a missing experiment.
 | X601 | D | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X599 one-axis source binding; X598 exact backdoor specialist; X600 reference check | Dual-axis source binding and bounded causal task dispatch | completed | not recorded | RUN-X601-dev-001 |
 | X602 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | All HOLD; X601 frozen typed hypotheses | Frozen dual-axis causal reference comparison | completed | not recorded | RUN-X602-dev-001 |
 | X603 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X591 unassigned singleton cohort; exclude all previous selected groups | Metadata-only ATE cohort admission | completed | not recorded | RUN-X603-dev-001 |
-| X604 | — | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X603 frozen metadata selection and X601 exact contract projection | Frozen ATE source-only acquisition | planned | — | planned; no run |
+| X604 | C | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X603 frozen metadata selection and X601 exact contract projection | Frozen ATE source-only acquisition | completed | not recorded | RUN-X604-dev-001 |

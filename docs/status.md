@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X604 frozen ATE source admission](../runs/X604-dev-001/README.md): 13 exact receipts, four contracts and local source-only projections, 15 corrupted controls denied, two tests and exact replay. Six gates after serialization-boundary fix; no interpretation or reference access. Next preregister X605 source-only typed bindings on four frozen scenes, then independently grade.
+
 - [X603 ATE metadata selection](../runs/X603-dev-001/README.md): four eligible remaining singleton tasks, one count and three minimum-set, no method label. Six gates, nine corruptions, exact replay. Next freeze public source-only X601 bindings on these four, then independently grade.
 
 - [00:00 alphaXiv scan](research-scans/2027-01-01-0000.md): RIKA evidence admission lowers harmful-entry rates at increased total cost; LAMB structured belief outperforms unstructured latent but not every latency baseline; CoSi selector replay improves final accuracy with extra mining. Primary reports, no replication.
