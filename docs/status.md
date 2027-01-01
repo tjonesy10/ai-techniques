@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X621 timestamp diagnostic](../runs/X621-dev-001/README.md): six diagnostic gates; all 63,836 rows rectangular, all 127,672 timestamp fields have day-or-month-first shape, no other detected row failures. Exact source and diagnostic replay, four tests. No grammar adoption; next preregister ambiguity/calendar interpretation check and compare source-qualified same-log XES representation. BPI assessment untouched.
+
 - [X620 order source admission](../runs/X620-dev-001/README.md): official 6,127,876-byte CSV MD5 exact; strict source census stopped ValueError, remaining five gates not complete. HOLD, no label capture; four synthetic tests. Next preregister aggregate-only row-error classification before interpreting alternate timestamp grammar. BPI assessment untouched.
 
 - [06:00 alphaXiv scan](research-scans/2027-01-01-0600.md): MPC action ranking weak despite state-model fit; evidence-gap tracking promising but simulated. [As-of source audit](trace-led-asof-evidence.md) holds static trace features, allows only observed timestamp transforms in a future frozen experiment. BPIC17 terms restrict reuse and require publication reporting; BPIC20 noncommercial scope held. CC BY synthetic external order log (10,000 cases, 63,836 events publisher-reported) metadata checked; next frozen source/chronology admission. No new data/score.
