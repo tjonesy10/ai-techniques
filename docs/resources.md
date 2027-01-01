@@ -63,6 +63,8 @@ At registration pin specific configs, source versions, source rights and split m
 
 ## Architecture and implementation resources
 
+- [River-1-Base review](research-scans/2027-01-01-river-1-base.md): pinned 2.66T-parameter open-weight base checkpoint, conditional expert computation and N-gram memory, hybrid attention, low-bit training, Rust/CUDA runtime and function-preserving neuron splits. Author-reported results; metadata confirmed, no model download or replication. Prioritize small controlled weight-space equivalence and sparse-system ablations, not full-model deployment.
+
 - [Hybrid CLS-v2 source review](hybrid-cls-v2-review.md): constant-size adaptive memory, selected verbatim spans and exact fallback. Updated v0.6.1 review: new author receipts correct the earlier targeted-spill discrepancy and show modest incremental fast-weight benefit beyond exact spans; micro-chunking reduces peak allocation at a substantial prefill cost. Custom license; research reference only. Prioritize independent small-model ablation and full-system cost.
 
 ## Embedding models and retrieval evaluations
