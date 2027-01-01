@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X619 observed history diagnostic](../runs/X619-dev-001/README.md): 24,561 exact recurrent state recomputations, all six gates; max gain 45 (0.183pp) over suffix3, full-prefix empirical modal ceiling 19,226/24,561 (5,335 conflicts). No candidate qualifies; fit-only diagnostic, repair/assessment uncaptured. Next investigate separately documented as-of observables or fresh source and calibrated belief/abstention.
+
 - [X618 trace-led residual learning](../runs/X618-dev-001/README.md): six integrity gates, 25,470 chronological repair predictions, suffix 19,366 (76.03%); targeted 294 vs uniform 112 proposed rules, zero calibration admissions both, unchanged exact predictions and adoption false. Keep suffix. Do not retune on scored repair/assessment; investigate fit-only error strata and new source/split before further learning.
 
 - [X617 source-isolated prefixes](../runs/X617-dev-001/README.md): all six gates, exact cohort replay; 256,117 fit and 25,470 repair adjacent labels counted, no assessment sequence captured, no raw rows or scores. 108.097 CPU s and four regression tests. Next preregister fit-only baselines and matched trace-led residual repair; freeze before assessment.
