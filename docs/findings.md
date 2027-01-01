@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 607 |
+| `experiments` | 608 |
 | `discoveries` | 90 |
 | `runs` | 601 |
-| `preregistrations` | 607 |
+| `preregistrations` | 608 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 607 (8 planned, 61 development completed, 47 held-out completed). Runs: 601 (588 completed, 12 aborted).
+Experiments: 608 (9 planned, 61 development completed, 47 held-out completed). Runs: 601 (588 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -667,3 +667,4 @@ A negative result is retained; it is not a missing experiment.
 | X607 | D | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without source admission | Trace-led symbolic learning source qualification | completed | not recorded | RUN-X607-dev-001 |
 | X608 | D | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without byte identity | Bounded official trace archive identity admission | completed | not recorded | RUN-X608-dev-001 |
 | X609 | D | — | Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control; Q12 Self-imp… | Existing seven structural checks then targeted offline profiler tests | Freshness-first diagnostic order under fixed verification scope | completed | not recorded | RUN-X609-dev-001 |
+| X610 | — | — | Q04 Critical thinking; Q06 Continual learning; Q08 World models; Q10 Trust and… | HOLD without verified shape and explicit grouping | Strict streaming BPI trace shape census | planned | — | planned; no run |
