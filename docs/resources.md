@@ -477,3 +477,8 @@ Proposed next bounded study, not yet preregistered: independently validate the s
 - **Resource ID:** R-big-o-speedrun
 - **Source:** [Exact DFT challenge](https://bigospeedrun.com/exact-dft), [merged proof PR 454](https://github.com/bigospeedrun/verifier/pull/454).
 - **Use:** [Proof-gated algorithm research pattern](research-scans/2027-01-01-big-o-speedrun.md): exact challenge semantics, verified cost bound, independent kernel/audit, attribution and immutable publication. No local proof rebuild.
+
+## Spectral latent diffusion language models
+- **Resource ID:** R-spectral-latent-diffusion
+- **Source:** [A Spectral Perspective on Latent Diffusion Language Models](https://arxiv.org/abs/2612.42077v1), December 25, 2026.
+- **Use:** [Primary-paper review](research-scans/2027-01-01-spectral-diffusion.md): separate computation clocks for long-range structure and local token binding; compare with explicit symbolic binding and matched-cost baselines. No reproduction.
