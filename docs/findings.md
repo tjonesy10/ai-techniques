@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 643 |
 | `discoveries` | 90 |
-| `runs` | 636 |
+| `runs` | 637 |
 | `preregistrations` | 643 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 643 (9 planned, 61 development completed, 47 held-out completed). Runs: 636 (623 completed, 12 aborted).
+Experiments: 643 (8 planned, 61 development completed, 47 held-out completed). Runs: 637 (624 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -702,4 +702,4 @@ A negative result is retained; it is not a missing experiment.
 | X642 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness | X641 single shared authority plus independent two-file materialized oracle | Split provider and consumer generation publication | completed | not recorded | RUN-X642-dev-001 |
 | X643 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness | X642 locked split release and cached-grant counterfactual | Explicit authority revocation interleavings | completed | not recorded | RUN-X643-dev-001 |
 | X644 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X162 typed claim compiler and independent Decimal audit; X643 durable local gate | Real source-bound lab claim publication | completed | not recorded | RUN-X644-dev-001 |
-| X645 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X163 strict query adapter and X644 selected-row claim verification | Current source-universe intent revalidation | planned | — | planned; no run |
+| X645 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X163 strict query adapter and X644 selected-row claim verification | Current source-universe intent revalidation | completed | not recorded | RUN-X645-dev-001 |

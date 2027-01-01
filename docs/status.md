@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X645 current source-universe revalidation](../runs/X645-dev-001/README.md): 54/54 controlled cases, selected-row compiler 18 false releases and whole snapshot six false holds. All six gates, five repeats and four malformed controls pass; no operational release. Next bind re-resolution to atomic current generation and authority at durable publication.
+
 - [18:00 alphaXiv scan](research-scans/2027-01-01-1800.md): 19 leads, 10 hot handles, three primary reviews. LoopBit combines ternary sharing with pass-specific corrections, but materialized BF16 decode is slower; coherent parallel drafting depends on exact trajectory verification; large-scale loop sharing adds few parameters but not free compute. No replication. Continue X644 source-to-typed-claim integration.
 
 - [X644 real research claim workflow](../runs/X644-dev-001/README.md): 30/30 actual Rust CI outcomes; six distinct checked Dory/Inkling ledger claims and six crash recoveries, 18 holds; 198 matched regressions and 1,152 policy rows. Reuse exact compiler with typed source-to-claim adapter next; no new model inference.
