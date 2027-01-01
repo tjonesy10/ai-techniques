@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 626 |
 | `discoveries` | 90 |
-| `runs` | 619 |
+| `runs` | 620 |
 | `preregistrations` | 626 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 626 (9 planned, 61 development completed, 47 held-out completed). Runs: 619 (606 completed, 12 aborted).
+Experiments: 626 (8 planned, 61 development completed, 47 held-out completed). Runs: 620 (607 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -685,4 +685,4 @@ A negative result is retained; it is not a missing experiment.
 | X625 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X623/X624 cross-format HOLD; strict XES-only chronology | Qualify XES-only retrospective completion chronology | completed | not recorded | RUN-X625-dev-001 |
 | X626 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X625 tie-free source census; X611 document cohort method | Freeze case-disjoint retrospective completion-time cohorts | completed | not recorded | RUN-X626-dev-001 |
 | X627 | D | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X626 frozen cohorts; X617 prefix extraction | Freeze source-isolated retrospective next-completion prefixes | completed | not recorded | RUN-X627-dev-001 |
-| X628 | — | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Global majority, suffix 1/2/3 backoff | Fit-only retrospective order-event prediction | planned | — | planned; no run |
+| X628 | D | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Global majority, suffix 1/2/3 backoff | Fit-only retrospective order-event prediction | completed | not recorded | RUN-X628-dev-001 |

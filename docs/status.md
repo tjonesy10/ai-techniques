@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X628 retrospective repair prediction](../runs/X628-dev-001/README.md): six gates, 10,211 repair outcomes, suffix2/3 both 8,170 correct, no elapsed/gap/state enrichment qualifies; 145 errors among 5,345 high-confidence suffix predictions. Four tests, five timed repeats. Assessment untouched for modeling; next freeze fixed fit-only simple candidates and assessment predictions separately.
+
 - [12:00 alphaXiv scan](research-scans/2027-01-01-1200.md): state carry and cache semantics, variable-depth circuit reuse and large seed variance, replicated component interactions, source-checked long-horizon action state. Four primary reviews; no adoption. X628 frozen fit-only repair benchmark next.
 
 - [X627 source-isolated prefixes](../runs/X627-dev-001/README.md): all six gates, 31,646 fit and 10,211 repair adjacent labels; exact selected cohort digests and prefix replay, four regressions. No assessment sequences captured for modeling, no raw exports or scores. Next freeze fit-only simple and recurrent-state baselines, repair-only comparison; hold assessment.
