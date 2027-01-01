@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X620 order source admission](../runs/X620-dev-001/README.md): official 6,127,876-byte CSV MD5 exact; strict source census stopped ValueError, remaining five gates not complete. HOLD, no label capture; four synthetic tests. Next preregister aggregate-only row-error classification before interpreting alternate timestamp grammar. BPI assessment untouched.
+
 - [06:00 alphaXiv scan](research-scans/2027-01-01-0600.md): MPC action ranking weak despite state-model fit; evidence-gap tracking promising but simulated. [As-of source audit](trace-led-asof-evidence.md) holds static trace features, allows only observed timestamp transforms in a future frozen experiment. BPIC17 terms restrict reuse and require publication reporting; BPIC20 noncommercial scope held. CC BY synthetic external order log (10,000 cases, 63,836 events publisher-reported) metadata checked; next frozen source/chronology admission. No new data/score.
 
 - [X619 observed history diagnostic](../runs/X619-dev-001/README.md): 24,561 exact recurrent state recomputations, all six gates; max gain 45 (0.183pp) over suffix3, full-prefix empirical modal ceiling 19,226/24,561 (5,335 conflicts). No candidate qualifies; fit-only diagnostic, repair/assessment uncaptured. Next investigate separately documented as-of observables or fresh source and calibrated belief/abstention.

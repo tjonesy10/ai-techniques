@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 617 |
+| `experiments` | 618 |
 | `discoveries` | 90 |
-| `runs` | 611 |
-| `preregistrations` | 617 |
+| `runs` | 612 |
+| `preregistrations` | 618 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 617 (8 planned, 61 development completed, 47 held-out completed). Runs: 611 (598 completed, 12 aborted).
+Experiments: 618 (8 planned, 61 development completed, 47 held-out completed). Runs: 612 (599 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -677,3 +677,4 @@ A negative result is retained; it is not a missing experiment.
 | X617 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X610 strict census and X611 chronological whole-document memberships; independent count formula | Source-isolated chronological next-event prefix admission | completed | not recorded | RUN-X617-dev-001 |
 | X618 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | Global/last/suffix/typed/fixed categorical tree; uniform 2048 proposal labels | Trace-led residual next-event learning against uniform mining | completed | not recorded | RUN-X618-dev-001 |
 | X619 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X618 fixed suffix3 model with suffix2/1/global fallback | Observed history ambiguity and exact recurrent count-state diagnostic | completed | not recorded | RUN-X619-dev-001 |
+| X620 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | Publisher identity and structural counts | Synthetic external order log aggregate source admission | completed | not recorded | RUN-X620-dev-001 |
