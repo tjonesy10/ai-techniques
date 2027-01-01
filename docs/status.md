@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [10:00 alphaXiv scan](research-scans/2027-01-01-1000.md): four primary reviews; static edit composition remains uncertain, calibration-dependent edits do not qualify policy enforcement, GALA reduces reported Inkling KV payload without demonstrated latency gain, and explicit completion checks matter. Next X625 XES-only chronology qualification; no new model scores or adoption.
+
 - [X624 clock discrepancy](../runs/X624-dev-001/README.md): five/six gates; all 63,836 case/activity entries and 10,000 cases match; 58,788 singleton durations equal, endpoints differ exactly -7,200 or -3,600 seconds. No timezone inference/fitted correction or interval equality. Next qualify XES-only UTC chronology (duplicates/ties/overlap) before split or labels, keep CSV HOLD. Five tests and exact aggregate replay.
 
 - [X623 XES projection correspondence](../runs/X623-dev-001/README.md): five/six diagnostic gates; both exact publisher files and dimensions, all 63,836 XES timestamps explicit UTC and complete, all events carry start time key. Exact comparison failed (eight start matches, zero end matches). HOLD; next frozen case/activity-only correspondence and explicit interval-key diagnostic without fitting offsets. Five regressions, exact aggregate replay. No BPI reserve or scores.
