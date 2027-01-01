@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [12:00 alphaXiv scan](research-scans/2027-01-01-1200.md): state carry and cache semantics, variable-depth circuit reuse and large seed variance, replicated component interactions, source-checked long-horizon action state. Four primary reviews; no adoption. X628 frozen fit-only repair benchmark next.
+
 - [X627 source-isolated prefixes](../runs/X627-dev-001/README.md): all six gates, 31,646 fit and 10,211 repair adjacent labels; exact selected cohort digests and prefix replay, four regressions. No assessment sequences captured for modeling, no raw exports or scores. Next freeze fit-only simple and recurrent-state baselines, repair-only comparison; hold assessment.
 
 - [X626 chronological cohorts](../runs/X626-dev-001/README.md): all six gates, 5,884 fit, 1,888 repair, 1,999 assessment cases; 229 tied/crossing cases held. Strict completion-time separation, case-disjoint hash replay, four tests. No modeling labels or scores. Next freeze fit/repair-only prefix extraction and verify all membership hashes; assessment sequences unavailable for modeling.
