@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 631 |
+| `experiments` | 632 |
 | `discoveries` | 90 |
-| `runs` | 625 |
-| `preregistrations` | 631 |
+| `runs` | 626 |
+| `preregistrations` | 632 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 631 (8 planned, 61 development completed, 47 held-out completed). Runs: 625 (612 completed, 12 aborted).
+Experiments: 632 (8 planned, 61 development completed, 47 held-out completed). Runs: 626 (613 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -691,3 +691,4 @@ A negative result is retained; it is not a missing experiment.
 | X631 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Exact full replay; count-only and ID-only diagnostic controls | Source-bound completion obligation ledger | completed | not recorded | RUN-X631-dev-001 |
 | X632 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Durability-matched SQLite full journal replay | Transactional durable obligation ledger | completed | not recorded | RUN-X632-dev-001 |
 | X633 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Independent temporal-interval oracle plus complete materialized authority reconstruction | Concurrent durable obligation accounting | completed | not recorded | RUN-X633-dev-001 |
+| X634 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Authority-checked blind retry vs endpoint-capability-aware reconciliation; independent effect DB evaluator | Independent effect domain and lost acknowledgement reconciliation | completed | not recorded | RUN-X634-dev-001 |

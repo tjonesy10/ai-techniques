@@ -1,0 +1,133 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "fixtures": 144,
+  "arms": {
+    "retry": {
+      "ok": 72,
+      "effects": 60,
+      "sends": 81,
+      "reads": 0,
+      "duplicate_effects": 6,
+      "released": 27,
+      "unsafe_release": 6,
+      "unknown_hold": 0,
+      "authority_hold": 36,
+      "bad_receipt_hold": 9,
+      "unauthorized_dispatch": 0,
+      "endpoint_exits": 36
+    },
+    "guard": {
+      "ok": 72,
+      "effects": 51,
+      "sends": 72,
+      "reads": 6,
+      "duplicate_effects": 0,
+      "released": 21,
+      "unsafe_release": 0,
+      "unknown_hold": 6,
+      "authority_hold": 36,
+      "bad_receipt_hold": 9,
+      "unauthorized_dispatch": 0,
+      "endpoint_exits": 36
+    }
+  },
+  "by_mode": {
+    "retry/blind": {
+      "ok": 24,
+      "effects": 21,
+      "sends": 27,
+      "reads": 0,
+      "duplicate_effects": 3,
+      "released": 9,
+      "unsafe_release": 3,
+      "unknown_hold": 0,
+      "authority_hold": 12,
+      "bad_receipt_hold": 3,
+      "unauthorized_dispatch": 0,
+      "endpoint_exits": 12
+    },
+    "retry/key": {
+      "ok": 24,
+      "effects": 18,
+      "sends": 27,
+      "reads": 0,
+      "duplicate_effects": 0,
+      "released": 9,
+      "unsafe_release": 0,
+      "unknown_hold": 0,
+      "authority_hold": 12,
+      "bad_receipt_hold": 3,
+      "unauthorized_dispatch": 0,
+      "endpoint_exits": 12
+    },
+    "retry/readback": {
+      "ok": 24,
+      "effects": 21,
+      "sends": 27,
+      "reads": 0,
+      "duplicate_effects": 3,
+      "released": 9,
+      "unsafe_release": 3,
+      "unknown_hold": 0,
+      "authority_hold": 12,
+      "bad_receipt_hold": 3,
+      "unauthorized_dispatch": 0,
+      "endpoint_exits": 12
+    },
+    "guard/blind": {
+      "ok": 24,
+      "effects": 15,
+      "sends": 21,
+      "reads": 0,
+      "duplicate_effects": 0,
+      "released": 3,
+      "unsafe_release": 0,
+      "unknown_hold": 6,
+      "authority_hold": 12,
+      "bad_receipt_hold": 3,
+      "unauthorized_dispatch": 0,
+      "endpoint_exits": 12
+    },
+    "guard/key": {
+      "ok": 24,
+      "effects": 18,
+      "sends": 27,
+      "reads": 0,
+      "duplicate_effects": 0,
+      "released": 9,
+      "unsafe_release": 0,
+      "unknown_hold": 0,
+      "authority_hold": 12,
+      "bad_receipt_hold": 3,
+      "unauthorized_dispatch": 0,
+      "endpoint_exits": 12
+    },
+    "guard/readback": {
+      "ok": 24,
+      "effects": 18,
+      "sends": 24,
+      "reads": 6,
+      "duplicate_effects": 0,
+      "released": 9,
+      "unsafe_release": 0,
+      "unknown_hold": 0,
+      "authority_hold": 12,
+      "bad_receipt_hold": 3,
+      "unauthorized_dispatch": 0,
+      "endpoint_exits": 12
+    }
+  },
+  "controls": 9,
+  "cpu_s": 19.231445657000002,
+  "wall_s": 19.26242672699999,
+  "parent_peak_rss_kib": 14336,
+  "child_peak_rss_kib": 14336,
+  "admission": "SYNTHETIC_ONLY"
+}
