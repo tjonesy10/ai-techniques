@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 629 |
 | `discoveries` | 90 |
-| `runs` | 622 |
+| `runs` | 623 |
 | `preregistrations` | 629 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 629 (9 planned, 61 development completed, 47 held-out completed). Runs: 622 (609 completed, 12 aborted).
+Experiments: 629 (8 planned, 61 development completed, 47 held-out completed). Runs: 623 (610 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -688,4 +688,4 @@ A negative result is retained; it is not a missing experiment.
 | X628 | D | — | Q04 Critical thinking; Q08 World models; Q13 Computational and operational effi… | Global majority, suffix 1/2/3 backoff | Fit-only retrospective order-event prediction | completed | not recorded | RUN-X628-dev-001 |
 | X629 | D | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X628 frozen global and suffix1/2/3 backoff | Freeze retrospective assessment predictions | completed | not recorded | RUN-X629-dev-001 |
 | X630 | D | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X629 four fixed prediction commitments | Grade frozen retrospective assessment predictions | completed | not recorded | RUN-X630-dev-001 |
-| X631 | — | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Exact full replay; count-only and ID-only diagnostic controls | Source-bound completion obligation ledger | planned | — | planned; no run |
+| X631 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Exact full replay; count-only and ID-only diagnostic controls | Source-bound completion obligation ledger | completed | not recorded | RUN-X631-dev-001 |

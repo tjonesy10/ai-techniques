@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X631 exact completion accounting](../runs/X631-dev-001/README.md): six gates; 4,776 exact queries, 72 in-memory reconstructions; count and identity-only false completions 540/192, exact arms zero. 98.54% fewer event visits, nominal CPU gate limited by small-size timer resolution. Next SQLite transactional process interruption and same-ID reconciliation; no operational effects.
+
 - [X630 frozen assessment grade](../runs/X630-dev-001/README.md): all six gates, 28 corruption controls rejected; suffix2/3 match 8,566/10,735, only 398/1,999 cases entirely correct, 144/5,621 high-confidence errors. Four tests, five timed repeats; no promotion or further tuning on cohort. Next fresh synthetic durable obligation ledger with exact completion, omissions/duplicates/stale receipts and restart.
 
 - [X629 assessment prediction freeze](../runs/X629-dev-001/README.md): all six gates, four fixed fit-only arms, 10,735 predictions each, exact input/table/prediction digests and five repeats. Four synthetic tests; no paired targets, scores or raw exports. Next separate evaluator-only replay and grading of all fixed arms, no tuning or release.

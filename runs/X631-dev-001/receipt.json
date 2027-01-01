@@ -1,0 +1,149 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "fixtures": 72,
+  "labels": {
+    "accepted": 3528,
+    "duplicate": 336,
+    "wrong": 168,
+    "revision": 168,
+    "stale": 168,
+    "future": 168,
+    "unexpected": 168
+  },
+  "scores": {
+    "count": {
+      "queries": 4776,
+      "work": 4704,
+      "false_complete": 540,
+      "false_hold": 0,
+      "final_false_complete": 36,
+      "final_false_hold": 0
+    },
+    "identity": {
+      "queries": 4776,
+      "work": 4704,
+      "false_complete": 192,
+      "false_hold": 0,
+      "final_false_complete": 24,
+      "final_false_hold": 0
+    },
+    "scan": {
+      "queries": 4776,
+      "work": 321216,
+      "false_complete": 0,
+      "false_hold": 0,
+      "final_false_complete": 0,
+      "final_false_hold": 0
+    },
+    "indexed": {
+      "queries": 4776,
+      "work": 4704,
+      "false_complete": 0,
+      "false_hold": 0,
+      "final_false_complete": 0,
+      "final_false_hold": 0
+    }
+  },
+  "restart_matches": 72,
+  "corruption_controls_rejected": 6,
+  "prediction_cpu_repeats": {
+    "8": {
+      "count": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "identity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scan": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "indexed": [
+        0.0,
+        0.0,
+        0.0030886930000000312
+      ]
+    },
+    "32": {
+      "count": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "identity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scan": [
+        0.007585780000000014,
+        0.008004011000000033,
+        0.004027579000000003
+      ],
+      "indexed": [
+        0.004109560000000012,
+        0.0,
+        0.0010538270000000072
+      ]
+    },
+    "128": {
+      "count": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "identity": [
+        0.01241083400000001,
+        0.0,
+        0.0
+      ],
+      "scan": [
+        0.084103345,
+        0.08797501199999996,
+        0.08470382199999998
+      ],
+      "indexed": [
+        0.027903720999999992,
+        0.019967891000000015,
+        0.022212036999999962
+      ]
+    }
+  },
+  "median_cpu_s": {
+    "8": {
+      "count": 0.0,
+      "identity": 0.0,
+      "scan": 0.0,
+      "indexed": 0.0
+    },
+    "32": {
+      "count": 0.0,
+      "identity": 0.0,
+      "scan": 0.007585780000000014,
+      "indexed": 0.0010538270000000072
+    },
+    "128": {
+      "count": 0.0,
+      "identity": 0.0,
+      "scan": 0.08470382199999998,
+      "indexed": 0.022212036999999962
+    }
+  },
+  "speed_gate": true,
+  "cpu_s": 0.523057992,
+  "wall_s": 0.5244364010000027,
+  "peak_rss_kib": 22400,
+  "admission": "SYNTHETIC_ONLY"
+}
