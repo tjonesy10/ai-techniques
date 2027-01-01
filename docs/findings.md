@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 625 |
 | `discoveries` | 90 |
-| `runs` | 618 |
+| `runs` | 619 |
 | `preregistrations` | 625 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 625 (9 planned, 61 development completed, 47 held-out completed). Runs: 618 (605 completed, 12 aborted).
+Experiments: 625 (8 planned, 61 development completed, 47 held-out completed). Runs: 619 (606 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -684,4 +684,4 @@ A negative result is retained; it is not a missing experiment.
 | X624 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X623 exact timestamp comparison; case/activity-only and paired interval controls | Isolate order-log identity and interval differences | completed | not recorded | RUN-X624-dev-001 |
 | X625 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X623/X624 cross-format HOLD; strict XES-only chronology | Qualify XES-only retrospective completion chronology | completed | not recorded | RUN-X625-dev-001 |
 | X626 | D | — | Q04 Critical thinking; Q10 Trust and control; Q13 Computational and operational… | X625 tie-free source census; X611 document cohort method | Freeze case-disjoint retrospective completion-time cohorts | completed | not recorded | RUN-X626-dev-001 |
-| X627 | — | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X626 frozen cohorts; X617 prefix extraction | Freeze source-isolated retrospective next-completion prefixes | planned | — | planned; no run |
+| X627 | D | — | Q04 Critical thinking; Q08 World models; Q10 Trust and control; Q13 Computation… | X626 frozen cohorts; X617 prefix extraction | Freeze source-isolated retrospective next-completion prefixes | completed | not recorded | RUN-X627-dev-001 |

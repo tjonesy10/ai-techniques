@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X627 source-isolated prefixes](../runs/X627-dev-001/README.md): all six gates, 31,646 fit and 10,211 repair adjacent labels; exact selected cohort digests and prefix replay, four regressions. No assessment sequences captured for modeling, no raw exports or scores. Next freeze fit-only simple and recurrent-state baselines, repair-only comparison; hold assessment.
+
 - [X626 chronological cohorts](../runs/X626-dev-001/README.md): all six gates, 5,884 fit, 1,888 repair, 1,999 assessment cases; 229 tied/crossing cases held. Strict completion-time separation, case-disjoint hash replay, four tests. No modeling labels or scores. Next freeze fit/repair-only prefix extraction and verify all membership hashes; assessment sequences unavailable for modeling.
 
 - [X625 completed-event chronology](../runs/X625-dev-001/README.md): all six gates; 63,836 typed UTC intervals, zero exact duplicates/decreases, nine tied cases (58 events) quarantined; 9,991 cases/63,778 events eligible for future split. 428 positive interval overlaps; completion order not causal or live ingest order. Six tests, same-code replay. Next freeze case-disjoint completion-time cohorts; CSV and BPI reserve held, no labels/scores.
