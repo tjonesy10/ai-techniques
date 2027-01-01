@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 633 |
+| `experiments` | 634 |
 | `discoveries` | 90 |
 | `runs` | 627 |
-| `preregistrations` | 633 |
+| `preregistrations` | 634 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 633 (8 planned, 61 development completed, 47 held-out completed). Runs: 627 (614 completed, 12 aborted).
+Experiments: 634 (9 planned, 61 development completed, 47 held-out completed). Runs: 627 (614 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -693,3 +693,4 @@ A negative result is retained; it is not a missing experiment.
 | X633 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Independent temporal-interval oracle plus complete materialized authority reconstruction | Concurrent durable obligation accounting | completed | not recorded | RUN-X633-dev-001 |
 | X634 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Authority-checked blind retry vs endpoint-capability-aware reconciliation; independent effect DB evaluator | Independent effect domain and lost acknowledgement reconciliation | completed | not recorded | RUN-X634-dev-001 |
 | X635 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Absence-based retry with no fence; terminal status with no fence; terminal status plus atomic endpoint fence | Asynchronous effect reconciliation and commit-time authority fence | completed | not recorded | RUN-X635-dev-001 |
+| X636 | — | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness; Q13 Com… | Independent decision table and four adversarial policy mutants | Typed effect transition contract and bounded scheduler exploration | planned | — | planned; no run |
