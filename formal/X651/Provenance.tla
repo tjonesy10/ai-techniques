@@ -5,7 +5,6 @@ VARIABLES event, projection, req, readOK, admitted, owner, published, cert, repl
 vars == <<event, projection, req, readOK, admitted, owner, published, cert, replayed, bad>>
 None == "none"
 Anchor == 0
-* Both projection values give exactly the same report aggregate.
 Current == event = admitted /\ projection = event /\ req
 Init ==
   /\ event = Anchor /\ projection = Anchor /\ req = TRUE /\ readOK = TRUE
