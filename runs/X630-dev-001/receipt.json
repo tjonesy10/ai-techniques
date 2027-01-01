@@ -1,0 +1,140 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "controls": {
+    "majority": [
+      7,
+      7
+    ],
+    "suffix1": [
+      7,
+      7
+    ],
+    "suffix2": [
+      7,
+      7
+    ],
+    "suffix3": [
+      7,
+      7
+    ]
+  },
+  "source": {
+    "bytes": 32710718,
+    "md5": "b452fdf2f5ffc7d912986bda93c4205f",
+    "sha256": "2f05f4cfb196a04fed14082b38e1479b15309e05fec792be6e31fdde7750db8f"
+  },
+  "input": {
+    "cases": 1999,
+    "events": 12734,
+    "opportunities": 10735,
+    "membership_sha256": "78942f5f7592d34fc10d193197a2310d957b70500ca001e1b32e5280e040e5fd",
+    "input_sha256": "8b3bb73842bc3df0172476b77600268137eea7388cae5595fe1003468d57660c",
+    "reference_agreement": true
+  },
+  "fit_cpu_s": 0.40606634000000064,
+  "prediction_cpu_repeats": {
+    "majority": [
+      0.07206282199999947,
+      0.07599433300000058,
+      0.06437655200000059,
+      0.0600056630000001,
+      0.06799859900000094
+    ],
+    "suffix1": [
+      0.06408110400000044,
+      0.06000171300000012,
+      0.08399348200000034,
+      0.0679809320000011,
+      0.0799991019999986
+    ],
+    "suffix2": [
+      0.06794912600000025,
+      0.06000528300000063,
+      0.07199195699999983,
+      0.06811688500000024,
+      0.06943469299999983
+    ],
+    "suffix3": [
+      0.059987476999999956,
+      0.07193243799999927,
+      0.07198272800000005,
+      0.06007616800000015,
+      0.06803271999999971
+    ]
+  },
+  "arms": {
+    "majority": {
+      "total": 10735,
+      "correct": 1999,
+      "accuracy": 0.18621332091290171,
+      "nll": 1.8594326454841372,
+      "brier": 0.8397325920043793,
+      "high_confidence": 0,
+      "high_confidence_errors": 0,
+      "wins": 0,
+      "losses": 6567,
+      "fully_correct_cases": 0,
+      "cases": 1999,
+      "prediction_cpu_median_s": 0.06799859900000094,
+      "prediction_cpu_per_correct_s": 3.401630765382738e-05
+    },
+    "suffix1": {
+      "total": 10735,
+      "correct": 8278,
+      "accuracy": 0.7711224965067536,
+      "nll": 0.49774888197119066,
+      "brier": 0.30124006275383364,
+      "high_confidence": 5477,
+      "high_confidence_errors": 288,
+      "wins": 0,
+      "losses": 288,
+      "fully_correct_cases": 398,
+      "cases": 1999,
+      "prediction_cpu_median_s": 0.0679809320000011,
+      "prediction_cpu_per_correct_s": 8.212241121043864e-06
+    },
+    "suffix2": {
+      "total": 10735,
+      "correct": 8566,
+      "accuracy": 0.7979506287843503,
+      "nll": 0.3589818025159915,
+      "brier": 0.24203069813581246,
+      "high_confidence": 5621,
+      "high_confidence_errors": 144,
+      "wins": 0,
+      "losses": 0,
+      "fully_correct_cases": 398,
+      "cases": 1999,
+      "prediction_cpu_median_s": 0.06811688500000024,
+      "prediction_cpu_per_correct_s": 7.952006187251953e-06
+    },
+    "suffix3": {
+      "total": 10735,
+      "correct": 8566,
+      "accuracy": 0.7979506287843503,
+      "nll": 0.35989841443881343,
+      "brier": 0.24207348628051986,
+      "high_confidence": 5621,
+      "high_confidence_errors": 144,
+      "wins": 0,
+      "losses": 0,
+      "fully_correct_cases": 398,
+      "cases": 1999,
+      "prediction_cpu_median_s": 0.06803271999999971,
+      "prediction_cpu_per_correct_s": 7.942180714452454e-06
+    }
+  },
+  "cpu_s": 12.184308039,
+  "wall_s": 51.448247382999995,
+  "peak_rss_kib": 84736,
+  "raw_rows_published": 0,
+  "raw_predictions_published": 0,
+  "admission": "GRADED_RETROSPECTIVE_ONLY"
+}

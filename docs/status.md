@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X630 frozen assessment grade](../runs/X630-dev-001/README.md): all six gates, 28 corruption controls rejected; suffix2/3 match 8,566/10,735, only 398/1,999 cases entirely correct, 144/5,621 high-confidence errors. Four tests, five timed repeats; no promotion or further tuning on cohort. Next fresh synthetic durable obligation ledger with exact completion, omissions/duplicates/stale receipts and restart.
+
 - [X629 assessment prediction freeze](../runs/X629-dev-001/README.md): all six gates, four fixed fit-only arms, 10,735 predictions each, exact input/table/prediction digests and five repeats. Four synthetic tests; no paired targets, scores or raw exports. Next separate evaluator-only replay and grading of all fixed arms, no tuning or release.
 
 - [X628 retrospective repair prediction](../runs/X628-dev-001/README.md): six gates, 10,211 repair outcomes, suffix2/3 both 8,170 correct, no elapsed/gap/state enrichment qualifies; 145 errors among 5,345 high-confidence suffix predictions. Four tests, five timed repeats. Assessment untouched for modeling; next freeze fixed fit-only simple candidates and assessment predictions separately.
