@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [PocketFlow source review](research-scans/2027-01-01-pocketflow.md): Python core is a minimal graph runner; Rust variant adds typed states but still maps routes to strings and returns mutable-context results. Neither inspected core supplies the durable effect and authority guarantees. Compare minimal graph composition to direct state machine after X645 atomic revision fencing; no upstream execution or adoption.
+
 - [X645 current source-universe revalidation](../runs/X645-dev-001/README.md): 54/54 controlled cases, selected-row compiler 18 false releases and whole snapshot six false holds. All six gates, five repeats and four malformed controls pass; no operational release. Next bind re-resolution to atomic current generation and authority at durable publication.
 
 - [18:00 alphaXiv scan](research-scans/2027-01-01-1800.md): 19 leads, 10 hot handles, three primary reviews. LoopBit combines ternary sharing with pass-specific corrections, but materialized BF16 decode is slower; coherent parallel drafting depends on exact trajectory verification; large-scale loop sharing adds few parameters but not free compute. No replication. Continue X644 source-to-typed-claim integration.
