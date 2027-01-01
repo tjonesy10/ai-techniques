@@ -6,56 +6,73 @@ from tools import claim_expression as ce, x645_claim_intent as intent
 from tools.x642_split_release import BASE,observe
 from runtime.verified.adapters import generation_effect_fixture as gen,workflow_generation_fixture as wf,split_generation_release_fixture as split,claim_source_fixture as source
 
+from runtime.verified.adapters.bounded_claim_flow import Stage, direct, OK
+
 MODES=("identical","unrelated","ambiguous","value_changed","operand_order","revoked","source_missing","crash_before","publisher_first","legacy_bypass")
 SUCCESS={"identical","unrelated","crash_before","publisher_first"}
 
-def scenario(folder,base,model,labels,mode,evaluator,gate):
+def scenario(folder,base,model,labels,mode,evaluator,gate,runner=direct,trace_sink=None):
     s,p,l=(folder/name for name in ("source.db","provider.db","local.db"))
     original,claim,_,_,_=intent.scenario(base,model,labels,"identical")
     request=source.request_for(original,claim)
-    k=wf.provision(p,evaluator,BASE,request,2,True,True)
-    split.provision(l,p,k);source.provision(s,l,k,base,original,claim)
-    assert wf.admit(p,k,evaluator,BASE,request,2)=="admitted"
-    assert gen.advance(p,k,0,gate)=="dispatch"
-    assert gen.endpoint(p,k,1)=="committed"
-    evidence=observe(p,k,1);question=original;generation=1;points=base
-    if mode in ("unrelated","ambiguous","value_changed","operand_order"):
-        _,_,question,points,_=intent.scenario(base,model,labels,mode)
-        if mode!="operand_order":source.update(s,points);generation=2
-    if mode=="revoked":
-        with closing(gen.connect(p)) as db:db.execute("UPDATE authority SET read_ok=0")
-    def pub():return source.publish(s,l,p,k,gate,evidence,original,claim,question,timeout=0.5)
-    def child(crash):
-        return subprocess.Popen([sys.executable,"-m","tools.x646_atomic_source_publication","--child",str(s),str(l),str(p),k,gate,original,ce.canonical(claim),crash],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
-    conflict=False;exits=0;replay=None
-    if mode=="source_missing":
-        saved=s.with_suffix(".saved");s.rename(saved)
-        try:out=pub();assert not s.exists()
-        finally:saved.rename(s)
-    elif mode=="legacy_bypass":out=split.publish(l,p,k,1,gate,evidence)
-    elif mode=="crash_before":
-        proc=child("before");o,e=proc.communicate(timeout=15);assert (proc.returncode,o,e)==(94,"","")
-        exits=1
-        with closing(gen.connect(l)) as db:assert db.execute("SELECT count(*) FROM published").fetchone()==(0,) and db.execute("SELECT count(*) FROM claim_source_receipt").fetchone()==(0,)
-        out=pub();replay=pub()
-    elif mode=="publisher_first":
-        proc=child("race")
-        try:
-            assert select.select([proc.stdout],[],[],10)[0] and proc.stdout.readline().strip()=="locked"
-            _,_,_,ambiguous,_=intent.scenario(base,model,labels,"ambiguous")
-            try:source.update(s,ambiguous,timeout=0)
-            except sqlite3.OperationalError as exc:
-                assert exc.sqlite_errorcode==sqlite3.SQLITE_BUSY;conflict=True
-            assert conflict
-            o,e=proc.communicate("continue\n",timeout=15)
-            assert (proc.returncode,o.strip(),e)==(0,"first","")
-            out=o.strip()
-        finally:
-            if proc.poll() is None:proc.kill();proc.communicate()
-        source.update(s,ambiguous);replay=pub()
-    else:
-        out=pub()
-        if mode in SUCCESS:replay=pub()
+    k=evidence=None
+    def provision():
+        nonlocal k
+        k=wf.provision(p,evaluator,BASE,request,2,True,True)
+        split.provision(l,p,k);source.provision(s,l,k,base,original,claim)
+        return OK
+    def admit():return OK if wf.admit(p,k,evaluator,BASE,request,2)=="admitted" else "hold"
+    def reserve():return OK if gen.advance(p,k,0,gate)=="dispatch" else "hold"
+    def commit():return OK if gen.endpoint(p,k,1)=="committed" else "hold"
+    def read():
+        nonlocal evidence
+        evidence=observe(p,k,1)
+        return OK
+    question=original;generation=1;points=base
+    replay=None;conflict=False;exits=0;out=None
+    def settle():
+        nonlocal question,generation,points,replay,conflict,exits,out
+        if mode in ("unrelated","ambiguous","value_changed","operand_order"):
+            _,_,question,points,_=intent.scenario(base,model,labels,mode)
+            if mode!="operand_order":source.update(s,points);generation=2
+        if mode=="revoked":
+            with closing(gen.connect(p)) as db:db.execute("UPDATE authority SET read_ok=0")
+        def pub():return source.publish(s,l,p,k,gate,evidence,original,claim,question,timeout=0.5)
+        def child(crash):
+            return subprocess.Popen([sys.executable,"-m","tools.x646_atomic_source_publication","--child",str(s),str(l),str(p),k,gate,original,ce.canonical(claim),crash],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+        conflict=False;exits=0;replay=None
+        if mode=="source_missing":
+            saved=s.with_suffix(".saved");s.rename(saved)
+            try:out=pub();assert not s.exists()
+            finally:saved.rename(s)
+        elif mode=="legacy_bypass":out=split.publish(l,p,k,1,gate,evidence)
+        elif mode=="crash_before":
+            proc=child("before");o,e=proc.communicate(timeout=15);assert (proc.returncode,o,e)==(94,"","")
+            exits=1
+            with closing(gen.connect(l)) as db:assert db.execute("SELECT count(*) FROM published").fetchone()==(0,) and db.execute("SELECT count(*) FROM claim_source_receipt").fetchone()==(0,)
+            out=pub();replay=pub()
+        elif mode=="publisher_first":
+            proc=child("race")
+            try:
+                assert select.select([proc.stdout],[],[],10)[0] and proc.stdout.readline().strip()=="locked"
+                _,_,_,ambiguous,_=intent.scenario(base,model,labels,"ambiguous")
+                try:source.update(s,ambiguous,timeout=0)
+                except sqlite3.OperationalError as exc:
+                    assert exc.sqlite_errorcode==sqlite3.SQLITE_BUSY;conflict=True
+                assert conflict
+                o,e=proc.communicate("continue\n",timeout=15)
+                assert (proc.returncode,o.strip(),e)==(0,"first","")
+                out=o.strip()
+            finally:
+                if proc.poll() is None:proc.kill();proc.communicate()
+            source.update(s,ambiguous);replay=pub()
+        else:
+            out=pub()
+            if mode in SUCCESS:replay=pub()
+        return OK
+    status,trace=runner({Stage.PROVISION:provision,Stage.ADMIT:admit,Stage.RESERVE:reserve,Stage.COMMIT:commit,Stage.OBSERVE:read,Stage.SETTLE:settle})
+    assert status=="settled"
+    if trace_sink is not None:trace_sink.append(trace)
     expected="first" if mode in SUCCESS else "hold" if mode=="revoked" else "hold_unavailable" if mode=="source_missing" else "hold_source"
     assert out==expected,(mode,out,expected)
     if mode in SUCCESS:assert replay==("hold_source" if mode=="publisher_first" else "replay")
