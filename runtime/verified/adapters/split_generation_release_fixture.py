@@ -37,16 +37,23 @@ def publish(local,provider,k,expected,binary,evidence,crash="",*,timeout=8,locke
     # Opening or locking unavailable authority must never create an empty store
     # or return a release. Other failures propagate, without a success receipt.
     try:
-        return _publish(local,provider,k,expected,binary,evidence,crash,timeout,locked)
+        return _publish(local,provider,k,expected,binary,evidence,crash,timeout,locked,None)
     except sqlite3.OperationalError:
         return "hold_unavailable"
 
-def _publish(local,provider,k,expected,binary,evidence,crash,timeout,locked):
+def _publish(local,provider,k,expected,binary,evidence,crash,timeout,locked,source_evidence):
     """The provider's current grant lock spans consumer commit, after exact evidence."""
     with closing(open_existing(provider,timeout)) as p, closing(open_existing(local,timeout)) as l:
         p.execute("BEGIN IMMEDIATE")
         if locked is not None:locked()
         l.execute("BEGIN IMMEDIATE")
+        source_bound=l.execute("SELECT name FROM sqlite_master WHERE type='table' AND name='claim_source_binding'").fetchone() is not None
+        if source_bound:
+            if source_evidence is None:return "hold_source"
+            intent,source_generation,source_digest,request=source_evidence
+            if l.execute("SELECT intent FROM claim_source_binding WHERE k=?",(k,)).fetchone()!=(intent,):return "hold_source"
+            if p.execute("SELECT request FROM contracts WHERE k=?",(k,)).fetchone()!=(request,):return "hold_source"
+        elif source_evidence is not None:return "hold_source"
         job=p.execute("SELECT payload,revision,cap,generation,requires_auth,split_release,requires_admission FROM job WHERE k=?",(k,)).fetchone()
         if job is None or job[4:]!=(1,1,1) or not gen.admitted(p,k):return "hold"
         payload,rev,cap,generation=job[:4]
@@ -64,8 +71,12 @@ def _publish(local,provider,k,expected,binary,evidence,crash,timeout,locked):
         if decision!="release":return "hold"
         new=(k,generation,rev,payload,evidence[-1],current)
         prior=l.execute("SELECT k,generation,revision,payload,tag,read_revision FROM published WHERE k=?",(k,)).fetchone()
-        if prior is not None:return "replay" if prior==new else "hold"
+        if prior is not None:
+            if source_bound and l.execute("SELECT intent FROM claim_source_receipt WHERE k=?",(k,)).fetchone()!=(intent,):return "hold_source"
+            return "replay" if prior==new else "hold"
         l.execute("INSERT INTO published VALUES(?,?,?,?,?,?)",new)
+        if source_bound:
+            l.execute("INSERT INTO claim_source_receipt VALUES(?,?,?,?)",(k,intent,source_generation,source_digest))
         if crash=="before":os._exit(94)
         l.execute("COMMIT")
         if crash=="after":os._exit(95)
