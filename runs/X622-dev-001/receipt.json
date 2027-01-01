@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "bytes": 6127876,
+    "md5": "06ab51890efebe7642d58d8258b54551",
+    "sha256": "672dbb9cbf66979914f201123d6bb5ff7332a61e810cfa74dd17809b48a47727"
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "audit": {
+    "complete": true,
+    "rows": 63836,
+    "cases": 10000,
+    "activities": 8,
+    "start_classes": {
+      "both_different": 23155,
+      "month_only": 38567,
+      "both_coincident": 2114
+    },
+    "end_classes": {
+      "both_different": 23154,
+      "month_only": 38569,
+      "both_coincident": 2113
+    },
+    "conventions": {
+      "day_first": {
+        "valid_start": 25269,
+        "valid_end": 25267,
+        "valid_pair": 25267,
+        "reversed": 0
+      },
+      "month_first": {
+        "valid_start": 63836,
+        "valid_end": 63836,
+        "valid_pair": 63836,
+        "reversed": 0
+      }
+    },
+    "counts_consistent": true,
+    "candidate": "month_first",
+    "timezone": "unqualified",
+    "admission": "HOLD"
+  },
+  "cpu_s": 1.657481121,
+  "wall_s": 11.823076184000001,
+  "peak_rss_kib": 55104
+}

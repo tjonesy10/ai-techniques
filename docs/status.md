@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X622 calendar interpretation](../runs/X622-dev-001/README.md): six diagnostic gates, all 63,836 rows and 127,672 timestamps parse month-first, 77,136 fields invalid under day-first; zero reversed intervals under surviving convention. Five tests, exact aggregate replay. Source HOLD: next pin publisher XES metadata, then freeze same-log interval correspondence/timezone check. No BPI reserve or score.
+
 - [08:00 alphaXiv scan](research-scans/2027-01-01-0800.md): per-iteration readouts versus cross-loop survival, folded policy refresh versus per-action inference, and incremental symbolic policy reachability. Three primary reviews; no adoption or replication. Keep exact state authoritative, independently require completion and safety, and account for compilation and refresh. Next X622 timestamp interpretation audit.
 
 - [X621 timestamp diagnostic](../runs/X621-dev-001/README.md): six diagnostic gates; all 63,836 rows rectangular, all 127,672 timestamp fields have day-or-month-first shape, no other detected row failures. Exact source and diagnostic replay, four tests. No grammar adoption; next preregister ambiguity/calendar interpretation check and compare source-qualified same-log XES representation. BPI assessment untouched.
