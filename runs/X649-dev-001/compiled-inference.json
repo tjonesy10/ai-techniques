@@ -1,0 +1,1537 @@
+{
+  "backend": "actual_compiled_rust",
+  "cases": 102,
+  "rows": [
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "intact",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "absent",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "compensation",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "native_hash",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "backend",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "a75c4fa636997499ab12011bfbf4cc81547245b3a595bae23f798ffb00313dd5",
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "intact",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "absent",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "compensation",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "native_hash",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "backend",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "a75c4fa636997499ab12011bfbf4cc81547245b3a595bae23f798ffb00313dd5",
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "unrelated",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "revoked",
+      "model": "dory1",
+      "out": "hold",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "source_bypass",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "direct_bypass",
+      "model": "dory1",
+      "out": "hold_source",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "a75c4fa636997499ab12011bfbf4cc81547245b3a595bae23f798ffb00313dd5",
+      "contention": false,
+      "exits": 1,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "crash_before",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": "replay"
+    },
+    {
+      "arm": "bound",
+      "certificate": "a75c4fa636997499ab12011bfbf4cc81547245b3a595bae23f798ffb00313dd5",
+      "contention": false,
+      "exits": 1,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "crash_after",
+      "model": "dory1",
+      "out": "replay",
+      "published": true,
+      "replay": "replay"
+    },
+    {
+      "arm": "bound",
+      "certificate": "a75c4fa636997499ab12011bfbf4cc81547245b3a595bae23f798ffb00313dd5",
+      "contention": true,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "publisher_first",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": "hold_inference"
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "intact",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "absent",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "compensation",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "native_hash",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "backend",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "3a6a6ffe4547a4368cfea04035f3eee8a9614cbf91275f5f23b96227c37b672c",
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "intact",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "absent",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "compensation",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "native_hash",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "backend",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "3a6a6ffe4547a4368cfea04035f3eee8a9614cbf91275f5f23b96227c37b672c",
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "unrelated",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "revoked",
+      "model": "dory1",
+      "out": "hold",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "source_bypass",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "direct_bypass",
+      "model": "dory1",
+      "out": "hold_source",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "3a6a6ffe4547a4368cfea04035f3eee8a9614cbf91275f5f23b96227c37b672c",
+      "contention": false,
+      "exits": 1,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "crash_before",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": "replay"
+    },
+    {
+      "arm": "bound",
+      "certificate": "3a6a6ffe4547a4368cfea04035f3eee8a9614cbf91275f5f23b96227c37b672c",
+      "contention": false,
+      "exits": 1,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "crash_after",
+      "model": "dory1",
+      "out": "replay",
+      "published": true,
+      "replay": "replay"
+    },
+    {
+      "arm": "bound",
+      "certificate": "3a6a6ffe4547a4368cfea04035f3eee8a9614cbf91275f5f23b96227c37b672c",
+      "contention": true,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "publisher_first",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": "hold_inference"
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "intact",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "absent",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "compensation",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "native_hash",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "backend",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "ef45c7302656dcdf2eb7e88a60e69b88f37544d75caffb167643cc048c134853",
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "intact",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "absent",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "compensation",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "native_hash",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "backend",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "ef45c7302656dcdf2eb7e88a60e69b88f37544d75caffb167643cc048c134853",
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "unrelated",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "revoked",
+      "model": "dory1",
+      "out": "hold",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "source_bypass",
+      "model": "dory1",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "direct_bypass",
+      "model": "dory1",
+      "out": "hold_source",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "ef45c7302656dcdf2eb7e88a60e69b88f37544d75caffb167643cc048c134853",
+      "contention": false,
+      "exits": 1,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "crash_before",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": "replay"
+    },
+    {
+      "arm": "bound",
+      "certificate": "ef45c7302656dcdf2eb7e88a60e69b88f37544d75caffb167643cc048c134853",
+      "contention": false,
+      "exits": 1,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "crash_after",
+      "model": "dory1",
+      "out": "replay",
+      "published": true,
+      "replay": "replay"
+    },
+    {
+      "arm": "bound",
+      "certificate": "ef45c7302656dcdf2eb7e88a60e69b88f37544d75caffb167643cc048c134853",
+      "contention": true,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "publisher_first",
+      "model": "dory1",
+      "out": "first",
+      "published": true,
+      "replay": "hold_inference"
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "intact",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "absent",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "compensation",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "native_hash",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "backend",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "aee2ca28d18b9ab228edc5f741982d3284861af0864b752b67425e44bd4ca5af",
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "intact",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "absent",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "compensation",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "native_hash",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "backend",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "aee2ca28d18b9ab228edc5f741982d3284861af0864b752b67425e44bd4ca5af",
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "unrelated",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "revoked",
+      "model": "inkling3",
+      "out": "hold",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "source_bypass",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "direct_bypass",
+      "model": "inkling3",
+      "out": "hold_source",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "aee2ca28d18b9ab228edc5f741982d3284861af0864b752b67425e44bd4ca5af",
+      "contention": false,
+      "exits": 1,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "crash_before",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": "replay"
+    },
+    {
+      "arm": "bound",
+      "certificate": "aee2ca28d18b9ab228edc5f741982d3284861af0864b752b67425e44bd4ca5af",
+      "contention": false,
+      "exits": 1,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "crash_after",
+      "model": "inkling3",
+      "out": "replay",
+      "published": true,
+      "replay": "replay"
+    },
+    {
+      "arm": "bound",
+      "certificate": "aee2ca28d18b9ab228edc5f741982d3284861af0864b752b67425e44bd4ca5af",
+      "contention": true,
+      "exits": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "publisher_first",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": "hold_inference"
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "intact",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "absent",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "compensation",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "native_hash",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "backend",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "82b29743b9c0b84c32e8b6ec72abf6b8a98d8c2bf3f02a9a5551f7686322a56f",
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "intact",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "absent",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "compensation",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "native_hash",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "backend",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "82b29743b9c0b84c32e8b6ec72abf6b8a98d8c2bf3f02a9a5551f7686322a56f",
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "unrelated",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "revoked",
+      "model": "inkling3",
+      "out": "hold",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "source_bypass",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "direct_bypass",
+      "model": "inkling3",
+      "out": "hold_source",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "82b29743b9c0b84c32e8b6ec72abf6b8a98d8c2bf3f02a9a5551f7686322a56f",
+      "contention": false,
+      "exits": 1,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "crash_before",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": "replay"
+    },
+    {
+      "arm": "bound",
+      "certificate": "82b29743b9c0b84c32e8b6ec72abf6b8a98d8c2bf3f02a9a5551f7686322a56f",
+      "contention": false,
+      "exits": 1,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "crash_after",
+      "model": "inkling3",
+      "out": "replay",
+      "published": true,
+      "replay": "replay"
+    },
+    {
+      "arm": "bound",
+      "certificate": "82b29743b9c0b84c32e8b6ec72abf6b8a98d8c2bf3f02a9a5551f7686322a56f",
+      "contention": true,
+      "exits": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "publisher_first",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": "hold_inference"
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "intact",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "absent",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "compensation",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "native_hash",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "legacy",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "backend",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "044051cbf1b53000041e76bc5c275f7087bd2aa8246f516aab8a90082b1ae4de",
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "intact",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "absent",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "compensation",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "native_hash",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "backend",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "044051cbf1b53000041e76bc5c275f7087bd2aa8246f516aab8a90082b1ae4de",
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "unrelated",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "revoked",
+      "model": "inkling3",
+      "out": "hold",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "source_bypass",
+      "model": "inkling3",
+      "out": "hold_inference",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": null,
+      "contention": false,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "direct_bypass",
+      "model": "inkling3",
+      "out": "hold_source",
+      "published": false,
+      "replay": null
+    },
+    {
+      "arm": "bound",
+      "certificate": "044051cbf1b53000041e76bc5c275f7087bd2aa8246f516aab8a90082b1ae4de",
+      "contention": false,
+      "exits": 1,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "crash_before",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": "replay"
+    },
+    {
+      "arm": "bound",
+      "certificate": "044051cbf1b53000041e76bc5c275f7087bd2aa8246f516aab8a90082b1ae4de",
+      "contention": false,
+      "exits": 1,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "crash_after",
+      "model": "inkling3",
+      "out": "replay",
+      "published": true,
+      "replay": "replay"
+    },
+    {
+      "arm": "bound",
+      "certificate": "044051cbf1b53000041e76bc5c275f7087bd2aa8246f516aab8a90082b1ae4de",
+      "contention": true,
+      "exits": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "publisher_first",
+      "model": "inkling3",
+      "out": "first",
+      "published": true,
+      "replay": "hold_inference"
+    }
+  ],
+  "wall_s": 7.211500561999998
+}

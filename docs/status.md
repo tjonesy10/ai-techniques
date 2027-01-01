@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X649 atomic inference evidence publication](../runs/X649-dev-001/README.md): 102 actual compiled Rust/SQLite cases; 24 invalid source-only publications withheld, 30 bound publications, 42 holds, 12 real exits recovered and six observed source-lock conflicts. 288 prior rows and 240 repeated graph rows match; 1,152 policy rows pass. Next different real durable contract and source admission; no independent scientific authentication.
+
 - [X648 historical receipt binding](../runs/X648-dev-001/README.md): six gates; 72 original forwards, six exact points, 18 valid claims; aggregate-only accepted 44 invalid scenarios, receipt binding held all. Four present substitutions preserve semantic totals and require raw artifact identity. Next bind admission to X646 atomic authorization and source generation.
 
 - [X647 direct versus bounded graph composition](../runs/X647-dev-001/README.md): actual CI 240/240 repeated X646 cases, eight graph controls and direct mismatch held, 288 regression rows match. Graph 5.52% lower median CPU misses 10% adoption gate; direct sequence is shorter. Next bind historical inference receipts to checked ledger claims.

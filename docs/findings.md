@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 646 |
+| `experiments` | 647 |
 | `discoveries` | 90 |
-| `runs` | 640 |
-| `preregistrations` | 646 |
+| `runs` | 641 |
+| `preregistrations` | 647 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 646 (8 planned, 61 development completed, 47 held-out completed). Runs: 640 (627 completed, 12 aborted).
+Experiments: 647 (8 planned, 61 development completed, 47 held-out completed). Runs: 641 (628 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -706,3 +706,4 @@ A negative result is retained; it is not a missing experiment.
 | X646 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X644 actual Rust source claims and X645 controlled strict intent revalidation | Atomic current-source and authority claim publication | completed | not recorded | RUN-X646-dev-001 |
 | X647 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X646 direct stage sequence with actual Rust and SQLite | Bounded graph versus direct claim execution | completed | not recorded | RUN-X647-dev-001 |
 | X648 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Existing aggregate-only checked claim compiler | Historical inference receipt binding | completed | not recorded | RUN-X648-dev-001 |
+| X649 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X646 source-only publication | Atomic inference evidence publication | completed | not recorded | RUN-X649-dev-001 |
