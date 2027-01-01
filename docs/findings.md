@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 642 |
 | `discoveries` | 90 |
-| `runs` | 635 |
+| `runs` | 636 |
 | `preregistrations` | 642 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 642 (9 planned, 61 development completed, 47 held-out completed). Runs: 635 (622 completed, 12 aborted).
+Experiments: 642 (8 planned, 61 development completed, 47 held-out completed). Runs: 636 (623 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -701,4 +701,4 @@ A negative result is retained; it is not a missing experiment.
 | X641 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness | X640 typed workflow and X639 exact generation policy; independent materialized oracle | Authenticated generation-bound terminal evidence | completed | not recorded | RUN-X641-dev-001 |
 | X642 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness | X641 single shared authority plus independent two-file materialized oracle | Split provider and consumer generation publication | completed | not recorded | RUN-X642-dev-001 |
 | X643 | D | — | Q03 Memory; Q07 Persistent work; Q10 Trust and control; Q11 Robustness | X642 locked split release and cached-grant counterfactual | Explicit authority revocation interleavings | completed | not recorded | RUN-X643-dev-001 |
-| X644 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X162 typed claim compiler and independent Decimal audit; X643 durable local gate | Real source-bound lab claim publication | planned | — | planned; no run |
+| X644 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X162 typed claim compiler and independent Decimal audit; X643 durable local gate | Real source-bound lab claim publication | completed | not recorded | RUN-X644-dev-001 |

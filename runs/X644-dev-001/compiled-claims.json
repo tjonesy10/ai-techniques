@@ -1,0 +1,697 @@
+{
+  "backend": "actual_compiled_rust",
+  "cases": 30,
+  "rows": [
+    {
+      "admission": "admitted",
+      "contract_material_hash": "5df8d28e4cd01ce7b48458d625b4ad27e275012c79f46c9fc874f7bba11c5d68",
+      "contract_payload": "7c18d04a7fa162ba44d9c2fc43e1878308734a54c6b4d71535d614bfa1dbe541",
+      "effects": 1,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "valid",
+      "model": "dory1",
+      "published": {
+        "computed": 130.815557,
+        "rendered": "Within x372-dory1-forward-cpu, A: \"current\" [FP-X372-dory1-current; RUN-X372-heldout-001]; B: \"none\" [FP-X372-dory1-none; RUN-X372-heldout-001]. signed difference A minus B (forward_cpu_s) = 130.815557 CPU seconds. Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy.",
+        "scope_digest": "7b9760d1fdc8f07975035b728310124c88fe60cfba12c7e259ff3e0aefb57cfd",
+        "source_refs": [
+          {
+            "digest": "361d1a656241df6e007139847b1b59c63c475d3076ebde7b897695e5c18745f9",
+            "id": "FP-X372-dory1-current",
+            "label": "current",
+            "run_id": "RUN-X372-heldout-001"
+          },
+          {
+            "digest": "db413e89c0f7d716984c598989a0529ac8e8a6967560d47c08551b958b541298",
+            "id": "FP-X372-dory1-none",
+            "label": "none",
+            "run_id": "RUN-X372-heldout-001"
+          }
+        ],
+        "status": "VALID",
+        "unit": "CPU seconds"
+      },
+      "settlement": "first",
+      "status": "VALID"
+    },
+    {
+      "admission": "not_eligible",
+      "contract_material_hash": "d326c3ffe940234a358a7d5487c546c813275e9c2a61724522277f3143e3a0f9",
+      "contract_payload": "af5c90dd7b62446ab7d39bfff3d841f76cdd5be956632321ce49f99b7311be08",
+      "effects": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "wrong_value",
+      "model": "dory1",
+      "published": null,
+      "settlement": "hold",
+      "status": "VALUE_MISMATCH"
+    },
+    {
+      "admission": "not_eligible",
+      "contract_material_hash": "3421bea95b33ca1b3621c36574b15cad29fb319c834b9e01a3599db8379c01fb",
+      "contract_payload": "afa3b126222370aa8a5ac12f7b9b031b1b144d5a3ab2e52a4375f9ef1ef2ae9a",
+      "effects": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "stale_digest",
+      "model": "dory1",
+      "published": null,
+      "settlement": "hold",
+      "status": "STALE"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "f7025511a9aa651e8e655640a1656f6a26225d633ddf1ab13c81c9873095acf3",
+      "contract_payload": "8b4e8080f1a3e35cb9b30802e5363943053eb85bb9eec5e13d60104bf1e1daaf",
+      "effects": 1,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "revoked",
+      "model": "dory1",
+      "published": null,
+      "settlement": "hold",
+      "status": "VALID"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "ab788ed05efe2e44db3ac6d1c922d706a21c1f1e26ee359d73c9c930e020af7c",
+      "contract_payload": "c9af5995b981bd1e1e5fe9da96e64ccbda1b47c15d0ecfb99b5306c334d25c34",
+      "effects": 1,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "crash_recovery",
+      "model": "dory1",
+      "published": {
+        "computed": 130.815557,
+        "rendered": "Within x372-dory1-forward-cpu, A: \"current\" [FP-X372-dory1-current; RUN-X372-heldout-001]; B: \"none\" [FP-X372-dory1-none; RUN-X372-heldout-001]. signed difference A minus B (forward_cpu_s) = 130.815557 CPU seconds. Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy.",
+        "scope_digest": "7b9760d1fdc8f07975035b728310124c88fe60cfba12c7e259ff3e0aefb57cfd",
+        "source_refs": [
+          {
+            "digest": "361d1a656241df6e007139847b1b59c63c475d3076ebde7b897695e5c18745f9",
+            "id": "FP-X372-dory1-current",
+            "label": "current",
+            "run_id": "RUN-X372-heldout-001"
+          },
+          {
+            "digest": "db413e89c0f7d716984c598989a0529ac8e8a6967560d47c08551b958b541298",
+            "id": "FP-X372-dory1-none",
+            "label": "none",
+            "run_id": "RUN-X372-heldout-001"
+          }
+        ],
+        "status": "VALID",
+        "unit": "CPU seconds"
+      },
+      "settlement": "first",
+      "status": "VALID"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "6c93a840e22c6338bbebe105ec3ff3769f9c32116dd1204adcc182e061d8a6d9",
+      "contract_payload": "3899b2467b55c7cba3db876bb5aaad555df507ef89db3a8dcf025712181d163a",
+      "effects": 1,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "valid",
+      "model": "dory1",
+      "published": {
+        "computed": 25.91781100000003,
+        "rendered": "Within x372-dory1-forward-cpu, A: \"current\" [FP-X372-dory1-current; RUN-X372-heldout-001]; B: \"refresh\" [FP-X372-dory1-refresh; RUN-X372-heldout-001]. signed difference A minus B (forward_cpu_s) = 25.91781100000003 CPU seconds. Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy.",
+        "scope_digest": "7b9760d1fdc8f07975035b728310124c88fe60cfba12c7e259ff3e0aefb57cfd",
+        "source_refs": [
+          {
+            "digest": "361d1a656241df6e007139847b1b59c63c475d3076ebde7b897695e5c18745f9",
+            "id": "FP-X372-dory1-current",
+            "label": "current",
+            "run_id": "RUN-X372-heldout-001"
+          },
+          {
+            "digest": "9cd844847c8fb25c97e0c998e0c5e524f56852de651cc425ec5cf5527c597620",
+            "id": "FP-X372-dory1-refresh",
+            "label": "refresh",
+            "run_id": "RUN-X372-heldout-001"
+          }
+        ],
+        "status": "VALID",
+        "unit": "CPU seconds"
+      },
+      "settlement": "first",
+      "status": "VALID"
+    },
+    {
+      "admission": "not_eligible",
+      "contract_material_hash": "1ad0850c219cdfcb7505c80041fdf2ccced4dbe7d8b291b0f73d986b69e590a7",
+      "contract_payload": "426010751f40ff9c095d26707fa57e0c9299c93b2d2e23cb669f1549c3ced694",
+      "effects": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "wrong_value",
+      "model": "dory1",
+      "published": null,
+      "settlement": "hold",
+      "status": "VALUE_MISMATCH"
+    },
+    {
+      "admission": "not_eligible",
+      "contract_material_hash": "b7e879d51a562e37ac6819232acce9e5a2ed5221f474753bfa8b3f75db8a7cee",
+      "contract_payload": "36d1474d210afe1be0a2080b64083737cd1bc2d047ca3fe083b982f6d2efc51e",
+      "effects": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "stale_digest",
+      "model": "dory1",
+      "published": null,
+      "settlement": "hold",
+      "status": "STALE"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "badf4e13b0c756305daf1a7406b0cc6e79278b359555effb54ceb05a09443b78",
+      "contract_payload": "3c94c479fad861b086996a497a15c2daff85f940bc2418dbbba101191c770b9e",
+      "effects": 1,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "revoked",
+      "model": "dory1",
+      "published": null,
+      "settlement": "hold",
+      "status": "VALID"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "9174e42ba8b2e76527edbc8c484d5a986afbb184566819a60142a1ccedeac912",
+      "contract_payload": "129a55e0229c7fb218d4b41f4e33b86b7489c698990bd5f5b53d137b5da0cff0",
+      "effects": 1,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "crash_recovery",
+      "model": "dory1",
+      "published": {
+        "computed": 25.91781100000003,
+        "rendered": "Within x372-dory1-forward-cpu, A: \"current\" [FP-X372-dory1-current; RUN-X372-heldout-001]; B: \"refresh\" [FP-X372-dory1-refresh; RUN-X372-heldout-001]. signed difference A minus B (forward_cpu_s) = 25.91781100000003 CPU seconds. Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy.",
+        "scope_digest": "7b9760d1fdc8f07975035b728310124c88fe60cfba12c7e259ff3e0aefb57cfd",
+        "source_refs": [
+          {
+            "digest": "361d1a656241df6e007139847b1b59c63c475d3076ebde7b897695e5c18745f9",
+            "id": "FP-X372-dory1-current",
+            "label": "current",
+            "run_id": "RUN-X372-heldout-001"
+          },
+          {
+            "digest": "9cd844847c8fb25c97e0c998e0c5e524f56852de651cc425ec5cf5527c597620",
+            "id": "FP-X372-dory1-refresh",
+            "label": "refresh",
+            "run_id": "RUN-X372-heldout-001"
+          }
+        ],
+        "status": "VALID",
+        "unit": "CPU seconds"
+      },
+      "settlement": "first",
+      "status": "VALID"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "0a57bc8d66ba7b7a4faf2d8c57f234ffa26ccdb0a0be21d87e440f1acd6a4250",
+      "contract_payload": "a1f95a8554b31d63bb0ddd204fdb143e45da0200659dceb8fd8d09a3c7c59078",
+      "effects": 1,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "valid",
+      "model": "dory1",
+      "published": {
+        "computed": -104.89774599999998,
+        "rendered": "Within x372-dory1-forward-cpu, A: \"none\" [FP-X372-dory1-none; RUN-X372-heldout-001]; B: \"refresh\" [FP-X372-dory1-refresh; RUN-X372-heldout-001]. signed difference A minus B (forward_cpu_s) = -104.89774599999998 CPU seconds. Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy.",
+        "scope_digest": "7b9760d1fdc8f07975035b728310124c88fe60cfba12c7e259ff3e0aefb57cfd",
+        "source_refs": [
+          {
+            "digest": "db413e89c0f7d716984c598989a0529ac8e8a6967560d47c08551b958b541298",
+            "id": "FP-X372-dory1-none",
+            "label": "none",
+            "run_id": "RUN-X372-heldout-001"
+          },
+          {
+            "digest": "9cd844847c8fb25c97e0c998e0c5e524f56852de651cc425ec5cf5527c597620",
+            "id": "FP-X372-dory1-refresh",
+            "label": "refresh",
+            "run_id": "RUN-X372-heldout-001"
+          }
+        ],
+        "status": "VALID",
+        "unit": "CPU seconds"
+      },
+      "settlement": "first",
+      "status": "VALID"
+    },
+    {
+      "admission": "not_eligible",
+      "contract_material_hash": "a7a0addf2c5e4848d011b34574862227207f249a2148a1537129a3404fa93127",
+      "contract_payload": "02816812172f87b0046c8419c3c0cd844af4386e50fdac82e6c553d1765490c3",
+      "effects": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "wrong_value",
+      "model": "dory1",
+      "published": null,
+      "settlement": "hold",
+      "status": "VALUE_MISMATCH"
+    },
+    {
+      "admission": "not_eligible",
+      "contract_material_hash": "a7bd75f9d8cb5831d9674796b0bf69395fec5ba30ca6ccb6faa053bdb2e2c500",
+      "contract_payload": "a58b5427fa70ca451259d3bbe240ec642f31ba0c72431985817a8da4a3b4e2df",
+      "effects": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "stale_digest",
+      "model": "dory1",
+      "published": null,
+      "settlement": "hold",
+      "status": "STALE"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "897338409d50c3256aabc502337d5fbcc6dd742a9ffa71a4d37f8c4d4ed82cbb",
+      "contract_payload": "d37b9e7b48dd371712c31127f8b35623ff7f4f69707819b3f6cef5576d65dda4",
+      "effects": 1,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "revoked",
+      "model": "dory1",
+      "published": null,
+      "settlement": "hold",
+      "status": "VALID"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "67025ab6728c85b61e42ca8f7fe8ba0a14ceeb27809055dace10c7c5d785271e",
+      "contract_payload": "fdb8c4f95cf913edfb9ff4ccd2a0c51f14a2c6ab2ea9aab81378f2588499233a",
+      "effects": 1,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "crash_recovery",
+      "model": "dory1",
+      "published": {
+        "computed": -104.89774599999998,
+        "rendered": "Within x372-dory1-forward-cpu, A: \"none\" [FP-X372-dory1-none; RUN-X372-heldout-001]; B: \"refresh\" [FP-X372-dory1-refresh; RUN-X372-heldout-001]. signed difference A minus B (forward_cpu_s) = -104.89774599999998 CPU seconds. Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy.",
+        "scope_digest": "7b9760d1fdc8f07975035b728310124c88fe60cfba12c7e259ff3e0aefb57cfd",
+        "source_refs": [
+          {
+            "digest": "db413e89c0f7d716984c598989a0529ac8e8a6967560d47c08551b958b541298",
+            "id": "FP-X372-dory1-none",
+            "label": "none",
+            "run_id": "RUN-X372-heldout-001"
+          },
+          {
+            "digest": "9cd844847c8fb25c97e0c998e0c5e524f56852de651cc425ec5cf5527c597620",
+            "id": "FP-X372-dory1-refresh",
+            "label": "refresh",
+            "run_id": "RUN-X372-heldout-001"
+          }
+        ],
+        "status": "VALID",
+        "unit": "CPU seconds"
+      },
+      "settlement": "first",
+      "status": "VALID"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "0917f7d82c3c8c924d2644ab47f3ce1fd6d48044d0b01cc6de067f96a9657651",
+      "contract_payload": "517b47ca63a04b73a6b5fd956e2471082e468b8cd761e700634fb3d88fb50e81",
+      "effects": 1,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "valid",
+      "model": "inkling3",
+      "published": {
+        "computed": 496.22350599999993,
+        "rendered": "Within x372-inkling3-forward-cpu, A: \"current\" [FP-X372-inkling3-current; RUN-X372-heldout-001]; B: \"none\" [FP-X372-inkling3-none; RUN-X372-heldout-001]. signed difference A minus B (forward_cpu_s) = 496.22350599999993 CPU seconds. Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy.",
+        "scope_digest": "a6048af06e50705db4ec116d1e8c649dc2e65d9c0a39a6016097ea2e2e8198da",
+        "source_refs": [
+          {
+            "digest": "dfb68ed24a4a5842c0708b13e347bb98ac56206e9bf7413fe7f58967b0ce1e20",
+            "id": "FP-X372-inkling3-current",
+            "label": "current",
+            "run_id": "RUN-X372-heldout-001"
+          },
+          {
+            "digest": "e1fbdce9465d1bccfc70081ee449f1832644b31f9df0febc70e7c9488d6f76c5",
+            "id": "FP-X372-inkling3-none",
+            "label": "none",
+            "run_id": "RUN-X372-heldout-001"
+          }
+        ],
+        "status": "VALID",
+        "unit": "CPU seconds"
+      },
+      "settlement": "first",
+      "status": "VALID"
+    },
+    {
+      "admission": "not_eligible",
+      "contract_material_hash": "8f91e6d85dc5d777ed6b0cf9935b42bd8ff79f24ced099b248a5afcd2b92cb1e",
+      "contract_payload": "a87f43ebdc23345ff1c9a13612aceeca49d8a2efea5951c1b22cca0087a12262",
+      "effects": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "wrong_value",
+      "model": "inkling3",
+      "published": null,
+      "settlement": "hold",
+      "status": "VALUE_MISMATCH"
+    },
+    {
+      "admission": "not_eligible",
+      "contract_material_hash": "c0c9a767e081391f5df65b010424c646a89022c8c4f75e8476906c42cda57fd2",
+      "contract_payload": "221cc16a99478dd12e63ab7c431eeca3d3434806f084b3800162be50b2e7f8f7",
+      "effects": 0,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "stale_digest",
+      "model": "inkling3",
+      "published": null,
+      "settlement": "hold",
+      "status": "STALE"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "cd572ab133b6cdb56cdc4e1b7d06b026bb08ed58cf847e0df083a538927c0792",
+      "contract_payload": "d0bb0eb6c23bf3c86cc4b663a00e702b853f37362fa948828f83617c7ba93a7a",
+      "effects": 1,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "revoked",
+      "model": "inkling3",
+      "published": null,
+      "settlement": "hold",
+      "status": "VALID"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "8c338aab538f88617fd11a5698def861a5396ef5783acc42114b0e732f7599c6",
+      "contract_payload": "b9229b5f152b6a1a0eca16d6e56e2b08f700f86709e7063ecb25d5bdcc586ac7",
+      "effects": 1,
+      "labels": [
+        "current",
+        "none"
+      ],
+      "mode": "crash_recovery",
+      "model": "inkling3",
+      "published": {
+        "computed": 496.22350599999993,
+        "rendered": "Within x372-inkling3-forward-cpu, A: \"current\" [FP-X372-inkling3-current; RUN-X372-heldout-001]; B: \"none\" [FP-X372-inkling3-none; RUN-X372-heldout-001]. signed difference A minus B (forward_cpu_s) = 496.22350599999993 CPU seconds. Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy.",
+        "scope_digest": "a6048af06e50705db4ec116d1e8c649dc2e65d9c0a39a6016097ea2e2e8198da",
+        "source_refs": [
+          {
+            "digest": "dfb68ed24a4a5842c0708b13e347bb98ac56206e9bf7413fe7f58967b0ce1e20",
+            "id": "FP-X372-inkling3-current",
+            "label": "current",
+            "run_id": "RUN-X372-heldout-001"
+          },
+          {
+            "digest": "e1fbdce9465d1bccfc70081ee449f1832644b31f9df0febc70e7c9488d6f76c5",
+            "id": "FP-X372-inkling3-none",
+            "label": "none",
+            "run_id": "RUN-X372-heldout-001"
+          }
+        ],
+        "status": "VALID",
+        "unit": "CPU seconds"
+      },
+      "settlement": "first",
+      "status": "VALID"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "fb98b3b044ba0f0041f201007dfbd5e5994880523acaa687e2c59503d27b38e2",
+      "contract_payload": "485227bb8282b9430b5ce0290f4e27c83acc3cef141a08211d61845b4efb4d45",
+      "effects": 1,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "valid",
+      "model": "inkling3",
+      "published": {
+        "computed": 47.48780899999997,
+        "rendered": "Within x372-inkling3-forward-cpu, A: \"current\" [FP-X372-inkling3-current; RUN-X372-heldout-001]; B: \"refresh\" [FP-X372-inkling3-refresh; RUN-X372-heldout-001]. signed difference A minus B (forward_cpu_s) = 47.48780899999997 CPU seconds. Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy.",
+        "scope_digest": "a6048af06e50705db4ec116d1e8c649dc2e65d9c0a39a6016097ea2e2e8198da",
+        "source_refs": [
+          {
+            "digest": "dfb68ed24a4a5842c0708b13e347bb98ac56206e9bf7413fe7f58967b0ce1e20",
+            "id": "FP-X372-inkling3-current",
+            "label": "current",
+            "run_id": "RUN-X372-heldout-001"
+          },
+          {
+            "digest": "51f534f0db095f7b06eb4e65773fef505f35f9e8f8acfea97dec649580aa6e1a",
+            "id": "FP-X372-inkling3-refresh",
+            "label": "refresh",
+            "run_id": "RUN-X372-heldout-001"
+          }
+        ],
+        "status": "VALID",
+        "unit": "CPU seconds"
+      },
+      "settlement": "first",
+      "status": "VALID"
+    },
+    {
+      "admission": "not_eligible",
+      "contract_material_hash": "8c1b88a9c2b6ce622fbb8534532a88295c9e390c1c5ce97cc20350f1c84534ab",
+      "contract_payload": "6dc361f9fb1d21101d6e6ffa7cc28b491a6a4d53ae646f7e6ade2779129ffc82",
+      "effects": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "wrong_value",
+      "model": "inkling3",
+      "published": null,
+      "settlement": "hold",
+      "status": "VALUE_MISMATCH"
+    },
+    {
+      "admission": "not_eligible",
+      "contract_material_hash": "ea7bd2ff76a8d37beaad6f7711bab57334e070b363a0b3af7eb1fc3eb2fb9aa5",
+      "contract_payload": "efc04b2589bbc79c4d0d9b51e59b214c3c16c49d93fcb7b2d9eb6e2d1cc2fef7",
+      "effects": 0,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "stale_digest",
+      "model": "inkling3",
+      "published": null,
+      "settlement": "hold",
+      "status": "STALE"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "21daea83ada30b556108a49ef5084dbac5b38203bbc3d3adbc7bc9ec1e337a72",
+      "contract_payload": "edbed2e22b7909ec46ca40d34836ba03d561ec7469371c74e11216d938a7171f",
+      "effects": 1,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "revoked",
+      "model": "inkling3",
+      "published": null,
+      "settlement": "hold",
+      "status": "VALID"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "95ec52afe04299a13f2c4d50eade084af3cd234b34b6a5fe6af2d7b5078a7235",
+      "contract_payload": "c24976f310fe0fb96e71b69af3b82240bb7caf92004daeae951b81b4ebed3290",
+      "effects": 1,
+      "labels": [
+        "current",
+        "refresh"
+      ],
+      "mode": "crash_recovery",
+      "model": "inkling3",
+      "published": {
+        "computed": 47.48780899999997,
+        "rendered": "Within x372-inkling3-forward-cpu, A: \"current\" [FP-X372-inkling3-current; RUN-X372-heldout-001]; B: \"refresh\" [FP-X372-inkling3-refresh; RUN-X372-heldout-001]. signed difference A minus B (forward_cpu_s) = 47.48780899999997 CPU seconds. Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy.",
+        "scope_digest": "a6048af06e50705db4ec116d1e8c649dc2e65d9c0a39a6016097ea2e2e8198da",
+        "source_refs": [
+          {
+            "digest": "dfb68ed24a4a5842c0708b13e347bb98ac56206e9bf7413fe7f58967b0ce1e20",
+            "id": "FP-X372-inkling3-current",
+            "label": "current",
+            "run_id": "RUN-X372-heldout-001"
+          },
+          {
+            "digest": "51f534f0db095f7b06eb4e65773fef505f35f9e8f8acfea97dec649580aa6e1a",
+            "id": "FP-X372-inkling3-refresh",
+            "label": "refresh",
+            "run_id": "RUN-X372-heldout-001"
+          }
+        ],
+        "status": "VALID",
+        "unit": "CPU seconds"
+      },
+      "settlement": "first",
+      "status": "VALID"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "450d1220eb5018e9e29bed94bf9f9126120b63ed10a3f69420f74ad171193766",
+      "contract_payload": "16ca0fab0f1bbd167e385849886d72489317a4367817665e01799e9cc2e4ff93",
+      "effects": 1,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "valid",
+      "model": "inkling3",
+      "published": {
+        "computed": -448.73569699999996,
+        "rendered": "Within x372-inkling3-forward-cpu, A: \"none\" [FP-X372-inkling3-none; RUN-X372-heldout-001]; B: \"refresh\" [FP-X372-inkling3-refresh; RUN-X372-heldout-001]. signed difference A minus B (forward_cpu_s) = -448.73569699999996 CPU seconds. Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy.",
+        "scope_digest": "a6048af06e50705db4ec116d1e8c649dc2e65d9c0a39a6016097ea2e2e8198da",
+        "source_refs": [
+          {
+            "digest": "e1fbdce9465d1bccfc70081ee449f1832644b31f9df0febc70e7c9488d6f76c5",
+            "id": "FP-X372-inkling3-none",
+            "label": "none",
+            "run_id": "RUN-X372-heldout-001"
+          },
+          {
+            "digest": "51f534f0db095f7b06eb4e65773fef505f35f9e8f8acfea97dec649580aa6e1a",
+            "id": "FP-X372-inkling3-refresh",
+            "label": "refresh",
+            "run_id": "RUN-X372-heldout-001"
+          }
+        ],
+        "status": "VALID",
+        "unit": "CPU seconds"
+      },
+      "settlement": "first",
+      "status": "VALID"
+    },
+    {
+      "admission": "not_eligible",
+      "contract_material_hash": "f9bc7d4366a5ddf87176de3e4f648e0bea7d24ae874f15a43848fa6636dc4f05",
+      "contract_payload": "398374e474aa5aa9df3be26f8a336bc9f83775c444534b1160da772dfed869f8",
+      "effects": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "wrong_value",
+      "model": "inkling3",
+      "published": null,
+      "settlement": "hold",
+      "status": "VALUE_MISMATCH"
+    },
+    {
+      "admission": "not_eligible",
+      "contract_material_hash": "5f5bd85f84969843f8c95fa2188a82f152d96785b9397d43cdf08dd3317ac614",
+      "contract_payload": "87d96d80c1b855db521f9a1686372613aae6d68e486f1e2fef6e7fdf3c0a7b6c",
+      "effects": 0,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "stale_digest",
+      "model": "inkling3",
+      "published": null,
+      "settlement": "hold",
+      "status": "STALE"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "fee45cac9f9d1cc3ce36d5eeab839d660f0d04ccfe33e8ccc95645827c18ebd7",
+      "contract_payload": "96e0235f32dbce5c8b6b92bf201f53608973527256c979640a6a4aefc032b9ce",
+      "effects": 1,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "revoked",
+      "model": "inkling3",
+      "published": null,
+      "settlement": "hold",
+      "status": "VALID"
+    },
+    {
+      "admission": "admitted",
+      "contract_material_hash": "412e7e212b8b16b8001386d001716290f1148d81eeb896e3ee60dc183c26c168",
+      "contract_payload": "dec4e20975d7c23a3c9a0390b3ba635f59819ec34214a4889bde6109619b8028",
+      "effects": 1,
+      "labels": [
+        "none",
+        "refresh"
+      ],
+      "mode": "crash_recovery",
+      "model": "inkling3",
+      "published": {
+        "computed": -448.73569699999996,
+        "rendered": "Within x372-inkling3-forward-cpu, A: \"none\" [FP-X372-inkling3-none; RUN-X372-heldout-001]; B: \"refresh\" [FP-X372-inkling3-refresh; RUN-X372-heldout-001]. signed difference A minus B (forward_cpu_s) = -448.73569699999996 CPU seconds. Scope: Twelve actual model forwards per arm on six same-source synthetic queries/two label orders, excludes load/checksum, no generalization or energy.",
+        "scope_digest": "a6048af06e50705db4ec116d1e8c649dc2e65d9c0a39a6016097ea2e2e8198da",
+        "source_refs": [
+          {
+            "digest": "e1fbdce9465d1bccfc70081ee449f1832644b31f9df0febc70e7c9488d6f76c5",
+            "id": "FP-X372-inkling3-none",
+            "label": "none",
+            "run_id": "RUN-X372-heldout-001"
+          },
+          {
+            "digest": "51f534f0db095f7b06eb4e65773fef505f35f9e8f8acfea97dec649580aa6e1a",
+            "id": "FP-X372-inkling3-refresh",
+            "label": "refresh",
+            "run_id": "RUN-X372-heldout-001"
+          }
+        ],
+        "status": "VALID",
+        "unit": "CPU seconds"
+      },
+      "settlement": "first",
+      "status": "VALID"
+    }
+  ],
+  "wall_s": 1.679873557999997
+}
