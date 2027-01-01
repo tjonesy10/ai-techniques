@@ -3,10 +3,12 @@ on:
   push:
     paths:
       - 'runtime/verified/**'
+      - 'tools/x639_generation_effect.py'
       - '.github/workflows/verified-rust.yml'
   pull_request:
     paths:
       - 'runtime/verified/**'
+      - 'tools/x639_generation_effect.py'
       - '.github/workflows/verified-rust.yml'
 permissions:
   contents: read
@@ -22,3 +24,7 @@ jobs:
           rustup toolchain install 1.101.0 --profile minimal --no-self-update
           rustc --version
           cargo test --offline --test effect_transition_table -- --nocapture
+      - name: Actual Rust gate and SQLite process races
+        run: |
+          cargo build --offline --manifest-path runtime/verified/Cargo.toml --bin effect_gate
+          python3 -m tools.x639_generation_effect "$PWD/runtime/verified/target/debug/effect_gate"
