@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X632 durable obligation accounting](../runs/X632-dev-001/README.md): six gates, 54 exact fixtures per arm, 12 actual exits reconciled, 120 conflicting delivery IDs rejected, 2,584 immutable replays, four persistent mutations detected. Normal event visits down 93.8%, median CPU slightly worse, no performance adoption. Next full materialized authority audit and concurrency before any real workload.
+
+- [14:00 alphaXiv scan](research-scans/2027-01-01-1400.md): MemCodex, TamCoc and WSP standard library; 19 discovery leads and 10 hot handles. No replication or adoption.
+
 - [X631 exact completion accounting](../runs/X631-dev-001/README.md): six gates; 4,776 exact queries, 72 in-memory reconstructions; count and identity-only false completions 540/192, exact arms zero. 98.54% fewer event visits, nominal CPU gate limited by small-size timer resolution. Next SQLite transactional process interruption and same-ID reconciliation; no operational effects.
 
 - [X630 frozen assessment grade](../runs/X630-dev-001/README.md): all six gates, 28 corruption controls rejected; suffix2/3 match 8,566/10,735, only 398/1,999 cases entirely correct, 144/5,621 high-confidence errors. Four tests, five timed repeats; no promotion or further tuning on cohort. Next fresh synthetic durable obligation ledger with exact completion, omissions/duplicates/stale receipts and restart.

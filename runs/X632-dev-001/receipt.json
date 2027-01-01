@@ -1,0 +1,59 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "fixtures": 54,
+  "arms": {
+    "index": {
+      "ok": 54,
+      "events": 1176,
+      "work": 1176,
+      "recoveries": 0,
+      "replays": 1230,
+      "conflicts": 54,
+      "bytes": 25426944,
+      "crash_ok": 6,
+      "crash_events": 56,
+      "crash_work": 54,
+      "crash_recoveries": 6,
+      "crash_replays": 62,
+      "crash_conflicts": 6,
+      "crash_bytes": 649280
+    },
+    "scan": {
+      "ok": 54,
+      "events": 1176,
+      "work": 18984,
+      "recoveries": 0,
+      "replays": 1230,
+      "conflicts": 54,
+      "bytes": 21620064,
+      "crash_ok": 6,
+      "crash_events": 56,
+      "crash_work": 309,
+      "crash_recoveries": 6,
+      "crash_replays": 62,
+      "crash_conflicts": 6,
+      "crash_bytes": 550400
+    }
+  },
+  "corruption_controls": 4,
+  "normal_cpu_s": {
+    "index": 0.4087157920000013,
+    "scan": 0.4787453789999997
+  },
+  "median_case_cpu_s": {
+    "index": 0.004338621500000084,
+    "scan": 0.0041757139999999415
+  },
+  "cpu_s": 2.153148741,
+  "wall_s": 2.155800026000179,
+  "parent_peak_rss_kib": 14592,
+  "child_peak_rss_kib": 13952,
+  "admission": "SYNTHETIC_ONLY"
+}
