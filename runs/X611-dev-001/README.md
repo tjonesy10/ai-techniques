@@ -23,3 +23,7 @@ timeout 480s python3 tools/x611_cohorts.py
 ```
 
 Next: freeze fit/repair-only next-event prefix extraction and bounded grammar, reproduce membership, keep assessment activity values unavailable to discovery and do not use EOF as a completion label. Group exclusions need reporting alongside any future performance claim.
+
+## Repository checks
+
+All seven offline corpus/resource/preregistration/generated-findings/frontier/site/Markdown-link checks passed (4,982 records and 65 pinned resources); both X610/X611 targeted suites passed, eight tests total. Initial full discovery had five import errors for missing ONNX Runtime/tokenizers. Retried after installing those pinned versions into a disposable target directory: `PYTHONPATH=/tmp/x611deps python3 -m unittest discover -s tests -v` ran 793 tests, OK (2 skipped). The temporary resolver also selected NumPy 2.6.0, so this is not a fully requirements-pinned environment. No paid job was launched.
