@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X636 typed effect policy](../runs/X636-dev-001/README.md): six Python gates, 1,152 exact decision-table cases, 288 invalid status controls held; 72 reachable reference states/136 edges with no invariant violation, four mutants yield counterexamples. Rust module added but not compiled (no local toolchain). Next actual Rust correspondence and formal concurrent model; no deployment.
+
 - [X635 asynchronous effect fencing](../runs/X635-dev-001/README.md): six gates, 54 synthetic cases and 72 actual worker dispatches. Absence-based retry nine duplicate effects/unsafe releases; exact terminal-status reconciliation eliminates duplicates but six late unauthorized effects remain without atomic endpoint fence. Fenced arm zero unsafe effects, six safe releases, six unknown holds. Next typed Rust transition contract and independent bounded comparison, then formal concurrent model.
 
 - [X634 separate effect-domain reconciliation](../runs/X634-dev-001/README.md): six gates, 144 synthetic cases, 72 actual endpoint process exits, both policies 21 safe releases; naive retry adds six duplicate-effect false successes, guard holds six unknowns instead. Nine controls caught, no unauthorized dispatch. Next asynchronous late commit/stale readback and endpoint fencing before Rust/formal implementation.

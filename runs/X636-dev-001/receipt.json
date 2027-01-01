@@ -1,0 +1,89 @@
+{
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "decision_cases": 1152,
+  "exact": 1152,
+  "malformed_controls": 288,
+  "rejected": 288,
+  "graphs": {
+    "reference": {
+      "states": 72,
+      "edges": 136,
+      "releases": 16,
+      "violations": {}
+    },
+    "absence": {
+      "states": 136,
+      "edges": 314,
+      "releases": 32,
+      "violations": {
+        "unsafe_retry": [
+          "dispatch:missing:1:1",
+          "retry:missing:0:1"
+        ],
+        "duplicate_effect": [
+          "dispatch:missing:1:1",
+          "endpoint_0_committed",
+          "retry:missing:0:1",
+          "endpoint_1_committed"
+        ]
+      }
+    },
+    "no_fence": {
+      "states": 72,
+      "edges": 148,
+      "releases": 16,
+      "violations": {
+        "late_commit": [
+          "dispatch:missing:1:1",
+          "revision",
+          "endpoint_0_committed"
+        ]
+      }
+    },
+    "no_read": {
+      "states": 72,
+      "edges": 140,
+      "releases": 16,
+      "violations": {
+        "invalid_release": [
+          "revoke_read",
+          "dispatch:missing:1:1",
+          "endpoint_0_committed",
+          "release:committed:1:1"
+        ]
+      }
+    },
+    "no_auth": {
+      "states": 200,
+      "edges": 482,
+      "releases": 96,
+      "violations": {
+        "unsafe_retry": [
+          "dispatch:missing:1:1",
+          "retry:aborted:1:0"
+        ],
+        "invalid_release": [
+          "dispatch:missing:1:1",
+          "release:committed:1:0"
+        ],
+        "duplicate_effect": [
+          "dispatch:missing:1:1",
+          "endpoint_0_committed",
+          "retry:aborted:1:0",
+          "endpoint_1_committed"
+        ]
+      }
+    }
+  },
+  "cpu_s": 0.020819486999999998,
+  "wall_s": 0.023389787000041906,
+  "rust_execution": "NOT_RUN_NO_COMPILER",
+  "admission": "SYNTHETIC_BOUNDED_ONLY"
+}
