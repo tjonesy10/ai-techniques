@@ -1,0 +1,114 @@
+{
+  "forward": {
+    "gates": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "counts": {
+      "self:intact:first": 24,
+      "anchor:intact:first": 24,
+      "self:pre-selected:first": 24,
+      "anchor:pre-selected:admission-hold": 24,
+      "self:pre-unrelated:first": 24,
+      "anchor:pre-unrelated:admission-hold": 24,
+      "self:pre-reformat:first": 24,
+      "anchor:pre-reformat:admission-hold": 24,
+      "self:post-source:hold": 24,
+      "anchor:post-source:hold": 24,
+      "self:post-grant:hold": 24,
+      "anchor:post-grant:hold": 24,
+      "self:projection:hold": 24,
+      "anchor:projection:hold": 24
+    },
+    "sources": [
+      [
+        "3.27.0",
+        "d46e94e2c78ceede1cfc63cfa0396472d2798d4c",
+        "8970ea00c761a7bd7c9f63a6a9572b2d09b8d930",
+        "157789ba91984aecba5c67b84168dbbd41a235b910a7569aa64bf42a88b24290",
+        318777,
+        699
+      ],
+      [
+        "3.28.0",
+        "c4a7237ec8f4654e867546f9f409749300f1bf4c",
+        "4b7c3d5537191f08dc9771cb0ec5f59fe9c3f9ff",
+        "f728c534d8bd1044fc515a2ddb2292be99559021d830bfa3281be0bcd36302ee",
+        332451,
+        727
+      ],
+      [
+        "3.29.0",
+        "31ba1a50e5397e00a304dbadc76531740e89ee48",
+        "79ca1b1f6792d599d4fc680782e1f81f5923b636",
+        "47d1cc681abe31166b342b6cc4aab13a6ba8ea5c48794697fe3bf8b1dbaf509a",
+        339359,
+        740
+      ]
+    ],
+    "canonical_sha256": "2d30a17b6dbb9d3d52e24c966350d1dfe58c46c6c4e3e052022c1247aeb088af",
+    "cases": 336,
+    "wall_s": 6.311174802000011,
+    "cpu_s": 6.304760002
+  },
+  "reverse": {
+    "gates": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "counts": {
+      "self:projection:hold": 24,
+      "anchor:projection:hold": 24,
+      "self:post-grant:hold": 24,
+      "anchor:post-grant:hold": 24,
+      "self:post-source:hold": 24,
+      "anchor:post-source:hold": 24,
+      "self:pre-reformat:first": 24,
+      "anchor:pre-reformat:admission-hold": 24,
+      "self:pre-unrelated:first": 24,
+      "anchor:pre-unrelated:admission-hold": 24,
+      "self:pre-selected:first": 24,
+      "anchor:pre-selected:admission-hold": 24,
+      "self:intact:first": 24,
+      "anchor:intact:first": 24
+    },
+    "sources": [
+      [
+        "3.27.0",
+        "d46e94e2c78ceede1cfc63cfa0396472d2798d4c",
+        "8970ea00c761a7bd7c9f63a6a9572b2d09b8d930",
+        "157789ba91984aecba5c67b84168dbbd41a235b910a7569aa64bf42a88b24290",
+        318777,
+        699
+      ],
+      [
+        "3.28.0",
+        "c4a7237ec8f4654e867546f9f409749300f1bf4c",
+        "4b7c3d5537191f08dc9771cb0ec5f59fe9c3f9ff",
+        "f728c534d8bd1044fc515a2ddb2292be99559021d830bfa3281be0bcd36302ee",
+        332451,
+        727
+      ],
+      [
+        "3.29.0",
+        "31ba1a50e5397e00a304dbadc76531740e89ee48",
+        "79ca1b1f6792d599d4fc680782e1f81f5923b636",
+        "47d1cc681abe31166b342b6cc4aab13a6ba8ea5c48794697fe3bf8b1dbaf509a",
+        339359,
+        740
+      ]
+    ],
+    "canonical_sha256": "2d30a17b6dbb9d3d52e24c966350d1dfe58c46c6c4e3e052022c1247aeb088af",
+    "cases": 336,
+    "wall_s": 5.946189148999991,
+    "cpu_s": 5.941204888000001
+  }
+}
