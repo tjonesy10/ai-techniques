@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X656 TimeQA source admission](../runs/X656-dev-001/README.md): both pinned downloads matched; strict array parser failed at line 2 column 1, HOLD. Four synthetic tests passed; no labels or model scores. Next freeze JSON Lines diagnostic.
+
 - [X655 actual Dory revision selection](../runs/X655-dev-001/README.md): 48 actual forwards, both-order correct 2/12 one loop to 6/12 two loops vs parser 8/12. CPU +39.4%, per both-correct -53.5%. Five equal-value wrong scope proposals held by authored intent guard. Adoption fails. Next qualify fresh independently authored revision-sensitive text, no reuse for tuning.
 
 - [X654 minimal trusted lookup](../runs/X654-dev-001/README.md): all 42 direct controls and 18 durable groups pass; 93.6–93.8% lower cold CPU and 52.3–54.1% lower repeat CPU on immutable snapshot queries. 592 prior integration and 240 graph rows match. Use exact pure reads where no effect or live authority fence is required. Next measure actual text proposal + typed acceptance for W1/W2.
