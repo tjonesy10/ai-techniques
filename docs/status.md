@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X654 minimal trusted lookup](../runs/X654-dev-001/README.md): all 42 direct controls and 18 durable groups pass; 93.6–93.8% lower cold CPU and 52.3–54.1% lower repeat CPU on immutable snapshot queries. 592 prior integration and 240 graph rows match. Use exact pure reads where no effect or live authority fence is required. Next measure actual text proposal + typed acceptance for W1/W2.
+
 - [X653 durable independently anchored source admission](../runs/X653-dev-001/README.md): 90 actual Rust/SQLite cases; self-pin admits 18 altered bytes (12 equal-answer), independent pin holds all; 24 anchored publications, 42 holds, 12 real exits, six lock conflicts. 502 prior integration and 240 graph rows match. Next simplify immutable trust configuration and compare direct read-only execution.
 
 - [22:00 alphaXiv scan](research-scans/2027-01-01-2200.md): 25 leads, 10 hot handles, three primary reviews: CPU swarm refinement versus more model calls, frozen Lean cut validity and separate utility, versioned improvement and forgetting. No replication.

@@ -1,0 +1,117 @@
+{
+  "metrics": {
+    "gates": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "cases": 42,
+    "correct_direct": 6,
+    "direct_holds": 36,
+    "durable_groups": 18,
+    "durable_replays": 54,
+    "durable_source_holds": 18,
+    "durable_revocation_holds": 18,
+    "regression_matches": 592,
+    "graph_replay_matches": 240,
+    "rust_policy_rows": 1152,
+    "median_cpu_ratios": [
+      [
+        0,
+        0.062205475360027546,
+        0.45947517956688644
+      ],
+      [
+        1,
+        0.06413084351886943,
+        0.4701241217683909
+      ],
+      [
+        2,
+        0.06333804961682701,
+        0.4770542512912621
+      ]
+    ],
+    "adopted": true
+  },
+  "ci_run": 53210069100,
+  "ci_job": 164776628057,
+  "checks_run": 53210069085,
+  "checks_conclusion": "success",
+  "implementation_commit": "81651fd24da30fa89ec27558a53a111c4095bbea",
+  "regressions": [
+    [
+      "X639-dev-001/compiled-rust.json",
+      0,
+      "30"
+    ],
+    [
+      "X640-dev-001/compiled-workflow.json",
+      0,
+      "45"
+    ],
+    [
+      "X641-dev-001/compiled-authenticated.json",
+      0,
+      "54"
+    ],
+    [
+      "X642-dev-001/compiled-split.json",
+      0,
+      "45"
+    ],
+    [
+      "X643-dev-001/compiled-interleaving.json",
+      0,
+      "24"
+    ],
+    [
+      "X644-dev-001/compiled-claims.json",
+      0,
+      "30"
+    ],
+    [
+      "X646-dev-001/compiled-source.json",
+      0,
+      "60"
+    ],
+    [
+      "X647-dev-001/measurement-1.json",
+      0,
+      "60"
+    ],
+    [
+      "X647-dev-001/measurement-2.json",
+      0,
+      "60"
+    ],
+    [
+      "X647-dev-001/measurement-3.json",
+      0,
+      "60"
+    ],
+    [
+      "X647-dev-001/measurement-4.json",
+      0,
+      "60"
+    ],
+    [
+      "X649-dev-001/compiled-inference.json",
+      0,
+      "102"
+    ],
+    [
+      "X650-dev-001/compiled-report.json",
+      0,
+      "112"
+    ],
+    [
+      "X653-dev-001/compiled-source.json",
+      0,
+      "90"
+    ]
+  ]
+}
