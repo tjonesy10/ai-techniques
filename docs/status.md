@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X624 clock discrepancy](../runs/X624-dev-001/README.md): five/six gates; all 63,836 case/activity entries and 10,000 cases match; 58,788 singleton durations equal, endpoints differ exactly -7,200 or -3,600 seconds. No timezone inference/fitted correction or interval equality. Next qualify XES-only UTC chronology (duplicates/ties/overlap) before split or labels, keep CSV HOLD. Five tests and exact aggregate replay.
+
 - [X623 XES projection correspondence](../runs/X623-dev-001/README.md): five/six diagnostic gates; both exact publisher files and dimensions, all 63,836 XES timestamps explicit UTC and complete, all events carry start time key. Exact comparison failed (eight start matches, zero end matches). HOLD; next frozen case/activity-only correspondence and explicit interval-key diagnostic without fitting offsets. Five regressions, exact aggregate replay. No BPI reserve or scores.
 
 - [X622 calendar interpretation](../runs/X622-dev-001/README.md): six diagnostic gates, all 63,836 rows and 127,672 timestamps parse month-first, 77,136 fields invalid under day-first; zero reversed intervals under surviving convention. Five tests, exact aggregate replay. Source HOLD: next pin publisher XES metadata, then freeze same-log interval correspondence/timezone check. No BPI reserve or score.

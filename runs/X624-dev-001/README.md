@@ -1,0 +1,9 @@
+# X624 — identity is exact, clock discrepancy is isolated
+
+[Protocol](../../docs/order-log-interval-diagnostic.md) frozen at `8557db63811add8e9ae8aef8d3b10ac5efd5a8ed` before fetching either file for this run. [Aggregate receipt](receipt.json).
+
+Five of six diagnostic gates pass. Both identities, every case (10,000), and all 63,836 case/activity multiset entries match exactly, including 2,524 excess repeated key entries per representation. Every XES event has a typed date start and a valid offset-aware interval. Neither full interval multiset matches the naive CSV clocks. Among 58,788 unambiguously paired singleton keys, every duration agrees exactly in both wall and UTC units. Both endpoint differences are -7,200 seconds on 33,679 keys and -3,600 seconds on 25,109 keys, with no other differences. Repeated keys are not paired individually or corrected. This is consistent with a seasonal timezone conversion, but does not establish which timezone the CSV denotes; no conversion was fitted or accepted. X623 and X624 failed exact correspondence gates remain unchanged.
+
+10.214 CPU s, 28.919 wall s, 167,048 KiB RSS. Five focused tests and exact same-code replay; not an independent oracle. No raw rows, labels, scores, inference, BPI reserve access, or source admission.
+
+Next: use the explicitly offset-aware XES as a separately qualified canonical source, not a corrected CSV or independent test. Preregister a strict XES-only chronology/census with duplicate interval checks, per-case completion ties, starts/end overlap, and observed-clock policy before any label extraction. Hold CSV calendar/timezone equivalence unless publisher provenance establishes the conversion. A XES-only experiment can use UTC instants and past completed-event end time while still explicitly withholding live ingestion-time and cross-source claims.
