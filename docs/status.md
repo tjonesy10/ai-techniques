@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [12:00 alphaXiv scan](research-scans/2027-01-02-1200.md): 33 handles, three primary reviews; pretrained looped models including preliminary Inkling-2-Mini direct latent composition lags dense controls; independent human relevance/completeness and attribution/logic distinctions support the next eQASC chain audit. No replication.
+
 - [X681 raw crowd audit](../runs/X681-dev-001/README.md): all four aggregate labels yes across three distinct questions, matching prior supported judgments. One duplicate reversed fact order, nine unassessed questions, no hold validation. Two exact replays and 21 tests. Next freeze a separate disjoint candidate-chain sample before reading its labels.
 
 - [X680 numeric-label eQASC replay](../runs/X680-dev-001/README.md): source identity passes all 12 exact matches; only four retrieved exact evidence-chain records across three distinct questions, all with annotation metadata. No judgment values read. Twelve tests, two exact replays, seven checks; next separately freeze raw crowd judgment audit, preserve duplicate dependence and untouched reserve.
