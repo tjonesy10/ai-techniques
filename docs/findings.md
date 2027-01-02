@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 685 |
 | `discoveries` | 91 |
-| `runs` | 678 |
+| `runs` | 679 |
 | `preregistrations` | 685 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 685 (9 planned, 61 development completed, 47 held-out completed). Runs: 678 (665 completed, 12 aborted).
+Experiments: 685 (8 planned, 61 development completed, 47 held-out completed). Runs: 679 (666 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -744,4 +744,4 @@ A negative result is retained; it is not a missing experiment.
 | X684 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X683 question-only provisional roster of 187 dev rows | EntailmentBank fact-level component capacity | completed | not recorded | RUN-X684-dev-001 |
 | X685 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X684 provisional 31 singleton components | EntailmentBank component cohort freeze | completed | not recorded | RUN-X685-dev-001 |
 | X686 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Publisher DOT and nested Lisp representations of the same proof | EntailmentBank strict reference proof contract | completed | not recorded | RUN-X686-dev-001 |
-| X687 | — | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Always direct all leaves and unique exact literal leaf | EntailmentBank direct-proof routing with Dory recurrence | planned | — | planned; no run |
+| X687 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Always direct all leaves and unique exact literal leaf | EntailmentBank direct-proof routing with Dory recurrence | completed | not recorded | RUN-X687-dev-001 |
