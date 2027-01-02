@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [02:00 alphaXiv scan](research-scans/2027-01-02-0200.md): three primary reviews, conditional modular wiring, edit triage/retention and Schur compensation. Cross-backend X663 frozen. No replication.
+
 - [X662 actual Dory evidence discrimination](../runs/X662-dev-001/README.md): all ten prompts qualify, twenty real forwards. Both-order selection 1/5 one loop, 2/5 two loops vs lexical 2/5; 39.8% more CPU, no qualification. Seven prior holds preserved. Next independently frozen stronger temporal structure or uncertainty/evidence verification; no tuning on panel.
 
 - [X661 compatible target census](../runs/X661-dev-001/README.md): twelve bound inputs, five exact target-set matches, one mismatch, one incompatible candidate and five prior holds. All twelve compatible target occurrences lack offsets. Exact replay and twelve tests. Next actual Dory prompt qualification on five aligned rows, preserve seven holds.
