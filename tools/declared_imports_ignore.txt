@@ -1,0 +1,29 @@
+# Import names allowed to appear in repository Python without being declared
+# in requirements.txt. Each entry needs a reason. Any new undeclared import
+# outside this list fails CI.
+#
+# Format: <import-name>  # reason
+
+# Heavy optional neural extras. CI deliberately does not install these;
+# tests that need them skip when the modules are absent.
+torch  # optional CPU/GPU neural runtime used by tools/ and some benchmarks
+transformers  # optional tokenizer/model runtime paired with torch extras
+accelerate  # optional training helper used only by torch experiment smokes
+peft  # optional adapter runtime used only by torch specialization experiments
+safetensors  # optional weight-file loader used only by torch experiment paths
+tabicl  # optional tabular foundation model used only by tools/tabular_context_cpu.py
+
+# Offline experiment extras that default CI unit tests do not import.
+pandas  # optional parquet reader in X360/X361; unit tests cover the stdlib parser
+sympy  # used only by offline benchmark verify.py scripts, not by CI unit tests
+huggingface_hub  # HF Jobs client; declared in compute/requirements.txt and imported only on submit
+
+# Vendored or external source trees loaded through sys.path, not PyPI packages.
+candidate  # local alias fallback for tools/verifiable_policy_gradient.py
+eos  # external X578 source tree loaded at runtime
+eval_framework  # external X214-X216 source tree loaded at runtime
+kev  # external KEV source tree loaded at runtime
+lastkv  # external LastKV source tree loaded at runtime
+probabilitybench  # external ProbabilityBench source tree loaded at runtime
+mdlm_cpu_package  # generated local package written by MDLM CPU smoke/eval scripts
+pinned_arloop  # generated local package written by AR-loop CPU smoke/eval scripts

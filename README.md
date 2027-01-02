@@ -94,7 +94,10 @@ The unit tests that exercise sparse specialists need the pinned extras:
 
 ```sh
 python3 -m pip install -r requirements.txt
+python3 tools/check_declared_imports.py
 ```
+
+The declared-import check fails when repository Python imports a third-party package that is missing from `requirements.txt`. Optional extras that CI deliberately does not install are listed with reasons in `tools/declared_imports_ignore.txt`.
 
 Without those extras, the heavy-dependency tests skip instead of failing import. Optional dataset-audit extras are in `requirements-optional.txt` and are not required for the default checks.
 
