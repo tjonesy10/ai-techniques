@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X661 compatible target census](../runs/X661-dev-001/README.md): twelve bound inputs, five exact target-set matches, one mismatch, one incompatible candidate and five prior holds. All twelve compatible target occurrences lack offsets. Exact replay and twelve tests. Next actual Dory prompt qualification on five aligned rows, preserve seven holds.
+
 - [X660 target alignment](../runs/X660-dev-001/README.md): strict target shape gate failed on the fixed panel, reproduced twice; eight regressions pass. No scores. Next separately classify target shapes, explicitly hold incompatible rows, retain all twelve.
 
 - [X659 blind evidence](../runs/X659-dev-001/README.md): all twelve source-bound fixed inputs, seven proposed spans and five holds before reading labels; exact extraction replay, four new regressions. Next preregister target-set and character-offset comparison against frozen decisions, then actual prompt-length qualification. No model scores.
