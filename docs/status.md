@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X685 EntailmentBank cohort freeze](../runs/X685-dev-001/README.md): independently reproduced all 31 singleton IDs and froze 12 qualification/19 reserve by fixed hash order. 25 tests, exact replays, no gold outputs or inference. Next define proof contract and independent semantic/support/closure assessment before qualification; reserve closed.
+
 - [X684 fact-level component capacity](../runs/X684-dev-001/README.md): 156 of 187 question-clean EntailmentBank dev rows excluded after transitive normalized input-leaf connectivity. 31 remaining singleton components; capacity passes, cohort HOLD until distinct deterministic qualification/reserve freeze. 18 tests, independent recount, exact replay, no gold outputs or model scoring.
 
 - [14:00 alphaXiv scan](research-scans/2027-01-02-1400.md): 34 handles, four primary reviews; ReaComp symbolic solver induction beats repeated model search on hard synthesis, PROOF-R1 separates valid steps from useful dependencies, heuristic learning retains diagnostic distinctions, WSP4Rec shows costly but controlled edits. No replication. X683 fact-level audit next.
