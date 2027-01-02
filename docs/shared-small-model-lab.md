@@ -25,6 +25,8 @@ The first command prints exact inputs without downloading or making changes.
 The second installs pinned build tools in the specified workspace, verifies
 model bytes and SHA-256, fetches the reviewed CPU runtime at its pinned revision,
 refuses mismatched/modified tracked checkouts, and builds the shared libraries.
+A conservative storage preflight checks free bytes before dependencies or downloads, including remaining bytes of partial files and 512 MiB of build headroom. It does not guarantee total build storage or RAM sufficiency. Check the actual selected writable filesystem with `df -h`: X663 restored the 7.76 GB Inkling checkpoint on a workspace volume with 19 GiB available, despite a separate /tmp filesystem with only 4.7 GiB available.
+
 Downloads may resume from a partial file; a mismatched full file is not
 silently reused or overwritten. Expected model disk space is 2.76 GB for Dory
 and 7.76 GB for Inkling, plus build files and partial download overhead. No

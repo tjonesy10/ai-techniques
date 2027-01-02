@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import shutil
 import sys
 import time
 
@@ -45,6 +46,38 @@ def plan(family):
     f, name, rev, sha, _ = STATES[c["state"]]
     assert f == family
     return {"family": f, "filename": name, "sha256": sha, "runtime_revision": rev, **c}
+
+def storage_preflight(workspace, families, *, free_bytes=None):
+    """Conservative disk floor for one requested workspace; no network or writes.
+
+    Count remaining model bytes, not a duplicate of a resumable partial.
+    Runtime/build headroom is a floor, not a guarantee of sufficient RAM.
+    """
+    pending = 0
+    for f in families:
+        p = plan(f)
+        weight = workspace / f / p["filename"]
+        part = weight.with_suffix(weight.suffix + ".part")
+        if weight.exists():
+            if not weight.is_file() or weight.stat().st_size != p["bytes"]:
+                raise ValueError("Existing weight has the wrong size; inspect before restarting")
+            continue
+        existing = part.stat().st_size if part.is_file() else 0
+        if existing > p["bytes"]:
+            raise ValueError("oversized partial weight; inspect before retry")
+        pending += p["bytes"] - existing
+    # Model bytes plus space for pinned build tools and runtime. The build
+    # can still exceed this conservative floor on a different platform.
+    required = pending + 512 * 1024 * 1024
+    if free_bytes is None:
+        parent = workspace
+        while not parent.exists():
+            parent = parent.parent
+        free_bytes = shutil.disk_usage(parent).free
+    if free_bytes < required:
+        raise ValueError(f"Insufficient storage: need at least {required} free bytes, have {free_bytes}; use a larger writable filesystem")
+    return {"pending_model_bytes": pending, "required_free_bytes": required,
+            "available_free_bytes": free_bytes}
 
 def call(args, **kwargs):
     subprocess.run(args, check=True, **kwargs)
@@ -109,6 +142,7 @@ def main():
     if not 1<=args.threads<=16:parser.error("threads must be 1..16")
     # Keep dependency installation in the selected workspace, not system Python.
     workspace=args.workspace.resolve()
+    print(json.dumps({"storage_preflight": storage_preflight(workspace,families)}),flush=True)
     workspace.mkdir(parents=True,exist_ok=True)
     deps=workspace/"build-deps"
     call([sys.executable,"-m","pip","install","--disable-pip-version-check","--target",str(deps),"cmake==4.3.2","ninja==1.13.0"])
