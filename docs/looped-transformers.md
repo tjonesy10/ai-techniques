@@ -90,3 +90,5 @@ Proposed controlled test: on fresh text reasoning cases, compare depth, explicit
 ## Loop-aware serving (December 28 review)
 
 See [looped and hybrid serving](looped-serving-frontier.md) for five primary-source reviews covering per-cell precision, loop-axis vector quantization, prefill exit, two-dimensional speculation (including Inkling 2 Mini), and recurrent/attention state division. Separate target equivalence, task quality, cache payload and actual process memory.
+
+- [LoopyConvNeXt shared-block review](loopy-convnext-review.md): matched-depth weight reuse and alternating versus grouped schedules; arithmetic replay of author archive, no language-model replication.
