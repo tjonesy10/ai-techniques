@@ -78,3 +78,5 @@ Source Mistral 5 Nano (512 experts), FP4 rollout vs BF16/FP8 training, refreshed
 ### [Bandits with multiple optimal arms](https://arxiv.org/abs/2612.40129v1) (2026-12-24)
 
 Theoretical result only, Theorems 4.1, 5.2, 6.1–6.2: minimax regret proportional to (K−A)√T/√(KA) when K finite, A known exactly, 1≤A≤K−1, T≥K, stationary means and 1-sub-Gaussian noise. Sparse optimum set: fresh random O(K/A) subset plus retained incumbent each dyadic epoch; dense optimum set: compare just one fresh challenger against incumbent. This removes logarithmic factors from earlier regret bounds, not measured wall-time. The unknown-A and contextual variants remain open. For specialist routing, test exact ties first, then separately near-ties, changes in reward/cost and unavailable workers. Treat eligibility and independent task acceptance as fixed constraints, never optimize permissions.
+
+- [RLHF Book review](rlhf-book-review.md): reference recipes for matched rejection sampling, GRPO/RLOO, on-policy self-distillation, and independent reward/evaluation controls.
