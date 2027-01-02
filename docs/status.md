@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [04:00 alphaXiv scan](research-scans/2027-01-02-0400.md): three primary reviews on loop retention, disagreement routing and executable causal mechanisms. No replication; X668 reserved-panel actual model comparison registered.
+
 - [X667 natural-coverage transfer](../runs/X667-dev-001/README.md): unchanged literal rule covers 649/786 diagnostic rows, 645 correct and four wrong (two single-token, two multi-token); unconditional release fails. 48 source-disjoint model rows frozen, ungraded. Six regressions and alternate recount exact. Next actual one-loop Dory comparison, no unconditional release.
 
 - [X666 measured Dory selective inference](../runs/X666-dev-001/README.md): actual direct/routed/routed/direct execution, 72 forwards reproduce X664 choices; all four arms 12/12, zero wrong. Route cuts full process CPU 32.34% and 38.52%, wall 32.47% and 37.45%, including fresh model load and routing. Seven checks, six regressions and independent recount. Same development panel only; next freeze larger disjoint source cohort, preserve literal errors and natural coverage.
