@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X670 large rule diagnostic](../runs/X670-dev-001/README.md): frozen veto catches 14/32 wrong literal proposals, leaves 18 wrong and withholds 153 correct on 9,922 disjoint training-split rows. Gate fails; not a model holdout. All choices alternate-replayed, 12 regressions pass. Next inspect residual errors only on diagnostic rows, preserve test/validation reserves and no model bypass.
+
 - [X669 cheap structural veto](../runs/X669-dev-001/README.md): 809 fresh validation rows, baseline 686 correct/0 wrong; combined 674 correct/0 wrong, 12 needless holds. Gate inconclusive, no baseline errors to detect. Same-author recount exact across 857 rows, 48 reserved ungraded, eight regressions. Next larger disjoint diagnostic population with guard unchanged and actual error exposure; do not infer safe routing.
 
 - [X668 actual frozen-reserve Dory transfer](../runs/X668-dev-001/README.md): 108 actual forwards; direct 48/48, literal-first 47/48 with one wrong. 89.0% CPU reduction (1252.79 → 137.77 seconds) but fails preregistered quality gate. Agreement 47 correct, one hold at full direct cost. All 12 overlapping choices exact; no deployment/release. Next independent fresh error-detector qualification, do not retune on reserve.
