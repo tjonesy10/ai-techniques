@@ -1,0 +1,65 @@
+{
+  "aggregate_fields_read": 4,
+  "gate": true,
+  "individual_votes_read": 0,
+  "model_forwards": 0,
+  "questions": {
+    "support": 3
+  },
+  "raw_record_counts": {
+    "support": 4
+  },
+  "records": [
+    {
+      "id": "3QFUFYSY9YEMO23L6P9I9FFEY08F4H",
+      "prior_bridge": "supported",
+      "question_class": "support",
+      "raw_records": [
+        {
+          "author_gold_default": "support",
+          "chain_index": 0,
+          "classification": "support",
+          "fact_order": "forward",
+          "raw_aggregate_label": "yes"
+        }
+      ]
+    },
+    {
+      "id": "39LOEL67OS4SRRAUYXYTPI6MKJR83X",
+      "prior_bridge": "supported",
+      "question_class": "support",
+      "raw_records": [
+        {
+          "author_gold_default": "support",
+          "chain_index": 1,
+          "classification": "support",
+          "fact_order": "forward",
+          "raw_aggregate_label": "yes"
+        }
+      ]
+    },
+    {
+      "id": "35DR22AR5DJI6SB265AL5HNFAOCX3X",
+      "prior_bridge": "supported",
+      "question_class": "support",
+      "raw_records": [
+        {
+          "author_gold_default": "support",
+          "chain_index": 1,
+          "classification": "support",
+          "fact_order": "reverse",
+          "raw_aggregate_label": "yes"
+        },
+        {
+          "author_gold_default": "support",
+          "chain_index": 4,
+          "classification": "support",
+          "fact_order": "forward",
+          "raw_aggregate_label": "yes"
+        }
+      ]
+    }
+  ],
+  "reserve_content_inspected": 0,
+  "unassessed_questions": 9
+}

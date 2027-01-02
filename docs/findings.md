@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 679 |
 | `discoveries` | 90 |
-| `runs` | 672 |
+| `runs` | 673 |
 | `preregistrations` | 679 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 679 (9 planned, 61 development completed, 47 held-out completed). Runs: 672 (659 completed, 12 aborted).
+Experiments: 679 (8 planned, 61 development completed, 47 held-out completed). Runs: 673 (660 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -738,4 +738,4 @@ A negative result is retained; it is not a missing experiment.
 | X678 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Unique literal match on same 12 rows | Frozen QASC bridge publisher agreement | completed | not recorded | RUN-X678-dev-001 |
 | X679 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Pinned QASC validation and frozen X678 qualification targets | eQASC author archive identity and qualification chain overlap | completed | not recorded | RUN-X679-dev-001 |
 | X680 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Frozen X679 source identity audit | Strict numeric-label eQASC source identity replay | completed | not recorded | RUN-X680-dev-001 |
-| X681 | — | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X680 metadata, X677 frozen bridge categories and author gold-default | Raw eQASC crowd judgments on exact gold chains | planned | — | planned; no run |
+| X681 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X680 metadata, X677 frozen bridge categories and author gold-default | Raw eQASC crowd judgments on exact gold chains | completed | not recorded | RUN-X681-dev-001 |

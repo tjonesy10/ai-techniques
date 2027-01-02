@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X681 raw crowd audit](../runs/X681-dev-001/README.md): all four aggregate labels yes across three distinct questions, matching prior supported judgments. One duplicate reversed fact order, nine unassessed questions, no hold validation. Two exact replays and 21 tests. Next freeze a separate disjoint candidate-chain sample before reading its labels.
+
 - [X680 numeric-label eQASC replay](../runs/X680-dev-001/README.md): source identity passes all 12 exact matches; only four retrieved exact evidence-chain records across three distinct questions, all with annotation metadata. No judgment values read. Twelve tests, two exact replays, seven checks; next separately freeze raw crowd judgment audit, preserve duplicate dependence and untouched reserve.
 
 - [X679 eQASC source acquisition](../runs/X679-dev-001/README.md): identical author dev downloads, 43,165,604 bytes each; exact 926-ID roster. HOLD due frozen parser expecting A–H but all 12 selected records have string labels 1–8. Six synthetic tests passed but missed encoding. Next separately register strict numeric-label adapter replay on unchanged bytes; no annotation values or reserve content inspected.
