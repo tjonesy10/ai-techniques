@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X686 strict reference proof qualification](../runs/X686-dev-001/README.md): 12/12 DOT/Lisp and intermediate metadata correspondence, all 72 structural corruptions rejected and six altered-text variants held despite structural validity. Reserve closed, no inference. Next freeze candidate generation on qualification with context and hypothesis only; exact reference is conservative, not truth.
+
 - [X685 EntailmentBank cohort freeze](../runs/X685-dev-001/README.md): independently reproduced all 31 singleton IDs and froze 12 qualification/19 reserve by fixed hash order. 25 tests, exact replays, no gold outputs or inference. Next define proof contract and independent semantic/support/closure assessment before qualification; reserve closed.
 
 - [X684 fact-level component capacity](../runs/X684-dev-001/README.md): 156 of 187 question-clean EntailmentBank dev rows excluded after transitive normalized input-leaf connectivity. 31 remaining singleton components; capacity passes, cohort HOLD until distinct deterministic qualification/reserve freeze. 18 tests, independent recount, exact replay, no gold outputs or model scoring.

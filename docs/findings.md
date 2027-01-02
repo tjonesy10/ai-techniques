@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 684 |
 | `discoveries` | 90 |
-| `runs` | 677 |
+| `runs` | 678 |
 | `preregistrations` | 684 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 684 (9 planned, 61 development completed, 47 held-out completed). Runs: 677 (664 completed, 12 aborted).
+Experiments: 684 (8 planned, 61 development completed, 47 held-out completed). Runs: 678 (665 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -743,4 +743,4 @@ A negative result is retained; it is not a missing experiment.
 | X683 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X682 strict source admission; all pinned QASC/SciQ questions | EntailmentBank duplicate ID and provisional question admission diagnostic | completed | not recorded | RUN-X683-dev-001 |
 | X684 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X683 question-only provisional roster of 187 dev rows | EntailmentBank fact-level component capacity | completed | not recorded | RUN-X684-dev-001 |
 | X685 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X684 provisional 31 singleton components | EntailmentBank component cohort freeze | completed | not recorded | RUN-X685-dev-001 |
-| X686 | — | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Publisher DOT and nested Lisp representations of the same proof | EntailmentBank strict reference proof contract | planned | — | planned; no run |
+| X686 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Publisher DOT and nested Lisp representations of the same proof | EntailmentBank strict reference proof contract | completed | not recorded | RUN-X686-dev-001 |
