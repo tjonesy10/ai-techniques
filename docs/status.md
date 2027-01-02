@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X677 blind bridge evidence audit](../runs/X677-dev-001/README.md): 12 fresh qualification cases accounted for; five proposed two-fact bindings, five insufficient, two single-fact holds. All six structural mutations rejected, four regressions, exact replay. Same-author semantic review only, no labels or model scores. Next separately grade frozen proposals and review evidence support, reserve unopened.
+
 - [X676 fresh QASC component freeze](../runs/X676-dev-001/README.md): all 25 remaining components (214 rows) disjoint from 60 closed components (542 rows), 12 new qualification/13 reserve, 200 novel prompt hashes, seven corruption controls rejected, zero labels or forwards. Next preregister independently assessed explicit intermediate-binding experiment; keep reserve closed to tuning.
 
 - [X675 closed-reserve diagnostic](qasc-retrospective-diagnostic.md): exact replay, eight receipt corruption controls, four regression tests. Two-loop facts: 12/18 order-disputed holds contain one correct view, six contain none; literal/consensus oracle union 37/48 below 40 gate. Neither selection nor confidence threshold tuned. Next fresh source-disjoint explicit intermediate-binding evaluation, including source support and abstention. [08:00 research scan](research-scans/2027-01-02-0800.md) reviews Baton composition limits.
