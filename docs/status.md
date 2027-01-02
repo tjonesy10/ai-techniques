@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [16:00 alphaXiv scan](research-scans/2027-01-02-1600.md): 16 handles, four reviewed texts. Twig separates source-bound weight edits, rounding and recurrence proofs; LoopBit ternary refinement improves matched scores at 2.34x slower decode; TransLoopMPC fails to establish fixed-policy advantage; WSP compilation arXiv counterpart reviewed. No replication. X687 candidate comparison next.
+
 - [X686 strict reference proof qualification](../runs/X686-dev-001/README.md): 12/12 DOT/Lisp and intermediate metadata correspondence, all 72 structural corruptions rejected and six altered-text variants held despite structural validity. Reserve closed, no inference. Next freeze candidate generation on qualification with context and hypothesis only; exact reference is conservative, not truth.
 
 - [X685 EntailmentBank cohort freeze](../runs/X685-dev-001/README.md): independently reproduced all 31 singleton IDs and froze 12 qualification/19 reserve by fixed hash order. 25 tests, exact replays, no gold outputs or inference. Next define proof contract and independent semantic/support/closure assessment before qualification; reserve closed.
