@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 676 |
+| `experiments` | 677 |
 | `discoveries` | 90 |
 | `runs` | 670 |
-| `preregistrations` | 676 |
+| `preregistrations` | 677 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 676 (8 planned, 61 development completed, 47 held-out completed). Runs: 670 (657 completed, 12 aborted).
+Experiments: 677 (9 planned, 61 development completed, 47 held-out completed). Runs: 670 (657 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -736,3 +736,4 @@ A negative result is retained; it is not a missing experiment.
 | X676 | D | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Unchanged X672/X673 roster, prompt builder and source pins | Blind QASC remaining-component freeze | completed | not recorded | RUN-X676-dev-001 |
 | X677 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X676 source roster; direct literal proposal not treated as evidence | Blind QASC bridge evidence support audit | completed | not recorded | RUN-X677-dev-001 |
 | X678 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Unique literal match on same 12 rows | Frozen QASC bridge publisher agreement | completed | not recorded | RUN-X678-dev-001 |
+| X679 | — | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Pinned QASC validation and frozen X678 qualification targets | eQASC author archive identity and qualification chain overlap | planned | — | planned; no run |
