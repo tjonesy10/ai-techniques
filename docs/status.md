@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X660 target alignment](../runs/X660-dev-001/README.md): strict target shape gate failed on the fixed panel, reproduced twice; eight regressions pass. No scores. Next separately classify target shapes, explicitly hold incompatible rows, retain all twelve.
+
 - [X659 blind evidence](../runs/X659-dev-001/README.md): all twelve source-bound fixed inputs, seven proposed spans and five holds before reading labels; exact extraction replay, four new regressions. Next preregister target-set and character-offset comparison against frozen decisions, then actual prompt-length qualification. No model scores.
 
 - [X658 TimeQA panel](../runs/X658-dev-001/README.md): all six gates, 12 unique qualification documents (6 easy/6 hard), exact replay, four regressions. No model scores. Next verify selected temporal evidence and answer-span alignment, retain ambiguous or invalid cases.

@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 658 |
 | `discoveries` | 90 |
-| `runs` | 651 |
+| `runs` | 652 |
 | `preregistrations` | 658 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 658 (9 planned, 61 development completed, 47 held-out completed). Runs: 651 (638 completed, 12 aborted).
+Experiments: 658 (8 planned, 61 development completed, 47 held-out completed). Runs: 652 (639 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -717,4 +717,4 @@ A negative result is retained; it is not a missing experiment.
 | X657 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X656 frozen array reader | TimeQA strict JSON Lines diagnostic | completed | not recorded | RUN-X657-dev-001 |
 | X658 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X657 source-only cohort census | TimeQA bounded qualification panel | completed | not recorded | RUN-X658-dev-001 |
 | X659 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X658 fixed label-blind panel | TimeQA blind source evidence review | completed | not recorded | RUN-X659-dev-001 |
-| X660 | — | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X659 frozen blind candidates and holds | TimeQA frozen target and offset alignment | planned | — | planned; no run |
+| X660 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X659 frozen blind candidates and holds | TimeQA frozen target and offset alignment | completed | not recorded | RUN-X660-dev-001 |
