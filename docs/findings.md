@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 656 |
+| `experiments` | 657 |
 | `discoveries` | 90 |
-| `runs` | 650 |
-| `preregistrations` | 656 |
+| `runs` | 651 |
+| `preregistrations` | 657 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 656 (8 planned, 61 development completed, 47 held-out completed). Runs: 650 (637 completed, 12 aborted).
+Experiments: 657 (8 planned, 61 development completed, 47 held-out completed). Runs: 651 (638 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -716,3 +716,4 @@ A negative result is retained; it is not a missing experiment.
 | X656 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X655 authored requests | Publisher human-paraphrased TimeQA source qualification | completed | not recorded | RUN-X656-dev-001 |
 | X657 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X656 frozen array reader | TimeQA strict JSON Lines diagnostic | completed | not recorded | RUN-X657-dev-001 |
 | X658 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X657 source-only cohort census | TimeQA bounded qualification panel | completed | not recorded | RUN-X658-dev-001 |
+| X659 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X658 fixed label-blind panel | TimeQA blind source evidence review | completed | not recorded | RUN-X659-dev-001 |
