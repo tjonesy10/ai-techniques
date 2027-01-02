@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X669 cheap structural veto](../runs/X669-dev-001/README.md): 809 fresh validation rows, baseline 686 correct/0 wrong; combined 674 correct/0 wrong, 12 needless holds. Gate inconclusive, no baseline errors to detect. Same-author recount exact across 857 rows, 48 reserved ungraded, eight regressions. Next larger disjoint diagnostic population with guard unchanged and actual error exposure; do not infer safe routing.
+
 - [X668 actual frozen-reserve Dory transfer](../runs/X668-dev-001/README.md): 108 actual forwards; direct 48/48, literal-first 47/48 with one wrong. 89.0% CPU reduction (1252.79 → 137.77 seconds) but fails preregistered quality gate. Agreement 47 correct, one hold at full direct cost. All 12 overlapping choices exact; no deployment/release. Next independent fresh error-detector qualification, do not retune on reserve.
 
 - [04:00 alphaXiv scan](research-scans/2027-01-02-0400.md): three primary reviews on loop retention, disagreement routing and executable causal mechanisms. No replication; X668 reserved-panel actual model comparison registered.
