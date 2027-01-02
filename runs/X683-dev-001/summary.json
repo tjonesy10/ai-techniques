@@ -1,0 +1,62 @@
+{
+  "census": {
+    "dev": {
+      "distinct_ids": 187,
+      "duplicate_different_question": 0,
+      "duplicate_id_groups": 0,
+      "duplicate_id_rows": 0,
+      "duplicate_question_groups": 0,
+      "duplicate_same_question": 0,
+      "rows": 187
+    },
+    "test": {
+      "distinct_ids": 339,
+      "duplicate_different_question": 0,
+      "duplicate_id_groups": 1,
+      "duplicate_id_rows": 2,
+      "duplicate_question_groups": 1,
+      "duplicate_same_question": 1,
+      "rows": 340
+    },
+    "train": {
+      "distinct_ids": 1308,
+      "duplicate_different_question": 0,
+      "duplicate_id_groups": 5,
+      "duplicate_id_rows": 10,
+      "duplicate_question_groups": 5,
+      "duplicate_same_question": 5,
+      "rows": 1313
+    }
+  },
+  "cohort_admission": "HOLD",
+  "completed_at": "2027-01-02T13:35:27.934941+00:00",
+  "cpu_s": 2.866663,
+  "exact_replay": true,
+  "flags": {},
+  "focused_tests": 6,
+  "label_fields_selected": 0,
+  "model_forwards": 0,
+  "overlap": {
+    "dev_test": {
+      "ids": 0,
+      "questions": 0
+    },
+    "train_dev": {
+      "ids": 0,
+      "questions": 0
+    },
+    "train_test": {
+      "ids": 0,
+      "questions": 1
+    }
+  },
+  "peak_child_rss_kib": 79832,
+  "prior_tests": 6,
+  "proof_fields_selected": 0,
+  "provisional_dev_eligible": 187,
+  "provisional_id_digest": "c4cd677a30d52e298b871eb4e339e5ad2745625ddd8a744a13295d88a6156971",
+  "quarantined_dev_rows": 0,
+  "question_only_gate": true,
+  "started_at": "2027-01-02T13:35:26.660336+00:00",
+  "wall_s": 1.274629986999912
+}

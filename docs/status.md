@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X683 EntailmentBank duplicate diagnostic](../runs/X683-dev-001/README.md): six repeated ID groups in train/test, all same normalized question; one shared train/test question, zero dev or prior-question overlap. All 187 dev rows pass question-only gate; cohort HOLD pending fact-level component audit. Twelve tests, two exact replays; no label/proof selection or model inference.
+
 - [X682 EntailmentBank source admission](../runs/X682-dev-001/README.md): all three exact author source blobs verified; HOLD frozen parser rejected duplicate training ID before overlap calculation. Six targeted and five prior tests; no labels or proof fields read. Next diagnostic of duplicate ID semantics, not silent deduplication.
 - [eQASC component capacity](eqasc-component-capacity.md): metadata-only audit finds all 85 eligible components occupied, zero disjoint eligible dev IDs. Five tests passed; no new labels or reserve content. HOLD eQASC dev; next verify EntailmentBank original data license and source overlap.
 - [12:00 alphaXiv scan](research-scans/2027-01-02-1200.md): 33 handles, three primary reviews; pretrained looped models including preliminary Inkling-2-Mini direct latent composition lags dense controls; independent human relevance/completeness and attribution/logic distinctions support the next eQASC chain audit. No replication.
