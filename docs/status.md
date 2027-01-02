@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X662 actual Dory evidence discrimination](../runs/X662-dev-001/README.md): all ten prompts qualify, twenty real forwards. Both-order selection 1/5 one loop, 2/5 two loops vs lexical 2/5; 39.8% more CPU, no qualification. Seven prior holds preserved. Next independently frozen stronger temporal structure or uncertainty/evidence verification; no tuning on panel.
+
 - [X661 compatible target census](../runs/X661-dev-001/README.md): twelve bound inputs, five exact target-set matches, one mismatch, one incompatible candidate and five prior holds. All twelve compatible target occurrences lack offsets. Exact replay and twelve tests. Next actual Dory prompt qualification on five aligned rows, preserve seven holds.
 
 - [X660 target alignment](../runs/X660-dev-001/README.md): strict target shape gate failed on the fixed panel, reproduced twice; eight regressions pass. No scores. Next separately classify target shapes, explicitly hold incompatible rows, retain all twelve.

@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 659 |
+| `experiments` | 660 |
 | `discoveries` | 90 |
-| `runs` | 653 |
-| `preregistrations` | 659 |
+| `runs` | 654 |
+| `preregistrations` | 660 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 659 (8 planned, 61 development completed, 47 held-out completed). Runs: 653 (640 completed, 12 aborted).
+Experiments: 660 (8 planned, 61 development completed, 47 held-out completed). Runs: 654 (641 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -719,3 +719,4 @@ A negative result is retained; it is not a missing experiment.
 | X659 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X658 fixed label-blind panel | TimeQA blind source evidence review | completed | not recorded | RUN-X659-dev-001 |
 | X660 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X659 frozen blind candidates and holds | TimeQA frozen target and offset alignment | completed | not recorded | RUN-X660-dev-001 |
 | X661 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X660 strict frozen target contract; X659 blind decisions | TimeQA compatible target census | completed | not recorded | RUN-X661-dev-001 |
+| X662 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Question word and year overlap, first option, one loop | Actual Dory temporal evidence packet selection | completed | not recorded | RUN-X662-dev-001 |
