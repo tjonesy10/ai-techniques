@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X679 eQASC source acquisition](../runs/X679-dev-001/README.md): identical author dev downloads, 43,165,604 bytes each; exact 926-ID roster. HOLD due frozen parser expecting A–H but all 12 selected records have string labels 1–8. Six synthetic tests passed but missed encoding. Next separately register strict numeric-label adapter replay on unchanged bytes; no annotation values or reserve content inspected.
+
 - [10:00 alphaXiv scan and eQASC source lead](research-scans/2027-01-02-1000.md): 15 handles, three primary reviews. Author eQASC archive folder verified accessible, original file IDs identified; publisher label map exists. No label contents read. Next source identity and exact chain/annotation correspondence audit; no new router design or reserve exposure.
 
 - [X678 frozen bridge grading](../runs/X678-dev-001/README.md): all five supported proposals agreed with publisher; literal 10/0/2 vs bridge 5/0/7 correct/wrong/hold. Four insufficient-evidence holds had literal-correct publisher answers; independent semantic review pending. Six controls, four regressions, exact replay; reserve unopened. Next seek externally authored or independently reviewed support labels rather than tuning against publisher accuracy.
