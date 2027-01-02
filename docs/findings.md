@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 667 |
+| `experiments` | 668 |
 | `discoveries` | 90 |
 | `runs` | 661 |
-| `preregistrations` | 667 |
+| `preregistrations` | 668 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 667 (8 planned, 61 development completed, 47 held-out completed). Runs: 661 (648 completed, 12 aborted).
+Experiments: 668 (9 planned, 61 development completed, 47 held-out completed). Runs: 661 (648 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -727,3 +727,4 @@ A negative result is retained; it is not a missing experiment.
 | X667 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Hold-all versus unchanged literal rule | Natural coverage and false-release audit of literal SciQ routing | completed | not recorded | RUN-X667-dev-001 |
 | X668 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Direct Dory two-view agreement; literal-only; hold-all; conservative agreement | Actual Dory on frozen natural-coverage SciQ cohort | completed | not recorded | RUN-X668-dev-001 |
 | X669 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Unique exact literal, expanded-only veto, echo-only veto, hold-all | Fresh SciQ structural veto transfer | completed | not recorded | RUN-X669-dev-001 |
+| X670 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Unique exact literal, expanded-only veto, echo-only veto, hold-all | Larger disjoint SciQ training-split veto diagnostic | planned | — | planned; no run |
