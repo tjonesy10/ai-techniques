@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 664 |
+| `experiments` | 665 |
 | `discoveries` | 90 |
 | `runs` | 658 |
-| `preregistrations` | 664 |
+| `preregistrations` | 665 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 664 (8 planned, 61 development completed, 47 held-out completed). Runs: 658 (645 completed, 12 aborted).
+Experiments: 665 (9 planned, 61 development completed, 47 held-out completed). Runs: 658 (645 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -724,3 +724,4 @@ A negative result is retained; it is not a missing experiment.
 | X664 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Unique literal support; direct agreement at same depth | Actual Dory looped source-literal selective routing on fresh SciQ | completed | not recorded | RUN-X664-dev-001 |
 | X665 | D | — | Q03 Memory; Q04 Critical thinking; Q10 Trust and control; Q13 Computational and… | Answer-only; answer plus citation support | Official Unicode revision compliance evaluator calibration | completed | not recorded | RUN-X665-dev-001 |
 | X666 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Direct one-loop Dory, all 24 views | Actual Dory selective inference process timing on frozen SciQ | completed | not recorded | RUN-X666-dev-001 |
+| X667 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Hold-all versus unchanged literal rule | Natural coverage and false-release audit of literal SciQ routing | planned | — | planned; no run |
