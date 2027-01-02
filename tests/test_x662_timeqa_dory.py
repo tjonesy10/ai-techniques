@@ -13,3 +13,8 @@ class PacketTests(unittest.TestCase):
         self.assertTrue(all(not set(i)&{3,4} for i,_ in p[1:]))
     def test_insufficient(self):
         with self.assertRaises(ValueError):packets("A. B. C.","A?",[1,2])
+    def test_non_utf8_model_log(self):
+        from tools.x662_timeqa_dory import precheck_counts
+        self.assertEqual(precheck_counts(b"meta \xc4\nX333_PRECHECK\t1-0\t529\n"),{"1-0":529})
+        with self.assertRaises(ValueError):
+            precheck_counts(b"X333_PRECHECK\ta\t1\nX333_PRECHECK\ta\t2\n")

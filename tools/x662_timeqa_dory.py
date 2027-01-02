@@ -47,6 +47,14 @@ def prepare(root,out):
     if len(rows)!=10 or len(held)!=7:raise ValueError("panel counts")
     (out/"inputs.tsv").write_text("\n".join(lines)+"\n")
     write(out/"manifest.json",dict(rows=rows,holds=held,inputs_sha256=digest(out/"inputs.tsv")))
+def precheck_counts(raw):
+    counts={}
+    for line in raw.splitlines():
+        if line.startswith(b"X333_PRECHECK\t"):
+            _,pid,n=line.decode("ascii").split("\t")
+            if pid in counts:raise ValueError("duplicate token count")
+            counts[pid]=int(n)
+    return counts
 def execute(out,workspace):
     model=workspace/"dory/dory-q4.gguf"; runtime=workspace/"dory/llama.cpp"; lib=runtime/"build/bin"
     assert digest(model)==WEIGHT and subprocess.check_output(["git","-C",str(runtime),"rev-parse","HEAD"],text=True).strip()==REV
@@ -64,10 +72,7 @@ def execute(out,workspace):
         write(out/f"process-{name}.json",proc);return proc
     m=json.loads((out/"manifest.json").read_text());assert m["inputs_sha256"]==digest(out/"inputs.tsv")
     pre=invoke("pre",["1","precheck"],out/"inputs.tsv",120,120)
-    counts={}
-    for line in (out/"log-pre.txt").read_text().splitlines():
-        if line.startswith("X333_PRECHECK\t"):
-            _,pid,n=line.split("\t");assert pid not in counts;counts[pid]=int(n)
+    counts=precheck_counts((out/"log-pre.txt").read_bytes())
     assert pre["exit_code"]==0 and set(counts)=={r["id"] for r in m["rows"]}
     eligible={r["id"] for r in m["rows"] if all(0<counts[s["id"]]<=1024 for s in m["rows"] if s["row"]==r["row"])}
     write(out/"qualification.json",dict(counts=counts,eligible=sorted(eligible)))
