@@ -1,0 +1,80 @@
+{
+  "counts": {
+    "answer": {
+      "true_accept": 48,
+      "false_accept": 96,
+      "true_hold": 48
+    },
+    "support": {
+      "true_accept": 48,
+      "false_accept": 8,
+      "true_hold": 136
+    },
+    "contract": {
+      "true_accept": 48,
+      "true_hold": 144
+    }
+  },
+  "strata": {
+    "answer": {
+      "stable_exact_true_accept": 8,
+      "stable_exact_false_accept": 24,
+      "stable_exact_true_hold": 16,
+      "stable_flexible_true_accept": 16,
+      "stable_flexible_true_hold": 16,
+      "stable_flexible_false_accept": 16,
+      "new_exact_true_accept": 8,
+      "new_exact_true_hold": 16,
+      "new_exact_false_accept": 24,
+      "new_flexible_true_accept": 16,
+      "new_flexible_false_accept": 32
+    },
+    "support": {
+      "stable_exact_true_accept": 8,
+      "stable_exact_false_accept": 8,
+      "stable_exact_true_hold": 32,
+      "stable_flexible_true_accept": 16,
+      "stable_flexible_true_hold": 32,
+      "new_exact_true_accept": 8,
+      "new_exact_true_hold": 40,
+      "new_flexible_true_accept": 16,
+      "new_flexible_true_hold": 32
+    },
+    "contract": {
+      "stable_exact_true_accept": 8,
+      "stable_exact_true_hold": 40,
+      "stable_flexible_true_accept": 16,
+      "stable_flexible_true_hold": 32,
+      "new_exact_true_accept": 8,
+      "new_exact_true_hold": 40,
+      "new_flexible_true_accept": 16,
+      "new_flexible_true_hold": 32
+    }
+  },
+  "groups": {
+    "stable": [
+      2816,
+      42192,
+      43312,
+      65856,
+      10176,
+      177984,
+      7552,
+      66928
+    ],
+    "new": [
+      117760,
+      90368,
+      70528,
+      124368,
+      71376,
+      93504,
+      72640,
+      68928
+    ]
+  },
+  "qualification": true,
+  "wall_s": 0.16306969200002186,
+  "cpu_s": 0.163051139,
+  "candidate_sha256": "b67c55aaeb097f587dd59ebb03c755b5d1bf97b53e891e69dc07b5f62ad8369d"
+}
