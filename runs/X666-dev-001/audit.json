@@ -1,0 +1,131 @@
+{
+  "arms": [
+    {
+      "arm": "direct",
+      "metrics": {
+        "correct": 12,
+        "wrong": 0,
+        "hold": 0
+      },
+      "forwards": 24,
+      "same_as_x664_views": 24,
+      "choices": {
+        "28": 3,
+        "238": 2,
+        "563": 1,
+        "266": 2,
+        "865": 3,
+        "693": 3,
+        "233": 0,
+        "939": 2,
+        "745": 0,
+        "685": 2,
+        "807": 3,
+        "77": 0
+      },
+      "total_cpu_s": 245.775034893,
+      "total_wall_s": 42.82151202699998,
+      "peak_child_rss_kib": 3310800
+    },
+    {
+      "arm": "routed",
+      "metrics": {
+        "correct": 12,
+        "wrong": 0,
+        "hold": 0
+      },
+      "forwards": 12,
+      "same_as_x664_views": 12,
+      "choices": {
+        "28": 3,
+        "238": 2,
+        "563": 1,
+        "266": 2,
+        "865": 3,
+        "693": 3,
+        "233": 0,
+        "939": 2,
+        "745": 0,
+        "685": 2,
+        "807": 3,
+        "77": 0
+      },
+      "total_cpu_s": 166.288457015,
+      "total_wall_s": 28.918416760999946,
+      "peak_child_rss_kib": 3308444
+    },
+    {
+      "arm": "routed",
+      "metrics": {
+        "correct": 12,
+        "wrong": 0,
+        "hold": 0
+      },
+      "forwards": 12,
+      "same_as_x664_views": 12,
+      "choices": {
+        "28": 3,
+        "238": 2,
+        "563": 1,
+        "266": 2,
+        "865": 3,
+        "693": 3,
+        "233": 0,
+        "939": 2,
+        "745": 0,
+        "685": 2,
+        "807": 3,
+        "77": 0
+      },
+      "total_cpu_s": 178.717432073,
+      "total_wall_s": 31.426939088999973,
+      "peak_child_rss_kib": 3308716
+    },
+    {
+      "arm": "direct",
+      "metrics": {
+        "correct": 12,
+        "wrong": 0,
+        "hold": 0
+      },
+      "forwards": 24,
+      "same_as_x664_views": 24,
+      "choices": {
+        "28": 3,
+        "238": 2,
+        "563": 1,
+        "266": 2,
+        "865": 3,
+        "693": 3,
+        "233": 0,
+        "939": 2,
+        "745": 0,
+        "685": 2,
+        "807": 3,
+        "77": 0
+      },
+      "total_cpu_s": 290.693018614,
+      "total_wall_s": 50.245285997999986,
+      "peak_child_rss_kib": 3310788
+    }
+  ],
+  "pairs": [
+    {
+      "direct": 0,
+      "routed": 1,
+      "cpu_reduction": 0.32341192795519313,
+      "wall_reduction": 0.3246754868729017
+    },
+    {
+      "direct": 3,
+      "routed": 2,
+      "cpu_reduction": 0.38520218708688025,
+      "wall_reduction": 0.3745296008415412
+    }
+  ],
+  "quality": true,
+  "qualification": true,
+  "total_forwards": 72,
+  "audit_cpu_s": 0.3568673789999999,
+  "audit_wall_s": 0.3496703130000469
+}

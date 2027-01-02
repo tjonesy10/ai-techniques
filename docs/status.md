@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X666 measured Dory selective inference](../runs/X666-dev-001/README.md): actual direct/routed/routed/direct execution, 72 forwards reproduce X664 choices; all four arms 12/12, zero wrong. Route cuts full process CPU 32.34% and 38.52%, wall 32.47% and 37.45%, including fresh model load and routing. Seven checks, six regressions and independent recount. Same development panel only; next freeze larger disjoint source cohort, preserve literal errors and natural coverage.
+
 - [X665 Unicode edition evaluator calibration](../runs/X665-dev-001/README.md): on 192 deliberately constructed candidates from 16 genuine Unicode ranges, answer-only accepts 96 invalids, answer + genuine support eight, explicit edition guard zero; all 48 valid releases retained. Independent dense-map audit and six regressions. Not a model score or prevalence estimate. Next actual selective inference timing (X664) and separately independently authored real requests.
 
 - [X664 actual Dory SciQ evidence routing](../runs/X664-dev-001/README.md): 48 real forwards, both depths 12/12 both-order exact; unique literal alone 6/12 correct, no wrong releases. Counterfactual literal-first routing preserves 12/12 with estimated 40.7% lower one-loop forward CPU; two loops add 25.9% CPU without gains. Narrow development gate passes, actual routed process and larger disjoint evaluation pending. Five regressions and separate recount.
