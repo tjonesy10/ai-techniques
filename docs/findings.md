@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 686 |
 | `discoveries` | 91 |
-| `runs` | 679 |
+| `runs` | 680 |
 | `preregistrations` | 686 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 686 (9 planned, 61 development completed, 47 held-out completed). Runs: 679 (666 completed, 12 aborted).
+Experiments: 686 (8 planned, 61 development completed, 47 held-out completed). Runs: 680 (667 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -745,4 +745,4 @@ A negative result is retained; it is not a missing experiment.
 | X685 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X684 provisional 31 singleton components | EntailmentBank component cohort freeze | completed | not recorded | RUN-X685-dev-001 |
 | X686 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Publisher DOT and nested Lisp representations of the same proof | EntailmentBank strict reference proof contract | completed | not recorded | RUN-X686-dev-001 |
 | X687 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Always direct all leaves and unique exact literal leaf | EntailmentBank direct-proof routing with Dory recurrence | completed | not recorded | RUN-X687-dev-001 |
-| X688 | — | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X687 frozen Dory routing and always-direct / literal | EntailmentBank closed-cohort leaf-count routing diagnostic | planned | — | planned; no run |
+| X688 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X687 frozen Dory routing and always-direct / literal | EntailmentBank closed-cohort leaf-count routing diagnostic | completed | not recorded | RUN-X688-dev-001 |

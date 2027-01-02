@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X688 closed-cohort count diagnostic](../runs/X688-dev-001/README.md): all 12 X687 rows replayed, four corruptions rejected. At-most-two-leaf route gives 6 exact/0 unmatched/6 holds vs two-loop Dory 1/0/11; fact count perfectly separates reference structures on this closed sample. Task 1 supplied reference-relevant context, not real retrieval. No generalization or semantic claim. Next freeze fixed rule and independently test 19 untouched reserve rows, then use noisy-context tasks if shortcut transfers.
+
 - [X687 actual Dory proof routing](../runs/X687-dev-001/README.md): 48 actual CPU forwards, both gates fail. One loop always B (12 holds); two loops 1 exact direct reference, 11 holds, +28.6% CPU. Always-direct 6 exact/6 unmatched. All 25 tests, seven checks, exact separate grade replay. Reserve closed. Next retrospective fact-count/structure-only routing diagnostic on the 12 already scored.
 
 - [16:00 alphaXiv scan](research-scans/2027-01-02-1600.md): 16 handles, four reviewed texts. Twig separates source-bound weight edits, rounding and recurrence proofs; LoopBit ternary refinement improves matched scores at 2.34x slower decode; TransLoopMPC fails to establish fixed-policy advantage; WSP compilation arXiv counterpart reviewed. No replication. X687 candidate comparison next.
