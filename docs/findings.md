@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 674 |
 | `discoveries` | 90 |
-| `runs` | 667 |
+| `runs` | 668 |
 | `preregistrations` | 674 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 674 (9 planned, 61 development completed, 47 held-out completed). Runs: 667 (654 completed, 12 aborted).
+Experiments: 674 (8 planned, 61 development completed, 47 held-out completed). Runs: 668 (655 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -733,4 +733,4 @@ A negative result is retained; it is not a missing experiment.
 | X673 | D | — | Q03 Memory; Q04 Critical thinking; Q10 Trust and control; Q13 Computational and… | Original X672 frozen verifier HOLD; exact reconstructed JSON bytes | Strict persisted QASC cohort receipt re-admission | completed | not recorded | RUN-X673-dev-001 |
 | X674 | D | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Hold all, literal, question-only at both loop depths | Actual eight-choice Dory QASC evidence and loop-depth qualification | completed | not recorded | RUN-X674-dev-001 |
 | X675 | D | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Hold all, unchanged literal-only, question-only at both depths | Actual Dory paired-evidence and recurrent-depth reserve transfer | completed | not recorded | RUN-X675-dev-001 |
-| X676 | — | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Unchanged X672/X673 roster, prompt builder and source pins | Blind QASC remaining-component freeze | planned | — | planned; no run |
+| X676 | D | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Unchanged X672/X673 roster, prompt builder and source pins | Blind QASC remaining-component freeze | completed | not recorded | RUN-X676-dev-001 |
