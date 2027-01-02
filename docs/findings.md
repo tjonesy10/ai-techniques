@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 662 |
 | `discoveries` | 90 |
-| `runs` | 655 |
+| `runs` | 656 |
 | `preregistrations` | 662 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 662 (9 planned, 61 development completed, 47 held-out completed). Runs: 655 (642 completed, 12 aborted).
+Experiments: 662 (8 planned, 61 development completed, 47 held-out completed). Runs: 656 (643 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -721,4 +721,4 @@ A negative result is retained; it is not a missing experiment.
 | X661 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X660 strict frozen target contract; X659 blind decisions | TimeQA compatible target census | completed | not recorded | RUN-X661-dev-001 |
 | X662 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | Question word and year overlap, first option, one loop | Actual Dory temporal evidence packet selection | completed | not recorded | RUN-X662-dev-001 |
 | X663 | D | — | Q03 Memory; Q04 Critical thinking; Q07 Persistent work; Q10 Trust and control;… | X655 frozen lexical and Dory one/two loops | Actual Inkling revision scope cross-backend | completed | not recorded | RUN-X663-dev-001 |
-| X664 | — | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Unique literal support; direct agreement at same depth | Actual Dory looped source-literal selective routing on fresh SciQ | planned | — | planned; no run |
+| X664 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Unique literal support; direct agreement at same depth | Actual Dory looped source-literal selective routing on fresh SciQ | completed | not recorded | RUN-X664-dev-001 |

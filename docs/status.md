@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X664 actual Dory SciQ evidence routing](../runs/X664-dev-001/README.md): 48 real forwards, both depths 12/12 both-order exact; unique literal alone 6/12 correct, no wrong releases. Counterfactual literal-first routing preserves 12/12 with estimated 40.7% lower one-loop forward CPU; two loops add 25.9% CPU without gains. Narrow development gate passes, actual routed process and larger disjoint evaluation pending. Five regressions and separate recount.
+
 - [X663 actual Inkling cross-backend](../runs/X663-dev-001/README.md): larger workspace disk permitted verified full 7.76 GB model restore; 24 actual forwards, 3/12 both order vs Dory two-loop 6/12 and lexical 8/12, 10 wrong non-HOLD. 839.734 CPU s; qualification failed. Five regressions and independent recount. Next fresh disjoint actual text task; prefer typed lookup for known scope.
 
 - [02:00 alphaXiv scan](research-scans/2027-01-02-0200.md): three primary reviews, conditional modular wiring, edit triage/retention and Schur compensation. Cross-backend X663 frozen. No replication.
