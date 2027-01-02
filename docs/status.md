@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [10:00 alphaXiv scan and eQASC source lead](research-scans/2027-01-02-1000.md): 15 handles, three primary reviews. Author eQASC archive folder verified accessible, original file IDs identified; publisher label map exists. No label contents read. Next source identity and exact chain/annotation correspondence audit; no new router design or reserve exposure.
+
 - [X678 frozen bridge grading](../runs/X678-dev-001/README.md): all five supported proposals agreed with publisher; literal 10/0/2 vs bridge 5/0/7 correct/wrong/hold. Four insufficient-evidence holds had literal-correct publisher answers; independent semantic review pending. Six controls, four regressions, exact replay; reserve unopened. Next seek externally authored or independently reviewed support labels rather than tuning against publisher accuracy.
 
 - [X677 blind bridge evidence audit](../runs/X677-dev-001/README.md): 12 fresh qualification cases accounted for; five proposed two-fact bindings, five insufficient, two single-fact holds. All six structural mutations rejected, four regressions, exact replay. Same-author semantic review only, no labels or model scores. Next separately grade frozen proposals and review evidence support, reserve unopened.
