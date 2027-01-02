@@ -1,0 +1,35 @@
+{
+  "byte_row_schema_ids_verified": true,
+  "invalid": {
+    "train": 390,
+    "validation": 0
+  },
+  "labels_read": 0,
+  "model_forwards": 0,
+  "partitions": {
+    "train": {
+      "eligible": 6512,
+      "eligible_ids_sha256": "7c60cbab849486a212e095a5104ee68a8c1cc3aa73cbfe0271f1e65ee1d7f05a",
+      "flags": {
+        "cross_split": 153,
+        "duplicate_question": 963,
+        "prior_source": 182
+      },
+      "quarantined": 1232,
+      "valid": 7744
+    },
+    "validation": {
+      "eligible": 756,
+      "eligible_ids_sha256": "e61b87e4931d255b9c3fb81c7b8d549386c16cc7c1549a3b33407cc047f2f9e6",
+      "flags": {
+        "cross_split": 85,
+        "duplicate_question": 62,
+        "prior_source": 34
+      },
+      "quarantined": 170,
+      "valid": 926
+    }
+  },
+  "qualified": true,
+  "test_questions_only": 920
+}

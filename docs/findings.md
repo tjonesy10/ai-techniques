@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 669 |
 | `discoveries` | 90 |
-| `runs` | 662 |
+| `runs` | 663 |
 | `preregistrations` | 669 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 669 (9 planned, 61 development completed, 47 held-out completed). Runs: 662 (649 completed, 12 aborted).
+Experiments: 669 (8 planned, 61 development completed, 47 held-out completed). Runs: 663 (650 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -728,4 +728,4 @@ A negative result is retained; it is not a missing experiment.
 | X668 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Direct Dory two-view agreement; literal-only; hold-all; conservative agreement | Actual Dory on frozen natural-coverage SciQ cohort | completed | not recorded | RUN-X668-dev-001 |
 | X669 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Unique exact literal, expanded-only veto, echo-only veto, hold-all | Fresh SciQ structural veto transfer | completed | not recorded | RUN-X669-dev-001 |
 | X670 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Unique exact literal, expanded-only veto, echo-only veto, hold-all | Larger disjoint SciQ training-split veto diagnostic | completed | not recorded | RUN-X670-dev-001 |
-| X671 | — | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Exact normalized source intersection and separately coded recount | QASC oracle-evidence source admission | planned | — | planned; no run |
+| X671 | D | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Exact normalized source intersection and separately coded recount | QASC oracle-evidence source admission | completed | not recorded | RUN-X671-dev-001 |
