@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X670 retrospective error census](../runs/X670-dev-001/diagnostics/README.md): all 32 incorrect literal proposals and nine valid vetoed counterparts; residual 18 partition into six weak-source, eleven semantic relation/condition, one apparent reference issue. Same-author qualitative tags, no new guard or assessment scoring. Next qualify QASC evidence-only source and preserve independent answer/relationship evaluation.
+
 - [X670 large rule diagnostic](../runs/X670-dev-001/README.md): frozen veto catches 14/32 wrong literal proposals, leaves 18 wrong and withholds 153 correct on 9,922 disjoint training-split rows. Gate fails; not a model holdout. All choices alternate-replayed, 12 regressions pass. Next inspect residual errors only on diagnostic rows, preserve test/validation reserves and no model bypass.
 
 - [X669 cheap structural veto](../runs/X669-dev-001/README.md): 809 fresh validation rows, baseline 686 correct/0 wrong; combined 674 correct/0 wrong, 12 needless holds. Gate inconclusive, no baseline errors to detect. Same-author recount exact across 857 rows, 48 reserved ungraded, eight regressions. Next larger disjoint diagnostic population with guard unchanged and actual error exposure; do not infer safe routing.

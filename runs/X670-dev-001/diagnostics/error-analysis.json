@@ -1,0 +1,351 @@
+{
+  "categories": {
+    "contrast_or_condition": {
+      "escaped": 5,
+      "vetoed": 2
+    },
+    "implicit_or_paraphrased": {
+      "escaped": 3,
+      "vetoed": 0
+    },
+    "label_or_question_issue": {
+      "escaped": 1,
+      "vetoed": 0
+    },
+    "related_but_insufficient": {
+      "escaped": 1,
+      "vetoed": 1
+    },
+    "relation_or_slot": {
+      "escaped": 3,
+      "vetoed": 11
+    },
+    "unrelated_passage": {
+      "escaped": 5,
+      "vetoed": 0
+    }
+  },
+  "correct_withheld": {
+    "both": 4,
+    "echo_only": 46,
+    "expanded_only": 103
+  },
+  "errors": [
+    {
+      "category": "contrast_or_condition",
+      "content_sha256": "01f6cf7b5c1fd49ac2da5d85dcc83a3ac70c8dcd24e6f74158cda20a262394a6",
+      "disposition": "expanded_only",
+      "note": "Confuses two different phase transitions.",
+      "row": 8396,
+      "target_expanded_match": true
+    },
+    {
+      "category": "unrelated_passage",
+      "content_sha256": "098f9c56b5f974f2cc00619a32613b49feee287ec13460d1e9a3481befddf9c5",
+      "disposition": "escape",
+      "note": "Plant question paired with animal circulation.",
+      "row": 930,
+      "target_expanded_match": false
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "136ad7187d1693ad9d9a5d0587f23ac0ef41fb86908045633f558ac77d3d6d69",
+      "disposition": "expanded_only",
+      "note": "Constituent selected instead of the containing unit.",
+      "row": 6673,
+      "target_expanded_match": true
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "143ee1bf25eb26a4111b799b9ee4b2bf7315a44bc1e84c7bdd247fc5e01386a9",
+      "disposition": "echo_only",
+      "note": "Premise action repeated instead of its consequence.",
+      "row": 11372,
+      "target_expanded_match": false
+    },
+    {
+      "category": "unrelated_passage",
+      "content_sha256": "1ea0dfcf0e2a43284c832e6e9b32c384c3c877842a6fe182f5a65473d2bbbd7f",
+      "disposition": "escape",
+      "note": "Isotope question paired with motion.",
+      "row": 6994,
+      "target_expanded_match": false
+    },
+    {
+      "category": "related_but_insufficient",
+      "content_sha256": "3445f75dabf08a4be8d36a57d9c9db91481041bf084b9f6e345264fda9d8b3e4",
+      "disposition": "escape",
+      "note": "Example of a fluid does not identify the requested state category explicitly.",
+      "row": 3490,
+      "target_expanded_match": false
+    },
+    {
+      "category": "unrelated_passage",
+      "content_sha256": "3455168a0d0624ebcfea56b1d4f651c74387103b3150bc086ea24eed07c68c36",
+      "disposition": "escape",
+      "note": "Insect anatomy question paired with optics.",
+      "row": 2547,
+      "target_expanded_match": false
+    },
+    {
+      "category": "related_but_insufficient",
+      "content_sha256": "484b7eb0ac4c742c3a301bbb7d461468ecc54b542e2c181cfb827e6258cdf7bf",
+      "disposition": "echo_only",
+      "note": "Physical quantity appears, but the requested alternate term is not supplied.",
+      "row": 2103,
+      "target_expanded_match": false
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "4f9d7f22e5742e92c227b822c5569add9e249fc11624b1344f5b61d220a21f81",
+      "disposition": "both",
+      "note": "Part supported selected instead of supporting structure.",
+      "row": 8528,
+      "target_expanded_match": true
+    },
+    {
+      "category": "contrast_or_condition",
+      "content_sha256": "51fc82cf26c4691766422a646038127198350fa47202490038915fb5f05f11e1",
+      "disposition": "expanded_only",
+      "note": "Rare exception chosen instead of typical outcome.",
+      "row": 9212,
+      "target_expanded_match": true
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "5af77f8935d68f63cd4e7768dabc2927fbbec6a09ed22f5225631224ddbaa6f7",
+      "disposition": "both",
+      "note": "Quantity in premise selected instead of requested output quantity.",
+      "row": 10158,
+      "target_expanded_match": true
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "5f8ca960834483ba45c354195bac467c24bb8e1fca0a85ea6cbacdfdbea55ff8",
+      "disposition": "escape",
+      "note": "Attraction center selected instead of likely-location region.",
+      "row": 2742,
+      "target_expanded_match": false
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "6591cd30f1a782039085f82e97002a49c6da6de14942277c4812eeb632dd6906",
+      "disposition": "expanded_only",
+      "note": "Example organism selected instead of food-chain role.",
+      "row": 10997,
+      "target_expanded_match": true
+    },
+    {
+      "category": "unrelated_passage",
+      "content_sha256": "6e4514b4dddf0a34fd2b0d32a04251bf52945dfae81823a7fb2879ac5daad8ef",
+      "disposition": "escape",
+      "note": "Metabolic organ question paired with amphibian respiration.",
+      "row": 3932,
+      "target_expanded_match": false
+    },
+    {
+      "category": "contrast_or_condition",
+      "content_sha256": "7079f12cae1bd49196beda13b6b878cdc405bfb3485671f642d14c30185c459f",
+      "disposition": "escape",
+      "note": "Reaction under added ignition chosen for ambient conditions.",
+      "row": 5924,
+      "target_expanded_match": false
+    },
+    {
+      "category": "contrast_or_condition",
+      "content_sha256": "74cab629a6863182faa6a981a1db006e88706acb66ec66c3f45f5dd0a2783a99",
+      "disposition": "escape",
+      "note": "Opposite illumination comparison selected.",
+      "row": 11190,
+      "target_expanded_match": false
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "7f56097f8343a635708e02bbe7b5a6d4b224ec29ddca160781860edf79c24b0c",
+      "disposition": "expanded_only",
+      "note": "Structure formed at nodes selected instead of alternate name.",
+      "row": 9089,
+      "target_expanded_match": true
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "7f5cf6ecb0b43359aa74b67d58476d0ad0f169f2eb2dec18cdc1895edf6cba64",
+      "disposition": "expanded_only",
+      "note": "Incidental surface feature selected instead of major source.",
+      "row": 5044,
+      "target_expanded_match": true
+    },
+    {
+      "category": "unrelated_passage",
+      "content_sha256": "8b6f9b50f07e84f68e3e6bb4d3ca2cdd259eaa0b7a97aceaab9564ba4e13c9d8",
+      "disposition": "escape",
+      "note": "Reproduction question paired with cell structure.",
+      "row": 8113,
+      "target_expanded_match": false
+    },
+    {
+      "category": "implicit_or_paraphrased",
+      "content_sha256": "9689fa4cdd59be071cd1a62ff4ffcc6d53feb5cb58aa4a5347df9bae630bdafa",
+      "disposition": "escape",
+      "note": "Different biological process selected; correct process expressed in adjectival form.",
+      "row": 9341,
+      "target_expanded_match": false
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "a3185765575123a90af9bf3683cb6e73331f234ae0ba92b9592cf6f2db14d664",
+      "disposition": "expanded_only",
+      "note": "Protein with a different function selected.",
+      "row": 5919,
+      "target_expanded_match": true
+    },
+    {
+      "category": "label_or_question_issue",
+      "content_sha256": "a35eb2069dfdc74088ef1ff7e9e2090c940ec8fba988857bb467b738a41e4a82",
+      "disposition": "escape",
+      "note": "Question conflates electron sharing and ionic bonding; target is not a compound class.",
+      "row": 7008,
+      "target_expanded_match": false
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "a593f44702e01d93e9c7df29479eec5a5838a8b168523d1274d4e3fd434db0f1",
+      "disposition": "escape",
+      "note": "Production location selected instead of storage location.",
+      "row": 9638,
+      "target_expanded_match": false
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "a7a987611324290a9d47f492da7b5313f32dffb1710f24ba995fb652e4604501",
+      "disposition": "expanded_only",
+      "note": "Downstream mechanism selected instead of origin of variation.",
+      "row": 8066,
+      "target_expanded_match": true
+    },
+    {
+      "category": "contrast_or_condition",
+      "content_sha256": "b21e7f1bbac6ac90df072353408d30480481ad7bcd3369b091a57eb4ae2af9ba",
+      "disposition": "escape",
+      "note": "Low mass contribution selected instead of concentrated mass.",
+      "row": 9366,
+      "target_expanded_match": false
+    },
+    {
+      "category": "contrast_or_condition",
+      "content_sha256": "c28a815d857f7b5ae3843447b30b767153d716240e245e99f65989272015c74b",
+      "disposition": "escape",
+      "note": "Exceptional comparator selected instead of typical class.",
+      "row": 1253,
+      "target_expanded_match": false
+    },
+    {
+      "category": "contrast_or_condition",
+      "content_sha256": "cb4bf96d52ab936ea38179e6029a13c5c0b5b43058af3e618ae2929c46d0b0b8",
+      "disposition": "escape",
+      "note": "Explanatory category selected instead of descriptive regularity.",
+      "row": 4190,
+      "target_expanded_match": false
+    },
+    {
+      "category": "implicit_or_paraphrased",
+      "content_sha256": "cfc1c7da7a85c9629d4067288686b373ed73db8c6615959f460663e73a5a8cbd",
+      "disposition": "escape",
+      "note": "Material destination selected instead of functional role implied by decomposition.",
+      "row": 38,
+      "target_expanded_match": false
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "e591dfdf59ae4e68fce83acc443a601149bdf8d675038d2831df5d61bdb56e97",
+      "disposition": "echo_only",
+      "note": "Comparison particle selected instead of described particle.",
+      "row": 10301,
+      "target_expanded_match": false
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "eb2c72913668e72d8f8193266a9e55694b399a802a5ddd8b97592d3d510f4040",
+      "disposition": "escape",
+      "note": "Cellular process selected instead of length change.",
+      "row": 1295,
+      "target_expanded_match": false
+    },
+    {
+      "category": "relation_or_slot",
+      "content_sha256": "f142720aa737ed5a64d3b80bc41b143deff61c8c8964b6e6ecf7d1c8233f75a8",
+      "disposition": "echo_only",
+      "note": "Generic object selected instead of specific constructed category.",
+      "row": 6128,
+      "target_expanded_match": false
+    },
+    {
+      "category": "implicit_or_paraphrased",
+      "content_sha256": "fdd5254a9bfe092f48c6e68443796e04d34cb9ff8a81051e88972b7c1e3ea403",
+      "disposition": "escape",
+      "note": "Triggering interaction selected instead of charge-state mechanism.",
+      "row": 9150,
+      "target_expanded_match": false
+    }
+  ],
+  "manifest_sha256": "8bba217af2f2172346fb8a8dbb699c32c8e0548c450fe3d5102d1e65bd270c96",
+  "scope": "posthoc same-author diagnostic, no generalization claim",
+  "source_sha256": "19644360954006d06e9ad3df07bddb34f8535c081b831d48f604603c713ac167",
+  "target_expanded_match": 10,
+  "valid_counterparts": [
+    {
+      "content_sha256": "0241b1da95c84578fc5bbd83c7e4a95ff7aebc6703d19ec483af12f1d09cbd74",
+      "disposition": "expanded_only",
+      "note": "Explicit developmental outcome; premise contains other life stages.",
+      "row": 6748
+    },
+    {
+      "content_sha256": "037c2e0892c2c65c06342c9b50403dfa4a435ee44bae384485b163f249610e62",
+      "disposition": "expanded_only",
+      "note": "Direct definition despite adjacent compound category.",
+      "row": 1014
+    },
+    {
+      "content_sha256": "0a923a2975a1425232abcba7c96123b4913254867d108526bdb325a79033490d",
+      "disposition": "expanded_only",
+      "note": "Explicit definition despite other cellular structures.",
+      "row": 3580
+    },
+    {
+      "content_sha256": "0bfb5569c4ad26309d2375ea62440819d1eb5c5e65ca366abdc25f8a0ce645fa",
+      "disposition": "echo_only",
+      "note": "Explicit final member of a list repeats premise vocabulary.",
+      "row": 3603
+    },
+    {
+      "content_sha256": "0c7044e02c01eeb19f30190081e504f3145b55414e24cde973f1eef093de915d",
+      "disposition": "echo_only",
+      "note": "Explicit shared-by relation repeats premise participants.",
+      "row": 2875
+    },
+    {
+      "content_sha256": "1a3d97a17ecc82fa2ac0e7dfc4dc9a1977c0699b82dad1daae75b0fb697b9ceb",
+      "disposition": "echo_only",
+      "note": "Explicit classification; related word already in question.",
+      "row": 6080
+    },
+    {
+      "content_sha256": "2a698375a6438b3956bf5a7336bd491b2b6cbb4bb1d2176f5081de9253c63ba3",
+      "disposition": "both",
+      "note": "Explicit supported component; repeated terminology is legitimate.",
+      "row": 6733
+    },
+    {
+      "content_sha256": "38a221bb45d6935c1acfe7c648beacc4f299a0f4181dbfb5c915deee0f16506f",
+      "disposition": "both",
+      "note": "Explicit majority versus minority contrast.",
+      "row": 8853
+    },
+    {
+      "content_sha256": "3eff73771062e834164a497c0c0e140581fd3ec5a7ba65f76fe520af0e8385f1",
+      "disposition": "both",
+      "note": "Explicit chemical versus mechanical process distinction.",
+      "row": 8193
+    }
+  ]
+}

@@ -42,3 +42,5 @@ Next: inspect residual errors on this diagnostic corpus only and assess
 whether distinct semantic evidence checks can detect them, using a new
 external source for future evaluation. Keep unchanged literal proposals
 as hints, not authority; model agreement alone is not independent proof.
+
+[Retrospective error analysis](diagnostics/README.md): all 32 failures and nine correct vetoed counterparts inspected; six residual errors have weak evidence, eleven require semantic binding, one apparent reference issue. No new scoring or guard.
