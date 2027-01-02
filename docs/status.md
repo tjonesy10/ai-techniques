@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X668 actual frozen-reserve Dory transfer](../runs/X668-dev-001/README.md): 108 actual forwards; direct 48/48, literal-first 47/48 with one wrong. 89.0% CPU reduction (1252.79 → 137.77 seconds) but fails preregistered quality gate. Agreement 47 correct, one hold at full direct cost. All 12 overlapping choices exact; no deployment/release. Next independent fresh error-detector qualification, do not retune on reserve.
+
 - [04:00 alphaXiv scan](research-scans/2027-01-02-0400.md): three primary reviews on loop retention, disagreement routing and executable causal mechanisms. No replication; X668 reserved-panel actual model comparison registered.
 
 - [X667 natural-coverage transfer](../runs/X667-dev-001/README.md): unchanged literal rule covers 649/786 diagnostic rows, 645 correct and four wrong (two single-token, two multi-token); unconditional release fails. 48 source-disjoint model rows frozen, ungraded. Six regressions and alternate recount exact. Next actual one-loop Dory comparison, no unconditional release.
