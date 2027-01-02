@@ -1,5 +1,6 @@
 # Current state and next work
 
+- [eQASC component capacity](eqasc-component-capacity.md): metadata-only audit finds all 85 eligible components occupied, zero disjoint eligible dev IDs. Five tests passed; no new labels or reserve content. HOLD eQASC dev; next verify EntailmentBank original data license and source overlap.
 - [12:00 alphaXiv scan](research-scans/2027-01-02-1200.md): 33 handles, three primary reviews; pretrained looped models including preliminary Inkling-2-Mini direct latent composition lags dense controls; independent human relevance/completeness and attribution/logic distinctions support the next eQASC chain audit. No replication.
 
 - [X681 raw crowd audit](../runs/X681-dev-001/README.md): all four aggregate labels yes across three distinct questions, matching prior supported judgments. One duplicate reversed fact order, nine unassessed questions, no hold validation. Two exact replays and 21 tests. Next freeze a separate disjoint candidate-chain sample before reading its labels.
