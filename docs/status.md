@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X675 closed-reserve diagnostic](qasc-retrospective-diagnostic.md): exact replay, eight receipt corruption controls, four regression tests. Two-loop facts: 12/18 order-disputed holds contain one correct view, six contain none; literal/consensus oracle union 37/48 below 40 gate. Neither selection nor confidence threshold tuned. Next fresh source-disjoint explicit intermediate-binding evaluation, including source support and abstention. [08:00 research scan](research-scans/2027-01-02-0800.md) reviews Baton composition limits.
+
 - [X675 QASC reserve transfer](../runs/X675-dev-001/README.md): 384 actual forwards, 48 frozen reserve cases. Two-loop both facts 29/1/18 vs one-loop 16/2/30 (correct/wrong/hold); literal 29/2/17. +27.5% CPU, -29.7% CPU per correct, both gates fail. X674 qualification does not transfer. Six regressions and exact score replay; closed reserve, no release. Next retrospective paired error census, new source-disjoint qualification for any new method.
 
 - [X674 actual QASC paired evidence and loop depth](../runs/X674-dev-001/README.md): 96 real forwards on 12 qualification rows; two-loop both facts 11 correct/0 wrong/1 hold vs one-loop 3/0/9, literal 8/0/4. Two loops +36.2% process CPU, -63.0% CPU per correct including shared preparation. Gate passes narrowly; six regressions, separate recount, exact score replay. 48 reserve unscored; next registered unchanged transfer with predictions frozen before labels.
