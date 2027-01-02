@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 672 |
+| `experiments` | 673 |
 | `discoveries` | 90 |
 | `runs` | 666 |
-| `preregistrations` | 672 |
+| `preregistrations` | 673 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 672 (8 planned, 61 development completed, 47 held-out completed). Runs: 666 (653 completed, 12 aborted).
+Experiments: 673 (9 planned, 61 development completed, 47 held-out completed). Runs: 666 (653 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -732,3 +732,4 @@ A negative result is retained; it is not a missing experiment.
 | X672 | D | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Union-find versus independent key-graph traversal; X671 admission identity | QASC label-blind fact-component cohort freeze | completed | not recorded | RUN-X672-dev-001 |
 | X673 | D | — | Q03 Memory; Q04 Critical thinking; Q10 Trust and control; Q13 Computational and… | Original X672 frozen verifier HOLD; exact reconstructed JSON bytes | Strict persisted QASC cohort receipt re-admission | completed | not recorded | RUN-X673-dev-001 |
 | X674 | D | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Hold all, literal, question-only at both loop depths | Actual eight-choice Dory QASC evidence and loop-depth qualification | completed | not recorded | RUN-X674-dev-001 |
+| X675 | — | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Hold all, unchanged literal-only, question-only at both depths | Actual Dory paired-evidence and recurrent-depth reserve transfer | planned | — | planned; no run |
