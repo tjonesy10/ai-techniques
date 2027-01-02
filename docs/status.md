@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X673 QASC strict wire re-admission](../runs/X673-dev-001/README.md): unchanged X672 bytes admitted, all six corruptions rejected by both guards, 16 regressions and exact replay. 12 qualification/48 reserve, 480 prompt hashes; no labels read. Next actual eight-choice Dory full-evidence versus question-only and loop depth on qualification rows only.
+
 - [X672 QASC cohort freeze](../runs/X672-dev-001/README.md): 756 eligible rows, 85 fact components; 12 qualification and 48 reserve representatives; 480 unique prompt digests. HOLD: JSON disk replay rejects integer-key serialization despite byte-identical regeneration. Eleven tests pass but missed this boundary. Next separately freeze receipt-key correction with disk round-trip and corruption regressions; unchanged manifest, no label access.
 
 - [X671 QASC source qualification](../runs/X671-dev-001/README.md): six pinned files verified, 9,980 unique QASC IDs; 6,512 train and 756 validation eligible with exact normalized exclusion, five tests and exact replay. No labels or model scores. Next freeze validation qualification and reserve separated by individual fact groups.
