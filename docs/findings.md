@@ -17,14 +17,14 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `artifacts` | 147 |
 | `architectures` | 66 |
 | `relationships` | 91 |
-| `experiments` | 682 |
+| `experiments` | 683 |
 | `discoveries` | 90 |
 | `runs` | 676 |
-| `preregistrations` | 682 |
+| `preregistrations` | 683 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 682 (8 planned, 61 development completed, 47 held-out completed). Runs: 676 (663 completed, 12 aborted).
+Experiments: 683 (9 planned, 61 development completed, 47 held-out completed). Runs: 676 (663 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -742,3 +742,4 @@ A negative result is retained; it is not a missing experiment.
 | X682 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X671/X676/X682 source protocol; all pinned QASC/SciQ questions | EntailmentBank pinned source and question-level overlap admission | completed | not recorded | RUN-X682-dev-001 |
 | X683 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X682 strict source admission; all pinned QASC/SciQ questions | EntailmentBank duplicate ID and provisional question admission diagnostic | completed | not recorded | RUN-X683-dev-001 |
 | X684 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X683 question-only provisional roster of 187 dev rows | EntailmentBank fact-level component capacity | completed | not recorded | RUN-X684-dev-001 |
+| X685 | — | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X684 provisional 31 singleton components | EntailmentBank component cohort freeze | planned | — | planned; no run |
