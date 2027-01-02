@@ -1,5 +1,9 @@
 # Current state and next work
 
+- [X658 TimeQA panel](../runs/X658-dev-001/README.md): all six gates, 12 unique qualification documents (6 easy/6 hard), exact replay, four regressions. No model scores. Next verify selected temporal evidence and answer-span alignment, retain ambiguous or invalid cases.
+
+- [00:00 alphaXiv scan](research-scans/2027-01-02-0000.md): three primary reviews of deterministic WSP compilation, ternary loop refinement, and incremental loop arithmetic. No replication or hardware claims.
+
 - [X657 TimeQA JSON Lines](../runs/X657-dev-001/README.md): all five structural gates and exact replay; 989 rows per mode, all 257 documents shared, 104 duplicate cross-mode document/question pairs. 138 qualification/119 reserve normalized context groups; eight regression tests. Next freeze qualification-only length-bounded panel with temporal evidence and label alignment checks; no model scores.
 
 - [X656 TimeQA source admission](../runs/X656-dev-001/README.md): both pinned downloads matched; strict array parser failed at line 2 column 1, HOLD. Four synthetic tests passed; no labels or model scores. Next freeze JSON Lines diagnostic.
