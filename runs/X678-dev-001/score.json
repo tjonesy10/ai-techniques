@@ -1,0 +1,120 @@
+{
+  "controls": {
+    "bool_choice": true,
+    "decision_bytes": true,
+    "duplicate": true,
+    "label": true,
+    "option": true,
+    "outside_roster": true
+  },
+  "counts": {
+    "bridge": {
+      "correct": 5,
+      "hold": 7,
+      "wrong": 0
+    },
+    "literal": {
+      "correct": 10,
+      "hold": 2,
+      "wrong": 0
+    }
+  },
+  "decision_sha256": "211f3b1a9e24deb60f49af10cdca20c798b25b8625682d3fe5b605ad5e475537",
+  "gate": true,
+  "label_rows": 12,
+  "model_forwards": 0,
+  "paired": {
+    "CC": 4,
+    "CH": 1,
+    "HC": 6,
+    "HH": 1
+  },
+  "records": [
+    {
+      "bridge": null,
+      "id": "3RJSC4XJ10TDNHSVHC97B0YOR6G05S",
+      "literal": 3,
+      "status": "insufficient",
+      "target": 3
+    },
+    {
+      "bridge": null,
+      "id": "3HQUKB7LNFD0EAIMGMH16P0VI1DHH6",
+      "literal": 5,
+      "status": "single_fact",
+      "target": 5
+    },
+    {
+      "bridge": 6,
+      "id": "3NGMS9VZTLHWMI0AQ6510JC591TFFP",
+      "literal": null,
+      "status": "supported",
+      "target": 6
+    },
+    {
+      "bridge": null,
+      "id": "3B2X28YI3WEAQ8VJKBG1NN87XCTB67",
+      "literal": 5,
+      "status": "insufficient",
+      "target": 5
+    },
+    {
+      "bridge": null,
+      "id": "3IO1LGZLK9WROAXCHZWRWLI6XPT860",
+      "literal": null,
+      "status": "insufficient",
+      "target": 6
+    },
+    {
+      "bridge": 3,
+      "id": "3QFUFYSY9YEMO23L6P9I9FFEY08F4H",
+      "literal": 3,
+      "status": "supported",
+      "target": 3
+    },
+    {
+      "bridge": null,
+      "id": "3D4CH1LGEASTZ85SY4BR88Q64IE9G3",
+      "literal": 3,
+      "status": "insufficient",
+      "target": 3
+    },
+    {
+      "bridge": 4,
+      "id": "39PAAFCODMZV1K41L5FUZ9US1OATV1",
+      "literal": 4,
+      "status": "supported",
+      "target": 4
+    },
+    {
+      "bridge": 3,
+      "id": "39LOEL67OS4SRRAUYXYTPI6MKJR83X",
+      "literal": 3,
+      "status": "supported",
+      "target": 3
+    },
+    {
+      "bridge": null,
+      "id": "3FIJLY1B6U38DVP44916CDQ99PJFPT",
+      "literal": 7,
+      "status": "single_fact",
+      "target": 7
+    },
+    {
+      "bridge": 4,
+      "id": "35DR22AR5DJI6SB265AL5HNFAOCX3X",
+      "literal": 4,
+      "status": "supported",
+      "target": 4
+    },
+    {
+      "bridge": null,
+      "id": "3K3R2QNK8B2C4Q6NI908CNRXDP0U9T",
+      "literal": 0,
+      "status": "insufficient",
+      "target": 0
+    }
+  ],
+  "reserve_label_rows": 0,
+  "semantic_judge": "pending"
+}
