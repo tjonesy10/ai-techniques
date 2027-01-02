@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X672 QASC cohort freeze](../runs/X672-dev-001/README.md): 756 eligible rows, 85 fact components; 12 qualification and 48 reserve representatives; 480 unique prompt digests. HOLD: JSON disk replay rejects integer-key serialization despite byte-identical regeneration. Eleven tests pass but missed this boundary. Next separately freeze receipt-key correction with disk round-trip and corruption regressions; unchanged manifest, no label access.
+
 - [X671 QASC source qualification](../runs/X671-dev-001/README.md): six pinned files verified, 9,980 unique QASC IDs; 6,512 train and 756 validation eligible with exact normalized exclusion, five tests and exact replay. No labels or model scores. Next freeze validation qualification and reserve separated by individual fact groups.
 
 - [06:00 alphaXiv scan](research-scans/2027-01-02-0600.md): 27 handles, three primary reviews on latent update regulation, information-seeking evaluation and loop feedback control; no replication.

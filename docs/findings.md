@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 670 |
 | `discoveries` | 90 |
-| `runs` | 663 |
+| `runs` | 664 |
 | `preregistrations` | 670 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 670 (9 planned, 61 development completed, 47 held-out completed). Runs: 663 (650 completed, 12 aborted).
+Experiments: 670 (8 planned, 61 development completed, 47 held-out completed). Runs: 664 (651 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -729,4 +729,4 @@ A negative result is retained; it is not a missing experiment.
 | X669 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Unique exact literal, expanded-only veto, echo-only veto, hold-all | Fresh SciQ structural veto transfer | completed | not recorded | RUN-X669-dev-001 |
 | X670 | D | — | Q02 Architecture; Q03 Memory; Q04 Critical thinking; Q13 Computational and oper… | Unique exact literal, expanded-only veto, echo-only veto, hold-all | Larger disjoint SciQ training-split veto diagnostic | completed | not recorded | RUN-X670-dev-001 |
 | X671 | D | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Exact normalized source intersection and separately coded recount | QASC oracle-evidence source admission | completed | not recorded | RUN-X671-dev-001 |
-| X672 | — | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Union-find versus independent key-graph traversal; X671 admission identity | QASC label-blind fact-component cohort freeze | planned | — | planned; no run |
+| X672 | D | — | Q03 Memory; Q04 Critical thinking; Q13 Computational and operational efficiency… | Union-find versus independent key-graph traversal; X671 admission identity | QASC label-blind fact-component cohort freeze | completed | not recorded | RUN-X672-dev-001 |
