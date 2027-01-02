@@ -1,5 +1,7 @@
 # Current state and next work
 
+- [X663 actual Inkling cross-backend](../runs/X663-dev-001/README.md): larger workspace disk permitted verified full 7.76 GB model restore; 24 actual forwards, 3/12 both order vs Dory two-loop 6/12 and lexical 8/12, 10 wrong non-HOLD. 839.734 CPU s; qualification failed. Five regressions and independent recount. Next fresh disjoint actual text task; prefer typed lookup for known scope.
+
 - [02:00 alphaXiv scan](research-scans/2027-01-02-0200.md): three primary reviews, conditional modular wiring, edit triage/retention and Schur compensation. Cross-backend X663 frozen. No replication.
 
 - [X662 actual Dory evidence discrimination](../runs/X662-dev-001/README.md): all ten prompts qualify, twenty real forwards. Both-order selection 1/5 one loop, 2/5 two loops vs lexical 2/5; 39.8% more CPU, no qualification. Seven prior holds preserved. Next independently frozen stronger temporal structure or uncertainty/evidence verification; no tuning on panel.

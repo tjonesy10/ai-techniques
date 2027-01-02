@@ -1,0 +1,64 @@
+llama_model_loader: - kv   0:                       general.architecture str              = inkling2_loop
+llama_model_loader: - kv   2:                               general.name str              = Inkling-2-Mini
+llama_model_loader: - kv   4:                  inkling2_loop.block_count u32              = 24
+llama_model_loader: - kv   5:               inkling2_loop.context_length u32              = 1048576
+llama_model_loader: - kv   6:             inkling2_loop.embedding_length u32              = 2304
+llama_model_loader: - kv   7:          inkling2_loop.feed_forward_length u32              = 1152
+llama_model_loader: - kv   8:         inkling2_loop.attention.head_count arr[i32,24]      = [24, 24, 24, 24, 24, 24, 24, 24, 24, ...
+llama_model_loader: - kv   9:      inkling2_loop.attention.head_count_kv arr[i32,24]      = [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, ...
+llama_model_loader: - kv  10: inkling2_loop.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  11:                 inkling2_loop.expert_count u32              = 128
+llama_model_loader: - kv  12:            inkling2_loop.expert_used_count u32              = 8
+llama_model_loader: - kv  13:         inkling2_loop.attention.key_length u32              = 128
+llama_model_loader: - kv  14:       inkling2_loop.attention.value_length u32              = 128
+llama_model_loader: - kv  15:                   inkling2_loop.loop.count u32              = 3
+llama_model_loader: - kv  16:                   inkling2_loop.loop.start u32              = 6
+llama_model_loader: - kv  17:                     inkling2_loop.loop.end u32              = 18
+llama_model_loader: - kv  18:               inkling2_loop.loop.gate_rank u32              = 64
+llama_model_loader: - kv  19:                   inkling2_loop.vocab_size u32              = 201024
+llama_model_loader: - kv  20:          inkling2_loop.vocab_size_unpadded u32              = 200058
+llama_model_loader: - kv  21:   inkling2_loop.expert_feed_forward_length u32              = 1152
+llama_model_loader: - kv  22:     inkling2_loop.attention.key_length_swa u32              = 128
+llama_model_loader: - kv  23:   inkling2_loop.attention.value_length_swa u32              = 128
+llama_model_loader: - kv  24:         inkling2_loop.rope.dimension_count u32              = 0
+llama_model_loader: - kv  25:     inkling2_loop.attention.sliding_window u32              = 1024
+llama_model_loader: - kv  26: inkling2_loop.attention.sliding_window_pattern arr[bool,24]     = [true, true, true, true, true, false,...
+llama_model_loader: - kv  27:            inkling2_loop.shortconv.l_cache u32              = 4
+llama_model_loader: - kv  28:         inkling2_loop.expert_weights_scale f32              = 8.000000
+llama_model_loader: - kv  29:         inkling2_loop.activation.situ_beta f32              = 4.000000
+llama_model_loader: - kv  30:  inkling2_loop.activation.situ_linear_beta f32              = 25.000000
+llama_model_loader: - kv  31:          inkling2_loop.attn_res.block_size u32              = 6
+llama_model_loader: - kv  32:      inkling2_loop.final_logit_softcapping f32              = 30.000000
+llama_model_loader: - kv  33:    inkling2_loop.attention.relative_length u32              = 16
+llama_model_loader: - kv  34:    inkling2_loop.attention.relative_extent u32              = 1024
+llama_model_loader: - kv  35:            inkling2_loop.attention.qk_clip f32              = 22.627417
+llama_model_loader: - kv  36:      inkling2_loop.attention.relative_clip f32              = 8.000000
+llama_model_loader: - kv  37:    inkling2_loop.attention.log_scale_floor u32              = 8192
+llama_model_loader: - kv  38:    inkling2_loop.attention.log_scale_alpha f32              = 0.100000
+llama_model_loader: - kv  62:                 inkling2_loop.loop.varying bool             = false
+print_info: arch                  = inkling2_loop
+print_info: general.name          = Inkling-2-Mini
+X333_PRECHECK	0-0	109
+X333_PRECHECK	0-1	109
+X333_PRECHECK	1-0	107
+X333_PRECHECK	1-1	107
+X333_PRECHECK	2-0	106
+X333_PRECHECK	2-1	106
+X333_PRECHECK	3-0	106
+X333_PRECHECK	3-1	106
+X333_PRECHECK	4-0	124
+X333_PRECHECK	4-1	124
+X333_PRECHECK	5-0	119
+X333_PRECHECK	5-1	119
+X333_PRECHECK	6-0	110
+X333_PRECHECK	6-1	110
+X333_PRECHECK	7-0	110
+X333_PRECHECK	7-1	110
+X333_PRECHECK	8-0	112
+X333_PRECHECK	8-1	112
+X333_PRECHECK	9-0	116
+X333_PRECHECK	9-1	116
+X333_PRECHECK	10-0	123
+X333_PRECHECK	10-1	123
+X333_PRECHECK	11-0	123
+X333_PRECHECK	11-1	123
