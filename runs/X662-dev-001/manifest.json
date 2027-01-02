@@ -1,0 +1,497 @@
+{
+  "holds": [
+    {
+      "reason": "hold",
+      "row": 0
+    },
+    {
+      "reason": "hold",
+      "row": 2
+    },
+    {
+      "reason": "hold",
+      "row": 4
+    },
+    {
+      "reason": "mismatch",
+      "row": 6
+    },
+    {
+      "reason": "hold",
+      "row": 9
+    },
+    {
+      "reason": "hold",
+      "row": 10
+    },
+    {
+      "reason": "incompatible-hold",
+      "row": 11
+    }
+  ],
+  "inputs_sha256": "c2734cf706d6a9a3ff2fbff87000ac06a9b3ab5456496d85adcfd64358dfff38",
+  "rows": [
+    {
+      "id": "1-0",
+      "lexical": 0,
+      "order": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "packets": [
+        {
+          "indices": [
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "sha256": "52ccf67f78d8cffb19e528a57d8560668cd763766e4a540c7eac34d88b784b72"
+        },
+        {
+          "indices": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "sha256": "c9fd1072c7bd245ded68004379a9a100f089c3d31581491b075615d190b5291b"
+        },
+        {
+          "indices": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "sha256": "a9b2877141804396b4a33a2151a39105a8a55db601da45c1efab2b82374a599a"
+        },
+        {
+          "indices": [
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "sha256": "b72404750175119f46e2bc22d4b34d3a3db0f1139e9cee73da2d4cf7e5878155"
+        }
+      ],
+      "prompt_sha256": "bc54ee0acc9a8294dbb7ab2d24a622c904be4fdd09b23d5e01256ebdba32e824",
+      "row": 1,
+      "view": 0
+    },
+    {
+      "id": "1-1",
+      "lexical": 0,
+      "order": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "packets": [
+        {
+          "indices": [
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "sha256": "52ccf67f78d8cffb19e528a57d8560668cd763766e4a540c7eac34d88b784b72"
+        },
+        {
+          "indices": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "sha256": "c9fd1072c7bd245ded68004379a9a100f089c3d31581491b075615d190b5291b"
+        },
+        {
+          "indices": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "sha256": "a9b2877141804396b4a33a2151a39105a8a55db601da45c1efab2b82374a599a"
+        },
+        {
+          "indices": [
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "sha256": "b72404750175119f46e2bc22d4b34d3a3db0f1139e9cee73da2d4cf7e5878155"
+        }
+      ],
+      "prompt_sha256": "cdd6f4d974f402c3bd312f9aa4fee2ed45ad3efc96198234f149e31e73925f09",
+      "row": 1,
+      "view": 1
+    },
+    {
+      "id": "3-0",
+      "lexical": 1,
+      "order": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "packets": [
+        {
+          "indices": [
+            30
+          ],
+          "sha256": "be7d9cbd5f7aa832f2db6af891b193a9b3a0d583eb99d5f935e65479a2e4c8ad"
+        },
+        {
+          "indices": [
+            9
+          ],
+          "sha256": "b829a16f6ba41bb074bc1b08e35d7c4fd3b37c5bef3c59efcc92b74420258392"
+        },
+        {
+          "indices": [
+            1
+          ],
+          "sha256": "200d12da4c316ad433480dba8e066d99e0816f05b054f9cc022813762bf7efe9"
+        },
+        {
+          "indices": [
+            2
+          ],
+          "sha256": "19b213cbb73b9eb8c13dbc5dcdb39681131ca2dbcae0f752ec72dd424f749ad4"
+        }
+      ],
+      "prompt_sha256": "10282406befe6ad2cc91ee6dd00265c618e73e2321aa2172b1da0b89e46451aa",
+      "row": 3,
+      "view": 0
+    },
+    {
+      "id": "3-1",
+      "lexical": 1,
+      "order": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "packets": [
+        {
+          "indices": [
+            30
+          ],
+          "sha256": "be7d9cbd5f7aa832f2db6af891b193a9b3a0d583eb99d5f935e65479a2e4c8ad"
+        },
+        {
+          "indices": [
+            9
+          ],
+          "sha256": "b829a16f6ba41bb074bc1b08e35d7c4fd3b37c5bef3c59efcc92b74420258392"
+        },
+        {
+          "indices": [
+            1
+          ],
+          "sha256": "200d12da4c316ad433480dba8e066d99e0816f05b054f9cc022813762bf7efe9"
+        },
+        {
+          "indices": [
+            2
+          ],
+          "sha256": "19b213cbb73b9eb8c13dbc5dcdb39681131ca2dbcae0f752ec72dd424f749ad4"
+        }
+      ],
+      "prompt_sha256": "7de75a5287b74cf20817ae8bb7f92f63bbf085c27a0c1d3559e5bfb3bb500be7",
+      "row": 3,
+      "view": 1
+    },
+    {
+      "id": "5-0",
+      "lexical": 0,
+      "order": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "packets": [
+        {
+          "indices": [
+            6
+          ],
+          "sha256": "78112e3f623d54f3bb3a344a0b0899b069f4b04618d50221b8096d11dfc3bacd"
+        },
+        {
+          "indices": [
+            9
+          ],
+          "sha256": "fbd544c60409d8a79d360f414f8734c98795d8b802d90683c0f822cc458a6fc0"
+        },
+        {
+          "indices": [
+            2
+          ],
+          "sha256": "ff9163a01465945a6440cdc9c51e6c802c5b8f6eeedf3592325a0bec35195b2e"
+        },
+        {
+          "indices": [
+            7
+          ],
+          "sha256": "358c5452db4826c4d6ea190c89a7d4d28e55d710c8193bc057fbd3e68ec3556d"
+        }
+      ],
+      "prompt_sha256": "a565a8d2d7dac5d8af004adfc110dbdc0c2dee7f72f7daa70139c915183e781e",
+      "row": 5,
+      "view": 0
+    },
+    {
+      "id": "5-1",
+      "lexical": 0,
+      "order": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "packets": [
+        {
+          "indices": [
+            6
+          ],
+          "sha256": "78112e3f623d54f3bb3a344a0b0899b069f4b04618d50221b8096d11dfc3bacd"
+        },
+        {
+          "indices": [
+            9
+          ],
+          "sha256": "fbd544c60409d8a79d360f414f8734c98795d8b802d90683c0f822cc458a6fc0"
+        },
+        {
+          "indices": [
+            2
+          ],
+          "sha256": "ff9163a01465945a6440cdc9c51e6c802c5b8f6eeedf3592325a0bec35195b2e"
+        },
+        {
+          "indices": [
+            7
+          ],
+          "sha256": "358c5452db4826c4d6ea190c89a7d4d28e55d710c8193bc057fbd3e68ec3556d"
+        }
+      ],
+      "prompt_sha256": "4ff54252e8178e51879e1a5edfc6525e9fa2299825b2feef004530c28e18b54c",
+      "row": 5,
+      "view": 1
+    },
+    {
+      "id": "7-0",
+      "lexical": null,
+      "order": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "packets": [
+        {
+          "indices": [
+            27,
+            28
+          ],
+          "sha256": "4bb8d6b1b4faf02f215b78935f0c8a3330651910bbf1fe1877139b3a4de25dc5"
+        },
+        {
+          "indices": [
+            2,
+            3
+          ],
+          "sha256": "72762d9c6d5052c8af2100bf80c93e0dc219cd5a63cc1d5298174044eb9577f9"
+        },
+        {
+          "indices": [
+            3,
+            4
+          ],
+          "sha256": "2fc9338c7225f8196e8171e6c68d89870cb1f0e972fcb738ea6edc18cc6984f0"
+        },
+        {
+          "indices": [
+            10,
+            11
+          ],
+          "sha256": "1cb0652c6f1c66cc89a4417addc00fbfdd1baea1c9a10145950aa8ad2dc545dd"
+        }
+      ],
+      "prompt_sha256": "4c291144b2d6164c074f066c8509aa0e446407d1f00f5b64042829e850317bfc",
+      "row": 7,
+      "view": 0
+    },
+    {
+      "id": "7-1",
+      "lexical": null,
+      "order": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "packets": [
+        {
+          "indices": [
+            27,
+            28
+          ],
+          "sha256": "4bb8d6b1b4faf02f215b78935f0c8a3330651910bbf1fe1877139b3a4de25dc5"
+        },
+        {
+          "indices": [
+            2,
+            3
+          ],
+          "sha256": "72762d9c6d5052c8af2100bf80c93e0dc219cd5a63cc1d5298174044eb9577f9"
+        },
+        {
+          "indices": [
+            3,
+            4
+          ],
+          "sha256": "2fc9338c7225f8196e8171e6c68d89870cb1f0e972fcb738ea6edc18cc6984f0"
+        },
+        {
+          "indices": [
+            10,
+            11
+          ],
+          "sha256": "1cb0652c6f1c66cc89a4417addc00fbfdd1baea1c9a10145950aa8ad2dc545dd"
+        }
+      ],
+      "prompt_sha256": "5512b6d8c4a61d56736090bb8768f1983a69987bd936e0f3bd8ba72331eaf496",
+      "row": 7,
+      "view": 1
+    },
+    {
+      "id": "8-0",
+      "lexical": null,
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "packets": [
+        {
+          "indices": [
+            3,
+            19,
+            21,
+            22,
+            23
+          ],
+          "sha256": "4f28a173c7b2625b2d68e5c51e3002ab419edfcd1294d693e1169af1a91e5861"
+        },
+        {
+          "indices": [
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "sha256": "25be64f4021bf26d1671c3557b33734aa6b09ac223c3862d44948dbfb459cdf8"
+        },
+        {
+          "indices": [
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "sha256": "8d0691eb8be9104f4582ebb2742c4a84138e458882209334a8696fa14ff93006"
+        },
+        {
+          "indices": [
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "sha256": "041886593fd7d05db301f706577bd79fc7b5b3157eebabb9b3701c08b5c93241"
+        }
+      ],
+      "prompt_sha256": "31f8d557851aef65270c5fc46b6fbefe40159308f5c2fa0ef1adfe30e88ed486",
+      "row": 8,
+      "view": 0
+    },
+    {
+      "id": "8-1",
+      "lexical": null,
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "packets": [
+        {
+          "indices": [
+            3,
+            19,
+            21,
+            22,
+            23
+          ],
+          "sha256": "4f28a173c7b2625b2d68e5c51e3002ab419edfcd1294d693e1169af1a91e5861"
+        },
+        {
+          "indices": [
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "sha256": "25be64f4021bf26d1671c3557b33734aa6b09ac223c3862d44948dbfb459cdf8"
+        },
+        {
+          "indices": [
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "sha256": "8d0691eb8be9104f4582ebb2742c4a84138e458882209334a8696fa14ff93006"
+        },
+        {
+          "indices": [
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "sha256": "041886593fd7d05db301f706577bd79fc7b5b3157eebabb9b3701c08b5c93241"
+        }
+      ],
+      "prompt_sha256": "a160d6df92961891a8ee65e699205d7a70050f5dc487b6e5f7b7d034b0e77c0c",
+      "row": 8,
+      "view": 1
+    }
+  ]
+}
