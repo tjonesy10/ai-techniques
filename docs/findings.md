@@ -19,12 +19,12 @@ Evidence grades are generated from ledger fields; see [preregistration](preregis
 | `relationships` | 91 |
 | `experiments` | 680 |
 | `discoveries` | 90 |
-| `runs` | 673 |
+| `runs` | 674 |
 | `preregistrations` | 680 |
 | `replications` | 5 |
 | `frontier_points` | 545 |
 
-Experiments: 680 (9 planned, 61 development completed, 47 held-out completed). Runs: 673 (660 completed, 12 aborted).
+Experiments: 680 (8 planned, 61 development completed, 47 held-out completed). Runs: 674 (661 completed, 12 aborted).
 
 ## Negative and cautionary results
 
@@ -739,4 +739,4 @@ A negative result is retained; it is not a missing experiment.
 | X679 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Pinned QASC validation and frozen X678 qualification targets | eQASC author archive identity and qualification chain overlap | completed | not recorded | RUN-X679-dev-001 |
 | X680 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | Frozen X679 source identity audit | Strict numeric-label eQASC source identity replay | completed | not recorded | RUN-X680-dev-001 |
 | X681 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X680 metadata, X677 frozen bridge categories and author gold-default | Raw eQASC crowd judgments on exact gold chains | completed | not recorded | RUN-X681-dev-001 |
-| X682 | — | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X671/X676/X682 source protocol; all pinned QASC/SciQ questions | EntailmentBank pinned source and question-level overlap admission | planned | — | planned; no run |
+| X682 | D | — | Q03 Memory; Q04 Critical thinking; Q19 Frozen-weight model and system improveme… | X671/X676/X682 source protocol; all pinned QASC/SciQ questions | EntailmentBank pinned source and question-level overlap admission | completed | not recorded | RUN-X682-dev-001 |

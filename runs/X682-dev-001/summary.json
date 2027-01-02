@@ -1,0 +1,43 @@
+{
+  "cpu_s": 0.14291399999999999,
+  "exact_replay": false,
+  "failed_replays": 1,
+  "failed_split": "train",
+  "failure": "ValueError: duplicate ID",
+  "focused_tests": 6,
+  "gate": false,
+  "label_fields_read": 0,
+  "model_forwards": 0,
+  "network_bytes": 9660002,
+  "peak_child_rss_kib": 24248,
+  "prior_tests": 5,
+  "proof_fields_read": 0,
+  "source_pins_passed": 3,
+  "source_receipts": {
+    "dev": {
+      "blob_match": true,
+      "bytes": 970998,
+      "sha256": "a9779787851fcdf2cdd5841520deda73474ebc4915e562225744807b5d8d1f5d"
+    },
+    "test": {
+      "blob_match": true,
+      "bytes": 1827479,
+      "sha256": "ae02515bf620f2cc865a4c6ed60adba595aba575e3ab471ecd27d65e6ff9c52f"
+    },
+    "train": {
+      "blob_match": true,
+      "bytes": 6861525,
+      "sha256": "cb96db359d4a4a135ce21274497f218ff2306cf874593aad3e0619b6546247ba"
+    }
+  },
+  "timing": [
+    {
+      "cpu_s": 0.14291399999999999,
+      "peak_child_rss_kib": 24248,
+      "returncode": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/b90f709bc782/lab/tools/x682_entailment_source.py\", line 64, in <module>\n    result=main(*(Path(x) for x in sys.argv[1:4]))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/b90f709bc782/lab/tools/x682_entailment_source.py\", line 57, in main\n    splits[split]=read_source(raw,pin)\n                  ^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/b90f709bc782/lab/tools/x682_entailment_source.py\", line 32, in read_source\n    if len({i for i,q in rows})!=len(rows): raise ValueError(\"duplicate ID\")\n                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: duplicate ID\n",
+      "wall_s": 0.14393679600004816
+    }
+  ],
+  "wall_s": 0.14393679600004816
+}
